@@ -14,109 +14,123 @@
 <meta property="og:image" content="https://qhseexpert.com/thumb.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE  occasion: a working professional's site, confident and plain
-   IDEA   a construction-site safety signboard: safety yellow, black, hazard stripes, ISO 7010 green
-   PICTURE a site scene: scaffold with full-length guardrails, harnessed worker, tower crane with tag line
-   COLOUR safety yellow #ffc20e field, black ink, safe-condition green #00843d, signal red #d7261e accent
-   TYPE   Barlow Condensed (road-sign lettering) + Barlow
-   LAYOUT yellow hero: title + actions over the scene on wide screens; phone: title, scene, actions */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#141414,#f2f2f2);--soft:light-dark(#f4f4f1,#1c1c1c);--line:light-dark(#d9d9d4,#333);--mute:light-dark(#4a4a4a,#b8b8b8);--yel:#ffc20e;--grn:#00843d;--red:#d7261e;--blk:#141414}
+/* VOICE  work: a consulting firm's site, calm, exact, trustworthy
+   IDEA   a controlled document set: navy cover, document control table, approval stamp
+   PICTURE a stack of controlled documents (HSE manual, QMS procedure, QAQC ITP) with an approval stamp
+   COLOUR navy #0E2F56 field, deep #081B33, white ground, green #22B38F accent, amber #F5A623 sparingly
+   TYPE   Archivo (headings) + Inter (text)
+   LAYOUT navy hero: text left, document stack right; phone: text, picture, actions */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1420);--ink:light-dark(#0f1b2a,#e8eef5);--soft:light-dark(#f3f6f9,#111d2c);--line:light-dark(#dfe5ec,#22324a);--mute:light-dark(#4a5868,#a9b6c6);--navy:#0E2F56;--deep:#081B33;--grn:#22B38F;--amb:#F5A623;--red:#d64545;--yel:#F5A623;--blk:#081B33}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;letter-spacing:-.01em;margin:0;text-wrap:balance}
-h2{font-size:clamp(32px,4.5vw,46px);margin-bottom:14px}
-h3{font-size:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;line-height:1.1;letter-spacing:-.015em;margin:0;text-wrap:balance;font-weight:700}
+h2{font-size:clamp(28px,3.6vw,40px);margin-bottom:12px}
+h3{font-size:20px}
 a{color:inherit}
 img,svg{max-width:100%}
-.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.lead{font-size:17px;max-width:66ch;color:var(--mute);margin:0 0 28px}
-nav{position:sticky;top:0;z-index:5;background:var(--blk);color:#fff;padding:10px max(5vw,16px)}
-nav .wrap{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
-.brand{font:800 22px "Barlow Condensed",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}
-.brand i{width:26px;height:26px;background:var(--yel);clip-path:polygon(50% 4%,96% 92%,4% 92%);display:inline-block}
-.links{display:flex;gap:16px;flex-wrap:wrap}
-.links a{text-decoration:none;font-weight:600;font-size:15px;opacity:.85}
-.links a:hover{opacity:1;text-decoration:underline}
-.lang{display:flex;border:1px solid #555;border-radius:6px;overflow:hidden}
-.lang button{background:none;border:0;color:#fff;font:600 14px Barlow,sans-serif;padding:8px 11px;min-height:36px;cursor:pointer}
-.lang button[aria-pressed=true]{background:var(--yel);color:var(--blk)}
-.hero{background:var(--yel);color:var(--blk);padding-bottom:0}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:32px;align-items:end}
-.hero h1{font-size:clamp(40px,6vw,64px);margin:8px 0 18px}
-.hero p{font-size:18px;max-width:46ch;margin:0 0 24px}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font:700 18px "Barlow Condensed",sans-serif;letter-spacing:.02em;text-decoration:none;border:2px solid var(--blk);cursor:pointer}
-.btn.dark{background:var(--blk);color:var(--yel)}
-.btn.line{background:transparent;color:var(--blk)}
-.btn.grn{background:var(--grn);border-color:var(--grn);color:#fff}
-.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-.facts{display:flex;flex-wrap:wrap;gap:8px 22px;font-weight:600;padding-bottom:28px}
-.facts b{font:800 26px "Barlow Condensed",sans-serif;margin-right:4px}
-.scene{display:block;width:100%;height:auto;aspect-ratio:600/440}
-.stripe{height:18px;background:repeating-linear-gradient(-45deg,var(--blk) 0 18px,var(--yel) 18px 36px)}
-.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}
-.card{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:22px;display:flex;flex-direction:column;gap:10px}
-.card .sign{width:52px;height:52px;border-radius:8px;display:grid;place-items:center;color:#fff}
-.card p{margin:0;color:var(--mute)}
-.price{margin-top:auto;font:700 22px "Barlow Condensed",sans-serif;white-space:nowrap}
-.kits{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:22px}
-.kit{border:2px solid var(--ink);border-radius:10px;overflow:hidden}
-.kit header{padding:16px 20px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
-.kit header h3{font-size:30px}
-.kit ul{margin:0;padding:6px 20px 18px 40px}
-.kit li{margin:6px 0}
-.k9 header{background:#0b5cad;color:#fff}.k45 header{background:var(--grn);color:#fff}
-.note{font-size:14px;color:var(--mute);margin-top:14px}
-.toon{background:var(--blk);color:#fff}
-.toon .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
-.toon .lead{color:#cfcfcf}
-.screen{background:#222;border:10px solid #2d2d2d;border-radius:14px;aspect-ratio:16/9;position:relative;overflow:hidden}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;padding:0;list-style:none}
-.chips li{border:1px solid #555;border-radius:20px;padding:5px 12px;font-size:15px}
-.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px}
-.about ul{margin:0;padding-left:20px}.about li{margin:8px 0}
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px}
-.steps li{border-top:6px solid var(--yel);padding-top:12px}
-.steps b{display:block;font:700 22px "Barlow Condensed",sans-serif}
+.band{padding-block:clamp(48px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1200px;margin:0 auto}
+.lead{font-size:17px;max-width:64ch;color:var(--mute);margin:0 0 32px}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--deep) 96%,transparent);backdrop-filter:blur(8px);color:#fff;padding:12px max(5vw,16px);border-bottom:1px solid rgba(255,255,255,.08)}
+nav .wrap{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.brand{font:700 19px Archivo,sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto;letter-spacing:-.01em}
+.brand i{width:28px;height:28px;border-radius:6px;background:linear-gradient(135deg,var(--grn),#178a6d);display:inline-block;position:relative}
+.brand i::after{content:"";position:absolute;inset:8px 7px 9px 7px;border:2.5px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg)}
+.links{display:flex;gap:18px;flex-wrap:wrap}
+.links a{text-decoration:none;font-weight:500;font-size:14.5px;color:#c9d4e2}
+.links a:hover{color:#fff}
+.lang{display:flex;border:1px solid rgba(255,255,255,.2);border-radius:6px;overflow:hidden}
+.lang button{background:none;border:0;color:#c9d4e2;font:600 13px Inter,sans-serif;padding:8px 11px;min-height:36px;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:var(--deep)}
+.hero{background:radial-gradient(120% 90% at 85% 10%,#16457c 0,var(--navy) 45%,var(--deep) 100%);color:#fff;padding-bottom:clamp(48px,6vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(36px,5vw,56px);margin:0 0 20px}
+.hero p{font-size:18px;max-width:48ch;margin:0 0 28px;color:#cfdae8}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:36px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:8px;font:600 15.5px Inter,sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:background .15s,border-color .15s}
+.btn.dark{background:var(--grn);color:#06231b}
+.btn.dark:hover{background:#2cc79f}
+.btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}
+.btn.line:hover{border-color:#fff}
+.btn.grn{background:var(--grn);color:#06231b}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--amb);outline-offset:2px}
+.facts{display:flex;flex-wrap:wrap;gap:0;border-top:1px solid rgba(255,255,255,.15);padding-top:22px}
+.facts>span{padding:0 26px 0 0;margin-right:26px;border-right:1px solid rgba(255,255,255,.15);color:#b8c6d8;font-size:14px;line-height:1.35}
+.facts>span:last-child{border:0}
+.facts b{display:block;font:700 26px Archivo,sans-serif;color:#fff;margin-bottom:2px}
+.hero .proj{margin:18px 0 0;font-size:13.5px;color:#9fb0c5;max-width:none}
+.proj b{color:#fff;font-weight:600}
+.docs{display:block;width:100%;height:auto;aspect-ratio:520/440;filter:drop-shadow(0 30px 40px rgba(0,0,0,.35))}
+.stripe{display:none}
+.grid4{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:26px;display:flex;flex-direction:column;gap:12px;transition:border-color .15s,box-shadow .15s}
+.card:hover{border-color:color-mix(in srgb,var(--navy) 40%,var(--line));box-shadow:0 10px 30px rgba(8,27,51,.08)}
+.card .sign{width:46px;height:46px;border-radius:10px;display:grid;place-items:center;color:#fff}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.price{margin-top:auto;font:700 19px Archivo,sans-serif;white-space:nowrap;color:var(--ink)}
+.kits{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:24px}
+.kit{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}
+.kit header{padding:18px 22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline;color:#fff}
+.kit header h3{font-size:24px}
+.kit header .price{color:#fff}
+.kit ul{margin:0;padding:14px 22px 22px 42px}
+.kit li{margin:7px 0;font-size:15px}
+.kit li::marker{color:var(--grn)}
+.k9 header{background:var(--navy)}.k45 header{background:#0f5e4c}
+.note{font-size:14px;color:var(--mute);margin-top:16px}
+.toon{background:var(--deep);color:#fff}
+.toon .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.toon .lead{color:#b8c6d8}
+.screen{background:#111;border:1px solid rgba(255,255,255,.12);border-radius:14px;aspect-ratio:16/9;position:relative;overflow:hidden;box-shadow:0 30px 50px rgba(0,0,0,.4)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:0;list-style:none}
+.chips li{border:1px solid rgba(255,255,255,.2);border-radius:20px;padding:5px 12px;font-size:14px;color:#c9d4e2}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.about ul{margin:0;padding:0;list-style:none}
+.about li{margin:0;padding:12px 0 12px 30px;border-bottom:1px solid var(--line);position:relative}
+.about li::before{content:"";position:absolute;left:4px;top:19px;width:10px;height:6px;border:2px solid var(--grn);border-top:0;border-right:0;transform:rotate(-45deg)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px;counter-reset:s}
+.steps li{border-top:3px solid var(--navy);padding-top:14px;counter-increment:s;color:var(--mute);font-size:15px}
+.steps b{display:block;font:700 19px Archivo,sans-serif;color:var(--ink);margin-bottom:4px}
+.steps b::before{content:counter(s) ". ";color:var(--grn)}
 .feed{display:grid;gap:14px}
-.post{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;border-bottom:1px solid var(--line);padding-bottom:14px}
-.post time{font:700 18px "Barlow Condensed",sans-serif;white-space:nowrap;color:var(--grn)}
-.post h3{font-size:22px;margin-bottom:4px}.post p{margin:0;color:var(--mute)}
-.tag{display:inline-block;font:600 13px Barlow,sans-serif;border-radius:4px;padding:1px 8px;margin-right:8px;vertical-align:2px;color:#fff;background:var(--grn)}
-.tag.news{background:#0b5cad}.tag.promo{background:var(--red)}.tag.episode{background:var(--blk)}
-.post a.src{font-size:14px;font-weight:600}
+.post{display:grid;grid-template-columns:130px minmax(0,1fr);gap:18px;border-bottom:1px solid var(--line);padding-bottom:16px}
+.post time{font:600 14px Inter,sans-serif;white-space:nowrap;color:var(--mute);padding-top:3px}
+.post h3{font-size:19px;margin-bottom:4px}.post p{margin:0;color:var(--mute)}
+.tag{display:inline-block;font:600 12px Inter,sans-serif;border-radius:4px;padding:2px 8px;margin-right:8px;vertical-align:3px;color:#fff;background:var(--grn)}
+.tag.news{background:var(--navy)}.tag.promo{background:#b7791f}.tag.episode{background:#334155}
+.post a.src{font-size:14px;font-weight:600;color:var(--navy)}
+:root[data-theme=dark] .post a.src{color:var(--grn)}
 .lib{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px}
-.lib details{border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:16px 18px}
-.lib summary{cursor:pointer;font:700 22px "Barlow Condensed",sans-serif;min-height:44px;list-style-position:outside}
+.lib details{border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:18px 20px}
+.lib summary{cursor:pointer;font:700 19px Archivo,sans-serif;min-height:44px;list-style-position:outside}
 .lib .meta{font-size:14px;color:var(--mute);margin:4px 0 8px}
-.lib .body p{margin:0 0 10px}
+.lib .body p{margin:0 0 10px;font-size:15px}
 .eps{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:8px}
-.eps a{display:flex;gap:12px;text-decoration:none;border-bottom:1px solid #333;padding:8px 0}
-.eps b{font:700 18px "Barlow Condensed",sans-serif;color:var(--yel);white-space:nowrap}
+.eps a{display:flex;gap:12px;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.12);padding:8px 0}
+.eps b{font:700 15px Inter,sans-serif;color:var(--grn);white-space:nowrap}
 .contact{background:var(--soft)}
-.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:36px}
-form{display:grid;gap:14px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:22px}
-label{font-weight:600;font-size:15px;display:grid;gap:6px}
-input,select,textarea{font:16px Barlow,sans-serif;padding:11px 12px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);min-height:46px;width:100%}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px}
+form{display:grid;gap:14px;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:26px;box-shadow:0 10px 30px rgba(8,27,51,.06)}
+label{font-weight:600;font-size:14.5px;display:grid;gap:6px}
+input,select,textarea{font:16px Inter,sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:46px;width:100%}
 textarea{min-height:110px;resize:vertical}
+form .btn.dark{justify-self:start}
 .out{display:none;gap:10px;flex-wrap:wrap}.out.on{display:flex}
-.direct p{margin:6px 0;font-size:18px}.direct a{font-weight:600}
-footer{background:var(--blk);color:#bbb;font-size:14px;padding:22px max(5vw,16px)}
-@media(max-width:860px){.hero .wrap,.toon .wrap,.about,.contact .wrap{grid-template-columns:minmax(0,1fr)}.hero .copy{order:0}}
-@media(max-width:600px){.links{display:none}.post{grid-template-columns:minmax(0,1fr);gap:4px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#load{animation:none!important}}
-@keyframes sway{0%,100%{transform:rotate(-1.2deg)}50%{transform:rotate(1.2deg)}}
-#load{transform-origin:380px 96px;animation:sway 6s ease-in-out infinite}
+.out .btn.line{color:var(--ink);border-color:var(--line)}
+.direct p{margin:6px 0;font-size:17px}.direct a{font-weight:600}
+footer{background:var(--deep);color:#9fb0c5;font-size:14px;padding:26px max(5vw,16px)}
+@media(max-width:860px){.hero .wrap,.toon .wrap,.about,.contact .wrap{grid-template-columns:minmax(0,1fr)}.docs{max-width:460px;margin:0 auto}}
+@media(max-width:600px){.links{display:none}.post{grid-template-columns:minmax(0,1fr);gap:4px}.facts>span{margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="#top"><i></i>QHSE Expert · Vugar Hasanov</a>
+  <a class="brand" href="#top"><i></i>QHSE Expert</a>
   <div class="links"><a href="#services" data-i="nServices">Services</a><a href="#kits" data-i="nKits">Template kits</a><a href="#safetoon">SafeToon</a><a href="#news" data-i="nNews">News</a><a href="#library" data-i="nLib">Guides</a><a href="#about" data-i="nAbout">About</a><a href="#contact" data-i="nContact">Contact</a></div>
   <div class="lang" role="group" aria-label="Language"><button id="l-en" data-l="en">EN</button><button id="l-az" data-l="az">AZ</button><button id="l-ru" data-l="ru">RU</button></div>
 </div></nav>
@@ -127,73 +141,42 @@ footer{background:var(--blk);color:#bbb;font-size:14px;padding:22px max(5vw,16px
     <p data-i="heroP">HSE, QMS and QAQC documentation to ISO 9001, 14001 and 45001, implementation support and animated safety training for companies worldwide.</p>
     <div class="cta"><a class="btn dark" href="#contact" data-i="heroC1">Request a proposal</a><a class="btn line" href="#kits" data-i="heroC2">See the template kits</a></div>
     <div class="facts"><span><b>20+</b><span data-i="f1">years in HSE</span></span><span><b>ISO</b><span data-i="f2">9001 / 45001 Lead Auditor</span></span><span><b>4</b><span data-i="f3">countries trained</span></span></div>
+    <p class="proj"><span data-i="pExp">Project experience:</span> <b>BP Chirag · Sangachal Terminal · HDEC wind farm · Holcim</b></p>
   </div>
-  <svg class="scene" viewBox="0 0 600 440" role="img" aria-label="Construction site: worker on a guarded scaffold with a harness, tower crane lifting a beam">
+  <svg class="docs" viewBox="0 0 520 440" role="img" aria-label="Controlled document set: HSE manual, QMS procedure and QAQC inspection and test plan with approval stamp">
     <defs>
-      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd23f"/><stop offset="1" stop-color="#ffc20e"/></linearGradient>
-      <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9aa3a8"/><stop offset="1" stop-color="#6c757a"/></linearGradient>
-      <pattern id="haz" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="24" fill="#141414"/><rect x="12" width="12" height="24" fill="#ffc20e"/></pattern>
+      <linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef2f7"/></linearGradient>
     </defs>
-    <rect width="600" height="440" fill="url(#sky)"/>
-    <circle cx="545" cy="58" r="34" fill="#fff3b0" opacity=".7"/>
-    <path d="M0 330 Q120 300 240 322 T600 312 V440 H0Z" fill="#e8ac00" opacity=".55"/>
-    <!-- tower crane -->
-    <g fill="none" stroke="#141414" stroke-width="3">
-      <path d="M478 404 V100 M498 404 V100"/>
-      <path id="mastx" d="M478 404 L498 374 L478 344 L498 314 L478 284 L498 254 L478 224 L498 194 L478 164 L498 134 L478 104"/>
-      <path d="M290 92 H596 M290 106 H596"/>
-      <path d="M290 106 L306 92 L322 106 L338 92 L354 106 L370 92 L386 106 L402 92 L418 106 L434 92 L450 106 L466 92 L482 106 L498 92 L514 106 L530 92 L546 106 L562 92 L578 106 L594 92"/>
-      <path d="M488 92 L488 62 M488 62 L300 92 M488 62 L596 92"/>
+    <g transform="rotate(-9 260 220)"><rect x="96" y="58" width="270" height="340" rx="8" fill="#cfe9e1"/><rect x="96" y="58" width="270" height="44" rx="8" fill="#0f5e4c"/><text x="114" y="86" font-family="Archivo,Inter,sans-serif" font-weight="700" font-size="14" fill="#fff">QAQC · INSPECTION &amp; TEST PLAN</text>
+      <g fill="#0f5e4c" opacity=".35"><rect x="114" y="124" width="234" height="10" rx="2"/><rect x="114" y="146" width="234" height="10" rx="2"/><rect x="114" y="168" width="200" height="10" rx="2"/></g></g>
+    <g transform="rotate(5 260 220)"><rect x="150" y="40" width="270" height="340" rx="8" fill="#dbe6f3"/><rect x="150" y="40" width="270" height="44" rx="8" fill="#16457c"/><text x="168" y="68" font-family="Archivo,Inter,sans-serif" font-weight="700" font-size="14" fill="#fff">QMS · PROCEDURE QP-12</text>
+      <g fill="#16457c" opacity=".3"><rect x="168" y="106" width="234" height="10" rx="2"/><rect x="168" y="128" width="210" height="10" rx="2"/></g></g>
+    <g>
+      <rect x="110" y="70" width="290" height="350" rx="10" fill="url(#pg)"/>
+      <rect x="110" y="70" width="290" height="350" rx="10" fill="none" stroke="#c9d4e2"/>
+      <rect x="128" y="90" width="254" height="56" fill="none" stroke="#9fb0c5"/>
+      <path d="M190 90 V146 M320 90 V146 M320 118 H382" stroke="#9fb0c5"/>
+      <rect x="136" y="104" width="46" height="28" rx="4" fill="#22B38F"/>
+      <text x="255" y="114" text-anchor="middle" font-family="Archivo,Inter,sans-serif" font-weight="700" font-size="11" fill="#0E2F56">HSE MANAGEMENT</text>
+      <text x="255" y="130" text-anchor="middle" font-family="Archivo,Inter,sans-serif" font-weight="700" font-size="11" fill="#0E2F56">SYSTEM MANUAL</text>
+      <text x="351" y="109" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" fill="#4a5868">HSE-M-01</text>
+      <text x="351" y="137" text-anchor="middle" font-family="Inter,sans-serif" font-size="9" fill="#4a5868">Rev. 00</text>
+      <text x="128" y="176" font-family="Archivo,Inter,sans-serif" font-weight="700" font-size="12" fill="#0E2F56">1. Context of the organization</text>
+      <g fill="#c9d4e2"><rect x="128" y="188" width="254" height="7" rx="2"/><rect x="128" y="202" width="230" height="7" rx="2"/><rect x="128" y="216" width="244" height="7" rx="2"/></g>
+      <text x="128" y="246" font-family="Archivo,Inter,sans-serif" font-weight="700" font-size="12" fill="#0E2F56">6.1 Hazards and risk assessment</text>
+      <g fill="#c9d4e2"><rect x="128" y="258" width="254" height="7" rx="2"/><rect x="128" y="272" width="210" height="7" rx="2"/></g>
+      <g transform="translate(128 292)"><rect width="254" height="70" fill="none" stroke="#c9d4e2"/><path d="M0 23 H254 M0 46 H254 M84 0 V70 M170 0 V70" stroke="#c9d4e2"/><rect width="254" height="23" fill="#e6edf5"/>
+        <rect x="96" y="31" width="22" height="9" rx="2" fill="#22B38F"/><rect x="96" y="54" width="22" height="9" rx="2" fill="#F5A623"/><rect x="182" y="31" width="22" height="9" rx="2" fill="#22B38F"/><rect x="182" y="54" width="22" height="9" rx="2" fill="#22B38F"/></g>
+      <text x="128" y="394" font-family="Inter,sans-serif" font-size="9" fill="#4a5868">Prepared · Reviewed · Approved</text>
     </g>
-    <rect x="548" y="106" width="44" height="30" fill="#141414"/>
-    <rect x="466" y="404" width="44" height="12" fill="#141414"/>
-    <rect x="372" y="104" width="16" height="8" fill="#d7261e"/>
-    <g id="load">
-      <path d="M380 112 V196" stroke="#141414" stroke-width="2"/>
-      <path d="M374 196 h12 v8 a6 6 0 0 1 -12 0z" fill="#d7261e"/>
-      <path d="M380 208 L348 228 M380 208 L412 228" stroke="#141414" stroke-width="2"/>
-      <rect x="330" y="228" width="100" height="14" fill="url(#steel)" stroke="#141414" stroke-width="2"/>
-      <path d="M430 236 Q470 300 452 352" fill="none" stroke="#141414" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <g transform="translate(398 334) rotate(-14)">
+      <circle r="50" fill="none" stroke="#22B38F" stroke-width="4"/><circle r="41" fill="none" stroke="#22B38F" stroke-width="1.5"/>
+      <text y="-8" text-anchor="middle" font-family="Archivo,Inter,sans-serif" font-weight="800" font-size="13" fill="#22B38F">ISO 9001</text>
+      <text y="7" text-anchor="middle" font-family="Archivo,Inter,sans-serif" font-weight="800" font-size="13" fill="#22B38F">14001 · 45001</text>
+      <text y="22" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="9" fill="#22B38F">APPROVED</text>
     </g>
-    <!-- banksman holding tag line -->
-    <g transform="translate(448 352)">
-      <path d="M0 0 l-6 52 M0 0 l8 52" stroke="#141414" stroke-width="6" stroke-linecap="round"/>
-      <rect x="-9" y="-36" width="18" height="38" rx="5" fill="#ff7a00" stroke="#141414" stroke-width="2"/>
-      <path d="M-9 -24 h18 M-9 -14 h18" stroke="#e6e6e6" stroke-width="3"/>
-      <circle cx="0" cy="-46" r="9" fill="#c98d5a" stroke="#141414" stroke-width="2"/>
-      <path d="M-11 -48 a11 11 0 0 1 22 0 h3 v3 h-28 v-3z" fill="#fff" stroke="#141414" stroke-width="2"/>
-      <path d="M6 -28 L4 0" stroke="#141414" stroke-width="5" stroke-linecap="round"/>
-    </g>
-    <!-- scaffold -->
-    <g stroke="#141414" stroke-width="5" stroke-linecap="round">
-      <path d="M60 404 V190 M175 404 V190 M290 404 V190"/>
-      <path d="M60 330 H290 M60 196 H290 M60 222 H290"/>
-      <path d="M60 404 L175 330 M175 404 L290 330 M60 330 L175 256 M175 330 L290 256" stroke-width="3"/>
-    </g>
-    <rect x="52" y="250" width="246" height="10" fill="#8a5a2b" stroke="#141414" stroke-width="2"/>
-    <rect x="56" y="236" width="238" height="14" fill="#ffc20e" stroke="#141414" stroke-width="2"/>
-    <rect x="56" y="236" width="238" height="14" fill="url(#haz)" opacity=".85"/>
-    <path d="M60 256 V404 M175 256 V404 M290 256 V404" stroke="#141414" stroke-width="5"/>
-    <g fill="#141414"><rect x="48" y="404" width="24" height="6"/><rect x="163" y="404" width="24" height="6"/><rect x="278" y="404" width="24" height="6"/></g>
-    <!-- worker with harness -->
-    <g transform="translate(218 250)">
-      <path d="M-6 -2 l-4 -40 M8 -2 l2 -40" stroke="#1d3557" stroke-width="9" stroke-linecap="round"/>
-      <rect x="-14" y="-84" width="30" height="46" rx="8" fill="#ff7a00" stroke="#141414" stroke-width="2"/>
-      <path d="M-14 -66 h30 M-14 -54 h30" stroke="#e6e6e6" stroke-width="4"/>
-      <path d="M-10 -84 L10 -40 M12 -84 L-8 -40" stroke="#141414" stroke-width="2.5"/>
-      <path d="M14 -76 l22 -14" stroke="#c98d5a" stroke-width="7" stroke-linecap="round"/>
-      <circle cx="2" cy="-98" r="13" fill="#c98d5a" stroke="#141414" stroke-width="2"/>
-      <path d="M-14 -101 a16 15 0 0 1 32 0 h4 v4 h-40 v-4z" fill="#fff" stroke="#141414" stroke-width="2"/>
-      <path d="M0 -80 C-20 -110 -40 -120 -43 -125" fill="none" stroke="#d7261e" stroke-width="3"/>
-    </g>
-    <path d="M175 190 V120" stroke="#141414" stroke-width="5"/>
-    <circle cx="175" cy="124" r="6" fill="#00843d" stroke="#141414" stroke-width="2"/>
-    <!-- sign board -->
-    <g transform="translate(92 274)"><rect width="56" height="44" fill="#00843d" stroke="#141414" stroke-width="2"/><path d="M28 8 v28 M14 22 h28" stroke="#fff" stroke-width="7"/></g>
-    <rect y="416" width="600" height="24" fill="url(#haz)"/>
   </svg>
 </div></header>
-<div class="stripe"></div>
 
 <section class="band" id="services"><div class="wrap">
   <h2 data-i="sT">What I do</h2>
@@ -214,7 +197,7 @@ footer{background:var(--blk);color:#bbb;font-size:14px;padding:22px max(5vw,16px
     <p class="lead" data-i="tP">Short animated safety films for toolbox talks and inductions. Each episode shows a common mistake, what it leads to, and how to do the job safely. Equipment is drawn to real standards, so workers learn the right picture.</p>
     <ul class="eps" id="eps"></ul>
     <ul class="chips" id="topics"></ul>
-    <div class="cta"><a class="btn grn" href="https://www.youtube.com/@safetycartoon" data-i="tC1">Watch on YouTube</a><a class="btn" style="border-color:#fff;color:#fff" href="#contact" data-i="tC2">Order a film for your site</a></div>
+    <div class="cta"><a class="btn grn" href="https://www.youtube.com/@safetycartoon" data-i="tC1">Watch on YouTube</a><a class="btn line" href="#contact" data-i="tC2">Order a film for your site</a></div>
   </div>
   <div class="screen" aria-hidden="true">
     <svg viewBox="0 0 320 180" style="position:absolute;inset:0;width:100%;height:100%" preserveAspectRatio="xMidYMid slice">
@@ -224,7 +207,7 @@ footer{background:var(--blk);color:#bbb;font-size:14px;padding:22px max(5vw,16px
       <circle cx="80" cy="96" r="10" fill="#c98d5a" stroke="#141414" stroke-width="1.5"/><path d="M70 94 a10 10 0 0 1 20 0 h3 v3 h-26 v-3z" fill="#fff" stroke="#141414"/>
       <rect x="70" y="106" width="20" height="26" rx="5" fill="#ff7a00" stroke="#141414" stroke-width="1.5"/><path d="M74 132 v10 M86 132 v10" stroke="#1d3557" stroke-width="6"/>
       <circle cx="160" cy="90" r="34" fill="rgba(20,20,20,.75)"/><path d="M150 74 L176 90 L150 106Z" fill="#fff"/>
-      <text x="16" y="24" font-family="Barlow Condensed,sans-serif" font-weight="800" font-size="16" fill="#141414">E01 · LIFTING OPERATIONS · 5:01</text>
+      <text x="16" y="24" font-family="Archivo,Inter,sans-serif" font-weight="800" font-size="16" fill="#141414">E01 · LIFTING OPERATIONS · 5:01</text>
     </svg>
   </div>
 </div></section>
@@ -266,7 +249,7 @@ footer{background:var(--blk);color:#bbb;font-size:14px;padding:22px max(5vw,16px
     <label for="fm"><span data-i="fMsg">Message</span><textarea id="fm"></textarea></label>
     <button class="btn dark" type="submit" data-i="fBtn">Prepare message</button>
     <p id="ferr" style="margin:0;color:var(--red);display:none" data-i="fErr">Please write your name.</p>
-    <div class="out" id="fout"><a class="btn grn" id="wa" href="#" data-i="fWa">Send on WhatsApp</a><a class="btn line" id="ml" href="#" style="color:var(--ink);border-color:var(--ink)" data-i="fMail">Send by e-mail</a><button class="btn line" type="button" id="cp" style="color:var(--ink);border-color:var(--ink)" data-i="fCopy">Copy text</button></div>
+    <div class="out" id="fout"><a class="btn grn" id="wa" href="#" data-i="fWa">Send on WhatsApp</a><a class="btn line" id="ml" href="#" data-i="fMail">Send by e-mail</a><button class="btn line" type="button" id="cp" data-i="fCopy">Copy text</button></div>
   </form>
 </div></section>
 
@@ -276,15 +259,15 @@ footer{background:var(--blk);color:#bbb;font-size:14px;padding:22px max(5vw,16px
 {
 /* ===== CONTENT: the site agent edits the arrays below. Every text has en / az / ru. ===== */
 const UI = {
- en:{nServices:"Services",nKits:"Template kits",nAbout:"About",nContact:"Contact",nNews:"News",nLib:"Guides",lT:"Practical guides",lP:"Longer guides on HSE, QMS and QAQC systems and site safety, written from real audits and site work. A new guide every week.",kind_tip:"Safety tip",kind_news:"News",kind_promo:"Service",kind_episode:"New episode",source:"Source",heroT:"HSE, QMS and QAQC systems that work on site",heroP:"HSE, QMS and QAQC documentation to ISO 9001, 14001 and 45001, implementation support and animated safety training for companies worldwide.",heroC1:"Request a proposal",heroC2:"See the template kits",f1:"years in HSE",f2:"9001 / 45001 Lead Auditor",f3:"countries trained",sT:"What I do",sP:"Four services that can be ordered separately or together. Every price is fixed in a written proposal before work starts.",kT:"HSE, QMS and QAQC template kits",kP:"Ready-to-edit Word and Excel documents in English, built from a real implementation at a manufacturing and electrical installation company and made generic. Replace the yellow fields with your own data and the system is ready for review.",kN:"Delivered by e-mail within 1 working day after payment. Azerbaijani and Russian versions on request.",tP:"Short animated safety films for toolbox talks and inductions. Each episode shows a common mistake, what it leads to, and how to do the job safely. Equipment is drawn to real standards, so workers learn the right picture.",tC1:"Watch on YouTube",tC2:"Order a film for your site",aT:"About me",aP:"I am Vugar Hasanov, a QHSE consultant from Baku. I have worked on both the client side and the EPC contractor side, so I build systems that pass audits and still make sense to the people on site.",wT:"How we work",nT:"Safety notes and news",nP:"A short practical note every day: one rule, one common mistake, or news about the kits and new SafeToon episodes.",cT:"Let's talk about your site",cP:"Tell me what you need. I reply the same day with questions or a proposal.",fName:"Your name",fComp:"Company",fServ:"Service",fMsg:"Message",fBtn:"Prepare message",fErr:"Please write your name.",fWa:"Send on WhatsApp",fMail:"Send by e-mail",fCopy:"Copy text",copied:"Copied",onReq:"Price on request",hello:"Hello Vugar, I am interested in:"},
- az:{nServices:"Xidmətlər",nKits:"Şablon dəstləri",nAbout:"Haqqımda",nContact:"Əlaqə",nNews:"Xəbərlər",nLib:"Bələdçilər",lT:"Praktik bələdçilər",lP:"Real auditlər və sahə təcrübəsi əsasında SƏTƏM, QMS və QAQC sistemləri və sahə təhlükəsizliyi üzrə ətraflı bələdçilər. Hər həftə yeni bələdçi.",kind_tip:"SƏTƏM qeydi",kind_news:"Xəbər",kind_promo:"Xidmət",kind_episode:"Yeni epizod",source:"Mənbə",heroT:"Sahədə işləyən SƏTƏM, QMS və QAQC sistemləri",heroP:"Dünyanın hər yerindəki şirkətlər üçün ISO 9001, 14001 və 45001 üzrə SƏTƏM, QMS və QAQC sənədləri, tətbiqə dəstək və animasiyalı təhlükəsizlik təlimləri.",heroC1:"Təklif istəyin",heroC2:"Şablon dəstlərinə baxın",f1:"il SƏTƏM sahəsində",f2:"9001 / 45001 Baş Auditor",f3:"ölkədə təlim",sT:"Nə edirəm",sP:"Ayrıca və ya birlikdə sifariş edilə bilən dörd xidmət. Hər qiymət iş başlamazdan əvvəl yazılı təklifdə təsdiqlənir.",kT:"SƏTƏM, QMS və QAQC şablon dəstləri",kP:"İstehsal və elektrik quraşdırma şirkətində real tətbiq əsasında hazırlanmış, ümumiləşdirilmiş, redaktəyə hazır ingilis dilində Word və Excel sənədləri. Sarı sahələri öz məlumatlarınızla əvəz edin və sistem yoxlamaya hazırdır.",kN:"Ödənişdən sonra 1 iş günü ərzində e-poçtla göndərilir. Azərbaycan və rus dilində versiyalar sifarişlə.",tP:"Təlimatlar və işə qəbul üçün qısa animasiyalı təhlükəsizlik filmləri. Hər epizod tipik səhvi, onun nəticəsini və işin təhlükəsiz yolunu göstərir. Avadanlıq real standartlara uyğun çəkilir.",tC1:"YouTube-da baxın",tC2:"Sahəniz üçün film sifariş edin",aT:"Haqqımda",aP:"Mən Vüqar Həsənov, Bakıdan SƏTƏM məsləhətçisiyəm. Həm sifarişçi, həm də EPC podratçı tərəfində işləmişəm, ona görə auditdən keçən və sahədəki insanlar üçün anlaşıqlı sistemlər qururam.",wT:"Necə işləyirik",nT:"SƏTƏM qeydləri və xəbərlər",nP:"Hər gün qısa praktik qeyd: bir qayda, bir tipik səhv və ya dəstlər və yeni SafeToon epizodları haqqında xəbər.",cT:"Sahəniz haqqında danışaq",cP:"Nəyə ehtiyacınız olduğunu yazın. Eyni gün suallar və ya təkliflə cavab verirəm.",fName:"Adınız",fComp:"Şirkət",fServ:"Xidmət",fMsg:"Mesaj",fBtn:"Mesajı hazırla",fErr:"Zəhmət olmasa adınızı yazın.",fWa:"WhatsApp ilə göndər",fMail:"E-poçtla göndər",fCopy:"Mətni kopyala",copied:"Kopyalandı",onReq:"Qiymət sorğu ilə",hello:"Salam Vüqar, məni maraqlandırır:"},
- ru:{nServices:"Услуги",nKits:"Комплекты шаблонов",nAbout:"Обо мне",nContact:"Контакты",nNews:"Новости",nLib:"Статьи",lT:"Практические руководства",lP:"Подробные статьи о системах HSE, QMS и QAQC и безопасности на объекте, написанные по опыту реальных аудитов и работы на площадке. Новая статья каждую неделю.",kind_tip:"Совет по безопасности",kind_news:"Новость",kind_promo:"Услуга",kind_episode:"Новый эпизод",source:"Источник",heroT:"Системы HSE, QMS и QAQC, которые работают на объекте",heroP:"Документация HSE, QMS и QAQC по ISO 9001, 14001 и 45001, сопровождение внедрения и анимационное обучение по безопасности для компаний по всему миру.",heroC1:"Запросить предложение",heroC2:"Комплекты шаблонов",f1:"лет в HSE",f2:"Ведущий аудитор 9001 / 45001",f3:"страны обучения",sT:"Чем я занимаюсь",sP:"Четыре услуги, которые можно заказать отдельно или вместе. Цена фиксируется в письменном предложении до начала работ.",kT:"Комплекты шаблонов HSE, QMS и QAQC",kP:"Готовые к редактированию документы Word и Excel на английском, сделанные на основе реального внедрения на производственно-электромонтажном предприятии и обезличенные. Замените жёлтые поля своими данными, и система готова к проверке.",kN:"Отправка по e-mail в течение 1 рабочего дня после оплаты. Версии на азербайджанском и русском по запросу.",tP:"Короткие анимационные фильмы по безопасности для инструктажей и вводного обучения. Каждый эпизод показывает типичную ошибку, к чему она ведёт и как выполнить работу безопасно. Оборудование нарисовано по реальным стандартам.",tC1:"Смотреть на YouTube",tC2:"Заказать фильм для вашего объекта",aT:"Обо мне",aP:"Я Вугар Гасанов, консультант по QHSE из Баку. Работал и на стороне заказчика, и на стороне EPC-подрядчика, поэтому строю системы, которые проходят аудит и понятны людям на объекте.",wT:"Как мы работаем",nT:"Заметки по безопасности и новости",nP:"Каждый день короткая практическая заметка: одно правило, одна типичная ошибка или новости о комплектах и новых эпизодах SafeToon.",cT:"Обсудим ваш объект",cP:"Напишите, что нужно. Отвечаю в тот же день вопросами или предложением.",fName:"Ваше имя",fComp:"Компания",fServ:"Услуга",fMsg:"Сообщение",fBtn:"Подготовить сообщение",fErr:"Пожалуйста, укажите имя.",fWa:"Отправить в WhatsApp",fMail:"Отправить по e-mail",fCopy:"Скопировать текст",copied:"Скопировано",onReq:"Цена по запросу",hello:"Здравствуйте, Вугар, меня интересует:"}
+ en:{nServices:"Services",nKits:"Template kits",nAbout:"About",nContact:"Contact",pExp:"Project experience:",nNews:"News",nLib:"Guides",lT:"Practical guides",lP:"Longer guides on HSE, QMS and QAQC systems and site safety, written from real audits and site work. A new guide every week.",kind_tip:"Safety tip",kind_news:"News",kind_promo:"Service",kind_episode:"New episode",source:"Source",heroT:"HSE, QMS and QAQC systems that work on site",heroP:"HSE, QMS and QAQC documentation to ISO 9001, 14001 and 45001, implementation support and animated safety training for companies worldwide.",heroC1:"Request a proposal",heroC2:"See the template kits",f1:"years in HSE",f2:"9001 / 45001 Lead Auditor",f3:"countries trained",sT:"What I do",sP:"Four services that can be ordered separately or together. Every price is fixed in a written proposal before work starts.",kT:"HSE, QMS and QAQC template kits",kP:"Ready-to-edit Word and Excel documents in English, built from a real implementation at a manufacturing and electrical installation company and made generic. Replace the yellow fields with your own data and the system is ready for review.",kN:"Delivered by e-mail within 1 working day after payment. Azerbaijani and Russian versions on request.",tP:"Short animated safety films for toolbox talks and inductions. Each episode shows a common mistake, what it leads to, and how to do the job safely. Equipment is drawn to real standards, so workers learn the right picture.",tC1:"Watch on YouTube",tC2:"Order a film for your site",aT:"About me",aP:"I am Vugar Hasanov, a QHSE consultant from Baku. I have worked on both the client side and the EPC contractor side, so I build systems that pass audits and still make sense to the people on site.",wT:"How we work",nT:"Safety notes and news",nP:"A short practical note every day: one rule, one common mistake, or news about the kits and new SafeToon episodes.",cT:"Let's talk about your site",cP:"Tell me what you need. I reply the same day with questions or a proposal.",fName:"Your name",fComp:"Company",fServ:"Service",fMsg:"Message",fBtn:"Prepare message",fErr:"Please write your name.",fWa:"Send on WhatsApp",fMail:"Send by e-mail",fCopy:"Copy text",copied:"Copied",onReq:"Price on request",hello:"Hello Vugar, I am interested in:"},
+ az:{nServices:"Xidmətlər",nKits:"Şablon dəstləri",nAbout:"Haqqımda",nContact:"Əlaqə",pExp:"Layihə təcrübəsi:",nNews:"Xəbərlər",nLib:"Bələdçilər",lT:"Praktik bələdçilər",lP:"Real auditlər və sahə təcrübəsi əsasında SƏTƏM, QMS və QAQC sistemləri və sahə təhlükəsizliyi üzrə ətraflı bələdçilər. Hər həftə yeni bələdçi.",kind_tip:"SƏTƏM qeydi",kind_news:"Xəbər",kind_promo:"Xidmət",kind_episode:"Yeni epizod",source:"Mənbə",heroT:"Sahədə işləyən SƏTƏM, QMS və QAQC sistemləri",heroP:"Dünyanın hər yerindəki şirkətlər üçün ISO 9001, 14001 və 45001 üzrə SƏTƏM, QMS və QAQC sənədləri, tətbiqə dəstək və animasiyalı təhlükəsizlik təlimləri.",heroC1:"Təklif istəyin",heroC2:"Şablon dəstlərinə baxın",f1:"il SƏTƏM sahəsində",f2:"9001 / 45001 Baş Auditor",f3:"ölkədə təlim",sT:"Nə edirəm",sP:"Ayrıca və ya birlikdə sifariş edilə bilən dörd xidmət. Hər qiymət iş başlamazdan əvvəl yazılı təklifdə təsdiqlənir.",kT:"SƏTƏM, QMS və QAQC şablon dəstləri",kP:"İstehsal və elektrik quraşdırma şirkətində real tətbiq əsasında hazırlanmış, ümumiləşdirilmiş, redaktəyə hazır ingilis dilində Word və Excel sənədləri. Sarı sahələri öz məlumatlarınızla əvəz edin və sistem yoxlamaya hazırdır.",kN:"Ödənişdən sonra 1 iş günü ərzində e-poçtla göndərilir. Azərbaycan və rus dilində versiyalar sifarişlə.",tP:"Təlimatlar və işə qəbul üçün qısa animasiyalı təhlükəsizlik filmləri. Hər epizod tipik səhvi, onun nəticəsini və işin təhlükəsiz yolunu göstərir. Avadanlıq real standartlara uyğun çəkilir.",tC1:"YouTube-da baxın",tC2:"Sahəniz üçün film sifariş edin",aT:"Haqqımda",aP:"Mən Vüqar Həsənov, Bakıdan SƏTƏM məsləhətçisiyəm. Həm sifarişçi, həm də EPC podratçı tərəfində işləmişəm, ona görə auditdən keçən və sahədəki insanlar üçün anlaşıqlı sistemlər qururam.",wT:"Necə işləyirik",nT:"SƏTƏM qeydləri və xəbərlər",nP:"Hər gün qısa praktik qeyd: bir qayda, bir tipik səhv və ya dəstlər və yeni SafeToon epizodları haqqında xəbər.",cT:"Sahəniz haqqında danışaq",cP:"Nəyə ehtiyacınız olduğunu yazın. Eyni gün suallar və ya təkliflə cavab verirəm.",fName:"Adınız",fComp:"Şirkət",fServ:"Xidmət",fMsg:"Mesaj",fBtn:"Mesajı hazırla",fErr:"Zəhmət olmasa adınızı yazın.",fWa:"WhatsApp ilə göndər",fMail:"E-poçtla göndər",fCopy:"Mətni kopyala",copied:"Kopyalandı",onReq:"Qiymət sorğu ilə",hello:"Salam Vüqar, məni maraqlandırır:"},
+ ru:{nServices:"Услуги",nKits:"Комплекты шаблонов",nAbout:"Обо мне",nContact:"Контакты",pExp:"Опыт на проектах:",nNews:"Новости",nLib:"Статьи",lT:"Практические руководства",lP:"Подробные статьи о системах HSE, QMS и QAQC и безопасности на объекте, написанные по опыту реальных аудитов и работы на площадке. Новая статья каждую неделю.",kind_tip:"Совет по безопасности",kind_news:"Новость",kind_promo:"Услуга",kind_episode:"Новый эпизод",source:"Источник",heroT:"Системы HSE, QMS и QAQC, которые работают на объекте",heroP:"Документация HSE, QMS и QAQC по ISO 9001, 14001 и 45001, сопровождение внедрения и анимационное обучение по безопасности для компаний по всему миру.",heroC1:"Запросить предложение",heroC2:"Комплекты шаблонов",f1:"лет в HSE",f2:"Ведущий аудитор 9001 / 45001",f3:"страны обучения",sT:"Чем я занимаюсь",sP:"Четыре услуги, которые можно заказать отдельно или вместе. Цена фиксируется в письменном предложении до начала работ.",kT:"Комплекты шаблонов HSE, QMS и QAQC",kP:"Готовые к редактированию документы Word и Excel на английском, сделанные на основе реального внедрения на производственно-электромонтажном предприятии и обезличенные. Замените жёлтые поля своими данными, и система готова к проверке.",kN:"Отправка по e-mail в течение 1 рабочего дня после оплаты. Версии на азербайджанском и русском по запросу.",tP:"Короткие анимационные фильмы по безопасности для инструктажей и вводного обучения. Каждый эпизод показывает типичную ошибку, к чему она ведёт и как выполнить работу безопасно. Оборудование нарисовано по реальным стандартам.",tC1:"Смотреть на YouTube",tC2:"Заказать фильм для вашего объекта",aT:"Обо мне",aP:"Я Вугар Гасанов, консультант по QHSE из Баку. Работал и на стороне заказчика, и на стороне EPC-подрядчика, поэтому строю системы, которые проходят аудит и понятны людям на объекте.",wT:"Как мы работаем",nT:"Заметки по безопасности и новости",nP:"Каждый день короткая практическая заметка: одно правило, одна типичная ошибка или новости о комплектах и новых эпизодах SafeToon.",cT:"Обсудим ваш объект",cP:"Напишите, что нужно. Отвечаю в тот же день вопросами или предложением.",fName:"Ваше имя",fComp:"Компания",fServ:"Услуга",fMsg:"Сообщение",fBtn:"Подготовить сообщение",fErr:"Пожалуйста, укажите имя.",fWa:"Отправить в WhatsApp",fMail:"Отправить по e-mail",fCopy:"Скопировать текст",copied:"Скопировано",onReq:"Цена по запросу",hello:"Здравствуйте, Вугар, меня интересует:"}
 };
 const SERVICES = [
- {c:"#0b5cad",ic:"9001",price:{en:"$500 per standard",az:"Bir standart üçün 500 $",ru:"500 $ за один стандарт"},t:{en:"HSE, QMS and QAQC templates",az:"SƏTƏM, QMS və QAQC şablonları",ru:"Шаблоны HSE, QMS и QAQC"},d:{en:"Complete document sets for ISO 9001 and ISO 45001: manual, procedures, forms and registers, ready to edit.",az:"ISO 9001 və ISO 45001 üçün tam sənəd dəstləri: təlimat, prosedurlar, formalar və reyestrlər.",ru:"Полные наборы документов ISO 9001 и ISO 45001: руководство, процедуры, формы и реестры, готовые к редактированию."}},
- {c:"#141414",ic:"QMS",t:{en:"HSE, QMS and QAQC implementation",az:"SƏTƏM, QMS və QAQC tətbiqi",ru:"Внедрение HSE, QMS и QAQC"},d:{en:"Gap analysis, documents for your processes, staff training, internal audit and management review, support at the certification audit. QAQC: inspection and test plans, inspection records and nonconformity control. ISO 9001, 14001, 45001.",az:"Boşluq təhlili, proseslərinizə uyğun sənədlər, işçilərin təlimi, daxili audit və rəhbərlik təhlili, sertifikasiya auditində dəstək. QAQC: yoxlama və sınaq planları, nəzarət qeydləri və uyğunsuzluqlara nəzarət.",ru:"Gap-анализ, документы под ваши процессы, обучение персонала, внутренний аудит и анализ руководством, сопровождение на сертификационном аудите. QAQC: планы контроля и испытаний (ITP), записи контроля и управление несоответствиями. ISO 9001, 14001, 45001."}},
- {c:"#00843d",ic:"▶",t:{en:"SafeToon films",az:"SafeToon filmləri",ru:"Фильмы SafeToon"},d:{en:"Custom animated safety episodes about your own hazards, in English, Azerbaijani or Russian, with your rules and PPE.",az:"Öz təhlükələriniz haqqında, ingilis, azərbaycan və ya rus dilində, qaydalarınız və FQV ilə animasiyalı epizodlar.",ru:"Анимационные эпизоды про ваши собственные опасности, на английском, азербайджанском или русском, с вашими правилами и СИЗ."}},
- {c:"#d7261e",ic:"!",t:{en:"HSE training",az:"SƏTƏM təlimləri",ru:"Обучение по охране труда (HSE)"},d:{en:"On-site training and toolbox talks: work at height, lifting operations, electrical safety, permit to work, risk assessment.",az:"Sahədə təlimlər: hündürlükdə iş, yükqaldırma, elektrik təhlükəsizliyi, iş icazəsi, risklərin qiymətləndirilməsi.",ru:"Обучение на объекте и инструктажи: работы на высоте, грузоподъёмные операции, электробезопасность, наряд-допуск, оценка рисков."}}
+ {c:"#0E2F56",ic:"DOC",price:{en:"$500 per standard",az:"Bir standart üçün 500 $",ru:"500 $ за один стандарт"},t:{en:"HSE, QMS and QAQC templates",az:"SƏTƏM, QMS və QAQC şablonları",ru:"Шаблоны HSE, QMS и QAQC"},d:{en:"Complete document sets for ISO 9001 and ISO 45001: manual, procedures, forms and registers, ready to edit.",az:"ISO 9001 və ISO 45001 üçün tam sənəd dəstləri: təlimat, prosedurlar, formalar və reyestrlər.",ru:"Полные наборы документов ISO 9001 и ISO 45001: руководство, процедуры, формы и реестры, готовые к редактированию."}},
+ {c:"#16457c",ic:"QMS",t:{en:"HSE, QMS and QAQC implementation",az:"SƏTƏM, QMS və QAQC tətbiqi",ru:"Внедрение HSE, QMS и QAQC"},d:{en:"Gap analysis, documents for your processes, staff training, internal audit and management review, support at the certification audit. QAQC: inspection and test plans, inspection records and nonconformity control. ISO 9001, 14001, 45001.",az:"Boşluq təhlili, proseslərinizə uyğun sənədlər, işçilərin təlimi, daxili audit və rəhbərlik təhlili, sertifikasiya auditində dəstək. QAQC: yoxlama və sınaq planları, nəzarət qeydləri və uyğunsuzluqlara nəzarət.",ru:"Gap-анализ, документы под ваши процессы, обучение персонала, внутренний аудит и анализ руководством, сопровождение на сертификационном аудите. QAQC: планы контроля и испытаний (ITP), записи контроля и управление несоответствиями. ISO 9001, 14001, 45001."}},
+ {c:"#0f5e4c",ic:"▶",t:{en:"SafeToon films",az:"SafeToon filmləri",ru:"Фильмы SafeToon"},d:{en:"Custom animated safety episodes about your own hazards, in English, Azerbaijani or Russian, with your rules and PPE.",az:"Öz təhlükələriniz haqqında, ingilis, azərbaycan və ya rus dilində, qaydalarınız və FQV ilə animasiyalı epizodlar.",ru:"Анимационные эпизоды про ваши собственные опасности, на английском, азербайджанском или русском, с вашими правилами и СИЗ."}},
+ {c:"#b7791f",ic:"HSE",t:{en:"HSE training",az:"SƏTƏM təlimləri",ru:"Обучение по охране труда (HSE)"},d:{en:"On-site training and toolbox talks: work at height, lifting operations, electrical safety, permit to work, risk assessment.",az:"Sahədə təlimlər: hündürlükdə iş, yükqaldırma, elektrik təhlükəsizliyi, iş icazəsi, risklərin qiymətləndirilməsi.",ru:"Обучение на объекте и инструктажи: работы на высоте, грузоподъёмные операции, электробезопасность, наряд-допуск, оценка рисков."}}
 ];
 const KITS = [
  {cls:"k9",name:"ISO 9001:2015",price:"$500",items:{en:["Implementation guide with a clause-by-clause cross reference","Quality Manual","Quality Policy, objectives, context, interested parties and process map","15 procedures: documents, risks, competence, calibration, sales, design, purchasing, production, inspection, nonconformities, complaints, internal audit, management review, corrective action, change","Forms and records for every procedure","Excel registers: documents, risks, objectives, training, suppliers, calibration, NCR log"],az:["Bənd-bənd uyğunluq cədvəli ilə tətbiq bələdçisi","Keyfiyyət Təlimatı","Keyfiyyət siyasəti, məqsədlər, kontekst, maraqlı tərəflər və proses xəritəsi","15 prosedur: sənədlər, risklər, səriştə, kalibrləmə, satış, layihələndirmə, satınalma, istehsal, nəzarət, uyğunsuzluqlar, şikayətlər, daxili audit, rəhbərlik təhlili, düzəldici tədbirlər, dəyişikliklər","Hər prosedur üçün formalar və qeydlər","Excel reyestrləri: sənədlər, risklər, məqsədlər, təlim, təchizatçılar, kalibrləmə, uyğunsuzluqlar"],ru:["Руководство по внедрению с таблицей соответствия пунктам стандарта","Руководство по качеству","Политика в области качества, цели, контекст, заинтересованные стороны и карта процессов","15 процедур: документы, риски, компетентность, калибровка, продажи, проектирование, закупки, производство, контроль, несоответствия, жалобы, внутренний аудит, анализ руководством, корректирующие действия, изменения","Формы и записи для каждой процедуры","Реестры Excel: документы, риски, цели, обучение, поставщики, калибровка, журнал несоответствий"]}},
@@ -326,7 +309,7 @@ function render() {
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-i]").forEach(el => { const k = el.dataset.i; if (u[k]) el.textContent = u[k]; });
   document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === lang));
-  document.getElementById("svc").innerHTML = SERVICES.map(s => `<article class="card"><div class="sign" style="background:${s.c}"><b style="font:800 ${s.ic.length > 2 ? 17 : 26}px 'Barlow Condensed'">${esc(s.ic)}</b></div><h3>${esc(s.t[lang])}</h3><p>${esc(s.d[lang])}</p><div class="price">${esc(s.price ? s.price[lang] : u.onReq)}</div></article>`).join("");
+  document.getElementById("svc").innerHTML = SERVICES.map(s => `<article class="card"><div class="sign" style="background:${s.c}"><b style="font:700 ${s.ic.length > 2 ? 13 : 20}px Archivo,sans-serif">${esc(s.ic)}</b></div><h3>${esc(s.t[lang])}</h3><p>${esc(s.d[lang])}</p><div class="price">${esc(s.price ? s.price[lang] : u.onReq)}</div></article>`).join("");
   document.getElementById("kitlist").innerHTML = KITS.map(k => `<article class="kit ${k.cls}"><header><h3>${esc(k.name)}</h3><span class="price">${esc(k.price)}</span></header><ul>${k.items[lang].map(i => `<li>${esc(i)}</li>`).join("")}</ul></article>`).join("");
   document.getElementById("topics").innerHTML = TOPICS[lang].map(t => `<li>${esc(t)}</li>`).join("");
   document.getElementById("cv").innerHTML = CV[lang].map(t => `<li>${esc(t)}</li>`).join("");
