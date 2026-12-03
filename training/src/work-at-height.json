@@ -1,0 +1,1820 @@
+{
+ "slug": "work-at-height",
+ "code": "QE-WAH-01",
+ "title": "Work at Height Safety",
+ "subtitle": "Planning, controls, equipment and rescue — awareness course for supervisors and workers",
+ "summary": "Planning and the hierarchy of control, ladders, scaffolds, towers and MEWPs, personal fall protection, edges and openings, rescue.",
+ "duration": "1 h 45 min",
+ "status": "Pilot",
+ "date": "2026-12-03",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 5,
+  "4": 5,
+  "5": 1,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Work at Height Safety",
+   "sub": "Planning, controls, equipment and rescue",
+   "meta": "QHSE Expert · Course QE-WAH-01 · Prepared by Vugar Hasanov, ISO 9001 and ISO 45001 Lead Auditor",
+   "notes": "Welcome the group. Introduce yourself, the course length, breaks, and that a 20-question exam follows the course. Ask who works at height every week.",
+   "img": "hero"
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Recognise work at height and the hazards it creates",
+    "Apply the hierarchy of control: avoid, prevent, minimise",
+    "Plan the job, assess the risk and use a permit to work",
+    "Select and check ladders, scaffolds, towers and MEWPs",
+    "Use a fall arrest system correctly, including clearance",
+    "Know what to do when someone falls and is left suspended"
+   ],
+   "notes": "Learning objectives. Each one is tested in the final exam."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "Why falls happen and what the law expects",
+     "15 min"
+    ],
+    [
+     "2",
+     "Hierarchy of control and planning the job",
+     "20 min"
+    ],
+    [
+     "3",
+     "Ladders, scaffolds, towers and MEWPs",
+     "25 min"
+    ],
+    [
+     "4",
+     "Personal fall protection systems",
+     "25 min"
+    ],
+    [
+     "5",
+     "Edges, openings, fragile surfaces, falling objects",
+     "10 min"
+    ],
+    [
+     "6",
+     "Rescue, supervision and records",
+     "10 min"
+    ],
+    [
+     "—",
+     "Final exam: 20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Times are for online self-study (about 1 h 45 min). In a classroom with discussion and exercises, allow about half a day."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — Why falls happen and what the law expects",
+   "num": "01"
+  },
+  {
+   "id": "definition",
+   "layout": "statement",
+   "title": "Work at height is any work where a person could fall a distance liable to cause injury",
+   "sub": "It includes work below ground level, at ground level next to an opening or edge, and access to and from the place of work. There is no minimum height in this definition.",
+   "notes": "This is the definition used in the UK Work at Height Regulations 2005. Stress that a fall of one metre onto concrete can kill."
+  },
+  {
+   "id": "examples",
+   "layout": "cards",
+   "title": "Typical work at height on our sites",
+   "cards": [
+    [
+     "Access",
+     "Ladders, stepladders, stairs under construction, climbing onto vehicles and tanks"
+    ],
+    [
+     "Structures",
+     "Scaffolds, mobile towers, steel erection, pipe racks, roofs and platforms"
+    ],
+    [
+     "Equipment",
+     "MEWPs, cranes and lifting baskets, telehandler platforms"
+    ],
+    [
+     "Openings",
+     "Excavations, pits, floor openings, manholes, edges of slabs and loading bays"
+    ]
+   ],
+   "notes": "Ask the group to add examples from their own site."
+  },
+  {
+   "id": "why",
+   "layout": "cards",
+   "title": "Why people fall",
+   "cards": [
+    [
+     "No plan",
+     "The job was not assessed; the wrong access equipment was used"
+    ],
+    [
+     "Unsafe equipment",
+     "Damaged ladders, incomplete scaffolds, uninspected harnesses"
+    ],
+    [
+     "Unprotected edges",
+     "Missing guardrails, uncovered openings, fragile roof sheets"
+    ],
+    [
+     "Human factors",
+     "Rushing, overreaching, shortcuts, fatigue, no supervision"
+    ]
+   ],
+   "notes": "Most falls are from low heights and from short-duration tasks — 'it will only take a minute'."
+  },
+  {
+   "id": "consequences",
+   "layout": "bullets",
+   "title": "What a fall costs",
+   "items": [
+    "Fatal injury or life-changing injury: spine, head, multiple fractures",
+    "Suspension trauma for a worker left hanging in a harness",
+    "Injury to people below from falling tools and materials",
+    "Work stoppage, investigation, prosecution and loss of contracts",
+    "Damage to the team's trust and to the company's reputation"
+   ],
+   "notes": "Keep this human. If appropriate, share a real case from your experience without names."
+  },
+  {
+   "id": "law-uk",
+   "layout": "table",
+   "title": "Key duties — UK Work at Height Regulations 2005 (reference model)",
+   "head": [
+    "Regulation",
+    "Duty in practice"
+   ],
+   "rows": [
+    [
+     "Reg. 4",
+     "Work at height is properly planned, supervised and done safely, including weather"
+    ],
+    [
+     "Reg. 5",
+     "Everyone involved is competent, or supervised by a competent person"
+    ],
+    [
+     "Reg. 6",
+     "Avoid work at height where possible; otherwise prevent and minimise falls"
+    ],
+    [
+     "Reg. 7",
+     "Select work equipment giving collective protection before personal protection"
+    ],
+    [
+     "Reg. 9",
+     "Manage fragile surfaces"
+    ],
+    [
+     "Reg. 10",
+     "Prevent falling objects; keep danger areas"
+    ],
+    [
+     "Reg. 12",
+     "Inspect work equipment where safety depends on its installation"
+    ]
+   ],
+   "notes": "The UK regulations are widely used as good practice internationally. Always check the law that applies in your country and your client's rules."
+  },
+  {
+   "id": "law-osha",
+   "layout": "table",
+   "title": "US OSHA reference points often used on international projects",
+   "head": [
+    "Topic",
+    "OSHA requirement"
+   ],
+   "rows": [
+    [
+     "Construction trigger height",
+     "Fall protection from 6 ft (1.8 m) — 29 CFR 1926.501"
+    ],
+    [
+     "General industry trigger",
+     "Fall protection from 4 ft (1.2 m) — 29 CFR 1910.28"
+    ],
+    [
+     "Guardrail top rail",
+     "42 in (about 1.07 m) ± 3 in, resists 200 lb (890 N) — 1926.502(b)"
+    ],
+    [
+     "Fall arrest anchorage",
+     "5,000 lb (22.2 kN) per worker or designed with safety factor 2 — 1926.502(d)(15)"
+    ],
+    [
+     "Portable ladders",
+     "Side rails extend 3 ft (0.9 m) above the landing — 1926.1053(b)(1)"
+    ]
+   ],
+   "notes": "Use these numbers when the client's standard references OSHA. Where several standards apply, follow the strictest."
+  },
+  {
+   "id": "law-iso",
+   "layout": "cards",
+   "title": "How work at height fits ISO 45001",
+   "cards": [
+    [
+     "6.1.2",
+     "Hazard identification and assessment of OH&S risks for every task at height"
+    ],
+    [
+     "8.1.2",
+     "Eliminating hazards and reducing risks using the hierarchy of controls"
+    ],
+    [
+     "7.2",
+     "Competence: training, assessment and records for workers and supervisors"
+    ],
+    [
+     "8.2",
+     "Emergency preparedness: a rescue plan for every fall arrest situation"
+    ]
+   ],
+   "notes": "Auditors ask for these records. Link the course to the client's management system."
+  },
+  {
+   "id": "law-local",
+   "layout": "statement",
+   "title": "Local law and the client's rules come first",
+   "sub": "Check the national labour and safety legislation, the client's HSE standards and the project HSE plan. Where requirements differ, apply the most stringent one. [Add your country-specific references here]",
+   "notes": "Fill in the national legislation and client standard that apply to your project before delivering the course."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 1",
+   "q": "A worker repairs a light fitting standing on a chair 1.5 m high. Is this work at height?",
+   "a": "Yes. Work at height has no minimum height — the chair is also unsuitable access equipment.",
+   "notes": "Discuss before revealing the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Hierarchy of control and planning the job",
+   "num": "02"
+  },
+  {
+   "id": "hierarchy",
+   "layout": "steps",
+   "title": "The hierarchy for work at height",
+   "steps": [
+    [
+     "Avoid",
+     "Do the work from the ground: long-handled tools, pre-assembly at ground level, lowering items"
+    ],
+    [
+     "Prevent",
+     "Use a safe existing place or equipment that prevents falls: guardrails, scaffolds, towers, MEWPs"
+    ],
+    [
+     "Minimise",
+     "Where a fall cannot be prevented, reduce distance and consequences: nets, airbags, fall arrest"
+    ]
+   ],
+   "notes": "Always go down the list in order. Personal fall arrest is the last option, not the first.",
+   "img": "pyramid"
+  },
+  {
+   "id": "collective",
+   "layout": "cards",
+   "title": "Collective protection before personal protection",
+   "cards": [
+    [
+     "Collective",
+     "Protects everyone without action from the worker: guardrails, scaffolds, nets, covers"
+    ],
+    [
+     "Personal",
+     "Protects one trained person who must use it correctly: harness, lanyard, SRL"
+    ],
+    [
+     "Why it matters",
+     "Collective measures do not depend on behaviour every second of the day"
+    ],
+    [
+     "Combine",
+     "Use personal protection in addition when collective measures cannot cover the whole task"
+    ]
+   ],
+   "notes": "Example: a MEWP platform is collective protection; the harness and short restraint lanyard inside the basket add protection against ejection."
+  },
+  {
+   "id": "avoid-examples",
+   "layout": "bullets",
+   "title": "Ways to avoid work at height",
+   "items": [
+    "Assemble steelwork, pipework and roof sections at ground level, then lift them",
+    "Use telescopic poles for cleaning, painting and inspection",
+    "Fit remote gauges and valve extensions so operators read and operate from the ground",
+    "Use drones or cameras for inspections",
+    "Design out: specify permanent platforms, ladders with cages and anchor points"
+   ],
+   "notes": "Ask the group for ideas from their own work."
+  },
+  {
+   "id": "planning",
+   "layout": "bullets",
+   "title": "Planning the job",
+   "items": [
+    "Define the task, location, height, duration and number of people",
+    "Choose access equipment by the hierarchy, not by what is nearby",
+    "Check ground conditions, overhead lines, weather and wind limits",
+    "Plan exclusion zones below and protection from falling objects",
+    "Write the rescue plan before work starts",
+    "Confirm competence, permits and equipment inspection records"
+   ],
+   "notes": "Good planning removes most fall hazards before anyone climbs."
+  },
+  {
+   "id": "risk-assessment",
+   "layout": "steps",
+   "title": "Risk assessment for work at height",
+   "steps": [
+    [
+     "1. Hazards",
+     "Edges, openings, fragile surfaces, unstable equipment, weather, falling objects"
+    ],
+    [
+     "2. Who",
+     "Workers at height, people below, visitors, the public"
+    ],
+    [
+     "3. Evaluate",
+     "Likelihood and severity; check existing controls"
+    ],
+    [
+     "4. Control",
+     "Apply the hierarchy; record controls in the method statement"
+    ],
+    [
+     "5. Review",
+     "Review when the task, team, weather or equipment changes"
+    ]
+   ],
+   "notes": "Use the company risk matrix. The assessment must be specific to the task, not generic."
+  },
+  {
+   "id": "weather",
+   "layout": "cards",
+   "title": "Weather and environment",
+   "cards": [
+    [
+     "Wind",
+     "Follow manufacturer limits for MEWPs and towers; stop work in strong or gusting wind"
+    ],
+    [
+     "Rain and ice",
+     "Slippery surfaces and rungs; stop or add controls"
+    ],
+    [
+     "Heat",
+     "Fatigue and dehydration reduce attention; plan rest and water"
+    ],
+    [
+     "Light",
+     "Poor visibility at dawn, dusk and night; provide adequate lighting"
+    ]
+   ],
+   "notes": "Use the wind speed limit stated on the equipment's data plate and in the manual. Measure wind at working height when possible."
+  },
+  {
+   "id": "permit",
+   "layout": "bullets",
+   "title": "Permit to work for high-risk work at height",
+   "items": [
+    "Required by most clients for work above the trigger height or near unprotected edges",
+    "Defines the task, controls, equipment, rescue arrangements and time limits",
+    "Signed by the issuer and the performing authority after a site check",
+    "Displayed at the work location and closed out when work is complete",
+    "Suspended when conditions change: weather, simultaneous operations, emergencies"
+   ],
+   "notes": "Show the company permit form. Every signature means a real check, not a formality.",
+   "img": "permit"
+  },
+  {
+   "id": "competence",
+   "layout": "cards",
+   "title": "Competence",
+   "cards": [
+    [
+     "Workers",
+     "Trained for the equipment they use: harness, ladder, tower, MEWP"
+    ],
+    [
+     "Supervisors",
+     "Able to plan, check controls and stop unsafe work"
+    ],
+    [
+     "Inspectors",
+     "Competent to inspect scaffolds, towers, MEWPs and fall arrest equipment"
+    ],
+    [
+     "Records",
+     "Training certificates, cards and assessments kept and checked"
+    ]
+   ],
+   "notes": "Competence = training + experience + knowledge, checked by assessment."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 2",
+   "q": "You can either use a mobile tower with guardrails or a ladder with a harness for a 2-day task. Which does the hierarchy prefer?",
+   "a": "The mobile tower: it prevents falls with collective protection. A ladder is for short, low-risk work only.",
+   "notes": "Discuss the reasons."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Ladders, scaffolds, towers and MEWPs",
+   "num": "03"
+  },
+  {
+   "id": "ladders-when",
+   "layout": "bullets",
+   "title": "Ladders: use only when justified",
+   "items": [
+    "For short-duration work, typically up to about 30 minutes in one position",
+    "For light work: no heavy or bulky loads, no strenuous force",
+    "Where a three-point contact can be kept, or the ladder is used for access only",
+    "On firm, level ground where the ladder can be secured",
+    "When the risk assessment shows that other equipment is not justified"
+   ],
+   "notes": "The 30-minute figure comes from UK HSE guidance as a rule of thumb, not a legal limit."
+  },
+  {
+   "id": "ladders-setup",
+   "layout": "cards",
+   "title": "Setting up a leaning ladder",
+   "cards": [
+    [
+     "Angle",
+     "1 out for every 4 up — about 75°"
+    ],
+    [
+     "Height above landing",
+     "Extends at least 1 m above the landing point unless a handhold exists"
+    ],
+    [
+     "Securing",
+     "Tied at the top, footed or fitted with a stability device"
+    ],
+    [
+     "Base",
+     "Firm, level, clean surface; never on boxes or loose materials"
+    ]
+   ],
+   "notes": "Demonstrate the 1-in-4 rule: stand at the base, toes against the stiles, arms straight — your hands should reach the rung.",
+   "img": "ladder"
+  },
+  {
+   "id": "ladders-use",
+   "layout": "bullets",
+   "title": "Using ladders safely",
+   "items": [
+    "Inspect before use: stiles, rungs, feet, locks and labels",
+    "Keep three points of contact while climbing; carry tools in a belt or hoist them",
+    "Do not overreach: keep your belt buckle between the stiles",
+    "One person on a ladder at a time",
+    "Stepladders: open fully with locks engaged; do not stand on the top three steps unless there is a handhold",
+    "Remove damaged ladders from use and tag them"
+   ],
+   "notes": "Check whether ladders are to EN 131 or equivalent and suitable for professional use."
+  },
+  {
+   "id": "scaffold-basics",
+   "layout": "cards",
+   "title": "Scaffolds: what a safe scaffold has",
+   "cards": [
+    [
+     "Design",
+     "Built to a standard configuration or a design for the load and height"
+    ],
+    [
+     "Base",
+     "Base plates and sole boards on firm ground; ties to the structure"
+    ],
+    [
+     "Edge protection",
+     "Top guardrail, intermediate guardrail and toe board on every working platform"
+    ],
+    [
+     "Access",
+     "Safe internal ladder or stair access; no climbing on the frame"
+    ]
+   ],
+   "notes": "Typical UK values: top guardrail at least 950 mm, toe board at least 150 mm. Follow the standard that applies to your project.",
+   "img": "scaffold"
+  },
+  {
+   "id": "scaffold-tag",
+   "layout": "table",
+   "title": "Scaffold tagging and inspection",
+   "head": [
+    "When",
+    "Inspection"
+   ],
+   "rows": [
+    [
+     "Before first use",
+     "Competent person inspects and signs; green tag issued"
+    ],
+    [
+     "At regular intervals",
+     "At least every 7 days (UK), or as the client requires"
+    ],
+    [
+     "After any event affecting stability",
+     "Strong wind, heavy rain, impact, alteration"
+    ],
+    [
+     "Red tag",
+     "Do not use — incomplete or unsafe"
+    ],
+    [
+     "Yellow tag",
+     "Use with special precautions stated on the tag (if the client's system uses it)"
+    ]
+   ],
+   "notes": "Tag colours vary between clients. Teach the system used on your site."
+  },
+  {
+   "id": "scaffold-donts",
+   "layout": "bullets",
+   "title": "Never on a scaffold",
+   "items": [
+    "Remove guardrails, ties, braces or boards — only scaffolders alter scaffolds",
+    "Overload platforms with materials",
+    "Climb the outside of the scaffold",
+    "Use a scaffold with a red tag or no tag",
+    "Work on a scaffold in high wind or during a storm"
+   ],
+   "notes": "If something is missing, stop and report it."
+  },
+  {
+   "id": "towers",
+   "layout": "bullets",
+   "title": "Mobile access towers",
+   "items": [
+    "Erected by trained people following the manufacturer's instructions",
+    "Outriggers and stabilisers fitted as specified; castors locked",
+    "Full guardrails and toe boards on the working platform",
+    "Never move a tower with people or materials on it",
+    "Check for overhead power lines, holes and slopes before moving",
+    "Respect the manufacturer's maximum height and wind limits"
+   ],
+   "notes": "Use the 3T method or the advance guardrail method during erection.",
+   "img": "tower"
+  },
+  {
+   "id": "mewp-types",
+   "layout": "cards",
+   "title": "MEWPs — mobile elevating work platforms",
+   "cards": [
+    [
+     "Scissor lift",
+     "Vertical movement; good for ceilings and facades with level ground"
+    ],
+    [
+     "Boom lift",
+     "Reaches over obstacles; articulated or telescopic"
+    ],
+    [
+     "Vehicle mounted",
+     "Truck or van platforms for street and utility work"
+    ],
+    [
+     "Operator",
+     "Trained and familiarised on the model; holds a recognised card"
+    ]
+   ],
+   "notes": "MEWP design standard in Europe: EN 280. Recognised operator training includes IPAF PAL."
+  },
+  {
+   "id": "mewp-safe",
+   "layout": "bullets",
+   "title": "Operating a MEWP safely",
+   "items": [
+    "Pre-use check every shift; defects reported and the machine taken out of use",
+    "Check ground bearing capacity, slopes, voids and overhead hazards",
+    "Harness with a short restraint lanyard to the designated anchor in boom-type platforms",
+    "Keep the safe working load and the wind limit on the data plate",
+    "A trained ground person who knows the emergency lowering controls",
+    "Watch for crush hazards against overhead structures"
+   ],
+   "notes": "Entrapment and overturning are the main fatal hazards. Practise the emergency lowering procedure.",
+   "img": "mewp"
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 3",
+   "q": "A ladder is 4 m high to the landing. How far from the wall should its base be?",
+   "a": "About 1 m — the 1-in-4 rule gives an angle of about 75°.",
+   "notes": "Ask a participant to explain the rule."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Personal fall protection systems",
+   "num": "04"
+  },
+  {
+   "id": "restraint-arrest",
+   "layout": "cards",
+   "title": "Work restraint or fall arrest?",
+   "cards": [
+    [
+     "Work restraint",
+     "Prevents the worker from reaching the edge — preferred personal option"
+    ],
+    [
+     "Work positioning",
+     "Supports the worker at the work position, e.g. pole climbing; needs a back-up"
+    ],
+    [
+     "Fall arrest",
+     "Stops a fall that has started; the worker will be suspended and must be rescued"
+    ],
+    [
+     "Choose",
+     "Restraint whenever the layout allows it"
+    ]
+   ],
+   "notes": "A restraint system means the person cannot fall over the edge at all."
+  },
+  {
+   "id": "abc",
+   "layout": "cards",
+   "title": "The ABC of a fall arrest system",
+   "cards": [
+    [
+     "A — Anchorage",
+     "Strong enough for the arrest force; above the user where possible (EN 795)"
+    ],
+    [
+     "B — Body support",
+     "Full body harness, correctly fitted (EN 361)"
+    ],
+    [
+     "C — Connector",
+     "Energy-absorbing lanyard or self-retracting lifeline with compatible connectors (EN 355, EN 360, EN 362)"
+    ],
+    [
+     "+ Rescue",
+     "A plan and equipment to recover the person quickly"
+    ]
+   ],
+   "notes": "All parts must be compatible and inspected. One weak link and the system fails.",
+   "img": "abc"
+  },
+  {
+   "id": "anchors",
+   "layout": "bullets",
+   "title": "Anchor points",
+   "items": [
+    "Use designated and tested anchors or structural members approved by a competent person",
+    "Never anchor to handrails, pipework, cable trays or light structures unless approved",
+    "Position the anchor above the shoulder where possible to reduce free fall",
+    "Check the anchor's certification and inspection date",
+    "Temporary anchors installed and tested according to the manufacturer's instructions"
+   ],
+   "notes": "OSHA reference: 5,000 lb (22.2 kN) per attached worker or engineered with a safety factor of 2."
+  },
+  {
+   "id": "harness",
+   "layout": "steps",
+   "title": "Putting on a full body harness",
+   "steps": [
+    [
+     "Inspect",
+     "Webbing, stitching, buckles, D-rings, labels and inspection date"
+    ],
+    [
+     "Fit",
+     "Leg straps and chest strap snug: a flat hand fits under the strap"
+    ],
+    [
+     "Attach",
+     "Dorsal D-ring for fall arrest; front ring only where the manufacturer allows"
+    ],
+    [
+     "Buddy check",
+     "A colleague checks the fit and connections before work"
+    ]
+   ],
+   "notes": "Loose leg straps cause serious injury in an arrest. Practise the buddy check in class."
+  },
+  {
+   "id": "lanyards",
+   "layout": "table",
+   "title": "Lanyards and self-retracting lifelines",
+   "head": [
+    "Device",
+    "Use and limits"
+   ],
+   "rows": [
+    [
+     "Energy-absorbing lanyard",
+     "Limits the arrest force; needs large clearance below — often more than 5–6 m"
+    ],
+    [
+     "Twin (Y) lanyard",
+     "100% tie-off when moving between anchors; never clip the unused leg back to the harness side ring unless the maker allows"
+    ],
+    [
+     "Self-retracting lifeline (SRL)",
+     "Short free fall and smaller clearance; check if rated for edge use"
+    ],
+    [
+     "Restraint lanyard",
+     "Fixed short length that stops you reaching the edge"
+    ]
+   ],
+   "notes": "Always read the user instructions: they give the clearance and anchor position for that device."
+  },
+  {
+   "id": "clearance",
+   "layout": "steps",
+   "title": "Fall clearance — will you hit the ground?",
+   "steps": [
+    [
+     "Lanyard length",
+     "e.g. 2.0 m"
+    ],
+    [
+     "Energy absorber deployment",
+     "e.g. up to 1.75 m (from the manual)"
+    ],
+    [
+     "Worker height below the D-ring",
+     "about 1.5 m"
+    ],
+    [
+     "Safety margin",
+     "about 1.0 m"
+    ],
+    [
+     "Total clearance needed",
+     "about 6.25 m below the anchor in this example"
+    ]
+   ],
+   "notes": "Example only: use the values in the manufacturer's instructions. If the clearance is not available, use an SRL, a restraint system or collective protection.",
+   "img": "clearance"
+  },
+  {
+   "id": "swing",
+   "layout": "bullets",
+   "title": "Swing fall and sharp edges",
+   "items": [
+    "Working far to the side of the anchor creates a pendulum swing into structures",
+    "Keep the anchor as close to overhead of the work as possible",
+    "Lanyards over sharp edges can be cut: use equipment rated for edge use or protect the edge",
+    "Plan the anchor line so the arrest happens clear of obstructions"
+   ],
+   "notes": "Draw the swing on a whiteboard: the further from the anchor, the larger the swing.",
+   "img": "swing"
+  },
+  {
+   "id": "ppe-inspection",
+   "layout": "table",
+   "title": "Inspection of fall protection equipment",
+   "head": [
+    "Check",
+    "Who and when"
+   ],
+   "rows": [
+    [
+     "Pre-use check",
+     "User, every time before use"
+    ],
+    [
+     "Detailed inspection",
+     "Competent person at intervals set by the maker and the company, typically at least every 6–12 months"
+    ],
+    [
+     "After a fall arrest",
+     "Remove from service immediately; quarantine"
+    ],
+    [
+     "Records",
+     "Unique ID, inspection dates, result, next due date"
+    ]
+   ],
+   "notes": "Damaged or arrested equipment never returns to service without the manufacturer's approval."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 4",
+   "q": "You have 3 m clearance below the anchor. Is a 2 m energy-absorbing lanyard acceptable?",
+   "a": "No. It typically needs about 6 m. Use an SRL suited to the clearance, a restraint system or collective protection.",
+   "notes": "Work through the clearance calculation together."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Edges, openings, fragile surfaces and falling objects",
+   "num": "05"
+  },
+  {
+   "id": "edges",
+   "layout": "bullets",
+   "title": "Edges and openings",
+   "items": [
+    "Install edge protection before work starts and keep it in place",
+    "Cover openings with secured, marked covers that take the expected load",
+    "Never remove a cover or guardrail without a permit and alternative protection",
+    "Barricade excavation edges and keep spoil and plant back from the edge",
+    "Inspect protection daily and after changes"
+   ],
+   "notes": "Covers must be fixed and marked 'HOLE — DO NOT REMOVE' or equivalent.",
+   "img": "opening"
+  },
+  {
+   "id": "fragile",
+   "layout": "cards",
+   "title": "Fragile surfaces",
+   "cards": [
+    [
+     "Assume fragile",
+     "Roof sheets, skylights, cement sheets and old roofs are fragile until proven otherwise"
+    ],
+    [
+     "Prevent access",
+     "Barriers, covers or staging over fragile areas"
+    ],
+    [
+     "Warning signs",
+     "Mark fragile roofs at every access point"
+    ],
+    [
+     "Below protection",
+     "Nets or covers under fragile areas where work must go on"
+    ]
+   ],
+   "notes": "Never walk on a fragile surface even along the line of fixings."
+  },
+  {
+   "id": "falling-objects",
+   "layout": "bullets",
+   "title": "Falling objects",
+   "items": [
+    "Toe boards, brick guards and nets on platforms",
+    "Tool lanyards and tethering for hand tools at height",
+    "Secure materials; no loose items on edges",
+    "Exclusion zones and barriers below the work with signs",
+    "Hard hats with chin straps for workers at height",
+    "Lower materials with lifting equipment — never throw them down"
+   ],
+   "notes": "A small tool dropped from height can kill a person below.",
+   "img": "falling"
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 5",
+   "q": "A skylight on a roof you must cross has no cover. What do you do?",
+   "a": "Stop. Do not cross until the skylight is covered or protected and the route is barricaded.",
+   "notes": "Fragile surfaces are a leading cause of roof fatalities."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — Rescue, supervision and records",
+   "num": "06"
+  },
+  {
+   "id": "suspension",
+   "layout": "statement",
+   "title": "A worker hanging in a harness needs rescue within minutes",
+   "sub": "Suspension intolerance can cause loss of consciousness. Rescue must be planned, practised and possible without relying on the emergency services.",
+   "notes": "Explain suspension intolerance simply. Suspension trauma straps help the casualty while waiting."
+  },
+  {
+   "id": "rescue-plan",
+   "layout": "steps",
+   "title": "The rescue plan",
+   "steps": [
+    [
+     "Before work",
+     "Rescue method, equipment and trained team identified on the permit"
+    ],
+    [
+     "Raise the alarm",
+     "Stop work, call the rescue team and emergency number"
+    ],
+    [
+     "Reach and recover",
+     "MEWP, rescue kit or lowering device; never improvise with untrained people"
+    ],
+    [
+     "After rescue",
+     "First aid and medical check; equipment quarantined; incident reported"
+    ]
+   ],
+   "notes": "Practise the rescue in drills. Record the drill.",
+   "img": "rescue"
+  },
+  {
+   "id": "supervision",
+   "layout": "bullets",
+   "title": "Supervising work at height",
+   "items": [
+    "Brief the team on the plan, permit, controls and rescue arrangements",
+    "Check equipment tags and inspection before work starts",
+    "Watch for overreaching, missing tie-off and removed protection",
+    "Stop work when conditions change or controls fail",
+    "Recognise good behaviour and report near misses"
+   ],
+   "notes": "Every person has the authority and duty to stop unsafe work."
+  },
+  {
+   "id": "records",
+   "layout": "table",
+   "title": "Records an auditor will ask for",
+   "head": [
+    "Record",
+    "Purpose"
+   ],
+   "rows": [
+    [
+     "Risk assessment and method statement",
+     "Shows the work was planned"
+    ],
+    [
+     "Permit to work",
+     "Shows controls were checked on site"
+    ],
+    [
+     "Training and competence records",
+     "Proves people were competent"
+    ],
+    [
+     "Inspection registers and tags",
+     "Proves equipment was safe"
+    ],
+    [
+     "Rescue plan and drill records",
+     "Proves emergency preparedness"
+    ]
+   ],
+   "notes": "These records support ISO 45001 clauses 6.1, 7.2, 8.1 and 8.2."
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Golden rules for work at height",
+   "items": [
+    "Avoid work at height whenever you can",
+    "No permit, no plan, no work",
+    "Collective protection first",
+    "Inspect equipment every time",
+    "100% tie-off when a harness is required",
+    "Know the clearance and the rescue plan",
+    "Protect people below",
+    "Stop work when anything changes"
+   ],
+   "notes": "Summarise the course with the golden rules."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Final exam",
+   "items": [
+    "20 questions chosen at random from the course question bank",
+    "Multiple choice: one correct answer per question",
+    "30 minutes; pass mark 80% (16 of 20)",
+    "Two attempts; review the course before the second attempt",
+    "Successful candidates receive a numbered certificate that employers can verify online"
+   ],
+   "notes": "Explain the exam rules."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you — stay safe at height",
+   "sub": "QHSE Expert · qhseexpert.com · +994 50 628 77 31",
+   "notes": "Close the session and open the exam."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "Which statement best defines work at height?",
+   "o": [
+    "Any work more than 2 m above the ground",
+    "Any work where a person could fall a distance liable to cause injury",
+    "Work on scaffolds and roofs only",
+    "Work above the height stated in the permit"
+   ],
+   "a": 1,
+   "why": "The definition has no minimum height: it is any place from which a person could fall and be injured."
+  },
+  {
+   "part": 1,
+   "q": "Which of these is work at height?",
+   "o": [
+    "Working at a desk on the second floor",
+    "Standing next to an unprotected excavation edge",
+    "Walking on a level corridor",
+    "Driving a forklift on the ground"
+   ],
+   "a": 1,
+   "why": "Work next to an opening or edge where a person could fall is work at height, even at ground level."
+  },
+  {
+   "part": 1,
+   "q": "Which factor causes most falls from height?",
+   "o": [
+    "Lack of planning and unsuitable equipment",
+    "Equipment that is too new",
+    "Too many guardrails",
+    "Long training courses"
+   ],
+   "a": 0,
+   "why": "Poor planning, wrong equipment and unprotected edges are the usual causes."
+  },
+  {
+   "part": 1,
+   "q": "Under the UK Work at Height Regulations, what must be done first?",
+   "o": [
+    "Issue harnesses to everyone",
+    "Avoid work at height where reasonably practicable",
+    "Install nets",
+    "Write a toolbox talk"
+   ],
+   "a": 1,
+   "why": "Regulation 6: avoid work at height where possible; then prevent falls; then minimise consequences."
+  },
+  {
+   "part": 1,
+   "q": "Which regulation topic requires collective protection to be chosen before personal protection?",
+   "o": [
+    "Selection of work equipment",
+    "Fragile surfaces",
+    "Falling objects",
+    "Inspection"
+   ],
+   "a": 0,
+   "why": "Regulation 7 on selection of work equipment gives priority to collective measures."
+  },
+  {
+   "part": 1,
+   "q": "Under US OSHA construction rules, from what height is fall protection required?",
+   "o": [
+    "4 ft (1.2 m)",
+    "6 ft (1.8 m)",
+    "10 ft (3 m)",
+    "15 ft (4.6 m)"
+   ],
+   "a": 1,
+   "why": "29 CFR 1926.501 requires fall protection from 6 ft in construction."
+  },
+  {
+   "part": 1,
+   "q": "What minimum strength does OSHA require for a personal fall arrest anchorage per attached worker (if not engineered)?",
+   "o": [
+    "1,000 lb (4.4 kN)",
+    "2,500 lb (11 kN)",
+    "5,000 lb (22.2 kN)",
+    "10,000 lb (44.5 kN)"
+   ],
+   "a": 2,
+   "why": "29 CFR 1926.502(d)(15): 5,000 lb per attached worker, or designed with a safety factor of at least two."
+  },
+  {
+   "part": 1,
+   "q": "Which ISO 45001 clause covers hazard identification for work at height?",
+   "o": [
+    "4.1",
+    "6.1.2",
+    "9.3",
+    "10.2"
+   ],
+   "a": 1,
+   "why": "Clause 6.1.2 covers hazard identification and assessment of risks."
+  },
+  {
+   "part": 1,
+   "q": "When national law, the client standard and company procedure differ, which applies?",
+   "o": [
+    "The cheapest one",
+    "The company procedure only",
+    "The most stringent requirement",
+    "The oldest document"
+   ],
+   "a": 2,
+   "why": "Apply the most stringent requirement so all of them are met."
+  },
+  {
+   "part": 1,
+   "q": "A worker changes a light bulb standing on a chair. What is the correct view?",
+   "o": [
+    "It is not work at height because it is below 2 m",
+    "It is work at height and a chair is unsuitable access equipment",
+    "It is allowed if the chair is strong",
+    "It is only a problem at night"
+   ],
+   "a": 1,
+   "why": "There is no minimum height; use a suitable stepladder or podium."
+  },
+  {
+   "part": 2,
+   "q": "What is the correct order of the work at height hierarchy?",
+   "o": [
+    "Minimise, prevent, avoid",
+    "Prevent, avoid, minimise",
+    "Avoid, prevent, minimise",
+    "Avoid, minimise, prevent"
+   ],
+   "a": 2,
+   "why": "Avoid the work at height; prevent falls; minimise distance and consequences of a fall."
+  },
+  {
+   "part": 2,
+   "q": "Which is an example of avoiding work at height?",
+   "o": [
+    "Using a harness",
+    "Assembling a structure at ground level and lifting it into place",
+    "Using a ladder",
+    "Installing a safety net"
+   ],
+   "a": 1,
+   "why": "Ground-level assembly removes the need to work at height."
+  },
+  {
+   "part": 2,
+   "q": "Which is collective protection?",
+   "o": [
+    "Full body harness",
+    "Self-retracting lifeline",
+    "Guardrail around a platform",
+    "Work restraint lanyard"
+   ],
+   "a": 2,
+   "why": "Guardrails protect everyone without any action by the individual worker."
+  },
+  {
+   "part": 2,
+   "q": "Why is collective protection preferred to personal protection?",
+   "o": [
+    "It is always cheaper",
+    "It does not depend on each worker using it correctly",
+    "It needs no inspection",
+    "It is required only by OSHA"
+   ],
+   "a": 1,
+   "why": "Personal protection relies on correct use every time; collective protection works for everyone."
+  },
+  {
+   "part": 2,
+   "q": "Fall arrest equipment belongs to which level of the hierarchy?",
+   "o": [
+    "Avoid",
+    "Prevent",
+    "Minimise",
+    "None"
+   ],
+   "a": 2,
+   "why": "Fall arrest does not stop the fall from starting; it minimises its consequences."
+  },
+  {
+   "part": 2,
+   "q": "When should the rescue plan be prepared?",
+   "o": [
+    "After a fall happens",
+    "Before work starts",
+    "Only for work above 10 m",
+    "Only if the client asks"
+   ],
+   "a": 1,
+   "why": "Rescue arrangements are part of planning and must exist before work starts."
+  },
+  {
+   "part": 2,
+   "q": "Which item is NOT normally part of planning work at height?",
+   "o": [
+    "Weather and wind limits",
+    "Ground conditions",
+    "Exclusion zone below",
+    "Choosing equipment because it is nearest"
+   ],
+   "a": 3,
+   "why": "Equipment is selected by the hierarchy and the risk assessment, not by convenience."
+  },
+  {
+   "part": 2,
+   "q": "A risk assessment for work at height should be reviewed when:",
+   "o": [
+    "Only once a year",
+    "The task, team, equipment or weather changes",
+    "Never, once approved",
+    "Only after an accident"
+   ],
+   "a": 1,
+   "why": "Changes in conditions require review of the risk assessment."
+  },
+  {
+   "part": 2,
+   "q": "Where do you find the wind speed limit for a MEWP or mobile tower?",
+   "o": [
+    "From a colleague's experience",
+    "On the data plate and in the manufacturer's manual",
+    "In the weather forecast",
+    "There is no limit"
+   ],
+   "a": 1,
+   "why": "The manufacturer sets the maximum wind speed for safe use."
+  },
+  {
+   "part": 2,
+   "q": "What is the purpose of a permit to work for work at height?",
+   "o": [
+    "To record working hours",
+    "To confirm that hazards are controlled and the job is authorised before it starts",
+    "To replace the risk assessment",
+    "To order materials"
+   ],
+   "a": 1,
+   "why": "The permit confirms checks, controls, equipment and rescue arrangements and authorises the work."
+  },
+  {
+   "part": 2,
+   "q": "When must a permit to work be suspended?",
+   "o": [
+    "When conditions change, such as weather or simultaneous operations",
+    "Only at the end of the shift",
+    "Never",
+    "When the supervisor is busy"
+   ],
+   "a": 0,
+   "why": "Changed conditions mean the controls may no longer be valid."
+  },
+  {
+   "part": 2,
+   "q": "Competence for work at height means:",
+   "o": [
+    "Having worked on site for a long time",
+    "Training, experience and knowledge, confirmed by assessment",
+    "Owning your own harness",
+    "Being physically strong"
+   ],
+   "a": 1,
+   "why": "Competence combines training, knowledge and experience, verified and recorded."
+  },
+  {
+   "part": 2,
+   "q": "For a 2-day task at 4 m, which option does the hierarchy prefer?",
+   "o": [
+    "Ladder with a harness",
+    "Mobile tower with guardrails",
+    "Standing on a drum",
+    "Leaning ladder footed by a colleague"
+   ],
+   "a": 1,
+   "why": "A tower with guardrails prevents falls with collective protection."
+  },
+  {
+   "part": 2,
+   "q": "Heat on site increases fall risk mainly because:",
+   "o": [
+    "Metal expands",
+    "Fatigue and dehydration reduce attention",
+    "Harnesses lose their strength",
+    "Wind always increases"
+   ],
+   "a": 1,
+   "why": "Plan rest breaks and water to keep workers alert."
+  },
+  {
+   "part": 3,
+   "q": "When is a leaning ladder an acceptable choice?",
+   "o": [
+    "For heavy work lasting several hours",
+    "For short-duration, light work where other equipment is not justified",
+    "Whenever no scaffold is available",
+    "For work in strong wind"
+   ],
+   "a": 1,
+   "why": "Ladders are for short, light work after a risk assessment."
+  },
+  {
+   "part": 3,
+   "q": "What angle should a leaning ladder be set at?",
+   "o": [
+    "1 out for every 2 up",
+    "1 out for every 4 up (about 75°)",
+    "Vertical against the wall",
+    "45°"
+   ],
+   "a": 1,
+   "why": "The 1-in-4 rule gives about 75°."
+  },
+  {
+   "part": 3,
+   "q": "A ladder reaches a landing 4 m high. How far should its base be from the wall?",
+   "o": [
+    "0.5 m",
+    "About 1 m",
+    "2 m",
+    "4 m"
+   ],
+   "a": 1,
+   "why": "1 out for every 4 up: 4 m height gives about 1 m out."
+  },
+  {
+   "part": 3,
+   "q": "How far should a ladder used for access extend above the landing point?",
+   "o": [
+    "It should stop below the landing",
+    "About 1 m (3 ft), unless there is a suitable handhold",
+    "0.1 m",
+    "3 m"
+   ],
+   "a": 1,
+   "why": "This gives a handhold when stepping on and off."
+  },
+  {
+   "part": 3,
+   "q": "How many points of contact should you keep while climbing a ladder?",
+   "o": [
+    "One",
+    "Two",
+    "Three",
+    "None if you are quick"
+   ],
+   "a": 2,
+   "why": "Two hands and one foot, or two feet and one hand."
+  },
+  {
+   "part": 3,
+   "q": "Which action on a ladder is unsafe?",
+   "o": [
+    "Carrying tools in a tool belt",
+    "Overreaching so your belt buckle is outside the stiles",
+    "Inspecting the feet before use",
+    "Securing the ladder at the top"
+   ],
+   "a": 1,
+   "why": "Keep your body between the stiles to avoid tipping the ladder."
+  },
+  {
+   "part": 3,
+   "q": "What should you do with a ladder with a cracked stile?",
+   "o": [
+    "Use it carefully",
+    "Repair it with tape",
+    "Remove it from use and tag it",
+    "Use it only for short tasks"
+   ],
+   "a": 2,
+   "why": "Damaged ladders must be withdrawn immediately."
+  },
+  {
+   "part": 3,
+   "q": "Which three elements of edge protection should a scaffold working platform have?",
+   "o": [
+    "Top guardrail, intermediate guardrail and toe board",
+    "Net, sign and cone",
+    "Harness, lanyard and anchor",
+    "Rope, tape and chain"
+   ],
+   "a": 0,
+   "why": "Guardrails prevent people falling; toe boards prevent materials falling."
+  },
+  {
+   "part": 3,
+   "q": "What does a red scaffold tag mean?",
+   "o": [
+    "Safe to use",
+    "Use with special precautions",
+    "Do not use",
+    "Inspection not needed"
+   ],
+   "a": 2,
+   "why": "A red tag means the scaffold is incomplete or unsafe."
+  },
+  {
+   "part": 3,
+   "q": "Who may alter a scaffold, for example remove a board or guardrail?",
+   "o": [
+    "Any worker who needs access",
+    "Only competent scaffolders",
+    "The site cleaner",
+    "The client's visitor"
+   ],
+   "a": 1,
+   "why": "Only competent scaffolders alter scaffolds; others report defects."
+  },
+  {
+   "part": 3,
+   "q": "In the UK, how often must a scaffold be inspected as a minimum?",
+   "o": [
+    "Every 30 days",
+    "At intervals not exceeding 7 days, and after events affecting stability",
+    "Only before first use",
+    "Once a year"
+   ],
+   "a": 1,
+   "why": "Inspection before first use, every 7 days, and after adverse weather or alteration."
+  },
+  {
+   "part": 3,
+   "q": "Which rule applies to moving a mobile tower?",
+   "o": [
+    "Move it with one person on the platform",
+    "Never move it with people or materials on it",
+    "Move it with the outriggers removed during work",
+    "Move it faster to save time"
+   ],
+   "a": 1,
+   "why": "People and materials must be off the tower before it is moved."
+  },
+  {
+   "part": 3,
+   "q": "What must be checked before using a MEWP each shift?",
+   "o": [
+    "Only the fuel level",
+    "A pre-use inspection of the machine, controls and emergency lowering",
+    "Nothing if it worked yesterday",
+    "Only the tyre pressure"
+   ],
+   "a": 1,
+   "why": "The operator carries out a documented pre-use check every shift."
+  },
+  {
+   "part": 3,
+   "q": "In a boom-type MEWP, what fall protection is normally required?",
+   "o": [
+    "None",
+    "Harness with a short restraint lanyard to the designated anchor",
+    "A net under the platform",
+    "A rope tied to the boom"
+   ],
+   "a": 1,
+   "why": "A short restraint lanyard prevents ejection from the basket."
+  },
+  {
+   "part": 3,
+   "q": "Why must a trained ground person be present when a MEWP is used?",
+   "o": [
+    "To hold the ladder",
+    "To operate the emergency lowering controls if the operator is incapacitated or trapped",
+    "To count materials",
+    "To check the weather forecast"
+   ],
+   "a": 1,
+   "why": "Rescue from the platform depends on someone at ground level who can lower it."
+  },
+  {
+   "part": 3,
+   "q": "Which is a main fatal hazard when using a MEWP?",
+   "o": [
+    "Noise",
+    "Entrapment against overhead structures and overturning",
+    "Paint fumes",
+    "Dust"
+   ],
+   "a": 1,
+   "why": "Crushing against overhead structures and overturning cause most MEWP deaths."
+  },
+  {
+   "part": 3,
+   "q": "On a stepladder, which step should you normally not stand on?",
+   "o": [
+    "The bottom step",
+    "The middle step",
+    "The top steps, unless there is a suitable handhold",
+    "Any step"
+   ],
+   "a": 2,
+   "why": "Standing on the top steps removes stability and a handhold."
+  },
+  {
+   "part": 4,
+   "q": "Which personal fall protection system prevents the worker from reaching the edge?",
+   "o": [
+    "Fall arrest",
+    "Work restraint",
+    "Work positioning",
+    "Rope access only"
+   ],
+   "a": 1,
+   "why": "Work restraint stops the person reaching the point where a fall could happen."
+  },
+  {
+   "part": 4,
+   "q": "What are the three basic parts of a fall arrest system (the ABC)?",
+   "o": [
+    "Alarm, Barrier, Cone",
+    "Anchorage, Body support, Connector",
+    "Access, Belt, Cable",
+    "Area, Boots, Clip"
+   ],
+   "a": 1,
+   "why": "Anchorage, full body harness and connecting device — plus a rescue plan."
+  },
+  {
+   "part": 4,
+   "q": "Which harness attachment is used for fall arrest in most systems?",
+   "o": [
+    "Side D-rings",
+    "Dorsal (back) D-ring",
+    "Shoulder strap",
+    "Leg strap"
+   ],
+   "a": 1,
+   "why": "The dorsal D-ring is the standard fall arrest point; front points only where the manufacturer allows."
+  },
+  {
+   "part": 4,
+   "q": "How tight should harness leg straps be?",
+   "o": [
+    "Loose for comfort",
+    "Snug, so a flat hand fits under the strap",
+    "As tight as possible",
+    "They are optional"
+   ],
+   "a": 1,
+   "why": "Loose leg straps can cause serious injury in a fall."
+  },
+  {
+   "part": 4,
+   "q": "Which object is normally an acceptable anchor without approval?",
+   "o": [
+    "A handrail",
+    "A cable tray",
+    "A small pipe",
+    "None of these — use designated anchors or members approved by a competent person"
+   ],
+   "a": 3,
+   "why": "Anchors must be designated or approved as strong enough."
+  },
+  {
+   "part": 4,
+   "q": "Where should the anchor point ideally be positioned?",
+   "o": [
+    "At foot level",
+    "Above the user's shoulder, close to directly overhead",
+    "Far to one side",
+    "Behind a sharp edge"
+   ],
+   "a": 1,
+   "why": "A high, overhead anchor reduces free fall and swing."
+  },
+  {
+   "part": 4,
+   "q": "What is fall clearance?",
+   "o": [
+    "The distance between workers",
+    "The free space needed below the anchor so the worker does not hit the ground or an obstruction",
+    "The time to rescue",
+    "The height of the guardrail"
+   ],
+   "a": 1,
+   "why": "Clearance includes lanyard length, absorber deployment, body height and a safety margin."
+  },
+  {
+   "part": 4,
+   "q": "With only 3 m clearance below the anchor, a 2 m energy-absorbing lanyard is:",
+   "o": [
+    "Acceptable",
+    "Not acceptable: it typically needs about 6 m of clearance",
+    "Acceptable if the worker is short",
+    "Acceptable in good weather"
+   ],
+   "a": 1,
+   "why": "Use an SRL suitable for the clearance, a restraint system or collective protection."
+  },
+  {
+   "part": 4,
+   "q": "What advantage does a self-retracting lifeline (SRL) usually have?",
+   "o": [
+    "It needs no inspection",
+    "Shorter free fall and less clearance",
+    "It replaces the harness",
+    "It can be used as a lifting sling"
+   ],
+   "a": 1,
+   "why": "SRLs lock quickly and limit free fall distance."
+  },
+  {
+   "part": 4,
+   "q": "What is swing fall?",
+   "o": [
+    "A fall onto a lower level",
+    "A pendulum movement when the worker falls while far to the side of the anchor",
+    "Wind moving the scaffold",
+    "A fall caused by a broken rung"
+   ],
+   "a": 1,
+   "why": "Swing can cause impact with structures; keep the anchor near overhead."
+  },
+  {
+   "part": 4,
+   "q": "What must happen to a harness and lanyard that have arrested a fall?",
+   "o": [
+    "Return them to the store",
+    "Remove from service immediately and quarantine",
+    "Wash and reuse",
+    "Give them to a new worker"
+   ],
+   "a": 1,
+   "why": "Equipment that has arrested a fall must not be reused unless the manufacturer approves."
+  },
+  {
+   "part": 4,
+   "q": "Who carries out the pre-use check of a harness?",
+   "o": [
+    "The user, every time before use",
+    "The manufacturer only",
+    "Nobody",
+    "The client once a year"
+   ],
+   "a": 0,
+   "why": "Users check equipment before each use; competent persons do detailed inspections."
+  },
+  {
+   "part": 4,
+   "q": "Why must lanyards be protected over sharp edges?",
+   "o": [
+    "To keep them clean",
+    "Because they can be cut during a fall",
+    "To make them shorter",
+    "It is not necessary"
+   ],
+   "a": 1,
+   "why": "Use equipment rated for edge use or protect the edge."
+  },
+  {
+   "part": 4,
+   "q": "A twin (Y) lanyard is used to:",
+   "o": [
+    "Connect two workers together",
+    "Stay 100% tied off when moving between anchors",
+    "Lift tools",
+    "Lengthen a single lanyard"
+   ],
+   "a": 1,
+   "why": "One leg stays connected while the other is moved."
+  },
+  {
+   "part": 5,
+   "q": "How should a floor opening be protected?",
+   "o": [
+    "With a loose board",
+    "With a secured, marked cover able to take the expected load, or guardrails",
+    "With warning tape only",
+    "It needs no protection if small"
+   ],
+   "a": 1,
+   "why": "Covers must be fixed, strong enough and marked."
+  },
+  {
+   "part": 5,
+   "q": "How should you treat an old cement roof sheet or skylight?",
+   "o": [
+    "As safe to walk on",
+    "As fragile unless confirmed otherwise",
+    "As safe along the fixings",
+    "As safe in dry weather"
+   ],
+   "a": 1,
+   "why": "Fragile surfaces are a leading cause of roof deaths."
+  },
+  {
+   "part": 5,
+   "q": "Which measure protects people below from falling objects?",
+   "o": [
+    "Exclusion zones and toe boards",
+    "Faster work",
+    "Dark clothing",
+    "Leaving tools on the edge"
+   ],
+   "a": 0,
+   "why": "Combine toe boards, tool tethering, nets and exclusion zones."
+  },
+  {
+   "part": 5,
+   "q": "What is the correct way to get materials down from height?",
+   "o": [
+    "Throw them into an exclusion zone",
+    "Lower them with suitable lifting equipment or a chute",
+    "Drop them when the area below looks clear",
+    "Slide them down the scaffold frame"
+   ],
+   "a": 1,
+   "why": "Never throw materials from height."
+  },
+  {
+   "part": 5,
+   "q": "A cover marked 'HOLE — DO NOT REMOVE' is in your way. What do you do?",
+   "o": [
+    "Move it and replace it later",
+    "Leave it; ask the supervisor and get a permit with alternative protection",
+    "Cover it with a sheet",
+    "Stand on the edge"
+   ],
+   "a": 1,
+   "why": "Removing protection needs authorisation and alternative controls."
+  },
+  {
+   "part": 6,
+   "q": "Why is fast rescue important for a worker suspended in a harness?",
+   "o": [
+    "The harness may get dirty",
+    "Suspension intolerance can cause loss of consciousness within minutes",
+    "The permit expires",
+    "It is not important"
+   ],
+   "a": 1,
+   "why": "Rescue must be planned and possible within minutes."
+  },
+  {
+   "part": 6,
+   "q": "Who should carry out a rescue from height?",
+   "o": [
+    "Any volunteer",
+    "Trained people using the planned rescue equipment",
+    "The nearest visitor",
+    "The site security guard"
+   ],
+   "a": 1,
+   "why": "Untrained, improvised rescue can create more casualties."
+  },
+  {
+   "part": 6,
+   "q": "What should happen after a rescue?",
+   "o": [
+    "Restart work immediately",
+    "Medical check, quarantine of equipment and incident report",
+    "Nothing",
+    "Return the harness to the store for reuse"
+   ],
+   "a": 1,
+   "why": "The casualty needs a medical check and the event must be investigated."
+  },
+  {
+   "part": 6,
+   "q": "Who has the authority to stop unsafe work at height?",
+   "o": [
+    "Only the project manager",
+    "Every person on site",
+    "Only the client",
+    "Only the HSE manager"
+   ],
+   "a": 1,
+   "why": "Stop-work authority belongs to everyone."
+  },
+  {
+   "part": 6,
+   "q": "Which record proves that people were competent?",
+   "o": [
+    "Weather forecast",
+    "Training and competence records",
+    "Material delivery note",
+    "Daily attendance sheet"
+   ],
+   "a": 1,
+   "why": "Training certificates and assessments support ISO 45001 clause 7.2."
+  },
+  {
+   "part": 6,
+   "q": "Which record shows emergency preparedness for work at height?",
+   "o": [
+    "Rescue plan and drill records",
+    "Purchase orders",
+    "Timesheets",
+    "Drawings register"
+   ],
+   "a": 0,
+   "why": "Rescue plans and drills support ISO 45001 clause 8.2."
+  }
+ ]
+}

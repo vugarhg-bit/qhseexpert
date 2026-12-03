@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>__TITLE__ — Online course and exam | QHSE Expert</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0E2F56;--deep:#081B33;--grn:#22B38F;--amb:#F5A623;--light:#F3F6F9;--ink:#13202F;--mute:#4A5868;--line:#D5DDE6}
+*{box-sizing:border-box}
+body.app{margin:0;font:17px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:#EEF2F6}
+header.top{background:var(--deep);color:#fff;padding:12px max(4vw,16px)}
+header.top .w{max-width:1200px;margin:auto;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+header.top b{font:800 20px Archivo,Inter,sans-serif;margin-right:auto}
+header.top a{color:#fff;text-decoration:none;font-size:15px}
+main.app{max-width:1200px;margin:auto;padding:28px 16px 60px}
+.intro h1{font:800 clamp(28px,4vw,42px)/1.1 Archivo,Inter,sans-serif;margin:0 0 8px;color:var(--deep)}
+.intro p{color:var(--mute);margin:0 0 18px}
+.pill{display:inline-block;background:var(--grn);color:#fff;border-radius:999px;padding:3px 12px;font-size:13px;font-weight:700;margin-right:6px}
+.pill.a{background:var(--amb);color:var(--deep)}
+.tabs{display:flex;gap:8px;margin:18px 0}
+.tabs button{font:600 15px Inter,sans-serif;border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 18px;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.tabs button:disabled{opacity:.45;cursor:not-allowed}
+.player{background:#fff;border-radius:14px;box-shadow:0 6px 24px rgba(8,27,51,.1);overflow:hidden}
+.stage{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:var(--deep)}
+.stage .canvas{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+.controls{display:flex;align-items:center;gap:12px;padding:12px 16px;border-top:1px solid var(--line);flex-wrap:wrap}
+.controls button{font:700 15px Inter,sans-serif;border:0;border-radius:8px;padding:10px 18px;cursor:pointer;background:var(--navy);color:#fff}
+.controls button.g{background:var(--grn)}
+.controls .count{margin-left:auto;color:var(--mute);font-weight:600}
+.bar{height:6px;background:var(--line)}.bar i{display:block;height:100%;background:var(--grn);width:0}
+.notes{padding:14px 18px;color:var(--mute);font-size:15px;border-top:1px solid var(--line);background:#FAFBFC}
+.toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.toc button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;font-size:14px;cursor:pointer}
+.box{background:#fff;border-radius:14px;padding:26px;box-shadow:0 6px 24px rgba(8,27,51,.08)}
+.box h2{font:800 28px Archivo,Inter,sans-serif;color:var(--deep);margin:0 0 10px}
+.field{display:grid;gap:6px;margin:12px 0}.field input{font:16px Inter,sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:8px}
+.btn{display:inline-block;font:700 16px Inter,sans-serif;border:0;border-radius:8px;padding:12px 22px;cursor:pointer;background:var(--grn);color:#fff;text-decoration:none}
+.btn.n{background:var(--navy)}
+.qcard{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:14px 0}
+.qcard h3{font:700 18px Inter,sans-serif;margin:0 0 10px;color:var(--deep)}
+.qcard label{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:8px;cursor:pointer}
+.qcard label:hover{background:#F3F6F9}
+.qcard.ok{border-color:var(--grn)}.qcard.bad{border-color:#d64545}
+.qcard .why{font-size:14px;color:var(--mute);margin-top:6px}
+.timer{position:sticky;top:0;background:var(--deep);color:#fff;padding:10px 16px;border-radius:10px;display:flex;justify-content:space-between;font-weight:700;z-index:2}
+.result{font:800 34px Archivo,Inter,sans-serif}
+.cert{width:100%;max-width:1000px;aspect-ratio:1.414;background:#fff;border:14px solid var(--deep);outline:3px solid var(--grn);outline-offset:-26px;padding:6% 7%;margin:20px auto;display:flex;flex-direction:column;justify-content:space-between;position:relative}
+.cert .k{font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--grn);font-size:clamp(11px,1.4vw,15px)}
+.cert h2{font:800 clamp(24px,4vw,46px)/1.1 Archivo,Inter,sans-serif;color:var(--deep);margin:6px 0}
+.cert .name{font:800 clamp(22px,3.6vw,40px) Archivo,Inter,sans-serif;color:var(--navy);border-bottom:2px solid var(--line);padding-bottom:6px}
+.cert .row{display:flex;justify-content:space-between;gap:20px;font-size:clamp(11px,1.4vw,15px);color:var(--mute);flex-wrap:wrap}
+.cert .sig{border-top:1px solid var(--ink);padding-top:6px;min-width:40%}
+.muted{color:var(--mute);font-size:14px}
+.warn{background:#FFF6E5;border-left:5px solid var(--amb);padding:12px 16px;border-radius:8px;font-size:15px}
+@media print{body.app *{visibility:hidden}#certwrap,#certwrap *{visibility:visible}#certwrap{position:absolute;left:0;top:0;width:100%}.cert{margin:0;max-width:none;border-width:10px}@page{size:A4 landscape;margin:8mm}}
+/* deck styles, scoped */
+.canvas section{position:absolute;inset:0;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden}
+__DECKCSS__
+.canvas .fragment{opacity:1}
+</style>
+</head>
+<body class="app">
+<header class="top"><div class="w"><b>QHSE Expert · Training</b><a href="/">Website</a><a href="/verify/">Verify a certificate</a></div></header>
+<main class="app">
+<div class="intro">
+<span class="pill">Online course</span><span class="pill a">__STATUS__</span>
+<h1>__TITLE__</h1>
+<p>Course __CODE__ · __NS__ slides in __NP__ parts · final exam of 20 questions, pass mark 80% · numbered certificate that employers can verify.</p>
+</div>
+<div class="tabs"><button id="tCourse" aria-pressed="true">1. Course</button><button id="tExam" aria-pressed="false">2. Exam</button></div>
+
+<section id="vCourse">
+<div class="player">
+<div class="stage" id="stage"><div class="canvas" id="canvas"></div></div>
+<div class="bar"><i id="prog"></i></div>
+<div class="controls"><button id="prev">← Back</button><button id="next" class="g">Next →</button><span class="count" id="count"></span></div>
+<div class="notes" id="notes"></div>
+</div>
+<div class="toc" id="toc"></div>
+</section>
+
+<section id="vExam" hidden>
+<div class="box" id="examStart">
+<h2>Final exam</h2>
+<p>20 questions chosen at random from the question bank · one correct answer each · 30 minutes · pass mark 80% (16 of 20) · two attempts.</p>
+<p class="warn">Your name appears on the certificate exactly as you type it. Use your full name as in your ID.</p>
+<div class="field"><label for="fname">Full name</label><input id="fname" autocomplete="name"></div>
+<div class="field"><label for="fcomp">Company (optional)</label><input id="fcomp" autocomplete="organization"></div>
+<div class="field"><label for="fmail">E-mail</label><input id="fmail" type="email" autocomplete="email"></div>
+<button class="btn" id="begin">Start the exam</button>
+<p class="muted" id="startMsg"></p>
+</div>
+<div id="examRun" hidden>
+<div class="timer"><span id="tleft">30:00</span><span id="answered">0 / 20 answered</span></div>
+<form id="qform"></form>
+<button class="btn" id="submit">Submit answers</button>
+</div>
+<div class="box" id="examDone" hidden></div>
+</section>
+</main>
+<script>
+const DATA = __COURSE__;
+const QB = JSON.parse(decodeURIComponent(escape(atob("__QB__"))));
+const PASS = 80, NQ = 20, MINUTES = 30;
+const PLAN = __PLAN__;
+const store = {get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let cur = 0, seen = store.get("__SLUG__-seen") || 0;
+const canvas = document.getElementById("canvas"), stage = document.getElementById("stage");
+function fit(){ canvas.style.transform = "scale(" + (stage.clientWidth / 1920) + ")"; }
+function show(i){
+  cur = Math.max(0, Math.min(DATA.slides.length - 1, i));
+  canvas.innerHTML = DATA.slides[cur].replace(/class="pg"><\/p>/, 'class="pg">' + (cur + 1) + '</p>');
+  document.getElementById("count").textContent = "Slide " + (cur + 1) + " of " + DATA.slides.length;
+  document.getElementById("notes").textContent = DATA.notes[cur] ? "Trainer notes: " + DATA.notes[cur] : "";
+  if (cur > seen) { seen = cur; store.set("__SLUG__-seen", seen); }
+  document.getElementById("prog").style.width = ((seen + 1) / DATA.slides.length * 100) + "%";
+  document.getElementById("tExam").disabled = seen < DATA.slides.length - 1;
+  document.getElementById("tExam").title = seen < DATA.slides.length - 1 ? "Finish all slides to unlock the exam" : "";
+  fit();
+}
+document.getElementById("prev").onclick = () => show(cur - 1);
+document.getElementById("next").onclick = () => show(cur + 1);
+document.addEventListener("keydown", e => { if (document.getElementById("vCourse").hidden) return; if (e.key === "ArrowRight") show(cur + 1); if (e.key === "ArrowLeft") show(cur - 1); });
+window.addEventListener("resize", fit);
+const toc = document.getElementById("toc");
+DATA.titles.forEach((t, i) => { if (/^Part \d/.test(t) || i === 0) { const b = document.createElement("button"); b.textContent = i === 0 ? "Start" : t.split(" — ")[0]; b.onclick = () => show(i); toc.appendChild(b); } });
+function tab(which){ document.getElementById("vCourse").hidden = which !== "c"; document.getElementById("vExam").hidden = which !== "e"; document.getElementById("tCourse").setAttribute("aria-pressed", which === "c"); document.getElementById("tExam").setAttribute("aria-pressed", which === "e"); if (which === "c") fit(); }
+document.getElementById("tCourse").onclick = () => tab("c");
+document.getElementById("tExam").onclick = () => tab("e");
+show(0);
+
+// ---------- exam ----------
+let paper = [], timer = null, endAt = 0;
+function shuffle(a){ for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function attempts(){ return store.get("__SLUG__-attempts") || 0; }
+document.getElementById("begin").onclick = () => {
+  const name = document.getElementById("fname").value.trim(), mail = document.getElementById("fmail").value.trim();
+  const msg = document.getElementById("startMsg");
+  if (name.length < 3 || !/^\S+@\S+\.\S+$/.test(mail)) { msg.textContent = "Please enter your full name and a valid e-mail."; return; }
+  if (attempts() >= 2) { msg.textContent = "You have used both attempts. Contact QHSE Expert to arrange a new attempt."; return; }
+  store.set("__SLUG__-attempts", attempts() + 1);
+  paper = [];
+  for (const p in PLAN) paper.push(...shuffle(QB.filter(q => q.part == p)).slice(0, PLAN[p]));
+  paper = shuffle(paper).map(q => { const idx = shuffle(q.o.map((_, i) => i)); return { q: q.q, o: idx.map(i => q.o[i]), a: idx.indexOf(q.a), why: q.why }; });
+  document.getElementById("qform").innerHTML = paper.map((q, n) => `<div class="qcard" id="qc${n}"><h3>${n + 1}. ${esc(q.q)}</h3>${q.o.map((o, k) => `<label><input type="radio" name="q${n}" value="${k}"> <span>${esc(o)}</span></label>`).join("")}<div class="why" hidden></div></div>`).join("");
+  document.getElementById("examStart").hidden = true; document.getElementById("examRun").hidden = false;
+  endAt = Date.now() + MINUTES * 60000; timer = setInterval(tick, 1000); tick();
+  document.getElementById("qform").onchange = () => { document.getElementById("answered").textContent = paper.filter((_, n) => document.querySelector(`input[name=q${n}]:checked`)).length + " / " + NQ + " answered"; };
+  window.scrollTo(0, 0);
+};
+function tick(){ const s = Math.max(0, Math.round((endAt - Date.now()) / 1000)); document.getElementById("tleft").textContent = "Time left " + String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0"); if (s <= 0) finish(); }
+document.getElementById("submit").onclick = e => { e.preventDefault(); const left = paper.filter((_, n) => !document.querySelector(`input[name=q${n}]:checked`)).length; if (left && !confirm(left + " question(s) unanswered. Submit anyway?")) return; finish(); };
+function finish(){
+  clearInterval(timer);
+  let score = 0;
+  paper.forEach((q, n) => { const c = document.querySelector(`input[name=q${n}]:checked`); const ok = c && +c.value === q.a; if (ok) score++; const card = document.getElementById("qc" + n); card.classList.add(ok ? "ok" : "bad"); const w = card.querySelector(".why"); w.hidden = false; w.textContent = (ok ? "Correct. " : "Correct answer: " + q.o[q.a] + ". ") + q.why; card.querySelectorAll("input").forEach(i => i.disabled = true); });
+  const pct = Math.round(score / NQ * 100), pass = pct >= PASS;
+  document.getElementById("submit").hidden = true;
+  const name = document.getElementById("fname").value.trim(), comp = document.getElementById("fcomp").value.trim(), mail = document.getElementById("fmail").value.trim();
+  const d = new Date(), date = d.toISOString().slice(0, 10);
+  const id = "__CODE__".replace(/-0?\d+$/,"") + "-" + date.replace(/-/g, "") + "-" + Math.random().toString(36).slice(2, 6).toUpperCase();
+  const done = document.getElementById("examDone"); done.hidden = false;
+  if (pass) {
+    const body = encodeURIComponent(`Certificate request\nCourse: __CODE__ __TITLE__\nName: ${name}\nCompany: ${comp}\nE-mail: ${mail}\nScore: ${score}/${NQ} (${pct}%)\nDate: ${date}\nCertificate No.: ${id}`);
+    done.innerHTML = `<p class="result" style="color:var(--grn)">Passed — ${score} of ${NQ} (${pct}%)</p>
+<p>Your certificate is shown below. Send your result to QHSE Expert so the certificate number is registered and becomes verifiable online.</p>
+<p><a class="btn" href="mailto:vhasannov@hotmail.com?subject=${encodeURIComponent("Certificate " + id)}&body=${body}">Send result for registration</a> <button class="btn n" onclick="window.print()">Print / save as PDF</button></p>
+<div id="certwrap"><div class="cert"><div><div class="k">QHSE Expert · Certificate of Completion</div><h2>__TITLE__</h2><div class="muted">Course __CODE__ · online course with final examination</div></div>
+<div><div class="muted">This certifies that</div><div class="name">${esc(name)}</div><div class="muted" style="margin-top:6px">${comp ? esc(comp) + " · " : ""}completed the course and passed the final examination with ${pct}%.</div></div>
+<div class="row"><div class="sig">Vugar Hasanov<br>ISO 9001 and ISO 45001 Lead Auditor, QHSE Expert</div><div>Date: ${date}<br>Certificate No.: <b>${id}</b><br>Verify at qhseexpert.com/verify</div></div></div></div>
+<p class="muted">This certificate confirms completion of a QHSE Expert awareness course. It is not an accredited qualification. It is valid once the number is registered on qhseexpert.com/verify.</p>`;
+  } else {
+    done.innerHTML = `<p class="result" style="color:#d64545">Not passed — ${score} of ${NQ} (${pct}%)</p><p>The pass mark is ${PASS}%. Review the course and your answers below. ${attempts() < 2 ? "You have one more attempt." : "You have used both attempts; contact QHSE Expert to arrange a new attempt."}</p><p><button class="btn n" onclick="location.reload()">Back to the course</button></p>`;
+  }
+  done.scrollIntoView({behavior: "smooth"});
+}
+</script>
+</body>
+</html>
