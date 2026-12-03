@@ -3,3 +3,7 @@
 Website of QHSE Expert (https://qhseexpert.com) - Vugar Hasanov, QHSE consultant.
 
 Content arrays (UPDATES, ARTICLES, EPISODES) in index.html are updated daily by the site agent.
+
+## SEO pages
+Static pages in /documents, /news, /guides, /kits (and /az, /ru copies) plus sitemap.xml and urls.txt are generated from the data arrays in index.html.
+After any content change run: `node tools/build-pages.js` and commit everything.
