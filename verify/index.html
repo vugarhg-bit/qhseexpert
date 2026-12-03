@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verify a certificate | QHSE Expert</title>
+<meta name="description" content="Check that a QHSE Expert training certificate is genuine by entering its number.">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font:17px/1.6 Inter,system-ui,sans-serif;color:#13202F;background:#EEF2F6}
+header{background:#081B33;color:#fff;padding:12px 16px}header a{color:#fff;text-decoration:none;margin-left:16px;font-size:15px}header b{font:800 20px Archivo,Inter,sans-serif}
+main{max-width:720px;margin:40px auto;padding:0 16px}
+.box{background:#fff;border-radius:14px;padding:28px;box-shadow:0 6px 24px rgba(8,27,51,.08)}
+h1{font:800 34px Archivo,Inter,sans-serif;color:#081B33;margin:0 0 8px}
+input{font:18px Inter,sans-serif;padding:12px;border:1px solid #D5DDE6;border-radius:8px;width:100%;box-sizing:border-box;text-transform:uppercase}
+button{font:700 16px Inter,sans-serif;border:0;border-radius:8px;padding:12px 22px;background:#22B38F;color:#fff;cursor:pointer;margin-top:12px}
+.ok{border-left:6px solid #22B38F;background:#E3F6F0;padding:14px 18px;border-radius:8px;margin-top:18px}
+.no{border-left:6px solid #d64545;background:#FDECEC;padding:14px 18px;border-radius:8px;margin-top:18px}
+.muted{color:#4A5868;font-size:14px}
+</style></head><body>
+<header><b>QHSE Expert</b><a href="/">Website</a></header>
+<main><div class="box">
+<h1>Verify a certificate</h1>
+<p>Enter the certificate number printed on a QHSE Expert training certificate, for example QE-WAH-20261203-AB12.</p>
+<label for="cid" class="muted">Certificate number</label>
+<input id="cid" placeholder="QE-WAH-YYYYMMDD-XXXX">
+<button id="go">Check</button>
+<div id="out"></div>
+<p class="muted" style="margin-top:22px">Questions: vhasannov@hotmail.com · WhatsApp +994 50 628 77 31</p>
+</div></main>
+<script>
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+async function check(){
+  const id = document.getElementById("cid").value.trim().toUpperCase(), out = document.getElementById("out");
+  if (!id) return;
+  try {
+    const list = await (await fetch("certificates.json", {cache: "no-store"})).json();
+    const c = list.find(x => x.id === id);
+    out.innerHTML = c ? `<div class="ok"><b>Valid certificate.</b><br>Name: ${esc(c.name)}<br>Course: ${esc(c.course)}<br>Date: ${esc(c.date)}${c.score ? "<br>Score: " + esc(c.score) : ""}</div>`
+      : `<div class="no"><b>No certificate found with this number.</b><br>Check the number or contact QHSE Expert.</div>`;
+  } catch (e) { out.innerHTML = `<div class="no">The register could not be loaded. Please try again.</div>`; }
+}
+document.getElementById("go").onclick = check;
+document.getElementById("cid").addEventListener("keydown", e => { if (e.key === "Enter") check(); });
+const q = new URLSearchParams(location.search).get("id"); if (q) { document.getElementById("cid").value = q; check(); }
+</script></body></html>
