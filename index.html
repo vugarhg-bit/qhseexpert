@@ -186,6 +186,8 @@ footer{background:var(--deep);color:#9fb0c5;font-size:14px;padding:26px max(5vw,
 .nmore{display:inline-block;margin-top:22px;font:700 15px Inter,sans-serif;color:var(--navy)}
 :root[data-theme=dark] .nmore{color:var(--grn)}
 @media(max-width:800px){.nfeat{grid-template-columns:minmax(0,1fr)}.nfeat .media{min-height:0;aspect-ratio:16/9}}
+#tplayer img,#tplayer iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.eps a{cursor:pointer}.eps a.on span{color:var(--grn);font-weight:700}
 </style>
 </head>
 <body>
@@ -272,17 +274,7 @@ footer{background:var(--deep);color:#9fb0c5;font-size:14px;padding:26px max(5vw,
     <ul class="chips" id="topics"></ul>
     <div class="cta"><a class="btn grn" href="https://www.youtube.com/@safetycartoon" data-i="tC1">Watch on YouTube</a><a class="btn line" href="#contact" data-i="tC2">Order a film for your site</a></div>
   </div>
-  <div class="screen" aria-hidden="true">
-    <svg viewBox="0 0 320 180" style="position:absolute;inset:0;width:100%;height:100%" preserveAspectRatio="xMidYMid slice">
-      <rect width="320" height="180" fill="#ffc20e"/><rect y="140" width="320" height="40" fill="#e8ac00"/>
-      <path d="M200 140 V40 M210 140 V40 M120 40 H300" stroke="#141414" stroke-width="3"/>
-      <path d="M170 42 V92" stroke="#141414" stroke-width="1.5"/><rect x="146" y="92" width="48" height="8" fill="#9aa3a8" stroke="#141414"/>
-      <circle cx="80" cy="96" r="10" fill="#c98d5a" stroke="#141414" stroke-width="1.5"/><path d="M70 94 a10 10 0 0 1 20 0 h3 v3 h-26 v-3z" fill="#fff" stroke="#141414"/>
-      <rect x="70" y="106" width="20" height="26" rx="5" fill="#ff7a00" stroke="#141414" stroke-width="1.5"/><path d="M74 132 v10 M86 132 v10" stroke="#1d3557" stroke-width="6"/>
-      <circle cx="160" cy="90" r="34" fill="rgba(20,20,20,.75)"/><path d="M150 74 L176 90 L150 106Z" fill="#fff"/>
-      <text x="16" y="24" font-family="Archivo,Inter,sans-serif" font-weight="800" font-size="16" fill="#141414">E01 · LIFTING OPERATIONS · 5:01</text>
-    </svg>
-  </div>
+  <div class="screen media" id="tplayer" data-yt="lxe3PMR0l-Y"><img src="https://i.ytimg.com/vi/lxe3PMR0l-Y/hqdefault.jpg" alt="SafeToon episode" onerror="this.remove()"><button class="play" aria-label="Play"></button></div>
 </div></section>
 
 <section class="band" id="about" data-pg="about"><div class="wrap about">
@@ -371,7 +363,9 @@ const UPDATES = [
 ];
 /* SAFETOON EPISODES: newest first */
 const EPISODES = [
- {no:"E01",len:"5:01",url:"https://www.youtube.com/@safetycartoon",t:{en:"Lifting Operations",az:"Yükqaldırma əməliyyatları",ru:"Грузоподъёмные операции"}}
+ {no:"E02",len:"5:02",yt:"PE6uQtVuyRQ",url:"https://www.youtube.com/watch?v=PE6uQtVuyRQ",t:{en:"Working at Height: Safety Rules",az:"Hündürlükdə iş: təhlükəsizlik qaydaları",ru:"Работы на высоте: правила безопасности"}},
+ {no:"E01",len:"5:02",yt:"lxe3PMR0l-Y",url:"https://www.youtube.com/watch?v=lxe3PMR0l-Y",t:{en:"Safe Lifting Operations: Eight Golden Rules",az:"Təhlükəsiz yükqaldırma: səkkiz qızıl qayda",ru:"Безопасные грузоподъёмные операции: восемь золотых правил"}},
+ {no:"Trailer",len:"1:12",yt:"Dik8DTTCbmI",url:"https://www.youtube.com/watch?v=Dik8DTTCbmI",t:{en:"SafeToon channel trailer",az:"SafeToon kanalının treyleri",ru:"Трейлер канала SafeToon"}}
 ];
 /* GUIDES: newest first, max 12. body = array of paragraphs per language. */
 const ARTICLES = [
@@ -400,7 +394,7 @@ function render() {
   document.getElementById("cv").innerHTML = CV[lang].map(t => `<li>${esc(t)}</li>`).join("");
   document.getElementById("steps").innerHTML = STEPS.map(s => `<li><b>${esc(s.t[lang])}</b>${esc(s.d[lang])}</li>`).join("");
   renderNews();
-  document.getElementById("eps").innerHTML = EPISODES.map(e => `<li><a href="${/^https:\/\//.test(e.url) ? esc(e.url) : "#"}"><b>${esc(e.no)} · ${esc(e.len)}</b><span>${esc(e.t[lang])}</span></a></li>`).join("");
+  document.getElementById("eps").innerHTML = EPISODES.map(e => `<li><a href="${/^https:\/\//.test(e.url) ? esc(e.url) : "#"}" data-yt="${e.yt || ""}"><b>${esc(e.no)} · ${esc(e.len)}</b><span>${esc(e.t[lang])}</span></a></li>`).join("");
   document.getElementById("lib").innerHTML = ARTICLES.slice(0, 12).map((a, i) => `<details${i === 0 ? " open" : ""}><summary>${esc(a.t[lang])}</summary><div class="meta">${esc(fmt(a.date))} · ${esc(a.min)} min</div><div class="body">${a.body[lang].map(x => `<p>${esc(x)}</p>`).join("")}</div></details>`).join("");
   renderDocs();
   const sel = document.getElementById("fs"), cur = sel.selectedIndex;
@@ -455,6 +449,14 @@ document.addEventListener("click", e => {
   m.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
 });
 
+document.getElementById("eps").addEventListener("click", e => {
+  const a = e.target.closest("a[data-yt]"); if (!a || !/^[\w-]{11}$/.test(a.dataset.yt)) return;
+  e.preventDefault();
+  document.querySelectorAll("#eps a").forEach(x => x.classList.toggle("on", x === a));
+  const m = document.getElementById("tplayer"); m.dataset.yt = a.dataset.yt;
+  m.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${a.dataset.yt}?autoplay=1&rel=0" title="SafeToon" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  m.scrollIntoView({behavior:"smooth", block:"center"});
+});
 let docFilter = "all";
 function renderDocs() {
   const u = UI[lang];
