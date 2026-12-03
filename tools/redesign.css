@@ -21,7 +21,7 @@ h3{font-size:19px;font-family:var(--text);font-weight:800;letter-spacing:-.01em}
 .band>.wrap>h2::before,.about h2::before{content:attr(data-n);position:absolute;top:0;left:0;font:700 13px/1 var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
 
 /* NAV */
-nav{background:rgba(11,12,14,.72);backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid rgba(255,255,255,.07);padding-block:14px}
+nav{background:rgba(11,12,14,.94);backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid rgba(255,255,255,.07);padding-block:14px}
 .brand{font:600 18px var(--disp);letter-spacing:-.02em}
 .brand i{width:30px;height:30px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 5px rgba(255,91,31,.18)}
 .brand i::after{border-color:#0B0C0E;inset:9px 8px 10px 8px}
