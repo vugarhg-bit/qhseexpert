@@ -632,7 +632,7 @@ h2{font-size:clamp(22px,2vw,30px)}
 
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.marquee div,.hero h1 .w,.hero .kicker::before{animation:none;opacity:1;transform:none}}
 </style>
-<script data-goatcounter="https://qhseexpert.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://qhseexpert.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script src="/assets/visits.js"></script>
 </head>
 <body>
 <nav><div class="wrap">
@@ -1140,7 +1140,7 @@ route();
   }
   var started=false, el=document.getElementById('stats');
   function go(){ if(started) return; started=true; run(); }
-  fetch('https://qhseexpert.goatcounter.com/counter/TOTAL.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(v){var n=parseInt(String(v.count||'0').replace(/[^0-9]/g,''),10);if(n>0){C.visits=n;document.getElementById('stVis').hidden=false;if(started)document.querySelector('[data-k=visits]').textContent=n;}}).catch(function(){});
+  (window.QEVisits||Promise.resolve(0)).then(function(n){if(n>0){C.visits=n;document.getElementById('stVis').hidden=false;if(started)document.querySelector('[data-k=visits]').textContent=n;}});
   addEventListener('hashchange',function(){ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:location.pathname+location.hash}); });
   fetch('/training/courses.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(c){C.courses=c.length;C.questions=c.reduce(function(s,x){return s+(x.questions||0)},0)}).catch(function(){}).then(function(){
     if('IntersectionObserver' in window){ new IntersectionObserver(function(es,o){ if(es[0].isIntersecting){ go(); o.disconnect(); } },{threshold:.3}).observe(el); } else go();
