@@ -1,0 +1,1655 @@
+{
+ "slug": "internal-audit-iso-19011",
+ "code": "QE-INA-01",
+ "title": "Internal Audit Basics (ISO 19011)",
+ "subtitle": "Planning, conducting, reporting and following up internal audits — course for QHSE staff, engineers and supervisors",
+ "summary": "Audit terms and the seven principles, risk-based audit programmes, audit plans and checklists, interviews and evidence, writing nonconformities, reports and follow-up.",
+ "duration": "1 h 40 min",
+ "status": "Approved",
+ "date": "2026-12-05",
+ "plan": {
+  "1": 4,
+  "2": 3,
+  "3": 3,
+  "4": 4,
+  "5": 4,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Internal Audit Basics (ISO 19011)",
+   "sub": "Planning, conducting and reporting internal management system audits",
+   "meta": "QHSE Expert · Course QE-INA-01",
+   "notes": "Welcome learners. Explain the course length and the 20-question exam. Ask who has taken part in an audit as auditor or auditee.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Auditor with checklist and magnifier\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"250\" y=\"70\" width=\"260\" height=\"380\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"270\" y=\"92\" width=\"143.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"270\" y=\"132\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"162\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"192\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"222\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"252\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"282\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"312\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"342\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"372\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><g transform=\"translate(150,540) scale(1.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"275\" y=\"142\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"275\" y=\"202\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"275\" y=\"262\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"275\" y=\"322\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#F5A623\"/><circle cx=\"400\" cy=\"380\" r=\"62\" fill=\"#F3F6F9\" fill-opacity=\".6\" stroke=\"#0E2F56\" stroke-width=\"16\"/><line x1=\"444.64\" y1=\"424.64\" x2=\"499.2\" y2=\"479.2\" stroke=\"#0E2F56\" stroke-width=\"24\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Explain what an internal audit is and the key audit terms",
+    "Apply the seven principles of auditing from ISO 19011",
+    "Contribute to a risk-based internal audit programme",
+    "Prepare an audit plan and useful working documents",
+    "Collect and verify evidence by interview, observation and records",
+    "Write clear findings, report them and follow up corrective action"
+   ],
+   "notes": "Learning objectives. Each one is tested in the final exam."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "What an audit is: terms and principles",
+     "20 min"
+    ],
+    [
+     "2",
+     "The internal audit programme",
+     "15 min"
+    ],
+    [
+     "3",
+     "Preparing an audit",
+     "15 min"
+    ],
+    [
+     "4",
+     "Conducting the audit and collecting evidence",
+     "20 min"
+    ],
+    [
+     "5",
+     "Findings, nonconformities and the report",
+     "20 min"
+    ],
+    [
+     "6",
+     "Follow-up, improvement and auditor competence",
+     "10 min"
+    ],
+    [
+     "—",
+     "Final exam: 20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Times are for online self-study (about 1 h 40 min plus the exam). This is an awareness course for internal auditors; it is not a lead auditor qualification."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — What an audit is: terms and principles",
+   "num": "01",
+   "notes": "Introduce the part and its learning goal."
+  },
+  {
+   "id": "def",
+   "layout": "statement",
+   "title": "An audit is a systematic, independent and documented process",
+   "sub": "It obtains objective evidence and evaluates it objectively to determine the extent to which the audit criteria are fulfilled (ISO 19011).",
+   "notes": "Definition from ISO 19011:2018, clause 3.1, as cited in the ERA terminology collection. ISO 19011:2026 (fourth edition, May 2026) keeps the same structure."
+  },
+  {
+   "id": "types",
+   "layout": "cards",
+   "title": "First, second and third party audits",
+   "cards": [
+    [
+     "First party",
+     "Internal audits done by, or on behalf of, the organization itself"
+    ],
+    [
+     "Second party",
+     "Audits by parties with an interest in the organization, e.g. a client auditing a contractor"
+    ],
+    [
+     "Third party",
+     "Audits by independent bodies, e.g. certification or regulatory audits"
+    ],
+    [
+     "This course",
+     "Focuses on internal (first party) audits of QHSE management systems"
+    ]
+   ],
+   "notes": "Source: ISO 19011:2018 clause 3.1, notes 1 and 2."
+  },
+  {
+   "id": "terms",
+   "layout": "table",
+   "title": "Key audit terms (ISO 19011)",
+   "head": [
+    "Term",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Audit criteria",
+     "Set of requirements used as a reference"
+    ],
+    [
+     "Objective evidence",
+     "Data supporting that something exists or is true"
+    ],
+    [
+     "Audit evidence",
+     "Records, statements of fact or other verifiable information"
+    ],
+    [
+     "Audit findings",
+     "Results of evaluating the evidence against the criteria"
+    ],
+    [
+     "Audit conclusion",
+     "Outcome of the audit after considering all findings"
+    ],
+    [
+     "Nonconformity",
+     "Non-fulfilment of a requirement"
+    ],
+    [
+     "Audit programme",
+     "Arrangements for a set of audits in a time frame"
+    ]
+   ],
+   "notes": "Wording summarised from ISO 19011:2018 clause 3 definitions (ERA terminology collection). Criteria can include policies, procedures, legal requirements and contracts."
+  },
+  {
+   "id": "clause92",
+   "layout": "cards",
+   "title": "Internal audit in the ISO management system standards",
+   "cards": [
+    [
+     "ISO 9001",
+     "Clause 9.2 Internal audit — kept in the 2026 edition, with 9.2.2 Internal audit programme"
+    ],
+    [
+     "ISO 14001",
+     "Clause 9.2 Internal audit of the environmental management system"
+    ],
+    [
+     "ISO 45001",
+     "Clause 9.2 Internal audit of the OH&S management system"
+    ],
+    [
+     "Common aim",
+     "Show whether the system conforms and is effectively implemented and maintained"
+    ]
+   ],
+   "notes": "All three follow the ISO harmonized structure. ISO 9001:2026 was published on 16 September 2026 and replaces ISO 9001:2015 (ISO news release; ANSI preview of the standard)."
+  },
+  {
+   "id": "principles",
+   "layout": "table",
+   "title": "The seven principles of auditing (ISO 19011 clause 4)",
+   "head": [
+    "Principle",
+    "In practice"
+   ],
+   "rows": [
+    [
+     "Integrity",
+     "Honest, diligent, responsible, impartial work"
+    ],
+    [
+     "Fair presentation",
+     "Report truthfully and accurately"
+    ],
+    [
+     "Due professional care",
+     "Apply diligence and judgement"
+    ],
+    [
+     "Confidentiality",
+     "Protect information obtained in the audit"
+    ],
+    [
+     "Independence",
+     "Be free from bias and conflict of interest"
+    ],
+    [
+     "Evidence-based approach",
+     "Reliable, reproducible conclusions from verifiable evidence"
+    ],
+    [
+     "Risk-based approach",
+     "Consider risks and opportunities in planning and conducting"
+    ]
+   ],
+   "notes": "ISO 19011:2026 clause 4.2–4.8 keeps these seven principles (ANSI preview table of contents)."
+  },
+  {
+   "id": "why",
+   "layout": "cards",
+   "title": "Why internal audits are worth doing",
+   "cards": [
+    [
+     "Find gaps early",
+     "Before a client, certification body or incident finds them"
+    ],
+    [
+     "Check reality",
+     "Compare what procedures say with what really happens on site"
+    ],
+    [
+     "Drive improvement",
+     "Findings feed corrective action and management review"
+    ],
+    [
+     "Share good practice",
+     "Recording good practice spreads what works across sites"
+    ]
+   ],
+   "notes": "ISO 19011 notes that findings can identify risks, opportunities for improvement and good practice."
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 1",
+   "q": "What do we compare audit evidence against to produce audit findings?",
+   "a": "The audit criteria — the set of requirements used as a reference.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — The internal audit programme",
+   "num": "02",
+   "notes": "Introduce the part and its learning goal."
+  },
+  {
+   "id": "prog-req",
+   "layout": "cards",
+   "title": "What ISO 9001 clause 9.2.2 expects",
+   "cards": [
+    [
+     "Programme",
+     "Plan audits with frequency, methods, responsibilities, planning and reporting"
+    ],
+    [
+     "Priorities",
+     "Consider the importance of processes, changes and the results of previous audits"
+    ],
+    [
+     "Each audit",
+     "Define criteria and scope; select auditors to ensure objectivity and impartiality"
+    ],
+    [
+     "Results",
+     "Report to relevant management, act without undue delay, keep documented information"
+    ]
+   ],
+   "notes": "Paraphrased from ISO 9001:2015 clause 9.2.2 a)–f). ISO 14001 and ISO 45001 contain equivalent requirements in clause 9.2.2.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Annual audit programme calendar by process and month\"><rect x=\"70\" y=\"90\" width=\"460\" height=\"420\" rx=\"20\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"70\" y=\"90\" width=\"460\" height=\"70\" rx=\"20\" fill=\"#0E2F56\"/><rect x=\"100\" y=\"190\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"170\" y=\"190\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"190\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"310\" y=\"190\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"380\" y=\"190\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"450\" y=\"190\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"100\" y=\"252\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"252\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"252\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"310\" y=\"252\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"380\" y=\"252\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"450\" y=\"252\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"100\" y=\"314\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"314\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"240\" y=\"314\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"310\" y=\"314\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"380\" y=\"314\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"450\" y=\"314\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"100\" y=\"376\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"376\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"240\" y=\"376\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"310\" y=\"376\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"380\" y=\"376\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"450\" y=\"376\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"100\" y=\"438\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"438\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"438\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"310\" y=\"438\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"380\" y=\"438\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"450\" y=\"438\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/></svg>"
+  },
+  {
+   "id": "iso19011-5",
+   "layout": "steps",
+   "title": "Managing the programme (ISO 19011 clause 5)",
+   "steps": [
+    [
+     "Objectives",
+     "Set what the programme must achieve, linked to the organization's needs"
+    ],
+    [
+     "Risks and opportunities",
+     "Identify what could make the programme fail or succeed"
+    ],
+    [
+     "Establish and implement",
+     "Scope, resources, auditors, schedule, methods"
+    ],
+    [
+     "Monitor, review, improve",
+     "Check the programme delivers and improve it"
+    ]
+   ],
+   "notes": "ISO 19011:2026 clause 5 \"Managing an audit programme\", including 5.3 on risks and opportunities."
+  },
+  {
+   "id": "risk-based",
+   "layout": "cards",
+   "title": "Deciding how often to audit",
+   "cards": [
+    [
+     "High risk",
+     "Processes with major hazards or customer impact are audited more often"
+    ],
+    [
+     "Change",
+     "New processes, sites, contracts or organisation changes trigger audits"
+    ],
+    [
+     "Past results",
+     "Repeated findings or incidents increase audit frequency"
+    ],
+    [
+     "Stable and good",
+     "Mature processes with good results can be audited less often"
+    ]
+   ],
+   "notes": "This is how the risk-based approach and clause 9.2.2 a) work in practice."
+  },
+  {
+   "id": "coverage",
+   "layout": "cards",
+   "title": "Covering the whole system",
+   "cards": [
+    [
+     "All clauses",
+     "Over the audit cycle, cover every requirement of the standard"
+    ],
+    [
+     "All processes",
+     "Operations, purchasing, design, maintenance, HR, management"
+    ],
+    [
+     "All locations",
+     "Head office, yards, sites, offshore installations, key contractors"
+    ],
+    [
+     "All shifts",
+     "Include night shifts and weekend work where they exist"
+    ]
+   ],
+   "notes": "Many organizations plan coverage over a one- or three-year cycle; set the cycle in your own procedure."
+  },
+  {
+   "id": "independence",
+   "layout": "cards",
+   "title": "Objectivity and impartiality",
+   "cards": [
+    [
+     "Rule",
+     "Auditors do not audit their own work"
+    ],
+    [
+     "Small teams",
+     "Swap auditors between departments or use an external auditor"
+    ],
+    [
+     "Conflicts",
+     "Declare relationships or interests that could bias the audit"
+    ],
+    [
+     "Behaviour",
+     "Base findings on evidence, not opinion or friendship"
+    ]
+   ],
+   "notes": "ISO 9001 9.2.2 c) requires auditors to be selected to ensure objectivity and impartiality. ISO 19011 principle 4.6 Independence."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 2",
+   "q": "A QA engineer wrote the welding procedure. Should she audit the welding process?",
+   "a": "No. Auditors should not audit their own work; choose another competent auditor to keep objectivity and impartiality.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Preparing an audit",
+   "num": "03",
+   "notes": "Introduce the part and its learning goal."
+  },
+  {
+   "id": "initiate",
+   "layout": "cards",
+   "title": "Starting the audit (ISO 19011 6.2)",
+   "cards": [
+    [
+     "Objectives",
+     "Why this audit — e.g. check implementation of the permit to work procedure"
+    ],
+    [
+     "Scope",
+     "Which processes, locations, shifts and time period are covered"
+    ],
+    [
+     "Criteria",
+     "Which standard clauses, procedures, legal and client requirements apply"
+    ],
+    [
+     "Contact",
+     "Agree dates, access, escorts and site induction with the auditee"
+    ]
+   ],
+   "notes": "ISO 19011:2026 clause 6.2 Initiating an audit."
+  },
+  {
+   "id": "docreview",
+   "layout": "cards",
+   "title": "Review documents before you go",
+   "cards": [
+    [
+     "Procedures",
+     "What the process should look like on paper"
+    ],
+    [
+     "Previous results",
+     "Earlier audit findings, NCRs and their corrective actions"
+    ],
+    [
+     "Performance data",
+     "KPIs, incidents, customer complaints, inspection results"
+    ],
+    [
+     "Risk assessments",
+     "Main hazards and controls the process depends on"
+    ]
+   ],
+   "notes": "Document review prepares you to ask the right questions on site; it is not the audit itself."
+  },
+  {
+   "id": "plan",
+   "layout": "steps",
+   "title": "The audit plan",
+   "steps": [
+    [
+     "Timetable",
+     "Dates, times, areas and people to be visited"
+    ],
+    [
+     "Roles",
+     "Audit team members, guides and observers"
+    ],
+    [
+     "Methods",
+     "On-site, remote or both; sampling approach"
+    ],
+    [
+     "Agreement",
+     "Share the plan with the auditee in advance"
+    ]
+   ],
+   "notes": "ISO 19011 clause 6.3.2 Preparing the audit plan. Keep the plan flexible for changes during the audit.",
+   "img": "permit"
+  },
+  {
+   "id": "checklists",
+   "layout": "cards",
+   "title": "Working documents and checklists",
+   "cards": [
+    [
+     "Purpose",
+     "Remind you what to check and record what you found"
+    ],
+    [
+     "Good questions",
+     "Based on requirements and risks, not only \"Is there a procedure?\""
+    ],
+    [
+     "Space for evidence",
+     "Record names, document numbers, dates and locations"
+    ],
+    [
+     "Stay flexible",
+     "Follow audit trails that the checklist did not foresee"
+    ]
+   ],
+   "notes": "ISO 19011 clause 6.3.4 Preparing documented information for the audit."
+  },
+  {
+   "id": "sampling",
+   "layout": "cards",
+   "title": "Sampling",
+   "cards": [
+    [
+     "Why",
+     "You cannot check every record, so you check a sample"
+    ],
+    [
+     "Choose well",
+     "Spread across time, shifts, people and types of work"
+    ],
+    [
+     "Be honest",
+     "A sample gives confidence, not certainty — report it that way"
+    ],
+    [
+     "Record it",
+     "Note what was sampled so others can repeat the check"
+    ]
+   ],
+   "notes": "ISO 19011 Annex A gives guidance on judgement-based and statistical sampling.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Selecting a sample of records to verify\"><rect x=\"90\" y=\"90\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"165\" y=\"90\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"90\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"315\" y=\"90\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"390\" y=\"90\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"465\" y=\"90\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"90\" y=\"165\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"165\" y=\"165\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"240\" y=\"165\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"315\" y=\"165\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"390\" y=\"165\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"465\" y=\"165\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"240\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"165\" y=\"240\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"240\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"315\" y=\"240\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"390\" y=\"240\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"465\" y=\"240\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"315\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"165\" y=\"315\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"315\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"315\" y=\"315\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"390\" y=\"315\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"465\" y=\"315\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"390\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"165\" y=\"390\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"390\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"315\" y=\"390\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"390\" y=\"390\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"465\" y=\"390\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"465\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"165\" y=\"465\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"465\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"315\" y=\"465\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"390\" y=\"465\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"465\" y=\"465\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#22B38F\"/><circle cx=\"440\" cy=\"420\" r=\"70\" fill=\"#F3F6F9\" fill-opacity=\".6\" stroke=\"#0E2F56\" stroke-width=\"16\"/><line x1=\"490.4\" y1=\"470.4\" x2=\"552.0\" y2=\"532.0\" stroke=\"#0E2F56\" stroke-width=\"24\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "safety-prep",
+   "layout": "bullets",
+   "title": "Prepare for site safety",
+   "items": [
+    "Complete the site induction and any required training",
+    "Wear the PPE required for every area in the audit plan",
+    "Agree an escort for process areas and restricted zones",
+    "Do not interfere with operations or touch equipment",
+    "Stop the audit and report if you see imminent danger"
+   ],
+   "notes": "Auditors must follow the same rules as everyone else on site."
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 3",
+   "q": "Name three things that the audit scope should define.",
+   "a": "Which processes, locations or activities, and the time period (and shifts) covered by the audit.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Conducting the audit and collecting evidence",
+   "num": "04",
+   "notes": "Introduce the part and its learning goal."
+  },
+  {
+   "id": "flow",
+   "layout": "steps",
+   "title": "Audit activities on the day",
+   "steps": [
+    [
+     "Opening meeting",
+     "Confirm scope, plan, methods, safety and communication"
+    ],
+    [
+     "Collect evidence",
+     "Interviews, observation and review of records"
+    ],
+    [
+     "Evaluate",
+     "Compare evidence with criteria to generate findings"
+    ],
+    [
+     "Closing meeting",
+     "Present findings and conclusions to the auditee"
+    ]
+   ],
+   "notes": "ISO 19011:2026 clause 6.4, including 6.4.8 Generating the audit findings and 6.4.9 Determining the audit conclusions.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Opening or closing meeting with the auditee\"><rect x=\"120\" y=\"360\" width=\"360\" height=\"40\" rx=\"14\" fill=\"#0E2F56\"/><rect x=\"150\" y=\"400\" width=\"20\" height=\"140\" fill=\"#0E2F56\"/><rect x=\"430\" y=\"400\" width=\"20\" height=\"140\" fill=\"#0E2F56\"/><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(110,540) scale(1.3)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(490,540) scale(1.3)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"200\" y=\"250\" width=\"90\" height=\"110\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"220\" y=\"272\" width=\"49.50000000000001\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"220\" y=\"312\" width=\"50\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"220\" y=\"342\" width=\"20\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"320\" y=\"250\" width=\"90\" height=\"110\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"340\" y=\"272\" width=\"49.50000000000001\" height=\"18\" rx=\"9\" fill=\"#22B38F\"/><rect x=\"340\" y=\"312\" width=\"50\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"340\" y=\"342\" width=\"20\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"210\" y=\"70\" width=\"180\" height=\"120\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M240 160 V130 M280 160 V110 M320 160 V140 M360 160 V100\" stroke=\"#22B38F\" stroke-width=\"16\"/></svg>"
+  },
+  {
+   "id": "evidence",
+   "layout": "cards",
+   "title": "Three sources of evidence",
+   "cards": [
+    [
+     "Interview",
+     "Ask the people who do the work how they do it"
+    ],
+    [
+     "Observation",
+     "Watch the activity, check the workplace and equipment"
+    ],
+    [
+     "Records",
+     "Permits, inspection reports, training records, calibration certificates"
+    ],
+    [
+     "Cross-check",
+     "Confirm what people say with records or observation"
+    ]
+   ],
+   "notes": "Audit evidence must be verifiable (ISO 19011 definition 3.9).",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Three sources of audit evidence: interviews, observation and records\"><path d=\"M300 140 L150 420 L450 420 Z\" fill=\"none\" stroke=\"#C9D3DE\" stroke-width=\"10\"/><circle cx=\"300\" cy=\"140\" r=\"92\" fill=\"#0E2F56\"/><circle cx=\"150\" cy=\"420\" r=\"92\" fill=\"#22B38F\"/><circle cx=\"450\" cy=\"420\" r=\"92\" fill=\"#F5A623\"/><circle cx=\"300\" cy=\"125\" r=\"22\" fill=\"#FFFFFF\"/><path d=\"M262 185 q38 -40 76 0\" fill=\"#FFFFFF\"/><ellipse cx=\"150\" cy=\"420\" rx=\"50\" ry=\"30\" fill=\"#FFFFFF\"/><circle cx=\"150\" cy=\"420\" r=\"18\" fill=\"#081B33\"/><rect x=\"420\" y=\"380\" width=\"60\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\"/><path d=\"M432 400 h36 M432 418 h36 M432 436 h24\" stroke=\"#C9D3DE\" stroke-width=\"6\"/></svg>"
+  },
+  {
+   "id": "questions",
+   "layout": "cards",
+   "title": "Asking good questions",
+   "cards": [
+    [
+     "Open questions",
+     "\"How do you…?\", \"Show me…\", \"What happens when…?\""
+    ],
+    [
+     "Closed questions",
+     "Use to confirm a fact: \"Is this the current revision?\""
+    ],
+    [
+     "Avoid",
+     "Leading questions, jargon, and arguing with the auditee"
+    ],
+    [
+     "Listen",
+     "Let people talk; take notes; summarise to check understanding"
+    ]
+   ],
+   "notes": "Interviewing guidance follows ISO 19011 Annex A."
+  },
+  {
+   "id": "trail",
+   "layout": "bullets",
+   "title": "Following an audit trail",
+   "items": [
+    "Start from a real output, e.g. a completed permit or a delivered pipe spool",
+    "Trace back: who did it, which procedure, which inputs and records",
+    "Check the links: training, calibration, approvals, inspections",
+    "Follow the trail across departments if the evidence leads there",
+    "Stay within scope; note issues outside scope for the programme manager"
+   ],
+   "notes": "Trails test the process approach: inputs, activities, outputs and controls."
+  },
+  {
+   "id": "process",
+   "layout": "cards",
+   "title": "Auditing a process, not only documents",
+   "cards": [
+    [
+     "Inputs and outputs",
+     "What comes in, what goes out, who receives it"
+    ],
+    [
+     "Resources",
+     "People, competence, equipment, environment"
+    ],
+    [
+     "Controls",
+     "Procedures, criteria, inspections, approvals"
+    ],
+    [
+     "Performance",
+     "KPIs, results, trends and how they are used"
+    ]
+   ],
+   "notes": "Effectiveness questions: does the process achieve its intended results?",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Auditor interviewing a worker at the place of work\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(190,540) scale(1.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(420,540) scale(1.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"20\" y=\"-176\" width=\"14\" height=\"60\" rx=\"7\" fill=\"#F28C28\" transform=\"rotate(20 27 -120)\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"230\" y=\"70\" width=\"150\" height=\"80\" rx=\"20\" fill=\"#0E2F56\"/><path d=\"M260 150 L250 182 L290 150 Z\" fill=\"#0E2F56\"/><circle cx=\"275\" cy=\"110\" r=\"9\" fill=\"#FFFFFF\"/><circle cx=\"305\" cy=\"110\" r=\"9\" fill=\"#FFFFFF\"/><circle cx=\"335\" cy=\"110\" r=\"9\" fill=\"#FFFFFF\"/><rect x=\"120\" y=\"300\" width=\"70\" height=\"90\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"5\"/></svg>"
+  },
+  {
+   "id": "remote",
+   "layout": "cards",
+   "title": "Remote and hybrid audits",
+   "cards": [
+    [
+     "When",
+     "Distant sites, travel limits, or document-heavy processes"
+    ],
+    [
+     "Prepare",
+     "Test the technology, agree file sharing and confidentiality"
+    ],
+    [
+     "Verify",
+     "Use live video of the workplace, not only shared documents"
+    ],
+    [
+     "Limits",
+     "Some activities still need on-site observation"
+    ]
+   ],
+   "notes": "ISO 19011:2026 expanded guidance on remote auditing methods and virtual locations, drawing on ISO/IEC TS 17012 (foreword of ISO 19011:2026).",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Remote audit by video link\"><rect x=\"80\" y=\"110\" width=\"440\" height=\"290\" rx=\"20\" fill=\"#081B33\"/><rect x=\"100\" y=\"130\" width=\"400\" height=\"250\" rx=\"10\" fill=\"#9AA9B8\"/><rect x=\"230\" y=\"400\" width=\"140\" height=\"30\" fill=\"#0E2F56\"/><rect x=\"170\" y=\"430\" width=\"260\" height=\"20\" rx=\"10\" fill=\"#0E2F56\"/><g transform=\"translate(300,380) scale(1.05)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><circle cx=\"470\" cy=\"160\" r=\"12\" fill=\"#D64545\"/></svg>"
+  },
+  {
+   "id": "notes",
+   "layout": "bullets",
+   "title": "Recording what you find",
+   "items": [
+    "Write facts: who, what, where, when, document numbers",
+    "Record good practice as well as problems",
+    "Separate evidence from your opinion",
+    "Confirm findings with the auditee during the audit, not only at the end",
+    "Keep notes confidential and secure"
+   ],
+   "notes": "Clear notes make the report fast and defensible."
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 4",
+   "q": "An operator tells you gas tests are always done before entry. How do you turn this into audit evidence?",
+   "a": "Verify it — check completed permits and gas test records, or observe a gas test.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Findings, nonconformities and the report",
+   "num": "05",
+   "notes": "Introduce the part and its learning goal."
+  },
+  {
+   "id": "finding-types",
+   "layout": "cards",
+   "title": "Types of audit findings",
+   "cards": [
+    [
+     "Conformity",
+     "Evidence shows the requirement is met"
+    ],
+    [
+     "Nonconformity",
+     "Evidence shows a requirement is not met"
+    ],
+    [
+     "Opportunity for improvement",
+     "Requirement met, but could be done better"
+    ],
+    [
+     "Good practice",
+     "Something worth sharing with other areas"
+    ]
+   ],
+   "notes": "ISO 19011 3.10 note: findings indicate conformity or nonconformity and can identify risks, opportunities for improvement or good practice."
+  },
+  {
+   "id": "write-nc",
+   "layout": "steps",
+   "title": "Writing a nonconformity statement",
+   "steps": [
+    [
+     "Requirement",
+     "Quote the clause, procedure or legal requirement not met"
+    ],
+    [
+     "Evidence",
+     "State the objective evidence: what, where, document numbers, dates"
+    ],
+    [
+     "Statement",
+     "Say clearly what is not fulfilled — no blame, no solution"
+    ],
+    [
+     "Agree",
+     "Confirm the facts with the auditee"
+    ]
+   ],
+   "notes": "A good nonconformity can be understood by someone who was not at the audit.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Audit report with requirement, evidence and finding\"><rect x=\"130\" y=\"70\" width=\"340\" height=\"440\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"150\" y=\"92\" width=\"187.00000000000003\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"150\" y=\"132\" width=\"300\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"162\" width=\"270\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"192\" width=\"240\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"222\" width=\"300\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"252\" width=\"270\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"282\" width=\"240\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"312\" width=\"300\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"342\" width=\"270\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"372\" width=\"240\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"402\" width=\"300\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"160\" width=\"300\" height=\"70\" rx=\"10\" fill=\"#D64545\" opacity=\".18\"/><rect x=\"160\" y=\"182\" width=\"10\" height=\"26\" fill=\"#D64545\"/><rect x=\"150\" y=\"250\" width=\"300\" height=\"70\" rx=\"10\" fill=\"#F5A623\" opacity=\".22\"/><rect x=\"160\" y=\"272\" width=\"10\" height=\"26\" fill=\"#F5A623\"/><rect x=\"150\" y=\"340\" width=\"300\" height=\"70\" rx=\"10\" fill=\"#22B38F\" opacity=\".22\"/><rect x=\"160\" y=\"362\" width=\"10\" height=\"26\" fill=\"#22B38F\"/></svg>"
+  },
+  {
+   "id": "nc-example",
+   "layout": "table",
+   "title": "Example nonconformity",
+   "head": [
+    "Element",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Requirement",
+     "Procedure QP-07 §5.2: gauges calibrated before use"
+    ],
+    [
+     "Evidence",
+     "Pressure gauge PG-114 in use at test bay 2"
+    ],
+    [
+     "",
+     "Calibration label expired; no current certificate found"
+    ],
+    [
+     "Statement",
+     "Measuring equipment in use without valid calibration"
+    ],
+    [
+     "Clause",
+     "ISO 9001 7.1.5 Monitoring and measuring resources"
+    ]
+   ],
+   "notes": "This is a training example, not a real case. Ask learners to improve a weak finding such as \"Calibration is poor\"."
+  },
+  {
+   "id": "grading",
+   "layout": "cards",
+   "title": "Major and minor nonconformities",
+   "cards": [
+    [
+     "Major",
+     "Affects the capability of the management system to achieve intended results"
+    ],
+    [
+     "Minor",
+     "Does not affect that capability"
+    ],
+    [
+     "Systemic",
+     "Several minors on the same requirement can show a systemic failure — a major"
+    ],
+    [
+     "Internal use",
+     "Use your own procedure's grading; many organisations follow these terms"
+    ]
+   ],
+   "notes": "Definitions from ISO/IEC 17021-1:2015 clauses 3.12 and 3.13, used by certification bodies. ISO 19011 does not require grading of internal findings."
+  },
+  {
+   "id": "closing",
+   "layout": "cards",
+   "title": "The closing meeting",
+   "cards": [
+    [
+     "Present",
+     "Findings and conclusions, in a way the auditee understands"
+    ],
+    [
+     "Explain",
+     "Sampling limits: the audit is based on a sample"
+    ],
+    [
+     "Discuss",
+     "Resolve differences of opinion; record any that remain"
+    ],
+    [
+     "Agree next steps",
+     "Timescales for correction and corrective action"
+    ]
+   ],
+   "notes": "ISO 19011 clause 6.4.10 Conducting the closing meeting."
+  },
+  {
+   "id": "report",
+   "layout": "cards",
+   "title": "The audit report",
+   "cards": [
+    [
+     "Basics",
+     "Objectives, scope, criteria, dates, auditee and audit team"
+    ],
+    [
+     "Findings",
+     "Nonconformities, opportunities and good practice with evidence"
+    ],
+    [
+     "Conclusion",
+     "Extent to which criteria are met and the system is effective"
+    ],
+    [
+     "Distribution",
+     "Sent to relevant management on time, kept as documented information"
+    ]
+   ],
+   "notes": "ISO 19011 clause 6.5 Preparing and distributing the audit report; ISO 9001 9.2.2 e) and f)."
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 5",
+   "q": "What three elements should a nonconformity statement contain?",
+   "a": "The requirement, the objective evidence, and a clear statement of what is not fulfilled.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — Follow-up, improvement and auditor competence",
+   "num": "06",
+   "notes": "Introduce the part and its learning goal."
+  },
+  {
+   "id": "followup",
+   "layout": "steps",
+   "title": "From finding to closure",
+   "steps": [
+    [
+     "Correction",
+     "Fix the problem found: calibrate the gauge, quarantine affected items"
+    ],
+    [
+     "Root cause",
+     "Find why it happened, using a structured method"
+    ],
+    [
+     "Corrective action",
+     "Remove the cause so it does not recur (ISO 9001 10.2)"
+    ],
+    [
+     "Verify",
+     "Check that actions were done and are effective before closing"
+    ]
+   ],
+   "notes": "ISO 19011 clause 6.7 Conducting audit follow-up. See also our NCR and CAPA course.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Audit, correct, verify and improve cycle\"><path d=\"M326 112 A190 190 0 0 1 488 274\" stroke=\"#0E2F56\" stroke-width=\"44\" fill=\"none\"/><circle cx=\"490\" cy=\"287\" r=\"26\" fill=\"#0E2F56\"/><path d=\"M488 326 A190 190 0 0 1 326 488\" stroke=\"#22B38F\" stroke-width=\"44\" fill=\"none\"/><circle cx=\"313\" cy=\"490\" r=\"26\" fill=\"#22B38F\"/><path d=\"M274 488 A190 190 0 0 1 112 326\" stroke=\"#F5A623\" stroke-width=\"44\" fill=\"none\"/><circle cx=\"110\" cy=\"313\" r=\"26\" fill=\"#F5A623\"/><path d=\"M112 274 A190 190 0 0 1 274 112\" stroke=\"#9AA9B8\" stroke-width=\"44\" fill=\"none\"/><circle cx=\"287\" cy=\"110\" r=\"26\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"300\" r=\"90\" fill=\"#F3F6F9\"/><path d=\"M262 300 l26 26 l52 -60\" stroke=\"#22B38F\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "mgmt-review",
+   "layout": "cards",
+   "title": "Using audit results",
+   "cards": [
+    [
+     "Management review",
+     "Audit results are an input to management review (clause 9.3)"
+    ],
+    [
+     "Trends",
+     "Look for repeated findings across sites and audits"
+    ],
+    [
+     "Programme",
+     "Adjust audit frequency and focus using the results"
+    ],
+    [
+     "Recognition",
+     "Share good practice and recognise teams that do well"
+    ]
+   ],
+   "notes": "ISO 9001, ISO 14001 and ISO 45001 list audit results among management review inputs."
+  },
+  {
+   "id": "competence",
+   "layout": "cards",
+   "title": "Auditor competence (ISO 19011 clause 7)",
+   "cards": [
+    [
+     "Knowledge",
+     "Audit principles and methods, the standard, the organisation's processes"
+    ],
+    [
+     "Technical",
+     "Enough knowledge of the work audited, e.g. welding, lifting, permits"
+    ],
+    [
+     "Behaviour",
+     "Ethical, open-minded, diplomatic, observant, decisive, culturally sensitive"
+    ],
+    [
+     "Evaluation",
+     "Competence is evaluated and maintained through audits and training"
+    ]
+   ],
+   "notes": "ISO 19011:2026 clause 7 Competence and evaluation of auditors. This course is awareness training, not a lead auditor certificate."
+  },
+  {
+   "id": "auditee",
+   "layout": "bullets",
+   "title": "Being a good auditee",
+   "items": [
+    "Be open — the audit is there to help the system work",
+    "Answer the question asked; show records, do not just describe them",
+    "Say \"I don't know, but I will find out\" rather than guess",
+    "Ask for clarification if a finding is not clear",
+    "Treat findings as information for improvement, not blame"
+   ],
+   "notes": "Many learners will be auditees more often than auditors."
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 6",
+   "q": "When can a corrective action from an internal audit be closed?",
+   "a": "When the action has been done and verified as effective in removing the cause.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "rules",
+   "layout": "rules",
+   "title": "Key rules for internal auditors",
+   "items": [
+    "Know the criteria before you audit",
+    "Never audit your own work",
+    "Follow site safety rules and wear the right PPE",
+    "Base every finding on verifiable evidence",
+    "Use open questions and listen",
+    "Record facts, not opinions",
+    "Write findings that anyone can understand",
+    "Report truthfully, including good practice",
+    "Follow up until actions are verified effective"
+   ],
+   "notes": "Review the rules with the group."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Evidence, not opinion",
+   "sub": "A good internal audit compares verified evidence with clear criteria and helps the organization improve before problems reach customers, workers or the environment.",
+   "notes": "Close the content part of the course."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Final exam",
+   "items": [
+    "20 questions chosen at random from the course question bank",
+    "Multiple choice: one correct answer per question",
+    "30 minutes; pass mark 80% (16 of 20)",
+    "Two attempts; review the course before the second attempt",
+    "Successful candidates receive a numbered certificate of completion"
+   ],
+   "notes": "Explain the exam rules."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you — audit to improve",
+   "sub": "Open the Exam tab to start your 20-question final exam.",
+   "notes": "Close the session and open the exam."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "According to ISO 19011, an audit is:",
+   "o": [
+    "An inspection of equipment by the manufacturer",
+    "A systematic, independent and documented process for obtaining and objectively evaluating evidence",
+    "A meeting to review KPIs",
+    "A risk assessment of a task"
+   ],
+   "a": 1,
+   "why": "This is the ISO 19011 definition of audit."
+  },
+  {
+   "part": 1,
+   "q": "An internal audit is also called a:",
+   "o": [
+    "First party audit",
+    "Second party audit",
+    "Third party audit",
+    "Regulatory audit"
+   ],
+   "a": 0,
+   "why": "Internal audits are first party audits conducted by or on behalf of the organization."
+  },
+  {
+   "part": 1,
+   "q": "A client auditing its contractor's quality system is a:",
+   "o": [
+    "First party audit",
+    "Third party audit",
+    "Second party audit",
+    "Self-assessment"
+   ],
+   "a": 2,
+   "why": "Second party audits are done by parties with an interest in the organization, such as clients."
+  },
+  {
+   "part": 1,
+   "q": "Audit criteria are:",
+   "o": [
+    "The findings written in the report",
+    "The auditor's personal opinion",
+    "The audit team members",
+    "The set of requirements used as a reference against which evidence is compared"
+   ],
+   "a": 3,
+   "why": "ISO 19011 defines audit criteria as the requirements used as a reference."
+  },
+  {
+   "part": 1,
+   "q": "Audit evidence must be:",
+   "o": [
+    "Relevant to the audit criteria and verifiable",
+    "Provided only by managers",
+    "Written in the procedure",
+    "Agreed by the certification body"
+   ],
+   "a": 0,
+   "why": "Evidence consists of records, statements of fact or other information relevant to the criteria and verifiable."
+  },
+  {
+   "part": 1,
+   "q": "Audit findings are:",
+   "o": [
+    "The list of documents reviewed",
+    "Results of evaluating the collected evidence against the audit criteria",
+    "Corrective actions agreed by the auditee",
+    "The audit plan"
+   ],
+   "a": 1,
+   "why": "Findings result from comparing evidence with criteria."
+  },
+  {
+   "part": 1,
+   "q": "The audit conclusion is:",
+   "o": [
+    "The first finding raised",
+    "The closing meeting attendance list",
+    "The outcome of the audit after considering the objectives and all findings",
+    "The corrective action plan"
+   ],
+   "a": 2,
+   "why": "ISO 19011 defines audit conclusion as the outcome after considering objectives and all findings."
+  },
+  {
+   "part": 1,
+   "q": "Which clause of ISO 9001, ISO 14001 and ISO 45001 covers internal audit?",
+   "o": [
+    "Clause 7.5",
+    "Clause 8.1",
+    "Clause 10.2",
+    "Clause 9.2"
+   ],
+   "a": 3,
+   "why": "Internal audit is clause 9.2 in all three standards."
+  },
+  {
+   "part": 1,
+   "q": "Which of these is one of the seven principles of auditing in ISO 19011?",
+   "o": [
+    "Evidence-based approach",
+    "Cost reduction",
+    "Zero findings",
+    "Speed"
+   ],
+   "a": 0,
+   "why": "The seven principles include the evidence-based approach."
+  },
+  {
+   "part": 1,
+   "q": "The ISO 19011 principle \"fair presentation\" means:",
+   "o": [
+    "Presenting findings in colour",
+    "Reporting truthfully and accurately",
+    "Giving every department the same number of findings",
+    "Presenting only positive findings"
+   ],
+   "a": 1,
+   "why": "Fair presentation is the obligation to report truthfully and accurately."
+  },
+  {
+   "part": 2,
+   "q": "Under ISO 9001 clause 9.2.2, the audit programme must take into account:",
+   "o": [
+    "Only the certification body's schedule",
+    "The importance of processes, changes and the results of previous audits",
+    "The auditors' holiday plans only",
+    "The number of employees only"
+   ],
+   "a": 1,
+   "why": "Clause 9.2.2 a) lists importance of processes, changes affecting the organization and previous audit results."
+  },
+  {
+   "part": 2,
+   "q": "Why should auditors not audit their own work?",
+   "o": [
+    "It takes too long",
+    "It is not allowed by the certification body's fees",
+    "To ensure objectivity and impartiality",
+    "Because they know too little about it"
+   ],
+   "a": 2,
+   "why": "ISO 9001 9.2.2 c) requires auditors to be selected to ensure objectivity and impartiality."
+  },
+  {
+   "part": 2,
+   "q": "A process had two serious incidents and repeated findings last year. What should happen to its audit frequency?",
+   "o": [
+    "It should be audited more often",
+    "It should be removed from the programme",
+    "No change",
+    "It should be audited only by the client"
+   ],
+   "a": 0,
+   "why": "A risk-based programme increases frequency where risk or poor results exist."
+  },
+  {
+   "part": 2,
+   "q": "Which ISO 19011 clause deals with managing an audit programme?",
+   "o": [
+    "Clause 4",
+    "Clause 6",
+    "Clause 7",
+    "Clause 5"
+   ],
+   "a": 3,
+   "why": "Clause 5 is \"Managing an audit programme\"."
+  },
+  {
+   "part": 2,
+   "q": "Internal audit results must be reported to:",
+   "o": [
+    "Only the auditor's file",
+    "Relevant management",
+    "The general public",
+    "Only the certification body"
+   ],
+   "a": 1,
+   "why": "ISO 9001 9.2.2 e) requires results to be reported to relevant management."
+  },
+  {
+   "part": 2,
+   "q": "In a small company, the only quality engineer wrote most procedures. A good way to keep audits impartial is to:",
+   "o": [
+    "Skip the internal audit",
+    "Let her audit her own procedures",
+    "Swap with another trained person or use an external auditor",
+    "Ask the client to approve findings"
+   ],
+   "a": 2,
+   "why": "Using a different trained auditor or an external one keeps objectivity."
+  },
+  {
+   "part": 2,
+   "q": "Which is the best way to cover night shifts in the audit programme?",
+   "o": [
+    "Ignore them; they follow the day procedures",
+    "Plan audits that include night and weekend work",
+    "Ask the night supervisor to send an email",
+    "Audit them only after an incident"
+   ],
+   "a": 1,
+   "why": "A programme should cover all shifts where work is carried out."
+  },
+  {
+   "part": 2,
+   "q": "ISO 9001 9.2.2 requires the organization to keep documented information as evidence of:",
+   "o": [
+    "The implementation of the audit programme and the audit results",
+    "The auditors' salaries",
+    "Only the major nonconformities",
+    "Only the closing meeting attendance"
+   ],
+   "a": 0,
+   "why": "Clause 9.2.2 f) requires documented information of programme implementation and results."
+  },
+  {
+   "part": 3,
+   "q": "The audit scope defines:",
+   "o": [
+    "Who will pay for the audit",
+    "The extent and boundaries: processes, locations, time period",
+    "The corrective actions",
+    "The auditee's KPIs"
+   ],
+   "a": 1,
+   "why": "Scope describes the extent and boundaries of the audit."
+  },
+  {
+   "part": 3,
+   "q": "What is the main purpose of reviewing documents before the audit?",
+   "o": [
+    "To complete the audit without visiting the site",
+    "To find spelling mistakes",
+    "To understand the process and prepare the right questions",
+    "To approve the procedures"
+   ],
+   "a": 2,
+   "why": "Document review prepares the auditor; it does not replace the on-site audit."
+  },
+  {
+   "part": 3,
+   "q": "An audit plan should normally be:",
+   "o": [
+    "Shared with the auditee in advance",
+    "Kept secret from the auditee",
+    "Written after the audit",
+    "Prepared by the auditee"
+   ],
+   "a": 0,
+   "why": "Sharing the plan lets the auditee arrange people and access."
+  },
+  {
+   "part": 3,
+   "q": "A good audit checklist question is:",
+   "o": [
+    "\"Is there a procedure?\"",
+    "\"Do you like the procedure?\"",
+    "\"Who wrote this?\"",
+    "\"Show me how the last three permits were gas tested and signed off.\""
+   ],
+   "a": 3,
+   "why": "Good questions ask for evidence of how requirements are met in practice."
+  },
+  {
+   "part": 3,
+   "q": "Why do auditors use sampling?",
+   "o": [
+    "To avoid finding problems",
+    "Because it is not practical to check every record",
+    "Because ISO forbids checking all records",
+    "To shorten the report"
+   ],
+   "a": 1,
+   "why": "Sampling is used because checking everything is impractical; it gives confidence, not certainty."
+  },
+  {
+   "part": 3,
+   "q": "A representative sample of permits should be:",
+   "o": [
+    "Spread across different dates, shifts and work types",
+    "Chosen by the auditee",
+    "All from the same day",
+    "Only the newest ones"
+   ],
+   "a": 0,
+   "why": "Spreading the sample gives a fairer picture of the process."
+  },
+  {
+   "part": 3,
+   "q": "During a site audit you see a worker at an unprotected edge. What should you do?",
+   "o": [
+    "Note it for the report and continue",
+    "Take a photo and leave",
+    "Stop and report the imminent danger at once",
+    "Wait for the closing meeting"
+   ],
+   "a": 2,
+   "why": "Safety comes first; imminent danger must be stopped and reported immediately."
+  },
+  {
+   "part": 3,
+   "q": "Which ISO 19011 clause covers initiating an audit?",
+   "o": [
+    "6.7",
+    "5.3",
+    "7.2",
+    "6.2"
+   ],
+   "a": 3,
+   "why": "Clause 6.2 is \"Initiating an audit\"."
+  },
+  {
+   "part": 4,
+   "q": "Which is NOT one of the three main ways of collecting audit evidence?",
+   "o": [
+    "Interviewing",
+    "Observing activities",
+    "Reviewing records",
+    "Assuming from experience"
+   ],
+   "a": 3,
+   "why": "Evidence comes from interviews, observation and records — not assumptions."
+  },
+  {
+   "part": 4,
+   "q": "Which question is an open question?",
+   "o": [
+    "\"How do you check the sling before a lift?\"",
+    "\"Did you check the sling?\"",
+    "\"Is this the current revision?\"",
+    "\"Are you trained?\""
+   ],
+   "a": 0,
+   "why": "Open questions invite explanation and give more evidence."
+  },
+  {
+   "part": 4,
+   "q": "An auditee says all welders are qualified. How do you treat this statement?",
+   "o": [
+    "Accept it as a conformity",
+    "Raise a nonconformity",
+    "Verify it against welder qualification records",
+    "Ignore it"
+   ],
+   "a": 2,
+   "why": "Statements should be verified with records or observation."
+  },
+  {
+   "part": 4,
+   "q": "What is the purpose of the opening meeting?",
+   "o": [
+    "To present the findings",
+    "To confirm the plan, scope, methods, safety and communication",
+    "To agree corrective actions",
+    "To sign the certificate"
+   ],
+   "a": 1,
+   "why": "The opening meeting confirms the arrangements for the audit."
+  },
+  {
+   "part": 4,
+   "q": "An audit trail is best described as:",
+   "o": [
+    "A list of auditors",
+    "Following evidence from an output back through the process and its records",
+    "The route walked around the site",
+    "The audit report distribution list"
+   ],
+   "a": 1,
+   "why": "Trails trace a real output through inputs, activities and records."
+  },
+  {
+   "part": 4,
+   "q": "During an audit you notice a problem outside the audit scope. You should:",
+   "o": [
+    "Raise a major nonconformity",
+    "Ignore it completely",
+    "Expand the audit without telling anyone",
+    "Note it and pass it to the audit programme manager or relevant management"
+   ],
+   "a": 3,
+   "why": "Stay within scope, but issues outside scope should be passed on."
+  },
+  {
+   "part": 4,
+   "q": "Which ISO 19011:2026 change concerns remote auditing?",
+   "o": [
+    "Remote audits are now forbidden",
+    "Expanded guidance on remote auditing methods and virtual locations",
+    "Remote audits replace all site visits",
+    "Only third party audits may be remote"
+   ],
+   "a": 1,
+   "why": "The 2026 edition expanded guidance on remote auditing, drawing on ISO/IEC TS 17012."
+  },
+  {
+   "part": 4,
+   "q": "Which behaviour should an auditor avoid during interviews?",
+   "o": [
+    "Taking notes",
+    "Summarising answers",
+    "Arguing with the auditee",
+    "Asking to see records"
+   ],
+   "a": 2,
+   "why": "Arguing damages communication; auditors should listen and stay objective."
+  },
+  {
+   "part": 4,
+   "q": "Auditing a process for effectiveness means checking:",
+   "o": [
+    "Only that the procedure exists",
+    "Only the signature on the procedure",
+    "Only the training matrix",
+    "Whether the process achieves its intended results"
+   ],
+   "a": 3,
+   "why": "Effectiveness is about achieving intended results, not only having documents."
+  },
+  {
+   "part": 4,
+   "q": "Why should findings be confirmed with the auditee during the audit?",
+   "o": [
+    "To avoid surprises and check the facts are correct",
+    "To let the auditee delete them",
+    "Because ISO requires the auditee to sign each note",
+    "To shorten the report"
+   ],
+   "a": 0,
+   "why": "Confirming facts early avoids misunderstandings and disputes at the closing meeting."
+  },
+  {
+   "part": 5,
+   "q": "An opportunity for improvement is raised when:",
+   "o": [
+    "A requirement is not met",
+    "The requirement is met but the practice could be improved",
+    "There is no evidence at all",
+    "The auditee disagrees"
+   ],
+   "a": 1,
+   "why": "OFIs relate to conforming practice that could be better."
+  },
+  {
+   "part": 5,
+   "q": "Which is the best nonconformity statement?",
+   "o": [
+    "\"Calibration is poor.\"",
+    "\"The QC team is careless.\"",
+    "\"Gauge PG-114 in use at test bay 2 had an expired calibration; QP-07 §5.2 requires calibration before use.\"",
+    "\"Buy a new gauge.\""
+   ],
+   "a": 2,
+   "why": "A good statement gives the requirement, objective evidence and what is not fulfilled."
+  },
+  {
+   "part": 5,
+   "q": "A nonconformity statement should NOT contain:",
+   "o": [
+    "Blame of individuals or the solution",
+    "The requirement",
+    "The objective evidence",
+    "The location"
+   ],
+   "a": 0,
+   "why": "Statements are factual; they do not blame people or prescribe solutions."
+  },
+  {
+   "part": 5,
+   "q": "In ISO/IEC 17021-1, a major nonconformity is one that:",
+   "o": [
+    "Is found by the lead auditor",
+    "Costs more than a set amount",
+    "Involves a contractor",
+    "Affects the capability of the management system to achieve the intended results"
+   ],
+   "a": 3,
+   "why": "This is the ISO/IEC 17021-1 definition of major nonconformity."
+  },
+  {
+   "part": 5,
+   "q": "Several minor nonconformities on the same requirement may:",
+   "o": [
+    "Be ignored",
+    "Show a systemic failure and be graded as a major",
+    "Cancel each other out",
+    "Be closed without action"
+   ],
+   "a": 1,
+   "why": "ISO/IEC 17021-1 notes that repeated minors can demonstrate a systemic failure."
+  },
+  {
+   "part": 5,
+   "q": "A finding where evidence shows the requirement is met is called:",
+   "o": [
+    "A nonconformity",
+    "An observation of failure",
+    "A conformity",
+    "A concession"
+   ],
+   "a": 2,
+   "why": "Findings indicate conformity or nonconformity."
+  },
+  {
+   "part": 5,
+   "q": "At the closing meeting the auditor should explain that:",
+   "o": [
+    "The audit was based on a sample of evidence",
+    "No other problems exist",
+    "The auditee must accept all findings without discussion",
+    "The report will not be issued"
+   ],
+   "a": 0,
+   "why": "Audits are based on samples, so there may be issues not found."
+  },
+  {
+   "part": 5,
+   "q": "Which item belongs in the audit report?",
+   "o": [
+    "Gossip heard during the audit",
+    "Objectives, scope, criteria, findings and conclusions",
+    "The auditor's personal views on staff",
+    "Draft notes that were not verified"
+   ],
+   "a": 1,
+   "why": "The report records objectives, scope, criteria, findings and conclusions."
+  },
+  {
+   "part": 5,
+   "q": "Recording good practice in an audit report helps to:",
+   "o": [
+    "Reduce the number of nonconformities",
+    "Avoid corrective action",
+    "Hide problems",
+    "Share what works with other areas"
+   ],
+   "a": 3,
+   "why": "Good practice can be shared across the organization."
+  },
+  {
+   "part": 5,
+   "q": "Which ISO 19011 clause covers preparing and distributing the audit report?",
+   "o": [
+    "6.2",
+    "5.5",
+    "6.5",
+    "7.6"
+   ],
+   "a": 2,
+   "why": "Clause 6.5 is preparing and distributing the audit report."
+  },
+  {
+   "part": 6,
+   "q": "Quarantining nonconforming items found during an audit is an example of:",
+   "o": [
+    "Correction",
+    "Corrective action",
+    "Preventive maintenance",
+    "Root cause analysis"
+   ],
+   "a": 0,
+   "why": "Correction deals with the nonconformity itself; corrective action removes its cause."
+  },
+  {
+   "part": 6,
+   "q": "Corrective action is action to:",
+   "o": [
+    "Fix the item only",
+    "Eliminate the cause of a nonconformity and prevent recurrence",
+    "Punish the person responsible",
+    "Close the audit quickly"
+   ],
+   "a": 1,
+   "why": "Corrective action removes the cause so the problem does not recur."
+  },
+  {
+   "part": 6,
+   "q": "Before an audit finding is closed, the auditor or manager should:",
+   "o": [
+    "Check only that a form was filled in",
+    "Wait one year",
+    "Verify that the action was done and is effective",
+    "Ask the auditee to self-close"
+   ],
+   "a": 2,
+   "why": "Follow-up verifies implementation and effectiveness of the actions."
+  },
+  {
+   "part": 6,
+   "q": "Internal audit results are an input to:",
+   "o": [
+    "The payroll process",
+    "The purchasing process only",
+    "Supplier invoicing",
+    "Management review"
+   ],
+   "a": 3,
+   "why": "Audit results are a management review input in ISO 9001, 14001 and 45001."
+  },
+  {
+   "part": 6,
+   "q": "Which ISO 19011 clause covers competence and evaluation of auditors?",
+   "o": [
+    "Clause 7",
+    "Clause 4",
+    "Clause 5",
+    "Clause 3"
+   ],
+   "a": 0,
+   "why": "Clause 7 is competence and evaluation of auditors."
+  },
+  {
+   "part": 6,
+   "q": "Which personal behaviour does ISO 19011 expect of auditors?",
+   "o": [
+    "Being stubborn and quick to judge",
+    "Being ethical, open-minded and observant",
+    "Avoiding conversation with workers",
+    "Focusing only on documents"
+   ],
+   "a": 1,
+   "why": "ISO 19011 lists desirable behaviours such as ethical, open-minded and observant."
+  }
+ ]
+}
