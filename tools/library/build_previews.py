@@ -33,7 +33,7 @@ def endpage(w,h,title,code,shown,total,fmt):
     lines=[title[:80],f'{code}  ·  you have seen {shown} of {total} page(s)','',
      'The full version includes:',f'  •  the complete editable {fmt} file,','  •  all sections, tables, flowcharts, registers and annexes,',
      '  •  placeholders for your company name, logo, people and sites,','  •  ready to adapt for ISO 9001 / 14001 / 45001 certification audits.','',
-     'Order this document or a complete template kit (from $200 per standard):','  qhseexpert.com/#documents   ·   qhseexpert.com/#kits','  WhatsApp +994 50 628 77 31   ·   vhasannov@hotmail.com','',
+     'Order this document or a complete template kit (from $200 per standard):','  qhseexpert.com/#documents   ·   qhseexpert.com/#kits','  WhatsApp +994 50 628 77 31   ·   info@qhseexpert.com','',
      'QHSE Expert — HSE, Quality & Compliance Solutions','Prepared by an ISO 9001 and ISO 45001 Lead Auditor with 25+ years in Quality and HSE.']
     for l in lines:
         if l.startswith('Order'): c.setFillColor(ORG); c.setFont('DVB',12)
