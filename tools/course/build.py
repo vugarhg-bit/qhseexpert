@@ -182,13 +182,44 @@ def build(c):
     out = ROOT / 'training' / c['slug'] / 'index.html'
     out.parent.mkdir(parents=True, exist_ok=True); out.write_text(t, encoding='utf-8')
 
-CARD = ('<article class="trcard course"><div class="trtop"><span class="tag promo">{status}</span><span class="trcode">{code}</span></div>'
-        '<h3>{title}</h3><p>{summary}</p>'
-        '<ul class="trfacts"><li><b>{slides}</b><span>slides</span></li><li><b>{duration}</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul>'
-        '<div class="cta"><a class="btn dark" href="/training/{slug}/">Start the course</a></div></article>')
+ICONS = {  # simple 24x24 stroke icons, matched by keywords in slug/title
+ 'height':'<path d="M7 21V3M17 21V3M7 7h10M7 12h10M7 17h10"/>',
+ 'permit':'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v3h6V3M9 12l2 2 4-4M9 17h6"/>',
+ 'confined':'<circle cx="12" cy="14" r="7"/><path d="M5 14h14M12 3v4M9 5h6"/>',
+ 'lifting':'<path d="M4 4h16M12 4v6M9 10h6l-1 4h-4zM12 14v3a2 2 0 1 0 2 2"/>',
+ 'electrical':'<path d="M13 2 5 14h6l-1 8 8-12h-6z"/>',
+ 'loto':'<path d="M13 2 5 14h6l-1 8 8-12h-6z"/>',
+ 'hot':'<path d="M12 22c4 0 7-3 7-7 0-5-4-7-5-12-2 3-6 5-6 10-1-1-2-2-2-4-1 2-1 3-1 6 0 4 3 7 7 7z"/>',
+ 'fire':'<path d="M12 22c4 0 7-3 7-7 0-5-4-7-5-12-2 3-6 5-6 10-1-1-2-2-2-4-1 2-1 3-1 6 0 4 3 7 7 7z"/>',
+ 'hazard':'<path d="M12 3 2 20h20zM12 10v4M12 17h.01"/>',
+ 'risk':'<path d="M12 3 2 20h20zM12 10v4M12 17h.01"/>',
+ 'excavation':'<path d="M3 20h18M6 20l3-8h6l3 8M14 4l-3 8M14 4l4 2"/>',
+ 'h2s':'<path d="M4 15a4 4 0 0 1 3-6 6 6 0 0 1 11 2 3.5 3.5 0 0 1-1 7H7a3 3 0 0 1-3-3zM9 21h.01M13 21h.01"/>',
+ 'gas':'<path d="M4 15a4 4 0 0 1 3-6 6 6 0 0 1 11 2 3.5 3.5 0 0 1-1 7H7a3 3 0 0 1-3-3z"/>',
+ 'incident':'<circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/>',
+ 'iso':'<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',
+ 'environment':'<path d="M5 21c0-9 6-15 15-16-1 9-7 15-15 16zM5 21l7-7"/>',
+}
+SHIELD = '<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>'
+def icon_for(c):
+    k = (c['slug'] + ' ' + c['title']).lower()
+    for w, path in ICONS.items():
+        if w in k: return path
+    return SHIELD
+
+CARD = ('<article class="trcard course"><a class="trlink" href="/training/{slug}/" aria-label="{title}"></a>'
+        '<div class="trhead"><i class="tric"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{icon}</svg></i>'
+        '<div><span class="trcode">{code}</span><h3>{title}</h3></div></div>'
+        '<p>{summary}</p>'
+        '<div class="trmeta"><span>{slides} slides</span><span>{duration}</span><span>20-question exam</span><span class="trgo">Start →</span></div></article>')
 
 def cards(cat):
-    return '\n'.join(CARD.format(**{k: e(str(v)) for k, v in c.items()}) for c in cat)
+    out = []
+    for c in cat:
+        d = {k: e(str(v)) for k, v in c.items()}
+        d['icon'] = icon_for(c)
+        out.append(CARD.format(**d))
+    return '\n'.join(out)
 
 def main():
     cat, bad = [], 0

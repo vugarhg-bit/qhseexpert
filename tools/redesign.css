@@ -301,6 +301,33 @@ h2{font-size:clamp(22px,2vw,30px)}
 .s1,.s2{opacity:.35}.s3{width:min(16vw,200px);right:-3vw;top:-3vw;opacity:.35}
 @media(max-width:1100px){.hgrid{grid-template-columns:1fr 1fr}.hgrid .hpanel{grid-column:1/-1}}
 @media(max-width:700px){.htop{grid-template-columns:1fr}.hside{align-items:flex-start}.hside .cta,.trust{justify-content:flex-start}.hgrid{grid-template-columns:1fr}}
+/* v6: icons, decoration, compact course cards */
+.sicon{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:rgba(255,91,31,.1);color:var(--acc);margin-bottom:14px}
+.sicon svg{width:22px;height:22px}
+.stats .sicon,.toon .sicon{background:rgba(255,91,31,.16)}
+.stic{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:rgba(255,91,31,.14);color:var(--acc);margin-bottom:6px}
+.stic svg{width:16px;height:16px}
+.band:not(.hero):not(.stats):not(.toon):not(.contact){background-image:radial-gradient(rgba(11,12,14,.07) 1px,transparent 1px);background-size:22px 22px;background-position:0 0}
+#how{background-image:none}
+.shead::after{content:"";display:block;width:48px;height:3px;border-radius:2px;background:var(--acc);margin-top:20px}
+.trgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))!important;gap:14px!important}
+.trcard{padding:18px!important;gap:10px!important;border-radius:16px!important}
+.trcard.course{position:relative;background:#fff;border:1px solid var(--line)}
+.trcard.course:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(11,12,14,.1);border-color:#0B0C0E}
+.trlink{position:absolute;inset:0;z-index:1;border-radius:inherit}
+.trhead{display:flex;gap:12px;align-items:flex-start}
+.tric{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:11px;background:#0B0C0E;color:var(--acc)}
+.tric svg{width:21px;height:21px}
+.trcard.course .trcode{display:block;font:700 10.5px var(--text);letter-spacing:.12em;color:var(--mute);margin-bottom:3px}
+.trcard.course h3{font:700 15.5px/1.25 var(--text)!important;letter-spacing:-.01em;margin:0}
+.trcard.course p{font-size:13px!important;line-height:1.5;color:var(--mute);margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.trmeta{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;align-items:center}
+.trmeta span{font-size:11.5px;font-weight:700;color:#3a3d44;background:var(--soft);border-radius:999px;padding:3px 9px}
+.trmeta .trgo{margin-left:auto;background:var(--acc);color:#0B0C0E}
+.trcard.team{padding:22px!important}
+.trcard.team h3{font-size:18px!important}
+.card .price{font-size:17px}.card .sign{width:48px;height:48px}
+.trcard.main::after{width:160px!important;height:160px!important;right:-60px!important;top:-60px!important;opacity:.6!important}
 /* REVEAL ON SCROLL */
 .rv{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}

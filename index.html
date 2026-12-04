@@ -494,6 +494,33 @@ h2{font-size:clamp(22px,2vw,30px)}
 .s1,.s2{opacity:.35}.s3{width:min(16vw,200px);right:-3vw;top:-3vw;opacity:.35}
 @media(max-width:1100px){.hgrid{grid-template-columns:1fr 1fr}.hgrid .hpanel{grid-column:1/-1}}
 @media(max-width:700px){.htop{grid-template-columns:1fr}.hside{align-items:flex-start}.hside .cta,.trust{justify-content:flex-start}.hgrid{grid-template-columns:1fr}}
+/* v6: icons, decoration, compact course cards */
+.sicon{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:rgba(255,91,31,.1);color:var(--acc);margin-bottom:14px}
+.sicon svg{width:22px;height:22px}
+.stats .sicon,.toon .sicon{background:rgba(255,91,31,.16)}
+.stic{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:rgba(255,91,31,.14);color:var(--acc);margin-bottom:6px}
+.stic svg{width:16px;height:16px}
+.band:not(.hero):not(.stats):not(.toon):not(.contact){background-image:radial-gradient(rgba(11,12,14,.07) 1px,transparent 1px);background-size:22px 22px;background-position:0 0}
+#how{background-image:none}
+.shead::after{content:"";display:block;width:48px;height:3px;border-radius:2px;background:var(--acc);margin-top:20px}
+.trgrid{grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))!important;gap:14px!important}
+.trcard{padding:18px!important;gap:10px!important;border-radius:16px!important}
+.trcard.course{position:relative;background:#fff;border:1px solid var(--line)}
+.trcard.course:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(11,12,14,.1);border-color:#0B0C0E}
+.trlink{position:absolute;inset:0;z-index:1;border-radius:inherit}
+.trhead{display:flex;gap:12px;align-items:flex-start}
+.tric{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:11px;background:#0B0C0E;color:var(--acc)}
+.tric svg{width:21px;height:21px}
+.trcard.course .trcode{display:block;font:700 10.5px var(--text);letter-spacing:.12em;color:var(--mute);margin-bottom:3px}
+.trcard.course h3{font:700 15.5px/1.25 var(--text)!important;letter-spacing:-.01em;margin:0}
+.trcard.course p{font-size:13px!important;line-height:1.5;color:var(--mute);margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.trmeta{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;align-items:center}
+.trmeta span{font-size:11.5px;font-weight:700;color:#3a3d44;background:var(--soft);border-radius:999px;padding:3px 9px}
+.trmeta .trgo{margin-left:auto;background:var(--acc);color:#0B0C0E}
+.trcard.team{padding:22px!important}
+.trcard.team h3{font-size:18px!important}
+.card .price{font-size:17px}.card .sign{width:48px;height:48px}
+.trcard.main::after{width:160px!important;height:160px!important;right:-60px!important;top:-60px!important;opacity:.6!important}
 /* REVEAL ON SCROLL */
 .rv{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
@@ -533,23 +560,25 @@ h2{font-size:clamp(22px,2vw,30px)}
 <div class="marquee" data-pg="home" aria-hidden="true"><div><span>ISO 45001</span> <span>ISO 9001</span> <span>ISO 14001</span> <span>HSE management systems</span> <span>QAQC · ITP</span> <span>Risk assessment</span> <span>Permit to work</span> <span>SafeToon films</span> <span>HSE training</span><span>ISO 45001</span> <span>ISO 9001</span> <span>ISO 14001</span> <span>HSE management systems</span> <span>QAQC · ITP</span> <span>Risk assessment</span> <span>Permit to work</span> <span>SafeToon films</span> <span>HSE training</span></div></div>
 <section class="band stats" id="stats" data-pg="home"><div class="wrap split">
   <div class="shead">
+    <i class="sicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></i>
     <h2 data-i="stT">QHSE Expert in numbers</h2>
     <p class="lead" data-i="stP">Live figures from this site. They grow every day as new courses, documents and news are added.</p>
   </div>
   <div class="sbody">
     <div class="stgrid">
-      <a class="st" href="#training"><b data-k="courses">0</b><span data-i="st1">online courses</span></a>
-      <a class="st" href="#training"><b data-k="questions">0</b><span data-i="st2">exam questions</span></a>
-      <a class="st" href="#documents"><b data-k="docs">0</b><span data-i="st3">documents in the library</span></a>
-      <a class="st" href="#news"><b data-k="news">0</b><span data-i="st4">HSE news and lessons</span></a>
-      <a class="st" href="#safetoon"><b data-k="films">0</b><span data-i="st5">SafeToon films</span></a>
-      <a class="st" id="stVis" href="https://qhseexpert.goatcounter.com/" hidden><b data-k="visits">0</b><span data-i="st7">site visits</span></a>
-      <a class="st" href="#about"><b data-k="years">25+</b><span data-i="st6">years in Quality and HSE</span></a>
+      <a class="st" href="#training"><i class="stic stic-courses" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5"/></svg></i><b data-k="courses">0</b><span data-i="st1">online courses</span></a>
+      <a class="st" href="#training"><i class="stic stic-questions" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.7M12 17h.01"/></svg></i><b data-k="questions">0</b><span data-i="st2">exam questions</span></a>
+      <a class="st" href="#documents"><i class="stic stic-docs" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5"/></svg></i><b data-k="docs">0</b><span data-i="st3">documents in the library</span></a>
+      <a class="st" href="#news"><i class="stic stic-news" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2"/></svg></i><b data-k="news">0</b><span data-i="st4">HSE news and lessons</span></a>
+      <a class="st" href="#safetoon"><i class="stic stic-films" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></i><b data-k="films">0</b><span data-i="st5">SafeToon films</span></a>
+      <a class="st" id="stVis" href="https://qhseexpert.goatcounter.com/" hidden><i class="stic stic-visits" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></i><b data-k="visits">0</b><span data-i="st7">site visits</span></a>
+      <a class="st" href="#about"><i class="stic stic-years" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></i><b data-k="years">25+</b><span data-i="st6">years in Quality and HSE</span></a>
     </div>
   </div>
 </div></section>
 <section class="band" id="hnews" data-pg="home"><div class="wrap split">
   <div class="shead">
+    <i class="sicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5M8 16h3"/></svg></i>
     <h2 data-i="nHomeT">Latest HSE news and lessons</h2>
   </div>
   <div class="sbody">
@@ -560,6 +589,7 @@ h2{font-size:clamp(22px,2vw,30px)}
 
 <section class="band" id="services" data-pg="home services"><div class="wrap split">
   <div class="shead">
+    <i class="sicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg></i>
     <h2 data-i="sT">What I do</h2>
     <p class="lead" data-i="sP">Four services that can be ordered separately or together. Every price is fixed in a written proposal before work starts.</p>
   </div>
@@ -570,6 +600,7 @@ h2{font-size:clamp(22px,2vw,30px)}
 
 <section class="band" id="documents" data-pg="documents"><div class="wrap split">
   <div class="shead">
+    <i class="sicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg></i>
     <h2 data-i="dT">Document library</h2>
     <p class="lead" data-i="dP">Real HSE, QMS and QAQC documents from a completed implementation, made generic. Download a free PDF sample of any document. The full editable Word version is sent after payment.</p>
   </div>
@@ -582,6 +613,7 @@ h2{font-size:clamp(22px,2vw,30px)}
 
 <section class="band" id="kits" data-pg="kits"><div class="wrap split">
   <div class="shead">
+    <i class="sicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8 12 3 3 8v8l9 5 9-5z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg></i>
     <h2 data-i="kT">HSE, QMS and QAQC template kits</h2>
     <p class="lead" data-i="kP">Ready-to-edit Word and Excel documents in English, built from a real implementation at a manufacturing and electrical installation company and made generic. Replace the yellow fields with your own data and the system is ready for review.</p>
   </div>
@@ -596,21 +628,22 @@ h2{font-size:clamp(22px,2vw,30px)}
 
 <section class="band" id="training" data-pg="home training"><div class="wrap split">
   <div class="shead">
+    <i class="sicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-5 9 5-9 5z"/><path d="M7 11v5c3 2 7 2 10 0v-5M21 9v6"/></svg></i>
     <h2 data-i="trT">Online training and certification</h2>
     <p class="lead" data-i="trP">Self-study courses with a final exam and a numbered certificate that employers can check online. Built from real site practice and international standards.</p>
   </div>
   <div class="sbody">
     <div class="trgrid">
       <!--COURSES-->
-<article class="trcard course"><div class="trtop"><span class="tag promo">Approved</span><span class="trcode">QE-PTW-01</span></div><h3>Permit to Work</h3><p>What a permit is for, work that needs a permit, roles and signatures, the permit life cycle, isolations, gas tests and interacting work, monitoring and audit.</p><ul class="trfacts"><li><b>54</b><span>slides</span></li><li><b>1 h 35 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/permit-to-work/">Start the course</a></div></article>
-<article class="trcard course"><div class="trtop"><span class="tag promo">Approved</span><span class="trcode">QE-LOTO-01</span></div><h3>Electrical Safety and Lockout/Tagout (LOTO)</h3><p>Shock, burns and arc flash, live-work rules, portable equipment and RCDs, hazardous energy sources, the lockout/tagout sequence, proving dead, group lockout, shift change, lock removal and restoring energy.</p><ul class="trfacts"><li><b>55</b><span>slides</span></li><li><b>1 h 35 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/electrical-safety-loto/">Start the course</a></div></article>
-<article class="trcard course"><div class="trtop"><span class="tag promo">Approved</span><span class="trcode">QE-LFT-01</span></div><h3>Lifting Operations and Rigging</h3><p>Lift planning, load weight and crane duty, thorough examination and sling inspection, hitches and sling angles, exclusion zones, signals, power lines and stop-work.</p><ul class="trfacts"><li><b>60</b><span>slides</span></li><li><b>1 h 40 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/lifting-operations-rigging/">Start the course</a></div></article>
-<article class="trcard course"><div class="trtop"><span class="tag promo">Approved</span><span class="trcode">QE-HSA-01</span></div><h3>H2S Awareness</h3><p>H2S properties and where it occurs, health effects by concentration, exposure limits, gas detection, isolation, permits, ventilation, respiratory protection, alarm response, escape, rescue and CSB lessons.</p><ul class="trfacts"><li><b>57</b><span>slides</span></li><li><b>1 h 35 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/h2s-awareness/">Start the course</a></div></article>
-<article class="trcard course"><div class="trtop"><span class="tag promo">Approved</span><span class="trcode">QE-HOT-01</span></div><h3>Hot Work and Fire Prevention</h3><p>Hot work hazards and CSB lessons, alternatives and the hot work permit, the 35 ft rule, tanks and containers, gas testing, fire watch, oxy-fuel equipment and flashback arresters, contractor supervision.</p><ul class="trfacts"><li><b>55</b><span>slides</span></li><li><b>1 h 35 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/hot-work-fire-prevention/">Start the course</a></div></article>
-<article class="trcard course"><div class="trtop"><span class="tag promo">Approved</span><span class="trcode">QE-HIRA-01</span></div><h3>Hazard Identification and Risk Assessment</h3><p>Hazard and risk, sources of hazard information, routine, non-routine and emergency work, who might be harmed, likelihood and severity, risk matrices, the hierarchy of controls, job hazard analysis, point-of-work checks, recording and review.</p><ul class="trfacts"><li><b>54</b><span>slides</span></li><li><b>1 h 35 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/hazard-identification-risk-assessment/">Start the course</a></div></article>
-<article class="trcard course"><div class="trtop"><span class="tag promo">Approved</span><span class="trcode">QE-EXC-01</span></div><h3>Excavation and Trenching</h3><p>Excavation hazards, planning and buried services, overhead lines, sloping, benching, shoring and shields, access and egress, spoil and plant, atmosphere and water, inspection and emergencies.</p><ul class="trfacts"><li><b>57</b><span>slides</span></li><li><b>1 h 35 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/excavation-trenching/">Start the course</a></div></article>
-<article class="trcard course"><div class="trtop"><span class="tag promo">Approved</span><span class="trcode">QE-CSE-01</span></div><h3>Confined Space Entry</h3><p>Confined space definitions, atmospheric and physical hazards, isolation and entry permits, gas testing and ventilation, entrant, attendant and supervisor duties, rescue.</p><ul class="trfacts"><li><b>53</b><span>slides</span></li><li><b>1 h 35 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/confined-space-entry/">Start the course</a></div></article>
-<article class="trcard course"><div class="trtop"><span class="tag promo">Pilot</span><span class="trcode">QE-WAH-01</span></div><h3>Work at Height Safety</h3><p>Planning and the hierarchy of control, ladders, scaffolds, towers and MEWPs, personal fall protection, edges and openings, rescue.</p><ul class="trfacts"><li><b>57</b><span>slides</span></li><li><b>1 h 45 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/work-at-height/">Start the course</a></div></article>
+<article class="trcard course"><a class="trlink" href="/training/permit-to-work/" aria-label="Permit to Work"></a><div class="trhead"><i class="tric"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3v3h6V3M9 12l2 2 4-4M9 17h6"/></svg></i><div><span class="trcode">QE-PTW-01</span><h3>Permit to Work</h3></div></div><p>What a permit is for, work that needs a permit, roles and signatures, the permit life cycle, isolations, gas tests and interacting work, monitoring and audit.</p><div class="trmeta"><span>54 slides</span><span>1 h 35 min</span><span>20-question exam</span><span class="trgo">Start →</span></div></article>
+<article class="trcard course"><a class="trlink" href="/training/electrical-safety-loto/" aria-label="Electrical Safety and Lockout/Tagout (LOTO)"></a><div class="trhead"><i class="tric"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 5 14h6l-1 8 8-12h-6z"/></svg></i><div><span class="trcode">QE-LOTO-01</span><h3>Electrical Safety and Lockout/Tagout (LOTO)</h3></div></div><p>Shock, burns and arc flash, live-work rules, portable equipment and RCDs, hazardous energy sources, the lockout/tagout sequence, proving dead, group lockout, shift change, lock removal and restoring energy.</p><div class="trmeta"><span>55 slides</span><span>1 h 35 min</span><span>20-question exam</span><span class="trgo">Start →</span></div></article>
+<article class="trcard course"><a class="trlink" href="/training/lifting-operations-rigging/" aria-label="Lifting Operations and Rigging"></a><div class="trhead"><i class="tric"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16M12 4v6M9 10h6l-1 4h-4zM12 14v3a2 2 0 1 0 2 2"/></svg></i><div><span class="trcode">QE-LFT-01</span><h3>Lifting Operations and Rigging</h3></div></div><p>Lift planning, load weight and crane duty, thorough examination and sling inspection, hitches and sling angles, exclusion zones, signals, power lines and stop-work.</p><div class="trmeta"><span>60 slides</span><span>1 h 40 min</span><span>20-question exam</span><span class="trgo">Start →</span></div></article>
+<article class="trcard course"><a class="trlink" href="/training/h2s-awareness/" aria-label="H2S Awareness"></a><div class="trhead"><i class="tric"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15a4 4 0 0 1 3-6 6 6 0 0 1 11 2 3.5 3.5 0 0 1-1 7H7a3 3 0 0 1-3-3zM9 21h.01M13 21h.01"/></svg></i><div><span class="trcode">QE-HSA-01</span><h3>H2S Awareness</h3></div></div><p>H2S properties and where it occurs, health effects by concentration, exposure limits, gas detection, isolation, permits, ventilation, respiratory protection, alarm response, escape, rescue and CSB lessons.</p><div class="trmeta"><span>57 slides</span><span>1 h 35 min</span><span>20-question exam</span><span class="trgo">Start →</span></div></article>
+<article class="trcard course"><a class="trlink" href="/training/hot-work-fire-prevention/" aria-label="Hot Work and Fire Prevention"></a><div class="trhead"><i class="tric"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4 0 7-3 7-7 0-5-4-7-5-12-2 3-6 5-6 10-1-1-2-2-2-4-1 2-1 3-1 6 0 4 3 7 7 7z"/></svg></i><div><span class="trcode">QE-HOT-01</span><h3>Hot Work and Fire Prevention</h3></div></div><p>Hot work hazards and CSB lessons, alternatives and the hot work permit, the 35 ft rule, tanks and containers, gas testing, fire watch, oxy-fuel equipment and flashback arresters, contractor supervision.</p><div class="trmeta"><span>55 slides</span><span>1 h 35 min</span><span>20-question exam</span><span class="trgo">Start →</span></div></article>
+<article class="trcard course"><a class="trlink" href="/training/hazard-identification-risk-assessment/" aria-label="Hazard Identification and Risk Assessment"></a><div class="trhead"><i class="tric"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20zM12 10v4M12 17h.01"/></svg></i><div><span class="trcode">QE-HIRA-01</span><h3>Hazard Identification and Risk Assessment</h3></div></div><p>Hazard and risk, sources of hazard information, routine, non-routine and emergency work, who might be harmed, likelihood and severity, risk matrices, the hierarchy of controls, job hazard analysis, point-of-work checks, recording and review.</p><div class="trmeta"><span>54 slides</span><span>1 h 35 min</span><span>20-question exam</span><span class="trgo">Start →</span></div></article>
+<article class="trcard course"><a class="trlink" href="/training/excavation-trenching/" aria-label="Excavation and Trenching"></a><div class="trhead"><i class="tric"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M6 20l3-8h6l3 8M14 4l-3 8M14 4l4 2"/></svg></i><div><span class="trcode">QE-EXC-01</span><h3>Excavation and Trenching</h3></div></div><p>Excavation hazards, planning and buried services, overhead lines, sloping, benching, shoring and shields, access and egress, spoil and plant, atmosphere and water, inspection and emergencies.</p><div class="trmeta"><span>57 slides</span><span>1 h 35 min</span><span>20-question exam</span><span class="trgo">Start →</span></div></article>
+<article class="trcard course"><a class="trlink" href="/training/confined-space-entry/" aria-label="Confined Space Entry"></a><div class="trhead"><i class="tric"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="14" r="7"/><path d="M5 14h14M12 3v4M9 5h6"/></svg></i><div><span class="trcode">QE-CSE-01</span><h3>Confined Space Entry</h3></div></div><p>Confined space definitions, atmospheric and physical hazards, isolation and entry permits, gas testing and ventilation, entrant, attendant and supervisor duties, rescue.</p><div class="trmeta"><span>53 slides</span><span>1 h 35 min</span><span>20-question exam</span><span class="trgo">Start →</span></div></article>
+<article class="trcard course"><a class="trlink" href="/training/work-at-height/" aria-label="Work at Height Safety"></a><div class="trhead"><i class="tric"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 21V3M17 21V3M7 7h10M7 12h10M7 17h10"/></svg></i><div><span class="trcode">QE-WAH-01</span><h3>Work at Height Safety</h3></div></div><p>Planning and the hierarchy of control, ladders, scaffolds, towers and MEWPs, personal fall protection, edges and openings, rescue.</p><div class="trmeta"><span>57 slides</span><span>1 h 45 min</span><span>20-question exam</span><span class="trgo">Start →</span></div></article>
 <!--/COURSES-->
       <article class="trcard main team">
         <h3 data-i="trC2">Training for your team</h3>
@@ -638,6 +671,7 @@ h2{font-size:clamp(22px,2vw,30px)}
 
 <section class="band" id="how" style="background:var(--soft)" data-pg="home services about"><div class="wrap split">
   <div class="shead">
+    <i class="sicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h4v4H4zM10 14h4v4h-4zM16 6h4v4h-4zM8 8h8M12 10v4"/></svg></i>
     <h2 data-i="wT">How we work</h2>
   </div>
   <div class="sbody">
@@ -647,6 +681,7 @@ h2{font-size:clamp(22px,2vw,30px)}
 
 <section class="band" id="news" data-pg="news"><div class="wrap split">
   <div class="shead">
+    <i class="sicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5M8 16h3"/></svg></i>
     <h2 data-i="nT">HSE news and lessons learned</h2>
     <p class="lead" data-i="nP">Major incidents of today and from history, standard updates and practical tips, each with a lesson you can apply on your own site.</p>
   </div>
@@ -659,6 +694,7 @@ h2{font-size:clamp(22px,2vw,30px)}
 
 <section class="band" id="library" data-pg="guides"><div class="wrap split">
   <div class="shead">
+    <i class="sicon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6a2 2 0 0 1 2 2v14a2 2 0 0 0-2-2H4zM20 4h-6a2 2 0 0 0-2 2v14a2 2 0 0 1 2-2h6z"/></svg></i>
     <h2 data-i="lT">Practical guides</h2>
     <p class="lead" data-i="lP">Longer guides on HSE, QMS and QAQC systems and site safety, written from real audits and site work. A new guide every week.</p>
   </div>
@@ -751,6 +787,7 @@ const DOCS = [{"code": "HSE-M-01","title": "HSE Management System Manual ISO 450
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let lang = "en";
 try { const s = localStorage.getItem("vh-lang"); if (s && UI[s]) lang = s; } catch (e) {}
+const SVC_IC = {"DOC":'<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/>',"QMS":'<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',"▶":'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/>',"HSE":'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>'};
 window.QE_DATA = () => ({lang, UPDATES, UI});
 window.QE_COUNTS = {docs: DOCS.length, news: UPDATES.length, films: EPISODES.length};
 const fmt = d => { const [y,m,dd] = d.split("-").map(Number); return new Date(y, m-1, dd).toLocaleDateString(lang === "az" ? "az-Latn-AZ" : lang, {day:"numeric", month:"short", year:"numeric"}); };
@@ -760,7 +797,7 @@ function render() {
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-i]").forEach(el => { const k = el.dataset.i; if (u[k]) el.textContent = u[k]; });
   document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === lang));
-  document.getElementById("svc").innerHTML = SERVICES.map(s => `<article class="card"><div class="sign" style="background:${s.c}"><b style="font:700 ${s.ic.length > 2 ? 13 : 20}px Archivo,sans-serif">${esc(s.ic)}</b></div><h3>${esc(s.t[lang])}</h3><p>${esc(s.d[lang])}</p><div class="price">${esc(s.price ? s.price[lang] : u.onReq)}</div><a class="more" href="${esc(s.href || "#contact")}">${esc(u.more)} →</a></article>`).join("");
+  document.getElementById("svc").innerHTML = SERVICES.map(s => `<article class="card"><div class="sign" style="background:${s.c}">${SVC_IC[s.ic] ? `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${SVC_IC[s.ic]}</svg>` : `<b style="font:700 ${s.ic.length > 2 ? 13 : 20}px Archivo,sans-serif">${esc(s.ic)}</b>`}</div><h3>${esc(s.t[lang])}</h3><p>${esc(s.d[lang])}</p><div class="price">${esc(s.price ? s.price[lang] : u.onReq)}</div><a class="more" href="${esc(s.href || "#contact")}">${esc(u.more)} →</a></article>`).join("");
   document.getElementById("tiers").innerHTML = TIERS.map(t => { const pr = typeof t.price === "string" ? t.price : t.price[lang]; return `<article class="tier${t.hot ? " hot" : ""}">${t.hot ? `<span class="tag promo">${esc(UI[lang].tierHot)}</span>` : ""}<h4>${esc(t.name[lang])}</h4><p class="tp"><b>${esc(pr)}</b><span>${esc(t.unit[lang])}</span></p><ul>${t.items[lang].map(i => `<li>${esc(i)}</li>`).join("")}</ul><a class="btn ${t.hot ? "dark" : "line"}" href="#contact">${esc(UI[lang].tierBtn)}</a></article>`; }).join("");
   document.getElementById("kitlist").innerHTML = KITS.map(k => `<article class="kit ${k.cls}"><header><h3>${esc(k.name)}</h3><span class="price">${esc(k.price)}</span></header><ul>${k.items[lang].map(i => `<li>${esc(i)}</li>`).join("")}</ul></article>`).join("");
   document.getElementById("topics").innerHTML = TOPICS[lang].map(t => `<li>${esc(t)}</li>`).join("");
