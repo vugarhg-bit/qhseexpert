@@ -1,0 +1,1692 @@
+{
+ "slug": "lifting-operations-rigging",
+ "code": "QE-LFT-01",
+ "title": "Lifting Operations and Rigging",
+ "subtitle": "Planning, equipment, rigging and control of the lift — awareness course for supervisors and workers",
+ "summary": "Lift planning, load weight and crane duty, thorough examination and sling inspection, hitches and sling angles, exclusion zones, signals, power lines and stop-work.",
+ "duration": "1 h 40 min",
+ "status": "New",
+ "date": "2026-12-04",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 4,
+  "4": 4,
+  "5": 3,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Lifting Operations and Rigging",
+   "sub": "Planning, equipment, rigging and control of the lift",
+   "meta": "QHSE Expert · Course QE-LFT-01",
+   "notes": "Welcome. Every lift puts a suspended load above people and equipment. A 20-question exam follows the course.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"40\" y=\"446\" width=\"260\" height=\"60\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"190\" y=\"386\" width=\"90\" height=\"62\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"205\" y=\"398\" width=\"50\" height=\"30\" rx=\"5\" fill=\"#0E2F56\"/><circle cx=\"80\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><circle cx=\"150\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><circle cx=\"260\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><rect x=\"10\" y=\"476\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"24\" y=\"486\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"0\" y=\"526\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"300\" y=\"476\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"314\" y=\"486\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"290\" y=\"526\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><path d=\"M160 436 L450 90\" stroke=\"#0E2F56\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"436\" r=\"14\" fill=\"#9AA9B8\"/><path d=\"M450 100 V300\" stroke=\"#081B33\" stroke-width=\"5\"/><path d=\"M440 300 h20 v18 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M450 322 L400 380 M450 322 L500 380\" stroke=\"#F5A623\" stroke-width=\"6\"/><rect x=\"380\" y=\"380\" width=\"140\" height=\"70\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M520 420 Q560 470 545 520\" stroke=\"#9AA9B8\" stroke-width=\"4\" fill=\"none\" stroke-dasharray=\"8 6\"/><g transform=\"translate(545,540) scale(0.7)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Explain why lifting operations must be planned, supervised and controlled",
+    "Describe the lift plan and the information a lift needs before it starts",
+    "Check slings, shackles and hooks and know when to remove them from service",
+    "Choose a hitch, protect the sling and allow for the effect of sling angle",
+    "Control the area, communicate with the operator and stay out of the fall zone",
+    "Know your role and when to stop the lift"
+   ],
+   "notes": "Learning objectives. Each one is tested in the final exam."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "Why lifts go wrong and what the law expects",
+     "15 min"
+    ],
+    [
+     "2",
+     "Planning the lift",
+     "20 min"
+    ],
+    [
+     "3",
+     "Lifting equipment and accessories",
+     "20 min"
+    ],
+    [
+     "4",
+     "Rigging practice and sling angles",
+     "20 min"
+    ],
+    [
+     "5",
+     "Controlling the lift: area, signals, power lines",
+     "15 min"
+    ],
+    [
+     "6",
+     "Roles, stopping the job and records",
+     "10 min"
+    ],
+    [
+     "—",
+     "Final exam: 20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Times are for online self-study (about 1 h 40 min). This awareness course does not qualify anyone as a crane operator, rigger, slinger or signaller; those roles need practical training and assessment."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — Why lifts go wrong and what the law expects",
+   "num": "01",
+   "notes": ""
+  },
+  {
+   "id": "what",
+   "layout": "statement",
+   "title": "A lifting operation is any operation to lift or lower a load",
+   "sub": "It covers cranes, hoists, telehandlers, forklifts used for lifting, chain blocks and lifting beams, and the accessories that connect the load to them — slings, shackles, hooks and eyebolts.",
+   "notes": "This follows the scope of the UK Lifting Operations and Lifting Equipment Regulations 1998 (LOLER), hse.gov.uk/work-equipment-machinery. Ask learners which lifting equipment they use every week."
+  },
+  {
+   "id": "examples",
+   "layout": "cards",
+   "title": "Typical lifting on our sites",
+   "cards": [
+    [
+     "Mobile and crawler cranes",
+     "Setting pipe spools, vessels, steel, modules and containers"
+    ],
+    [
+     "Offshore and marine",
+     "Platform cranes, supply vessel cargo, davits and A-frames"
+    ],
+    [
+     "Workshops and plants",
+     "Overhead travelling cranes, chain blocks, beam clamps"
+    ],
+    [
+     "Site plant",
+     "Telehandlers, loader cranes on trucks, forklifts with attachments"
+    ]
+   ],
+   "notes": "Ask the group to add examples from their own site. Lifting with equipment not designed for lifting, for example an excavator bucket, needs specific assessment and is often prohibited by client rules.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"40\" rx=\"6\" fill=\"#C9B79C\"/><rect x=\"140\" y=\"440\" width=\"260\" height=\"60\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"290\" y=\"380\" width=\"90\" height=\"62\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"305\" y=\"392\" width=\"50\" height=\"30\" rx=\"5\" fill=\"#0E2F56\"/><circle cx=\"180\" cy=\"506\" r=\"20\" fill=\"#081B33\"/><circle cx=\"250\" cy=\"506\" r=\"20\" fill=\"#081B33\"/><circle cx=\"360\" cy=\"506\" r=\"20\" fill=\"#081B33\"/><rect x=\"110\" y=\"470\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"124\" y=\"480\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"100\" y=\"520\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"400\" y=\"470\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"414\" y=\"480\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"390\" y=\"520\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><path d=\"M260 430 L500 120\" stroke=\"#0E2F56\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"260\" cy=\"430\" r=\"14\" fill=\"#9AA9B8\"/><rect x=\"100\" y=\"532\" width=\"100\" height=\"16\" rx=\"3\" fill=\"#22B38F\"/><rect x=\"390\" y=\"532\" width=\"100\" height=\"16\" rx=\"3\" fill=\"#22B38F\"/><path d=\"M60 470 l24 -42 l24 42 z\" fill=\"#F5A623\"/><rect x=\"80\" y=\"440\" width=\"8\" height=\"18\" fill=\"#081B33\"/><circle cx=\"84\" cy=\"464\" r=\"4\" fill=\"#081B33\"/><path d=\"M30 580 H570\" stroke=\"#081B33\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/></svg>"
+  },
+  {
+   "id": "why",
+   "layout": "cards",
+   "title": "Why lifting operations go wrong",
+   "cards": [
+    [
+     "No plan",
+     "Weight, radius, ground or route not known; wrong crane or wrong accessories"
+    ],
+    [
+     "Equipment",
+     "Damaged slings, uncertified shackles, hooks without latches, no inspection"
+    ],
+    [
+     "Rigging",
+     "Poor hitch, unprotected sharp edges, load not balanced or not secured"
+    ],
+    [
+     "People and area",
+     "Workers under the load, no exclusion zone, unclear signals, power lines"
+    ]
+   ],
+   "notes": "These are the factors the HSE lists for a lifting plan to address: working under suspended loads, visibility, attaching and securing loads, environment, location, overturning, proximity hazards and overload (HSE, Planning and organising lifting operations)."
+  },
+  {
+   "id": "loler",
+   "layout": "table",
+   "title": "Key duties — UK LOLER 1998 (reference model)",
+   "head": [
+    "Topic",
+    "Duty in practice"
+   ],
+   "rows": [
+    [
+     "Planning",
+     "Every lift properly planned by a competent person"
+    ],
+    [
+     "Supervision",
+     "Appropriate supervision, proportionate to the risk"
+    ],
+    [
+     "Carrying out",
+     "The lift is carried out in a safe manner"
+    ],
+    [
+     "Marking",
+     "Safe working load marked on equipment and accessories"
+    ],
+    [
+     "Examination",
+     "Thorough examination by a competent person"
+    ],
+    [
+     "Defects",
+     "Dangerous defects reported; equipment not used until fixed"
+    ]
+   ],
+   "notes": "Source: LOLER 1998 regulation 8 (organisation of lifting operations) and regulations 9–11 (thorough examination, reports and records), as summarised by HSE at hse.gov.uk/work-equipment-machinery."
+  },
+  {
+   "id": "osha",
+   "layout": "table",
+   "title": "US OSHA reference points often used on international projects",
+   "head": [
+    "Topic",
+    "OSHA requirement"
+   ],
+   "rows": [
+    [
+     "Slings — inspection",
+     "Each day before use by a competent person — 1910.184(d)"
+    ],
+    [
+     "Slings — marking",
+     "Not used without a legible tag — 1910.184(c)(14)"
+    ],
+    [
+     "Crane wire rope",
+     "Visual inspection before each shift — 1926.1413(a)(1)"
+    ],
+    [
+     "Fall zone",
+     "Only hook, unhook or guide in the fall zone — 1926.1425"
+    ],
+    [
+     "Power lines",
+     "Plan if any part could come within 20 ft — 1926.1408(a)(2)"
+    ]
+   ],
+   "notes": "Sources: osha.gov, 29 CFR 1910.184 (Slings), 1926.1413 (Wire rope inspection), 1926.1425 (Keeping clear of the load), 1926.1408 (Power line safety up to 350 kV)."
+  },
+  {
+   "id": "lsr",
+   "layout": "cards",
+   "title": "IOGP Life-Saving Rule: Safe Mechanical Lifting",
+   "cards": [
+    [
+     "Inspected",
+     "I confirm that the equipment and load have been inspected and are fit for purpose"
+    ],
+    [
+     "Qualified",
+     "I only operate equipment that I am qualified to use"
+    ],
+    [
+     "Barriers",
+     "I establish and obey barriers and exclusion zones"
+    ],
+    [
+     "Suspended loads",
+     "I never walk under a suspended load"
+    ]
+   ],
+   "notes": "Source: IOGP Life-Saving Rules (Report 459), rule 'Safe Mechanical Lifting — plan lifting operations and control the area', published via Step Change in Safety (stepchangeinsafety.com)."
+  },
+  {
+   "id": "law-local",
+   "layout": "statement",
+   "title": "Local law and the client's rules come first",
+   "sub": "Check national legislation, the client's lifting standard and the project lifting plan. Where requirements differ, apply the most stringent one. [Add your country-specific references here]",
+   "notes": "Fill in the national legislation and client standard that apply to your project. ISO 45001 clause 8.1.2 expects hazards to be eliminated or risks reduced using the hierarchy of controls."
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "The crane is ready but nobody knows the exact weight of the load. Should the lift go ahead?",
+   "a": "No. The weight must be known or reliably determined before the lift. Without it, the crane duty and the accessories cannot be checked.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Planning the lift",
+   "num": "02",
+   "notes": ""
+  },
+  {
+   "id": "plan-why",
+   "layout": "statement",
+   "title": "Every lift needs a plan — the depth of planning matches the risk",
+   "sub": "A routine lift may be covered by a generic plan that the slinger and operator apply. A complex lift, such as a tandem lift with two cranes, needs a written plan by a person with specific competence.",
+   "notes": "Source: HSE, Planning and organising lifting operations (hse.gov.uk): planning should be proportionate to the foreseeable risks; complex operations need extensive and meticulous planning."
+  },
+  {
+   "id": "plan-content",
+   "layout": "bullets",
+   "title": "What the lift plan must answer",
+   "items": [
+    "What is lifted: weight, dimensions, centre of gravity, lifting points",
+    "With what: crane or hoist, configuration, radius and rated capacity",
+    "How it is rigged: accessories, hitch, sling angle, protection",
+    "Where: set-up position, ground, route, landing area, nearby hazards",
+    "Who: operator, rigger, signaller, lift supervisor — and how they talk"
+   ],
+   "notes": "The plan must address the foreseeable risks and identify the resources, including people, and set out the actions at each step (HSE, Planning and organising lifting operations).",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"150\" y=\"60\" width=\"300\" height=\"470\" rx=\"20\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"230\" y=\"40\" width=\"140\" height=\"50\" rx=\"12\" fill=\"#0E2F56\"/><path d=\"M190 250 L250 140 L330 140\" stroke=\"#0E2F56\" stroke-width=\"10\" fill=\"none\"/><rect x=\"180\" y=\"250\" width=\"60\" height=\"26\" rx=\"4\" fill=\"#F5A623\"/><rect x=\"310\" y=\"170\" width=\"40\" height=\"30\" fill=\"#22B38F\"/><path d=\"M330 140 V170\" stroke=\"#081B33\" stroke-width=\"4\"/><rect x=\"190\" y=\"310\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M197 325 l8 8 l14 -17\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\"/><rect x=\"235\" y=\"318\" width=\"170\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"360\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M197 375 l8 8 l14 -17\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\"/><rect x=\"235\" y=\"368\" width=\"130\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"410\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M197 425 l8 8 l14 -17\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\"/><rect x=\"235\" y=\"418\" width=\"170\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"460\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M197 475 l8 8 l14 -17\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\"/><rect x=\"235\" y=\"468\" width=\"130\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/></svg>"
+  },
+  {
+   "id": "categories",
+   "layout": "table",
+   "title": "Typical lift categories in client standards",
+   "head": [
+    "Category",
+    "Typical features",
+    "Plan"
+   ],
+   "rows": [
+    [
+     "Routine",
+     "Known load, repeated, well inside capacity",
+     "Generic plan, reviewed"
+    ],
+    [
+     "Non-routine",
+     "New load, restricted area, near plant",
+     "Specific plan each time"
+    ],
+    [
+     "Complex / critical",
+     "Tandem, over live plant, near capacity, people",
+     "Detailed written plan"
+    ]
+   ],
+   "notes": "Category names and thresholds differ between companies; use your client's lifting standard. The principle — more risk, more planning — comes from HSE guidance on LOLER."
+  },
+  {
+   "id": "weight",
+   "layout": "cards",
+   "title": "Know the load",
+   "cards": [
+    [
+     "Weight",
+     "From the drawing, the nameplate, a weighbridge note or a load cell — not a guess"
+    ],
+    [
+     "Centre of gravity",
+     "The hook must be above it, or the load will tilt and slide when lifted"
+    ],
+    [
+     "Lifting points",
+     "Use designed lugs and eyebolts; check they are rated and undamaged"
+    ],
+    [
+     "Contents and attachments",
+     "Liquids, sand, loose parts and sea fastenings change the weight"
+    ]
+   ],
+   "notes": "OSHA's Cranes and Derricks Small Entity Compliance Guide (OSHA 3433) notes that the load weight must be determined by a reliable means before the lift."
+  },
+  {
+   "id": "capacity",
+   "layout": "bullets",
+   "title": "The crane must be right for the duty",
+   "items": [
+    "Use the manufacturer's load chart for the actual configuration",
+    "Radius grows when the boom is lowered or the load swings out",
+    "Include hook block, slings, spreader beam and shackles in the total",
+    "Check the duty at the pick-up point, along the route and at landing",
+    "Do not override or ignore the load moment or rated capacity indicator"
+   ],
+   "notes": "Rated capacity is the maximum working load permitted by the manufacturer under specified working conditions (OSHA 3433). Always use the manufacturer's charts."
+  },
+  {
+   "id": "ground",
+   "layout": "cards",
+   "title": "Set-up and ground conditions",
+   "cards": [
+    [
+     "Ground",
+     "Check bearing capacity, voids, backfilled trenches, drains and slopes"
+    ],
+    [
+     "Outriggers",
+     "Fully extended as the chart requires, on suitable mats or pads"
+    ],
+    [
+     "Level",
+     "Set up level to the manufacturer's tolerance"
+    ],
+    [
+     "Space",
+     "Clear swing radius; barriers around the rotating superstructure"
+    ]
+   ],
+   "notes": "OSHA 1926.1424 requires barriers around the swing radius hazard area of the rotating superstructure. Ground and outrigger requirements come from the crane manufacturer and the lift plan.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"40\" rx=\"6\" fill=\"#C9B79C\"/><rect x=\"140\" y=\"440\" width=\"260\" height=\"60\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"290\" y=\"380\" width=\"90\" height=\"62\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"305\" y=\"392\" width=\"50\" height=\"30\" rx=\"5\" fill=\"#0E2F56\"/><circle cx=\"180\" cy=\"506\" r=\"20\" fill=\"#081B33\"/><circle cx=\"250\" cy=\"506\" r=\"20\" fill=\"#081B33\"/><circle cx=\"360\" cy=\"506\" r=\"20\" fill=\"#081B33\"/><rect x=\"110\" y=\"470\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"124\" y=\"480\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"100\" y=\"520\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"400\" y=\"470\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"414\" y=\"480\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"390\" y=\"520\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><path d=\"M260 430 L500 120\" stroke=\"#0E2F56\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"260\" cy=\"430\" r=\"14\" fill=\"#9AA9B8\"/><rect x=\"100\" y=\"532\" width=\"100\" height=\"16\" rx=\"3\" fill=\"#22B38F\"/><rect x=\"390\" y=\"532\" width=\"100\" height=\"16\" rx=\"3\" fill=\"#22B38F\"/><path d=\"M60 470 l24 -42 l24 42 z\" fill=\"#F5A623\"/><rect x=\"80\" y=\"440\" width=\"8\" height=\"18\" fill=\"#081B33\"/><circle cx=\"84\" cy=\"464\" r=\"4\" fill=\"#081B33\"/><path d=\"M30 580 H570\" stroke=\"#081B33\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/></svg>"
+  },
+  {
+   "id": "environment",
+   "layout": "bullets",
+   "title": "Environment and surroundings",
+   "items": [
+    "Wind: follow the crane manufacturer's limits; large flat loads catch more wind",
+    "Visibility: darkness, fog, dust or blind spots need a signaller or camera",
+    "Overhead power lines, buried services, structures and live process plant",
+    "Public roads and other work crews near the lift path",
+    "Offshore: vessel motion, deck space and weather windows"
+   ],
+   "notes": "The crane manufacturer sets wind speed limits for each configuration — do not use a generic figure. HSE lists environment, location and proximity hazards among the planning factors."
+  },
+  {
+   "id": "permit",
+   "layout": "steps",
+   "title": "From plan to lift",
+   "steps": [
+    [
+     "Plan",
+     "Lift plan prepared and approved for the category"
+    ],
+    [
+     "Permit",
+     "Permit to work where the site or client requires it"
+    ],
+    [
+     "Toolbox talk",
+     "Whole team briefed on the plan, roles and signals"
+    ],
+    [
+     "Checks",
+     "Crane, accessories, area and weather checked"
+    ],
+    [
+     "Lift",
+     "Trial lift, then the lift under control"
+    ]
+   ],
+   "notes": "Many client standards require a permit for lifts over live plant or complex lifts. If conditions change, stop and re-plan."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "The same 2-tonne skid has been lifted every day for a month. Does it still need a plan?",
+   "a": "Yes. A routine lift can use a generic plan, but it must exist, be known by the team and be reviewed when anything changes.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Lifting equipment and accessories",
+   "num": "03",
+   "notes": ""
+  },
+  {
+   "id": "accessories",
+   "layout": "cards",
+   "title": "Common lifting accessories",
+   "cards": [
+    [
+     "Wire rope slings",
+     "Strong and heat-tolerant, but damaged by kinks, crushing and broken wires"
+    ],
+    [
+     "Chain slings",
+     "Robust on rough loads; check links for wear, stretch and cracks"
+    ],
+    [
+     "Synthetic web and round slings",
+     "Light, protect load surfaces; easily cut by sharp edges"
+    ],
+    [
+     "Shackles, hooks, eyebolts",
+     "Must be rated, marked and matched to the sling and the load"
+    ]
+   ],
+   "notes": "Use each accessory within its marked rated capacity and the manufacturer's instructions.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><path d=\"M110 120 C80 260 140 380 110 470\" stroke=\"#9AA9B8\" stroke-width=\"14\" fill=\"none\"/><ellipse cx=\"110\" cy=\"105\" rx=\"22\" ry=\"30\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><ellipse cx=\"110\" cy=\"490\" rx=\"22\" ry=\"30\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"96\" y=\"134\" width=\"28\" height=\"30\" rx=\"5\" fill=\"#081B33\"/><rect x=\"280\" y=\"110\" width=\"40\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"286\" y=\"152\" width=\"28\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"280\" y=\"194\" width=\"40\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"286\" y=\"236\" width=\"28\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"280\" y=\"278\" width=\"40\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"286\" y=\"320\" width=\"28\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"280\" y=\"362\" width=\"40\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"286\" y=\"404\" width=\"28\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"280\" y=\"446\" width=\"40\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><path d=\"M300 490 v20 a24 24 0 1 1 -30 0\" stroke=\"#0E2F56\" stroke-width=\"12\" fill=\"none\"/><circle cx=\"300\" cy=\"90\" r=\"22\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"10\"/><rect x=\"460\" y=\"90\" width=\"44\" height=\"420\" rx=\"18\" fill=\"#22B38F\"/><rect x=\"470\" y=\"110\" width=\"24\" height=\"380\" rx=\"10\" fill=\"#1B8F72\"/><rect x=\"460\" y=\"260\" width=\"44\" height=\"40\" fill=\"#F5A623\"/></svg>"
+  },
+  {
+   "id": "marking",
+   "layout": "bullets",
+   "title": "Marking: no tag, no lift",
+   "items": [
+    "Every accessory carries its rated capacity and an identification",
+    "Wire rope slings: rated load for the hitch, the angle it is based on, number of legs",
+    "Web slings: rated capacity for each hitch and the web material",
+    "Missing or unreadable tag: remove the sling from use",
+    "A colour code may show the current inspection period on site"
+   ],
+   "notes": "Source: OSHA 29 CFR 1910.184 (c)(13)–(14), (f)(1), (i)(1). Colour codes are a site or client system, not a legal requirement."
+  },
+  {
+   "id": "exam",
+   "layout": "table",
+   "title": "Thorough examination intervals — LOLER (unless a scheme sets others)",
+   "head": [
+    "Equipment",
+    "Interval"
+   ],
+   "rows": [
+    [
+     "Lifting accessories (slings, shackles…)",
+     "Every 6 months"
+    ],
+    [
+     "Equipment for lifting people",
+     "Every 6 months"
+    ],
+    [
+     "All other lifting equipment",
+     "Every 12 months"
+    ],
+    [
+     "Also required",
+     "Before first use, after installation, after damage"
+    ]
+   ],
+   "notes": "Source: HSE, Thorough examinations and inspections of lifting equipment (hse.gov.uk). A written examination scheme drawn up by a competent person may set different intervals."
+  },
+  {
+   "id": "preuse",
+   "layout": "steps",
+   "title": "Pre-use check of slings",
+   "steps": [
+    [
+     "Identify",
+     "Tag present and legible; rated capacity suits the lift"
+    ],
+    [
+     "Inspect",
+     "Full length, eyes and fittings, in good light"
+    ],
+    [
+     "Decide",
+     "Any defect: remove from service and quarantine"
+    ],
+    [
+     "Report",
+     "Tell the supervisor; record per the site system"
+    ]
+   ],
+   "notes": "OSHA 1910.184(d): each day before being used, the sling and all fastenings and attachments shall be inspected for damage or defects by a competent person; damaged slings are removed from service immediately."
+  },
+  {
+   "id": "wire",
+   "layout": "cards",
+   "title": "Remove a wire rope sling from service if you see…",
+   "cards": [
+    [
+     "Broken wires",
+     "Ten randomly distributed in one rope lay, or five in one strand in one lay"
+    ],
+    [
+     "Wear",
+     "Wear or scraping of one-third of the original diameter of outside wires"
+    ],
+    [
+     "Distortion",
+     "Kinking, crushing, bird caging or other damage to the rope structure"
+    ],
+    [
+     "Heat and fittings",
+     "Heat damage, corrosion, or cracked, deformed or worn end fittings"
+    ]
+   ],
+   "notes": "Source: OSHA 29 CFR 1910.184(f)(5), quoted in the OSHA Shipyard eTool 'Ropes, chains and slings'. Crane running ropes have separate criteria in 1926.1413."
+  },
+  {
+   "id": "web-chain",
+   "layout": "cards",
+   "title": "Remove chain and web slings from service if you see…",
+   "cards": [
+    [
+     "Chain",
+     "Stretched, kinked, bent, twisted or cracked links; worn below the limit"
+    ],
+    [
+     "Chain heat",
+     "Chain slings heated above 1000 °F (538 °C) are removed"
+    ],
+    [
+     "Web sling damage",
+     "Cuts, tears, snags, punctures, broken or worn stitching, knots"
+    ],
+    [
+     "Web sling burns",
+     "Acid or caustic burns, melting or charring, distorted fittings"
+    ]
+   ],
+   "notes": "Sources: OSHA 29 CFR 1910.184(e)(6), (e)(8) and (i)(9); OSHA Guidance on Safe Sling Use — Synthetic Web Slings (osha.gov/safe-sling-use)."
+  },
+  {
+   "id": "hooks",
+   "layout": "bullets",
+   "title": "Shackles and hooks",
+   "items": [
+    "Use rated, marked shackles with the correct pin; never replace a pin with a bolt",
+    "Hooks need a working safety latch unless the plan justifies otherwise",
+    "Remove a hook opened more than 15% of its normal throat opening",
+    "Remove a hook twisted more than 10° from the plane of the unbent hook",
+    "Load the hook in its seat, never on the point"
+   ],
+   "notes": "Source: OSHA 29 CFR 1910.184(e)(9)(ii) and (f)(5)(vi) for hook removal criteria; OSHA 1926.1425(c)(2) for self-closing latches when workers are in the fall zone.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M120 380 V230 A80 80 0 0 1 280 230 V380\" stroke=\"#0E2F56\" stroke-width=\"30\" fill=\"none\"/><rect x=\"90\" y=\"380\" width=\"220\" height=\"30\" rx=\"15\" fill=\"#9AA9B8\"/><circle cx=\"90\" cy=\"395\" r=\"26\" fill=\"#9AA9B8\"/><circle cx=\"310\" cy=\"395\" r=\"18\" fill=\"#081B33\"/><rect x=\"170\" y=\"440\" width=\"60\" height=\"18\" rx=\"4\" fill=\"#F5A623\"/><rect x=\"430\" y=\"80\" width=\"40\" height=\"60\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M450 140 V300 A70 70 0 1 1 380 330\" stroke=\"#0E2F56\" stroke-width=\"32\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M455 210 L392 320\" stroke=\"#22B38F\" stroke-width=\"10\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "A web sling has a small cut on its edge but the tag is fine. The lift is light. Can you use it?",
+   "a": "No. Cuts and tears are removal criteria. Remove the sling from service, quarantine it and report it.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Rigging practice and sling angles",
+   "num": "04",
+   "notes": ""
+  },
+  {
+   "id": "hitches",
+   "layout": "cards",
+   "title": "Three basic hitches",
+   "cards": [
+    [
+     "Vertical",
+     "One leg straight from hook to load; full rated capacity for that sling"
+    ],
+    [
+     "Choker",
+     "Sling wraps the load and chokes itself; capacity is reduced"
+    ],
+    [
+     "Basket",
+     "Sling passes under the load, both ends on the hook; load must balance"
+    ],
+    [
+     "Rule",
+     "Use the capacity on the tag for the hitch you actually use"
+    ]
+   ],
+   "notes": "Capacity depends on the hitch and the angle. OSHA safe sling use guidance gives rated loads by hitch type and angle; follow the tag and the manufacturer's tables.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M100 90 h20 v20 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M290 90 h20 v20 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M480 90 h20 v20 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M110 120 V330\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"70\" y=\"330\" width=\"80\" height=\"120\" rx=\"8\" fill=\"#F5A623\"/><path d=\"M300 120 L300 300 L250 330 L250 450 M300 300 L350 330 L350 450\" stroke=\"#0E2F56\" stroke-width=\"9\" fill=\"none\"/><rect x=\"230\" y=\"330\" width=\"140\" height=\"110\" rx=\"55\" fill=\"#F5A623\"/><path d=\"M250 330 Q300 300 350 330\" stroke=\"#0E2F56\" stroke-width=\"9\" fill=\"none\"/><path d=\"M490 120 L430 340 Q490 470 550 340 L490 120\" stroke=\"#0E2F56\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"490\" cy=\"380\" r=\"60\" fill=\"#F5A623\"/><path d=\"M430 340 Q490 470 550 340\" stroke=\"#0E2F56\" stroke-width=\"9\" fill=\"none\"/><rect x=\"30\" y=\"500\" width=\"540\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/></svg>"
+  },
+  {
+   "id": "angle",
+   "layout": "statement",
+   "title": "The flatter the sling, the higher the tension in each leg",
+   "sub": "With two legs at 30° to the horizontal, each leg carries a force equal to the whole load. Avoid horizontal angles below 30° unless the sling manufacturer or a qualified person approves.",
+   "notes": "Leg tension = (load ÷ number of legs) ÷ sin(angle from horizontal). The 30° limit is from OSHA Guidance on Safe Sling Use (osha.gov/safe-sling-use)."
+  },
+  {
+   "id": "angle-table",
+   "layout": "table",
+   "title": "Tension in each leg — two-leg sling, 1,000 kg load",
+   "head": [
+    "Angle to horizontal",
+    "Force in each leg",
+    "Factor"
+   ],
+   "rows": [
+    [
+     "90° (vertical)",
+     "500 kg",
+     "0.50"
+    ],
+    [
+     "60°",
+     "577 kg",
+     "0.58"
+    ],
+    [
+     "45°",
+     "707 kg",
+     "0.71"
+    ],
+    [
+     "30°",
+     "1,000 kg",
+     "1.00"
+    ]
+   ],
+   "notes": "Calculated: force per leg = 500 kg ÷ sin(angle). Values are rounded. Sling tags state the angle the rating is based on (OSHA 1910.184(f)(1))."
+  },
+  {
+   "id": "angle-pic",
+   "layout": "bullets",
+   "title": "Getting the angle right",
+   "items": [
+    "Use longer slings or a spreader beam to make the angle steeper",
+    "Check the tag: the rating may assume a set angle or a range",
+    "Never estimate a flat angle as 'good enough'",
+    "Remember angled legs also squeeze the load inwards"
+   ],
+   "notes": "A spreader or lifting beam keeps sling legs vertical and reduces compression on the load. Beams are lifting accessories and need their own rating and examination.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M140 120 h20 v20 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M150 150 L90 380 M150 150 L210 380\" stroke=\"#22B38F\" stroke-width=\"9\"/><rect x=\"60\" y=\"380\" width=\"180\" height=\"80\" rx=\"8\" fill=\"#0E2F56\"/><path d=\"M150 380 A60 60 0 0 0 196 330\" fill=\"none\" stroke=\"#F5A623\" stroke-width=\"6\"/><path d=\"M440 120 h20 v20 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M450 150 L230 380 M450 150 L670 380\" stroke=\"#D64545\" stroke-width=\"9\"/><rect x=\"210\" y=\"380\" width=\"480\" height=\"80\" rx=\"8\" fill=\"#0E2F56\"/><path d=\"M610 380 A60 60 0 0 0 656 330\" fill=\"none\" stroke=\"#F5A623\" stroke-width=\"6\"/><path d=\"M150 500 l-22 30 h44 z\" fill=\"#22B38F\"/><path d=\"M430 500 l40 40 M470 500 l-40 40\" stroke=\"#D64545\" stroke-width=\"10\"/></svg>"
+  },
+  {
+   "id": "rigging-rules",
+   "layout": "rules",
+   "title": "Sling rules from OSHA 1910.184(c)",
+   "items": [
+    "Never use damaged or defective slings",
+    "Never shorten slings with knots, bolts or makeshift devices",
+    "Never kink the sling legs",
+    "Never load beyond the rated capacity",
+    "Balance basket hitches to prevent slippage",
+    "Pad or protect slings from sharp edges",
+    "Keep hands clear while the sling is tightened",
+    "No shock loading",
+    "Never pull a sling from under a resting load"
+   ],
+   "notes": "Source: OSHA 29 CFR 1910.184(c)(1)–(12), safe operating practices."
+  },
+  {
+   "id": "protect",
+   "layout": "cards",
+   "title": "Protect the sling and the load",
+   "cards": [
+    [
+     "Sharp edges",
+     "Use edge protectors or padding of sufficient strength"
+    ],
+    [
+     "Abrasion",
+     "Do not drag slings on the ground or over rough surfaces"
+    ],
+    [
+     "Heat",
+     "Respect the temperature limits; nylon and polyester not above 90 °C"
+    ],
+    [
+     "Chemicals",
+     "Check with the manufacturer before use near acids or alkalis"
+    ]
+   ],
+   "notes": "Source: OSHA Guidance on Safe Sling Use — Synthetic Web Slings: pad sharp edges; do not use nylon or polyester above 194 °F (90 °C) or below −40 °F."
+  },
+  {
+   "id": "tagline",
+   "layout": "bullets",
+   "title": "Tag lines and control of the load",
+   "items": [
+    "Use tag lines to stop the load spinning and to guide it — not to pull it",
+    "Stand clear of the load path and never wrap a tag line round your hand",
+    "Near power lines tag lines must be non-conductive",
+    "Do not reach for a moving load; let it settle, then guide it"
+   ],
+   "notes": "OSHA 1926.1408(b)(2) requires non-conductive tag lines when working within the power line precaution zone."
+  },
+  {
+   "id": "trial",
+   "layout": "steps",
+   "title": "Taking the load",
+   "steps": [
+    [
+     "Take the slack",
+     "Hook over the centre of gravity; slings seated"
+    ],
+    [
+     "Trial lift",
+     "Raise a short distance and stop"
+    ],
+    [
+     "Check",
+     "Balance, slings, brakes, crane stability"
+    ],
+    [
+     "Proceed or lower",
+     "Any doubt: land the load and re-rig"
+    ]
+   ],
+   "notes": "A trial lift a short distance above the ground confirms balance and rigging before the load is raised further. Follow the lift plan and the operator's procedure."
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "A two-leg sling makes a 30° angle with the horizontal. Each leg is rated 1 t. Can it lift a 1.6 t load?",
+   "a": "No. At 30° each leg carries a force equal to the whole load — 1.6 t per leg, above its 1 t rating. Use longer slings or a beam.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Controlling the lift: area, signals, power lines",
+   "num": "05",
+   "notes": ""
+  },
+  {
+   "id": "zone",
+   "layout": "bullets",
+   "title": "Exclusion zone and the fall zone",
+   "items": [
+    "Barrier off the area under and around the load path",
+    "Only people needed for the lift stay inside the barriers",
+    "Nobody walks or stands under a suspended load",
+    "Plan hoisting routes that keep loads away from people",
+    "Keep clear of the crane's swing radius"
+   ],
+   "notes": "OSHA 1926.1425: use routes that minimise exposure; no employee in the fall zone except to hook, unhook or guide the load. IOGP Life-Saving Rule: never walk under a suspended load.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"20\" y=\"446\" width=\"260\" height=\"60\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"170\" y=\"386\" width=\"90\" height=\"62\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"185\" y=\"398\" width=\"50\" height=\"30\" rx=\"5\" fill=\"#0E2F56\"/><circle cx=\"60\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><circle cx=\"130\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><circle cx=\"240\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><rect x=\"-10\" y=\"476\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"4\" y=\"486\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"-20\" y=\"526\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"280\" y=\"476\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"294\" y=\"486\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"270\" y=\"526\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><path d=\"M140 436 L420 100\" stroke=\"#0E2F56\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"436\" r=\"14\" fill=\"#9AA9B8\"/><path d=\"M420 110 V250\" stroke=\"#081B33\" stroke-width=\"5\"/><path d=\"M420 250 L380 300 M420 250 L460 300\" stroke=\"#F5A623\" stroke-width=\"6\"/><rect x=\"360\" y=\"300\" width=\"120\" height=\"60\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M330 540 L340 360 L500 360 L510 540\" fill=\"#D64545\" opacity=\".15\"/><path d=\"M320 540 l16 -60 l16 60 z\" fill=\"#F28C28\"/><rect x=\"325\" y=\"505\" width=\"22\" height=\"7\" fill=\"#FFFFFF\"/><path d=\"M400 540 l16 -60 l16 60 z\" fill=\"#F28C28\"/><rect x=\"405\" y=\"505\" width=\"22\" height=\"7\" fill=\"#FFFFFF\"/><path d=\"M480 540 l16 -60 l16 60 z\" fill=\"#F28C28\"/><rect x=\"485\" y=\"505\" width=\"22\" height=\"7\" fill=\"#FFFFFF\"/><path d=\"M560 540 l16 -60 l16 60 z\" fill=\"#F28C28\"/><rect x=\"565\" y=\"505\" width=\"22\" height=\"7\" fill=\"#FFFFFF\"/><rect x=\"320\" y=\"488\" width=\"272\" height=\"7\" fill=\"#D64545\"/><path d=\"M480 330 Q560 400 540 470\" stroke=\"#9AA9B8\" stroke-width=\"4\" fill=\"none\" stroke-dasharray=\"8 6\"/></svg>"
+  },
+  {
+   "id": "fallzone-rules",
+   "layout": "cards",
+   "title": "When someone must be near the load",
+   "cards": [
+    [
+     "Only to hook or guide",
+     "Hooking, unhooking, guiding or first connecting the load"
+    ],
+    [
+     "Rigged securely",
+     "Materials rigged so they cannot shift unintentionally"
+    ],
+    [
+     "Latched hooks",
+     "Self-closing latches or equivalent on hooks"
+    ],
+    [
+     "Qualified rigger",
+     "Rigging done by a qualified rigger"
+    ]
+   ],
+   "notes": "Source: OSHA 29 CFR 1926.1425(b) and (c). Landing: only the people needed to receive the load may be in the fall zone (1926.1425(d))."
+  },
+  {
+   "id": "signals",
+   "layout": "bullets",
+   "title": "Communication with the operator",
+   "items": [
+    "One appointed signaller gives signals; anyone may signal emergency stop",
+    "Use the agreed standard hand signals or radio protocol",
+    "Signaller is needed when the operator cannot see the load or landing",
+    "Radio: dedicated channel, test before the lift, stop if contact is lost",
+    "Signaller stays visible, out of the load path and has a clear view"
+   ],
+   "notes": "OSHA 3433 (Cranes and Derricks Small Entity Compliance Guide): a signal person is needed when the operator cannot see the load path or placement area; the standard method of hand signals is used unless agreed otherwise. OSHA 1926.1419(f): if communication is interrupted the operator must safely stop operations requiring signals until it is re-established.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(300,540) scale(1.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"333\" y=\"220\" width=\"22\" height=\"110\" rx=\"11\" fill=\"#F28C28\"/><circle cx=\"344\" cy=\"212\" r=\"16\" fill=\"#E0A878\"/><rect x=\"340\" y=\"180\" width=\"8\" height=\"30\" rx=\"4\" fill=\"#E0A878\"/><path d=\"M344 160 m-34 0 a34 34 0 1 1 68 0\" stroke=\"#F5A623\" stroke-width=\"6\" fill=\"none\"/><rect x=\"200\" y=\"290\" width=\"40\" height=\"70\" rx=\"10\" fill=\"#081B33\"/><rect x=\"208\" y=\"300\" width=\"24\" height=\"20\" rx=\"3\" fill=\"#22B38F\"/></svg>"
+  },
+  {
+   "id": "stop-signal",
+   "layout": "statement",
+   "title": "Anyone can signal STOP — the operator obeys it at once",
+   "sub": "If you see a person in the danger zone, a sling slipping or a load approaching a hazard, signal stop. The lift resumes only when the lift supervisor is satisfied.",
+   "notes": "OSHA 1926.1417(y) and 1926.1419(j): anyone who becomes aware of a safety problem must give the stop or emergency stop signal, and the operator must obey it. Only one person gives other signals at a time (1926.1419(h))."
+  },
+  {
+   "id": "powerline-table",
+   "layout": "table",
+   "title": "OSHA minimum clearance from power lines — Table A",
+   "head": [
+    "Voltage (nominal, kV)",
+    "Minimum clearance"
+   ],
+   "rows": [
+    [
+     "Up to 50",
+     "10 ft (3.05 m)"
+    ],
+    [
+     "Over 50 to 200",
+     "15 ft (4.6 m)"
+    ],
+    [
+     "Over 200 to 350",
+     "20 ft (6.1 m)"
+    ],
+    [
+     "Over 350 to 500",
+     "25 ft (7.6 m)"
+    ],
+    [
+     "Over 500 to 750",
+     "35 ft (10.7 m)"
+    ],
+    [
+     "Over 750 to 1,000",
+     "45 ft (13.7 m)"
+    ]
+   ],
+   "notes": "Source: OSHA 29 CFR 1926.1408 Table A. Over 1,000 kV the distance is set by the utility or a qualified registered engineer. Local regulations and the utility owner may require more. Assume every line is energised unless the owner confirms it is de-energised and visibly grounded (1926.1408(e))."
+  },
+  {
+   "id": "powerline-controls",
+   "layout": "cards",
+   "title": "Controls when working near power lines",
+   "cards": [
+    [
+     "Planning meeting",
+     "Operator and crew review the line locations and the controls"
+    ],
+    [
+     "Warning line",
+     "Elevated warning line, barricade or signs with high-visibility flags"
+    ],
+    [
+     "Spotter or device",
+     "Dedicated spotter, proximity alarm or range limiter"
+    ],
+    [
+     "Non-conductive tag lines",
+     "And never place any part of the crane under the line"
+    ]
+   ],
+   "notes": "Source: OSHA 29 CFR 1926.1408(b)(1)–(4) and (d)(1).",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"392\" y=\"80\" width=\"16\" height=\"460\" fill=\"#9AA9B8\"/><rect x=\"360\" y=\"90\" width=\"80\" height=\"12\" fill=\"#9AA9B8\"/><rect x=\"552\" y=\"80\" width=\"16\" height=\"460\" fill=\"#9AA9B8\"/><rect x=\"520\" y=\"90\" width=\"80\" height=\"12\" fill=\"#9AA9B8\"/><path d=\"M370 100 Q480 130 590 100\" stroke=\"#081B33\" stroke-width=\"5\" fill=\"none\"/><path d=\"M370 104 Q480 134 590 104\" stroke=\"#D64545\" stroke-width=\"150\" fill=\"none\" opacity=\".10\"/><rect x=\"20\" y=\"446\" width=\"260\" height=\"60\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"170\" y=\"386\" width=\"90\" height=\"62\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"185\" y=\"398\" width=\"50\" height=\"30\" rx=\"5\" fill=\"#0E2F56\"/><circle cx=\"60\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><circle cx=\"130\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><circle cx=\"240\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><rect x=\"-10\" y=\"476\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"4\" y=\"486\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"-20\" y=\"526\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"280\" y=\"476\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"294\" y=\"486\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"270\" y=\"526\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><path d=\"M140 436 L250 170\" stroke=\"#0E2F56\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"436\" r=\"14\" fill=\"#9AA9B8\"/><path d=\"M250 180 V330\" stroke=\"#081B33\" stroke-width=\"4\"/><rect x=\"220\" y=\"330\" width=\"60\" height=\"40\" rx=\"4\" fill=\"#22B38F\"/><path d=\"M268 170 H330\" stroke=\"#F5A623\" stroke-width=\"6\"/><path d=\"M284 158 l-16 12 l16 12 M314 158 l16 12 l-16 12\" stroke=\"#F5A623\" stroke-width=\"6\" fill=\"none\"/><path d=\"M345 200 V540\" stroke=\"#D64545\" stroke-width=\"6\" stroke-dasharray=\"16 10\"/><path d=\"M345 260 l30 10 l-30 10 z\" fill=\"#F5A623\"/><path d=\"M345 360 l30 10 l-30 10 z\" fill=\"#F5A623\"/><path d=\"M345 460 l30 10 l-30 10 z\" fill=\"#F5A623\"/></svg>"
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "A colleague crosses under a load to save walking round the barrier. What do you do?",
+   "a": "Signal the operator to stop, tell the colleague to get out of the zone and report it. Nobody walks under a suspended load.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — Roles, stopping the job and records",
+   "num": "06",
+   "notes": ""
+  },
+  {
+   "id": "roles",
+   "layout": "cards",
+   "title": "Who does what",
+   "cards": [
+    [
+     "Lift supervisor / appointed person",
+     "Plans or approves the lift, briefs the team, controls the operation"
+    ],
+    [
+     "Crane operator",
+     "Pre-use checks, operates within the chart, refuses an unsafe lift"
+    ],
+    [
+     "Rigger / slinger",
+     "Selects and checks accessories, rigs the load, controls the load"
+    ],
+    [
+     "Signaller",
+     "Directs the operator with agreed signals and watches the load path"
+    ]
+   ],
+   "notes": "Role titles vary by country and client. Each role requires practical training and assessment; this course is awareness only."
+  },
+  {
+   "id": "crane-insp",
+   "layout": "bullets",
+   "title": "Crane inspections",
+   "items": [
+    "Pre-use or shift inspection by the operator or a competent person",
+    "Wire rope visual check before each shift — OSHA 1926.1413(a)(1)",
+    "Periodic and annual inspection by a competent or qualified person",
+    "Thorough examination at LOLER intervals, with a written report",
+    "Defects reported at once; equipment not used until made safe"
+   ],
+   "notes": "Sources: OSHA 1926.1413(a)–(c); HSE, Thorough examinations and inspections of lifting equipment."
+  },
+  {
+   "id": "stop",
+   "layout": "cards",
+   "title": "Stop the lift when…",
+   "cards": [
+    [
+     "Conditions change",
+     "Wind rises, light fails, ground softens or the area is breached"
+    ],
+    [
+     "Something is wrong",
+     "Load moves unexpectedly, sling slips, alarm or indicator warns"
+    ],
+    [
+     "Plan does not fit",
+     "Weight, radius or route differs from the plan"
+    ],
+    [
+     "Communication fails",
+     "Radio contact or sight of the signaller is lost"
+    ]
+   ],
+   "notes": "Land the load safely if it can be done; otherwise make it safe and keep everyone clear. Re-plan before restarting."
+  },
+  {
+   "id": "after",
+   "layout": "bullets",
+   "title": "After the lift",
+   "items": [
+    "Land the load on suitable supports; check it is stable before unhooking",
+    "Never pull slings from under a resting load",
+    "Inspect and return accessories; quarantine anything damaged",
+    "Close the permit; report incidents and near misses",
+    "Share lessons in the next toolbox talk"
+   ],
+   "notes": "OSHA 1910.184(c)(12): a sling shall not be pulled from under a load when the load is resting on the sling."
+  },
+  {
+   "id": "records",
+   "layout": "table",
+   "title": "Records an auditor will ask for",
+   "head": [
+    "Record",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Lift plans and permits",
+     "Show the lift was planned and authorised"
+    ],
+    [
+     "Thorough examination reports",
+     "Show equipment is fit for use"
+    ],
+    [
+     "Accessory register and tags",
+     "Traceability of every sling and shackle"
+    ],
+    [
+     "Inspection checklists",
+     "Pre-use, shift and periodic checks done"
+    ],
+    [
+     "Competence records",
+     "Operators, riggers, signallers, supervisors"
+    ]
+   ],
+   "notes": "HSE: reports must include the date of examination, next examination date and any dangerous defects (LOLER Schedule 1). ISO 45001 clauses 7.2 and 7.5 cover competence and documented information."
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "Halfway through the lift the wind picks up and the load starts to spin. What should happen?",
+   "a": "Stop. Control the load with tag lines from a safe position, land it if it is safe to do so, and re-assess before continuing.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Golden rules for lifting operations",
+   "items": [
+    "No plan, no lift",
+    "Know the weight and the centre of gravity",
+    "Use only marked, inspected accessories",
+    "Protect slings from sharp edges",
+    "Respect the sling angle",
+    "Barrier the area; never under the load",
+    "One signaller; anyone can say stop",
+    "Treat power lines as live",
+    "Trial lift first",
+    "Report and quarantine damaged gear"
+   ],
+   "notes": "Summarise the course with the golden rules."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "A load in the air is energy waiting to be released",
+   "sub": "Plan it, rig it right, control the area and stop when anything changes. Nobody stands where the load can fall.",
+   "notes": "Close the content part of the course."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Final exam",
+   "items": [
+    "20 questions chosen at random from the course question bank",
+    "Multiple choice: one correct answer per question",
+    "30 minutes; pass mark 80% (16 of 20)",
+    "Two attempts; review the course before the second attempt",
+    "Successful candidates receive a numbered certificate of completion"
+   ],
+   "notes": "Explain the exam rules. This awareness certificate does not replace practical training and assessment for operators, riggers and signallers."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you — plan every lift",
+   "sub": "Open the Exam tab to start your 20-question final exam.",
+   "notes": "Close the session and open the exam."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "Which of these is a lifting operation?",
+   "o": [
+    "Pushing a pallet truck on a level floor",
+    "Lowering a pump into a pit with a chain block",
+    "Driving a loaded truck to the laydown area",
+    "Carrying a toolbox up a staircase"
+   ],
+   "a": 1,
+   "why": "Raising or lowering a load with lifting equipment, such as a chain block, is a lifting operation."
+  },
+  {
+   "part": 1,
+   "q": "Under UK LOLER, who must plan a lifting operation?",
+   "o": [
+    "A competent person",
+    "Any member of the crew",
+    "The crane hire company only",
+    "The client's site manager in every case"
+   ],
+   "a": 0,
+   "why": "LOLER regulation 8 requires every lifting operation to be properly planned by a competent person."
+  },
+  {
+   "part": 1,
+   "q": "Which IOGP Life-Saving Rule statement is correct?",
+   "o": [
+    "I may walk under a load if it is moving slowly",
+    "I may operate any crane if I have watched others",
+    "I can remove barriers when the lift is short",
+    "I never walk under a suspended load"
+   ],
+   "a": 3,
+   "why": "The Safe Mechanical Lifting rule includes: I never walk under a suspended load."
+  },
+  {
+   "part": 1,
+   "q": "Which factor is a common cause of lifting incidents?",
+   "o": [
+    "Using a lift plan",
+    "Using marked accessories",
+    "Unknown load weight",
+    "A trial lift"
+   ],
+   "a": 2,
+   "why": "Without the true weight the crane duty and the accessories cannot be checked."
+  },
+  {
+   "part": 1,
+   "q": "Under OSHA 1910.184(c)(14), slings without legible identification markings…",
+   "o": [
+    "may be used for light loads",
+    "must not be used",
+    "may be used if the rigger knows them",
+    "must be marked by hand before use"
+   ],
+   "a": 1,
+   "why": "OSHA prohibits the use of slings without affixed and legible identification markings."
+  },
+  {
+   "part": 1,
+   "q": "Under OSHA 1926.1413(a)(1), crane wire rope must be visually inspected…",
+   "o": [
+    "before each shift the equipment is used",
+    "once a year",
+    "only after an incident",
+    "once a month only"
+   ],
+   "a": 0,
+   "why": "A competent person must begin a visual inspection of wire rope before each shift the equipment is used."
+  },
+  {
+   "part": 1,
+   "q": "Local law and the client's lifting standard set different requirements. Which do you apply?",
+   "o": [
+    "The cheaper one",
+    "The one the crane operator prefers",
+    "The local law only",
+    "The most stringent one"
+   ],
+   "a": 3,
+   "why": "Where requirements differ, apply the most stringent one."
+  },
+  {
+   "part": 1,
+   "q": "Which ISO 45001 clause expects hazards to be eliminated and risks reduced using the hierarchy of controls?",
+   "o": [
+    "Clause 4.1",
+    "Clause 9.3",
+    "Clause 8.1.2",
+    "Clause 10.3"
+   ],
+   "a": 2,
+   "why": "ISO 45001 clause 8.1.2 covers eliminating hazards and reducing OH&S risks."
+  },
+  {
+   "part": 2,
+   "q": "According to HSE guidance, how much planning does a lift need?",
+   "o": [
+    "The same for every lift",
+    "Only for lifts over 10 tonnes",
+    "Proportionate to the foreseeable risks",
+    "Only for lifts with two cranes"
+   ],
+   "a": 2,
+   "why": "HSE: the degree of planning should be proportionate to the foreseeable risks."
+  },
+  {
+   "part": 2,
+   "q": "Which lift typically needs a detailed written plan by a person with specific competence?",
+   "o": [
+    "Lifting a toolbox with a forklift in a store",
+    "A tandem lift using two cranes",
+    "A repeated routine lift of a known pallet",
+    "Moving an empty skip on level ground"
+   ],
+   "a": 1,
+   "why": "HSE gives a tandem lift using multiple cranes as an example of a complex lift needing a written plan."
+  },
+  {
+   "part": 2,
+   "q": "Which is the most reliable source for the weight of a load?",
+   "o": [
+    "Drawing, nameplate, weighbridge note or load cell",
+    "The rigger's estimate",
+    "The weight of a similar load last year",
+    "The crane's maximum capacity"
+   ],
+   "a": 0,
+   "why": "The weight must be determined by a reliable means, not guessed."
+  },
+  {
+   "part": 2,
+   "q": "Why must the hook be over the centre of gravity?",
+   "o": [
+    "To reduce the radius",
+    "To make the slings shorter",
+    "To keep the crane level",
+    "So the load does not tilt or slide when lifted"
+   ],
+   "a": 3,
+   "why": "If the hook is not above the centre of gravity, the load tilts and can slip out of the slings."
+  },
+  {
+   "part": 2,
+   "q": "What must be included in the total load the crane lifts?",
+   "o": [
+    "Only the load itself",
+    "The load minus the slings",
+    "The load plus hook block, slings, shackles and spreader beam",
+    "Half the weight of the rigging"
+   ],
+   "a": 2,
+   "why": "Everything below the boom tip — load, hook block and rigging — counts against the crane's capacity."
+  },
+  {
+   "part": 2,
+   "q": "The crane lowers its boom to place the load further out. What happens to its capacity?",
+   "o": [
+    "It increases",
+    "It decreases because the radius increases",
+    "It stays the same",
+    "It depends only on wind speed"
+   ],
+   "a": 1,
+   "why": "Capacity falls as the radius increases; check the chart at every point of the lift."
+  },
+  {
+   "part": 2,
+   "q": "Where do the wind speed limits for a crane come from?",
+   "o": [
+    "The crane manufacturer for that configuration",
+    "A general rule of 50 km/h for all cranes",
+    "The rigger's experience",
+    "The weather forecast"
+   ],
+   "a": 0,
+   "why": "Wind limits are set by the manufacturer and depend on configuration and the load's wind area."
+  },
+  {
+   "part": 2,
+   "q": "Which is a ground condition hazard for a mobile crane?",
+   "o": [
+    "A painted line on the ground",
+    "A dry, level concrete slab rated for the load",
+    "A clear access road",
+    "A recently backfilled trench under an outrigger"
+   ],
+   "a": 3,
+   "why": "Backfilled trenches, voids and drains can collapse under outrigger loads."
+  },
+  {
+   "part": 2,
+   "q": "What does OSHA 1926.1424 require around the crane's rotating superstructure?",
+   "o": [
+    "Nothing, if the operator is careful",
+    "A second operator in the cab",
+    "Barriers such as control lines or railings around the swing radius hazard area",
+    "Green paint on the counterweight"
+   ],
+   "a": 2,
+   "why": "Barriers are required around the swing radius hazard area of the rotating superstructure."
+  },
+  {
+   "part": 2,
+   "q": "What should be done before a non-routine lift starts?",
+   "o": [
+    "Start lifting and brief the team later",
+    "Brief the whole team on the plan, roles and signals",
+    "Let the operator decide everything alone",
+    "Skip checks if the crane is new"
+   ],
+   "a": 1,
+   "why": "A toolbox talk makes sure everyone knows the plan, their role and the signals."
+  },
+  {
+   "part": 3,
+   "q": "Under LOLER, how often must lifting accessories normally have a thorough examination?",
+   "o": [
+    "Every 3 months",
+    "Every 6 months",
+    "Every 12 months",
+    "Every 24 months"
+   ],
+   "a": 1,
+   "why": "Unless an examination scheme says otherwise, lifting accessories are examined every 6 months."
+  },
+  {
+   "part": 3,
+   "q": "Under LOLER, how often must lifting equipment that is not an accessory and does not lift people be examined?",
+   "o": [
+    "Every 12 months",
+    "Every 6 months",
+    "Every 18 months",
+    "Only once, before first use"
+   ],
+   "a": 0,
+   "why": "Other lifting equipment is examined at least every 12 months, unless an examination scheme sets otherwise."
+  },
+  {
+   "part": 3,
+   "q": "Equipment used to lift people must have a thorough examination at least every…",
+   "o": [
+    "12 months",
+    "3 years",
+    "5 years",
+    "6 months"
+   ],
+   "a": 3,
+   "why": "Equipment and accessories for lifting people are examined every 6 months."
+  },
+  {
+   "part": 3,
+   "q": "Under OSHA 1910.184(d), when must slings be inspected?",
+   "o": [
+    "Every 6 months only",
+    "After every incident only",
+    "Each day before use",
+    "Only when new"
+   ],
+   "a": 2,
+   "why": "Each day before use, slings and fastenings must be inspected by a competent person."
+  },
+  {
+   "part": 3,
+   "q": "Which finding requires a wire rope sling to be removed from service?",
+   "o": [
+    "Light surface oil",
+    "Five broken wires in one strand in one rope lay",
+    "A legible tag",
+    "A slight curve when stored"
+   ],
+   "a": 1,
+   "why": "OSHA removal criteria include five broken wires in one strand in one rope lay."
+  },
+  {
+   "part": 3,
+   "q": "Which finding requires a synthetic web sling to be removed from service?",
+   "o": [
+    "Broken or worn stitching",
+    "Dust on the surface",
+    "A legible tag",
+    "Slight fading of the label colour only"
+   ],
+   "a": 0,
+   "why": "Broken or worn stitches are a removal criterion in OSHA 1910.184(i)(9)."
+  },
+  {
+   "part": 3,
+   "q": "A hook's throat has opened more than 15% of its normal opening. What should happen?",
+   "o": [
+    "Hammer it back into shape",
+    "Use it for light loads only",
+    "Fit a larger latch",
+    "Remove it from service"
+   ],
+   "a": 3,
+   "why": "OSHA criteria: hooks opened more than 15% of the normal throat opening are removed from service."
+  },
+  {
+   "part": 3,
+   "q": "What should you do with a sling that fails its pre-use check?",
+   "o": [
+    "Use it once more and then report it",
+    "Repair it with tape",
+    "Remove it from service, quarantine it and report it",
+    "Return it to the store unmarked"
+   ],
+   "a": 2,
+   "why": "Damaged slings are removed from service immediately and kept where they cannot be reused."
+  },
+  {
+   "part": 3,
+   "q": "Above which temperature must chain slings that have been heated be removed from service under OSHA?",
+   "o": [
+    "100 °F",
+    "1000 °F",
+    "500 °F",
+    "2000 °F"
+   ],
+   "a": 1,
+   "why": "OSHA 1910.184(e)(6): chain slings heated above 1000 °F are removed from service."
+  },
+  {
+   "part": 3,
+   "q": "A shackle pin is lost. What is the correct action?",
+   "o": [
+    "Use the correct pin from the manufacturer or replace the shackle",
+    "Use a bolt of similar size",
+    "Tie the shackle with wire",
+    "Use the shackle without a pin for light loads"
+   ],
+   "a": 0,
+   "why": "Only the correct, rated pin may be used; a bolt is not a substitute."
+  },
+  {
+   "part": 4,
+   "q": "What happens to the tension in each sling leg as the sling angle to the horizontal gets smaller?",
+   "o": [
+    "It increases",
+    "It decreases",
+    "It stays the same",
+    "It becomes zero"
+   ],
+   "a": 0,
+   "why": "The flatter the sling, the higher the force in each leg."
+  },
+  {
+   "part": 4,
+   "q": "Two legs at 30° to the horizontal lift a 2,000 kg load. What is the force in each leg?",
+   "o": [
+    "500 kg",
+    "1,000 kg",
+    "4,000 kg",
+    "2,000 kg"
+   ],
+   "a": 3,
+   "why": "At 30° each leg carries a force equal to the whole load: 2,000 kg."
+  },
+  {
+   "part": 4,
+   "q": "Two legs at 60° to the horizontal lift a 1,000 kg load. What is the approximate force in each leg?",
+   "o": [
+    "500 kg",
+    "707 kg",
+    "577 kg",
+    "1,000 kg"
+   ],
+   "a": 2,
+   "why": "Force per leg = 500 kg ÷ sin 60° ≈ 577 kg."
+  },
+  {
+   "part": 4,
+   "q": "OSHA safe sling use guidance says do not use horizontal sling angles less than…",
+   "o": [
+    "15°",
+    "30°",
+    "60°",
+    "75°"
+   ],
+   "a": 1,
+   "why": "Angles below 30° are not used unless the manufacturer or a qualified person recommends it."
+  },
+  {
+   "part": 4,
+   "q": "How can you make a sling angle steeper?",
+   "o": [
+    "Use longer slings or a spreader beam",
+    "Use shorter slings",
+    "Tie a knot in the sling",
+    "Lift faster"
+   ],
+   "a": 0,
+   "why": "Longer slings or a spreader beam make legs closer to vertical."
+  },
+  {
+   "part": 4,
+   "q": "Which practice is prohibited by OSHA 1910.184(c)?",
+   "o": [
+    "Padding sharp edges",
+    "Balancing a basket hitch",
+    "Keeping hands clear while tightening",
+    "Shortening a sling with a knot"
+   ],
+   "a": 3,
+   "why": "Slings shall not be shortened with knots, bolts or other makeshift devices."
+  },
+  {
+   "part": 4,
+   "q": "What is the main purpose of a tag line?",
+   "o": [
+    "To pull the load towards you",
+    "To take part of the weight",
+    "To control spinning and guide the load from a safe position",
+    "To tie the load to the crane"
+   ],
+   "a": 2,
+   "why": "Tag lines control rotation and guide the load; they do not carry or pull it."
+  },
+  {
+   "part": 4,
+   "q": "Why is a trial lift carried out?",
+   "o": [
+    "To test the operator's reaction time",
+    "To confirm balance, rigging and stability before lifting further",
+    "To warm up the engine",
+    "To measure the wind speed"
+   ],
+   "a": 1,
+   "why": "A short trial lift shows whether the load is balanced and rigged correctly."
+  },
+  {
+   "part": 4,
+   "q": "A synthetic web sling must pass over a sharp steel edge. What is required?",
+   "o": [
+    "Edge protection or padding of sufficient strength",
+    "Nothing, web slings are strong",
+    "Wetting the sling first",
+    "A knot at the edge"
+   ],
+   "a": 0,
+   "why": "Sharp edges must be padded with material strong enough to protect the sling."
+  },
+  {
+   "part": 4,
+   "q": "Which hitch normally reduces a sling's rated capacity compared with a vertical hitch?",
+   "o": [
+    "Vertical hitch",
+    "A straight single leg",
+    "None of them",
+    "Choker hitch"
+   ],
+   "a": 3,
+   "why": "A choker hitch reduces capacity; use the rating on the tag for the hitch used."
+  },
+  {
+   "part": 5,
+   "q": "Under OSHA 1926.1425, who may be in the fall zone while a load is suspended?",
+   "o": [
+    "Anyone wearing a hard hat",
+    "Visitors with an escort",
+    "Nobody, ever",
+    "Only workers hooking, unhooking, guiding or first connecting the load"
+   ],
+   "a": 3,
+   "why": "Only employees hooking, unhooking, guiding or making the initial connection may be in the fall zone."
+  },
+  {
+   "part": 5,
+   "q": "Who may give an emergency stop signal to the crane operator?",
+   "o": [
+    "Only the appointed signaller",
+    "Only the lift supervisor",
+    "Anyone",
+    "Only the client representative"
+   ],
+   "a": 2,
+   "why": "Anyone may signal stop, and the operator must obey."
+  },
+  {
+   "part": 5,
+   "q": "When is a signaller needed?",
+   "o": [
+    "Only for lifts over 20 tonnes",
+    "When the operator cannot see the load path or landing area",
+    "Only at night",
+    "Never if radios are available"
+   ],
+   "a": 1,
+   "why": "A signal person is needed when the operator does not have a full view of the load path or placement area."
+  },
+  {
+   "part": 5,
+   "q": "Under OSHA Table A, what is the minimum clearance from a power line of up to 50 kV?",
+   "o": [
+    "10 ft",
+    "3 ft",
+    "20 ft",
+    "50 ft"
+   ],
+   "a": 0,
+   "why": "OSHA 1926.1408 Table A gives 10 ft for voltages up to 50 kV."
+  },
+  {
+   "part": 5,
+   "q": "Under OSHA Table A, what is the minimum clearance for a line over 200 kV up to 350 kV?",
+   "o": [
+    "10 ft",
+    "15 ft",
+    "45 ft",
+    "20 ft"
+   ],
+   "a": 3,
+   "why": "Table A gives 20 ft for over 200 to 350 kV."
+  },
+  {
+   "part": 5,
+   "q": "How should you treat an overhead power line near the lift?",
+   "o": [
+    "As dead unless it sparks",
+    "As safe if it is insulated",
+    "As energised unless the owner confirms it is de-energised and visibly grounded",
+    "As safe if it is higher than the crane"
+   ],
+   "a": 2,
+   "why": "OSHA 1926.1408(e): assume all power lines are energised unless confirmed otherwise."
+  },
+  {
+   "part": 5,
+   "q": "Which control is required by OSHA when tag lines are used near power lines?",
+   "o": [
+    "Wet rope",
+    "Non-conductive tag lines",
+    "Steel wire tag lines",
+    "No tag lines at all"
+   ],
+   "a": 1,
+   "why": "Tag lines must be non-conductive when working in the power line precaution zone."
+  },
+  {
+   "part": 5,
+   "q": "The radio link to the operator is lost during a blind lift. What should happen?",
+   "o": [
+    "The operator stops until communication is restored",
+    "Continue with hand signals the operator cannot see",
+    "The operator finishes the lift quickly",
+    "The rigger shouts louder"
+   ],
+   "a": 0,
+   "why": "If communication is lost, the operator stops until it is restored."
+  },
+  {
+   "part": 6,
+   "q": "Who selects and checks the slings and rigs the load?",
+   "o": [
+    "The rigger or slinger",
+    "The crane operator only",
+    "The client inspector",
+    "The driver of the delivery truck"
+   ],
+   "a": 0,
+   "why": "The rigger or slinger selects, checks and attaches the accessories."
+  },
+  {
+   "part": 6,
+   "q": "Which situation should stop the lift?",
+   "o": [
+    "The load weight matches the plan",
+    "The team is briefed",
+    "The exclusion zone is in place",
+    "The wind rises above the limit in the plan"
+   ],
+   "a": 3,
+   "why": "Changed conditions, such as rising wind, are a reason to stop and re-assess."
+  },
+  {
+   "part": 6,
+   "q": "Before unhooking a landed load, you should…",
+   "o": [
+    "pull the slings out from under it",
+    "ask the operator to boom up",
+    "check the load is stable on suitable supports",
+    "leave it without checking"
+   ],
+   "a": 2,
+   "why": "Make sure the load is stable before removing the rigging."
+  },
+  {
+   "part": 6,
+   "q": "What must a LOLER thorough examination report include?",
+   "o": [
+    "The rigger's home address",
+    "The date of examination, the next due date and any dangerous defects",
+    "Only the crane's colour",
+    "Nothing; a verbal report is enough"
+   ],
+   "a": 1,
+   "why": "Schedule 1 items include the examination date, the next due date and defects that are or could become dangerous."
+  },
+  {
+   "part": 6,
+   "q": "A crane operator thinks the lift is unsafe. What should he do?",
+   "o": [
+    "Refuse and stop the lift until the issue is resolved",
+    "Lift anyway because the plan was approved",
+    "Lift at half speed",
+    "Ask the rigger to sign a waiver"
+   ],
+   "a": 0,
+   "why": "Every team member, including the operator, has the authority and duty to stop an unsafe lift."
+  },
+  {
+   "part": 6,
+   "q": "What should happen to a sling found damaged after the lift?",
+   "o": [
+    "Return it to the rack",
+    "Use it for one more lift",
+    "Repair it on site",
+    "Quarantine it, report it and remove it from use"
+   ],
+   "a": 3,
+   "why": "Damaged accessories are quarantined and removed from service so they cannot be reused."
+  }
+ ]
+}

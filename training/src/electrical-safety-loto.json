@@ -1,0 +1,1549 @@
+{
+ "slug": "electrical-safety-loto",
+ "code": "QE-LOTO-01",
+ "title": "Electrical Safety and Lockout/Tagout (LOTO)",
+ "subtitle": "Electrical hazards, safe isolation and control of hazardous energy — awareness course for supervisors and workers",
+ "summary": "Shock, burns and arc flash, live-work rules, portable equipment and RCDs, hazardous energy sources, the lockout/tagout sequence, proving dead, group lockout, shift change, lock removal and restoring energy.",
+ "duration": "1 h 35 min",
+ "status": "New",
+ "date": "2026-12-04",
+ "plan": {
+  "1": 4,
+  "2": 3,
+  "3": 4,
+  "4": 4,
+  "5": 3,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Electrical Safety and Lockout/Tagout (LOTO)",
+   "sub": "Electrical hazards, safe isolation and control of hazardous energy",
+   "meta": "QHSE Expert · Course QE-LOTO-01",
+   "notes": "Welcome. Electricity and other hazardous energy give little or no warning. A 20-question exam follows the course.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"70\" y=\"120\" width=\"240\" height=\"400\" rx=\"12\" fill=\"#9AA9B8\"/><rect x=\"84\" y=\"134\" width=\"212\" height=\"372\" rx=\"8\" fill=\"#0E2F56\"/><path d=\"M172.0 170 l24 0 l-14 34 l22 0 l-36 50 l10 -36 l-20 0 z\" fill=\"#F5A623\"/><rect x=\"320\" y=\"300\" width=\"40\" height=\"110\" rx=\"8\" fill=\"#081B33\"/><rect x=\"324\" y=\"300\" width=\"32\" height=\"40\" rx=\"5\" fill=\"#D64545\"/><g transform=\"translate(340,440) scale(0.9)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><g transform=\"translate(400,430) scale(0.9)\"><rect x=\"-30\" y=\"0\" width=\"60\" height=\"100\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"5\"/><rect x=\"-30\" y=\"0\" width=\"60\" height=\"28\" rx=\"6\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"14\" r=\"6\" fill=\"#FFFFFF\"/><rect x=\"-20\" y=\"42\" width=\"40\" height=\"7\" fill=\"#C9D3DE\"/><rect x=\"-20\" y=\"58\" width=\"30\" height=\"7\" fill=\"#C9D3DE\"/><rect x=\"-20\" y=\"74\" width=\"36\" height=\"7\" fill=\"#C9D3DE\"/></g><g transform=\"translate(500,540) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Recognise electrical hazards: shock, burns, arc flash, fire and secondary injury",
+    "Use portable electrical equipment safely and check it before use",
+    "Identify all hazardous energy sources on a machine or system",
+    "Apply the lockout/tagout sequence and prove isolation before work",
+    "Handle group lockout, shift change, contractors and lock removal",
+    "Release equipment safely and respond to an electrical accident"
+   ],
+   "notes": "Learning objectives. Each one is tested in the final exam."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "Electrical hazards and what the law expects",
+     "20 min"
+    ],
+    [
+     "2",
+     "Everyday electrical safety",
+     "15 min"
+    ],
+    [
+     "3",
+     "Hazardous energy and LOTO principles",
+     "15 min"
+    ],
+    [
+     "4",
+     "The lockout/tagout sequence and proving dead",
+     "20 min"
+    ],
+    [
+     "5",
+     "Group lockout, shift change, contractors, lock removal",
+     "15 min"
+    ],
+    [
+     "6",
+     "Restoring energy, inspection and emergencies",
+     "10 min"
+    ],
+    [
+     "—",
+     "Final exam: 20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Times are for online self-study (about 1 h 35 min). This awareness course does not make anyone a competent electrical person or an authorised isolator; those roles need technical training and site authorisation."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — Electrical hazards and what the law expects",
+   "num": "01",
+   "notes": ""
+  },
+  {
+   "id": "hazards",
+   "layout": "cards",
+   "title": "How electricity harms people",
+   "cards": [
+    [
+     "Electric shock",
+     "Current through the body can stop breathing or the heart"
+    ],
+    [
+     "Burns",
+     "Electrical burns inside tissue, arc burns and contact burns"
+    ],
+    [
+     "Arc flash and blast",
+     "Intense heat, light, pressure and molten metal from a fault"
+    ],
+    [
+     "Fire and secondary injury",
+     "Fires from faults; falls or contact with machinery after a shock"
+    ]
+   ],
+   "notes": "HSE Electrical safety FAQs: contact with a voltage above about 50 V AC can cause a range of injuries, and indirect effects include falling from height or contact with moving machinery."
+  },
+  {
+   "id": "shock",
+   "layout": "bullets",
+   "title": "Why shock is dangerous",
+   "items": [
+    "The body becomes part of the circuit between a live part and earth",
+    "Wet skin, wet ground and metal structures make it worse",
+    "Muscles can lock, so the victim cannot let go",
+    "Current across the chest can cause cardiac arrest"
+   ],
+   "notes": "OSHA-funded training material on common electrical hazards (obis.osha.gov) explains that current through the body can cause muscle contraction, respiratory paralysis and ventricular fibrillation.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"100\" width=\"20\" height=\"440\" fill=\"#9AA9B8\"/><path d=\"M90 120 Q250 80 580 140\" stroke=\"#081B33\" stroke-width=\"5\" fill=\"none\"/><rect x=\"150\" y=\"200\" width=\"160\" height=\"200\" rx=\"12\" fill=\"#9AA9B8\"/><rect x=\"164\" y=\"214\" width=\"132\" height=\"172\" rx=\"8\" fill=\"#0E2F56\"/><g transform=\"translate(380,540) scale(1.3)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M300 300 L350 360 L395 330 L380 420 L400 470 L380 540\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"14 8\"/><path d=\"M280 280 l20 -20 l10 30 l20 -16\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\"/></svg>"
+  },
+  {
+   "id": "current",
+   "layout": "table",
+   "title": "Approximate effects of current through the body",
+   "head": [
+    "Current",
+    "Typical effect"
+   ],
+   "rows": [
+    [
+     "0.5 – 3 mA",
+     "Tingling sensation"
+    ],
+    [
+     "3 – 10 mA",
+     "Painful muscle contractions"
+    ],
+    [
+     "10 – 40 mA",
+     "'Can't let go'"
+    ],
+    [
+     "30 – 75 mA",
+     "Respiratory paralysis — possibly fatal"
+    ],
+    [
+     "100 – 200 mA",
+     "Ventricular fibrillation — likely fatal"
+    ]
+   ],
+   "notes": "Source: OSHA-funded handout 'Common Electrical Hazards' (obis.osha.gov grant materials). Values are approximate and vary between people. Even a small shock can cause a fall from a ladder."
+  },
+  {
+   "id": "arc",
+   "layout": "bullets",
+   "title": "Arc flash: the hazard you cannot outrun",
+   "items": [
+    "Caused by faults, dropped tools, wrong test leads or racking breakers",
+    "Arc temperatures reach tens of thousands of degrees",
+    "Ordinary clothing can ignite and keep burning",
+    "Best control: work dead; otherwise assessed arc-rated PPE"
+   ],
+   "notes": "The OSHA-funded handout notes arc temperatures up to 35,000 °F. HSE GS38 lists inadequately insulated test probes as a cause of arcing. Arc-rated PPE must be selected by a competent person.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"140\" width=\"220\" height=\"380\" rx=\"12\" fill=\"#9AA9B8\"/><rect x=\"74\" y=\"154\" width=\"192\" height=\"352\" rx=\"8\" fill=\"#0E2F56\"/><path d=\"M152.0 190 l24 0 l-14 34 l22 0 l-36 50 l10 -36 l-20 0 z\" fill=\"#F5A623\"/><circle cx=\"290\" cy=\"290\" r=\"90\" fill=\"#F5A623\" opacity=\".35\"/><circle cx=\"290\" cy=\"290\" r=\"50\" fill=\"#F5A623\" opacity=\".7\"/><circle cx=\"290\" cy=\"290\" r=\"22\" fill=\"#FFFFFF\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(0 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(45 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(90 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(135 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(180 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(225 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(270 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(315 290 290)\" opacity=\".6\"/><g transform=\"translate(470,540) scale(1.2)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-30\" y=\"-134\" width=\"60\" height=\"82\" rx=\"16\" fill=\"#0E2F56\"/><rect x=\"-40\" y=\"-130\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"26\" y=\"-130\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-186\" width=\"52\" height=\"58\" rx=\"18\" fill=\"#0E2F56\"/><rect x=\"-18\" y=\"-174\" width=\"36\" height=\"20\" rx=\"6\" fill=\"#22B38F\"/></g></svg>"
+  },
+  {
+   "id": "eawr",
+   "layout": "table",
+   "title": "UK Electricity at Work Regulations 1989 (reference model)",
+   "head": [
+    "Regulation",
+    "Duty in practice"
+   ],
+   "rows": [
+    [
+     "Reg. 4",
+     "Systems, work and PPE must prevent danger"
+    ],
+    [
+     "Reg. 12",
+     "Means to cut off supply and isolate, secured"
+    ],
+    [
+     "Reg. 13",
+     "Equipment made dead cannot be re-energised"
+    ],
+    [
+     "Reg. 14",
+     "No live work unless all three conditions are met"
+    ],
+    [
+     "Reg. 16",
+     "Competent, or under suitable supervision"
+    ]
+   ],
+   "notes": "Source: Electricity at Work Regulations 1989, Part II (legislation.gov.uk/uksi/1989/635)."
+  },
+  {
+   "id": "reg14",
+   "layout": "cards",
+   "title": "Live work is the exception — EAWR regulation 14",
+   "cards": [
+    [
+     "Condition 1",
+     "It is unreasonable in all the circumstances for the equipment to be dead"
+    ],
+    [
+     "Condition 2",
+     "It is reasonable in all the circumstances to work on or near it live"
+    ],
+    [
+     "Condition 3",
+     "Suitable precautions, including protective equipment, prevent injury"
+    ],
+    [
+     "All three",
+     "If any one is not met, the work must be done dead"
+    ]
+   ],
+   "notes": "Source: EAWR 1989 reg. 14. HSE: it is never absolutely safe to work on live electrical equipment (hse.gov.uk/electricity/faq.htm)."
+  },
+  {
+   "id": "osha-lsr",
+   "layout": "cards",
+   "title": "Other references used on international projects",
+   "cards": [
+    [
+     "OSHA 29 CFR 1910.147",
+     "Control of hazardous energy (lockout/tagout) during servicing and maintenance"
+    ],
+    [
+     "OSHA 1910.333",
+     "Electrical safety-related work practices, including lockout of circuits"
+    ],
+    [
+     "IOGP Life-Saving Rule",
+     "Energy Isolation: verify isolation and zero energy before work begins"
+    ],
+    [
+     "ISO 45001 8.1.2",
+     "Eliminate hazards and reduce risks using the hierarchy of controls"
+    ]
+   ],
+   "notes": "Sources: osha.gov; IOGP Life-Saving Rules (Report 459) as reproduced in IOGP Report 577. Check the national legislation and the client's isolation standard — where they differ, apply the most stringent."
+  },
+  {
+   "id": "law-local",
+   "layout": "statement",
+   "title": "Local law and the client's isolation standard come first",
+   "sub": "Check national electrical safety legislation, the client's permit-to-work and isolation procedures and the project HSE plan. Where they differ, apply the most stringent. [Add your country-specific references here]",
+   "notes": "Fill in the national legislation and client standard that apply to your project before delivering the course."
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "An electrician says a fault is quicker to find with the panel live. Is that enough reason to work live?",
+   "a": "No. Live work is allowed only if it is unreasonable to work dead, reasonable to work live and suitable precautions are taken — all three.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Everyday electrical safety",
+   "num": "02",
+   "notes": ""
+  },
+  {
+   "id": "portable",
+   "layout": "bullets",
+   "title": "Portable electrical equipment",
+   "items": [
+    "Use equipment suitable for the environment: wet, dusty or flammable",
+    "On construction sites use reduced-voltage or battery tools where possible",
+    "Protect mains supplies with an RCD of 30 mA or less",
+    "Press the RCD test button before use — never bypass an RCD",
+    "Only competent persons repair or modify electrical equipment"
+   ],
+   "notes": "HSE, Work using electrically powered equipment (hse.gov.uk/electricity/electricequip.htm): RCD tripping current not more than 30 mA; centre-tapped-to-earth transformers are used in construction; test the RCD with its test button.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"150\" width=\"170\" height=\"230\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"95\" y=\"190\" width=\"100\" height=\"60\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"120\" y=\"205\" width=\"50\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><circle cx=\"145\" cy=\"300\" r=\"20\" fill=\"#F5A623\"/><path d=\"M145 380 C145 460 260 460 300 430\" stroke=\"#081B33\" stroke-width=\"10\" fill=\"none\"/><rect x=\"290\" y=\"380\" width=\"180\" height=\"70\" rx=\"20\" fill=\"#F5A623\"/><rect x=\"430\" y=\"395\" width=\"110\" height=\"40\" rx=\"10\" fill=\"#9AA9B8\"/><rect x=\"320\" y=\"440\" width=\"50\" height=\"90\" rx=\"14\" fill=\"#F5A623\"/><rect x=\"330\" y=\"455\" width=\"30\" height=\"10\" fill=\"#081B33\"/></svg>"
+  },
+  {
+   "id": "rcd",
+   "layout": "statement",
+   "title": "An RCD reduces the risk — it does not remove it",
+   "sub": "A 30 mA RCD limits the energy of certain shocks, but a shock can still cause serious or fatal injury. RCDs rated above 30 mA give very limited protection to people.",
+   "notes": "Source: HSE Electrical safety FAQs and HSE, Work using electrically powered equipment."
+  },
+  {
+   "id": "user-check",
+   "layout": "cards",
+   "title": "User checks before every use",
+   "cards": [
+    [
+     "Plug",
+     "Not damaged; cable firmly gripped; no internal wires showing"
+    ],
+    [
+     "Cable",
+     "No cuts, crushing or repairs with tape or unsuitable connectors"
+    ],
+    [
+     "Casing",
+     "Not cracked or broken; no burn marks or staining from overheating"
+    ],
+    [
+     "Set-up",
+     "Trailing cables routed so they are not a trip hazard or crushed"
+    ]
+   ],
+   "notes": "Source: HSE, Work using electrically powered equipment — visual inspection checklist. Switch off and unplug before checking.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M40 300 C150 200 220 380 280 300\" stroke=\"#081B33\" stroke-width=\"30\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M320 300 C380 230 450 360 560 300\" stroke=\"#081B33\" stroke-width=\"30\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M280 300 C295 280 305 320 320 300\" stroke=\"#F5A623\" stroke-width=\"6\" fill=\"none\"/><path d=\"M280 300 C295 310 305 270 320 300\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\"/><path d=\"M280 300 L320 300\" stroke=\"#8B5A2B\" stroke-width=\"6\"/><circle cx=\"300\" cy=\"300\" r=\"80\" fill=\"none\" stroke=\"#D64545\" stroke-width=\"10\"/><path d=\"M243 357 L357 243\" stroke=\"#D64545\" stroke-width=\"10\"/><rect x=\"420\" y=\"420\" width=\"120\" height=\"90\" rx=\"14\" fill=\"#0E2F56\"/><rect x=\"445\" y=\"400\" width=\"12\" height=\"30\" fill=\"#9AA9B8\"/><rect x=\"500\" y=\"400\" width=\"12\" height=\"30\" fill=\"#9AA9B8\"/><path d=\"M450 470 l20 -20 M470 470 l20 -20\" stroke=\"#5A3A1A\" stroke-width=\"8\"/></svg>"
+  },
+  {
+   "id": "intervals",
+   "layout": "table",
+   "title": "HSE suggested checks on construction sites",
+   "head": [
+    "Supply",
+    "User check",
+    "Formal visual",
+    "Inspect and test"
+   ],
+   "rows": [
+    [
+     "110 V",
+     "Weekly",
+     "Monthly",
+     "First use, then 3-monthly"
+    ],
+    [
+     "230 V mains",
+     "Daily / every shift",
+     "Weekly",
+     "First use, then monthly"
+    ]
+   ],
+   "notes": "Source: HSE, Work using electrically powered equipment, table of suggested initial intervals. These are starting points; adjust by experience and the client's rules."
+  },
+  {
+   "id": "overhead",
+   "layout": "bullets",
+   "title": "Overhead lines and buried cables",
+   "items": [
+    "Assume overhead lines are live and dangerous when planning work",
+    "Ask the network owner about diversion, isolation or safe distances",
+    "Plan routes and barriers for cranes, tippers, excavators and ladders",
+    "Locate buried cables with drawings and a cable locator before digging"
+   ],
+   "notes": "HSE Electrical safety FAQs: always assume overhead lines are dangerous when planning work near them. Contact with or close proximity to overhead lines is reportable under RIDDOR in the UK.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"42\" y=\"70\" width=\"16\" height=\"470\" fill=\"#9AA9B8\"/><rect x=\"542\" y=\"70\" width=\"16\" height=\"470\" fill=\"#9AA9B8\"/><path d=\"M30 90 Q300 140 570 90\" stroke=\"#081B33\" stroke-width=\"5\" fill=\"none\"/><path d=\"M30 90 Q300 140 570 90\" stroke=\"#D64545\" stroke-width=\"90\" fill=\"none\" opacity=\".12\"/><rect x=\"130\" y=\"470\" width=\"180\" height=\"40\" rx=\"18\" fill=\"#081B33\"/><rect x=\"150\" y=\"400\" width=\"140\" height=\"70\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"160\" y=\"350\" width=\"60\" height=\"55\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"170\" y=\"362\" width=\"40\" height=\"28\" rx=\"4\" fill=\"#0E2F56\"/><path d=\"M270 410 L380 270 L450 380\" stroke=\"#F5A623\" stroke-width=\"22\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M450 380 l-30 40 l50 0 z\" fill=\"#081B33\"/><path d=\"M300 300 l-14 -14 M300 300 l14 -14\" stroke=\"#F5A623\" stroke-width=\"0\"/><path d=\"M380 140 V250\" stroke=\"#22B38F\" stroke-width=\"6\"/><path d=\"M368 158 l12 -20 l12 20 M368 232 l12 20 l12 -20\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\"/><g transform=\"translate(520,540) scale(0.75)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"20\" y=\"-176\" width=\"14\" height=\"60\" rx=\"7\" fill=\"#F28C28\" transform=\"rotate(20 27 -120)\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "wet",
+   "layout": "cards",
+   "title": "Higher-risk conditions",
+   "cards": [
+    [
+     "Wet and damp areas",
+     "Battery or air-powered tools, or reduced voltage, are safer choices"
+    ],
+    [
+     "Confined and metal spaces",
+     "Low-voltage lighting and tools; follow the confined space permit"
+    ],
+    [
+     "Hazardous areas",
+     "Only equipment certified for the zone; hot work and gas test rules"
+    ],
+    [
+     "Temporary supplies",
+     "Installed and inspected by competent persons; panels closed and labelled"
+    ]
+   ],
+   "notes": "HSE notes that in damp environments you may choose battery or air-powered equipment. Hazardous area equipment must be certified for the zone under the site's classification."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "An extension lead has been repaired with insulating tape. Can you use it for one short job?",
+   "a": "No. A taped repair is a defect. Take it out of use, label it and report it for repair or replacement by a competent person.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Hazardous energy and LOTO principles",
+   "num": "03",
+   "notes": ""
+  },
+  {
+   "id": "loto-what",
+   "layout": "statement",
+   "title": "Lockout/tagout keeps hazardous energy isolated while people work",
+   "sub": "It protects people servicing and maintaining machines and equipment from unexpected energisation, start-up or release of stored energy.",
+   "notes": "Source: OSHA 29 CFR 1910.147(a)(1)(i), scope of the control of hazardous energy standard."
+  },
+  {
+   "id": "energies",
+   "layout": "cards",
+   "title": "Hazardous energy is not only electrical",
+   "cards": [
+    [
+     "Electrical",
+     "Supplies, back-feeds, generators, batteries, capacitors"
+    ],
+    [
+     "Mechanical and gravity",
+     "Moving parts, flywheels, springs, raised or suspended parts"
+    ],
+    [
+     "Pressure",
+     "Hydraulic, pneumatic, steam and process fluids under pressure"
+    ],
+    [
+     "Thermal and chemical",
+     "Hot or cold surfaces and fluids; toxic or flammable process materials"
+    ]
+   ],
+   "notes": "List every source in the isolation plan. Process isolation (valves, blinds, spades) is part of energy isolation on oil and gas sites.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M80 120 l40 20 l-40 20 l40 20 l-40 20 l40 20 l-40 20 l40 20\" stroke=\"#0E2F56\" stroke-width=\"10\" fill=\"none\"/><rect x=\"60\" y=\"100\" width=\"80\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"60\" y=\"282\" width=\"80\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"230\" y=\"100\" width=\"140\" height=\"200\" rx=\"60\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"80\" r=\"30\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"6\"/><path d=\"M300 80 L318 66\" stroke=\"#D64545\" stroke-width=\"5\"/><rect x=\"440\" y=\"120\" width=\"90\" height=\"170\" rx=\"16\" fill=\"#0E2F56\"/><path d=\"M465 120 V90 M505 120 V90\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><path d=\"M485 180 l-16 30 h18 l-12 34 l26 -40 h-18 l12 -24 z\" fill=\"#F5A623\"/><rect x=\"120\" y=\"380\" width=\"360\" height=\"40\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"150\" y=\"420\" width=\"24\" height=\"120\" fill=\"#9AA9B8\"/><rect x=\"426\" y=\"420\" width=\"24\" height=\"120\" fill=\"#9AA9B8\"/><rect x=\"290\" y=\"420\" width=\"20\" height=\"120\" fill=\"#22B38F\"/><rect x=\"80\" y=\"540\" width=\"440\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/></svg>"
+  },
+  {
+   "id": "people",
+   "layout": "table",
+   "title": "Who is who in LOTO — OSHA 1910.147(b)",
+   "head": [
+    "Role",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Authorised employee",
+     "Locks or tags out equipment to service it"
+    ],
+    [
+     "Affected employee",
+     "Operates the equipment or works in the area"
+    ],
+    [
+     "Other employees",
+     "Work where the procedure may be used"
+    ]
+   ],
+   "notes": "Source: OSHA 29 CFR 1910.147(b) definitions and (c)(7)(i) training. Only authorised employees who perform the servicing apply lockout or tagout (1910.147(c)(8))."
+  },
+  {
+   "id": "devices",
+   "layout": "cards",
+   "title": "Energy isolating device vs control device",
+   "cards": [
+    [
+     "Isolating device",
+     "Physically prevents energy: circuit breaker, disconnect switch, valve, blind"
+    ],
+    [
+     "Not an isolating device",
+     "Push buttons, selector switches and other control-circuit devices"
+    ],
+    [
+     "Lockout device",
+     "A lock or other positive means holding the device in the safe position"
+    ],
+    [
+     "Tagout device",
+     "A prominent warning tag and means of attachment — no physical restraint"
+    ]
+   ],
+   "notes": "Source: OSHA 29 CFR 1910.147(b) definitions. An emergency stop button is a control device, not an isolation.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"170\" y=\"80\" width=\"260\" height=\"300\" rx=\"20\" fill=\"#9AA9B8\"/><rect x=\"190\" y=\"100\" width=\"220\" height=\"260\" rx=\"14\" fill=\"#0E2F56\"/><circle cx=\"300\" cy=\"230\" r=\"70\" fill=\"#F5A623\"/><rect x=\"285\" y=\"150\" width=\"30\" height=\"160\" rx=\"12\" fill=\"#081B33\" transform=\"rotate(90 300 230)\"/><rect x=\"360\" y=\"330\" width=\"40\" height=\"22\" rx=\"5\" fill=\"#081B33\"/><path d=\"M380 352 V400\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"340\" y=\"396\" width=\"80\" height=\"40\" rx=\"10\" fill=\"#9AA9B8\"/><g transform=\"translate(350,470) scale(0.8)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><g transform=\"translate(410,470) scale(0.8)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#22B38F\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><g transform=\"translate(250,420) scale(0.9)\"><rect x=\"-30\" y=\"0\" width=\"60\" height=\"100\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"5\"/><rect x=\"-30\" y=\"0\" width=\"60\" height=\"28\" rx=\"6\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"14\" r=\"6\" fill=\"#FFFFFF\"/><rect x=\"-20\" y=\"42\" width=\"40\" height=\"7\" fill=\"#C9D3DE\"/><rect x=\"-20\" y=\"58\" width=\"30\" height=\"7\" fill=\"#C9D3DE\"/><rect x=\"-20\" y=\"74\" width=\"36\" height=\"7\" fill=\"#C9D3DE\"/></g></svg>"
+  },
+  {
+   "id": "lock-vs-tag",
+   "layout": "bullets",
+   "title": "Lockout first; tagout only by exception",
+   "items": [
+    "If the device can be locked, lockout is used",
+    "Tagout alone only if the device cannot be locked, or full protection is proven",
+    "A tag is a warning — it does not physically stop anyone",
+    "Tags are fixed at the same point where a lock would go",
+    "Many client standards forbid tag-only isolation completely"
+   ],
+   "notes": "Sources: OSHA 1910.147(c)(2), (c)(3)(i) and (c)(7)(ii). IOGP Report 577: tags used without an energy control device are not acceptable for isolation."
+  },
+  {
+   "id": "lock-req",
+   "layout": "cards",
+   "title": "Requirements for locks and tags",
+   "cards": [
+    [
+     "Durable",
+     "Withstand the environment for as long as they are needed"
+    ],
+    [
+     "Standardised",
+     "One colour, shape or size across the site; tags in one format"
+    ],
+    [
+     "Substantial",
+     "Cannot be removed without excessive force or special tools"
+    ],
+    [
+     "Identifiable",
+     "Show who applied them; used only for energy control"
+    ]
+   ],
+   "notes": "Source: OSHA 29 CFR 1910.147(c)(5)(ii). Tag attachments must be non-reusable, self-locking and have an unlocking strength of at least 50 lb."
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "A pump is stopped with its push button and the button is taped over. Is the pump isolated?",
+   "a": "No. A push button is a control device. Isolate at the energy isolating device — breaker or disconnect — and lock it.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — The lockout/tagout sequence and proving dead",
+   "num": "04",
+   "notes": ""
+  },
+  {
+   "id": "sequence",
+   "layout": "steps",
+   "title": "Applying energy control — OSHA 1910.147(d)",
+   "steps": [
+    [
+     "Prepare",
+     "Know each energy type, its magnitude, hazards and controls"
+    ],
+    [
+     "Shut down",
+     "Stop the equipment by the normal procedure; notify affected staff"
+    ],
+    [
+     "Isolate",
+     "Operate every energy isolating device"
+    ],
+    [
+     "Lock and tag",
+     "Each authorised person fits a lock and tag in the safe position"
+    ],
+    [
+     "Release stored energy and verify",
+     "Make stored energy safe; prove zero energy"
+    ]
+   ],
+   "notes": "Source: OSHA 29 CFR 1910.147(d)(1)–(d)(6) and (c)(9) on notification of affected employees."
+  },
+  {
+   "id": "steps-pic",
+   "layout": "bullets",
+   "title": "The sequence in practice",
+   "items": [
+    "Use the written, equipment-specific isolation procedure or certificate",
+    "Identify points on drawings and on the equipment itself",
+    "Isolate as close to the work as practicable",
+    "Record every isolation point on the permit or isolation certificate",
+    "Never skip verification, however simple the job"
+   ],
+   "notes": "OSHA 1910.147(c)(4) requires documented procedures. IOGP Report 577: energy control devices as close to the work site as possible; isolation is part of the permit-to-work process.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><circle cx=\"100\" cy=\"170\" r=\"62\" fill=\"#0E2F56\"/><circle cx=\"100\" cy=\"170\" r=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><path d=\"M170 170 h40\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><path d=\"M202 158 l14 12 l-14 12\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><circle cx=\"270\" cy=\"170\" r=\"62\" fill=\"#0E2F56\"/><circle cx=\"270\" cy=\"170\" r=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><path d=\"M340 170 h40\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><path d=\"M372 158 l14 12 l-14 12\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><circle cx=\"440\" cy=\"170\" r=\"62\" fill=\"#0E2F56\"/><circle cx=\"440\" cy=\"170\" r=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><circle cx=\"100\" cy=\"370\" r=\"62\" fill=\"#F5A623\"/><circle cx=\"100\" cy=\"370\" r=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><path d=\"M170 370 h40\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><path d=\"M202 358 l14 12 l-14 12\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><circle cx=\"270\" cy=\"370\" r=\"62\" fill=\"#F5A623\"/><circle cx=\"270\" cy=\"370\" r=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><path d=\"M340 370 h40\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><path d=\"M372 358 l14 12 l-14 12\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><circle cx=\"440\" cy=\"370\" r=\"62\" fill=\"#22B38F\"/><circle cx=\"440\" cy=\"370\" r=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><path d=\"M434 236 C434 290 100 270 100 300\" stroke=\"#9AA9B8\" stroke-width=\"8\" fill=\"none\"/><path d=\"M422 370 l18 18 l30 -36\" stroke=\"#FFFFFF\" stroke-width=\"10\" fill=\"none\"/></svg>"
+  },
+  {
+   "id": "stored",
+   "layout": "cards",
+   "title": "Release or restrain stored energy",
+   "cards": [
+    [
+     "Electrical",
+     "Discharge capacitors; apply earths where the procedure requires"
+    ],
+    [
+     "Pressure",
+     "Vent, drain and bleed lines; lock vents open where required"
+    ],
+    [
+     "Mechanical",
+     "Block or pin raised parts; release or restrain springs"
+    ],
+    [
+     "Re-accumulation",
+     "If energy can build up again, keep verifying during the work"
+    ]
+   ],
+   "notes": "Source: OSHA 1910.147(d)(5)(i)–(ii): stored or residual energy shall be relieved, disconnected, restrained and otherwise rendered safe; verification continues if it could re-accumulate."
+  },
+  {
+   "id": "verify",
+   "layout": "statement",
+   "title": "Verify before you touch: try, test, prove",
+   "sub": "Try to start the equipment from its normal controls, then return them to off. Test with instruments that every source is at zero energy. Only then begin work.",
+   "notes": "OSHA 1910.147(d)(6): before starting work, the authorised employee shall verify that isolation and de-energisation have been accomplished. IOGP Life-Saving Rule: verify isolation and zero energy before work begins."
+  },
+  {
+   "id": "prove",
+   "layout": "steps",
+   "title": "Proving dead on electrical equipment",
+   "steps": [
+    [
+     "Prove the tester",
+     "On a proving unit or known live source"
+    ],
+    [
+     "Test",
+     "All conductors: phase-phase and phase-earth"
+    ],
+    [
+     "Prove again",
+     "Re-check the tester on the proving unit"
+    ],
+    [
+     "Then work",
+     "Only if every test shows no voltage"
+    ]
+   ],
+   "notes": "Source: HSE GS38 (4th ed.) para 20: devices used to prove dead may fail to indicate danger and should be proved before and after use, preferably on a proving unit.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"230\" y=\"120\" width=\"140\" height=\"240\" rx=\"24\" fill=\"#F5A623\"/><rect x=\"255\" y=\"150\" width=\"90\" height=\"120\" rx=\"10\" fill=\"#081B33\"/><circle cx=\"300\" cy=\"170\" r=\"9\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"196\" r=\"9\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"222\" r=\"9\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"248\" r=\"9\" fill=\"#22B38F\"/><path d=\"M270 360 C240 430 180 430 150 480 M330 360 C360 430 420 430 450 480\" stroke=\"#081B33\" stroke-width=\"8\" fill=\"none\"/><rect x=\"130\" y=\"470\" width=\"30\" height=\"80\" rx=\"10\" fill=\"#D64545\"/><rect x=\"440\" y=\"470\" width=\"30\" height=\"80\" rx=\"10\" fill=\"#081B33\"/><rect x=\"142\" y=\"548\" width=\"6\" height=\"16\" fill=\"#9AA9B8\"/><rect x=\"452\" y=\"548\" width=\"6\" height=\"16\" fill=\"#9AA9B8\"/><rect x=\"60\" y=\"120\" width=\"120\" height=\"160\" rx=\"16\" fill=\"#0E2F56\"/><circle cx=\"120\" cy=\"180\" r=\"24\" fill=\"#22B38F\"/><rect x=\"90\" y=\"225\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#9AA9B8\"/></svg>"
+  },
+  {
+   "id": "testers",
+   "layout": "bullets",
+   "title": "Test equipment that is fit for the job",
+   "items": [
+    "Use a 2-pole voltage detector or test lamp for the system voltage",
+    "Non-contact voltage sticks are not for proving dead",
+    "Probes with finger barriers; exposed tip not more than 4 mm",
+    "Category (CAT) rating suitable for the location",
+    "Damaged leads or probes: do not use"
+   ],
+   "notes": "Source: HSE GS38 paras 9, 13 and 19: contact devices only for proving dead; tips not exceeding 4 mm (2 mm or less strongly recommended); probes marked with CAT rating."
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "Your voltage detector shows no voltage on the cable. What else must you do before touching it?",
+   "a": "Prove the detector again on a proving unit or known live source. A faulty tester also shows 'no voltage'.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Group lockout, shift change, contractors, lock removal",
+   "num": "05",
+   "notes": ""
+  },
+  {
+   "id": "group",
+   "layout": "bullets",
+   "title": "Group lockout",
+   "items": [
+    "Gives each worker protection equal to their own personal lock",
+    "One authorised person is responsible for the group isolation",
+    "Isolation keys go in a lockbox; each worker adds a personal lock",
+    "The box opens only when the last personal lock is removed"
+   ],
+   "notes": "Source: OSHA 1910.147(f)(3): group procedures must give a level of protection equivalent to a personal lockout device, with primary responsibility vested in one authorised employee.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"170\" y=\"120\" width=\"260\" height=\"220\" rx=\"18\" fill=\"#F5A623\"/><rect x=\"190\" y=\"140\" width=\"220\" height=\"70\" rx=\"10\" fill=\"#081B33\"/><rect x=\"204\" y=\"150\" width=\"14\" height=\"50\" rx=\"4\" fill=\"#9AA9B8\"/><rect x=\"244\" y=\"150\" width=\"14\" height=\"50\" rx=\"4\" fill=\"#9AA9B8\"/><rect x=\"284\" y=\"150\" width=\"14\" height=\"50\" rx=\"4\" fill=\"#9AA9B8\"/><rect x=\"324\" y=\"150\" width=\"14\" height=\"50\" rx=\"4\" fill=\"#9AA9B8\"/><rect x=\"364\" y=\"150\" width=\"14\" height=\"50\" rx=\"4\" fill=\"#9AA9B8\"/><rect x=\"190\" y=\"230\" width=\"220\" height=\"80\" rx=\"10\" fill=\"#9AA9B8\"/><circle cx=\"215\" cy=\"290\" r=\"10\" fill=\"#081B33\"/><g transform=\"translate(215,380) scale(0.65)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><circle cx=\"272\" cy=\"290\" r=\"10\" fill=\"#081B33\"/><g transform=\"translate(272,380) scale(0.65)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#22B38F\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><circle cx=\"329\" cy=\"290\" r=\"10\" fill=\"#081B33\"/><g transform=\"translate(329,380) scale(0.65)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#0E2F56\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><circle cx=\"386\" cy=\"290\" r=\"10\" fill=\"#081B33\"/><g transform=\"translate(386,380) scale(0.65)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><g transform=\"translate(80,560) scale(0.7)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(520,560) scale(0.7)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "hasp",
+   "layout": "cards",
+   "title": "One lock per person",
+   "cards": [
+    [
+     "Personal lock",
+     "Each worker fits their own lock and keeps the only key"
+    ],
+    [
+     "Multi-lock hasp",
+     "Lets several people lock one isolating device"
+    ],
+    [
+     "Your name on it",
+     "The lock and tag identify who applied them"
+    ],
+    [
+     "Your lock, your life",
+     "Never lend your key or lock for someone else"
+    ]
+   ],
+   "notes": "OSHA 1910.147(c)(5)(ii)(D): devices shall indicate the identity of the employee applying them.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M210 120 V60 A90 90 0 0 1 390 60 V120\" stroke=\"#9AA9B8\" stroke-width=\"16\" fill=\"none\" transform=\"translate(0,60)\"/><rect x=\"150\" y=\"180\" width=\"300\" height=\"120\" rx=\"20\" fill=\"#9AA9B8\"/><circle cx=\"195\" cy=\"250\" r=\"18\" fill=\"#081B33\"/><g transform=\"translate(195,330) scale(0.75)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><circle cx=\"265\" cy=\"250\" r=\"18\" fill=\"#081B33\"/><g transform=\"translate(265,330) scale(0.75)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#22B38F\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><circle cx=\"335\" cy=\"250\" r=\"18\" fill=\"#081B33\"/><g transform=\"translate(335,330) scale(0.75)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#F5A623\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><circle cx=\"405\" cy=\"250\" r=\"18\" fill=\"#081B33\"/><g transform=\"translate(405,330) scale(0.75)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#0E2F56\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g></svg>"
+  },
+  {
+   "id": "shift",
+   "layout": "bullets",
+   "title": "Shift and personnel changes",
+   "items": [
+    "Isolation must stay continuous across the change",
+    "The oncoming worker fits a lock before the off-going worker removes theirs",
+    "Hand over isolation status, permit and open points face to face",
+    "Update the permit or isolation certificate"
+   ],
+   "notes": "Source: OSHA 1910.147(f)(4): specific procedures during shift or personnel changes to ensure continuity of protection."
+  },
+  {
+   "id": "contractors",
+   "layout": "cards",
+   "title": "Contractors and other employers",
+   "cards": [
+    [
+     "Share procedures",
+     "Host and contractor inform each other of their LOTO procedures"
+    ],
+    [
+     "One system",
+     "Agree which procedure applies; host site rules usually govern"
+    ],
+    [
+     "Brief workers",
+     "Host's employees understand and follow the contractor's restrictions"
+    ],
+    [
+     "Permit link",
+     "Contractor isolations recorded on the site permit system"
+    ]
+   ],
+   "notes": "Source: OSHA 1910.147(f)(2)(i): the on-site employer and the outside employer shall inform each other of their respective lockout or tagout procedures."
+  },
+  {
+   "id": "testing",
+   "layout": "steps",
+   "title": "Temporary re-energising for testing",
+   "steps": [
+    [
+     "Clear",
+     "Remove tools and materials; clear people from the area"
+    ],
+    [
+     "Remove locks",
+     "Following the release procedure"
+    ],
+    [
+     "Test",
+     "Energise and carry out the test or positioning"
+    ],
+    [
+     "Re-isolate",
+     "De-energise and re-apply all locks before work continues"
+    ]
+   ],
+   "notes": "Source: OSHA 1910.147(f)(1): sequence for temporary removal of lockout or tagout devices for testing or positioning."
+  },
+  {
+   "id": "removal",
+   "layout": "cards",
+   "title": "Removing someone else's lock — only under a strict procedure",
+   "cards": [
+    [
+     "Rule",
+     "Each lock is removed by the person who applied it"
+    ],
+    [
+     "Exception",
+     "Only under the employer's written, trained procedure if that person is absent"
+    ],
+    [
+     "Checks",
+     "Verify the person has left the site; make every effort to contact them"
+    ],
+    [
+     "Before they return",
+     "Tell them their lock was removed before they resume work"
+    ]
+   ],
+   "notes": "Source: OSHA 1910.147(e)(3) and its exception (i)–(iii). Never cut a lock to save time."
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "The day shift fitter has gone home with his lock still on. The night shift wants to restart. What happens?",
+   "a": "Only the formal lock-removal procedure: verify he has left, try to contact him, authorised removal, and inform him before his next shift.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — Restoring energy, inspection and emergencies",
+   "num": "06",
+   "notes": ""
+  },
+  {
+   "id": "release",
+   "layout": "steps",
+   "title": "Releasing from lockout — OSHA 1910.147(e)",
+   "steps": [
+    [
+     "Check equipment",
+     "Tools removed; guards and parts back in place"
+    ],
+    [
+     "Check people",
+     "Everyone clear and safely positioned"
+    ],
+    [
+     "Remove locks",
+     "Each person removes their own lock and tag"
+    ],
+    [
+     "Notify",
+     "Affected employees told before energising"
+    ]
+   ],
+   "notes": "Source: OSHA 29 CFR 1910.147(e)(1)–(3) and (c)(9). On permit sites, the permit issuer confirms work is complete before de-isolation (IOGP Report 577)."
+  },
+  {
+   "id": "inspect-train",
+   "layout": "table",
+   "title": "Keeping the LOTO system alive",
+   "head": [
+    "Element",
+    "OSHA 1910.147 requirement"
+   ],
+   "rows": [
+    [
+     "Periodic inspection",
+     "Each procedure at least annually — (c)(6)"
+    ],
+    [
+     "Inspector",
+     "Authorised person not using that procedure"
+    ],
+    [
+     "Training",
+     "Authorised, affected and other employees — (c)(7)"
+    ],
+    [
+     "Retraining",
+     "When jobs, equipment or procedures change"
+    ],
+    [
+     "Records",
+     "Inspections and training certified — (c)(6), (c)(7)"
+    ]
+   ],
+   "notes": "Source: OSHA 29 CFR 1910.147(c)(6)(i)–(ii) and (c)(7)(i)–(iv)."
+  },
+  {
+   "id": "accident",
+   "layout": "steps",
+   "title": "If someone gets an electric shock",
+   "steps": [
+    [
+     "Do not touch",
+     "Do not touch the casualty while they may be live"
+    ],
+    [
+     "Isolate",
+     "Switch off the supply at the isolator if it is safe to do so"
+    ],
+    [
+     "Call for help",
+     "Raise the alarm and call the emergency number"
+    ],
+    [
+     "First aid",
+     "Trained first aider starts CPR and uses an AED if needed"
+    ]
+   ],
+   "notes": "Follow the site emergency response plan and first-aid training. For high-voltage contact, keep clear and wait for the network owner to isolate."
+  },
+  {
+   "id": "report",
+   "layout": "bullets",
+   "title": "Report and learn",
+   "items": [
+    "Report every shock, arc flash, near miss and found-unlocked isolation",
+    "Seek medical assessment after any shock, even if you feel fine",
+    "Quarantine damaged equipment for investigation",
+    "Share lessons at toolbox talks"
+   ],
+   "notes": "HSE: electrical accidents with more than seven days' absence, or plant contacting overhead lines, are reportable under RIDDOR in the UK. Use your national reporting rules."
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "Work is finished. Can the supervisor remove all locks and switch the motor on straight away?",
+   "a": "No. Check tools and guards, make sure everyone is clear, each person removes their own lock, and affected staff are told before energising.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Golden rules for electrical safety and LOTO",
+   "items": [
+    "Work dead — live work is the exception",
+    "Identify every energy source",
+    "Isolate at the isolating device, not the stop button",
+    "Your lock, your key, your tag",
+    "Release stored energy",
+    "Prove the tester, test, prove again",
+    "Try to start before you touch",
+    "Never remove another person's lock",
+    "Check equipment before use; 30 mA RCD",
+    "Never touch a shock victim who may be live"
+   ],
+   "notes": "Summarise the course with the golden rules."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Zero energy is proved, never assumed",
+   "sub": "Isolate, lock, release, verify — every time, on every energy source. A lock that is yours protects you; an assumption protects nobody.",
+   "notes": "Close the content part of the course."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Final exam",
+   "items": [
+    "20 questions chosen at random from the course question bank",
+    "Multiple choice: one correct answer per question",
+    "30 minutes; pass mark 80% (16 of 20)",
+    "Two attempts; review the course before the second attempt",
+    "Successful candidates receive a numbered certificate of completion"
+   ],
+   "notes": "Explain the exam rules. This awareness certificate does not authorise anyone to carry out electrical work or isolations."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you — prove it dead",
+   "sub": "Open the Exam tab to start your 20-question final exam.",
+   "notes": "Close the session and open the exam."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "Which of these is an indirect (secondary) injury from electricity?",
+   "o": [
+    "An electrical burn at the contact point",
+    "Ventricular fibrillation",
+    "A fall from a ladder after a small shock",
+    "Respiratory paralysis"
+   ],
+   "a": 2,
+   "why": "Even a small shock can cause a fall or contact with moving machinery."
+  },
+  {
+   "part": 1,
+   "q": "Why can a shock victim be unable to release a live conductor?",
+   "o": [
+    "The current heats the skin",
+    "The current makes muscles contract",
+    "The victim is too frightened",
+    "The conductor becomes magnetic"
+   ],
+   "a": 1,
+   "why": "Current causes muscle contraction, the 'can't let go' effect."
+  },
+  {
+   "part": 1,
+   "q": "Which current range is associated with ventricular fibrillation in the OSHA-funded training handout?",
+   "o": [
+    "100–200 mA",
+    "0.5–3 mA",
+    "3–10 mA",
+    "Below 0.5 mA"
+   ],
+   "a": 0,
+   "why": "100–200 mA through the body is likely to cause ventricular fibrillation."
+  },
+  {
+   "part": 1,
+   "q": "According to HSE, contact with a voltage above about what level can cause injury?",
+   "o": [
+    "5 V AC",
+    "12 V DC only",
+    "1,000 V AC",
+    "50 V AC"
+   ],
+   "a": 3,
+   "why": "HSE: contact with a voltage above about 50 V AC can cause a range of injuries."
+  },
+  {
+   "part": 1,
+   "q": "What is the best control against arc flash?",
+   "o": [
+    "Standing to one side",
+    "Wearing cotton overalls",
+    "Working on equipment that is dead",
+    "Working quickly"
+   ],
+   "a": 2,
+   "why": "Eliminating the hazard by working dead is the most effective control."
+  },
+  {
+   "part": 1,
+   "q": "Under EAWR regulation 14, live work is permitted only when…",
+   "o": [
+    "the supervisor agrees",
+    "all three conditions are met, including suitable precautions",
+    "the voltage is below 400 V",
+    "the job takes less than 10 minutes"
+   ],
+   "a": 1,
+   "why": "Regulation 14 requires all three conditions: unreasonable to be dead, reasonable to work live, suitable precautions."
+  },
+  {
+   "part": 1,
+   "q": "Which EAWR regulation requires precautions so that equipment made dead does not become charged during work?",
+   "o": [
+    "Regulation 13",
+    "Regulation 4",
+    "Regulation 16",
+    "Regulation 7"
+   ],
+   "a": 0,
+   "why": "Regulation 13 covers precautions for work on equipment made dead."
+  },
+  {
+   "part": 1,
+   "q": "What does the IOGP Life-Saving Rule on Energy Isolation require?",
+   "o": [
+    "Work fast while the energy is low",
+    "Isolate only electrical sources",
+    "Use tags instead of locks",
+    "Verify isolation and zero energy before work begins"
+   ],
+   "a": 3,
+   "why": "The rule is: verify isolation and zero energy before work begins."
+  },
+  {
+   "part": 1,
+   "q": "Under EAWR regulation 16, a person doing electrical work must be…",
+   "o": [
+    "over 25 years old",
+    "a licensed engineer in every case",
+    "competent, or under suitable supervision",
+    "a member of a trade union"
+   ],
+   "a": 2,
+   "why": "Regulation 16 requires appropriate knowledge or experience, or suitable supervision."
+  },
+  {
+   "part": 2,
+   "q": "What maximum tripping current does HSE recommend for an RCD protecting people?",
+   "o": [
+    "10 A",
+    "300 mA",
+    "30 mA",
+    "100 mA"
+   ],
+   "a": 2,
+   "why": "HSE: the RCD should have a tripping current of not more than 30 mA."
+  },
+  {
+   "part": 2,
+   "q": "How should a plug-in RCD be checked before use?",
+   "o": [
+    "By touching the outlet",
+    "By pressing its test button",
+    "By looking at its colour",
+    "It does not need checking"
+   ],
+   "a": 1,
+   "why": "HSE: test the RCD before use by operating the test button."
+  },
+  {
+   "part": 2,
+   "q": "What does HSE say about RCD protection?",
+   "o": [
+    "It reduces the likelihood of injury, but a shock can still be serious or fatal",
+    "It makes electric shock impossible",
+    "It replaces the need for user checks",
+    "It may be bypassed if it trips often"
+   ],
+   "a": 0,
+   "why": "An RCD reduces risk; it does not remove it, and must never be bypassed."
+  },
+  {
+   "part": 2,
+   "q": "Which finding during a user check means the tool must not be used?",
+   "o": [
+    "The cable is neatly coiled",
+    "A clean plug",
+    "The tool has a current inspection label",
+    "A cable repaired with insulating tape"
+   ],
+   "a": 3,
+   "why": "Taped repairs are a defect listed in HSE's visual inspection checklist."
+  },
+  {
+   "part": 2,
+   "q": "HSE's suggested user check frequency for 230 V mains equipment on construction sites is…",
+   "o": [
+    "yearly",
+    "monthly",
+    "daily or every shift",
+    "never"
+   ],
+   "a": 2,
+   "why": "HSE suggests daily or every-shift user checks for 230 V equipment on construction sites."
+  },
+  {
+   "part": 2,
+   "q": "What type of supply reduces shock risk for portable tools on construction sites?",
+   "o": [
+    "400 V three-phase",
+    "Reduced voltage from a transformer centre-tapped to earth",
+    "Direct 230 V without RCD",
+    "A higher-rated fuse"
+   ],
+   "a": 1,
+   "why": "Centre-tapped-to-earth transformers halve the voltage between a live conductor and earth."
+  },
+  {
+   "part": 2,
+   "q": "When planning work near overhead power lines you should…",
+   "o": [
+    "assume they are live and dangerous",
+    "assume they are dead if insulated",
+    "only worry if they are lower than 3 m",
+    "rely on the crane operator's judgment"
+   ],
+   "a": 0,
+   "why": "HSE: always assume overhead lines are dangerous when planning work near them."
+  },
+  {
+   "part": 2,
+   "q": "Which is a safer choice for tools in very wet conditions?",
+   "o": [
+    "Mains tools with no RCD",
+    "Tools with the earth removed",
+    "Any tool if gloves are worn",
+    "Battery or air-powered tools"
+   ],
+   "a": 3,
+   "why": "HSE: in damp environments you may choose battery or air-powered equipment."
+  },
+  {
+   "part": 3,
+   "q": "What does lockout/tagout protect workers from?",
+   "o": [
+    "Noise",
+    "Dust exposure",
+    "Slips and trips",
+    "Unexpected energisation, start-up or release of stored energy"
+   ],
+   "a": 3,
+   "why": "OSHA 1910.147 covers unexpected energisation, start-up or release of stored energy."
+  },
+  {
+   "part": 3,
+   "q": "Which is an energy isolating device?",
+   "o": [
+    "A start/stop push button",
+    "A selector switch",
+    "A disconnect switch or circuit breaker",
+    "A control relay"
+   ],
+   "a": 2,
+   "why": "Isolating devices physically prevent energy transmission; control-circuit devices do not."
+  },
+  {
+   "part": 3,
+   "q": "Who is an 'affected employee' under OSHA 1910.147?",
+   "o": [
+    "The person who fits the lock",
+    "Someone who operates the equipment or works in the area",
+    "The safety manager",
+    "The equipment manufacturer"
+   ],
+   "a": 1,
+   "why": "Affected employees operate or work near the equipment being serviced."
+  },
+  {
+   "part": 3,
+   "q": "Who applies lockout or tagout devices?",
+   "o": [
+    "Authorised employees who perform the servicing",
+    "Any employee nearby",
+    "The equipment operator only",
+    "Security staff"
+   ],
+   "a": 0,
+   "why": "OSHA 1910.147(c)(8): only the authorised employees performing the servicing."
+  },
+  {
+   "part": 3,
+   "q": "When may a tag be used without a lock under OSHA 1910.147?",
+   "o": [
+    "Whenever the job is short",
+    "When locks are in the store",
+    "Always, tags are equivalent",
+    "When the device cannot be locked, or full equivalent protection is shown"
+   ],
+   "a": 3,
+   "why": "Lockout is required where the device can be locked, unless tagout is shown to give full protection."
+  },
+  {
+   "part": 3,
+   "q": "Which is a stored energy hazard?",
+   "o": [
+    "A disconnected cable",
+    "A switched-off lamp",
+    "A charged capacitor or a raised hydraulic boom",
+    "An empty, vented pipe"
+   ],
+   "a": 2,
+   "why": "Capacitors, springs, pressure and raised parts store energy after isolation."
+  },
+  {
+   "part": 3,
+   "q": "Which requirement applies to lockout devices under OSHA 1910.147?",
+   "o": [
+    "They may be used to lock toolboxes",
+    "They must identify the employee who applied them",
+    "They can be any colour or shape",
+    "They can be removed with bare hands"
+   ],
+   "a": 1,
+   "why": "Devices must be identifiable, standardised, durable and substantial."
+  },
+  {
+   "part": 3,
+   "q": "What is the minimum unlocking strength of a tagout attachment under OSHA?",
+   "o": [
+    "50 lb",
+    "5 lb",
+    "500 lb",
+    "There is no requirement"
+   ],
+   "a": 0,
+   "why": "OSHA 1910.147(c)(5)(ii)(C)(2) sets a minimum unlocking strength of 50 pounds."
+  },
+  {
+   "part": 3,
+   "q": "Which energy source is often forgotten when isolating a pump?",
+   "o": [
+    "Its paint",
+    "The name plate",
+    "The floor it stands on",
+    "Pressurised process fluid in the casing and lines"
+   ],
+   "a": 3,
+   "why": "Process pressure is hazardous energy and needs isolation and venting."
+  },
+  {
+   "part": 4,
+   "q": "What is the first step in the OSHA 1910.147(d) sequence?",
+   "o": [
+    "Apply locks",
+    "Verify zero energy",
+    "Remove guards",
+    "Preparation for shutdown — know the energy types and hazards"
+   ],
+   "a": 3,
+   "why": "Preparation comes first: the authorised employee must know the energy, its hazards and controls."
+  },
+  {
+   "part": 4,
+   "q": "After locks are applied, what must be done with stored energy?",
+   "o": [
+    "Leave it, it will drain",
+    "Record it only",
+    "Relieve, disconnect, restrain or otherwise make it safe",
+    "Ignore it if the power is off"
+   ],
+   "a": 2,
+   "why": "OSHA 1910.147(d)(5): stored energy shall be relieved, disconnected, restrained and rendered safe."
+  },
+  {
+   "part": 4,
+   "q": "What is the last step before starting work?",
+   "o": [
+    "Remove your lock",
+    "Verify isolation and de-energisation",
+    "Restart the machine",
+    "Sign off the permit"
+   ],
+   "a": 1,
+   "why": "OSHA 1910.147(d)(6) requires verification before work starts."
+  },
+  {
+   "part": 4,
+   "q": "Why do you prove the voltage tester before AND after testing?",
+   "o": [
+    "A faulty tester can show 'no voltage' on a live circuit",
+    "To warm it up",
+    "To charge its battery",
+    "It is only needed for HV"
+   ],
+   "a": 0,
+   "why": "HSE GS38: devices used to prove dead may fail; prove them before and after use."
+  },
+  {
+   "part": 4,
+   "q": "Which device is suitable for proving a circuit dead?",
+   "o": [
+    "Non-contact voltage stick",
+    "A multimeter on the resistance range",
+    "The equipment's indicator lamp",
+    "2-pole voltage detector suitable for the system voltage"
+   ],
+   "a": 3,
+   "why": "HSE GS38: use a contact device — a test lamp or 2-pole detector — not a voltage stick."
+  },
+  {
+   "part": 4,
+   "q": "Under HSE GS38, the exposed metal tip of a test probe should not exceed…",
+   "o": [
+    "10 mm",
+    "20 mm",
+    "4 mm",
+    "There is no limit"
+   ],
+   "a": 2,
+   "why": "GS38 recommends an exposed tip not exceeding 4 mm, preferably 2 mm or less."
+  },
+  {
+   "part": 4,
+   "q": "Where should isolation points be located, according to IOGP Report 577?",
+   "o": [
+    "As far from the work as possible",
+    "As close to the work site as possible",
+    "Only in the main substation",
+    "Anywhere convenient"
+   ],
+   "a": 1,
+   "why": "Energy control devices should be as close to the work site as possible."
+  },
+  {
+   "part": 4,
+   "q": "After isolating and locking, how do you check the machine cannot start?",
+   "o": [
+    "Try to start it from the normal controls, then return controls to off",
+    "Ask the operator",
+    "Wait five minutes",
+    "Check the lamp on the panel"
+   ],
+   "a": 0,
+   "why": "A try-start (where safe) followed by instrument testing confirms zero energy."
+  },
+  {
+   "part": 4,
+   "q": "Stored energy could build up again during the job. What is required?",
+   "o": [
+    "Nothing after the first check",
+    "Remove the lock",
+    "Work faster",
+    "Continue verification until the work ends or the risk is gone"
+   ],
+   "a": 3,
+   "why": "OSHA 1910.147(d)(5)(ii): verification continues if re-accumulation is possible."
+  },
+  {
+   "part": 5,
+   "q": "In group lockout, what protection must each worker have?",
+   "o": [
+    "Less than with a personal lock",
+    "Only the supervisor's lock",
+    "None, if a permit exists",
+    "Equivalent to their own personal lock"
+   ],
+   "a": 3,
+   "why": "OSHA 1910.147(f)(3): group procedures must give protection equivalent to personal lockout."
+  },
+  {
+   "part": 5,
+   "q": "In a lockbox system, when can the isolation keys be taken out?",
+   "o": [
+    "At the end of each shift",
+    "When the supervisor decides",
+    "When the last personal lock is removed from the box",
+    "After one hour"
+   ],
+   "a": 2,
+   "why": "Keys stay locked away until every worker has removed their personal lock."
+  },
+  {
+   "part": 5,
+   "q": "At a shift change, how is continuity of protection kept?",
+   "o": [
+    "Off-going worker removes lock, then oncoming worker fits one",
+    "Oncoming worker fits a lock before the off-going worker removes theirs",
+    "No locks during handover",
+    "The supervisor holds all keys"
+   ],
+   "a": 1,
+   "why": "There must never be a moment with no personal protection."
+  },
+  {
+   "part": 5,
+   "q": "What does OSHA 1910.147(f)(2) require when contractors work on site?",
+   "o": [
+    "Host and contractor inform each other of their LOTO procedures",
+    "Contractors use no locks",
+    "Only the contractor's procedure applies",
+    "Contractors use tags only"
+   ],
+   "a": 0,
+   "why": "The on-site and outside employers must inform each other of their procedures."
+  },
+  {
+   "part": 5,
+   "q": "Who normally removes a personal lock?",
+   "o": [
+    "The supervisor",
+    "Any electrician",
+    "The night shift",
+    "The person who applied it"
+   ],
+   "a": 3,
+   "why": "OSHA 1910.147(e)(3): each device is removed by the employee who applied it."
+  },
+  {
+   "part": 5,
+   "q": "Which is part of the exception procedure for removing an absent worker's lock?",
+   "o": [
+    "Cut the lock quickly to save time",
+    "Ask a colleague to sign for him",
+    "Verify the worker is not on site and make all reasonable efforts to contact them",
+    "Leave a note on the panel only"
+   ],
+   "a": 2,
+   "why": "The exception requires verification, contact attempts and informing the worker before they resume."
+  },
+  {
+   "part": 5,
+   "q": "During temporary re-energising for testing, what must happen after the test?",
+   "o": [
+    "Work continues while energised",
+    "De-energise and re-apply locks before work continues",
+    "Remove the guards",
+    "Nothing, the test is over"
+   ],
+   "a": 1,
+   "why": "OSHA 1910.147(f)(1): re-isolate and re-apply control measures before servicing continues."
+  },
+  {
+   "part": 5,
+   "q": "Why must you never lend your personal lock key?",
+   "o": [
+    "Another person could remove your protection while you are exposed",
+    "Keys are expensive",
+    "It breaks the lock",
+    "It is a customs rule"
+   ],
+   "a": 0,
+   "why": "Only the person at risk should control their own lock."
+  },
+  {
+   "part": 6,
+   "q": "Before locks are removed after the work, what must be checked?",
+   "o": [
+    "Tools removed, guards in place and everyone clear",
+    "Only that the paperwork is signed",
+    "The weather",
+    "Nothing"
+   ],
+   "a": 0,
+   "why": "OSHA 1910.147(e)(1)–(2): check the equipment and the people before removing devices."
+  },
+  {
+   "part": 6,
+   "q": "Who must be notified before equipment is re-energised?",
+   "o": [
+    "Nobody",
+    "The equipment supplier",
+    "The local authority",
+    "Affected employees"
+   ],
+   "a": 3,
+   "why": "Affected employees are notified that devices are removed before energising."
+  },
+  {
+   "part": 6,
+   "q": "How often does OSHA require a periodic inspection of each energy control procedure?",
+   "o": [
+    "Every 5 years",
+    "Monthly",
+    "At least annually",
+    "Only after an incident"
+   ],
+   "a": 2,
+   "why": "OSHA 1910.147(c)(6)(i): at least annually."
+  },
+  {
+   "part": 6,
+   "q": "Who conducts the periodic LOTO inspection?",
+   "o": [
+    "The person using the procedure being inspected",
+    "An authorised employee other than those using that procedure",
+    "Any visitor",
+    "The equipment operator"
+   ],
+   "a": 1,
+   "why": "The inspector is an authorised employee other than the ones using the procedure."
+  },
+  {
+   "part": 6,
+   "q": "A colleague is in contact with a live cable. What is your first action?",
+   "o": [
+    "Do not touch him; switch off at the isolator if safe and call for help",
+    "Pull him away by the arm",
+    "Throw water on him",
+    "Wait for him to let go"
+   ],
+   "a": 0,
+   "why": "Touching a live casualty can make you a second victim; isolate first."
+  },
+  {
+   "part": 6,
+   "q": "When must authorised and affected employees be retrained under OSHA 1910.147?",
+   "o": [
+    "Never after initial training",
+    "Only when they ask",
+    "Every ten years only",
+    "When job assignments, equipment, processes or procedures change"
+   ],
+   "a": 3,
+   "why": "Retraining is required when changes create new hazards or alter procedures, or when inspection shows deviations."
+  },
+  {
+   "part": 6,
+   "q": "After a minor shock, the worker feels fine. What should happen?",
+   "o": [
+    "Nothing, if he feels fine",
+    "Continue work and report at the end of the month",
+    "Report it and get a medical assessment",
+    "Just reset the RCD"
+   ],
+   "a": 2,
+   "why": "Report every shock and get medical assessment; effects may not be immediate."
+  }
+ ]
+}
