@@ -414,6 +414,29 @@ h2{font-size:clamp(26px,3vw,40px)}
 @media(max-width:1360px){.links a{padding:7px 9px;font-size:13.5px}}
 @media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hpanel{padding:16px}.s3{display:none}}
 .rvw a{display:inline-flex;gap:10px;align-items:center;padding:10px 16px;border:1px solid rgba(255,255,255,.18);border-radius:999px;text-decoration:none!important;font-weight:700;font-size:14.5px}.rvw a span[aria-hidden]{color:var(--acc);letter-spacing:2px}.rvw a:hover{border-color:var(--acc)}
+/* v3: left-right sections, compact type */
+h2{font-size:clamp(24px,2.4vw,34px);margin-bottom:14px}
+.lead{font-size:clamp(15px,1.1vw,17px);margin-bottom:32px}
+.shead>h2{position:relative;padding-top:30px}
+.shead>h2::before{content:attr(data-n);position:absolute;top:0;left:0;font:700 12px/1 var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.card{padding:clamp(22px,2.2vw,30px)}.card h3{font-size:17px}.card p{font-size:14.5px}
+.ncard h3{font-size:17px}.ncard p{font-size:14.5px}
+.doc{padding:22px}.doc h3{font-size:16px}
+.tierT{font-size:19px}.tier{padding:24px 20px}.tier ul{font-size:14px}.tp b{font-size:clamp(26px,2.2vw,32px)}
+.kit header h3{font-size:20px}.kit li{font-size:14.5px}
+.trcard h3{font-size:clamp(19px,1.6vw,23px)}.trcard p{font-size:14.5px}.trfacts b{font-size:clamp(20px,1.8vw,26px)}
+.st{padding:26px 22px 26px 0}.st b{font-size:clamp(32px,3.2vw,50px)}.st span{font-size:14px}
+.steps li::before{font-size:clamp(32px,3vw,46px)}.steps b{font-size:17px}.steps li{font-size:14.5px}
+@media(min-width:1100px){
+ .wrap.split{display:grid;grid-template-columns:minmax(230px,290px) minmax(0,1fr);column-gap:clamp(40px,4vw,72px);align-items:start}
+ .shead{position:sticky;top:96px}
+ .shead .lead{margin-bottom:0}
+ .sbody>:first-child{margin-top:0}
+ .split .tiers{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+ .split .grid4{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .split .stgrid{grid-template-columns:repeat(3,1fr)}
+ .split .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 /* REVEAL ON SCROLL */
 .rv{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
@@ -484,65 +507,89 @@ h2{font-size:clamp(26px,3vw,40px)}
   </svg>
 </div></header>
 <div class="marquee" data-pg="home" aria-hidden="true"><div><span>ISO 45001</span> <span>ISO 9001</span> <span>ISO 14001</span> <span>HSE management systems</span> <span>QAQC · ITP</span> <span>Risk assessment</span> <span>Permit to work</span> <span>SafeToon films</span> <span>HSE training</span><span>ISO 45001</span> <span>ISO 9001</span> <span>ISO 14001</span> <span>HSE management systems</span> <span>QAQC · ITP</span> <span>Risk assessment</span> <span>Permit to work</span> <span>SafeToon films</span> <span>HSE training</span></div></div>
-<section class="band stats" id="stats" data-pg="home"><div class="wrap">
-  <h2 data-i="stT">QHSE Expert in numbers</h2>
-  <p class="lead" data-i="stP">Live figures from this site. They grow every day as new courses, documents and news are added.</p>
-  <div class="stgrid">
-    <a class="st" href="#training"><b data-k="courses">0</b><span data-i="st1">online courses</span></a>
-    <a class="st" href="#training"><b data-k="questions">0</b><span data-i="st2">exam questions</span></a>
-    <a class="st" href="#documents"><b data-k="docs">0</b><span data-i="st3">documents in the library</span></a>
-    <a class="st" href="#news"><b data-k="news">0</b><span data-i="st4">HSE news and lessons</span></a>
-    <a class="st" href="#safetoon"><b data-k="films">0</b><span data-i="st5">SafeToon films</span></a>
-    <a class="st" id="stVis" href="https://qhseexpert.goatcounter.com/" hidden><b data-k="visits">0</b><span data-i="st7">site visits</span></a>
-    <a class="st" href="#about"><b data-k="years">20+</b><span data-i="st6">years in HSE</span></a>
+<section class="band stats" id="stats" data-pg="home"><div class="wrap split">
+  <div class="shead">
+    <h2 data-i="stT">QHSE Expert in numbers</h2>
+    <p class="lead" data-i="stP">Live figures from this site. They grow every day as new courses, documents and news are added.</p>
+  </div>
+  <div class="sbody">
+    <div class="stgrid">
+      <a class="st" href="#training"><b data-k="courses">0</b><span data-i="st1">online courses</span></a>
+      <a class="st" href="#training"><b data-k="questions">0</b><span data-i="st2">exam questions</span></a>
+      <a class="st" href="#documents"><b data-k="docs">0</b><span data-i="st3">documents in the library</span></a>
+      <a class="st" href="#news"><b data-k="news">0</b><span data-i="st4">HSE news and lessons</span></a>
+      <a class="st" href="#safetoon"><b data-k="films">0</b><span data-i="st5">SafeToon films</span></a>
+      <a class="st" id="stVis" href="https://qhseexpert.goatcounter.com/" hidden><b data-k="visits">0</b><span data-i="st7">site visits</span></a>
+      <a class="st" href="#about"><b data-k="years">20+</b><span data-i="st6">years in HSE</span></a>
+    </div>
   </div>
 </div></section>
-<section class="band" id="hnews" data-pg="home"><div class="wrap">
-  <h2 data-i="nHomeT">Latest HSE news and lessons</h2>
-  <div class="ngrid" id="hfeed"></div>
-  <a class="nmore" href="#news" data-i="nAllNews">All news →</a>
+<section class="band" id="hnews" data-pg="home"><div class="wrap split">
+  <div class="shead">
+    <h2 data-i="nHomeT">Latest HSE news and lessons</h2>
+  </div>
+  <div class="sbody">
+    <div class="ngrid" id="hfeed"></div>
+    <a class="nmore" href="#news" data-i="nAllNews">All news →</a>
+  </div>
 </div></section>
 
-<section class="band" id="services" data-pg="home services"><div class="wrap">
-  <h2 data-i="sT">What I do</h2>
-  <p class="lead" data-i="sP">Four services that can be ordered separately or together. Every price is fixed in a written proposal before work starts.</p>
-  <div class="grid4" id="svc"></div>
+<section class="band" id="services" data-pg="home services"><div class="wrap split">
+  <div class="shead">
+    <h2 data-i="sT">What I do</h2>
+    <p class="lead" data-i="sP">Four services that can be ordered separately or together. Every price is fixed in a written proposal before work starts.</p>
+  </div>
+  <div class="sbody">
+    <div class="grid4" id="svc"></div>
+  </div>
 </div></section>
 
-<section class="band" id="documents" data-pg="documents"><div class="wrap">
-  <h2 data-i="dT">Document library</h2>
-  <p class="lead" data-i="dP">Real HSE, QMS and QAQC documents from a completed implementation, made generic. Download a free PDF sample of any document. The full editable Word version is sent after payment.</p>
-  <div class="filters" id="docfilters"><button data-f="all" data-i="dAll">All</button><button data-f="HSE">HSE</button><button data-f="QMS">QMS</button><button data-f="QAQC">QAQC</button></div>
-  <div class="docs-grid" id="doclist"></div>
-  <p class="note" data-i="dNote">Single document: price on request. Complete template kit: from $500 per standard. Samples show the first pages with a watermark.</p>
+<section class="band" id="documents" data-pg="documents"><div class="wrap split">
+  <div class="shead">
+    <h2 data-i="dT">Document library</h2>
+    <p class="lead" data-i="dP">Real HSE, QMS and QAQC documents from a completed implementation, made generic. Download a free PDF sample of any document. The full editable Word version is sent after payment.</p>
+  </div>
+  <div class="sbody">
+    <div class="filters" id="docfilters"><button data-f="all" data-i="dAll">All</button><button data-f="HSE">HSE</button><button data-f="QMS">QMS</button><button data-f="QAQC">QAQC</button></div>
+    <div class="docs-grid" id="doclist"></div>
+    <p class="note" data-i="dNote">Single document: price on request. Complete template kit: from $500 per standard. Samples show the first pages with a watermark.</p>
+  </div>
 </div></section>
 
-<section class="band" id="kits" data-pg="kits"><div class="wrap">
-  <h2 data-i="kT">HSE, QMS and QAQC template kits</h2>
-  <p class="lead" data-i="kP">Ready-to-edit Word and Excel documents in English, built from a real implementation at a manufacturing and electrical installation company and made generic. Replace the yellow fields with your own data and the system is ready for review.</p>
-  <h3 class="tierT" data-i="tierT">Packages and prices</h3>
-  <div class="tiers" id="tiers"></div>
-  <h3 class="tierT" data-i="kitsIn">What is inside each kit</h3>
-  <div class="kits" id="kitlist"></div>
-  <p class="note" data-i="kN">Delivered by e-mail within 1 working day after payment. Azerbaijani and Russian versions on request.</p>
+<section class="band" id="kits" data-pg="kits"><div class="wrap split">
+  <div class="shead">
+    <h2 data-i="kT">HSE, QMS and QAQC template kits</h2>
+    <p class="lead" data-i="kP">Ready-to-edit Word and Excel documents in English, built from a real implementation at a manufacturing and electrical installation company and made generic. Replace the yellow fields with your own data and the system is ready for review.</p>
+  </div>
+  <div class="sbody">
+    <h3 class="tierT" data-i="tierT">Packages and prices</h3>
+    <div class="tiers" id="tiers"></div>
+    <h3 class="tierT" data-i="kitsIn">What is inside each kit</h3>
+    <div class="kits" id="kitlist"></div>
+    <p class="note" data-i="kN">Delivered by e-mail within 1 working day after payment. Azerbaijani and Russian versions on request.</p>
+  </div>
 </div></section>
 
-<section class="band" id="training" data-pg="home training"><div class="wrap">
-  <h2 data-i="trT">Online training and certification</h2>
-  <p class="lead" data-i="trP">Self-study courses with a final exam and a numbered certificate that employers can check online. Built from real site practice and international standards.</p>
-  <div class="trgrid">
-    <!--COURSES-->
-<article class="trcard course"><div class="trtop"><span class="tag promo">Approved</span><span class="trcode">QE-PTW-01</span></div><h3>Permit to Work</h3><p>What a permit is for, work that needs a permit, roles and signatures, the permit life cycle, isolations, gas tests and interacting work, monitoring and audit.</p><ul class="trfacts"><li><b>54</b><span>slides</span></li><li><b>1 h 35 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/permit-to-work/">Start the course</a></div></article>
-<article class="trcard course"><div class="trtop"><span class="tag promo">Approved</span><span class="trcode">QE-LOTO-01</span></div><h3>Electrical Safety and Lockout/Tagout (LOTO)</h3><p>Shock, burns and arc flash, live-work rules, portable equipment and RCDs, hazardous energy sources, the lockout/tagout sequence, proving dead, group lockout, shift change, lock removal and restoring energy.</p><ul class="trfacts"><li><b>55</b><span>slides</span></li><li><b>1 h 35 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/electrical-safety-loto/">Start the course</a></div></article>
-<article class="trcard course"><div class="trtop"><span class="tag promo">Approved</span><span class="trcode">QE-LFT-01</span></div><h3>Lifting Operations and Rigging</h3><p>Lift planning, load weight and crane duty, thorough examination and sling inspection, hitches and sling angles, exclusion zones, signals, power lines and stop-work.</p><ul class="trfacts"><li><b>60</b><span>slides</span></li><li><b>1 h 40 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/lifting-operations-rigging/">Start the course</a></div></article>
-<article class="trcard course"><div class="trtop"><span class="tag promo">Approved</span><span class="trcode">QE-CSE-01</span></div><h3>Confined Space Entry</h3><p>Confined space definitions, atmospheric and physical hazards, isolation and entry permits, gas testing and ventilation, entrant, attendant and supervisor duties, rescue.</p><ul class="trfacts"><li><b>53</b><span>slides</span></li><li><b>1 h 35 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/confined-space-entry/">Start the course</a></div></article>
-<article class="trcard course"><div class="trtop"><span class="tag promo">Pilot</span><span class="trcode">QE-WAH-01</span></div><h3>Work at Height Safety</h3><p>Planning and the hierarchy of control, ladders, scaffolds, towers and MEWPs, personal fall protection, edges and openings, rescue.</p><ul class="trfacts"><li><b>57</b><span>slides</span></li><li><b>1 h 45 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/work-at-height/">Start the course</a></div></article>
-<!--/COURSES-->
-    <article class="trcard main team">
-      <h3 data-i="trC2">Training for your team</h3>
-      <p data-i="trC2p">Need a course on another topic, in Azerbaijani or Russian, or with results reported to your company? Courses are prepared to order.</p>
-      <a class="btn line" href="#contact" data-i="trAsk">Ask about training</a>
-    </article>
+<section class="band" id="training" data-pg="home training"><div class="wrap split">
+  <div class="shead">
+    <h2 data-i="trT">Online training and certification</h2>
+    <p class="lead" data-i="trP">Self-study courses with a final exam and a numbered certificate that employers can check online. Built from real site practice and international standards.</p>
+  </div>
+  <div class="sbody">
+    <div class="trgrid">
+      <!--COURSES-->
+  <article class="trcard course"><div class="trtop"><span class="tag promo">Approved</span><span class="trcode">QE-PTW-01</span></div><h3>Permit to Work</h3><p>What a permit is for, work that needs a permit, roles and signatures, the permit life cycle, isolations, gas tests and interacting work, monitoring and audit.</p><ul class="trfacts"><li><b>54</b><span>slides</span></li><li><b>1 h 35 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/permit-to-work/">Start the course</a></div></article>
+  <article class="trcard course"><div class="trtop"><span class="tag promo">Approved</span><span class="trcode">QE-LOTO-01</span></div><h3>Electrical Safety and Lockout/Tagout (LOTO)</h3><p>Shock, burns and arc flash, live-work rules, portable equipment and RCDs, hazardous energy sources, the lockout/tagout sequence, proving dead, group lockout, shift change, lock removal and restoring energy.</p><ul class="trfacts"><li><b>55</b><span>slides</span></li><li><b>1 h 35 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/electrical-safety-loto/">Start the course</a></div></article>
+  <article class="trcard course"><div class="trtop"><span class="tag promo">Approved</span><span class="trcode">QE-LFT-01</span></div><h3>Lifting Operations and Rigging</h3><p>Lift planning, load weight and crane duty, thorough examination and sling inspection, hitches and sling angles, exclusion zones, signals, power lines and stop-work.</p><ul class="trfacts"><li><b>60</b><span>slides</span></li><li><b>1 h 40 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/lifting-operations-rigging/">Start the course</a></div></article>
+  <article class="trcard course"><div class="trtop"><span class="tag promo">Approved</span><span class="trcode">QE-CSE-01</span></div><h3>Confined Space Entry</h3><p>Confined space definitions, atmospheric and physical hazards, isolation and entry permits, gas testing and ventilation, entrant, attendant and supervisor duties, rescue.</p><ul class="trfacts"><li><b>53</b><span>slides</span></li><li><b>1 h 35 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/confined-space-entry/">Start the course</a></div></article>
+  <article class="trcard course"><div class="trtop"><span class="tag promo">Pilot</span><span class="trcode">QE-WAH-01</span></div><h3>Work at Height Safety</h3><p>Planning and the hierarchy of control, ladders, scaffolds, towers and MEWPs, personal fall protection, edges and openings, rescue.</p><ul class="trfacts"><li><b>57</b><span>slides</span></li><li><b>1 h 45 min</b><span>self-study</span></li><li><b>20</b><span>exam questions</span></li></ul><div class="cta"><a class="btn dark" href="/training/work-at-height/">Start the course</a></div></article>
+  <!--/COURSES-->
+      <article class="trcard main team">
+        <h3 data-i="trC2">Training for your team</h3>
+        <p data-i="trC2p">Need a course on another topic, in Azerbaijani or Russian, or with results reported to your company? Courses are prepared to order.</p>
+        <a class="btn line" href="#contact" data-i="trAsk">Ask about training</a>
+      </article>
+    </div>
   </div>
 </div></section>
 <section class="band toon" id="safetoon" data-pg="safetoon"><div class="wrap">
@@ -561,23 +608,35 @@ h2{font-size:clamp(26px,3vw,40px)}
   <ul id="cv"></ul>
 </div></section>
 
-<section class="band" id="how" style="background:var(--soft)" data-pg="home services about"><div class="wrap">
-  <h2 data-i="wT">How we work</h2>
-  <ol class="steps" id="steps"></ol>
+<section class="band" id="how" style="background:var(--soft)" data-pg="home services about"><div class="wrap split">
+  <div class="shead">
+    <h2 data-i="wT">How we work</h2>
+  </div>
+  <div class="sbody">
+    <ol class="steps" id="steps"></ol>
+  </div>
 </div></section>
 
-<section class="band" id="news" data-pg="news"><div class="wrap">
-  <h2 data-i="nT">HSE news and lessons learned</h2>
-  <p class="lead" data-i="nP">Major incidents of today and from history, standard updates and practical tips, each with a lesson you can apply on your own site.</p>
-  <div id="nfeat"></div>
-  <div class="nfilt" id="nfilt"></div>
-  <div class="ngrid" id="feed"></div>
+<section class="band" id="news" data-pg="news"><div class="wrap split">
+  <div class="shead">
+    <h2 data-i="nT">HSE news and lessons learned</h2>
+    <p class="lead" data-i="nP">Major incidents of today and from history, standard updates and practical tips, each with a lesson you can apply on your own site.</p>
+  </div>
+  <div class="sbody">
+    <div id="nfeat"></div>
+    <div class="nfilt" id="nfilt"></div>
+    <div class="ngrid" id="feed"></div>
+  </div>
 </div></section>
 
-<section class="band" id="library" data-pg="guides"><div class="wrap">
-  <h2 data-i="lT">Practical guides</h2>
-  <p class="lead" data-i="lP">Longer guides on HSE, QMS and QAQC systems and site safety, written from real audits and site work. A new guide every week.</p>
-  <div class="lib" id="lib"></div>
+<section class="band" id="library" data-pg="guides"><div class="wrap split">
+  <div class="shead">
+    <h2 data-i="lT">Practical guides</h2>
+    <p class="lead" data-i="lP">Longer guides on HSE, QMS and QAQC systems and site safety, written from real audits and site work. A new guide every week.</p>
+  </div>
+  <div class="sbody">
+    <div class="lib" id="lib"></div>
+  </div>
 </div></section>
 
 <section class="band contact" id="contact" data-pg="home contact documents kits"><div class="wrap">

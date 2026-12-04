@@ -221,6 +221,29 @@ h2{font-size:clamp(26px,3vw,40px)}
 @media(max-width:1360px){.links a{padding:7px 9px;font-size:13.5px}}
 @media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hpanel{padding:16px}.s3{display:none}}
 .rvw a{display:inline-flex;gap:10px;align-items:center;padding:10px 16px;border:1px solid rgba(255,255,255,.18);border-radius:999px;text-decoration:none!important;font-weight:700;font-size:14.5px}.rvw a span[aria-hidden]{color:var(--acc);letter-spacing:2px}.rvw a:hover{border-color:var(--acc)}
+/* v3: left-right sections, compact type */
+h2{font-size:clamp(24px,2.4vw,34px);margin-bottom:14px}
+.lead{font-size:clamp(15px,1.1vw,17px);margin-bottom:32px}
+.shead>h2{position:relative;padding-top:30px}
+.shead>h2::before{content:attr(data-n);position:absolute;top:0;left:0;font:700 12px/1 var(--text);letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.card{padding:clamp(22px,2.2vw,30px)}.card h3{font-size:17px}.card p{font-size:14.5px}
+.ncard h3{font-size:17px}.ncard p{font-size:14.5px}
+.doc{padding:22px}.doc h3{font-size:16px}
+.tierT{font-size:19px}.tier{padding:24px 20px}.tier ul{font-size:14px}.tp b{font-size:clamp(26px,2.2vw,32px)}
+.kit header h3{font-size:20px}.kit li{font-size:14.5px}
+.trcard h3{font-size:clamp(19px,1.6vw,23px)}.trcard p{font-size:14.5px}.trfacts b{font-size:clamp(20px,1.8vw,26px)}
+.st{padding:26px 22px 26px 0}.st b{font-size:clamp(32px,3.2vw,50px)}.st span{font-size:14px}
+.steps li::before{font-size:clamp(32px,3vw,46px)}.steps b{font-size:17px}.steps li{font-size:14.5px}
+@media(min-width:1100px){
+ .wrap.split{display:grid;grid-template-columns:minmax(230px,290px) minmax(0,1fr);column-gap:clamp(40px,4vw,72px);align-items:start}
+ .shead{position:sticky;top:96px}
+ .shead .lead{margin-bottom:0}
+ .sbody>:first-child{margin-top:0}
+ .split .tiers{grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+ .split .grid4{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .split .stgrid{grid-template-columns:repeat(3,1fr)}
+ .split .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 /* REVEAL ON SCROLL */
 .rv{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
