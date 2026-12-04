@@ -1,0 +1,73 @@
+import json,re,os,io,subprocess,unicodedata
+from pypdf import PdfReader,PdfWriter
+from reportlab.pdfgen import canvas
+from reportlab.lib.colors import Color,HexColor
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+FONT='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'; FONTB='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
+pdfmetrics.registerFont(TTFont('DV',FONT)); pdfmetrics.registerFont(TTFont('DVB',FONTB))
+ORG=HexColor('#FF5B1F'); INK=HexColor('#0B0C0E')
+def wm(w,h,code,cover=0.0):
+    b=io.BytesIO(); c=canvas.Canvas(b,pagesize=(w,h))
+    c.saveState(); c.setFillColor(Color(1,0.36,0.12,alpha=0.10)); c.setFont('DVB',30)
+    for y in range(-200,int(h)+200,150):
+        for x in range(-200,int(w)+200,330):
+            c.saveState(); c.translate(x,y); c.rotate(30); c.drawString(0,0,'PREVIEW · qhseexpert.com'); c.restoreState()
+    c.restoreState()
+    if cover>0:
+        top=h*(1-cover)
+        c.setFillColor(Color(1,1,1,alpha=0.97)); c.rect(0,0,w,top,fill=1,stroke=0)
+        c.setFillColor(INK); c.roundRect(w/2-170,top/2-38,340,76,10,fill=1,stroke=0)
+        c.setFillColor(ORG); c.setFont('DVB',13); c.drawCentredString(w/2,top/2+8,'Full form in the paid version')
+        c.setFillColor(HexColor('#ffffff')); c.setFont('DV',9.5); c.drawCentredString(w/2,top/2-12,f'{code} · editable file · qhseexpert.com')
+    c.setFillColor(INK); c.rect(0,0,w,18,fill=1,stroke=0)
+    c.setFillColor(HexColor('#ffffff')); c.setFont('DV',7.5)
+    c.drawCentredString(w/2,6,f'{code}  |  Preview by QHSE Expert — HSE, Quality & Compliance Solutions  |  Full editable version: qhseexpert.com  |  WhatsApp +994 50 628 77 31')
+    c.save(); b.seek(0); return PdfReader(b).pages[0]
+def endpage(w,h,title,code,shown,total,fmt):
+    b=io.BytesIO(); c=canvas.Canvas(b,pagesize=(w,h))
+    c.setFillColor(INK); c.rect(0,0,w,h,fill=1,stroke=0)
+    c.setFillColor(ORG); c.rect(56,h-150,64,6,fill=1,stroke=0)
+    c.setFillColor(HexColor('#ffffff')); c.setFont('DVB',24); c.drawString(56,h-195,'End of the free preview')
+    c.setFont('DV',12); y=h-235
+    lines=[title[:80],f'{code}  ·  you have seen {shown} of {total} page(s)','',
+     'The full version includes:',f'  •  the complete editable {fmt} file,','  •  all sections, tables, flowcharts, registers and annexes,',
+     '  •  placeholders for your company name, logo, people and sites,','  •  ready to adapt for ISO 9001 / 14001 / 45001 certification audits.','',
+     'Order this document or a complete template kit (from $200 per standard):','  qhseexpert.com/#documents   ·   qhseexpert.com/#kits','  WhatsApp +994 50 628 77 31   ·   vhasannov@hotmail.com','',
+     'QHSE Expert — HSE, Quality & Compliance Solutions','Prepared by an ISO 9001 and ISO 45001 Lead Auditor with 25+ years in Quality and HSE.']
+    for l in lines:
+        if l.startswith('Order'): c.setFillColor(ORG); c.setFont('DVB',12)
+        else: c.setFillColor(HexColor('#ffffff')); c.setFont('DV',12)
+        c.drawString(56,y,l); y-=21
+    c.save(); b.seek(0); return PdfReader(b).pages[0]
+
+import sys, glob, shutil
+from PIL import Image
+ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..'))
+def main(masters_dir, names):
+    m=json.load(open(os.path.join(masters_dir,'map.json')))
+    idx=os.path.join(ROOT,'index.html'); s=open(idx,encoding='utf-8').read()
+    i=s.find('const DOCS = ')+13; j=s.find(';\n',i); D=json.loads(s[i:j]); by={d['code']:d for d in D}
+    if names==['--all']: names=list(m)
+    tmp='/tmp/libpdf'; os.makedirs(tmp,exist_ok=True)
+    for f in names:
+        code=m[f]; d=by[code]
+        subprocess.run(['soffice','--headless','--convert-to','pdf','--outdir',tmp,os.path.join(masters_dir,f)],check=True,capture_output=True)
+        r=PdfReader(os.path.join(tmp,os.path.splitext(f)[0]+'.pdf')); n=len(r.pages)
+        k=1 if n<=3 else 2 if n<=6 else 3 if n<=12 else min(8,max(4,round(n*0.2)))
+        w=PdfWriter()
+        for x in range(k):
+            p=r.pages[x]; pw,ph=float(p.mediabox.width),float(p.mediabox.height)
+            p.merge_page(wm(pw,ph,code,0.55 if n==1 else 0)); w.add_page(p)
+        pw,ph=float(r.pages[0].mediabox.width),float(r.pages[0].mediabox.height)
+        w.add_page(endpage(pw,ph,d['title'],code,k if n>1 else 'part of 1',n,d.get('fmt','Word')))
+        w.add_metadata({'/Title':f"{code} {d['title']} (preview)",'/Author':'QHSE Expert'})
+        w.write(os.path.join(ROOT,d['file']))
+        subprocess.run(['pdftoppm','-png','-r','28','-f','1','-l','1','-singlefile',os.path.join(ROOT,d['file']),'/tmp/libthumb'],check=True)
+        im=Image.open('/tmp/libthumb.png').convert('RGB'); im.thumbnail((240,340)); im.save(os.path.join(ROOT,d['thumb']),quality=72)
+        d['pages']=n; d['shown']=k if n>1 else 0
+        print(code,n,k)
+    s=s[:i]+json.dumps(D,ensure_ascii=False,separators=(',',':'))+s[j:]
+    open(idx,'w',encoding='utf-8').write(s)
+if __name__=='__main__':
+    main(sys.argv[1], sys.argv[2:])
