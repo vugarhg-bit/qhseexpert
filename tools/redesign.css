@@ -220,6 +220,7 @@ h2{font-size:clamp(26px,3vw,40px)}
 .steps li::before{font-size:clamp(36px,3.6vw,54px)}
 @media(max-width:1360px){.links a{padding:7px 9px;font-size:13.5px}}
 @media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hpanel{padding:16px}.s3{display:none}}
+.rvw a{display:inline-flex;gap:10px;align-items:center;padding:10px 16px;border:1px solid rgba(255,255,255,.18);border-radius:999px;text-decoration:none!important;font-weight:700;font-size:14.5px}.rvw a span[aria-hidden]{color:var(--acc);letter-spacing:2px}.rvw a:hover{border-color:var(--acc)}
 /* REVEAL ON SCROLL */
 .rv{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
