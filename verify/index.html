@@ -6,8 +6,8 @@
 <style>
 body{margin:0;font:17px/1.6 Inter,system-ui,sans-serif;color:#13202F;background:#EEF2F6}
 header{background:#081B33;color:#fff;padding:12px 16px}header a{color:#fff;text-decoration:none;margin-left:16px;font-size:15px}header b{font:800 20px Archivo,Inter,sans-serif}
-main{max-width:720px;margin:40px auto;padding:0 16px}
-.box{background:#fff;border-radius:14px;padding:28px;box-shadow:0 6px 24px rgba(8,27,51,.08)}
+main{max-width:1100px;margin:40px auto;padding:0 16px}
+.box{max-width:1000px;margin:0 auto;background:#fff;border-radius:14px;padding:28px;box-shadow:0 6px 24px rgba(8,27,51,.08)}
 h1{font:800 34px Archivo,Inter,sans-serif;color:#081B33;margin:0 0 8px}
 input{font:18px Inter,sans-serif;padding:12px;border:1px solid #D5DDE6;border-radius:8px;width:100%;box-sizing:border-box;text-transform:uppercase}
 button{font:700 16px Inter,sans-serif;border:0;border-radius:8px;padding:12px 22px;background:#22B38F;color:#fff;cursor:pointer;margin-top:12px}
@@ -21,8 +21,9 @@ button{font:700 16px Inter,sans-serif;border:0;border-radius:8px;padding:12px 22
 .cert .row{display:flex;justify-content:space-between;gap:16px;font-size:clamp(9px,1.3vw,13px);color:#5B5D63;flex-wrap:wrap}
 .cert .sig{border-top:1px solid #0B0C0E;padding-top:6px;min-width:40%}
 .cert .ok2{color:#178a6b;font-weight:800}
-@media print{body *{visibility:hidden}#official,#official *{visibility:visible}#official{position:absolute;left:0;top:0;width:100%}.cert{margin:0;border-width:10px}@page{size:A4 landscape;margin:8mm}}
+@media print{body *{visibility:hidden}#official,#official *{visibility:visible}#official{position:absolute;left:0;top:0;width:100%}#official .qc{margin:0;box-shadow:none;max-width:none}@page{size:A4 landscape;margin:6mm}}
 </style><script data-goatcounter="https://qhseexpert.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script><script src="/assets/cert.js"></script>
 <style>/*THEME2027*/
 :root{--g:#0B0C0E;--o:#FF5B1F;--o2:#FF8A57;--paper:#F3F1EC}
 body,body.app{font-family:Manrope,system-ui,sans-serif;background:var(--paper)}
@@ -65,10 +66,7 @@ async function check(){
     const c = list.find(x => x.id === id);
     out.innerHTML = c ? `<div class="ok"><b>Valid certificate — registered in the QHSE Expert register.</b><br>Name: ${esc(c.name)}<br>Course: ${esc(c.course)}<br>Date: ${esc(c.date)}${c.score ? "<br>Score: " + esc(c.score) : ""}</div>
 <p><button onclick="window.print()">Print / save official certificate (PDF)</button></p>
-<div id="official"><div class="cert"><div><div class="k">QHSE Expert · Certificate of Completion</div><h2>${esc(c.course)}</h2><div class="muted">Online course with final examination</div></div>
-<div><div class="muted">This certifies that</div><div class="name">${esc(c.name)}</div><div class="muted" style="margin-top:6px">${c.company ? esc(c.company) + " · " : ""}completed the course and passed the final examination${c.score ? " with " + esc(c.score) : ""}.</div></div>
-<div class="row"><div class="sig">Vugar Hasanov<br>ISO 9001 and ISO 45001 Lead Auditor, QHSE Expert</div><div>Date: ${esc(c.date)}<br>Certificate No.: <b>${esc(c.id)}</b><br><span class="ok2">✓ Registered</span> · verify at qhseexpert.com/verify</div></div></div>
-<p class="muted">Certificate of Completion of a QHSE Expert awareness course. Not an accredited qualification.</p></div>`
+<div id="official">${QECert.html({course:c.course,code:c.code||"",name:c.name,company:c.company||"",pct:c.score||"",date:c.date,id:c.id,registered:true})}</div>`
       : `<div class="no"><b>No certificate found with this number.</b><br>Check the number or contact QHSE Expert.</div>`;
   } catch (e) { out.innerHTML = `<div class="no">The register could not be loaded. Please try again.</div>`; }
 }

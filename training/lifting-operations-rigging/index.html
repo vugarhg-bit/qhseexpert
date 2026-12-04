@@ -120,6 +120,7 @@ main.app{max-width:1200px;margin:auto;padding:28px 16px 60px}
 @media print{#certwrap.unreg,#certwrap.unreg *{visibility:hidden!important}body.app::after{content:"Unregistered certificate preview cannot be printed. Register it at qhseexpert.com.";visibility:visible;position:fixed;top:40%;left:0;right:0;text-align:center;font:700 20px Inter,sans-serif}}
 </style>
 <script data-goatcounter="https://qhseexpert.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script><script src="/assets/cert.js"></script>
 <style>/*THEME2027*/
 :root{--g:#0B0C0E;--o:#FF5B1F;--o2:#FF8A57;--paper:#F3F1EC}
 body,body.app{font-family:Manrope,system-ui,sans-serif;background:var(--paper)}
@@ -250,9 +251,7 @@ function finish(){
 <p>Below is a <b>preview</b> of your certificate. It is <b>not registered yet</b> and cannot be printed or downloaded.</p>
 <div class="regbox"><b>How to get the official certificate</b><ol><li>Press <b>Register my certificate</b> — your result is sent to QHSE Expert.</li><li>You receive the registration fee and payment details by e-mail.</li><li>After payment the number is entered in the official register and you receive the certificate as a PDF without the watermark.</li><li>Employers can then check it at qhseexpert.com/verify.</li></ol></div>
 <p><a class="btn" href="mailto:vhasannov@hotmail.com?subject=${encodeURIComponent("Certificate registration " + id)}&body=${body}">Register my certificate</a> <a class="btn n" href="https://wa.me/994506287731?text=${body}" target="_blank" rel="noopener">Register via WhatsApp</a></p>
-<div id="certwrap" class="unreg" oncontextmenu="return false"><div class="wm" aria-hidden="true">${Array(24).fill("NOT REGISTERED · PREVIEW").map(x=>"<span>"+x+"</span>").join("")}</div><div class="cert"><div><div class="k">QHSE Expert · Certificate of Completion</div><h2>Lifting Operations and Rigging</h2><div class="muted">Course QE-LFT-01 · online course with final examination</div></div>
-<div><div class="muted">This certifies that</div><div class="name">${esc(name)}</div><div class="muted" style="margin-top:6px">${comp ? esc(comp) + " · " : ""}completed the course and passed the final examination with ${pct}%.</div></div>
-<div class="row"><div class="sig">Vugar Hasanov<br>ISO 9001 and ISO 45001 Lead Auditor, QHSE Expert</div><div>Date: ${date}<br>Certificate No.: <b>${id}</b><br>Verify at qhseexpert.com/verify</div></div></div></div>
+<div id="certwrap" class="unreg" oncontextmenu="return false">${QECert.html({course:"Lifting Operations and Rigging",code:"QE-LFT-01",name,company:comp,pct:pct+"%",date,id,registered:false})}</div>
 <p class="muted">This certificate confirms completion of a QHSE Expert awareness course. It is not an accredited qualification. It is valid only after paid registration; registered numbers can be checked at qhseexpert.com/verify.</p>`;
   } else {
     done.innerHTML = `<p class="result" style="color:#d64545">Not passed — ${score} of ${NQ} (${pct}%)</p><p>The pass mark is ${PASS}%. Review the course and your answers below. ${attempts() < 2 ? "You have one more attempt." : "You have used both attempts; contact QHSE Expert to arrange a new attempt."}</p><p><button class="btn n" onclick="location.reload()">Back to the course</button></p>`;
