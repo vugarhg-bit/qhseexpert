@@ -149,7 +149,7 @@ input{border-radius:12px!important}
 <div class="intro">
 <span class="pill">Online course</span><span class="pill a">Approved</span>
 <h1>Lifting Operations and Rigging</h1>
-<p>Course QE-LFT-01 · 60 slides in 6 parts · final exam of 20 questions, pass mark 80% · course and exam free · numbered certificate after paid registration, verifiable online.</p>
+<p>Course QE-LFT-01 · 60 slides in 6 parts · final exam of 20 questions, pass mark 80% · course and exam free · numbered certificate after registration ($20), verifiable online.</p>
 </div>
 <div class="tabs"><button id="tCourse" aria-pressed="true">1. Course</button><button id="tExam" aria-pressed="false">2. Exam</button></div>
 
@@ -249,7 +249,7 @@ function finish(){
     const body = encodeURIComponent(`Certificate request\nCourse: QE-LFT-01 Lifting Operations and Rigging\nName: ${name}\nCompany: ${comp}\nE-mail: ${mail}\nScore: ${score}/${NQ} (${pct}%)\nDate: ${date}\nCertificate No.: ${id}`);
     done.innerHTML = `<p class="result" style="color:var(--grn)">Passed — ${score} of ${NQ} (${pct}%)</p>
 <p>Below is a <b>preview</b> of your certificate. It is <b>not registered yet</b> and cannot be printed or downloaded.</p>
-<div class="regbox"><b>How to get the official certificate</b><ol><li>Press <b>Register my certificate</b> — your result is sent to QHSE Expert.</li><li>You receive the registration fee and payment details by e-mail.</li><li>After payment the number is entered in the official register and you receive the certificate as a PDF without the watermark.</li><li>Employers can then check it at qhseexpert.com/verify.</li></ol></div>
+<div class="regbox"><b>How to get the official certificate</b><ol><li>Press <b>Register my certificate</b> — your result is sent to QHSE Expert.</li><li>Registration fee: <b>$20</b>. You receive the payment details by e-mail or WhatsApp.</li><li>After payment the number is entered in the official register and you receive the certificate as a PDF without the watermark.</li><li>Employers can then check it at qhseexpert.com/verify.</li></ol></div>
 <p><a class="btn" href="mailto:vhasannov@hotmail.com?subject=${encodeURIComponent("Certificate registration " + id)}&body=${body}">Register my certificate</a> <a class="btn n" href="https://wa.me/994506287731?text=${body}" target="_blank" rel="noopener">Register via WhatsApp</a></p>
 <div id="certwrap" class="unreg" oncontextmenu="return false">${QECert.html({course:"Lifting Operations and Rigging",code:"QE-LFT-01",name,company:comp,pct:pct+"%",date,id,registered:false})}</div>
 <p class="muted">This certificate confirms completion of a QHSE Expert awareness course. It is not an accredited qualification. It is valid only after paid registration; registered numbers can be checked at qhseexpert.com/verify.</p>`;
