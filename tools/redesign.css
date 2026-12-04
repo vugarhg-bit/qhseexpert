@@ -244,6 +244,33 @@ h2{font-size:clamp(24px,2.4vw,34px);margin-bottom:14px}
  .split .stgrid{grid-template-columns:repeat(3,1fr)}
  .split .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+/* v4: compact scale, more information on the first screen */
+body{font-size:15px;line-height:1.6}
+.wrap{max-width:1320px}
+nav{padding-block:9px}.brand{font-size:16px}.brand i{width:26px;height:26px}
+.links a{font-size:13.5px;padding:7px 10px}.lang button{font-size:12px}
+.btn{min-height:44px;padding:0 20px;font-size:14px}
+.band{padding-block:clamp(40px,4.5vw,72px)}
+.hero{padding-block:clamp(28px,3.2vw,52px)}
+.hero .kicker{margin-bottom:16px;padding:6px 12px;font-size:11px}
+.hero h1{font-size:clamp(26px,2.5vw,38px);margin-bottom:14px;max-width:24ch}
+.hero p{font-size:15px;margin-bottom:22px;max-width:58ch}
+.hero .cta{gap:10px}
+.facts{padding-top:18px;margin-top:22px}.facts b{font-size:clamp(22px,1.9vw,28px);margin-bottom:4px}.facts>span{font-size:12.5px}
+.hero .proj{font-size:12.5px;margin-top:14px}
+.hpanel{padding:16px;gap:2px;border-radius:18px}.hph{font-size:11px!important;margin-bottom:4px!important}
+.hp{padding:9px 10px;gap:12px}.hp i{width:36px;height:36px;border-radius:10px}.hp i svg{width:19px;height:19px}
+.hp b{font-size:14px}.hp small{font-size:12.5px}
+.hpc{padding:10px;font-size:13.5px;margin-top:8px}
+.marquee{padding:9px 0}.marquee div{font-size:clamp(13px,1.2vw,16px);gap:26px}.marquee span{gap:26px}
+h2{font-size:clamp(22px,2vw,30px)}
+.lead{font-size:15px}
+.shead>h2{padding-top:24px}
+.stgrid{grid-template-columns:repeat(6,1fr)!important}.st{padding:18px 14px 18px 0;gap:6px}.st b{font-size:clamp(26px,2.4vw,38px)}.st span{font-size:12.5px}
+.stats{padding-block:clamp(32px,3.5vw,52px)}
+@media(min-width:1100px){.wrap.split{grid-template-columns:minmax(210px,260px) minmax(0,1fr)}.shead{top:80px}}
+@media(max-width:900px){.stgrid{grid-template-columns:repeat(3,1fr)!important}}
+@media(max-width:560px){.stgrid{grid-template-columns:repeat(2,1fr)!important}.hero h1{font-size:26px}}
 /* REVEAL ON SCROLL */
 .rv{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
