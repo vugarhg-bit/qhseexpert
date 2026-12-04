@@ -582,6 +582,23 @@ h2{font-size:clamp(22px,2vw,30px)}
 .hj small{font-size:12px;color:#7E828A;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hjc{align-self:flex-start;font:800 10px var(--text);background:var(--acc);color:#0B0C0E;border-radius:4px;padding:1px 6px}
 @media(max-width:1000px){.hjlist{grid-template-columns:1fr 1fr}}@media(max-width:560px){.hjlist{grid-template-columns:1fr}}
+/* AD BANNERS */
+.adslot:empty{display:none}
+.adslot{margin-top:16px}
+.ad{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:16px;align-items:center;text-decoration:none;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:14px 18px;position:relative;transition:border-color .15s,transform .15s}
+.ad:hover{border-color:var(--acc,#FF5B1F);transform:translateY(-1px)}
+.ad .adl{width:88px;height:48px;display:grid;place-items:center;background:#fff;border-radius:10px;padding:6px}
+.ad .adl img{max-width:100%;max-height:100%;object-fit:contain}
+.ad .adl b{font:800 16px var(--text,sans-serif);color:#0B0C0E}
+.ad .adt b{display:block;font:800 15px var(--text,sans-serif);line-height:1.25}
+.ad .adt span{display:block;font-size:13px;line-height:1.45;color:var(--mute);margin-top:3px}
+.ad .adt small{display:block;font-size:12px;color:var(--mute);margin-top:4px}
+.ad .adc{font:700 12.5px var(--text,sans-serif);white-space:nowrap;background:var(--acc,#FF5B1F);color:#0B0C0E;border-radius:999px;padding:8px 14px}
+.ad .adk{position:absolute;top:-8px;left:16px;font:800 9.5px var(--text,sans-serif);letter-spacing:.14em;text-transform:uppercase;background:var(--bg);color:var(--mute);border:1px solid var(--line);border-radius:999px;padding:2px 8px}
+.adslot.dark .ad{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.12);color:#fff}
+.adslot.dark .ad .adt span,.adslot.dark .ad .adt small{color:#C9CCD2}
+.adslot.dark .ad .adk{background:#0B0C0E;color:#C9CCD2;border-color:rgba(255,255,255,.16)}
+@media(max-width:640px){.ad{grid-template-columns:auto minmax(0,1fr)}.ad .adc{grid-column:1/-1;justify-self:start}}
 /* REVEAL ON SCROLL */
 .rv{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
@@ -618,6 +635,7 @@ h2{font-size:clamp(22px,2vw,30px)}
   </aside>
   </div>
   <div class="hjobs"><header><b data-i="hjT">Latest HSE jobs</b><a href="#jobs" data-i="hjAll">All vacancies →</a></header><div class="hjlist" id="hbJobs"></div></div>
+  <div class="adslot dark" data-ads="hero"></div>
 </div></header>
 <div class="marquee" data-pg="home" aria-hidden="true"><div><span>ISO 45001</span> <span>ISO 9001</span> <span>ISO 14001</span> <span>HSE management systems</span> <span>QAQC · ITP</span> <span>Risk assessment</span> <span>Permit to work</span> <span>SafeToon films</span> <span>HSE training</span><span>ISO 45001</span> <span>ISO 9001</span> <span>ISO 14001</span> <span>HSE management systems</span> <span>QAQC · ITP</span> <span>Risk assessment</span> <span>Permit to work</span> <span>SafeToon films</span> <span>HSE training</span></div></div>
 <section class="band stats" id="stats" data-pg="home"><div class="wrap split">
@@ -696,6 +714,7 @@ h2{font-size:clamp(22px,2vw,30px)}
     <p class="lead" data-i="trP">Self-study courses with a final exam and a numbered certificate that employers can check online. Built from real site practice and international standards.</p>
   </div>
   <div class="sbody">
+    <div class="adslot" data-ads="section"></div>
     <ol class="howcert"><li><b data-i="hw1t">Study</b><span data-i="hw1d">Open any course and go through the slides. Free, no registration.</span></li><li><b data-i="hw2t">Pass the exam</b><span data-i="hw2d">20 questions, 30 minutes, pass mark 80%, two attempts. Free.</span></li><li><b data-i="hw3t">See your certificate</b><span data-i="hw3d">A preview with a “Not registered” watermark appears at once. It cannot be printed.</span></li><li><b data-i="hw4t">Register it</b><span data-i="hw4d">Registration fee $20: after payment you receive the official PDF certificate and the number becomes verifiable online.</span></li></ol>
     <div class="trgrid">
       <!--COURSES-->
@@ -793,6 +812,7 @@ h2{font-size:clamp(22px,2vw,30px)}
     <p class="jbupd"><span data-i="jbUpd">Updated:</span> <b id="jbupd"></b></p>
   </div>
   <div class="sbody">
+    <div class="adslot" data-ads="section"></div>
     <div class="jbbar"><input id="jbq" type="search" autocomplete="off"><select id="jbr"></select><select id="jbt"></select><select id="jbc"></select></div>
     <p class="jbcount" id="jbcount"></p>
     <div class="jbgrid" id="jblist"></div>
@@ -930,13 +950,18 @@ const JOBS = [
  {"id":"nqa-kiwa-regional-assessor-central-scotland","date":"2026-12-04","posted":"2026-11-23","title":"Regional Assessor – Central Scotland","company":"NQA (Kiwa)","location":"Home-based, Central Scotland","country":"United Kingdom","region":"Remote","type":"Remote","category":"Auditor","salary":"","summary":{"en":"Home-based, field-travelling assessor conducting accredited ISO 9001, 14001 and 45001 certification audits and recommending certificate decisions.","az":"Evdən işləyən və sahəyə səfər edən qiymətləndirici: akkreditə olunmuş ISO 9001, 14001 və 45001 sertifikatlaşdırma auditləri aparır və sertifikat qərarları tövsiyə edir.","ru":"Асессор с базой дома и выездами к клиентам: аккредитованные сертификационные аудиты ISO 9001, 14001 и 45001, рекомендации по выдаче сертификатов."},"url":"https://isocentral.org/iso-jobs/nqa-kiwa-regional-assessor-central-scotland-a1ags","source":"ISO Central (NQA/Kiwa)"},
  {"id":"saipem-via-global-projects-services-ag-hse-coordinator-offsh","date":"2026-12-04","posted":"2026-12-02","title":"HSE Coordinator (Offshore)","company":"Saipem (via Global Projects Services AG)","location":"Saudi Arabia offshore projects","country":"Saudi Arabia","region":"Other","type":"Contract","category":"HSE","salary":"","summary":{"en":"Contract role running an ISO 14001/45001-aligned HSE system on offshore projects, covering risk assessments, environmental monitoring, inductions and client liaison; 7+ years offshore and NEBOSH IGC required.","az":"Dəniz layihələrində ISO 14001/45001-ə uyğun SƏTƏM sisteminin idarə edilməsi üzrə müqaviləli vəzifə: risk qiymətləndirmələri, ekoloji monitorinq, təlimatlandırmalar və müştəri ilə əlaqə; 7+ il dəniz təcrübəsi və NEBOSH IGC tələb olunur.","ru":"Контрактная позиция: ведение системы HSE по ISO 14001/45001 на морских проектах — оценка рисков, экомониторинг, вводные инструктажи, связь с заказчиком; требуется 7+ лет на шельфе и NEBOSH IGC."},"url":"https://www.rigzone.com/oil/jobs/postings/1297409_HSE_Coordinator","source":"Rigzone"}
 ];
+/* Paid partner banners. Fields: id, name, logo, url, phone, from, until (YYYY-MM-DD), slots (hero / section), text {en, az, ru}. Expired ads hide automatically. */
+const ADS = [
+ {"id":"qcs","name":"QCS — Quality Consulting Services","logo":"https://www.qcs.az/static/images/logo.png","url":"https://www.qcs.az/en/","phone":"+994 50 207 23 50","from":"2026-12-04","until":"","slots":["hero","section"],
+  "text":{"en":"Accredited certification body in Baku since 2016: ISO 9001, 14001, 45001 and 27001 audits, auditor training and ESG reporting.","az":"2016-cı ildən Bakıda akkreditə olunmuş sertifikatlaşdırma orqanı: ISO 9001, 14001, 45001 və 27001 auditləri, auditor təlimləri və ESG hesabatları.","ru":"Аккредитованный орган по сертификации в Баку с 2016 года: аудиты ISO 9001, 14001, 45001 и 27001, обучение аудиторов и ESG-отчётность."}}
+];
 /* ===== END CONTENT ===== */
 
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let lang = "en";
 try { const s = localStorage.getItem("vh-lang"); if (s && UI[s]) lang = s; } catch (e) {}
 const SVC_IC = {"STF":'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.3-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5c2.8 0 4.8 1.6 5.5 4.5"/>',"AUD":'<path d="M9 5h6M9 3h6v4H9z"/><rect x="5" y="5" width="14" height="16" rx="2"/><path d="m9 13 2 2 4-4"/>',"TND":'<path d="M4 7h16v13H4z"/><path d="M9 7V4h6v3M4 12h16M10 12v2h4v-2"/>',"DOC":'<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/>',"QMS":'<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',"▶":'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/>',"HSE":'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>'};
-window.QE_DATA = () => ({lang, UPDATES, UI, JOBS: (typeof JOBS !== "undefined" ? JOBS : [])});
+window.QE_DATA = () => ({lang, UPDATES, UI, JOBS: (typeof JOBS !== "undefined" ? JOBS : []), ADS: (typeof ADS !== "undefined" ? ADS : [])});
 window.QE_COUNTS = {docs: DOCS.length, news: UPDATES.length, films: EPISODES.length};
 const fmt = d => { const [y,m,dd] = d.split("-").map(Number); return new Date(y, m-1, dd).toLocaleDateString(lang === "az" ? "az-Latn-AZ" : lang, {day:"numeric", month:"short", year:"numeric"}); };
 
@@ -1115,6 +1140,25 @@ route();
     var c=document.getElementById("hbCourses"); if(c) c.innerHTML=courses.slice(0,5).map(function(x){return '<li><a href="/training/'+x.slug+'/"><time>'+esc(x.code.replace(/^QE-|-\d+$/g,""))+'</time><span>'+esc(x.title)+' <small>'+x.slides+' '+esc(U.hbSl||"slides")+' · '+esc(x.duration)+'</small></span></a></li>'}).join("");
   }
   fetch("/training/courses.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(j){courses=j;draw()}).catch(function(){});
+  draw();
+  document.querySelectorAll(".lang button").forEach(function(b){b.addEventListener("click",function(){setTimeout(draw,30)})});
+})();
+</script>
+<script>
+(function(){
+  var esc=function(s){return String(s||"").replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
+  var LBL={en:["Partner","Visit site"],az:["Tərəfdaş","Sayta keçin"],ru:["Партнёр","Перейти на сайт"]};
+  function draw(){
+    if(!window.QE_DATA)return; var D=window.QE_DATA(),L=D.lang,t=LBL[L]||LBL.en,today=new Date().toISOString().slice(0,10);
+    var A=(D.ADS||[]).filter(function(a){return (!a.from||a.from<=today)&&(!a.until||a.until>=today)});
+    document.querySelectorAll("[data-ads]").forEach(function(el,i){
+      var k=el.getAttribute("data-ads"),list=A.filter(function(a){return (a.slots||[]).indexOf(k)>=0});
+      if(!list.length){el.innerHTML="";return}
+      var a=list[(i+new Date().getDate())%list.length];
+      el.innerHTML='<a class="ad" href="'+esc(a.url)+'" target="_blank" rel="sponsored noopener" data-ad="'+esc(a.id)+'"><span class="adk">'+t[0]+'</span><span class="adl"><img src="'+esc(a.logo)+'" alt="'+esc(a.name)+'" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement(\'b\'),{textContent:\''+esc(a.name.split(" ")[0])+'\'}))"></span><span class="adt"><b>'+esc(a.name)+'</b><span>'+esc((a.text||{})[L]||(a.text||{}).en)+'</span>'+(a.phone?'<small>'+esc(a.phone)+'</small>':'')+'</span><span class="adc">'+t[1]+' →</span></a>';
+    });
+  }
+  document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("[data-ad]");if(a&&window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:"ad-click-"+a.getAttribute("data-ad"),event:true})});
   draw();
   document.querySelectorAll(".lang button").forEach(function(b){b.addEventListener("click",function(){setTimeout(draw,30)})});
 })();
