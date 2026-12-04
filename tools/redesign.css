@@ -328,6 +328,12 @@ h2{font-size:clamp(22px,2vw,30px)}
 .trcard.team h3{font-size:18px!important}
 .card .price{font-size:17px}.card .sign{width:48px;height:48px}
 .trcard.main::after{width:160px!important;height:160px!important;right:-60px!important;top:-60px!important;opacity:.6!important}
+.howcert{list-style:none;counter-reset:hw;margin:0 0 18px;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.howcert li{counter-increment:hw;background:#0B0C0E;color:#fff;border-radius:14px;padding:14px 14px 14px 46px;position:relative;font-size:12.5px;line-height:1.45;color:#C9CCD2}
+.howcert li::before{content:counter(hw);position:absolute;left:12px;top:13px;width:24px;height:24px;border-radius:50%;background:var(--acc);color:#0B0C0E;font:800 12px/24px var(--text);text-align:center}
+.howcert b{display:block;color:#fff;font-size:14px;margin-bottom:3px}
+.howcert li:last-child{background:var(--acc);color:#0B0C0E}.howcert li:last-child b{color:#0B0C0E}.howcert li:last-child::before{background:#0B0C0E;color:var(--acc)}
+@media(max-width:1000px){.howcert{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.howcert{grid-template-columns:1fr}}
 /* REVEAL ON SCROLL */
 .rv{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
