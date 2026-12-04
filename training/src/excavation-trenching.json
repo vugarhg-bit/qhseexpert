@@ -1,0 +1,1508 @@
+{
+ "slug": "excavation-trenching",
+ "code": "QE-EXC-01",
+ "title": "Excavation and Trenching",
+ "subtitle": "Cave-ins, buried services, protective systems and safe access — awareness course for supervisors and workers",
+ "summary": "Excavation hazards, planning and buried services, overhead lines, sloping, benching, shoring and shields, access and egress, spoil and plant, atmosphere and water, inspection and emergencies.",
+ "duration": "1 h 35 min",
+ "status": "New",
+ "date": "2026-12-04",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 5,
+  "4": 3,
+  "5": 3,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Excavation and Trenching",
+   "sub": "Cave-ins, buried services, protective systems and safe access",
+   "meta": "QHSE Expert · Course QE-EXC-01",
+   "notes": "Welcome. A trench wall can collapse without warning and bury a worker in seconds. A 20-question exam follows the course.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"250\" width=\"600\" height=\"350\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"200\" y=\"250\" width=\"200\" height=\"320\" fill=\"#8C6A45\"/><rect x=\"200\" y=\"230\" width=\"22\" height=\"340\" fill=\"#F5A623\"/><rect x=\"378\" y=\"230\" width=\"22\" height=\"340\" fill=\"#F5A623\"/><rect x=\"222\" y=\"300\" width=\"156\" height=\"16\" fill=\"#0E2F56\"/><rect x=\"222\" y=\"440\" width=\"156\" height=\"16\" fill=\"#0E2F56\"/><g transform=\"translate(300,570) scale(0.95)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M350 570 L370 190 M378 570 L398 190\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><path d=\"M352 530 h28\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M354 490 h28\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M356 450 h28\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M358 410 h28\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M360 370 h28\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M362 330 h28\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M364 290 h28\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M366 250 h28\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M368 210 h28\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M450 250 Q520 170 600 250 Z\" fill=\"#8C6A45\"/><rect x=\"60\" y=\"190\" width=\"10\" height=\"60\" fill=\"#9AA9B8\"/><rect x=\"140\" y=\"190\" width=\"10\" height=\"60\" fill=\"#9AA9B8\"/><rect x=\"50\" y=\"196\" width=\"110\" height=\"12\" fill=\"#D64545\"/><rect x=\"50\" y=\"222\" width=\"110\" height=\"12\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Explain why excavations collapse and how people are hurt in and around them",
+    "Plan an excavation, including locating buried services and overhead lines",
+    "Describe when a protective system is needed and the main types",
+    "Set out safe access, egress, spoil, plant and edge protection",
+    "Recognise atmosphere and water hazards and the controls for them",
+    "Describe the competent person's inspections and when to stop work"
+   ],
+   "notes": "Learning objectives. Each one is tested in the final exam."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "Why excavations kill and what the law expects",
+     "15 min"
+    ],
+    [
+     "2",
+     "Planning, buried services and overhead lines",
+     "15 min"
+    ],
+    [
+     "3",
+     "Protective systems: sloping, benching, shoring, shields",
+     "25 min"
+    ],
+    [
+     "4",
+     "Access, spoil, plant and edges",
+     "15 min"
+    ],
+    [
+     "5",
+     "Atmosphere, water and nearby structures",
+     "15 min"
+    ],
+    [
+     "6",
+     "Inspection, competent person and emergencies",
+     "10 min"
+    ],
+    [
+     "—",
+     "Final exam: 20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Times are for online self-study (about 1 h 35 min). This awareness course does not make anyone a competent person for excavations; that needs training, experience and appointment by the employer."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — Why excavations kill and what the law expects",
+   "num": "01",
+   "notes": ""
+  },
+  {
+   "id": "weight",
+   "layout": "statement",
+   "title": "One cubic metre of soil can weigh more than 1.5 tonnes",
+   "sub": "When a trench wall fails, the soil arrives faster than anyone can climb out. A worker buried even to the chest can be crushed or unable to breathe.",
+   "notes": "Source: HSE, Excavations (hse.gov.uk/construction/safetytopics/excavations.htm): a cubic metre of soil can weigh in excess of 1.5 tonnes."
+  },
+  {
+   "id": "hazards",
+   "layout": "cards",
+   "title": "How people are hurt in and around excavations",
+   "cards": [
+    [
+     "Collapse",
+     "Sides cave in and bury or crush workers"
+    ],
+    [
+     "Falls",
+     "People, vehicles or materials fall into the excavation"
+    ],
+    [
+     "Buried and overhead services",
+     "Electric cables, gas and water mains, overhead lines"
+    ],
+    [
+     "Atmosphere and water",
+     "Low oxygen, toxic or flammable gas, fumes, flooding"
+    ]
+   ],
+   "notes": "These are the hazards HSE lists for excavations and the hazards OSHA 29 CFR 1926.651 controls (underground installations, hazardous atmospheres, water accumulation, falls).",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"220\" width=\"600\" height=\"380\" rx=\"0\" fill=\"#B8946A\"/><path d=\"M200 220 L200 560 L400 560 L400 220 Z\" fill=\"#8C6A45\"/><path d=\"M400 220 L330 330 L300 560 L400 560 Z\" fill=\"#B8946A\"/><path d=\"M400 220 Q360 260 330 330\" stroke=\"#081B33\" stroke-width=\"5\" fill=\"none\" stroke-dasharray=\"10 8\"/><circle cx=\"320\" cy=\"380\" r=\"18\" fill=\"#B8946A\"/><circle cx=\"290\" cy=\"430\" r=\"14\" fill=\"#B8946A\"/><circle cx=\"340\" cy=\"470\" r=\"20\" fill=\"#B8946A\"/><circle cx=\"300\" cy=\"500\" r=\"12\" fill=\"#B8946A\"/><g transform=\"translate(240,560) scale(0.9)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M520 140 l30 -52 l30 52 z\" fill=\"#F5A623\"/><rect x=\"546\" y=\"104\" width=\"8\" height=\"22\" fill=\"#081B33\"/><circle cx=\"550\" cy=\"134\" r=\"4\" fill=\"#081B33\"/><path d=\"M440 220 l20 -40 M470 220 l10 -30\" stroke=\"#081B33\" stroke-width=\"4\"/></g></svg>"
+  },
+  {
+   "id": "no-ground",
+   "layout": "statement",
+   "title": "No ground can be relied on to stand unsupported in all circumstances",
+   "sub": "Dry, hard or 'good' ground can still fail — after rain, from vibration, from loads at the edge or when it dries out. Plan the support before you dig.",
+   "notes": "Source: HSE, Excavations — 'No ground can be relied upon to stand unsupported in all circumstances.' Plan temporary support before excavation begins."
+  },
+  {
+   "id": "why-collapse",
+   "layout": "cards",
+   "title": "What makes a trench wall fail",
+   "cards": [
+    [
+     "Soil and water",
+     "Soil type, water content, rain and groundwater"
+    ],
+    [
+     "Surcharge loads",
+     "Spoil, materials, plant and vehicles near the edge"
+    ],
+    [
+     "Vibration",
+     "Traffic, compactors, piling and nearby operations"
+    ],
+    [
+     "Depth and time",
+     "Deeper and longer-open excavations carry more risk"
+    ]
+   ],
+   "notes": "OSHA fact sheet FS-3476 lists factors for designing a protective system: soil classification, depth of cut, water content, weather, surcharge loads and other operations in the vicinity."
+  },
+  {
+   "id": "osha",
+   "layout": "table",
+   "title": "US OSHA 29 CFR 1926 Subpart P — reference points",
+   "head": [
+    "Topic",
+    "Requirement"
+   ],
+   "rows": [
+    [
+     "Protective system",
+     "From 5 ft (1.5 m) deep, unless entirely in stable rock"
+    ],
+    [
+     "Engineer design",
+     "From 20 ft (6.1 m) deep, or approved tabulated data"
+    ],
+    [
+     "Means of egress",
+     "Trenches 4 ft (1.22 m)+: max 25 ft (7.62 m) lateral travel"
+    ],
+    [
+     "Spoil and materials",
+     "At least 2 ft (0.61 m) from the edge"
+    ],
+    [
+     "Inspection",
+     "Daily by a competent person and after rainstorms"
+    ]
+   ],
+   "notes": "Sources: OSHA 29 CFR 1926.651 and 1926.652; Subpart P Appendix B; OSHA fact sheet FS-3476 'Trenching and Excavation Safety' (osha.gov)."
+  },
+  {
+   "id": "hse-law",
+   "layout": "cards",
+   "title": "UK HSE approach (reference model)",
+   "cards": [
+    [
+     "Duty",
+     "Prevent danger to workers in or near excavations"
+    ],
+    [
+     "Client information",
+     "Ground conditions, underground structures and existing services"
+    ],
+    [
+     "Inspection",
+     "By a competent person at the start of each shift and after events"
+    ],
+    [
+     "Stop",
+     "No work until the excavation is safe"
+    ]
+   ],
+   "notes": "Source: HSE, Excavations (hse.gov.uk/construction/safetytopics/excavations.htm)."
+  },
+  {
+   "id": "law-local",
+   "layout": "statement",
+   "title": "Local law and the client's rules come first",
+   "sub": "Check national legislation, the client's excavation and ground-disturbance standard and the project HSE plan. Where requirements differ, apply the most stringent one. [Add your country-specific references here]",
+   "notes": "Fill in the national legislation and client standard that apply to your project. ISO 45001 clause 8.1.2 expects hazards to be eliminated or risks reduced using the hierarchy of controls."
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "The trench is in hard, dry clay and has stood for two days without moving. Does it still need support?",
+   "a": "Yes, if the depth or the competent person's assessment requires it. No ground can be relied on to stand unsupported in all circumstances.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Planning, buried services and overhead lines",
+   "num": "02",
+   "notes": ""
+  },
+  {
+   "id": "plan",
+   "layout": "bullets",
+   "title": "Before the first bucket of soil",
+   "items": [
+    "Ground conditions, soil type, water table and previous use of the site",
+    "Buried services, structures and watercourses from the client and owners",
+    "Depth, width and how long the excavation will stay open",
+    "Protective system, access and egress, spoil and plant positions",
+    "Nearby buildings, scaffolds, roads and overhead lines"
+   ],
+   "notes": "HSE: commercial clients must give contractors information on ground conditions, underground structures or watercourses and the location of existing services. Plan the support before work starts."
+  },
+  {
+   "id": "hsg47",
+   "layout": "steps",
+   "title": "Underground services — the HSE HSG47 approach",
+   "steps": [
+    [
+     "Plan the work",
+     "Collect drawings and records; assess the risk"
+    ],
+    [
+     "Locate and identify",
+     "Find the actual position of services on site"
+    ],
+    [
+     "Excavate safely",
+     "Use safe digging practices near the services"
+    ]
+   ],
+   "notes": "Source: HSE HSG47 'Avoiding danger from underground services' (3rd ed. 2014) — the three elements of a safe system of work. Use the detailed guidance and the client's ground-disturbance procedure for methods.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"200\" width=\"600\" height=\"400\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"0\" y=\"200\" width=\"600\" height=\"14\" fill=\"#6E8B3D\"/><path d=\"M0 330 H600\" stroke=\"#F5A623\" stroke-width=\"18\"/><path d=\"M0 420 H600\" stroke=\"#0E2F56\" stroke-width=\"26\"/><path d=\"M0 500 H600\" stroke=\"#D64545\" stroke-width=\"12\"/><rect x=\"250\" y=\"214\" width=\"120\" height=\"132\" fill=\"#8C6A45\"/><path d=\"M250 330 H370\" stroke=\"#F5A623\" stroke-width=\"18\"/><path d=\"M372 130 L332 280\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><path d=\"M322 272 h24 l-8 24 h-10 z\" fill=\"#9AA9B8\"/><path d=\"M300 214 V300\" stroke=\"#22B38F\" stroke-width=\"5\" stroke-dasharray=\"8 6\"/><g transform=\"translate(200,214) scale(0.75)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M100 214 l-10 -40 h20 z\" fill=\"#F5A623\"/><path d=\"M480 214 l-10 -40 h20 z\" fill=\"#F5A623\"/></g></svg>"
+  },
+  {
+   "id": "osha-utilities",
+   "layout": "cards",
+   "title": "Underground installations — OSHA 1926.651(b)",
+   "cards": [
+    [
+     "Estimate",
+     "Determine the estimated location of utilities before opening the excavation"
+    ],
+    [
+     "Contact owners",
+     "Ask utility owners to locate and mark them before digging starts"
+    ],
+    [
+     "Find exactly",
+     "As the work approaches, find the exact location by safe means"
+    ],
+    [
+     "Protect",
+     "While open, protect, support or remove exposed installations"
+    ]
+   ],
+   "notes": "Source: OSHA 29 CFR 1926.651(b)(1)–(4). If owners cannot respond within 24 hours or cannot find the exact location, work may proceed only with caution and with detection equipment or other acceptable means."
+  },
+  {
+   "id": "dig-near",
+   "layout": "bullets",
+   "title": "Digging near services",
+   "items": [
+    "Treat every service as live until the owner confirms otherwise",
+    "Drawings are a guide only — services move and are often unrecorded",
+    "Use safe methods near the marked position, as the permit specifies",
+    "Stop and report if you find an unmarked service or damage one"
+   ],
+   "notes": "OSHA 1926.651(b)(3) requires the exact location to be found by safe and acceptable means when work approaches. HSE HSG47 sets the planning-locating-excavating approach."
+  },
+  {
+   "id": "overhead",
+   "layout": "cards",
+   "title": "Overhead power lines",
+   "cards": [
+    [
+     "Assume live",
+     "Assume overhead lines are dangerous when planning work near them"
+    ],
+    [
+     "Avoid",
+     "Plan plant positions and routes to keep away from the lines"
+    ],
+    [
+     "Distance",
+     "Keep the required clearance, e.g. OSHA Table A: 10 ft up to 50 kV"
+    ],
+    [
+     "Controls",
+     "Spotter, barriers, height limits; ask the owner to isolate or divert"
+    ]
+   ],
+   "notes": "Sources: HSE Electrical safety FAQs; HSE Excavations (plant near overhead lines should be very carefully considered and avoided where possible); OSHA 29 CFR 1926.1408 Table A for cranes and similar equipment.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"42\" y=\"70\" width=\"16\" height=\"470\" fill=\"#9AA9B8\"/><rect x=\"542\" y=\"70\" width=\"16\" height=\"470\" fill=\"#9AA9B8\"/><path d=\"M30 90 Q300 140 570 90\" stroke=\"#081B33\" stroke-width=\"5\" fill=\"none\"/><path d=\"M30 90 Q300 140 570 90\" stroke=\"#D64545\" stroke-width=\"90\" fill=\"none\" opacity=\".12\"/><rect x=\"130\" y=\"470\" width=\"180\" height=\"40\" rx=\"18\" fill=\"#081B33\"/><rect x=\"150\" y=\"400\" width=\"140\" height=\"70\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"160\" y=\"350\" width=\"60\" height=\"55\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"170\" y=\"362\" width=\"40\" height=\"28\" rx=\"4\" fill=\"#0E2F56\"/><path d=\"M270 410 L380 270 L450 380\" stroke=\"#F5A623\" stroke-width=\"22\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M450 380 l-30 40 l50 0 z\" fill=\"#081B33\"/><path d=\"M300 300 l-14 -14 M300 300 l14 -14\" stroke=\"#F5A623\" stroke-width=\"0\"/><path d=\"M380 140 V250\" stroke=\"#22B38F\" stroke-width=\"6\"/><path d=\"M368 158 l12 -20 l12 20 M368 232 l12 20 l12 -20\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\"/><g transform=\"translate(520,540) scale(0.75)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"20\" y=\"-176\" width=\"14\" height=\"60\" rx=\"7\" fill=\"#F28C28\" transform=\"rotate(20 27 -120)\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "surface",
+   "layout": "bullets",
+   "title": "Surface encumbrances and nearby structures",
+   "items": [
+    "Remove or support trees, poles, boulders and other surface encumbrances",
+    "Do not undermine scaffold footings, foundations, walls or pavements",
+    "Support adjacent structures with shoring, bracing or underpinning",
+    "Get an engineering assessment before digging below a foundation"
+   ],
+   "notes": "Sources: OSHA 29 CFR 1926.651(a) and (i)(1)–(3); HSE Excavations — do not undermine scaffold footings, buried services or the foundations of nearby buildings or walls."
+  },
+  {
+   "id": "permit",
+   "layout": "steps",
+   "title": "From plan to dig",
+   "steps": [
+    [
+     "Plan",
+     "Method statement, risk assessment, protective system"
+    ],
+    [
+     "Permit",
+     "Ground-disturbance or excavation permit where required"
+    ],
+    [
+     "Mark out",
+     "Services marked; barriers and traffic routes set"
+    ],
+    [
+     "Brief",
+     "Toolbox talk on hazards, access, emergency"
+    ]
+   ],
+   "notes": "Many client standards require an excavation or ground-disturbance permit. If conditions differ from the plan, stop and re-plan."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "The drawing shows no cables in the area. Can the excavator start digging at full depth?",
+   "a": "No. Drawings are only a guide. Contact the owners, locate services on site, and dig by safe methods near any possible service.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Protective systems: sloping, benching, shoring, shields",
+   "num": "03",
+   "notes": ""
+  },
+  {
+   "id": "when",
+   "layout": "statement",
+   "title": "From 5 ft (1.5 m) deep, every worker needs protection from cave-in",
+   "sub": "The only exceptions: the excavation is entirely in stable rock, or it is less than 5 ft deep and a competent person's examination shows no sign of a potential cave-in.",
+   "notes": "Source: OSHA 29 CFR 1926.652(a)(1)(i)–(ii) and OSHA fact sheet FS-3476."
+  },
+  {
+   "id": "options",
+   "layout": "cards",
+   "title": "Four ways to protect against cave-in",
+   "cards": [
+    [
+     "Sloping",
+     "Cut the sides back to a safe angle"
+    ],
+    [
+     "Benching",
+     "Cut the sides into a series of steps"
+    ],
+    [
+     "Shoring",
+     "Support the sides with timber, hydraulic or other systems"
+    ],
+    [
+     "Shielding",
+     "Trench boxes protect workers inside if the sides collapse"
+    ]
+   ],
+   "notes": "OSHA 1926.652(b) covers sloping and benching; 1926.652(c) covers support and shield systems. Each option must be designed by one of the routes OSHA allows."
+  },
+  {
+   "id": "soil",
+   "layout": "bullets",
+   "title": "Soil classification comes first",
+   "items": [
+    "A competent person classifies soil and rock before choosing slopes",
+    "OSHA uses stable rock, Type A, Type B and Type C",
+    "Type C is the least stable; stable rock is the most stable",
+    "If in doubt, treat the soil as the less stable type"
+   ],
+   "notes": "Source: OSHA Subpart P Appendix B (c)(1): soil and rock shall be classified in accordance with Appendix A. Use the full Appendix A tests on site."
+  },
+  {
+   "id": "slope-table",
+   "layout": "table",
+   "title": "Maximum allowable slopes — OSHA Table B-1 (under 20 ft deep)",
+   "head": [
+    "Soil or rock type",
+    "Maximum slope (H:V)",
+    "Angle"
+   ],
+   "rows": [
+    [
+     "Stable rock",
+     "Vertical",
+     "90°"
+    ],
+    [
+     "Type A",
+     "3/4 : 1",
+     "53°"
+    ],
+    [
+     "Type B",
+     "1 : 1",
+     "45°"
+    ],
+    [
+     "Type C",
+     "1 1/2 : 1",
+     "34°"
+    ]
+   ],
+   "notes": "Source: OSHA 29 CFR 1926 Subpart P Appendix B, Table B-1. Type A: a short-term slope of 1/2:1 (63°) is allowed in excavations 12 ft (3.67 m) deep or less. Over 20 ft deep, a registered professional engineer designs the slope."
+  },
+  {
+   "id": "slope-pic",
+   "layout": "bullets",
+   "title": "Sloping in practice",
+   "items": [
+    "The less stable the soil, the flatter the slope",
+    "Without classification, OSHA option 1 is 1 1/2 : 1 (34°)",
+    "Signs of distress: cut back at least 1/2 : 1 flatter than the maximum",
+    "Surcharge loads: the competent person decides how much flatter"
+   ],
+   "notes": "Sources: OSHA 1926.652(b)(1)(i) (slope not steeper than 1.5H:1V, 34°) and Appendix B (c)(3)(ii)–(iii).",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"30\" y=\"110\" width=\"540\" height=\"120\" fill=\"#B8946A\"/><path d=\"M177.5 110 L260 220 L340 220 L422.5 110 Z\" fill=\"#F3F6F9\"/><path d=\"M177.5 110 L260 220\" stroke=\"#22B38F\" stroke-width=\"8\"/><path d=\"M340 220 L422.5 110\" stroke=\"#22B38F\" stroke-width=\"8\"/><rect x=\"60\" y=\"140\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"30\" y=\"290\" width=\"540\" height=\"120\" fill=\"#B8946A\"/><path d=\"M150.0 290 L260 400 L340 400 L450.0 290 Z\" fill=\"#F3F6F9\"/><path d=\"M150.0 290 L260 400\" stroke=\"#F5A623\" stroke-width=\"8\"/><path d=\"M340 400 L450.0 290\" stroke=\"#F5A623\" stroke-width=\"8\"/><rect x=\"60\" y=\"320\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"30\" y=\"470\" width=\"540\" height=\"120\" fill=\"#B8946A\"/><path d=\"M95.0 470 L260 580 L340 580 L505.0 470 Z\" fill=\"#F3F6F9\"/><path d=\"M95.0 470 L260 580\" stroke=\"#F28C28\" stroke-width=\"8\"/><path d=\"M340 580 L505.0 470\" stroke=\"#F28C28\" stroke-width=\"8\"/><rect x=\"60\" y=\"500\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#F28C28\"/></g></svg>"
+  },
+  {
+   "id": "bench",
+   "layout": "bullets",
+   "title": "Benching",
+   "items": [
+    "Steps cut into the sides of the excavation",
+    "Allowed only within the slope limits for the soil type",
+    "Benching cannot be done in Type C soil",
+    "Bench dimensions follow Appendix B or the engineer's design"
+   ],
+   "notes": "Source: OSHA fact sheet FS-3476 ('Benching cannot be done in Type C soil') and Subpart P Appendix B.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"150\" width=\"600\" height=\"450\" rx=\"0\" fill=\"#B8946A\"/><path d=\"M120 150 L120 230 L180 230 L180 310 L240 310 L240 390 L360 390 L360 310 L420 310 L420 230 L480 230 L480 150 Z\" fill=\"#F3F6F9\"/><path d=\"M120 150 L120 230 L180 230 L180 310 L240 310 L240 390 L360 390 L360 310 L420 310 L420 230 L480 230 L480 150\" stroke=\"#F5A623\" stroke-width=\"6\" fill=\"none\"/><g transform=\"translate(300,390) scale(0.8)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></g></svg>"
+  },
+  {
+   "id": "shoring",
+   "layout": "cards",
+   "title": "Support systems (shoring)",
+   "cards": [
+    [
+     "Designed",
+     "Timber per Appendix C, hydraulic per manufacturer data, or engineer design"
+    ],
+    [
+     "Installed top down",
+     "Members securely connected; installed as the plan specifies"
+    ],
+    [
+     "Removed bottom up",
+     "Removal starts at the bottom; backfill progresses with removal"
+    ],
+    [
+     "Never above others",
+     "No work on faces above other workers unless they are protected"
+    ]
+   ],
+   "notes": "Sources: OSHA 29 CFR 1926.652(c)(1)–(4), (e)(1) and (f). Manufacturer's tabulated data must be followed in accordance with all specifications.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"200\" width=\"600\" height=\"400\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"200\" y=\"200\" width=\"200\" height=\"360\" fill=\"#8C6A45\"/><rect x=\"200\" y=\"190\" width=\"24\" height=\"370\" fill=\"#F5A623\"/><rect x=\"376\" y=\"190\" width=\"24\" height=\"370\" fill=\"#F5A623\"/><rect x=\"224\" y=\"250\" width=\"152\" height=\"14\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"286\" y=\"244\" width=\"28\" height=\"26\" rx=\"5\" fill=\"#0E2F56\"/><rect x=\"224\" y=\"360\" width=\"152\" height=\"14\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"286\" y=\"354\" width=\"28\" height=\"26\" rx=\"5\" fill=\"#0E2F56\"/><rect x=\"224\" y=\"470\" width=\"152\" height=\"14\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"286\" y=\"464\" width=\"28\" height=\"26\" rx=\"5\" fill=\"#0E2F56\"/></g></svg>"
+  },
+  {
+   "id": "shields",
+   "layout": "bullets",
+   "title": "Trench shields (trench boxes)",
+   "items": [
+    "Use within the manufacturer's rated depth and soil conditions",
+    "Nobody inside while the shield is installed, removed or moved vertically",
+    "Dig no more than 2 ft (0.61 m) below the shield, and only if rated for full depth",
+    "Shield sides extend above the vertical part of the trench wall"
+   ],
+   "notes": "Sources: OSHA 29 CFR 1926.652(g)(1)(iv) and (g)(2). Appendix B Figure B-1: where Type A soil has a vertical lower portion, the support or shield must extend at least 18 in (0.46 m) above the top of the vertical side.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"200\" width=\"600\" height=\"400\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"170\" y=\"200\" width=\"260\" height=\"360\" fill=\"#8C6A45\"/><rect x=\"170\" y=\"170\" width=\"26\" height=\"370\" fill=\"#9AA9B8\"/><rect x=\"404\" y=\"170\" width=\"26\" height=\"370\" fill=\"#9AA9B8\"/><rect x=\"196\" y=\"240\" width=\"208\" height=\"18\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"196\" y=\"380\" width=\"208\" height=\"18\" rx=\"6\" fill=\"#0E2F56\"/><g transform=\"translate(300,560) scale(0.9)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M450 170 V200\" stroke=\"#22B38F\" stroke-width=\"6\"/><path d=\"M440 170 h20 M440 200 h20\" stroke=\"#22B38F\" stroke-width=\"6\"/></g></svg>"
+  },
+  {
+   "id": "engineer",
+   "layout": "cards",
+   "title": "Who designs the protective system",
+   "cards": [
+    [
+     "Under 20 ft (6.1 m)",
+     "Options using Appendices A–D or tabulated data, chosen by a competent person"
+    ],
+    [
+     "20 ft or deeper",
+     "A registered professional engineer, or approved tabulated data"
+    ],
+    [
+     "Tabulated data",
+     "Written copy kept at the jobsite while the system is used"
+    ],
+    [
+     "Changes",
+     "Different soil, water or loads: stop and re-assess the design"
+    ]
+   ],
+   "notes": "Sources: OSHA 1926.652(b)(3)–(4), (c)(2)–(4); Appendix B Table B-1 note 3; OSHA fact sheet FS-3476."
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "A 2 m deep trench is in Type B soil and the walls are cut vertical. Is this acceptable?",
+   "a": "No. At 2 m (over 5 ft) a protective system is needed. Slope to at least 1:1 (45°), or use shoring or a shield.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Access, spoil, plant and edges",
+   "num": "04",
+   "notes": ""
+  },
+  {
+   "id": "egress",
+   "layout": "bullets",
+   "title": "Getting in and out safely",
+   "items": [
+    "Ladder, stairway or ramp in trenches 4 ft (1.22 m) or deeper",
+    "No more than 25 ft (7.62 m) of lateral travel to a way out",
+    "Ladders on a firm, level base, extending at least 1 m above the landing",
+    "Never climb the shoring or the trench box frame"
+   ],
+   "notes": "Sources: OSHA 29 CFR 1926.651(c)(2); HSE Excavations (ladders on a firm level base, extending at least 1 m above the landing place unless there is a suitable handhold).",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"220\" width=\"600\" height=\"380\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"40\" y=\"220\" width=\"520\" height=\"300\" fill=\"#8C6A45\"/><path d=\"M160 520 L180 160 M190 520 L210 160\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><path d=\"M162 478 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M164 436 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M166 394 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M168 352 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M170 310 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M172 268 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M174 226 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M176 184 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M440 520 L460 160 M470 520 L490 160\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><path d=\"M442 478 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M444 436 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M446 394 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M448 352 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M450 310 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M452 268 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M454 226 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M456 184 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><g transform=\"translate(300,520) scale(0.8)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M200 560 H440\" stroke=\"#22B38F\" stroke-width=\"6\"/><path d=\"M200 545 V575 M440 545 V575\" stroke=\"#22B38F\" stroke-width=\"6\"/></g></svg>"
+  },
+  {
+   "id": "spoil",
+   "layout": "bullets",
+   "title": "Spoil, materials and loose rock",
+   "items": [
+    "Keep spoil and materials at least 2 ft (0.61 m) from the edge",
+    "Or retain them with devices that stop them rolling in",
+    "Scale loose rock or soil from the faces, or barricade it",
+    "Spoil at the edge adds load and can trigger a collapse"
+   ],
+   "notes": "Sources: OSHA 29 CFR 1926.651(j)(1)–(2); OSHA fact sheet FS-3476.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"300\" width=\"600\" height=\"300\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"80\" y=\"300\" width=\"160\" height=\"280\" fill=\"#8C6A45\"/><path d=\"M320 300 Q420 170 540 300 Z\" fill=\"#8C6A45\"/><path d=\"M240 270 H320\" stroke=\"#22B38F\" stroke-width=\"6\"/><path d=\"M240 255 V285 M320 255 V285\" stroke=\"#22B38F\" stroke-width=\"6\"/><rect x=\"250\" y=\"292\" width=\"62\" height=\"8\" fill=\"#0E2F56\"/><g transform=\"translate(160,580) scale(0.85)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></g></svg>"
+  },
+  {
+   "id": "plant",
+   "layout": "cards",
+   "title": "Plant and vehicles near the edge",
+   "cards": [
+    [
+     "Keep back",
+     "Do not park plant and vehicles close to the sides"
+    ],
+    [
+     "Warning system",
+     "Barricades, signals or stop logs where the operator cannot see the edge"
+    ],
+    [
+     "High visibility",
+     "Workers exposed to traffic wear high-visibility vests"
+    ],
+    [
+     "Engines",
+     "No petrol or diesel engines in excavations without fume control"
+    ]
+   ],
+   "notes": "Sources: OSHA 29 CFR 1926.651(d) and (f); HSE Excavations (do not park plant close to the sides; no petrol or diesel engines without ducted fumes or forced ventilation)."
+  },
+  {
+   "id": "loads",
+   "layout": "statement",
+   "title": "Nobody stands under a load being lifted or dug",
+   "sub": "Keep workers clear of buckets, pipes and materials handled by excavators or cranes. Workers in the trench stand clear while loads are lowered in.",
+   "notes": "Source: OSHA 29 CFR 1926.651(e): no employee shall be permitted underneath loads handled by lifting or digging equipment. OSHA FS-3476: do not work under suspended or raised loads."
+  },
+  {
+   "id": "edges",
+   "layout": "bullets",
+   "title": "Falls into the excavation",
+   "items": [
+    "Barriers or guardrails around excavations people could fall into",
+    "Walkways where people or equipment cross the excavation",
+    "Guardrails on walkways 6 ft (1.8 m) or more above lower levels",
+    "Cover or backfill pits and wells when work stops"
+   ],
+   "notes": "Sources: OSHA 29 CFR 1926.651(l); HSE Excavations (guard rails and toe boards or trench box extensions to prevent falls).",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"300\" width=\"600\" height=\"300\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"200\" y=\"300\" width=\"200\" height=\"280\" fill=\"#8C6A45\"/><rect x=\"150\" y=\"286\" width=\"300\" height=\"16\" fill=\"#F5A623\"/><rect x=\"155\" y=\"200\" width=\"10\" height=\"90\" fill=\"#9AA9B8\"/><rect x=\"295\" y=\"200\" width=\"10\" height=\"90\" fill=\"#9AA9B8\"/><rect x=\"435\" y=\"200\" width=\"10\" height=\"90\" fill=\"#9AA9B8\"/><rect x=\"150\" y=\"200\" width=\"300\" height=\"9\" fill=\"#22B38F\"/><rect x=\"150\" y=\"244\" width=\"300\" height=\"9\" fill=\"#22B38F\"/><g transform=\"translate(300,286) scale(0.75)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"40\" y=\"240\" width=\"10\" height=\"60\" fill=\"#9AA9B8\"/><rect x=\"540\" y=\"240\" width=\"10\" height=\"60\" fill=\"#9AA9B8\"/><rect x=\"30\" y=\"246\" width=\"110\" height=\"12\" fill=\"#D64545\"/><rect x=\"460\" y=\"246\" width=\"110\" height=\"12\" fill=\"#D64545\"/></g></svg>"
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "The only ladder is 15 m away along a 1.5 m deep trench. Is the egress adequate?",
+   "a": "No. In trenches 4 ft (1.22 m) or deeper, a way out must be within 25 ft (7.62 m) of lateral travel. Add ladders.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Atmosphere, water and nearby structures",
+   "num": "05",
+   "notes": ""
+  },
+  {
+   "id": "atmos",
+   "layout": "bullets",
+   "title": "Hazardous atmospheres in excavations",
+   "items": [
+    "Gas can seep in from landfill, sewers, fuel leaks and contaminated ground",
+    "Exhaust fumes from engines collect in low places",
+    "Test before entry in excavations over 4 ft (1.22 m) where a hazard could exist",
+    "Re-test as often as necessary while controls are in use"
+   ],
+   "notes": "Source: OSHA 29 CFR 1926.651(g)(1)(i) and (iv). Landfill areas and excavations near hazardous substance storage are examples OSHA gives.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"220\" width=\"600\" height=\"380\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"200\" y=\"220\" width=\"200\" height=\"350\" fill=\"#8C6A45\"/><path d=\"M300 300 C330 360 260 420 300 520\" stroke=\"#F5A623\" stroke-width=\"5\" fill=\"none\" stroke-dasharray=\"10 8\"/><rect x=\"270\" y=\"500\" width=\"60\" height=\"50\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"282\" y=\"510\" width=\"36\" height=\"18\" rx=\"4\" fill=\"#081B33\"/><g transform=\"translate(470,220) scale(0.85)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M496 110 C540 120 400 200 330 260 L300 300\" stroke=\"#081B33\" stroke-width=\"4\" fill=\"none\"/><path d=\"M210 520 c20 -20 40 -20 60 0\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\" opacity=\".6\"/><path d=\"M330 470 c20 -20 40 -20 60 0\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\" opacity=\".6\"/></g></svg>"
+  },
+  {
+   "id": "atmos-limits",
+   "layout": "table",
+   "title": "Atmosphere limits — OSHA 1926.651(g)",
+   "head": [
+    "Hazard",
+    "Requirement"
+   ],
+   "rows": [
+    [
+     "Oxygen deficiency",
+     "Below 19.5% oxygen"
+    ],
+    [
+     "Flammable gas",
+     "Keep below 20% of the lower flammable limit"
+    ],
+    [
+     "Controls",
+     "Ventilation or respiratory protection as needed"
+    ],
+    [
+     "Rescue equipment",
+     "Readily available where hazards may develop"
+    ]
+   ],
+   "notes": "Source: OSHA 29 CFR 1926.651(g)(1)(i)–(iii) and (g)(2)(i): breathing apparatus, safety harness and line, basket stretcher readily available. A deep, enclosed excavation may also be a confined space."
+  },
+  {
+   "id": "water",
+   "layout": "bullets",
+   "title": "Water in the excavation",
+   "items": [
+    "Do not work where water is accumulating unless precautions are in place",
+    "Pumps and water removal are monitored by a competent person",
+    "Divert surface run-off away from the excavation",
+    "Supports must also control the entry of groundwater"
+   ],
+   "notes": "Sources: OSHA 29 CFR 1926.651(h)(1)–(3); HSE Excavations.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"220\" width=\"600\" height=\"380\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"180\" y=\"220\" width=\"240\" height=\"350\" fill=\"#8C6A45\"/><rect x=\"180\" y=\"470\" width=\"240\" height=\"100\" fill=\"#4A90C2\" opacity=\".85\"/><path d=\"M200 490 q15 -10 30 0\" stroke=\"#FFFFFF\" stroke-width=\"4\" fill=\"none\"/><path d=\"M260 490 q15 -10 30 0\" stroke=\"#FFFFFF\" stroke-width=\"4\" fill=\"none\"/><path d=\"M320 490 q15 -10 30 0\" stroke=\"#FFFFFF\" stroke-width=\"4\" fill=\"none\"/><path d=\"M380 490 q15 -10 30 0\" stroke=\"#FFFFFF\" stroke-width=\"4\" fill=\"none\"/><rect x=\"460\" y=\"160\" width=\"90\" height=\"60\" rx=\"10\" fill=\"#0E2F56\"/><path d=\"M470 220 V200 M540 220 V200\" stroke=\"#081B33\" stroke-width=\"6\"/><path d=\"M460 190 C380 200 300 300 300 480\" stroke=\"#081B33\" stroke-width=\"10\" fill=\"none\"/><path d=\"M90 80 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M130 120 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M60 140 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M160 70 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M520 70 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/></g></svg>"
+  },
+  {
+   "id": "rain",
+   "layout": "statement",
+   "title": "After rain, the excavation is a new excavation",
+   "sub": "Rain softens the ground, adds weight and undermines the sides. A competent person inspects again before anyone goes back in.",
+   "notes": "Sources: OSHA 29 CFR 1926.651(k)(1) (inspection after every rainstorm or other hazard-increasing occurrence) and HSE Excavations."
+  },
+  {
+   "id": "structures",
+   "layout": "cards",
+   "title": "Nearby structures and roads",
+   "cards": [
+    [
+     "Foundations",
+     "No digging below a foundation or retaining wall unless an exception applies"
+    ],
+    [
+     "Support",
+     "Shoring, bracing or underpinning where stability is endangered"
+    ],
+    [
+     "Pavements",
+     "Do not undermine sidewalks or pavements without protection"
+    ],
+    [
+     "Vibration",
+     "Traffic and plant near the edge add load and vibration"
+    ]
+   ],
+   "notes": "Source: OSHA 29 CFR 1926.651(i)(1)–(3). Exceptions in (i)(2) include excavation in stable rock and a support system such as underpinning."
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "A trench near an old landfill is 2 m deep. The crew wants to enter at once. What is needed first?",
+   "a": "Test the atmosphere before entry: oxygen at least 19.5% and flammable gas below 20% of the LFL. Have rescue equipment ready.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — Inspection, competent person and emergencies",
+   "num": "06",
+   "notes": ""
+  },
+  {
+   "id": "competent",
+   "layout": "statement",
+   "title": "The competent person can see the hazards — and can stop the work",
+   "sub": "OSHA describes the competent person as able to identify existing and predictable hazards, and authorised to take prompt corrective measures to eliminate them.",
+   "notes": "Source: OSHA fact sheet FS-3476. Appoint the competent person in writing and make sure every crew knows who it is."
+  },
+  {
+   "id": "inspect",
+   "layout": "cards",
+   "title": "When the excavation is inspected",
+   "cards": [
+    [
+     "Daily",
+     "Before work starts and as needed during the shift"
+    ],
+    [
+     "After rain",
+     "After every rainstorm or other event that increases the hazard"
+    ],
+    [
+     "After a fall",
+     "After any fall of rock or earth, or damage to supports"
+    ],
+    [
+     "Records",
+     "HSE: a written report is needed for most inspections"
+    ]
+   ],
+   "notes": "Sources: OSHA 29 CFR 1926.651(k)(1); HSE Excavations (inspect at the start of each shift, after any event affecting strength or stability and after a fall of rock or earth; faults corrected immediately).",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"260\" width=\"600\" height=\"340\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"250\" y=\"260\" width=\"200\" height=\"320\" fill=\"#8C6A45\"/><rect x=\"250\" y=\"250\" width=\"20\" height=\"330\" fill=\"#F5A623\"/><rect x=\"430\" y=\"250\" width=\"20\" height=\"330\" fill=\"#F5A623\"/><rect x=\"270\" y=\"330\" width=\"160\" height=\"14\" fill=\"#0E2F56\"/><g transform=\"translate(150,260) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"170\" y=\"140\" width=\"60\" height=\"78\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"4\"/><rect x=\"178\" y=\"152\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#22B38F\"/><rect x=\"196\" y=\"155\" width=\"26\" height=\"6\" fill=\"#C9D3DE\"/><rect x=\"178\" y=\"172\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#22B38F\"/><rect x=\"196\" y=\"175\" width=\"26\" height=\"6\" fill=\"#C9D3DE\"/><rect x=\"178\" y=\"192\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#22B38F\"/><rect x=\"196\" y=\"195\" width=\"26\" height=\"6\" fill=\"#C9D3DE\"/><path d=\"M470 80 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M510 110 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M440 120 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M430 70 a30 22 0 0 1 60 -10 a26 20 0 0 1 50 10 a20 16 0 0 1 -10 30 h-90 a20 16 0 0 1 -10 -30 z\" fill=\"#9AA9B8\"/></g></svg>"
+  },
+  {
+   "id": "look-for",
+   "layout": "bullets",
+   "title": "Warning signs to look for",
+   "items": [
+    "Cracks in the ground parallel to the edge",
+    "Bulging, sloughing or soil falling from the faces",
+    "Water seeping in or pooling at the bottom",
+    "Damaged, displaced or missing shoring members"
+   ],
+   "notes": "OSHA Appendix B calls these 'signs of distress'. OSHA 1926.651(k)(2): where hazards are found, exposed employees shall be removed until precautions are in place."
+  },
+  {
+   "id": "stop",
+   "layout": "steps",
+   "title": "If you see a warning sign",
+   "steps": [
+    [
+     "Get out",
+     "Leave the excavation by the nearest safe way out"
+    ],
+    [
+     "Warn",
+     "Warn others and keep everyone away from the edge"
+    ],
+    [
+     "Report",
+     "Tell the competent person and supervisor"
+    ],
+    [
+     "Fix first",
+     "Re-enter only after inspection and repair"
+    ]
+   ],
+   "notes": "OSHA 1926.651(k)(2) requires removal of exposed workers until the hazard is controlled. HSE: no work should take place until the excavation is safe."
+  },
+  {
+   "id": "emergency",
+   "layout": "bullets",
+   "title": "If the trench collapses",
+   "items": [
+    "Raise the alarm and call the emergency services at once",
+    "Stop all plant and vehicles near the excavation",
+    "Do not jump into an unprotected trench — a second collapse is likely",
+    "Follow the site emergency plan; rescuers need protection too"
+   ],
+   "notes": "Plan the emergency response before work starts. Rescue equipment must be readily available where hazardous conditions may develop (OSHA 1926.651(g)(2))."
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "There was heavy rain overnight. The crew is ready at 7:00. Who must act before anyone enters?",
+   "a": "The competent person must inspect the excavation and protective system first, and remove or keep people out until it is safe.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Golden rules for excavations",
+   "items": [
+    "Locate services before you dig",
+    "Assume lines and cables are live",
+    "Protective system from 5 ft (1.5 m)",
+    "Spoil at least 2 ft (0.61 m) back",
+    "Ladder within 25 ft (7.62 m) of travel",
+    "Never under a raised or suspended load",
+    "Test the air before entry when needed",
+    "Inspect daily and after rain",
+    "Get out at the first warning sign",
+    "Never enter a collapsed trench to rescue"
+   ],
+   "notes": "Summarise the course with the golden rules."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Never enter an unprotected trench",
+   "sub": "Plan the dig, find the services, protect the sides, keep the edges clear and inspect every day. The ground gives little or no warning.",
+   "notes": "Close the content part of the course."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Final exam",
+   "items": [
+    "20 questions chosen at random from the course question bank",
+    "Multiple choice: one correct answer per question",
+    "30 minutes; pass mark 80% (16 of 20)",
+    "Two attempts; review the course before the second attempt",
+    "Successful candidates receive a numbered certificate of completion"
+   ],
+   "notes": "Explain the exam rules. This awareness certificate does not appoint anyone as a competent person."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you — protect the trench",
+   "sub": "Open the Exam tab to start your 20-question final exam.",
+   "notes": "Close the session and open the exam."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "According to HSE, a cubic metre of soil can weigh more than about…",
+   "o": [
+    "150 kg",
+    "500 kg",
+    "15 tonnes",
+    "1.5 tonnes"
+   ],
+   "a": 3,
+   "why": "HSE: a cubic metre of soil can weigh in excess of 1.5 tonnes."
+  },
+  {
+   "part": 1,
+   "q": "What does HSE say about ground standing unsupported?",
+   "o": [
+    "Clay always stands unsupported",
+    "Dry ground never collapses",
+    "No ground can be relied upon to stand unsupported in all circumstances",
+    "Only sand needs support"
+   ],
+   "a": 2,
+   "why": "HSE: no ground can be relied upon to stand unsupported in all circumstances."
+  },
+  {
+   "part": 1,
+   "q": "Which factor increases the risk of a trench collapse?",
+   "o": [
+    "Spoil kept well back from the edge",
+    "Heavy plant working at the edge",
+    "A correctly installed shield",
+    "Daily inspection"
+   ],
+   "a": 1,
+   "why": "Surcharge loads and vibration from plant at the edge increase collapse risk."
+  },
+  {
+   "part": 1,
+   "q": "Under OSHA, from what depth is a protective system generally required?",
+   "o": [
+    "5 ft (1.5 m)",
+    "2 ft (0.6 m)",
+    "10 ft (3 m)",
+    "20 ft (6.1 m)"
+   ],
+   "a": 0,
+   "why": "OSHA requires protective systems in excavations 5 ft or deeper unless entirely in stable rock."
+  },
+  {
+   "part": 1,
+   "q": "Who must give contractors information on ground conditions and existing services, according to HSE?",
+   "o": [
+    "The excavator driver",
+    "Visitors",
+    "The local newspaper",
+    "Commercial clients"
+   ],
+   "a": 3,
+   "why": "HSE: commercial clients must provide information on ground conditions, underground structures and existing services."
+  },
+  {
+   "part": 1,
+   "q": "Which is a design factor OSHA lists for protective systems?",
+   "o": [
+    "The colour of the trench box",
+    "The name of the contractor",
+    "Water content of the soil",
+    "The day of the week"
+   ],
+   "a": 2,
+   "why": "OSHA FS-3476 lists soil classification, depth, water content, weather, surcharge loads and nearby operations."
+  },
+  {
+   "part": 1,
+   "q": "Local law and the client's excavation standard set different requirements. Which do you apply?",
+   "o": [
+    "The cheaper one",
+    "The most stringent one",
+    "The one the operator prefers",
+    "Neither"
+   ],
+   "a": 1,
+   "why": "Where requirements differ, apply the most stringent one."
+  },
+  {
+   "part": 1,
+   "q": "Which hazard can kill a worker in an excavation without any collapse?",
+   "o": [
+    "A hazardous atmosphere",
+    "A barrier around the edge",
+    "A ladder within reach",
+    "High-visibility clothing"
+   ],
+   "a": 0,
+   "why": "Low oxygen, toxic or flammable gas can accumulate in excavations."
+  },
+  {
+   "part": 2,
+   "q": "What are the three elements of HSE HSG47's safe system for underground services?",
+   "o": [
+    "Plan, locate and identify, excavate safely",
+    "Dig, look, report",
+    "Permit, dig, backfill",
+    "Survey, price, invoice"
+   ],
+   "a": 0,
+   "why": "HSG47: planning the work, locating and identifying services, safe excavation."
+  },
+  {
+   "part": 2,
+   "q": "Under OSHA 1926.651(b), when must the estimated location of utilities be determined?",
+   "o": [
+    "After the excavation is open",
+    "Only if a service is hit",
+    "At the end of the job",
+    "Before opening the excavation"
+   ],
+   "a": 3,
+   "why": "Estimated locations shall be determined prior to opening an excavation."
+  },
+  {
+   "part": 2,
+   "q": "As digging approaches a marked service, OSHA requires the exact location to be found…",
+   "o": [
+    "by guesswork",
+    "with the excavator bucket",
+    "by safe and acceptable means",
+    "only from drawings"
+   ],
+   "a": 2,
+   "why": "OSHA 1926.651(b)(3): exact location determined by safe and acceptable means."
+  },
+  {
+   "part": 2,
+   "q": "How should drawings of buried services be treated?",
+   "o": [
+    "As exact and complete",
+    "As a guide only — services can be unrecorded or moved",
+    "As unnecessary",
+    "As valid only for water pipes"
+   ],
+   "a": 1,
+   "why": "Records may be inaccurate or incomplete; services must be located on site."
+  },
+  {
+   "part": 2,
+   "q": "While the excavation is open, exposed underground installations must be…",
+   "o": [
+    "protected, supported or removed as necessary",
+    "left hanging unsupported",
+    "used as steps",
+    "painted"
+   ],
+   "a": 0,
+   "why": "OSHA 1926.651(b)(4) requires protection, support or removal."
+  },
+  {
+   "part": 2,
+   "q": "How should overhead power lines be treated when planning excavation work?",
+   "o": [
+    "As dead unless they spark",
+    "As safe if insulated",
+    "As irrelevant to excavators",
+    "As dangerous and live"
+   ],
+   "a": 3,
+   "why": "HSE: always assume overhead lines are dangerous when planning work near them."
+  },
+  {
+   "part": 2,
+   "q": "Under OSHA Table A, the minimum clearance for equipment from a line up to 50 kV is…",
+   "o": [
+    "3 ft",
+    "25 ft",
+    "10 ft",
+    "50 ft"
+   ],
+   "a": 2,
+   "why": "OSHA 1926.1408 Table A: 10 ft for lines up to 50 kV."
+  },
+  {
+   "part": 2,
+   "q": "What does OSHA require for surface encumbrances such as poles or boulders that create a hazard?",
+   "o": [
+    "Ignore them",
+    "Remove or support them",
+    "Dig under them",
+    "Mark them with chalk only"
+   ],
+   "a": 1,
+   "why": "OSHA 1926.651(a): surface encumbrances that create a hazard shall be removed or supported."
+  },
+  {
+   "part": 2,
+   "q": "You find an unmarked cable while digging. What should you do?",
+   "o": [
+    "Stop, keep clear and report it",
+    "Cut it to check if it is live",
+    "Cover it and carry on",
+    "Move it with the bucket"
+   ],
+   "a": 0,
+   "why": "Treat unknown services as live; stop and report."
+  },
+  {
+   "part": 3,
+   "q": "Which excavation is excepted from needing a protective system under OSHA?",
+   "o": [
+    "One made entirely in stable rock",
+    "Any trench under 10 ft",
+    "Any trench in clay",
+    "Any trench open for less than a day"
+   ],
+   "a": 0,
+   "why": "Excavations entirely in stable rock are excepted."
+  },
+  {
+   "part": 3,
+   "q": "A 4 ft deep trench: when can it be left without a protective system?",
+   "o": [
+    "Always",
+    "Never",
+    "Only at night",
+    "When a competent person's examination shows no indication of potential cave-in"
+   ],
+   "a": 3,
+   "why": "Under 5 ft, a protective system may be omitted only if a competent person finds no indication of potential cave-in."
+  },
+  {
+   "part": 3,
+   "q": "Under OSHA Table B-1, the maximum allowable slope for Type B soil is…",
+   "o": [
+    "Vertical",
+    "3/4 : 1 (53°)",
+    "1 : 1 (45°)",
+    "1 1/2 : 1 (34°)"
+   ],
+   "a": 2,
+   "why": "Table B-1: Type B is 1:1 (45°)."
+  },
+  {
+   "part": 3,
+   "q": "Under OSHA Table B-1, the maximum allowable slope for Type C soil is…",
+   "o": [
+    "1 : 1 (45°)",
+    "1 1/2 : 1 (34°)",
+    "1/2 : 1 (63°)",
+    "Vertical"
+   ],
+   "a": 1,
+   "why": "Table B-1: Type C is 1.5:1 (34°)."
+  },
+  {
+   "part": 3,
+   "q": "Under OSHA Table B-1, the maximum allowable slope for Type A soil is…",
+   "o": [
+    "3/4 : 1 (53°)",
+    "1 1/2 : 1 (34°)",
+    "1 : 1 (45°)",
+    "2 : 1 (27°)"
+   ],
+   "a": 0,
+   "why": "Table B-1: Type A is 3/4:1 (53°), with a short-term 1/2:1 allowed up to 12 ft deep."
+  },
+  {
+   "part": 3,
+   "q": "Who must design sloping or benching for excavations deeper than 20 ft?",
+   "o": [
+    "The excavator operator",
+    "Any labourer",
+    "The site cook",
+    "A registered professional engineer"
+   ],
+   "a": 3,
+   "why": "Table B-1 note 3: excavations over 20 ft deep need sloping or benching designed by a registered professional engineer."
+  },
+  {
+   "part": 3,
+   "q": "In which soil type can benching NOT be used?",
+   "o": [
+    "Type A",
+    "Type B",
+    "Type C",
+    "Stable rock"
+   ],
+   "a": 2,
+   "why": "OSHA FS-3476: benching cannot be done in Type C soil."
+  },
+  {
+   "part": 3,
+   "q": "When may workers be inside a trench shield?",
+   "o": [
+    "While it is being installed",
+    "Only when it is in place and not being moved vertically",
+    "While it is being lifted vertically",
+    "While it is being removed"
+   ],
+   "a": 1,
+   "why": "OSHA 1926.652(g)(1)(iv): no employees in shields while they are installed, removed or moved vertically."
+  },
+  {
+   "part": 3,
+   "q": "How far below the bottom of a shield may you excavate, and when?",
+   "o": [
+    "Up to 2 ft, if the shield is designed for the full trench depth",
+    "Any depth",
+    "Up to 10 ft always",
+    "Never more than 6 in"
+   ],
+   "a": 0,
+   "why": "OSHA 1926.652(g)(2): up to 2 ft below the shield, only if it is designed to resist forces at full depth."
+  },
+  {
+   "part": 3,
+   "q": "How are support systems removed?",
+   "o": [
+    "From the top down",
+    "All at once",
+    "By pulling with the excavator from inside",
+    "From the bottom up, with backfill progressing as they are removed"
+   ],
+   "a": 3,
+   "why": "OSHA 1926.652(e)(1): removal begins at the bottom and backfilling progresses with removal."
+  },
+  {
+   "part": 3,
+   "q": "If you do not classify the soil, what slope does OSHA option 1 allow?",
+   "o": [
+    "Vertical",
+    "3/4 : 1 (53°)",
+    "1 1/2 : 1 (34°) or flatter",
+    "1 : 1 (45°)"
+   ],
+   "a": 2,
+   "why": "OSHA 1926.652(b)(1)(i): slopes not steeper than 1.5H:1V (34°)."
+  },
+  {
+   "part": 4,
+   "q": "In trenches of what depth does OSHA require a means of egress?",
+   "o": [
+    "2 ft (0.6 m) or more",
+    "10 ft (3 m) or more",
+    "4 ft (1.22 m) or more",
+    "20 ft (6.1 m) or more"
+   ],
+   "a": 2,
+   "why": "OSHA 1926.651(c)(2): trenches 4 ft or more deep."
+  },
+  {
+   "part": 4,
+   "q": "What is the maximum lateral travel to a means of egress in a trench under OSHA?",
+   "o": [
+    "10 ft (3 m)",
+    "25 ft (7.62 m)",
+    "50 ft (15 m)",
+    "100 ft (30 m)"
+   ],
+   "a": 1,
+   "why": "No more than 25 ft of lateral travel is allowed."
+  },
+  {
+   "part": 4,
+   "q": "How far from the edge must spoil and materials be kept under OSHA?",
+   "o": [
+    "At least 2 ft (0.61 m)",
+    "At least 6 in",
+    "Exactly 1 ft",
+    "There is no requirement"
+   ],
+   "a": 0,
+   "why": "OSHA 1926.651(j)(2): at least 2 ft from the edge, or retained by devices."
+  },
+  {
+   "part": 4,
+   "q": "According to HSE, a ladder used for access should extend above the landing place by at least…",
+   "o": [
+    "0.3 m",
+    "2 m",
+    "3 m",
+    "1 m"
+   ],
+   "a": 3,
+   "why": "HSE: at least 1 m above the landing place unless there is a suitable handhold."
+  },
+  {
+   "part": 4,
+   "q": "What does OSHA require where a mobile equipment operator does not have a clear view of the edge?",
+   "o": [
+    "Nothing",
+    "Driving faster",
+    "A warning system such as barricades, signals or stop logs",
+    "Turning off the lights"
+   ],
+   "a": 2,
+   "why": "OSHA 1926.651(f) requires a warning system."
+  },
+  {
+   "part": 4,
+   "q": "Workers exposed to vehicle traffic at an excavation must wear…",
+   "o": [
+    "dark clothing",
+    "high-visibility or reflective vests",
+    "no special clothing",
+    "rain gear only"
+   ],
+   "a": 1,
+   "why": "OSHA 1926.651(d) requires warning vests or high-visibility garments."
+  },
+  {
+   "part": 4,
+   "q": "Under OSHA 1926.651(e), workers may stand under loads handled by digging equipment…",
+   "o": [
+    "never",
+    "if they wear hard hats",
+    "if the load is small",
+    "if the operator agrees"
+   ],
+   "a": 0,
+   "why": "No employee shall be permitted underneath loads handled by lifting or digging equipment."
+  },
+  {
+   "part": 4,
+   "q": "Walkways over excavations need guardrails when they are at least how high above lower levels (OSHA)?",
+   "o": [
+    "2 ft",
+    "4 ft",
+    "20 ft",
+    "6 ft (1.8 m)"
+   ],
+   "a": 3,
+   "why": "OSHA 1926.651(l): guardrails where walkways are 6 ft or more above lower levels."
+  },
+  {
+   "part": 4,
+   "q": "What does HSE say about petrol or diesel engines in excavations?",
+   "o": [
+    "Always allowed",
+    "Allowed if the engine is small",
+    "Not to be used without ducted fumes or forced ventilation",
+    "Only diesel is allowed"
+   ],
+   "a": 2,
+   "why": "HSE: no petrol or diesel engines in excavations without fume ducting or forced ventilation."
+  },
+  {
+   "part": 5,
+   "q": "Under OSHA, the atmosphere must be tested before entry in excavations deeper than what, where a hazard could exist?",
+   "o": [
+    "1 ft",
+    "10 ft",
+    "4 ft (1.22 m)",
+    "20 ft"
+   ],
+   "a": 2,
+   "why": "OSHA 1926.651(g)(1)(i): excavations greater than 4 ft in depth."
+  },
+  {
+   "part": 5,
+   "q": "OSHA defines an oxygen-deficient atmosphere in excavations as below…",
+   "o": [
+    "16%",
+    "19.5%",
+    "21%",
+    "23.5%"
+   ],
+   "a": 1,
+   "why": "OSHA 1926.651(g)(1)(i): less than 19.5 percent oxygen."
+  },
+  {
+   "part": 5,
+   "q": "Flammable gas in an excavation must be kept below what level under OSHA?",
+   "o": [
+    "20% of the lower flammable limit",
+    "10% of the UFL",
+    "50% of the LFL",
+    "100% of the LFL"
+   ],
+   "a": 0,
+   "why": "OSHA 1926.651(g)(1)(iii): below 20 percent of the lower flammable limit."
+  },
+  {
+   "part": 5,
+   "q": "Which location is an example of where a hazardous atmosphere may exist?",
+   "o": [
+    "A grass field far from any source",
+    "A clean, shallow sand pit in open country",
+    "A parking lot surface",
+    "A landfill area"
+   ],
+   "a": 3,
+   "why": "OSHA gives landfill areas as an example."
+  },
+  {
+   "part": 5,
+   "q": "Water is accumulating in the trench. Under OSHA, workers may continue only if…",
+   "o": [
+    "they wear boots",
+    "the water is clear",
+    "adequate precautions are taken against the hazards",
+    "the work is short"
+   ],
+   "a": 2,
+   "why": "OSHA 1926.651(h)(1): no work in accumulating water without adequate precautions."
+  },
+  {
+   "part": 5,
+   "q": "Who monitors water removal equipment in an excavation under OSHA?",
+   "o": [
+    "Nobody",
+    "A competent person",
+    "The client",
+    "A visitor"
+   ],
+   "a": 1,
+   "why": "OSHA 1926.651(h)(2): water removal is monitored by a competent person."
+  },
+  {
+   "part": 5,
+   "q": "Which rescue equipment does OSHA require to be readily available where hazardous atmospheres may develop?",
+   "o": [
+    "Breathing apparatus, harness and line, basket stretcher",
+    "Only a first aid kit",
+    "A fire bucket",
+    "Nothing"
+   ],
+   "a": 0,
+   "why": "OSHA 1926.651(g)(2)(i) lists breathing apparatus, safety harness and line, and basket stretcher."
+  },
+  {
+   "part": 5,
+   "q": "Where the stability of an adjacent building is endangered, OSHA requires…",
+   "o": [
+    "working faster",
+    "a warning sign only",
+    "nothing",
+    "support such as shoring, bracing or underpinning"
+   ],
+   "a": 3,
+   "why": "OSHA 1926.651(i)(1)."
+  },
+  {
+   "part": 6,
+   "q": "How often must a competent person inspect an excavation under OSHA?",
+   "o": [
+    "Weekly",
+    "Monthly",
+    "Only once at the start",
+    "Daily, before work and as needed, and after rainstorms"
+   ],
+   "a": 3,
+   "why": "OSHA 1926.651(k)(1): daily inspections, as needed during the shift and after every rainstorm."
+  },
+  {
+   "part": 6,
+   "q": "Which is a sign of distress in an excavation?",
+   "o": [
+    "A ladder within 25 ft",
+    "Spoil 2 ft back",
+    "Cracks in the ground parallel to the edge",
+    "A dry trench bottom"
+   ],
+   "a": 2,
+   "why": "Tension cracks near the edge are a warning sign of potential collapse."
+  },
+  {
+   "part": 6,
+   "q": "A hazard is found during inspection. What does OSHA require?",
+   "o": [
+    "Keep working and report later",
+    "Remove exposed workers until precautions are taken",
+    "Reduce the crew by half",
+    "Note it for next week"
+   ],
+   "a": 1,
+   "why": "OSHA 1926.651(k)(2): exposed employees shall be removed until the hazard is controlled."
+  },
+  {
+   "part": 6,
+   "q": "According to OSHA, a competent person for excavations is someone who…",
+   "o": [
+    "can identify existing and predictable hazards and is authorised to correct them",
+    "has the most years on site",
+    "owns the excavator",
+    "is the youngest worker"
+   ],
+   "a": 0,
+   "why": "OSHA FS-3476 defines the competent person this way."
+  },
+  {
+   "part": 6,
+   "q": "Your colleague is partly buried after a collapse. What must you NOT do?",
+   "o": [
+    "Raise the alarm",
+    "Stop nearby plant",
+    "Call the emergency services",
+    "Jump into the unprotected trench"
+   ],
+   "a": 3,
+   "why": "A second collapse is likely; rescuers must not become victims."
+  },
+  {
+   "part": 6,
+   "q": "According to HSE, when must an excavation be inspected?",
+   "o": [
+    "Only after an accident",
+    "Once a month",
+    "At the start of each shift and after events affecting stability",
+    "Only when the client visits"
+   ],
+   "a": 2,
+   "why": "HSE: at the start of each shift, after any event affecting stability and after a fall of rock or earth."
+  },
+  {
+   "part": 6,
+   "q": "After heavy overnight rain, what must happen before the crew re-enters?",
+   "o": [
+    "Nothing, if the sides look fine",
+    "A competent person inspects the excavation",
+    "Pump the water and enter at once",
+    "Wait one hour only"
+   ],
+   "a": 1,
+   "why": "OSHA requires inspection after every rainstorm or hazard-increasing occurrence."
+  }
+ ]
+}

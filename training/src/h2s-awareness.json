@@ -1,0 +1,1535 @@
+{
+ "slug": "h2s-awareness",
+ "code": "QE-HSA-01",
+ "title": "H2S Awareness",
+ "subtitle": "Hydrogen sulphide hazards, detection, controls and emergency response — awareness course for supervisors and workers",
+ "summary": "H2S properties and where it occurs, health effects by concentration, exposure limits, gas detection, isolation, permits, ventilation, respiratory protection, alarm response, escape, rescue and CSB lessons.",
+ "duration": "1 h 35 min",
+ "status": "New",
+ "date": "2026-12-04",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 3,
+  "4": 4,
+  "5": 4,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "H2S Awareness",
+   "sub": "Hydrogen sulphide: hazards, detection, controls and emergency response",
+   "meta": "QHSE Expert · Course QE-HSA-01",
+   "notes": "Welcome. Hydrogen sulphide can knock a person down in one or two breaths. A 20-question exam follows the course.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"70\" y=\"200\" width=\"70\" height=\"340\" rx=\"10\" fill=\"#9AA9B8\"/><rect x=\"62\" y=\"190\" width=\"86\" height=\"20\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"170\" y=\"300\" width=\"160\" height=\"240\" rx=\"60\" fill=\"#9AA9B8\"/><path d=\"M140 300 H170 M330 400 H420 V540\" stroke=\"#0E2F56\" stroke-width=\"16\" fill=\"none\"/><rect x=\"405\" y=\"380\" width=\"30\" height=\"40\" rx=\"4\" fill=\"#F5A623\"/><g transform=\"translate(420,470) scale(0.9)\" opacity=\".55\"><circle cx=\"-60\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><circle cx=\"0\" cy=\"-15\" r=\"65\" fill=\"#B8C94A\"/><circle cx=\"65\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><rect x=\"-110\" y=\"10\" width=\"225\" height=\"50\" rx=\"25\" fill=\"#B8C94A\"/></g><g transform=\"translate(520,540) scale(0.8)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Describe the properties of H2S and where it can be found on site",
+    "Explain its health effects and the main exposure limits",
+    "Explain why you must rely on gas detectors, not your sense of smell",
+    "Apply controls: isolation, permits, ventilation and respiratory protection",
+    "Respond correctly to an H2S alarm and support a safe rescue",
+    "Apply the lessons of a real H2S release investigated by the CSB"
+   ],
+   "notes": "Learning objectives. Each one is tested in the final exam."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "What H2S is and where it is found",
+     "15 min"
+    ],
+    [
+     "2",
+     "Health effects and exposure limits",
+     "20 min"
+    ],
+    [
+     "3",
+     "Detection and gas monitoring",
+     "15 min"
+    ],
+    [
+     "4",
+     "Controls and safe work in H2S areas",
+     "20 min"
+    ],
+    [
+     "5",
+     "Alarms, escape and rescue",
+     "15 min"
+    ],
+    [
+     "6",
+     "Lessons from a real release and key rules",
+     "10 min"
+    ],
+    [
+     "—",
+     "Final exam: 20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Times are for online self-study (about 1 h 35 min). This awareness course does not replace practical training with the breathing apparatus, escape sets and gas detectors used on your site, and it is not equivalent to any H2S certification card."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — What H2S is and where it is found",
+   "num": "01",
+   "notes": ""
+  },
+  {
+   "id": "what",
+   "layout": "statement",
+   "title": "Hydrogen sulphide is a toxic and flammable gas",
+   "sub": "It is colourless, smells of rotten eggs at low levels, is heavier than air and can cause collapse within one or two breaths at high concentrations.",
+   "notes": "Sources: NIOSH Pocket Guide to Chemical Hazards, hydrogen sulfide (cdc.gov/niosh/npg); OSHA Hydrogen Sulfide — Hazards (osha.gov/hydrogen-sulfide/hazards)."
+  },
+  {
+   "id": "properties",
+   "layout": "table",
+   "title": "Key properties of H2S",
+   "head": [
+    "Property",
+    "Value or behaviour"
+   ],
+   "rows": [
+    [
+     "Colour and odour",
+     "Colourless; strong odour of rotten eggs"
+    ],
+    [
+     "Relative gas density",
+     "1.19 — heavier than air"
+    ],
+    [
+     "Flammable range in air (NIOSH)",
+     "LEL 4.0% to UEL 44.0%"
+    ],
+    [
+     "Other names",
+     "Hydrosulfuric acid, sewer gas, sulfuretted hydrogen"
+    ],
+    [
+     "How it is shipped",
+     "Liquefied compressed gas"
+    ],
+    [
+     "Routes of exposure",
+     "Inhalation, skin and eye contact"
+    ]
+   ],
+   "notes": "Source: NIOSH Pocket Guide (npgd0337). OSHA gives an explosive range of 4.3% to 45%; this course quotes NIOSH. 1 ppm = 1.40 mg/m3."
+  },
+  {
+   "id": "where",
+   "layout": "cards",
+   "title": "Where H2S can be present",
+   "cards": [
+    [
+     "Oil and gas",
+     "Sour wells and production, processing plants, refinery units such as amine units"
+    ],
+    [
+     "Sewers and wastewater",
+     "NIOSH lists 'sewer gas' as a common name for H2S"
+    ],
+    [
+     "Confined spaces",
+     "Tanks, vessels, pits, cellars and sumps where gas collects"
+    ],
+    [
+     "Underground work",
+     "OSHA lists H2S standards for underground construction (1926.800)"
+    ]
+   ],
+   "notes": "Sources: HSE Offshore Information Sheet 6/2009; CSB PEMEX Deer Park report (amine unit); NIOSH Pocket Guide synonyms; OSHA Hydrogen Sulfide — Standards. Ask learners where H2S can be present on their own site."
+  },
+  {
+   "id": "heavy",
+   "layout": "bullets",
+   "title": "Heavier than air: H2S collects low",
+   "items": [
+    "It tends to accumulate in low-lying areas",
+    "Pits, trenches, cellars, sumps and bunds can hold gas",
+    "Still air lets it build up; wind moves the cloud",
+    "Never enter a low area near a release without a gas test"
+   ],
+   "notes": "HSE Offshore Information Sheet 6/2009: H2S is heavier than air and so tends to accumulate in low-lying areas. NIOSH: relative gas density 1.19.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"430\" width=\"200\" height=\"14\" fill=\"#C9D3DE\"/><rect x=\"380\" y=\"430\" width=\"200\" height=\"14\" fill=\"#C9D3DE\"/><path d=\"M220 430 V560 H380 V430\" fill=\"#D9CDB8\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><rect x=\"228\" y=\"470\" width=\"144\" height=\"86\" fill=\"#B8C94A\" opacity=\".7\"/><path d=\"M300 170 V300\" stroke=\"#B8C94A\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M270 270 l30 40 l30 -40\" stroke=\"#B8C94A\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><g transform=\"translate(300,140) scale(0.7)\" opacity=\".45\"><circle cx=\"-60\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><circle cx=\"0\" cy=\"-15\" r=\"65\" fill=\"#B8C94A\"/><circle cx=\"65\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><rect x=\"-110\" y=\"10\" width=\"225\" height=\"50\" rx=\"25\" fill=\"#B8C94A\"/></g><g transform=\"translate(110,430) scale(0.75)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M480 300 l30 -52 l30 52 z\" fill=\"#F5A623\"/><rect x=\"506\" y=\"266\" width=\"8\" height=\"18\" fill=\"#081B33\"/><circle cx=\"510\" cy=\"292\" r=\"4\" fill=\"#081B33\"/><rect x=\"506\" y=\"300\" width=\"8\" height=\"130\" fill=\"#9AA9B8\"/></svg>"
+  },
+  {
+   "id": "smell",
+   "layout": "statement",
+   "title": "Never trust your nose",
+   "sub": "H2S can be smelt at very low levels, but the sense of smell is quickly fatigued and is lost at higher concentrations. No smell does not mean no gas.",
+   "notes": "NIOSH: the sense of smell becomes rapidly fatigued and can NOT be relied upon. OSHA: loss of smell after 2–15 minutes at 100 ppm. HSE IS 6/2009: olfactory nerve paralysed after a few inhalations at 150–250 ppm."
+  },
+  {
+   "id": "smell-pic",
+   "layout": "cards",
+   "title": "How the warning smell disappears",
+   "cards": [
+    [
+     "Very low levels",
+     "HSE: half of people recognise the smell at about 0.0047 ppm"
+    ],
+    [
+     "Olfactory fatigue",
+     "OSHA: around 100 ppm, loss of smell after 2–15 minutes"
+    ],
+    [
+     "Olfactory paralysis",
+     "HSE: at 150–250 ppm the smell nerve is paralysed in a few breaths"
+    ],
+    [
+     "The trap",
+     "The gas seems to 'go away' while the concentration is rising"
+    ]
+   ],
+   "notes": "Sources: HSE Offshore Information Sheet 6/2009; OSHA Hydrogen Sulfide — Hazards; UKHSA toxicological overview (olfactory paralysis above 100 ppm).",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><circle cx=\"260\" cy=\"300\" r=\"150\" fill=\"#E0A878\"/><path d=\"M260 240 C230 320 220 350 260 360 C280 365 290 350 280 340\" stroke=\"#B07A50\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"205\" cy=\"250\" r=\"14\" fill=\"#081B33\"/><circle cx=\"315\" cy=\"250\" r=\"14\" fill=\"#081B33\"/><path d=\"M210 410 Q260 390 310 410\" stroke=\"#081B33\" stroke-width=\"10\" fill=\"none\"/><g transform=\"translate(470,330) scale(0.6)\" opacity=\".55\"><circle cx=\"-60\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><circle cx=\"0\" cy=\"-15\" r=\"65\" fill=\"#B8C94A\"/><circle cx=\"65\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><rect x=\"-110\" y=\"10\" width=\"225\" height=\"50\" rx=\"25\" fill=\"#B8C94A\"/></g><circle cx=\"470\" cy=\"160\" r=\"70\" fill=\"none\" stroke=\"#D64545\" stroke-width=\"14\"/><path d=\"M420 210 L520 110\" stroke=\"#D64545\" stroke-width=\"14\"/><path d=\"M448 160 q22 -30 44 0\" stroke=\"#0E2F56\" stroke-width=\"8\" fill=\"none\"/></svg>"
+  },
+  {
+   "id": "rules-ref",
+   "layout": "cards",
+   "title": "Rules and standards often used on projects",
+   "cards": [
+    [
+     "OSHA",
+     "Exposure limits; confined spaces 1910.146; respiratory protection 1910.134"
+    ],
+    [
+     "OSHA PSM",
+     "1910.119 Appendix A lists H2S as a highly hazardous chemical"
+    ],
+    [
+     "IOGP Life-Saving Rules",
+     "Work with a valid permit; verify isolation and zero energy before work"
+    ],
+    [
+     "UK",
+     "Workplace exposure limits for H2S: 5 ppm 8-hour, 10 ppm 15-minute"
+    ]
+   ],
+   "notes": "Sources: OSHA Hydrogen Sulfide — Standards (PSM threshold quantity 1,500 lb); IOGP Life-Saving Rules as reproduced in IOGP Report 577; UKHSA hydrogen sulphide toxicological overview."
+  },
+  {
+   "id": "law-local",
+   "layout": "statement",
+   "title": "Local law and the client's H2S standard come first",
+   "sub": "Check national exposure limits, the client's H2S procedure, detector alarm settings and the site emergency plan. Where they differ, apply the most stringent. [Add your country-specific references here]",
+   "notes": "Fill in the national legislation and client standard that apply to your project before delivering the course."
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "The rotten egg smell near a sump has gone after a few minutes. Is the area now safe?",
+   "a": "No. H2S quickly deadens the sense of smell. The concentration may be rising. Leave and check with a gas detector.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Health effects and exposure limits",
+   "num": "02",
+   "notes": ""
+  },
+  {
+   "id": "how",
+   "layout": "cards",
+   "title": "How H2S harms the body",
+   "cards": [
+    [
+     "Eyes",
+     "Irritation, 'gas eye' conjunctivitis, pain, tearing, sensitivity to light"
+    ],
+    [
+     "Respiratory system",
+     "Irritation, coughing; fluid on the lungs at higher levels"
+    ],
+    [
+     "Nervous system",
+     "Headache, dizziness, irritability; at high levels collapse and stopped breathing"
+    ],
+    [
+     "Liquid H2S",
+     "Contact with the liquefied gas can cause frostbite"
+    ]
+   ],
+   "notes": "Source: NIOSH Pocket Guide — symptoms and target organs (eyes, respiratory system, central nervous system); OSHA Hydrogen Sulfide — Hazards."
+  },
+  {
+   "id": "effects",
+   "layout": "table",
+   "title": "Effects by concentration — OSHA",
+   "head": [
+    "Concentration (ppm)",
+    "Effect"
+   ],
+   "rows": [
+    [
+     "0.01 – 1.5",
+     "Odour threshold"
+    ],
+    [
+     "2 – 5",
+     "Prolonged exposure: nausea, tearing, headaches"
+    ],
+    [
+     "20",
+     "Possible fatigue, headache, dizziness, poor memory"
+    ],
+    [
+     "50 – 100",
+     "Eye and respiratory irritation after 1 hour"
+    ],
+    [
+     "100",
+     "Coughing, eye irritation, loss of smell in 2–15 min"
+    ],
+    [
+     "500 – 700",
+     "Staggering, collapse in 5 minutes"
+    ],
+    [
+     "700 – 1,000",
+     "Knockdown in 1–2 breaths; death within minutes"
+    ]
+   ],
+   "notes": "Source: OSHA Hydrogen Sulfide — Hazards, health effects table (osha.gov/hydrogen-sulfide/hazards). OSHA adds that 1,000–2,000 ppm causes nearly instant death."
+  },
+  {
+   "id": "speed",
+   "layout": "bullets",
+   "title": "The higher the concentration, the faster it acts",
+   "items": [
+    "Low levels: irritation and headaches over hours",
+    "Around 100 ppm: smell lost; immediately dangerous to life",
+    "Hundreds of ppm: collapse within minutes",
+    "Knockdown often causes falls and further injuries",
+    "Above 1,000 ppm: collapse after a single breath (HSE)"
+   ],
+   "notes": "Sources: OSHA Hydrogen Sulfide — Hazards (knockdown often causes falls); HSE Offshore Information Sheet 6/2009 (over 1,000 ppm: immediate collapse after a single breath); UKHSA: about 500 ppm and above may be fatal.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"120\" y=\"480\" width=\"120\" height=\"66\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"120\" y=\"408\" width=\"120\" height=\"66\" rx=\"8\" fill=\"#8FC15A\"/><rect x=\"120\" y=\"336\" width=\"120\" height=\"66\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"120\" y=\"264\" width=\"120\" height=\"66\" rx=\"8\" fill=\"#F28C28\"/><rect x=\"120\" y=\"192\" width=\"120\" height=\"66\" rx=\"8\" fill=\"#D64545\"/><rect x=\"120\" y=\"120\" width=\"120\" height=\"66\" rx=\"8\" fill=\"#8E1F1F\"/><path d=\"M280 500 V90\" stroke=\"#0E2F56\" stroke-width=\"10\"/><path d=\"M262 116 l18 -30 l18 30\" fill=\"#0E2F56\"/><g transform=\"translate(430,540) scale(0.9)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"rotate(-70 470 300)\"><g transform=\"translate(470,300) scale(0.7)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></g><rect x=\"360\" y=\"545\" width=\"200\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/></svg>"
+  },
+  {
+   "id": "terms",
+   "layout": "cards",
+   "title": "Exposure limit terms",
+   "cards": [
+    [
+     "TWA",
+     "Time-weighted average over a working day, usually 8 hours"
+    ],
+    [
+     "STEL",
+     "Short-term limit, usually averaged over 15 minutes"
+    ],
+    [
+     "Ceiling",
+     "A level that must not be exceeded at any time"
+    ],
+    [
+     "IDLH",
+     "Immediately dangerous to life or health — 100 ppm for H2S (NIOSH)"
+    ]
+   ],
+   "notes": "Source for IDLH: NIOSH IDLH documentation for hydrogen sulfide (cdc.gov/niosh/idlh/7783064.html), revised IDLH 100 ppm based on acute human and animal toxicity data."
+  },
+  {
+   "id": "limits",
+   "layout": "table",
+   "title": "Exposure limits for H2S",
+   "head": [
+    "Body",
+    "Limit"
+   ],
+   "rows": [
+    [
+     "OSHA PEL, general industry",
+     "20 ppm ceiling; 50 ppm peak, once, up to 10 min"
+    ],
+    [
+     "OSHA PEL, construction",
+     "10 ppm TWA"
+    ],
+    [
+     "NIOSH REL",
+     "10 ppm ceiling (10 minutes)"
+    ],
+    [
+     "ACGIH TLV",
+     "1 ppm TWA; 5 ppm STEL"
+    ],
+    [
+     "UK WEL",
+     "5 ppm 8-hour TWA; 10 ppm 15-minute STEL"
+    ],
+    [
+     "NIOSH IDLH",
+     "100 ppm"
+    ]
+   ],
+   "notes": "Sources: OSHA Hydrogen Sulfide — Standards (OSHA PEL, NIOSH REL, ACGIH TLV as quoted by OSHA); NIOSH Pocket Guide; UKHSA hydrogen sulphide toxicological overview (UK WEL)."
+  },
+  {
+   "id": "which",
+   "layout": "statement",
+   "title": "Limits differ — follow the strictest that applies to you",
+   "sub": "National law sets the legal limit. Many oil and gas clients adopt lower values and set detector alarms below them. Know your site's alarm levels and what each one means.",
+   "notes": "Limits from OSHA, NIOSH, ACGIH and the UK differ widely, from 1 ppm to 20 ppm. Add the national limit and the client's alarm set points for your project."
+  },
+  {
+   "id": "symptoms",
+   "layout": "bullets",
+   "title": "Warning signs — stop and leave if you notice them",
+   "items": [
+    "Eye irritation, tearing or burning eyes",
+    "Cough, sore throat or difficulty breathing",
+    "Headache, dizziness, nausea or confusion",
+    "A colleague staggering, confused or collapsing",
+    "Any detector alarm — even if you feel fine"
+   ],
+   "notes": "Symptoms from the NIOSH Pocket Guide and OSHA Hazards table. Do not wait for symptoms: at high concentrations collapse can be the first sign."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "What concentration of H2S does NIOSH consider immediately dangerous to life or health?",
+   "a": "100 ppm. At this level the sense of smell is also lost within minutes, so instruments are the only warning.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Detection and gas monitoring",
+   "num": "03",
+   "notes": ""
+  },
+  {
+   "id": "detect",
+   "layout": "statement",
+   "title": "Detect H2S with instruments — never by smell",
+   "sub": "Test the air from outside before entering an area where H2S may be present, then monitor continuously while people work there.",
+   "notes": "Source: OSHA Hydrogen Sulfide — Evaluating and Controlling Exposure: do not rely on your sense of smell; test before entry and continuously during work; monitoring by a qualified person."
+  },
+  {
+   "id": "types",
+   "layout": "cards",
+   "title": "Types of detection equipment",
+   "cards": [
+    [
+     "Direct-reading monitors",
+     "Show the concentration and alarm at set points; worn or hand-held"
+    ],
+    [
+     "Alarm-only monitors",
+     "Personal devices that warn without giving a reading"
+    ],
+    [
+     "Detector tubes",
+     "Colour-change tubes used with a pump for spot checks"
+    ],
+    [
+     "Fixed systems",
+     "Fixed detectors linked to beacons, sirens and the control room"
+    ]
+   ],
+   "notes": "OSHA lists detector tubes, direct-reading gas monitors, alarm-only monitors and explosion meters as monitoring equipment. Fixed systems follow the site's detection philosophy."
+  },
+  {
+   "id": "personal",
+   "layout": "bullets",
+   "title": "Personal H2S monitors",
+   "items": [
+    "Wear it in your breathing zone, switched on, for the whole shift",
+    "Bump test and calibrate as the manufacturer and site require",
+    "Know the alarm levels set on your device",
+    "Never cover, disable or ignore an alarm",
+    "On alarm: stop work and leave as trained"
+   ],
+   "notes": "Follow the manufacturer's instructions for bump testing and calibration. Alarm set points are set by the client standard; add them for your site.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"200\" y=\"120\" width=\"200\" height=\"320\" rx=\"36\" fill=\"#F5A623\"/><rect x=\"230\" y=\"160\" width=\"140\" height=\"110\" rx=\"12\" fill=\"#081B33\"/><rect x=\"250\" y=\"190\" width=\"100\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"250\" y=\"220\" width=\"70\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><circle cx=\"300\" cy=\"330\" r=\"34\" fill=\"#0E2F56\"/><circle cx=\"300\" cy=\"330\" r=\"14\" fill=\"#9AA9B8\"/><rect x=\"220\" y=\"100\" width=\"160\" height=\"30\" rx=\"12\" fill=\"#D64545\"/><path d=\"M300 70 l-40 -40\" stroke=\"#D64545\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M300 70 l-20 -40\" stroke=\"#D64545\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M300 70 l20 -40\" stroke=\"#D64545\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M300 70 l40 -40\" stroke=\"#D64545\" stroke-width=\"8\" stroke-linecap=\"round\"/><rect x=\"270\" y=\"440\" width=\"60\" height=\"70\" rx=\"10\" fill=\"#9AA9B8\"/></svg>"
+  },
+  {
+   "id": "fixed",
+   "layout": "bullets",
+   "title": "Fixed detectors, alarms and wind socks",
+   "items": [
+    "Learn the meaning of each beacon colour and siren tone",
+    "Fixed detectors are placed where gas may leak or collect",
+    "Wind socks show the wind direction for escape",
+    "Report faulty or inhibited detectors immediately"
+   ],
+   "notes": "Alarm codes and beacon colours vary between sites; brief them in the site induction.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"120\" y=\"140\" width=\"16\" height=\"400\" fill=\"#9AA9B8\"/><rect x=\"96\" y=\"120\" width=\"64\" height=\"40\" rx=\"8\" fill=\"#D64545\"/><circle cx=\"128\" cy=\"140\" r=\"12\" fill=\"#F5A623\"/><path d=\"M128 110 l-30 -36\" stroke=\"#F5A623\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M128 110 l0 -36\" stroke=\"#F5A623\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M128 110 l30 -36\" stroke=\"#F5A623\" stroke-width=\"6\" stroke-linecap=\"round\"/><rect x=\"136\" y=\"430\" width=\"50\" height=\"40\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"146\" y=\"470\" width=\"30\" height=\"16\" rx=\"4\" fill=\"#081B33\"/><path d=\"M260 540 V260 H460 V540\" stroke=\"#0E2F56\" stroke-width=\"16\" fill=\"none\"/><rect x=\"420\" y=\"300\" width=\"80\" height=\"60\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"520\" y=\"90\" width=\"10\" height=\"450\" fill=\"#9AA9B8\"/><path d=\"M530 96 L590 110 L590 136 L530 150 Z\" fill=\"#F28C28\"/><path d=\"M552 101 V145 M572 106 V140\" stroke=\"#FFFFFF\" stroke-width=\"6\"/></svg>"
+  },
+  {
+   "id": "right-sensor",
+   "layout": "cards",
+   "title": "Use the right sensor in the right place",
+   "cards": [
+    [
+     "Specific H2S sensors",
+     "HSE: where the stream contains over 500 ppm H2S, specific H2S detection is needed"
+    ],
+    [
+     "Hydrocarbon detectors",
+     "Detect flammable gas; do not rely on them alone to find H2S"
+    ],
+    [
+     "Test low points",
+     "H2S is heavier than air — test at low levels and in pits"
+    ],
+    [
+     "Qualified tester",
+     "OSHA: monitoring must be done by a qualified person"
+    ]
+   ],
+   "notes": "Sources: HSE Offshore Information Sheet 6/2009; OSHA Hydrogen Sulfide — Evaluating and Controlling Exposure."
+  },
+  {
+   "id": "test-entry",
+   "layout": "steps",
+   "title": "Gas testing before work or entry",
+   "steps": [
+    [
+     "From outside",
+     "Test before anyone enters the area or space"
+    ],
+    [
+     "Right order",
+     "In confined spaces: oxygen, then flammable, then toxic"
+    ],
+    [
+     "All levels",
+     "Top, middle and bottom; behind internals"
+    ],
+    [
+     "Record and monitor",
+     "Record results; monitor continuously during work"
+    ]
+   ],
+   "notes": "Sources: OSHA Hydrogen Sulfide — Evaluating and Controlling Exposure; OSHA 29 CFR 1910.146(c)(5)(ii)(C) testing order for permit spaces."
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "Your personal monitor alarms but you cannot smell anything. What do you do?",
+   "a": "Trust the monitor. Stop work, warn others and leave as trained. Absence of smell proves nothing.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Controls and safe work in H2S areas",
+   "num": "04",
+   "notes": ""
+  },
+  {
+   "id": "hierarchy",
+   "layout": "steps",
+   "title": "Controlling H2S exposure",
+   "steps": [
+    [
+     "Avoid",
+     "Plan work so H2S systems are not opened when not needed"
+    ],
+    [
+     "Isolate",
+     "Positive isolation, drain and purge before opening"
+    ],
+    [
+     "Ventilate",
+     "Engineering controls remove gas from the work area"
+    ],
+    [
+     "Monitor",
+     "Continuous detection while work goes on"
+    ],
+    [
+     "Protect",
+     "Respiratory protection matched to the concentration"
+    ]
+   ],
+   "notes": "This follows the hierarchy of controls. OSHA Hydrogen Sulfide — Evaluating and Controlling Exposure describes engineering controls, monitoring and respiratory protection."
+  },
+  {
+   "id": "permit",
+   "layout": "bullets",
+   "title": "Permits and isolation for H2S work",
+   "items": [
+    "Work on H2S systems only under a valid permit to work",
+    "Positively identify the exact flange, valve or vessel to be opened",
+    "Isolate, drain and purge; verify zero energy before breaking in",
+    "Gas test and keep an operator present at the line break if required",
+    "Stop at any hold point in the permit until it is cleared"
+   ],
+   "notes": "IOGP Life-Saving Rules: work with a valid permit when required; verify isolation and zero energy before work begins. Positive identification and hold points are lessons from the CSB PEMEX Deer Park investigation.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"150\" y=\"70\" width=\"300\" height=\"440\" rx=\"20\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"230\" y=\"50\" width=\"140\" height=\"50\" rx=\"12\" fill=\"#0E2F56\"/><rect x=\"190\" y=\"150\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M198 167 l9 9 l17 -19\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\"/><rect x=\"240\" y=\"158\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"216\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M198 233 l9 9 l17 -19\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\"/><rect x=\"240\" y=\"224\" width=\"130\" height=\"16\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"282\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"203\" y=\"290\" width=\"8\" height=\"18\" fill=\"#FFFFFF\"/><rect x=\"240\" y=\"290\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"348\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M198 365 l9 9 l17 -19\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\"/><rect x=\"240\" y=\"356\" width=\"130\" height=\"16\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"414\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M198 431 l9 9 l17 -19\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\"/><rect x=\"240\" y=\"422\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#C9D3DE\"/><g transform=\"translate(470,420) scale(0.8)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g></svg>"
+  },
+  {
+   "id": "ventilation",
+   "layout": "cards",
+   "title": "Ventilation for H2S",
+   "cards": [
+    [
+     "Non-sparking",
+     "Fans and exhaust systems must not ignite the flammable gas"
+    ],
+    [
+     "Explosion-proof",
+     "Equipment suitable for flammable atmospheres, and grounded"
+    ],
+    [
+     "Corrosion-resistant",
+     "H2S attacks many materials; systems kept separate"
+    ],
+    [
+     "Continuous",
+     "In confined spaces ventilation runs continuously"
+    ]
+   ],
+   "notes": "Source: OSHA Hydrogen Sulfide — Evaluating and Controlling Exposure, engineering controls."
+  },
+  {
+   "id": "confined",
+   "layout": "bullets",
+   "title": "Confined spaces with possible H2S",
+   "items": [
+    "Follow the permit-required confined space procedure",
+    "Test from outside before entry, then monitor continuously",
+    "Trained attendant outside, in contact with entrants",
+    "Rescue procedures, people and SCBA in place before entry"
+   ],
+   "notes": "OSHA Hydrogen Sulfide — Evaluating and Controlling Exposure refers to the permit-required confined space standard 29 CFR 1910.146, a trained attendant and rescue with positive-pressure SCBA.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"220\" width=\"320\" height=\"320\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"260\" y=\"240\" width=\"280\" height=\"280\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><ellipse cx=\"400\" cy=\"220\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><g transform=\"translate(150,540) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"186\" y=\"380\" width=\"40\" height=\"64\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"194\" y=\"390\" width=\"24\" height=\"18\" rx=\"3\" fill=\"#081B33\"/><path d=\"M206 380 C220 300 330 200 400 240 V420\" stroke=\"#081B33\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"400\" cy=\"430\" r=\"10\" fill=\"#D64545\"/></svg>"
+  },
+  {
+   "id": "rpe",
+   "layout": "table",
+   "title": "Respiratory protection — OSHA guidance for H2S",
+   "head": [
+    "Situation",
+    "Respirator"
+   ],
+   "rows": [
+    [
+     "Below 100 ppm",
+     "Air-purifying respirator with H2S cartridges"
+    ],
+    [
+     "Eye protection needed",
+     "Full-face air-purifying respirator"
+    ],
+    [
+     "At or above 100 ppm (IDLH)",
+     "Full-face pressure-demand SCBA, min. 30 min"
+    ],
+    [
+     "Alternative at IDLH",
+     "Pressure-demand airline with auxiliary SCBA"
+    ],
+    [
+     "Escape",
+     "Escape-type SCBA or full-face gas mask (NIOSH)"
+    ]
+   ],
+   "notes": "Sources: OSHA Hydrogen Sulfide — Evaluating and Controlling Exposure; NIOSH Pocket Guide respirator recommendations. Respirator use must follow a programme meeting 29 CFR 1910.134."
+  },
+  {
+   "id": "scba",
+   "layout": "bullets",
+   "title": "Breathing apparatus: only if you are trained",
+   "items": [
+    "Use only the type you are trained and fitted for",
+    "Check the set before use as trained",
+    "Escape sets are for escape, not for work",
+    "Practical training with the actual equipment is required"
+   ],
+   "notes": "OSHA requires a respiratory protection programme under 29 CFR 1910.134. This online course does not train anyone to use breathing apparatus.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(300,540) scale(1.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(300,540) scale(1.6)\"><rect x=\"-36\" y=\"-150\" width=\"16\" height=\"72\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"-14\" y=\"-172\" width=\"28\" height=\"30\" rx=\"10\" fill=\"#081B33\"/><circle cx=\"0\" cy=\"-152\" r=\"8\" fill=\"#9AA9B8\"/><path d=\"M-6 -146 C-20 -120 -40 -120 -30 -150\" stroke=\"#081B33\" stroke-width=\"4\" fill=\"none\"/></g><rect x=\"420\" y=\"330\" width=\"70\" height=\"140\" rx=\"30\" fill=\"#9AA9B8\"/><rect x=\"438\" y=\"310\" width=\"34\" height=\"24\" rx=\"6\" fill=\"#081B33\"/><circle cx=\"455\" cy=\"380\" r=\"18\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"5\"/><path d=\"M455 380 L466 370\" stroke=\"#22B38F\" stroke-width=\"4\"/></svg>"
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "A line that may contain 300 ppm H2S must be opened. Is a cartridge respirator enough?",
+   "a": "No. At or above 100 ppm (IDLH) OSHA guidance calls for a full-face pressure-demand SCBA or airline with auxiliary SCBA — and the line should first be isolated and purged.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Alarms, escape and rescue",
+   "num": "05",
+   "notes": ""
+  },
+  {
+   "id": "alarm",
+   "layout": "statement",
+   "title": "When the alarm sounds, do not investigate — get out",
+   "sub": "Stop work, make your work safe if you can do it immediately, warn others and move away from the release, across or into the wind, to the muster point.",
+   "notes": "Brief the site H2S contingency plan: alarm signals, escape routes, primary and secondary muster points and the use of escape sets."
+  },
+  {
+   "id": "escape",
+   "layout": "steps",
+   "title": "Escape sequence",
+   "steps": [
+    [
+     "Alarm",
+     "Stop work; don escape set if issued and trained"
+    ],
+    [
+     "Wind",
+     "Check the wind sock; move crosswind or upwind"
+    ],
+    [
+     "Avoid low areas",
+     "Keep out of pits, trenches and low ground"
+    ],
+    [
+     "Muster",
+     "Report to the muster point for the headcount"
+    ]
+   ],
+   "notes": "H2S is heavier than air and collects in low-lying areas (HSE IS 6/2009). Escape routes depend on wind direction; most sites have more than one muster point."
+  },
+  {
+   "id": "muster",
+   "layout": "bullets",
+   "title": "Know before you go",
+   "items": [
+    "Where the wind socks are and how to read them",
+    "Primary and alternative muster points",
+    "Where escape sets and safety showers are kept",
+    "Who to call and how to raise the alarm"
+   ],
+   "notes": "Check this information at the start of every job in an H2S area.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"70\" y=\"200\" width=\"70\" height=\"340\" rx=\"10\" fill=\"#9AA9B8\"/><rect x=\"62\" y=\"190\" width=\"86\" height=\"20\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"170\" y=\"300\" width=\"160\" height=\"240\" rx=\"60\" fill=\"#9AA9B8\"/><path d=\"M140 300 H170 M330 400 H420 V540\" stroke=\"#0E2F56\" stroke-width=\"16\" fill=\"none\"/><g transform=\"translate(200,380) scale(0.9)\" opacity=\".55\"><circle cx=\"-60\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><circle cx=\"0\" cy=\"-15\" r=\"65\" fill=\"#B8C94A\"/><circle cx=\"65\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><rect x=\"-110\" y=\"10\" width=\"225\" height=\"50\" rx=\"25\" fill=\"#B8C94A\"/></g><rect x=\"480\" y=\"90\" width=\"10\" height=\"450\" fill=\"#9AA9B8\"/><path d=\"M490 96 L560 104 L560 130 L490 150 Z\" fill=\"#F28C28\"/><path d=\"M512 99 V146 M534 102 V136\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><path d=\"M560 230 H380\" stroke=\"#0E2F56\" stroke-width=\"10\"/><path d=\"M400 210 l-30 20 l30 20\" fill=\"#0E2F56\"/><path d=\"M330 330 C330 420 520 420 520 470\" stroke=\"#22B38F\" stroke-width=\"10\" fill=\"none\" stroke-dasharray=\"20 12\"/><rect x=\"440\" y=\"470\" width=\"120\" height=\"60\" rx=\"8\" fill=\"#22B38F\"/><path d=\"M470 500 l20 18 l34 -36\" stroke=\"#FFFFFF\" stroke-width=\"8\" fill=\"none\"/><g transform=\"translate(395,540) scale(0.65)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "second-victim",
+   "layout": "statement",
+   "title": "Do not become the second victim",
+   "sub": "A collapsed colleague in an H2S area must only be rescued by people who are trained and wearing positive-pressure breathing apparatus. Raise the alarm first.",
+   "notes": "OSHA Hydrogen Sulfide — Evaluating and Controlling Exposure: first responders must be trained and protected, with positive-pressure SCBA and a safety line."
+  },
+  {
+   "id": "rescue",
+   "layout": "cards",
+   "title": "A safe H2S rescue",
+   "cards": [
+    [
+     "Raise the alarm",
+     "Call the emergency response team; give location and wind"
+    ],
+    [
+     "Protect rescuers",
+     "Positive-pressure SCBA and a safety line; work in a team"
+    ],
+    [
+     "Remove the casualty",
+     "Move them to fresh air upwind of the release"
+    ],
+    [
+     "Hand over",
+     "Trained first aiders and medical services take over"
+    ]
+   ],
+   "notes": "Source: OSHA Hydrogen Sulfide — Evaluating and Controlling Exposure (rescuer protection). Rehearse the plan in drills.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(170,430) scale(1.0)\" opacity=\".5\"><circle cx=\"-60\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><circle cx=\"0\" cy=\"-15\" r=\"65\" fill=\"#B8C94A\"/><circle cx=\"65\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><rect x=\"-110\" y=\"10\" width=\"225\" height=\"50\" rx=\"25\" fill=\"#B8C94A\"/></g><g transform=\"rotate(-80 170 520)\"><g transform=\"translate(170,520) scale(0.8)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></g><g transform=\"translate(390,540) scale(1.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(390,540) scale(1.1)\"><rect x=\"-36\" y=\"-150\" width=\"16\" height=\"72\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"-14\" y=\"-172\" width=\"28\" height=\"30\" rx=\"10\" fill=\"#081B33\"/><circle cx=\"0\" cy=\"-152\" r=\"8\" fill=\"#9AA9B8\"/><path d=\"M-6 -146 C-20 -120 -40 -120 -30 -150\" stroke=\"#081B33\" stroke-width=\"4\" fill=\"none\"/></g><g transform=\"translate(500,540) scale(1.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(500,540) scale(1.1)\"><rect x=\"-36\" y=\"-150\" width=\"16\" height=\"72\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"-14\" y=\"-172\" width=\"28\" height=\"30\" rx=\"10\" fill=\"#081B33\"/><circle cx=\"0\" cy=\"-152\" r=\"8\" fill=\"#9AA9B8\"/><path d=\"M-6 -146 C-20 -120 -40 -120 -30 -150\" stroke=\"#081B33\" stroke-width=\"4\" fill=\"none\"/></g><path d=\"M560 420 C600 470 590 520 560 540\" stroke=\"#F5A623\" stroke-width=\"5\" fill=\"none\"/><path d=\"M260 470 H330\" stroke=\"#D64545\" stroke-width=\"8\"/></svg>"
+  },
+  {
+   "id": "first-aid",
+   "layout": "bullets",
+   "title": "First aid after exposure",
+   "items": [
+    "Only in fresh air, after the casualty is removed safely",
+    "Respiratory support: trained first aider starts CPR if needed",
+    "Eye irritation: rinse as instructed by first aid training",
+    "Frostbite from liquid H2S: treat as cold injury",
+    "Every exposed person gets a medical assessment"
+   ],
+   "notes": "NIOSH Pocket Guide first aid: breathing — respiratory support; eye and skin — frostbite procedures for the liquid. Follow your first-aid training and the site medical plan."
+  },
+  {
+   "id": "drills",
+   "layout": "bullets",
+   "title": "Drills and readiness",
+   "items": [
+    "Practise the alarm, escape and muster regularly",
+    "Rescue team practises with SCBA and the actual equipment",
+    "Check detectors, escape sets and alarms are in service",
+    "Review the plan after drills, changes and incidents"
+   ],
+   "notes": "Drill frequency is set by national law and the client standard; add it for your site."
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "A colleague collapses next to a leaking valve. You have no breathing apparatus. What do you do?",
+   "a": "Do not approach. Raise the alarm, warn others, move upwind or crosswind and guide the trained rescue team with SCBA to the casualty.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — Lessons from a real release and key rules",
+   "num": "06",
+   "notes": ""
+  },
+  {
+   "id": "pemex",
+   "layout": "bullets",
+   "title": "CSB: PEMEX Deer Park Refinery, Texas, 10 October 2024",
+   "items": [
+    "Maintenance in the Amine Unit; workers opened the wrong flange",
+    "The correct flange was about five feet (1.5 m) away",
+    "Over 27,000 lb of H2S released for nearly one hour",
+    "Two contract workers died; 13 others taken to hospital",
+    "Shelter-in-place orders for the nearby communities"
+   ],
+   "notes": "Source: US Chemical Safety Board, investigation report on the fatal hydrogen sulfide release at the PEMEX Deer Park Refinery, released 23 February 2026 (csb.gov).",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"40\" y=\"178\" width=\"520\" height=\"44\" fill=\"#9AA9B8\"/><rect x=\"270\" y=\"150\" width=\"20\" height=\"100\" rx=\"4\" fill=\"#0E2F56\"/><rect x=\"310\" y=\"150\" width=\"20\" height=\"100\" rx=\"4\" fill=\"#0E2F56\"/><rect x=\"262\" y=\"159\" width=\"76\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"262\" y=\"195\" width=\"76\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"262\" y=\"231\" width=\"76\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"380\" y=\"120\" width=\"90\" height=\"46\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"40\" y=\"378\" width=\"520\" height=\"44\" fill=\"#9AA9B8\"/><rect x=\"270\" y=\"350\" width=\"20\" height=\"100\" rx=\"4\" fill=\"#0E2F56\"/><rect x=\"310\" y=\"350\" width=\"20\" height=\"100\" rx=\"4\" fill=\"#0E2F56\"/><rect x=\"262\" y=\"359\" width=\"76\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"262\" y=\"395\" width=\"76\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"262\" y=\"431\" width=\"76\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"380\" y=\"320\" width=\"90\" height=\"46\" rx=\"8\" fill=\"#D64545\"/><path d=\"M405 143 l14 14 l30 -28\" stroke=\"#FFFFFF\" stroke-width=\"8\" fill=\"none\"/><path d=\"M410 328 l30 30 M440 328 l-30 30\" stroke=\"#FFFFFF\" stroke-width=\"8\"/><g transform=\"translate(300,490) scale(0.55)\" opacity=\".55\"><circle cx=\"-60\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><circle cx=\"0\" cy=\"-15\" r=\"65\" fill=\"#B8C94A\"/><circle cx=\"65\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><rect x=\"-110\" y=\"10\" width=\"225\" height=\"50\" rx=\"25\" fill=\"#B8C94A\"/></g></svg>"
+  },
+  {
+   "id": "issues",
+   "layout": "cards",
+   "title": "Safety issues found by the CSB",
+   "cards": [
+    [
+     "Equipment identification",
+     "No effective method to positively identify the correct flange to open"
+    ],
+    [
+     "Work permitting",
+     "A broad permit covered several jobs with no clear hold points"
+    ],
+    [
+     "Contractor management",
+     "Workers moved to an operating H2S unit were not told of the risks"
+    ],
+    [
+     "Conduct of operations",
+     "Gaps between written procedures and actual practice"
+    ]
+   ],
+   "notes": "Source: CSB PEMEX Deer Park investigation (2026). A written instruction to stop and have an operator present was overlooked."
+  },
+  {
+   "id": "lessons",
+   "layout": "bullets",
+   "title": "What we apply on our sites",
+   "items": [
+    "Label and tag the exact equipment to be opened before work starts",
+    "Build hold points into the permit; stop until they are cleared",
+    "Brief every reassigned or new worker on H2S hazards",
+    "Make procedures match practice — and follow them",
+    "Treat every line in H2S service as live until proven otherwise"
+   ],
+   "notes": "The CSB recommended labelling piping in line with ANSI/ASME A13.1 and asked ASME to develop guidance on marking equipment before it is opened."
+  },
+  {
+   "id": "roles",
+   "layout": "cards",
+   "title": "Who does what in an H2S area",
+   "cards": [
+    [
+     "Every worker",
+     "Wears a monitor, knows the alarms, escape routes and muster points"
+    ],
+    [
+     "Supervisor",
+     "Checks permit, isolation, gas tests and briefings before work"
+    ],
+    [
+     "Gas tester",
+     "Qualified person who tests and records the atmosphere"
+    ],
+    [
+     "Rescue team",
+     "Trained and equipped with positive-pressure SCBA"
+    ]
+   ],
+   "notes": "Role names vary between clients. Monitoring by a qualified person and protected rescuers come from OSHA guidance."
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "Two flanges look the same and neither is tagged. The permit says 'open the flange on the amine line'. What do you do?",
+   "a": "Stop. Get the operator to positively identify and tag the correct flange, confirm isolation and gas test, then continue.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Golden rules for H2S",
+   "items": [
+    "Never trust your nose",
+    "Wear your monitor, switched on",
+    "Know the alarms and the wind",
+    "No permit, no line break",
+    "Identify the exact flange or valve",
+    "Isolate, purge and gas test first",
+    "Right respirator for the level",
+    "On alarm, leave crosswind or upwind",
+    "Never rescue without SCBA",
+    "Report every alarm and exposure"
+   ],
+   "notes": "Summarise the course with the golden rules."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "H2S gives one warning — and then takes it away",
+   "sub": "Detect it with instruments, keep it inside the system, protect your breathing and know your escape. Nobody goes in after a casualty without breathing apparatus.",
+   "notes": "Close the content part of the course."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Final exam",
+   "items": [
+    "20 questions chosen at random from the course question bank",
+    "Multiple choice: one correct answer per question",
+    "30 minutes; pass mark 80% (16 of 20)",
+    "Two attempts; review the course before the second attempt",
+    "Successful candidates receive a numbered certificate of completion"
+   ],
+   "notes": "Explain the exam rules. This awareness certificate is not an H2S certification card and does not replace practical training with breathing apparatus and detectors."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you — trust the detector",
+   "sub": "Open the Exam tab to start your 20-question final exam.",
+   "notes": "Close the session and open the exam."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "How does H2S behave compared with air?",
+   "o": [
+    "It is lighter and rises quickly",
+    "It has the same density and mixes evenly",
+    "It only exists as a liquid",
+    "It is heavier and tends to collect in low areas"
+   ],
+   "a": 3,
+   "why": "H2S has a relative gas density of 1.19 and tends to accumulate in low-lying areas."
+  },
+  {
+   "part": 1,
+   "q": "What colour is hydrogen sulphide gas?",
+   "o": [
+    "Yellow",
+    "Brown",
+    "Colourless",
+    "Pale green"
+   ],
+   "a": 2,
+   "why": "NIOSH describes H2S as a colourless gas."
+  },
+  {
+   "part": 1,
+   "q": "Why can't you rely on smell to detect H2S?",
+   "o": [
+    "It has no odour at any level",
+    "The sense of smell is quickly fatigued and lost at higher levels",
+    "It smells only at very high levels",
+    "It smells pleasant and is ignored"
+   ],
+   "a": 1,
+   "why": "NIOSH: the sense of smell becomes rapidly fatigued and cannot be relied upon."
+  },
+  {
+   "part": 1,
+   "q": "According to NIOSH, what is the flammable range of H2S in air?",
+   "o": [
+    "4.0% to 44.0%",
+    "0.4% to 4%",
+    "10% to 20%",
+    "It is not flammable"
+   ],
+   "a": 0,
+   "why": "NIOSH gives LEL 4.0% and UEL 44.0%."
+  },
+  {
+   "part": 1,
+   "q": "Which is another common name for H2S listed by NIOSH?",
+   "o": [
+    "Marsh gas",
+    "Laughing gas",
+    "Town gas",
+    "Sewer gas"
+   ],
+   "a": 3,
+   "why": "NIOSH lists 'sewer gas' among the synonyms for hydrogen sulphide."
+  },
+  {
+   "part": 1,
+   "q": "Where is H2S most likely to accumulate after a release in still air?",
+   "o": [
+    "On the roof of a building",
+    "At the top of a flare stack",
+    "In pits, trenches and cellars",
+    "Inside a sealed, clean instrument air line"
+   ],
+   "a": 2,
+   "why": "Being heavier than air, it collects in low-lying areas."
+  },
+  {
+   "part": 1,
+   "q": "At about which concentration does OSHA say loss of smell occurs after 2–15 minutes?",
+   "o": [
+    "1 ppm",
+    "100 ppm",
+    "10 ppm",
+    "2,000 ppm"
+   ],
+   "a": 1,
+   "why": "OSHA's table gives loss of smell (olfactory fatigue) after 2–15 minutes at 100 ppm."
+  },
+  {
+   "part": 1,
+   "q": "Your national limit and the client's H2S standard differ. What do you follow?",
+   "o": [
+    "The most stringent requirement",
+    "The less strict one",
+    "Whichever the crew prefers",
+    "Neither; follow the detector supplier"
+   ],
+   "a": 0,
+   "why": "Apply the most stringent requirement that applies to the work."
+  },
+  {
+   "part": 2,
+   "q": "What is the NIOSH IDLH value for hydrogen sulphide?",
+   "o": [
+    "100 ppm",
+    "10 ppm",
+    "50 ppm",
+    "500 ppm"
+   ],
+   "a": 0,
+   "why": "NIOSH sets the IDLH for H2S at 100 ppm."
+  },
+  {
+   "part": 2,
+   "q": "What is the OSHA general industry ceiling limit for H2S?",
+   "o": [
+    "1 ppm",
+    "5 ppm",
+    "100 ppm",
+    "20 ppm"
+   ],
+   "a": 3,
+   "why": "OSHA PEL for general industry is a 20 ppm ceiling, with a 50 ppm peak allowed once for up to 10 minutes."
+  },
+  {
+   "part": 2,
+   "q": "What is the NIOSH recommended exposure limit for H2S?",
+   "o": [
+    "50 ppm TWA",
+    "100 ppm STEL",
+    "10 ppm ceiling for 10 minutes",
+    "1 ppm ceiling"
+   ],
+   "a": 2,
+   "why": "The NIOSH REL is a 10 ppm ceiling over 10 minutes."
+  },
+  {
+   "part": 2,
+   "q": "What are the UK workplace exposure limits for H2S?",
+   "o": [
+    "1 ppm TWA and 2 ppm STEL",
+    "5 ppm 8-hour TWA and 10 ppm 15-minute STEL",
+    "20 ppm TWA and 50 ppm STEL",
+    "100 ppm TWA only"
+   ],
+   "a": 1,
+   "why": "UKHSA gives a long-term WEL of 5 ppm and a short-term WEL of 10 ppm."
+  },
+  {
+   "part": 2,
+   "q": "What does 'STEL' mean?",
+   "o": [
+    "Short-term exposure limit, usually over 15 minutes",
+    "Standard time exposure level",
+    "Safe total exposure for a lifetime",
+    "Single test exposure level"
+   ],
+   "a": 0,
+   "why": "A STEL is a short-term exposure limit, usually averaged over 15 minutes."
+  },
+  {
+   "part": 2,
+   "q": "According to OSHA, what can happen at 700–1,000 ppm H2S?",
+   "o": [
+    "Mild headache after a day",
+    "Only a strong odour",
+    "Slight eye irritation after 1 hour",
+    "Knockdown within 1–2 breaths and death within minutes"
+   ],
+   "a": 3,
+   "why": "OSHA's table: 700–1,000 ppm causes knockdown within 1–2 breaths and death within minutes."
+  },
+  {
+   "part": 2,
+   "q": "Which organs does NIOSH list as targets of H2S?",
+   "o": [
+    "Liver, kidneys and skin only",
+    "Bones and joints",
+    "Eyes, respiratory system and central nervous system",
+    "Hearing only"
+   ],
+   "a": 2,
+   "why": "NIOSH lists eyes, respiratory system and central nervous system as target organs."
+  },
+  {
+   "part": 2,
+   "q": "What can contact with liquefied H2S cause?",
+   "o": [
+    "Sunburn",
+    "Frostbite",
+    "Hearing loss",
+    "Nothing; the liquid is harmless"
+   ],
+   "a": 1,
+   "why": "NIOSH notes that the liquid causes frostbite."
+  },
+  {
+   "part": 2,
+   "q": "Which ACGIH TLV values does OSHA quote for H2S?",
+   "o": [
+    "1 ppm TWA and 5 ppm STEL",
+    "10 ppm TWA and 15 ppm STEL",
+    "20 ppm ceiling",
+    "100 ppm TWA"
+   ],
+   "a": 0,
+   "why": "OSHA's standards page quotes the ACGIH TLV as 1 ppm 8-hour TWA with a 5 ppm STEL."
+  },
+  {
+   "part": 2,
+   "q": "What is often the first sign at very high concentrations of H2S?",
+   "o": [
+    "A slowly growing headache",
+    "A cold feeling in the hands",
+    "Itchy skin",
+    "Sudden collapse"
+   ],
+   "a": 3,
+   "why": "At high concentrations collapse can occur within a few breaths, without earlier warning."
+  },
+  {
+   "part": 3,
+   "q": "What is the correct way to find out whether H2S is present?",
+   "o": [
+    "Smell the air",
+    "Look for a coloured cloud",
+    "Ask the last person who worked there",
+    "Use a suitable, working gas detector"
+   ],
+   "a": 3,
+   "why": "OSHA: do not rely on your sense of smell; use monitoring equipment."
+  },
+  {
+   "part": 3,
+   "q": "When should the atmosphere be tested for H2S before entering a space?",
+   "o": [
+    "After entering, once inside",
+    "Only if someone smells gas",
+    "From outside, before anyone enters",
+    "At the end of the shift"
+   ],
+   "a": 2,
+   "why": "OSHA: test from outside before entry and monitor continuously during work."
+  },
+  {
+   "part": 3,
+   "q": "Who must carry out H2S monitoring according to OSHA guidance?",
+   "o": [
+    "Any visitor",
+    "A qualified person",
+    "The youngest worker",
+    "The client's accountant"
+   ],
+   "a": 1,
+   "why": "OSHA guidance says monitoring must be done by a qualified person."
+  },
+  {
+   "part": 3,
+   "q": "Which is listed by OSHA as H2S monitoring equipment?",
+   "o": [
+    "Detector tubes",
+    "A thermometer",
+    "A sound level meter",
+    "A pressure gauge"
+   ],
+   "a": 0,
+   "why": "OSHA lists detector tubes, direct-reading monitors, alarm-only monitors and explosion meters."
+  },
+  {
+   "part": 3,
+   "q": "Your personal monitor alarms but there is no smell. What should you do?",
+   "o": [
+    "Ignore it; it is probably faulty",
+    "Switch it off and carry on",
+    "Sniff the air to check",
+    "Stop work and leave as trained"
+   ],
+   "a": 3,
+   "why": "Trust the instrument: the sense of smell may already be lost."
+  },
+  {
+   "part": 3,
+   "q": "Where should personal H2S monitors be worn?",
+   "o": [
+    "In the toolbox",
+    "In the vehicle",
+    "In the breathing zone, switched on",
+    "Under several layers of clothing"
+   ],
+   "a": 2,
+   "why": "A monitor must sample the air you breathe and be on all shift."
+  },
+  {
+   "part": 3,
+   "q": "In the HSE offshore information sheet, when is a specific H2S detector required?",
+   "o": [
+    "Never; hydrocarbon detectors are enough",
+    "Where the stream contains over 500 ppm H2S",
+    "Only in offices",
+    "Only above 10,000 ppm"
+   ],
+   "a": 1,
+   "why": "HSE IS 6/2009: above 500 ppm H2S in the carrier stream a specific H2S detector is required."
+  },
+  {
+   "part": 3,
+   "q": "Why must you test at low levels in pits and sumps?",
+   "o": [
+    "H2S is heavier than air and collects low",
+    "Detectors work better near the ground",
+    "It is easier to reach",
+    "Oxygen is always higher there"
+   ],
+   "a": 0,
+   "why": "H2S tends to accumulate in low-lying areas."
+  },
+  {
+   "part": 4,
+   "q": "Which respirator does OSHA guidance call for at or above 100 ppm H2S?",
+   "o": [
+    "A full-face pressure-demand SCBA",
+    "A dust mask",
+    "A half-mask cartridge respirator",
+    "No respirator if exposure is short"
+   ],
+   "a": 0,
+   "why": "At or above 100 ppm (IDLH) OSHA calls for full-face pressure-demand SCBA or an airline with auxiliary SCBA."
+  },
+  {
+   "part": 4,
+   "q": "What minimum service life does OSHA guidance give for the SCBA at or above 100 ppm?",
+   "o": [
+    "5 minutes",
+    "15 minutes",
+    "4 hours",
+    "30 minutes"
+   ],
+   "a": 3,
+   "why": "OSHA guidance: full-face pressure-demand SCBA with a minimum 30-minute service life."
+  },
+  {
+   "part": 4,
+   "q": "Below 100 ppm, which respirator does OSHA guidance allow?",
+   "o": [
+    "A paper dust mask",
+    "A welding shield",
+    "Air-purifying respirator with H2S-specific cartridges",
+    "No protection at all"
+   ],
+   "a": 2,
+   "why": "Below 100 ppm an air-purifying respirator with H2S cartridges may be used; full-face gives eye protection."
+  },
+  {
+   "part": 4,
+   "q": "What does OSHA require of ventilation equipment used for H2S?",
+   "o": [
+    "Any household fan",
+    "Non-sparking, grounded, corrosion-resistant and explosion-proof",
+    "Only that it is quiet",
+    "That it blows pure oxygen"
+   ],
+   "a": 1,
+   "why": "OSHA guidance lists non-sparking, grounded, corrosion-resistant, separate and explosion-proof systems."
+  },
+  {
+   "part": 4,
+   "q": "Before opening a line that may contain H2S you must…",
+   "o": [
+    "isolate, drain and purge it and verify zero energy",
+    "open it quickly to reduce exposure time",
+    "rely on the operator's memory of the line",
+    "use a hammer to loosen bolts first"
+   ],
+   "a": 0,
+   "why": "IOGP Life-Saving Rule: verify isolation and zero energy before work begins."
+  },
+  {
+   "part": 4,
+   "q": "Which standard sets the US respiratory protection programme requirements?",
+   "o": [
+    "29 CFR 1926.501",
+    "ISO 9001",
+    "29 CFR 1910.184",
+    "29 CFR 1910.134"
+   ],
+   "a": 3,
+   "why": "OSHA guidance says respirator use must meet 29 CFR 1910.134."
+  },
+  {
+   "part": 4,
+   "q": "What is an escape set designed for?",
+   "o": [
+    "Doing a full shift of work in gas",
+    "Fire fighting",
+    "Escaping from an H2S release",
+    "Entering a vessel for inspection"
+   ],
+   "a": 2,
+   "why": "Escape sets give limited air for escape, not for working."
+  },
+  {
+   "part": 4,
+   "q": "In a confined space where H2S may be present, ventilation should be…",
+   "o": [
+    "switched off during work",
+    "run continuously",
+    "used only before entry",
+    "replaced by oxygen"
+   ],
+   "a": 1,
+   "why": "OSHA guidance: ventilation should run continuously in confined spaces."
+  },
+  {
+   "part": 4,
+   "q": "Which control is highest in the hierarchy for H2S exposure?",
+   "o": [
+    "Avoiding or isolating the release at source",
+    "Respiratory protection",
+    "Warning signs",
+    "Training only"
+   ],
+   "a": 0,
+   "why": "Eliminating or isolating the source is more effective than PPE."
+  },
+  {
+   "part": 5,
+   "q": "When the H2S alarm sounds, what should you do first?",
+   "o": [
+    "Stop work, warn others and escape as trained",
+    "Find the leak",
+    "Finish the task quickly",
+    "Call your family"
+   ],
+   "a": 0,
+   "why": "Do not investigate; stop, warn and escape."
+  },
+  {
+   "part": 5,
+   "q": "In which direction should you escape from an H2S release?",
+   "o": [
+    "Downwind",
+    "Into the nearest pit for shelter",
+    "Towards the source to check",
+    "Crosswind or upwind, away from the release"
+   ],
+   "a": 3,
+   "why": "Moving crosswind or upwind takes you out of the gas cloud."
+  },
+  {
+   "part": 5,
+   "q": "What helps you choose the escape direction?",
+   "o": [
+    "The site clock",
+    "The canteen menu",
+    "The wind sock",
+    "The colour of the pipe"
+   ],
+   "a": 2,
+   "why": "Wind socks show wind direction for escape."
+  },
+  {
+   "part": 5,
+   "q": "Who may rescue a collapsed colleague in an H2S area?",
+   "o": [
+    "Anyone nearby, quickly",
+    "Trained rescuers wearing positive-pressure SCBA",
+    "The nearest person holding their breath",
+    "Only the supervisor"
+   ],
+   "a": 1,
+   "why": "OSHA: rescuers must be trained and protected with positive-pressure SCBA and a safety line."
+  },
+  {
+   "part": 5,
+   "q": "Why should you avoid low ground when escaping?",
+   "o": [
+    "H2S collects in low areas",
+    "It is slippery",
+    "Muster points are never low",
+    "The wind is stronger there"
+   ],
+   "a": 0,
+   "why": "H2S is heavier than air and accumulates in low-lying areas."
+  },
+  {
+   "part": 5,
+   "q": "What first aid does NIOSH list for H2S inhalation?",
+   "o": [
+    "Give food and water",
+    "Apply heat to the chest",
+    "Let the casualty walk it off",
+    "Respiratory support"
+   ],
+   "a": 3,
+   "why": "NIOSH Pocket Guide first aid for breathing: respiratory support."
+  },
+  {
+   "part": 5,
+   "q": "After an exposure, the worker says he feels fine. What should happen?",
+   "o": [
+    "Back to work immediately",
+    "Nothing unless symptoms return",
+    "Medical assessment and report",
+    "He should drink coffee"
+   ],
+   "a": 2,
+   "why": "Every exposed person should be medically assessed and the event reported."
+  },
+  {
+   "part": 5,
+   "q": "What happens at the muster point?",
+   "o": [
+    "People go home",
+    "Headcount to check everyone is accounted for",
+    "Workers collect tools",
+    "The alarm is switched off"
+   ],
+   "a": 1,
+   "why": "A headcount shows who may still be in the affected area."
+  },
+  {
+   "part": 5,
+   "q": "What equipment does OSHA guidance list to protect rescuers?",
+   "o": [
+    "Positive-pressure SCBA and a safety line",
+    "A dust mask and gloves",
+    "A hard hat only",
+    "A cartridge respirator"
+   ],
+   "a": 0,
+   "why": "OSHA: rescuer protection includes positive-pressure SCBA and a safety line."
+  },
+  {
+   "part": 6,
+   "q": "What directly caused the 2024 H2S release at PEMEX Deer Park, according to the CSB?",
+   "o": [
+    "Workers opened the wrong flange",
+    "A lightning strike",
+    "A tank overfilled",
+    "A truck hit a pipe rack"
+   ],
+   "a": 0,
+   "why": "Workers opened the wrong flange; the correct one was about five feet away."
+  },
+  {
+   "part": 6,
+   "q": "How many contract workers died in the PEMEX Deer Park release?",
+   "o": [
+    "None",
+    "One",
+    "Eleven",
+    "Two"
+   ],
+   "a": 3,
+   "why": "The CSB reports that two contract workers died."
+  },
+  {
+   "part": 6,
+   "q": "Which work permitting problem did the CSB identify?",
+   "o": [
+    "Too many hold points",
+    "No permit system existed at all",
+    "A broad permit for several jobs without clear hold points",
+    "Permits were in the wrong language"
+   ],
+   "a": 2,
+   "why": "A broad permit covered multiple jobs without clear hold points."
+  },
+  {
+   "part": 6,
+   "q": "What did the CSB recommend for piping at the refinery?",
+   "o": [
+    "Painting all pipes black",
+    "Labelling piping in line with ANSI/ASME A13.1",
+    "Removing all flanges",
+    "Using only welded joints"
+   ],
+   "a": 1,
+   "why": "The CSB recommended labelling piping per ANSI/ASME A13.1."
+  },
+  {
+   "part": 6,
+   "q": "Which contractor management issue did the CSB find?",
+   "o": [
+    "Workers moved to an operating H2S unit were not told of the risks",
+    "Contractors refused to work",
+    "Contractors had too much training",
+    "There were no contractors on site"
+   ],
+   "a": 0,
+   "why": "Workers reassigned from a shutdown unit to an operating unit with H2S were not informed of the risks."
+  },
+  {
+   "part": 6,
+   "q": "Two identical flanges are untagged. What should you do?",
+   "o": [
+    "Open the nearest one",
+    "Open both slowly",
+    "Ask a colleague to guess",
+    "Stop until the operator positively identifies and tags the correct one"
+   ],
+   "a": 3,
+   "why": "Positive identification of equipment before opening was a key CSB lesson."
+  }
+ ]
+}

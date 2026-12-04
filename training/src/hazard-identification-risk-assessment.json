@@ -1,0 +1,1547 @@
+{
+ "slug": "hazard-identification-risk-assessment",
+ "code": "QE-HIRA-01",
+ "title": "Hazard Identification and Risk Assessment",
+ "subtitle": "Finding hazards, evaluating risk and choosing controls — awareness course for supervisors and workers",
+ "summary": "Hazard and risk, sources of hazard information, routine, non-routine and emergency work, who might be harmed, likelihood and severity, risk matrices, the hierarchy of controls, job hazard analysis, point-of-work checks, recording and review.",
+ "duration": "1 h 35 min",
+ "status": "New",
+ "date": "2026-12-04",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 4,
+  "4": 4,
+  "5": 3,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Hazard Identification and Risk Assessment",
+   "sub": "Find the hazards, judge the risk, choose controls that work",
+   "meta": "QHSE Expert · Course QE-HIRA-01",
+   "notes": "Welcome. Every other safety course depends on this skill: seeing what can hurt people and deciding what to do about it. A 20-question exam follows the course.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(200,540) scale(1.3)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(250,300) scale(0.8)\"><rect x=\"0\" y=\"0\" width=\"160\" height=\"210\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"6\"/><rect x=\"50\" y=\"-14\" width=\"60\" height=\"28\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"18\" y=\"36\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"54\" y=\"42\" width=\"86\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"18\" y=\"78\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"54\" y=\"84\" width=\"62\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"18\" y=\"120\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"54\" y=\"126\" width=\"86\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"18\" y=\"162\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"54\" y=\"168\" width=\"62\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/></g><path d=\"M380 540 l50 -110 l50 110 z\" fill=\"#F5A623\"/><rect x=\"424\" y=\"460\" width=\"12\" height=\"40\" rx=\"5\" fill=\"#081B33\"/><circle cx=\"430\" cy=\"516\" r=\"8\" fill=\"#081B33\"/><circle cx=\"470\" cy=\"190\" r=\"70\" fill=\"none\" stroke=\"#22B38F\" stroke-width=\"16\"/><path d=\"M520 240 L580 300\" stroke=\"#22B38F\" stroke-width=\"22\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Explain the difference between a hazard and a risk",
+    "Find hazards using inspections, records, workers and task reviews",
+    "Decide who might be harmed and how",
+    "Evaluate risk using likelihood and severity",
+    "Select controls using the hierarchy of controls",
+    "Prepare a job hazard analysis and keep assessments up to date"
+   ],
+   "notes": "Learning objectives. Each one is tested in the final exam."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "Hazard, risk and what the law expects",
+     "15 min"
+    ],
+    [
+     "2",
+     "Finding hazards",
+     "20 min"
+    ],
+    [
+     "3",
+     "Evaluating risk",
+     "20 min"
+    ],
+    [
+     "4",
+     "Controlling risk: the hierarchy of controls",
+     "15 min"
+    ],
+    [
+     "5",
+     "Task-level assessment: JHA and point-of-work checks",
+     "15 min"
+    ],
+    [
+     "6",
+     "Recording, communicating and reviewing",
+     "10 min"
+    ],
+    [
+     "—",
+     "Final exam: 20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Times are for online self-study (about 1 h 35 min). This is an awareness course; it does not make anyone a competent risk assessor on its own."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — Hazard, risk and what the law expects",
+   "num": "01",
+   "notes": ""
+  },
+  {
+   "id": "definitions",
+   "layout": "cards",
+   "title": "Hazard and risk are not the same",
+   "cards": [
+    [
+     "Hazard",
+     "Something that may cause harm: chemicals, electricity, work at height, a moving machine"
+    ],
+    [
+     "Risk",
+     "How likely it is that someone could be harmed, and how serious the harm could be"
+    ],
+    [
+     "Example",
+     "A wet floor is the hazard; the chance someone slips and how badly they are hurt is the risk"
+    ],
+    [
+     "Why it matters",
+     "We cannot always remove hazards, but we can always work to reduce risk"
+    ]
+   ],
+   "notes": "HSE: think about what may cause harm (these are called hazards), then decide how likely it is that someone could be harmed and how serious it could be (hse.gov.uk/simple-health-safety/risk). OSHA 3071: a hazard is the potential for harm. OSHA Recommended Practices: risk is the product of hazard and exposure.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><ellipse cx=\"200\" cy=\"520\" rx=\"130\" ry=\"22\" fill=\"#7FB8E6\"/><path d=\"M150 520 L200 330 L250 520\" stroke=\"#F5A623\" stroke-width=\"18\" fill=\"none\"/><path d=\"M175 420 h50\" stroke=\"#F5A623\" stroke-width=\"14\"/><path d=\"M200 350 l-28 52 h56 z\" fill=\"#081B33\"/><rect x=\"197\" y=\"368\" width=\"6\" height=\"18\" fill=\"#F5A623\"/><g transform=\"translate(440,540) scale(1.2)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M330 300 q40 -40 80 0\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\" stroke-dasharray=\"10 8\"/></svg>"
+  },
+  {
+   "id": "types",
+   "layout": "cards",
+   "title": "Types of hazards on our sites",
+   "cards": [
+    [
+     "Safety hazards",
+     "Height, moving machinery, vehicles, lifting, electricity, pressure, fire"
+    ],
+    [
+     "Health hazards",
+     "Chemicals, dusts, fumes, noise, vibration, heat, biological agents"
+    ],
+    [
+     "Ergonomic and psychosocial",
+     "Manual handling, repetitive work, fatigue, long shifts, stress"
+    ],
+    [
+     "Environmental",
+     "Spills, emissions, waste, weather, wildlife, remote locations"
+    ]
+   ],
+   "notes": "Ask learners to name one hazard of each type from their own work."
+  },
+  {
+   "id": "why",
+   "layout": "bullets",
+   "title": "Why risk assessment matters",
+   "items": [
+    "It is the starting point of every safe system of work",
+    "It turns 'be careful' into specific, checkable controls",
+    "It protects workers, contractors, visitors and the public",
+    "It is a legal duty in many countries and a common client requirement",
+    "It shows auditors and clients that risks are under control"
+   ],
+   "notes": "Keep this practical. Good assessments are short, specific and used; poor ones are long, generic and filed away."
+  },
+  {
+   "id": "law-uk",
+   "layout": "steps",
+   "title": "UK reference model: HSE steps to manage risk",
+   "steps": [
+    [
+     "Identify hazards",
+     "What may cause harm in the work?"
+    ],
+    [
+     "Assess the risks",
+     "Who could be harmed, how likely and how seriously?"
+    ],
+    [
+     "Control the risks",
+     "Do what is reasonably practicable"
+    ],
+    [
+     "Record findings",
+     "Required if you employ 5 or more people"
+    ],
+    [
+     "Review the controls",
+     "Check they work; update when things change"
+    ]
+   ],
+   "notes": "Source: HSE, Managing risks and risk assessment at work — steps needed to manage risk (hse.gov.uk/simple-health-safety/risk) and leaflet INDG163: if you employ 5 or more people, you must record your significant findings."
+  },
+  {
+   "id": "iso",
+   "layout": "cards",
+   "title": "How risk assessment fits ISO 45001",
+   "cards": [
+    [
+     "6.1.2",
+     "Hazard identification and assessment of OH&S risks and opportunities"
+    ],
+    [
+     "7.2",
+     "Competence of the people who identify hazards, assess risks and do the work"
+    ],
+    [
+     "8.1.2",
+     "Eliminating hazards and reducing risks using the hierarchy of controls"
+    ],
+    [
+     "5.4",
+     "Consultation and participation of workers"
+    ]
+   ],
+   "notes": "ISO 45001:2018 clause titles. Use them to link site risk assessments to the client's management system; auditors ask for these records."
+  },
+  {
+   "id": "osha",
+   "layout": "bullets",
+   "title": "OSHA Recommended Practices: hazard identification",
+   "items": [
+    "Collect existing information about workplace hazards",
+    "Inspect the workplace for safety hazards",
+    "Identify health hazards",
+    "Conduct incident investigations",
+    "Identify hazards in emergency and non-routine situations",
+    "Characterise hazards, set interim controls and prioritise them"
+   ],
+   "notes": "Source: OSHA Recommended Practices for Safety and Health Programs, Hazard Identification and Assessment action items (osha.gov/safety-management/hazard-identification)."
+  },
+  {
+   "id": "law-local",
+   "layout": "statement",
+   "title": "Local law and the client's rules come first",
+   "sub": "Check national legislation, the client's risk management standard and the project HSE plan. Where requirements differ, apply the most stringent one. [Add your country-specific references here]",
+   "notes": "Fill in the national legislation and client standard that apply to your project before delivering the course."
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "A drum of solvent is stored in a locked, ventilated store. Is it still a hazard?",
+   "a": "Yes. The solvent is still a hazard. The store controls reduce the risk — the chance and severity of harm.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Finding hazards",
+   "num": "02",
+   "notes": ""
+  },
+  {
+   "id": "sources",
+   "layout": "cards",
+   "title": "Where to look for hazards",
+   "cards": [
+    [
+     "Walk the site",
+     "Look at the work as it is really done, not as the procedure says"
+    ],
+    [
+     "Ask the workers",
+     "They know the shortcuts, the near misses and what goes wrong"
+    ],
+    [
+     "Read the documents",
+     "Manufacturer instructions, safety data sheets, drawings, procedures"
+    ],
+    [
+     "Check the history",
+     "Incident, near-miss, first-aid and ill-health records"
+    ]
+   ],
+   "notes": "HSE suggests walking around the workplace, asking employees, checking manufacturers' instructions and data sheets, and looking at accident and ill-health records (INDG163)."
+  },
+  {
+   "id": "walk",
+   "layout": "bullets",
+   "title": "Walking the site with fresh eyes",
+   "items": [
+    "Follow the job from start to finish, including access and egress",
+    "Look up, look down and look behind barriers",
+    "Watch the task being done; ask 'what if?'",
+    "Note what has changed since the last visit"
+   ],
+   "notes": "OSHA Recommended Practices list 'Inspect the workplace for safety hazards' as a hazard identification action item (osha.gov/safety-management/hazard-identification).",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"330\" y=\"300\" width=\"230\" height=\"240\" fill=\"#9AA9B8\"/><rect x=\"350\" y=\"330\" width=\"80\" height=\"60\" fill=\"#0E2F56\"/><rect x=\"460\" y=\"330\" width=\"80\" height=\"60\" fill=\"#0E2F56\"/><rect x=\"360\" y=\"440\" width=\"60\" height=\"100\" fill=\"#081B33\"/><path d=\"M60 540 h120 v-40 h-120 z\" fill=\"#F5A623\"/><path d=\"M90 500 l20 -40 l20 40\" fill=\"#F28C28\"/><g transform=\"translate(250,540) scale(1.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(275,380) scale(0.45)\"><rect x=\"0\" y=\"0\" width=\"160\" height=\"210\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"6\"/><rect x=\"50\" y=\"-14\" width=\"60\" height=\"28\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"18\" y=\"36\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"54\" y=\"42\" width=\"86\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"18\" y=\"78\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"54\" y=\"84\" width=\"62\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"18\" y=\"120\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"54\" y=\"126\" width=\"86\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"18\" y=\"162\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"54\" y=\"168\" width=\"62\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/></g><path d=\"M180 470 C 220 420 300 440 340 420\" stroke=\"#22B38F\" stroke-width=\"5\" fill=\"none\" stroke-dasharray=\"10 8\"/></svg>"
+  },
+  {
+   "id": "energies",
+   "layout": "table",
+   "title": "A simple prompt: what energy can hurt someone here?",
+   "head": [
+    "Energy",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Gravity",
+     "Falls from height, falling objects, collapse"
+    ],
+    [
+     "Motion",
+     "Vehicles, rotating parts, swinging loads"
+    ],
+    [
+     "Pressure",
+     "Hydraulics, compressed gas, process lines"
+    ],
+    [
+     "Electrical",
+     "Supplies, batteries, static, lightning"
+    ],
+    [
+     "Thermal",
+     "Hot work, steam, hot surfaces, cold"
+    ],
+    [
+     "Chemical",
+     "Toxic, flammable, corrosive substances"
+    ],
+    [
+     "Sound and radiation",
+     "Noise, vibration, UV, ionising sources"
+    ]
+   ],
+   "notes": "An energy checklist helps teams avoid missing whole categories of hazard. Use it alongside the client's hazard checklist."
+  },
+  {
+   "id": "health",
+   "layout": "bullets",
+   "title": "Do not forget long-term health hazards",
+   "items": [
+    "Health harm is often delayed and easy to overlook",
+    "Noise, dusts, fumes, chemicals, vibration and heat",
+    "Manual handling and repetitive work",
+    "Fatigue, long shifts and work-related stress"
+   ],
+   "notes": "HSE: think about long-term hazards to health as well as safety hazards. OSHA Recommended Practices list 'identify health hazards' as a separate action item.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M140 160 C80 160 70 260 120 290 C150 310 140 350 170 360\" stroke=\"#0E2F56\" stroke-width=\"22\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M240 160 A56.0 56.0 0 0 1 240 300\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\"/><path d=\"M270 130 A98.0 98.0 0 0 1 270 330\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\"/><path d=\"M300 100 A140.0 140.0 0 0 1 300 360\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\"/><rect x=\"360\" y=\"330\" width=\"160\" height=\"210\" rx=\"20\" fill=\"#9AA9B8\"/><rect x=\"360\" y=\"370\" width=\"160\" height=\"10\" fill=\"#0E2F56\"/><rect x=\"360\" y=\"490\" width=\"160\" height=\"10\" fill=\"#0E2F56\"/><path d=\"M440 400 l40 40 l-40 40 l-40 -40 z\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"8\"/><rect x=\"435\" y=\"420\" width=\"10\" height=\"26\" fill=\"#081B33\"/><circle cx=\"440\" cy=\"458\" r=\"6\" fill=\"#081B33\"/><circle cx=\"130\" cy=\"470\" r=\"50\" fill=\"#C8B79E\" opacity=\".8\"/><circle cx=\"190\" cy=\"450\" r=\"40\" fill=\"#C8B79E\" opacity=\".8\"/><circle cx=\"90\" cy=\"500\" r=\"34\" fill=\"#C8B79E\" opacity=\".8\"/><circle cx=\"170\" cy=\"510\" r=\"36\" fill=\"#C8B79E\" opacity=\".8\"/></svg>"
+  },
+  {
+   "id": "nonroutine",
+   "layout": "cards",
+   "title": "Routine, non-routine and emergency work",
+   "cards": [
+    [
+     "Routine",
+     "Normal operation, repeated every day or shift"
+    ],
+    [
+     "Non-routine",
+     "Maintenance, breakdowns, cleaning, start-up and shutdown"
+    ],
+    [
+     "Emergency",
+     "Fire, spills, gas release, rescue, medical evacuation"
+    ],
+    [
+     "Why it matters",
+     "Non-routine work needs its own hazards and controls"
+    ]
+   ],
+   "notes": "HSE: take account of non-routine operations, such as maintenance, cleaning or changes in production cycles. OSHA Recommended Practices: identify hazards associated with emergency and non-routine situations.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"260\" width=\"200\" height=\"280\" rx=\"20\" fill=\"#9AA9B8\"/><rect x=\"90\" y=\"300\" width=\"140\" height=\"90\" rx=\"10\" fill=\"#0E2F56\"/><path d=\"M150 300 l20 40 h-14 l10 40 l-30 -50 h14 z\" fill=\"#F5A623\"/><rect x=\"250\" y=\"420\" width=\"30\" height=\"120\" fill=\"#9AA9B8\"/><g transform=\"translate(380,540) scale(1.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M300 200 a50 50 0 1 1 0 1\" stroke=\"#F5A623\" stroke-width=\"10\" fill=\"none\"/><path d=\"M300 180 v30 M300 222 v6\" stroke=\"#081B33\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M470 540 h90 v-30 h-90 z\" fill=\"#F5A623\"/><path d=\"M480 510 l30 -60 l30 60\" fill=\"#F28C28\"/></svg>"
+  },
+  {
+   "id": "who",
+   "layout": "bullets",
+   "title": "Who might be harmed — and how?",
+   "items": [
+    "Workers doing the job and people working nearby",
+    "Contractors, visitors, drivers and members of the public",
+    "New, young, migrant or inexperienced workers",
+    "New and expectant mothers; people with disabilities"
+   ],
+   "notes": "HSE: think about how employees, contractors, visitors or members of the public might be harmed, with particular attention to young workers, migrant workers, new or expectant mothers and people with disabilities.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(110,540) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(230,540) scale(0.8)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(350,540)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#22B38F\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/></g><g transform=\"translate(470,540)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#081B33\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#0E2F56\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><rect x=\"-40\" y=\"-110\" width=\"26\" height=\"36\" rx=\"4\" fill=\"#F5A623\"/></g></svg>"
+  },
+  {
+   "id": "human",
+   "layout": "cards",
+   "title": "Human and organisational factors",
+   "cards": [
+    [
+     "People",
+     "Competence, fatigue, workload, language, experience"
+    ],
+    [
+     "Task",
+     "Time pressure, complexity, unclear instructions"
+    ],
+    [
+     "Organisation",
+     "Supervision, shift patterns, staffing, communication"
+    ],
+    [
+     "Design",
+     "Equipment that is awkward to use invites shortcuts"
+    ]
+   ],
+   "notes": "Include how work is organised, not only physical hazards. Ask workers what makes the job harder than it should be."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "The assessment for a pump covers normal operation only. What is missing?",
+   "a": "Non-routine and emergency work: maintenance, cleaning, start-up, shutdown, leaks and rescue. These need their own hazards and controls.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Evaluating risk",
+   "num": "03",
+   "notes": ""
+  },
+  {
+   "id": "two-questions",
+   "layout": "cards",
+   "title": "Two questions for every hazard",
+   "cards": [
+    [
+     "How likely?",
+     "How often are people exposed, and how likely is harm with the current controls?"
+    ],
+    [
+     "How bad?",
+     "What is the most credible serious outcome: first aid, lost time, fatality?"
+    ],
+    [
+     "Existing controls",
+     "Judge the risk with the controls that are really in place and working"
+    ],
+    [
+     "Result",
+     "The combination tells you how urgently further action is needed"
+    ]
+   ],
+   "notes": "HSE: decide how likely it is that someone could be harmed and how serious it could be. OSHA 3071 asks: what are the consequences, and how likely is it that the hazard will occur?"
+  },
+  {
+   "id": "matrix",
+   "layout": "bullets",
+   "title": "Example: a 5 × 5 risk matrix",
+   "items": [
+    "Likelihood on one axis, severity on the other",
+    "Each cell gives a risk level: low, medium, high",
+    "The level decides who must approve and how fast to act",
+    "Scales differ between companies — use your client's matrix"
+   ],
+   "notes": "A risk matrix is a common tool but there is no single standard matrix. This example is for illustration only; always use the matrix in your client's or company's procedure.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"130\" y=\"430\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"214\" y=\"430\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"298\" y=\"430\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"382\" y=\"430\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"466\" y=\"430\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F28C28\"/><rect x=\"130\" y=\"346\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"214\" y=\"346\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"298\" y=\"346\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"382\" y=\"346\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F28C28\"/><rect x=\"466\" y=\"346\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><rect x=\"130\" y=\"262\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"214\" y=\"262\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"298\" y=\"262\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F28C28\"/><rect x=\"382\" y=\"262\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><rect x=\"466\" y=\"262\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><rect x=\"130\" y=\"178\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"214\" y=\"178\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F28C28\"/><rect x=\"298\" y=\"178\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><rect x=\"382\" y=\"178\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><rect x=\"466\" y=\"178\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><rect x=\"130\" y=\"94\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F28C28\"/><rect x=\"214\" y=\"94\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><rect x=\"298\" y=\"94\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><rect x=\"382\" y=\"94\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><rect x=\"466\" y=\"94\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><path d=\"M110 520 H560\" stroke=\"#0E2F56\" stroke-width=\"8\"/><path d=\"M110 520 V80\" stroke=\"#0E2F56\" stroke-width=\"8\"/><path d=\"M545 506 l20 14 l-20 14 z M96 96 l14 -20 l14 20 z\" fill=\"#0E2F56\"/></svg>"
+  },
+  {
+   "id": "matrix-example",
+   "layout": "table",
+   "title": "Example matrix scales (illustration only)",
+   "head": [
+    "Score",
+    "Likelihood",
+    "Severity"
+   ],
+   "rows": [
+    [
+     "1",
+     "Very unlikely",
+     "First aid only"
+    ],
+    [
+     "2",
+     "Unlikely",
+     "Medical treatment"
+    ],
+    [
+     "3",
+     "Possible",
+     "Lost-time injury"
+    ],
+    [
+     "4",
+     "Likely",
+     "Permanent disability"
+    ],
+    [
+     "5",
+     "Very likely",
+     "Fatality"
+    ]
+   ],
+   "notes": "Illustrative scales only. Real matrices also cover environment, assets and reputation and use defined frequency bands. Use your organisation's approved matrix."
+  },
+  {
+   "id": "pitfalls",
+   "layout": "bullets",
+   "title": "Common mistakes when rating risk",
+   "items": [
+    "Rating the 'usual' outcome instead of the credible worst case",
+    "Counting controls that are planned but not yet in place",
+    "Lowering the score so the job can go ahead",
+    "One person rating alone, without the people who do the work",
+    "Treating the number as the answer instead of the controls"
+   ],
+   "notes": "A risk score supports judgement; it does not replace it."
+  },
+  {
+   "id": "practicable",
+   "layout": "statement",
+   "title": "Reduce risk as far as is reasonably practicable",
+   "sub": "Balance the level of risk against the measures needed to control it in money, time or trouble. You need not act only where the measure would be grossly disproportionate to the risk.",
+   "notes": "Source: HSE, steps needed to manage risk (balancing risk against money, time or trouble) and INDG163 (no action needed if grossly disproportionate). Apply your national law."
+  },
+  {
+   "id": "residual",
+   "layout": "cards",
+   "title": "Residual risk and priorities",
+   "cards": [
+    [
+     "Residual risk",
+     "The risk that remains after the planned controls are in place"
+    ],
+    [
+     "Acceptable?",
+     "If not, add controls, change the method or do not do the job"
+    ],
+    [
+     "Priorities",
+     "Act first on the highest risks and those affecting most people"
+    ],
+    [
+     "Interim measures",
+     "If a full fix takes time, put temporary controls in place now"
+    ]
+   ],
+   "notes": "OSHA Recommended Practices: characterise the nature of identified hazards, identify interim control measures and prioritise the hazards for control; use interim controls while longer-term solutions are developed (osha.gov/safety-management)."
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "A team rates a lifting task 'low risk' because a new barrier is ordered. Is that right?",
+   "a": "No. Rate the risk with controls that are actually in place. Until the barrier is installed, it cannot reduce the rating.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Controlling risk: the hierarchy of controls",
+   "num": "04",
+   "notes": ""
+  },
+  {
+   "id": "hierarchy",
+   "layout": "steps",
+   "title": "The hierarchy of controls — most effective first",
+   "steps": [
+    [
+     "Eliminate",
+     "Physically remove the hazard"
+    ],
+    [
+     "Substitute",
+     "Replace it with something less hazardous"
+    ],
+    [
+     "Engineering",
+     "Isolate people from the hazard"
+    ],
+    [
+     "Administrative",
+     "Change the way people work"
+    ]
+   ],
+   "notes": "Source: NIOSH Hierarchy of Controls (cdc.gov/niosh/hierarchy-of-controls): elimination, substitution, engineering controls, administrative controls, PPE — the preferred order of action based on general effectiveness. PPE follows on the next slide.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"40.0\" y=\"90\" width=\"520\" height=\"80\" rx=\"12\" fill=\"#22B38F\"/><rect x=\"80.0\" y=\"182\" width=\"440\" height=\"80\" rx=\"12\" fill=\"#22B38F\"/><rect x=\"120.0\" y=\"274\" width=\"360\" height=\"80\" rx=\"12\" fill=\"#F5A623\"/><rect x=\"160.0\" y=\"366\" width=\"280\" height=\"80\" rx=\"12\" fill=\"#F28C28\"/><rect x=\"200.0\" y=\"458\" width=\"200\" height=\"80\" rx=\"12\" fill=\"#D64545\"/><circle cx=\"300\" cy=\"130\" r=\"22\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"8\"/><path d=\"M284 146 L316 114\" stroke=\"#FFFFFF\" stroke-width=\"8\"/><path d=\"M280 222 h40 M300 208 l20 14 l-20 14\" stroke=\"#FFFFFF\" stroke-width=\"8\" fill=\"none\"/><rect x=\"282\" y=\"300\" width=\"36\" height=\"28\" rx=\"4\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"7\"/><rect x=\"284\" y=\"388\" width=\"32\" height=\"40\" rx=\"4\" fill=\"#FFFFFF\"/><path d=\"M280 492 A20 16 0 0 1 320 492 Z\" fill=\"#FFFFFF\"/><rect x=\"276\" y=\"490\" width=\"48\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></svg>"
+  },
+  {
+   "id": "ppe-last",
+   "layout": "statement",
+   "title": "PPE is the last line of defence",
+   "sub": "Personal protective equipment protects only the wearer and only when it is worn correctly. Do not rely on PPE alone when other effective controls are available.",
+   "notes": "NIOSH: employers should not rely on PPE alone to control hazards when other effective control options are available; administrative controls and PPE require significant and ongoing effort by workers and supervisors."
+  },
+  {
+   "id": "examples",
+   "layout": "table",
+   "title": "The hierarchy in practice",
+   "head": [
+    "Level",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Eliminate",
+     "Assemble at ground level, then lift into place"
+    ],
+    [
+     "Substitute",
+     "Water-based paint instead of solvent-based"
+    ],
+    [
+     "Engineering",
+     "Guards, local exhaust ventilation, guardrails"
+    ],
+    [
+     "Administrative",
+     "Permits, procedures, signs, training, rotation"
+    ],
+    [
+     "PPE",
+     "Harness, respirator, gloves, hearing protection"
+    ]
+   ],
+   "notes": "Ask learners for one example at each level from their own site."
+  },
+  {
+   "id": "engineering",
+   "layout": "bullets",
+   "title": "Why higher controls are better",
+   "items": [
+    "They work without relying on people remembering",
+    "They protect everyone in the area, not just one person",
+    "They are easier to check during inspections",
+    "Lower controls need constant supervision to stay effective"
+   ],
+   "notes": "NIOSH: elimination, substitution and engineering controls are more effective because they control exposures without significant human interaction (cdc.gov/niosh/hierarchy-of-controls).",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"300\" width=\"260\" height=\"240\" rx=\"10\" fill=\"#9AA9B8\"/><circle cx=\"210\" cy=\"410\" r=\"70\" fill=\"#0E2F56\"/><circle cx=\"210\" cy=\"410\" r=\"20\" fill=\"#F5A623\"/><rect x=\"70\" y=\"290\" width=\"280\" height=\"250\" rx=\"10\" fill=\"none\" stroke=\"#22B38F\" stroke-width=\"10\"/><path d=\"M90 300 V530\" stroke=\"#22B38F\" stroke-width=\"4\" opacity=\".6\"/><path d=\"M120 300 V530\" stroke=\"#22B38F\" stroke-width=\"4\" opacity=\".6\"/><path d=\"M150 300 V530\" stroke=\"#22B38F\" stroke-width=\"4\" opacity=\".6\"/><path d=\"M180 300 V530\" stroke=\"#22B38F\" stroke-width=\"4\" opacity=\".6\"/><path d=\"M210 300 V530\" stroke=\"#22B38F\" stroke-width=\"4\" opacity=\".6\"/><path d=\"M240 300 V530\" stroke=\"#22B38F\" stroke-width=\"4\" opacity=\".6\"/><path d=\"M270 300 V530\" stroke=\"#22B38F\" stroke-width=\"4\" opacity=\".6\"/><path d=\"M300 300 V530\" stroke=\"#22B38F\" stroke-width=\"4\" opacity=\".6\"/><path d=\"M330 300 V530\" stroke=\"#22B38F\" stroke-width=\"4\" opacity=\".6\"/><path d=\"M380 200 h120 v60 h-40 v280\" stroke=\"#9AA9B8\" stroke-width=\"26\" fill=\"none\"/><rect x=\"360\" y=\"170\" width=\"70\" height=\"60\" rx=\"8\" fill=\"#0E2F56\"/><g transform=\"translate(510,540) scale(0.9)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "combine",
+   "layout": "cards",
+   "title": "Combine controls — and check them",
+   "cards": [
+    [
+     "Layers",
+     "Most high risks need several controls working together"
+    ],
+    [
+     "Specific",
+     "Write 'guardrail on open edge of deck 3', not 'take care'"
+    ],
+    [
+     "Owner and date",
+     "Every action needs a name and a deadline"
+    ],
+    [
+     "New hazards",
+     "Check that a control does not create a new hazard"
+    ]
+   ],
+   "notes": "OSHA Recommended Practices, Hazard Prevention and Control: select controls using the hierarchy, follow up to confirm they are effective, and verify the hazard control plan at least annually and when conditions, processes or equipment change."
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "Workers are exposed to dust when cutting. The plan says 'wear dust masks'. Is that the best control?",
+   "a": "Not on its own. First look at eliminating or substituting the task, then engineering controls such as on-tool extraction or water suppression; masks protect only the remaining exposure.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Task-level assessment: JHA and point-of-work checks",
+   "num": "05",
+   "notes": ""
+  },
+  {
+   "id": "jha-what",
+   "layout": "statement",
+   "title": "A job hazard analysis looks at one task, step by step",
+   "sub": "It focuses on the relationship between the worker, the task, the tools and the work environment, to find hazards before they cause harm.",
+   "notes": "Source: OSHA Publication 3071, Job Hazard Analysis (osha.gov)."
+  },
+  {
+   "id": "jha-priority",
+   "layout": "bullets",
+   "title": "Which jobs need a JHA first?",
+   "items": [
+    "Jobs with the highest injury or illness rates",
+    "Jobs with the potential to cause severe injury, even without history",
+    "Jobs where one simple human error could cause severe injury",
+    "New jobs and jobs changed by new processes or equipment",
+    "Jobs complex enough to need written instructions"
+   ],
+   "notes": "Source: OSHA 3071, Job Hazard Analysis — priority jobs."
+  },
+  {
+   "id": "jha-steps",
+   "layout": "steps",
+   "title": "How to carry out a JHA",
+   "steps": [
+    [
+     "Involve",
+     "The people who do the job, from the start"
+    ],
+    [
+     "Break down",
+     "List the job steps in order"
+    ],
+    [
+     "Identify",
+     "Hazards for each step"
+    ],
+    [
+     "Control",
+     "Controls for each hazard, using the hierarchy"
+    ]
+   ],
+   "notes": "Based on OSHA 3071: avoid making the breakdown of steps so detailed that it becomes unnecessarily long or so broad that it misses basic steps. HSE: involve your employees as they will usually have good ideas.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"80\" y=\"80\" width=\"440\" height=\"440\" rx=\"20\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"80\" y=\"80\" width=\"440\" height=\"60\" rx=\"20\" fill=\"#0E2F56\"/><rect x=\"105\" y=\"170\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"165\" y=\"180\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#C9D3DE\"/><rect x=\"285\" y=\"180\" width=\"90\" height=\"18\" rx=\"9\" fill=\"#F28C28\" opacity=\".8\"/><rect x=\"395\" y=\"180\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#22B38F\" opacity=\".8\"/><rect x=\"105\" y=\"236\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"165\" y=\"246\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#C9D3DE\"/><rect x=\"285\" y=\"246\" width=\"90\" height=\"18\" rx=\"9\" fill=\"#F5A623\" opacity=\".8\"/><rect x=\"395\" y=\"246\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#22B38F\" opacity=\".8\"/><rect x=\"105\" y=\"302\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"165\" y=\"312\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#C9D3DE\"/><rect x=\"285\" y=\"312\" width=\"90\" height=\"18\" rx=\"9\" fill=\"#F28C28\" opacity=\".8\"/><rect x=\"395\" y=\"312\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#22B38F\" opacity=\".8\"/><rect x=\"105\" y=\"368\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"165\" y=\"378\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#C9D3DE\"/><rect x=\"285\" y=\"378\" width=\"90\" height=\"18\" rx=\"9\" fill=\"#F5A623\" opacity=\".8\"/><rect x=\"395\" y=\"378\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#22B38F\" opacity=\".8\"/><rect x=\"105\" y=\"434\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"165\" y=\"444\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#C9D3DE\"/><rect x=\"285\" y=\"444\" width=\"90\" height=\"18\" rx=\"9\" fill=\"#F28C28\" opacity=\".8\"/><rect x=\"395\" y=\"444\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#22B38F\" opacity=\".8\"/></svg>"
+  },
+  {
+   "id": "jha-questions",
+   "layout": "cards",
+   "title": "Questions to ask at each step",
+   "cards": [
+    [
+     "What can go wrong?",
+     "Struck by, caught in, fall, contact with energy or substances"
+    ],
+    [
+     "What are the consequences?",
+     "How badly could someone be hurt?"
+    ],
+    [
+     "How could it happen?",
+     "What would have to occur for the hazard to cause harm?"
+    ],
+    [
+     "What else contributes?",
+     "Weather, time pressure, tools, people nearby; how likely is it?"
+    ]
+   ],
+   "notes": "Source: OSHA 3071, Job Hazard Analysis: What can go wrong? What are the consequences? How could it arise? What are other contributing factors? How likely is it that the hazard will occur?"
+  },
+  {
+   "id": "point-of-work",
+   "layout": "bullets",
+   "title": "Point-of-work check before you start",
+   "items": [
+    "Has anything changed since the JHA or permit was prepared?",
+    "Are all the controls in place right here, right now?",
+    "Do I have the right tools, PPE and people?",
+    "Do I know what to do if something goes wrong?",
+    "If the answer is no — stop and ask"
+   ],
+   "notes": "Many companies call this a last-minute risk assessment or take-5. It does not replace the JHA; it confirms the JHA still fits the conditions.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(170,540) scale(1.3)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"20\" y=\"-176\" width=\"14\" height=\"60\" rx=\"7\" fill=\"#F28C28\" transform=\"rotate(20 27 -120)\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"300\" y=\"200\" width=\"220\" height=\"140\" rx=\"16\" fill=\"#D64545\"/><rect x=\"330\" y=\"240\" width=\"160\" height=\"60\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"350\" y=\"262\" width=\"120\" height=\"16\" rx=\"8\" fill=\"#D64545\"/><path d=\"M260 230 Q280 200 300 230\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\"/><path d=\"M360 540 l40 -80 l40 80 z\" fill=\"#F5A623\"/><path d=\"M450 540 l40 -80 l40 80 z\" fill=\"#F5A623\"/></svg>"
+  },
+  {
+   "id": "toolbox",
+   "layout": "cards",
+   "title": "From paper to people",
+   "cards": [
+    [
+     "Toolbox talk",
+     "Brief every worker on the hazards and controls before the job"
+    ],
+    [
+     "Permit link",
+     "High-risk work: the assessment is attached to the permit"
+    ],
+    [
+     "Sign-on",
+     "Workers confirm they understand the controls"
+    ],
+    [
+     "Stop work",
+     "Anyone can stop the job if controls are missing"
+    ]
+   ],
+   "notes": "An assessment protects nobody if the people doing the job have not been told what it says."
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "The JHA was written for dry weather. It starts to rain heavily. What should the team do?",
+   "a": "Stop and review. New conditions bring new hazards — slippery access, electrical risk, poor visibility. Update the JHA before continuing.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — Recording, communicating and reviewing",
+   "num": "06",
+   "notes": ""
+  },
+  {
+   "id": "record",
+   "layout": "bullets",
+   "title": "What a good record shows",
+   "items": [
+    "The task or area, the hazards and who might be harmed",
+    "The existing controls and the risk level",
+    "Further actions, with an owner and a target date",
+    "Who took part in the assessment and when",
+    "Written in plain language that workers can use"
+   ],
+   "notes": "HSE: if you employ 5 or more people, you must record your significant findings — the hazards, how people might be harmed and the controls in place."
+  },
+  {
+   "id": "review",
+   "layout": "cards",
+   "title": "When to review the assessment",
+   "cards": [
+    [
+     "Change",
+     "New equipment, substances, procedures, people or location"
+    ],
+    [
+     "Events",
+     "After an incident, near miss or ill-health case"
+    ],
+    [
+     "Feedback",
+     "When workers report a problem or a control is not working"
+    ],
+    [
+     "Regularly",
+     "At the interval set by your management system"
+    ]
+   ],
+   "notes": "HSE: review the controls to make sure they are working, including after changes in staff, process, substances or equipment, accidents or near misses, or when workers spot a problem. OSHA 3071: review the JHA periodically, particularly if an illness or injury occurs on that job.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><circle cx=\"300\" cy=\"110\" r=\"62\" fill=\"#0E2F56\"/><circle cx=\"412\" cy=\"146\" r=\"10\" fill=\"#081B33\"/><circle cx=\"481\" cy=\"241\" r=\"62\" fill=\"#F5A623\"/><circle cx=\"481\" cy=\"359\" r=\"10\" fill=\"#081B33\"/><circle cx=\"412\" cy=\"454\" r=\"62\" fill=\"#22B38F\"/><circle cx=\"300\" cy=\"490\" r=\"10\" fill=\"#081B33\"/><circle cx=\"188\" cy=\"454\" r=\"62\" fill=\"#F28C28\"/><circle cx=\"119\" cy=\"359\" r=\"10\" fill=\"#081B33\"/><circle cx=\"119\" cy=\"241\" r=\"62\" fill=\"#9AA9B8\"/><circle cx=\"188\" cy=\"146\" r=\"10\" fill=\"#081B33\"/><circle cx=\"300\" cy=\"300\" r=\"70\" fill=\"none\" stroke=\"#081B33\" stroke-width=\"10\"/><path d=\"M300 250 V300 L335 320\" stroke=\"#081B33\" stroke-width=\"10\" fill=\"none\"/></svg>"
+  },
+  {
+   "id": "moc",
+   "layout": "statement",
+   "title": "Change is where new hazards hide",
+   "sub": "Before changing plant, materials, procedures or organisation, assess the hazards the change introduces and update the assessments that are affected.",
+   "notes": "ISO 45001 clause 8.1.3 is titled Management of change. HSE lists changes in staff, process, substances or equipment as triggers to review controls."
+  },
+  {
+   "id": "roles",
+   "layout": "cards",
+   "title": "Who does what",
+   "cards": [
+    [
+     "Managers",
+     "Provide resources, competent assessors and time to do it properly"
+    ],
+    [
+     "Supervisors",
+     "Lead task assessments, brief the team, check controls are in place"
+    ],
+    [
+     "Workers",
+     "Take part, report hazards, follow controls, stop unsafe work"
+    ],
+    [
+     "HSE advisers",
+     "Support, coach and challenge; they do not own the risk"
+    ]
+   ],
+   "notes": "ISO 45001 clause 5.4 is titled Consultation and participation of workers. HSE: involve your employees as they will usually have good ideas."
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "A risk assessment for a workshop is three years old. A new grinder was installed last month. Is the assessment still valid?",
+   "a": "No. A significant change requires review. Assess the new grinder's hazards and update the assessment and the briefings.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Golden rules for hazard identification and risk assessment",
+   "items": [
+    "Look at the work as it is really done",
+    "Involve the people who do the job",
+    "Include non-routine and emergency work",
+    "Think health as well as safety",
+    "Rate risk with real, working controls",
+    "Eliminate first, PPE last",
+    "Make every action specific, owned and dated",
+    "Brief the team before the job",
+    "Stop and review when anything changes",
+    "Keep it simple — and use it"
+   ],
+   "notes": "Summarise the course with the golden rules."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "A risk assessment is only as good as the controls it puts in place",
+   "sub": "Find the hazards, judge the risk honestly, control it from the top of the hierarchy and keep it alive as the work changes.",
+   "notes": "Close the content part of the course."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Final exam",
+   "items": [
+    "20 questions chosen at random from the course question bank",
+    "Multiple choice: one correct answer per question",
+    "30 minutes; pass mark 80% (16 of 20)",
+    "Two attempts; review the course before the second attempt",
+    "Successful candidates receive a numbered certificate of completion"
+   ],
+   "notes": "Explain the exam rules."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you — see it, assess it, control it",
+   "sub": "Open the Exam tab to start your 20-question final exam.",
+   "notes": "Close the session and open the exam."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "Which statement best describes a hazard?",
+   "o": [
+    "The chance that someone is harmed",
+    "A record of an incident",
+    "A control measure",
+    "Something that may cause harm"
+   ],
+   "a": 3,
+   "why": "HSE: think about what may cause harm — these are called hazards. OSHA 3071: a hazard is the potential for harm."
+  },
+  {
+   "part": 1,
+   "q": "OSHA's Recommended Practices describe risk as the product of…",
+   "o": [
+    "cost and time",
+    "training and supervision",
+    "hazard and exposure",
+    "PPE and procedures"
+   ],
+   "a": 2,
+   "why": "OSHA: risk is the product of hazard and exposure."
+  },
+  {
+   "part": 1,
+   "q": "Which statement best describes risk?",
+   "o": [
+    "Any dangerous substance",
+    "How likely it is that someone could be harmed and how serious it could be",
+    "A written procedure",
+    "The number of workers on site"
+   ],
+   "a": 1,
+   "why": "HSE assesses risk by how likely harm is and how serious it could be."
+  },
+  {
+   "part": 1,
+   "q": "A drum of solvent in a locked, ventilated store is…",
+   "o": [
+    "still a hazard, with reduced risk",
+    "no longer a hazard",
+    "a risk but not a hazard",
+    "only a hazard if it leaks"
+   ],
+   "a": 0,
+   "why": "Controls reduce the risk; the substance remains a hazard."
+  },
+  {
+   "part": 1,
+   "q": "Which is a health hazard rather than a safety hazard?",
+   "o": [
+    "An open edge",
+    "A reversing vehicle",
+    "An unguarded machine",
+    "Long-term exposure to noise"
+   ],
+   "a": 3,
+   "why": "Noise causes long-term harm to health."
+  },
+  {
+   "part": 1,
+   "q": "According to HSE guidance, you must record the significant findings of your risk assessment if you employ…",
+   "o": [
+    "any employees at all",
+    "50 or more people",
+    "5 or more people",
+    "only when an inspector asks"
+   ],
+   "a": 2,
+   "why": "HSE: if you employ 5 or more people, you must record your significant findings."
+  },
+  {
+   "part": 1,
+   "q": "Which ISO 45001 clause covers eliminating hazards and reducing OH&S risks?",
+   "o": [
+    "4.3",
+    "8.1.2",
+    "7.4",
+    "10.2"
+   ],
+   "a": 1,
+   "why": "Clause 8.1.2 is Eliminating hazards and reducing OH&S risks."
+  },
+  {
+   "part": 1,
+   "q": "Which ISO 45001 clause covers hazard identification and assessment of risks?",
+   "o": [
+    "6.1.2",
+    "9.3",
+    "7.5",
+    "5.2"
+   ],
+   "a": 0,
+   "why": "Clause 6.1.2 covers hazard identification and assessment of risks and opportunities."
+  },
+  {
+   "part": 1,
+   "q": "Local law and the client standard differ. Which do you apply?",
+   "o": [
+    "The least costly",
+    "The one the supervisor prefers",
+    "Neither, if ISO 45001 is in place",
+    "The most stringent one"
+   ],
+   "a": 3,
+   "why": "Apply the most stringent requirement."
+  },
+  {
+   "part": 2,
+   "q": "Which is the best way to find out how a job is really done?",
+   "o": [
+    "Read the procedure only",
+    "Ask the purchasing department",
+    "Copy last year's assessment",
+    "Watch the task and talk to the workers doing it"
+   ],
+   "a": 3,
+   "why": "Real work often differs from written procedures."
+  },
+  {
+   "part": 2,
+   "q": "Which record helps identify hazards from past experience?",
+   "o": [
+    "The canteen menu",
+    "The staff holiday plan",
+    "Incident and near-miss reports",
+    "The project logo guide"
+   ],
+   "a": 2,
+   "why": "Incident and near-miss records show what has gone wrong before."
+  },
+  {
+   "part": 2,
+   "q": "Where would you find the hazards of a chemical product?",
+   "o": [
+    "The delivery note",
+    "Its safety data sheet",
+    "The purchase order",
+    "The price list"
+   ],
+   "a": 1,
+   "why": "The safety data sheet describes the hazards and precautions."
+  },
+  {
+   "part": 2,
+   "q": "Which is a non-routine activity?",
+   "o": [
+    "Clearing a blockage in a conveyor",
+    "Daily production on a line",
+    "Walking to the canteen",
+    "Answering e-mails"
+   ],
+   "a": 0,
+   "why": "Maintenance and clearing blockages are non-routine and often high-risk."
+  },
+  {
+   "part": 2,
+   "q": "Why must emergency situations be included in hazard identification?",
+   "o": [
+    "They are rare, so they can be skipped",
+    "Only the fire brigade needs them",
+    "They only matter offshore",
+    "OSHA guidance lists it as an action item, and responses carry their own hazards"
+   ],
+   "a": 3,
+   "why": "OSHA Recommended Practices: identify hazards associated with emergency and non-routine situations."
+  },
+  {
+   "part": 2,
+   "q": "Which group needs particular attention when deciding who might be harmed?",
+   "o": [
+    "Only senior managers",
+    "Only people working at height",
+    "Young workers and new or expectant mothers",
+    "Nobody in particular"
+   ],
+   "a": 2,
+   "why": "HSE asks for particular attention to young workers, migrant workers, new or expectant mothers and people with disabilities."
+  },
+  {
+   "part": 2,
+   "q": "Which is an example of a human factor that increases risk?",
+   "o": [
+    "A guardrail",
+    "Fatigue after a long shift",
+    "A safety data sheet",
+    "Good lighting"
+   ],
+   "a": 1,
+   "why": "Fatigue reduces attention and increases errors."
+  },
+  {
+   "part": 2,
+   "q": "Which 'energy' prompt would identify a falling-object hazard?",
+   "o": [
+    "Gravity",
+    "Chemical",
+    "Electrical",
+    "Sound"
+   ],
+   "a": 0,
+   "why": "Gravity covers falls of people and objects."
+  },
+  {
+   "part": 2,
+   "q": "Why are long-term health hazards easy to miss?",
+   "o": [
+    "They are never serious",
+    "They only affect office staff",
+    "They are covered by PPE automatically",
+    "The harm is often delayed and not visible on the day"
+   ],
+   "a": 3,
+   "why": "Health effects such as hearing loss develop over time."
+  },
+  {
+   "part": 2,
+   "q": "Who should take part in identifying hazards for a task?",
+   "o": [
+    "Only the HSE adviser",
+    "Only the client",
+    "The people who do the work, with their supervisor",
+    "Only the manager who signs it"
+   ],
+   "a": 2,
+   "why": "Workers know the task best. HSE: involve your employees as they will usually have good ideas."
+  },
+  {
+   "part": 3,
+   "q": "Which two elements are combined to evaluate risk?",
+   "o": [
+    "Cost and time",
+    "Height and weight",
+    "Likelihood and severity",
+    "Number of workers and shift length"
+   ],
+   "a": 2,
+   "why": "Risk is evaluated from likelihood and severity."
+  },
+  {
+   "part": 3,
+   "q": "When rating a risk, which controls should you count?",
+   "o": [
+    "Controls planned for next month",
+    "Controls that are actually in place and working",
+    "Controls in a different project",
+    "All controls in the procedure, whether used or not"
+   ],
+   "a": 1,
+   "why": "Only controls really in place reduce the risk today."
+  },
+  {
+   "part": 3,
+   "q": "Which severity should you consider?",
+   "o": [
+    "The credible worst outcome",
+    "The least serious outcome",
+    "Only financial loss",
+    "The outcome the client prefers"
+   ],
+   "a": 0,
+   "why": "Consider the most credible serious outcome."
+  },
+  {
+   "part": 3,
+   "q": "What is true about risk matrices?",
+   "o": [
+    "There is one international standard matrix",
+    "They replace the need for controls",
+    "They are only used offshore",
+    "Scales differ between companies; use your organisation's approved matrix"
+   ],
+   "a": 3,
+   "why": "No single matrix is standard; use the approved one."
+  },
+  {
+   "part": 3,
+   "q": "What does 'reasonably practicable' mean in UK guidance?",
+   "o": [
+    "Do only what is cheap",
+    "Do whatever the worker wants",
+    "Balance the risk against the money, time or trouble of control; act unless grossly disproportionate",
+    "Eliminate every hazard regardless of cost"
+   ],
+   "a": 2,
+   "why": "HSE: balance the risk against money, time or trouble; no action is needed only if it would be grossly disproportionate."
+  },
+  {
+   "part": 3,
+   "q": "What is residual risk?",
+   "o": [
+    "The risk before any controls",
+    "The risk that remains after controls are in place",
+    "The risk to the environment only",
+    "The risk of paperwork errors"
+   ],
+   "a": 1,
+   "why": "Residual risk remains after controls are applied."
+  },
+  {
+   "part": 3,
+   "q": "The residual risk of a task is still unacceptable. What should happen?",
+   "o": [
+    "Add controls, change the method or do not do the job",
+    "Start the job and watch carefully",
+    "Lower the score",
+    "Ask the workers to sign a waiver"
+   ],
+   "a": 0,
+   "why": "Unacceptable risk needs more control or a different method."
+  },
+  {
+   "part": 3,
+   "q": "A permanent fix will take three months. What should be done now?",
+   "o": [
+    "Nothing until the fix arrives",
+    "Stop recording the hazard",
+    "Transfer the workers' risk to a contractor",
+    "Put interim controls in place"
+   ],
+   "a": 3,
+   "why": "Interim measures protect people until the permanent control is installed."
+  },
+  {
+   "part": 3,
+   "q": "Which is a common mistake in risk rating?",
+   "o": [
+    "Involving workers",
+    "Using the approved matrix",
+    "Lowering the score so the job can go ahead",
+    "Considering the credible worst case"
+   ],
+   "a": 2,
+   "why": "Manipulating the score defeats the purpose of the assessment."
+  },
+  {
+   "part": 3,
+   "q": "Which hazards should be dealt with first?",
+   "o": [
+    "The cheapest to fix",
+    "The highest risks and those affecting most people",
+    "Those found most recently",
+    "Those in the office"
+   ],
+   "a": 1,
+   "why": "Prioritise by risk level and number of people exposed."
+  },
+  {
+   "part": 4,
+   "q": "What is the correct order of the hierarchy of controls?",
+   "o": [
+    "PPE, administrative, engineering, substitution, elimination",
+    "Elimination, substitution, engineering, administrative, PPE",
+    "Engineering, elimination, PPE, substitution, administrative",
+    "Administrative, PPE, elimination, engineering, substitution"
+   ],
+   "a": 1,
+   "why": "NIOSH lists elimination first and PPE last, in order of general effectiveness."
+  },
+  {
+   "part": 4,
+   "q": "Which is an example of elimination?",
+   "o": [
+    "Assembling a structure at ground level instead of at height",
+    "Wearing a harness",
+    "A safety sign",
+    "Job rotation"
+   ],
+   "a": 0,
+   "why": "Removing the need to work at height eliminates the hazard."
+  },
+  {
+   "part": 4,
+   "q": "Which is an example of substitution?",
+   "o": [
+    "Fitting a machine guard",
+    "Issuing gloves",
+    "Writing a procedure",
+    "Using water-based paint instead of solvent-based paint"
+   ],
+   "a": 3,
+   "why": "Replacing a hazardous product with a less hazardous one is substitution."
+  },
+  {
+   "part": 4,
+   "q": "Local exhaust ventilation is which type of control?",
+   "o": [
+    "Administrative",
+    "PPE",
+    "Engineering",
+    "Elimination"
+   ],
+   "a": 2,
+   "why": "Engineering controls isolate people from the hazard."
+  },
+  {
+   "part": 4,
+   "q": "A permit to work is which type of control?",
+   "o": [
+    "Engineering",
+    "Administrative",
+    "Substitution",
+    "Elimination"
+   ],
+   "a": 1,
+   "why": "Permits change the way people work; they are administrative."
+  },
+  {
+   "part": 4,
+   "q": "Why is PPE the last line of defence?",
+   "o": [
+    "It protects only the wearer and only when worn correctly",
+    "It is too expensive",
+    "It is never effective",
+    "It is not allowed by law"
+   ],
+   "a": 0,
+   "why": "PPE depends on correct use and protects only one person."
+  },
+  {
+   "part": 4,
+   "q": "Why are engineering controls generally better than administrative controls?",
+   "o": [
+    "They are always cheaper",
+    "They need no maintenance",
+    "They remove the hazard completely",
+    "They do not rely on people remembering to follow them"
+   ],
+   "a": 3,
+   "why": "NIOSH: engineering controls are more effective because they control exposures without significant human interaction."
+  },
+  {
+   "part": 4,
+   "q": "Which control description is best?",
+   "o": [
+    "Take care near the edge",
+    "Be safe",
+    "Guardrail with toe board on the open edge of deck 3 before work starts",
+    "Use common sense"
+   ],
+   "a": 2,
+   "why": "Controls must be specific and checkable."
+  },
+  {
+   "part": 4,
+   "q": "After choosing a new control, what else should you check?",
+   "o": [
+    "That it is the cheapest available",
+    "That it does not create a new hazard",
+    "That nobody needs training",
+    "Nothing else"
+   ],
+   "a": 1,
+   "why": "New controls can introduce new hazards."
+  },
+  {
+   "part": 4,
+   "q": "Workers are exposed to silica dust when cutting. Which control should be considered before dust masks?",
+   "o": [
+    "On-tool extraction or water suppression",
+    "A warning sign",
+    "Shorter breaks",
+    "A toolbox talk only"
+   ],
+   "a": 0,
+   "why": "Engineering controls rank above PPE."
+  },
+  {
+   "part": 5,
+   "q": "What does a job hazard analysis focus on?",
+   "o": [
+    "The relationship between the worker, the task, the tools and the environment",
+    "The company's finances",
+    "Only the equipment",
+    "Only past incidents"
+   ],
+   "a": 0,
+   "why": "OSHA 3071 describes the JHA in these terms."
+  },
+  {
+   "part": 5,
+   "q": "Which job should get a JHA first according to OSHA 3071?",
+   "o": [
+    "A job nobody has ever been hurt doing and with no severe potential",
+    "Office filing",
+    "A job planned for next year",
+    "A job with high injury rates"
+   ],
+   "a": 3,
+   "why": "Jobs with the highest injury or illness rates come first."
+  },
+  {
+   "part": 5,
+   "q": "Under OSHA 3071, which other job is a priority for a JHA?",
+   "o": [
+    "Jobs done only by managers",
+    "Jobs that are already automated",
+    "A job where one simple human error could cause severe injury",
+    "Jobs with no written procedure needed"
+   ],
+   "a": 2,
+   "why": "Jobs where a simple error could cause severe injury are priorities."
+  },
+  {
+   "part": 5,
+   "q": "Who should be involved when preparing a JHA?",
+   "o": [
+    "Only the purchasing department",
+    "The employees who do the job",
+    "Only the client",
+    "Nobody; the HSE adviser writes it alone"
+   ],
+   "a": 1,
+   "why": "Workers know the job best. HSE: involve your employees as they will usually have good ideas."
+  },
+  {
+   "part": 5,
+   "q": "How detailed should JHA steps be?",
+   "o": [
+    "Not so broad that hazards are missed, nor so detailed that it becomes unusable",
+    "One step for the whole job",
+    "As many steps as possible",
+    "Detail does not matter"
+   ],
+   "a": 0,
+   "why": "OSHA 3071 warns against steps that are too broad or too detailed."
+  },
+  {
+   "part": 5,
+   "q": "Which question is asked for each JHA step?",
+   "o": [
+    "Who will pay?",
+    "When is the next holiday?",
+    "Which supplier is cheapest?",
+    "What can go wrong?"
+   ],
+   "a": 3,
+   "why": "What can go wrong is the core JHA question."
+  },
+  {
+   "part": 5,
+   "q": "What is the purpose of a point-of-work check before starting?",
+   "o": [
+    "To replace the JHA",
+    "To record attendance",
+    "To confirm the JHA and controls still fit the actual conditions",
+    "To approve overtime"
+   ],
+   "a": 2,
+   "why": "It confirms nothing has changed and controls are in place."
+  },
+  {
+   "part": 5,
+   "q": "Heavy rain starts during a job assessed for dry weather. What should happen?",
+   "o": [
+    "Continue — the JHA is approved",
+    "Stop and review the JHA for new hazards",
+    "Work faster to finish before it gets worse",
+    "Ignore it if PPE is worn"
+   ],
+   "a": 1,
+   "why": "Changed conditions require the assessment to be reviewed."
+  },
+  {
+   "part": 6,
+   "q": "What should a risk assessment record include?",
+   "o": [
+    "Only the signature of the manager",
+    "Hazards, who might be harmed, controls, risk level and actions with owners and dates",
+    "Only a risk score",
+    "Only the PPE list"
+   ],
+   "a": 1,
+   "why": "Records show hazards, people at risk, controls and actions."
+  },
+  {
+   "part": 6,
+   "q": "Which event should trigger a review of a risk assessment?",
+   "o": [
+    "A new grinder is installed",
+    "The office is repainted the same colour",
+    "A worker's birthday",
+    "Nothing — reviews are not needed"
+   ],
+   "a": 0,
+   "why": "Significant change requires review."
+  },
+  {
+   "part": 6,
+   "q": "After a near miss, the risk assessment should be…",
+   "o": [
+    "left unchanged",
+    "deleted",
+    "rated higher without changing controls",
+    "reviewed to see if controls failed or hazards were missed"
+   ],
+   "a": 3,
+   "why": "Incidents and near misses are triggers for review."
+  },
+  {
+   "part": 6,
+   "q": "Which ISO 45001 clause is titled Management of change?",
+   "o": [
+    "4.1",
+    "9.2",
+    "8.1.3",
+    "10.1"
+   ],
+   "a": 2,
+   "why": "Clause 8.1.3 is Management of change."
+  },
+  {
+   "part": 6,
+   "q": "Who owns the risk of a task?",
+   "o": [
+    "The HSE adviser alone",
+    "Line management and the people doing the work, supported by HSE",
+    "The client only",
+    "Nobody, once it is assessed"
+   ],
+   "a": 1,
+   "why": "HSE advisers support; line management owns the risk."
+  },
+  {
+   "part": 6,
+   "q": "What is the main sign that a risk assessment is working?",
+   "o": [
+    "Its controls are in place and the workers know them",
+    "It is long and detailed",
+    "It has many signatures",
+    "It is stored safely in a folder"
+   ],
+   "a": 0,
+   "why": "An assessment is useful only if its controls are implemented and understood."
+  }
+ ]
+}
