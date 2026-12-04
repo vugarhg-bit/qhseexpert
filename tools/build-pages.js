@@ -5,8 +5,8 @@ const ROOT = path.resolve(__dirname, ".."), SITE = "https://qhseexpert.com";
 const html = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
 const block = html.slice(html.indexOf("/* ===== CONTENT"), html.indexOf("/* ===== END CONTENT"));
 const ctx = {}; vm.createContext(ctx);
-vm.runInContext(block + "\n;this.D={UI,SERVICES,KITS,UPDATES,EPISODES,ARTICLES,DOCS};", ctx);
-const { UI, SERVICES, KITS, UPDATES, EPISODES, ARTICLES, DOCS } = ctx.D;
+vm.runInContext(block + "\n;this.D={UI,SERVICES,KITS,UPDATES,EPISODES,ARTICLES,DOCS,JOBS:typeof JOBS!==\"undefined\"?JOBS:[],JOBS_L:typeof JOBS_L!==\"undefined\"?JOBS_L:{},JOBS_UPDATED:typeof JOBS_UPDATED!==\"undefined\"?JOBS_UPDATED:\"\"};", ctx);
+const { UI, SERVICES, KITS, UPDATES, EPISODES, ARTICLES, DOCS, JOBS, JOBS_L, JOBS_UPDATED } = ctx.D;
 const LANGS = ["en", "az", "ru"], PFX = { en: "", az: "/az", ru: "/ru" };
 const WA = "https://wa.me/994506287731";
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -33,7 +33,7 @@ function page({ lang, rel, title, desc, body, alt, ld, crumbs }) {
 }
 const ORG = { "@type": "ProfessionalService", name: "QHSE Expert", url: SITE, telephone: "+994506287731", email: "vhasannov@hotmail.com", areaServed: "Worldwide", address: { "@type": "PostalAddress", addressLocality: "Baku", addressCountry: "AZ" } };
 // clean generated dirs
-for (const l of LANGS) for (const d of ["documents", "news", "guides", "kits"]) fs.rmSync(path.join(ROOT, (PFX[l] + "/" + d).replace(/^\//, "")), { recursive: true, force: true });
+for (const l of LANGS) for (const d of ["documents", "news", "guides", "kits", "jobs"]) fs.rmSync(path.join(ROOT, (PFX[l] + "/" + d).replace(/^\//, "")), { recursive: true, force: true });
 for (const lang of LANGS) {
   const t = T[lang], p = PFX[lang], home = [t.home, "/"];
   // documents
@@ -66,6 +66,17 @@ for (const lang of LANGS) {
     page({ lang, rel, title, desc: paras.join(" "), crumbs: [home, [t.guides, "/guides/"], [title.slice(0, 40), rel]],
       ld: [{ "@context": "https://schema.org", "@type": "Article", headline: title.slice(0, 110), datePublished: a.date, author: { "@type": "Person", name: "Vugar Hasanov", jobTitle: "ISO 9001 and ISO 45001 Lead Auditor" }, publisher: { "@type": "Organization", name: "QHSE Expert" }, image: SITE + "/thumb.png" }],
       body: `<h1>${esc(title)}</h1><p class="meta">${esc(a.date)} · ${a.min} ${t.min} · ${t.by}</p>${paras.map(x => `<p>${esc(x)}</p>`).join("")}<h2>${t.useful}</h2><ul class="l">${KITS.map(k => `<li><a href="${p}/kits/${slug(k.name)}/">${esc(t.kitT(k))}</a></li>`).join("")}<li><a href="${p}/documents/">${t.docsT}</a></li><li><a href="${p}/news/">${t.newsT}</a></li></ul><p><a href="${p}/guides/">${t.allGuides} →</a></p>` });
+  }
+  // jobs (owned by the jobs agent): listing page only, links to original postings, no JobPosting markup
+  if (JOBS.length) {
+    const JT = { en: { t: "HSE jobs: HSE, QHSE, QA/QC and environmental vacancies", h: "HSE Jobs", d: n => `${n} open HSE, QHSE, QA/QC and environmental vacancies in Azerbaijan, the Caspian, the Gulf, Europe and Central Asia, updated several times a day.`, apply: "Apply on the original site", upd: "Updated", emp: "Employers: need HSE or QA/QC staff? QHSE Expert helps with HSE recruitment.", disc: "Vacancies are published by third parties. QHSE Expert is not the employer; never pay any fee to apply." },
+      az: { t: "SƏTƏM vakansiyaları: SƏTƏM, QA/QC və ekologiya üzrə iş elanları", h: "SƏTƏM vakansiyaları", d: n => `Azərbaycan, Xəzər regionu, Körfəz, Avropa və Mərkəzi Asiyada ${n} açıq SƏTƏM, QA/QC və ekologiya vakansiyası, gündə bir neçə dəfə yenilənir.`, apply: "Orijinal saytda müraciət edin", upd: "Yenilənib", emp: "İşəgötürənlər: SƏTƏM və ya QA/QC mütəxəssisi lazımdır? QHSE Expert kadr seçimində kömək edir.", disc: "Vakansiyalar üçüncü tərəflər tərəfindən dərc olunur. QHSE Expert işəgötürən deyil; müraciət üçün heç vaxt ödəniş etməyin." },
+      ru: { t: "Вакансии HSE: охрана труда, QHSE, QA/QC и экология", h: "Вакансии HSE", d: n => `${n} открытых вакансий HSE, QHSE, QA/QC и экологов в Азербайджане, на Каспии, в странах Залива, Европе и Центральной Азии. Обновляется несколько раз в день.`, apply: "Откликнуться на сайте", upd: "Обновлено", emp: "Работодателям: нужны специалисты HSE или QA/QC? QHSE Expert поможет с подбором.", disc: "Вакансии размещены третьими сторонами. QHSE Expert не является работодателем; никогда не платите за отклик." } }[lang];
+    const lab = (k, v) => lang === "en" ? v : (((JOBS_L[k] || {})[v] || {})[lang] || v);
+    const js = JOBS.slice().sort((a, b) => (b.posted || "0").localeCompare(a.posted || "0"));
+    const regs = [...new Set(js.map(j => j.region))];
+    const body = `<h1>${JT.h}</h1><p class="meta">${JT.upd}: ${esc(JOBS_UPDATED)} (Baku)</p><p>${esc(JT.d(js.length))}</p>` + regs.map(r => `<h2>${esc(lab("region", r))}</h2><ul class="l">` + js.filter(j => j.region === r).map(j => `<li><b>${esc(j.title)}</b> — ${esc(j.company)}, ${esc(j.location)}${j.country && j.country !== j.location ? ", " + esc(j.country) : ""} · ${esc(lab("type", j.type))}${j.posted ? " · " + esc(j.posted) : ""}<br>${esc(tr(j.summary, lang))} <a href="${esc(j.url)}" rel="nofollow noopener" target="_blank">${JT.apply} ↗</a></li>`).join("") + `</ul>`).join("") + `<p>${JT.emp} <a href="/#contact">${t.contact}</a></p><p class="meta">${JT.disc}</p>`;
+    page({ lang, rel: "/jobs/", title: JT.t, desc: JT.d(js.length), crumbs: [home, [JT.h, "/jobs/"]], body });
   }
   // kits
   for (const k of KITS) {
