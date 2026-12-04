@@ -1093,7 +1093,7 @@ route();
   }
   var started=false, el=document.getElementById('stats');
   function go(){ if(started) return; started=true; run(); }
-  fetch('https://qhseexpert.goatcounter.com/counter/TOTAL.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(v){var n=parseInt(String(v.count||'0').replace(/[^0-9]/g,''),10);if(n>=50){C.visits=n;document.getElementById('stVis').hidden=false;if(started)document.querySelector('[data-k=visits]').textContent=n;}}).catch(function(){});
+  fetch('https://qhseexpert.goatcounter.com/counter/TOTAL.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(v){var n=parseInt(String(v.count||'0').replace(/[^0-9]/g,''),10);if(n>0){C.visits=n;document.getElementById('stVis').hidden=false;if(started)document.querySelector('[data-k=visits]').textContent=n;}}).catch(function(){});
   addEventListener('hashchange',function(){ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:location.pathname+location.hash}); });
   fetch('/training/courses.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(c){C.courses=c.length;C.questions=c.reduce(function(s,x){return s+(x.questions||0)},0)}).catch(function(){}).then(function(){
     if('IntersectionObserver' in window){ new IntersectionObserver(function(es,o){ if(es[0].isIntersecting){ go(); o.disconnect(); } },{threshold:.3}).observe(el); } else go();
