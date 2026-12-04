@@ -120,7 +120,7 @@ main.app{max-width:1200px;margin:auto;padding:28px 16px 60px}
 @media print{#certwrap.unreg,#certwrap.unreg *{visibility:hidden!important}body.app::after{content:"Unregistered certificate preview cannot be printed. Register it at qhseexpert.com.";visibility:visible;position:fixed;top:40%;left:0;right:0;text-align:center;font:700 20px Inter,sans-serif}}
 </style>
 <script data-goatcounter="https://qhseexpert.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script><script src="/assets/cert.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script><script src="/assets/cert.js"></script><script src="/assets/exam-log.js"></script>
 <style>/*THEME2027*/
 :root{--g:#0B0C0E;--o:#FF5B1F;--o2:#FF8A57;--paper:#F3F1EC}
 body,body.app{font-family:Manrope,system-ui,sans-serif;background:var(--paper)}
@@ -173,6 +173,7 @@ input{border-radius:12px!important}
 <div class="field"><label for="fmail">E-mail</label><input id="fmail" type="email" autocomplete="email"></div>
 <button class="btn" id="begin">Start the exam</button>
 <p class="muted" id="startMsg"></p>
+<p class="muted" style="font-size:12.5px">Your name, company, e-mail and exam result are saved by QHSE Expert only to issue and verify certificates. They are never published or shared.</p>
 </div>
 <div id="examRun" hidden>
 <div class="timer"><span id="tleft">30:00</span><span id="answered">0 / 20 answered</span></div>
@@ -224,6 +225,7 @@ document.getElementById("begin").onclick = () => {
   if (name.length < 3 || !/^\S+@\S+\.\S+$/.test(mail)) { msg.textContent = "Please enter your full name and a valid e-mail."; return; }
   if (attempts() >= 2) { msg.textContent = "You have used both attempts. Contact QHSE Expert to arrange a new attempt."; return; }
   store.set("electrical-safety-loto-attempts", attempts() + 1);
+  window.QELog && QELog("start", {code:"QE-LOTO-01", course:"Electrical Safety and Lockout/Tagout (LOTO)", name, company:document.getElementById("fcomp").value.trim(), email:mail, attempt:attempts()});
   paper = [];
   for (const p in PLAN) paper.push(...shuffle(QB.filter(q => q.part == p)).slice(0, PLAN[p]));
   paper = shuffle(paper).map(q => { const idx = shuffle(q.o.map((_, i) => i)); return { q: q.q, o: idx.map(i => q.o[i]), a: idx.indexOf(q.a), why: q.why }; });
@@ -244,6 +246,7 @@ function finish(){
   const name = document.getElementById("fname").value.trim(), comp = document.getElementById("fcomp").value.trim(), mail = document.getElementById("fmail").value.trim();
   const d = new Date(), date = d.toISOString().slice(0, 10);
   const id = "QE-LOTO-01".replace(/-0?\d+$/,"") + "-" + date.replace(/-/g, "") + "-" + Math.random().toString(36).slice(2, 6).toUpperCase();
+  window.QELog && QELog("finish", {code:"QE-LOTO-01", course:"Electrical Safety and Lockout/Tagout (LOTO)", name, company:comp, email:mail, attempt:attempts(), score:score+"/"+NQ, pct:pct+"%", result:pass?"PASSED":"FAILED", cert:pass?id:"", minutes:Math.round((MINUTES*60000-(endAt-Date.now()))/60000)});
   const done = document.getElementById("examDone"); done.hidden = false;
   if (pass) {
     const body = encodeURIComponent(`Certificate request\nCourse: QE-LOTO-01 Electrical Safety and Lockout/Tagout (LOTO)\nName: ${name}\nCompany: ${comp}\nE-mail: ${mail}\nScore: ${score}/${NQ} (${pct}%)\nDate: ${date}\nCertificate No.: ${id}`);
