@@ -1,0 +1,1813 @@
+{
+ "slug": "incident-investigation-root-cause-analysis",
+ "code": "QE-IIRCA-01",
+ "title": "Incident Investigation and Root Cause Analysis",
+ "subtitle": "Scene control, evidence, interviews, root causes and SMART actions — course for supervisors, HSE staff and investigation team members",
+ "summary": "Why investigate, reporting duties, first response and investigation levels, evidence and interviews, immediate, underlying and root causes, 5 Whys, fishbone, barrier analysis, SMART actions and lessons learned.",
+ "duration": "1 h 40 min",
+ "status": "Approved",
+ "date": "2026-12-04",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 4,
+  "4": 4,
+  "5": 3,
+  "6": 3
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Incident Investigation and Root Cause Analysis",
+   "sub": "From the first report to actions that stop it happening again",
+   "meta": "QHSE Expert · Course QE-IIRCA-01",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"250\" y=\"90\" width=\"260\" height=\"340\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"270\" y=\"112\" width=\"130.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"270\" y=\"154\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"190\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"226\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"262\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"298\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"334\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"380\" width=\"80\" height=\"30\" rx=\"8\" fill=\"#D64545\"/><g transform=\"translate(250,330) scale(0.95)\"><circle r=\"70\" fill=\"#F3F6F9\" fill-opacity=\".35\" stroke=\"#0E2F56\" stroke-width=\"18\"/><rect x=\"48\" y=\"40\" width=\"30\" height=\"110\" rx=\"14\" fill=\"#0E2F56\" transform=\"rotate(-45 63 95)\"/></g><g transform=\"translate(110,540) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>",
+   "notes": "Welcome. This course explains how to investigate accidents, near misses and dangerous occurrences and how to find root causes. A 20-question exam follows the course."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Explain why incidents and near misses are investigated and what to report",
+    "Make the scene safe, preserve evidence and scale the investigation",
+    "Gather facts from people, the scene, equipment and documents",
+    "Separate immediate, underlying and root causes",
+    "Use 5 Whys, a fishbone diagram and barrier analysis correctly",
+    "Write SMART actions, close them out and share the lessons"
+   ],
+   "notes": "Learning objectives. Each one is tested in the final exam."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "Why investigate, definitions and reporting",
+     "15 min"
+    ],
+    [
+     "2",
+     "First response and planning the investigation",
+     "15 min"
+    ],
+    [
+     "3",
+     "Gathering information and interviewing",
+     "20 min"
+    ],
+    [
+     "4",
+     "Analysing causes and human failure",
+     "15 min"
+    ],
+    [
+     "5",
+     "Root cause analysis tools",
+     "20 min"
+    ],
+    [
+     "6",
+     "Actions, report and lessons learned",
+     "15 min"
+    ],
+    [
+     "—",
+     "Final exam: 20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Times are for online self-study (about 1 h 40 min). In a classroom, add time for a practical case study."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — Why investigate, definitions and reporting",
+   "num": "01",
+   "notes": "Part 1."
+  },
+  {
+   "id": "purpose",
+   "layout": "statement",
+   "title": "We investigate to prevent the next event, not to find someone to blame",
+   "sub": "A good investigation shows how work is really done, finds the weaknesses in the system and fixes them before someone is hurt.",
+   "notes": "HSG245 states that investigations should be carried out with accident prevention in mind, not to place blame. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+  },
+  {
+   "id": "benefits",
+   "layout": "cards",
+   "title": "What a good investigation gives the organisation",
+   "cards": [
+    [
+     "Prevention",
+     "Stops the same or a similar event from happening again elsewhere on site or in the company"
+    ],
+    [
+     "Real picture",
+     "Shows how work is actually done, which may differ from the procedure"
+    ],
+    [
+     "Better risk assessment",
+     "Feeds new hazards and failed controls back into risk assessments"
+    ],
+    [
+     "Trust and morale",
+     "Workers see that reports lead to action, so they keep reporting"
+    ]
+   ],
+   "notes": "HSG245 lists benefits such as preventing further similar events, a true snapshot of how work is done and improved morale. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+  },
+  {
+   "id": "definitions",
+   "layout": "table",
+   "title": "Key terms used in this course (HSG245)",
+   "head": [
+    "Term",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Accident",
+     "An event that results in injury or ill health"
+    ],
+    [
+     "Near miss",
+     "An event that could have caused harm but did not"
+    ],
+    [
+     "Undesired circumstance",
+     "Conditions with the potential to cause harm"
+    ],
+    [
+     "Dangerous occurrence",
+     "A specific reportable event listed in the law"
+    ],
+    [
+     "Incident",
+     "Umbrella term: near misses and undesired circumstances"
+    ],
+    [
+     "Hazard",
+     "Something with the potential to cause harm"
+    ]
+   ],
+   "notes": "Definitions paraphrased from HSG245. Many companies use \"incident\" for every unplanned event including accidents; follow your company definitions. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+  },
+  {
+   "id": "near-miss",
+   "layout": "bullets",
+   "title": "Why near misses matter",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"200\" y=\"90\" width=\"200\" height=\"140\" rx=\"16\" fill=\"#0E2F56\"/><rect x=\"220\" y=\"110\" width=\"160\" height=\"100\" rx=\"8\" fill=\"#F3F6F9\"/><path d=\"M240 190 L280 150 L310 175 L360 125\" stroke=\"#22B38F\" stroke-width=\"8\" fill=\"none\"/><g transform=\"translate(130,540) scale(0.85)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(300,540) scale(0.85)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(470,540) scale(0.85)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M300 240 V300 M300 280 L160 330 M300 280 L440 330\" stroke=\"#F5A623\" stroke-width=\"7\" stroke-dasharray=\"12 10\" fill=\"none\"/></svg>",
+   "items": [
+    "The same causes that produce a near miss can produce a fatality next time",
+    "Nobody is hurt, so people talk more openly and evidence is intact",
+    "HSG245 notes near misses are easier to investigate than accidents",
+    "A high near-miss reporting rate is a sign of an open reporting culture",
+    "Every near miss report deserves feedback to the person who raised it"
+   ],
+   "notes": "HSG245 says investigating near misses is as useful as, and much easier than, investigating accidents. Do not quote ratio \"pyramids\" as fixed numbers. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+  },
+  {
+   "id": "reporting",
+   "layout": "steps",
+   "title": "Reporting inside the company",
+   "steps": [
+    [
+     "Immediately",
+     "Report verbally to the supervisor; call emergency services if needed"
+    ],
+    [
+     "Same shift",
+     "Initial written report: what, where, when, who, immediate actions"
+    ],
+    [
+     "Notify",
+     "HSE department informs management, client and authorities as required"
+    ],
+    [
+     "Log",
+     "Enter the event in the incident register with a unique number"
+    ]
+   ],
+   "notes": "Follow the project HSE plan and the client bridging document for exact reporting times."
+  },
+  {
+   "id": "law",
+   "layout": "table",
+   "title": "Examples of legal reporting duties (reference models)",
+   "head": [
+    "Rule",
+    "Requirement"
+   ],
+   "rows": [
+    [
+     "UK RIDDOR: death, specified injury",
+     "Notify without delay; report within 10 days"
+    ],
+    [
+     "UK RIDDOR: over-7-day incapacity",
+     "Report within 15 days of the incident"
+    ],
+    [
+     "US OSHA 29 CFR 1904.39: fatality",
+     "Report to OSHA within 8 hours"
+    ],
+    [
+     "OSHA: hospitalisation, amputation, eye loss",
+     "Report within 24 hours"
+    ],
+    [
+     "Your country",
+     "Check national labour code and client rules"
+    ]
+   ],
+   "notes": "Sources: hse.gov.uk/riddor/when-do-i-report.htm and osha.gov/report (29 CFR 1904.39). OSHA applies if a death occurs within 30 days, or hospitalisation, amputation or eye loss within 24 hours, of the work-related incident. Add local law (for example the national labour code) before delivery."
+  },
+  {
+   "id": "iso45001",
+   "layout": "cards",
+   "title": "Incident investigation in ISO 45001:2018 (clause 10.2)",
+   "cards": [
+    [
+     "React",
+     "React in a timely manner: control and correct the situation and deal with the consequences"
+    ],
+    [
+     "Investigate",
+     "With worker participation, investigate the incident and determine its causes"
+    ],
+    [
+     "Act",
+     "Take action using the hierarchy of controls and management of change"
+    ],
+    [
+     "Review",
+     "Check effectiveness, update risk assessments and retain documented information"
+    ]
+   ],
+   "notes": "Paraphrase of ISO 45001:2018 clause 10.2 Incident, nonconformity and corrective action. Auditors will ask for investigation records and evidence of worker participation."
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "A scaffold board falls from height and lands in an empty walkway. Nobody is hurt. Should it be investigated?",
+   "a": "Yes. It is a near miss with the potential for a serious injury. Investigate it while evidence is fresh and people talk openly.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — First response and planning the investigation",
+   "num": "02",
+   "notes": "Part 2."
+  },
+  {
+   "id": "first",
+   "layout": "steps",
+   "title": "The first minutes after an event",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><path d=\"M60 540 L60 470 L540 470 L540 540\" fill=\"none\" stroke=\"#F5A623\" stroke-width=\"8\" stroke-dasharray=\"26 16\"/><rect x=\"52\" y=\"440\" width=\"16\" height=\"100\" fill=\"#F28C28\"/><rect x=\"292\" y=\"440\" width=\"16\" height=\"100\" fill=\"#F28C28\"/><rect x=\"532\" y=\"440\" width=\"16\" height=\"100\" fill=\"#F28C28\"/><rect x=\"120\" y=\"170\" width=\"200\" height=\"16\" fill=\"#F5A623\"/><rect x=\"128\" y=\"186\" width=\"12\" height=\"284\" fill=\"#9AA9B8\"/><rect x=\"300\" y=\"186\" width=\"12\" height=\"284\" fill=\"#9AA9B8\"/><g transform=\"rotate(25 380 500)\"><rect x=\"330\" y=\"490\" width=\"110\" height=\"22\" rx=\"6\" fill=\"#9AA9B8\"/></g><g transform=\"translate(470,540) scale(0.95)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(420,170) scale(0.9)\"><circle r=\"70\" fill=\"#F3F6F9\" fill-opacity=\".35\" stroke=\"#0E2F56\" stroke-width=\"18\"/><rect x=\"48\" y=\"40\" width=\"30\" height=\"110\" rx=\"14\" fill=\"#0E2F56\" transform=\"rotate(-45 63 95)\"/></g></svg>",
+   "steps": [
+    [
+     "Make safe",
+     "Stop the work, remove danger, isolate energy if safe to do so"
+    ],
+    [
+     "Help",
+     "Give first aid and call the emergency response team"
+    ],
+    [
+     "Secure",
+     "Barricade the scene; only authorised people enter"
+    ],
+    [
+     "Report",
+     "Inform the supervisor and HSE; start the initial report"
+    ]
+   ],
+   "notes": "People first: rescue and first aid always come before evidence. Rescuers must not become casualties."
+  },
+  {
+   "id": "preserve",
+   "layout": "bullets",
+   "title": "Preserving the scene and evidence",
+   "items": [
+    "Do not move equipment or materials unless needed for rescue or safety",
+    "If something must be moved, photograph it first and record its position",
+    "Quarantine failed items: slings, harnesses, tools, valves, gas detectors",
+    "Save data early: CCTV, control system logs, detector logs, radio records",
+    "Record names of everyone present, including visitors and drivers",
+    "Keep the scene secured until the investigation lead releases it"
+   ],
+   "notes": "Electronic data can be overwritten within hours. Ask the control room and IT to save logs immediately. Where the law requires, the authority may need to see the scene before it is disturbed."
+  },
+  {
+   "id": "levels",
+   "layout": "table",
+   "title": "Scaling the investigation (HSG245 levels)",
+   "head": [
+    "Level",
+    "Who investigates"
+   ],
+   "rows": [
+    [
+     "Minimal",
+     "Supervisor looks into the circumstances and lessons"
+    ],
+    [
+     "Low",
+     "Short investigation by supervisor or line manager"
+    ],
+    [
+     "Medium",
+     "Supervisor, HSE adviser and employee representatives"
+    ],
+    [
+     "High",
+     "Team-based, under senior management supervision"
+    ]
+   ],
+   "notes": "HSG245 chooses the level from the worst potential consequence and the likelihood of recurrence, not only from the actual outcome. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+  },
+  {
+   "id": "team",
+   "layout": "cards",
+   "title": "Building the investigation team",
+   "cards": [
+    [
+     "Leader",
+     "Trained in investigation, independent of the area, with authority to get information"
+    ],
+    [
+     "Technical expert",
+     "Knows the equipment or process: electrical, lifting, process, scaffolding"
+    ],
+    [
+     "Worker representative",
+     "Brings the view of the people doing the job and builds trust"
+    ],
+    [
+     "Management sponsor",
+     "Has authority to act on the recommendations and provide resources"
+    ]
+   ],
+   "notes": "HSG245 recommends involving managers, supervisors, safety advisers and employee or union representatives, led by or reporting to someone with authority to act. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+  },
+  {
+   "id": "terms-ref",
+   "layout": "bullets",
+   "title": "Agree the terms of reference before you start",
+   "items": [
+    "Scope: which event, which activities, which time period",
+    "Team members and the person the team reports to",
+    "Deadline for the interim and final reports",
+    "Access to people, records and the site",
+    "Rules for confidentiality and use of the findings"
+   ],
+   "notes": "A short written brief avoids arguments later about what the investigation should cover."
+  },
+  {
+   "id": "independence",
+   "layout": "cards",
+   "title": "Keep the investigation objective",
+   "cards": [
+    [
+     "Facts first",
+     "Separate what is known from what is assumed; mark assumptions clearly"
+    ],
+    [
+     "No early conclusions",
+     "Do not decide the cause before the evidence is collected"
+    ],
+    [
+     "Conflict of interest",
+     "People who planned or supervised the job should not lead the analysis"
+    ],
+    [
+     "Open mind",
+     "Look at the system: planning, design, procedures, supervision, culture"
+    ]
+   ],
+   "notes": "HSG245 asks for an analysis that is objective and unbiased. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "A minor injury happened, but the potential outcome was a fatality. Which level of investigation is appropriate?",
+   "a": "Base the level on the worst potential consequence and the likelihood of recurrence. This event deserves a medium or high level, team-based investigation.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Gathering information and interviewing",
+   "num": "03",
+   "notes": "Part 3."
+  },
+  {
+   "id": "sources",
+   "layout": "cards",
+   "title": "Four sources of evidence",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"70\" y=\"90\" width=\"210\" height=\"280\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"90\" y=\"112\" width=\"105.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"90\" y=\"154\" width=\"170\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"190\" width=\"130\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"226\" width=\"170\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"262\" width=\"130\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"298\" width=\"170\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"300\" y=\"140\" width=\"230\" height=\"160\" rx=\"20\" fill=\"#0E2F56\"/><rect x=\"360\" y=\"116\" width=\"70\" height=\"34\" rx=\"8\" fill=\"#0E2F56\"/><circle cx=\"415\" cy=\"220\" r=\"54\" fill=\"#081B33\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><circle cx=\"415\" cy=\"220\" r=\"22\" fill=\"#9AA9B8\"/><rect x=\"488\" y=\"160\" width=\"24\" height=\"14\" rx=\"4\" fill=\"#F5A623\"/><rect x=\"120\" y=\"410\" width=\"180\" height=\"130\" rx=\"14\" fill=\"#F5A623\"/><rect x=\"150\" y=\"440\" width=\"120\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\"/><rect x=\"150\" y=\"470\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\"/><rect x=\"340\" y=\"380\" width=\"180\" height=\"160\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><g transform=\"rotate(30 430 460)\"><rect x=\"380\" y=\"448\" width=\"100\" height=\"22\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"460\" y=\"440\" width=\"34\" height=\"38\" rx=\"6\" fill=\"#081B33\"/></g></svg>",
+   "cards": [
+    [
+     "People",
+     "Injured person, witnesses, supervisor, permit issuer, crew"
+    ],
+    [
+     "Position",
+     "Scene layout, measurements, photographs, sketches"
+    ],
+    [
+     "Parts",
+     "Equipment, tools, failed components, PPE"
+    ],
+    [
+     "Paper",
+     "Permits, risk assessments, procedures, training and maintenance records"
+    ]
+   ],
+   "notes": "The 4P memory aid (people, position, parts, paper) is a common checklist, not a standard. HSG245 step one: gather all available and relevant information as soon as possible. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+  },
+  {
+   "id": "photos",
+   "layout": "bullets",
+   "title": "Photographs, sketches and measurements",
+   "items": [
+    "Take overview photos first, then medium shots, then close-ups",
+    "Put a scale or ruler in close-up photos",
+    "Record date, time and direction of each photo in a log",
+    "Sketch the scene with distances, positions and north arrow",
+    "Note weather, light, noise and housekeeping at the time"
+   ],
+   "notes": "Photos lose meaning without context. A simple sketch with measurements is often more useful than many photos."
+  },
+  {
+   "id": "documents",
+   "layout": "table",
+   "title": "Documents to collect",
+   "head": [
+    "Document",
+    "What it can show"
+   ],
+   "rows": [
+    [
+     "Permit to work and isolations",
+     "Scope, controls, signatures, gas tests"
+    ],
+    [
+     "Risk assessment and method statement",
+     "Hazards planned for; gaps"
+    ],
+    [
+     "Toolbox talk record",
+     "What the crew was told before the job"
+    ],
+    [
+     "Training and competence records",
+     "Whether people were qualified"
+    ],
+    [
+     "Inspection and maintenance records",
+     "Condition of equipment"
+    ],
+    [
+     "Shift logs and handover notes",
+     "Status and changes before the event"
+    ]
+   ],
+   "notes": "Collect copies of documents as they were at the time of the event. Do not accept documents completed after the event without noting it."
+  },
+  {
+   "id": "interview-prep",
+   "layout": "steps",
+   "title": "Preparing an interview",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"400\" width=\"260\" height=\"20\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"200\" y=\"420\" width=\"14\" height=\"120\" fill=\"#0E2F56\"/><rect x=\"386\" y=\"420\" width=\"14\" height=\"120\" fill=\"#0E2F56\"/><g transform=\"translate(120,540) scale(0.95)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(480,540) scale(0.95)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"250\" y=\"330\" width=\"100\" height=\"70\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"270\" y=\"352\" width=\"50.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"270\" y=\"394\" width=\"60\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><path d=\"M150 210 h120 a20 20 0 0 1 20 20 v50 a20 20 0 0 1 -20 20 h-70 l-30 26 v-26 h-20 a20 20 0 0 1 -20 -20 v-50 a20 20 0 0 1 20 -20 z\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"5\"/><circle cx=\"185\" cy=\"255\" r=\"9\" fill=\"#0E2F56\"/><circle cx=\"215\" cy=\"255\" r=\"9\" fill=\"#0E2F56\"/><circle cx=\"245\" cy=\"255\" r=\"9\" fill=\"#0E2F56\"/><path d=\"M330 120 h120 a20 20 0 0 1 20 20 v50 a20 20 0 0 1 -20 20 h-20 v26 l-30 -26 h-70 a20 20 0 0 1 -20 -20 v-50 a20 20 0 0 1 20 -20 z\" fill=\"#22B38F\"/><rect x=\"350\" y=\"150\" width=\"90\" height=\"10\" rx=\"5\" fill=\"#FFFFFF\"/><rect x=\"350\" y=\"172\" width=\"60\" height=\"10\" rx=\"5\" fill=\"#FFFFFF\"/></svg>",
+   "steps": [
+    [
+     "Plan",
+     "Interview as soon as possible, one person at a time"
+    ],
+    [
+     "Place",
+     "Quiet, private, neutral room; not the manager's office"
+    ],
+    [
+     "Purpose",
+     "Explain it is about learning, not blame"
+    ],
+    [
+     "Support",
+     "Allow a representative or colleague if requested"
+    ]
+   ],
+   "notes": "Memory fades and is influenced by talking to others, so interview early and separately."
+  },
+  {
+   "id": "interview-do",
+   "layout": "rules",
+   "title": "During the interview",
+   "items": [
+    "Introduce yourself and explain the purpose",
+    "Let the person tell the story in their own words",
+    "Use open questions: what, where, how, tell me about",
+    "Avoid leading questions and \"why did you...\" blame questions",
+    "Listen more than you talk; allow silence",
+    "Use a sketch or the site to help recall",
+    "Read back your notes and agree them",
+    "Thank them and say how you will share results"
+   ],
+   "notes": "Open, non-judgemental questioning gets better information. \"Why did you not...\" puts people on the defensive."
+  },
+  {
+   "id": "work-done",
+   "layout": "cards",
+   "title": "Work as imagined and work as done",
+   "cards": [
+    [
+     "Procedure",
+     "How the planners think the job is done"
+    ],
+    [
+     "Practice",
+     "How the crew actually does it, with workarounds"
+    ],
+    [
+     "The gap",
+     "Ask why the gap exists: time pressure, tools, design, staffing"
+    ],
+    [
+     "Learning",
+     "Fix the system so the safe way is also the easy way"
+    ]
+   ],
+   "notes": "HSG245 describes investigation as giving a true snapshot of how work is really done. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+  },
+  {
+   "id": "facts",
+   "layout": "bullets",
+   "title": "Turning information into facts",
+   "items": [
+    "Cross-check each statement with other witnesses and physical evidence",
+    "Record conflicts between accounts; do not silently choose one",
+    "Mark each item as fact, opinion or assumption",
+    "Keep a list of open questions and who will answer them",
+    "Store evidence and records securely with an evidence log"
+   ],
+   "notes": "The quality of the analysis depends on the quality of the facts."
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "Three witnesses had lunch together before you interview them. What risk does this create, and what should you do?",
+   "a": "Their memories may have merged into one shared story. Interview them separately, as soon as possible, and cross-check with physical evidence.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Analysing causes and human failure",
+   "num": "04",
+   "notes": "Part 4."
+  },
+  {
+   "id": "sequence",
+   "layout": "steps",
+   "title": "Build the sequence of events first",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M60 320 H540\" stroke=\"#0E2F56\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"320\" r=\"22\" fill=\"#22B38F\"/><path d=\"M90 298 V250\" stroke=\"#9AA9B8\" stroke-width=\"5\"/><rect x=\"45\" y=\"160\" width=\"90\" height=\"90\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"5\"/><rect x=\"60\" y=\"184\" width=\"60\" height=\"10\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"60\" y=\"208\" width=\"44\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><circle cx=\"195\" cy=\"320\" r=\"22\" fill=\"#22B38F\"/><path d=\"M195 342 V380\" stroke=\"#9AA9B8\" stroke-width=\"5\"/><rect x=\"150\" y=\"380\" width=\"90\" height=\"90\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"5\"/><rect x=\"165\" y=\"404\" width=\"60\" height=\"10\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"165\" y=\"428\" width=\"44\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><circle cx=\"300\" cy=\"320\" r=\"22\" fill=\"#F5A623\"/><path d=\"M300 298 V250\" stroke=\"#9AA9B8\" stroke-width=\"5\"/><rect x=\"255\" y=\"160\" width=\"90\" height=\"90\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"5\"/><rect x=\"270\" y=\"184\" width=\"60\" height=\"10\" rx=\"5\" fill=\"#F5A623\"/><rect x=\"270\" y=\"208\" width=\"44\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><circle cx=\"405\" cy=\"320\" r=\"22\" fill=\"#F5A623\"/><path d=\"M405 342 V380\" stroke=\"#9AA9B8\" stroke-width=\"5\"/><rect x=\"360\" y=\"380\" width=\"90\" height=\"90\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"5\"/><rect x=\"375\" y=\"404\" width=\"60\" height=\"10\" rx=\"5\" fill=\"#F5A623\"/><rect x=\"375\" y=\"428\" width=\"44\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><circle cx=\"510\" cy=\"320\" r=\"22\" fill=\"#D64545\"/><path d=\"M510 298 V250\" stroke=\"#9AA9B8\" stroke-width=\"5\"/><rect x=\"465\" y=\"160\" width=\"90\" height=\"90\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"5\"/><rect x=\"480\" y=\"184\" width=\"60\" height=\"10\" rx=\"5\" fill=\"#D64545\"/><rect x=\"480\" y=\"208\" width=\"44\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><path d=\"M520 300 l30 20 l-30 20\" fill=\"#0E2F56\"/></svg>",
+   "steps": [
+    [
+     "Before",
+     "Planning, permits, changes and conditions leading up to the event"
+    ],
+    [
+     "Event",
+     "The exact actions and failures at the moment of the event"
+    ],
+    [
+     "After",
+     "Emergency response, rescue and recovery"
+    ],
+    [
+     "Check",
+     "Confirm each step with evidence; mark gaps"
+    ]
+   ],
+   "notes": "A timeline is the backbone of the analysis. Every cause you identify should fit on it."
+  },
+  {
+   "id": "cause-levels",
+   "layout": "table",
+   "title": "Three levels of cause (HSG245)",
+   "head": [
+    "Level",
+    "Description",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Immediate",
+     "The most obvious reason the event happened",
+     "Guard missing"
+    ],
+    [
+     "Underlying",
+     "Less obvious system or organisational reason",
+     "No pre-use checks"
+    ],
+    [
+     "Root",
+     "Initiating management or planning failing",
+     "No inspection system"
+    ]
+   ],
+   "notes": "Definitions paraphrased from HSG245, which says root causes are generally management, planning or organisational failings. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+  },
+  {
+   "id": "acts-conditions",
+   "layout": "cards",
+   "title": "Immediate causes: acts and conditions",
+   "cards": [
+    [
+     "Unsafe conditions",
+     "Missing guard, damaged sling, slippery surface, poor lighting, gas present"
+    ],
+    [
+     "Unsafe acts",
+     "Bypassing an interlock, standing under a load, not testing for gas"
+    ],
+    [
+     "Ask the next question",
+     "Why was the condition present? Why did the act make sense to the person?"
+    ],
+    [
+     "Stop too early",
+     "If the analysis ends at the act or condition, the root cause stays in place"
+    ]
+   ],
+   "notes": "Immediate causes are where the analysis starts, not where it ends."
+  },
+  {
+   "id": "human-failure",
+   "layout": "table",
+   "title": "Types of human failure (UK HSE model)",
+   "head": [
+    "Type",
+    "What happens",
+    "Typical fix"
+   ],
+   "rows": [
+    [
+     "Slip",
+     "Right plan, wrong action (wrong button)",
+     "Design, layout, labels"
+    ],
+    [
+     "Lapse",
+     "Step forgotten or lost place in task",
+     "Checklists, reminders"
+    ],
+    [
+     "Mistake",
+     "Wrong plan or decision, believed correct",
+     "Training, information"
+    ],
+    [
+     "Violation",
+     "Deliberate breach of a rule",
+     "Find why: workload, rules"
+    ]
+   ],
+   "notes": "Source: UK HSE Managing human failures (hse.gov.uk/humanfactors/topics/humanfail.htm). Errors are unintentional; violations are deliberate but usually not malicious."
+  },
+  {
+   "id": "blame",
+   "layout": "statement",
+   "title": "\"Human error\" is a starting point, not a conclusion",
+   "sub": "Ask what made the error likely: task design, fatigue, time pressure, unclear procedures, poor tools or weak supervision.",
+   "notes": "HSG245 warns that investigations concluding operator error was the sole cause are rarely acceptable. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+  },
+  {
+   "id": "pif",
+   "layout": "cards",
+   "title": "Factors that make failure more likely",
+   "cards": [
+    [
+     "Job",
+     "Unclear procedure, poor design of controls, high workload, time pressure"
+    ],
+    [
+     "Person",
+     "Fatigue, competence, experience, health, stress"
+    ],
+    [
+     "Organisation",
+     "Staffing, shift patterns, supervision, safety culture, contractor management"
+    ],
+    [
+     "Environment",
+     "Heat, noise, lighting, weather, congestion, night work"
+    ]
+   ],
+   "notes": "These groupings follow the job, individual and organisation factors used in UK HSE human factors guidance."
+  },
+  {
+   "id": "just",
+   "layout": "bullets",
+   "title": "Fair treatment of people",
+   "items": [
+    "Most errors are honest and should be met with learning, not punishment",
+    "Deliberate, reckless acts are handled through the company's fair process",
+    "Decide on any discipline separately from the investigation",
+    "Workers who report their own mistakes should be supported",
+    "Blame stops reporting, and lost reports mean lost lessons"
+   ],
+   "notes": "Keep disciplinary processes separate so that witnesses can speak openly."
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "An investigation concludes: \"Cause: operator did not follow procedure. Action: retrain operator.\" What is wrong?",
+   "a": "It stops at the immediate cause. It does not ask why the procedure was not followed, so the underlying and root causes remain.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Root cause analysis tools",
+   "num": "05",
+   "notes": "Part 5."
+  },
+  {
+   "id": "tools",
+   "layout": "table",
+   "title": "Choosing a tool",
+   "head": [
+    "Tool",
+    "Best for"
+   ],
+   "rows": [
+    [
+     "5 Whys",
+     "Simple events with one main causal chain"
+    ],
+    [
+     "Fishbone (Ishikawa)",
+     "Brainstorming many possible causes by category"
+    ],
+    [
+     "Barrier analysis",
+     "Finding which controls failed or were missing"
+    ],
+    [
+     "Bowtie",
+     "Linking threats, barriers and consequences"
+    ],
+    [
+     "Fault tree",
+     "Complex technical failures with AND/OR logic"
+    ],
+    [
+     "Systematic methods",
+     "High-level investigations; use trained people"
+    ]
+   ],
+   "notes": "Use the tool that fits the event. Several tools can be combined; the timeline and evidence come first."
+  },
+  {
+   "id": "five-whys",
+   "layout": "steps",
+   "title": "5 Whys: how it works",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"120\" y=\"70\" width=\"260\" height=\"64\" rx=\"16\" fill=\"#0E2F56\"/><circle cx=\"156\" cy=\"102\" r=\"18\" fill=\"#F5A623\"/><rect x=\"192\" y=\"96\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><path d=\"M250 136 v20 l24 0 v8\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\"/><path d=\"M264 162 l10 10 l10 -10\" fill=\"#9AA9B8\"/><rect x=\"170\" y=\"166\" width=\"260\" height=\"64\" rx=\"16\" fill=\"#0E2F56\"/><circle cx=\"206\" cy=\"198\" r=\"18\" fill=\"#F5A623\"/><rect x=\"242\" y=\"192\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><path d=\"M300 232 v20 l24 0 v8\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\"/><path d=\"M314 258 l10 10 l10 -10\" fill=\"#9AA9B8\"/><rect x=\"220\" y=\"262\" width=\"260\" height=\"64\" rx=\"16\" fill=\"#0E2F56\"/><circle cx=\"256\" cy=\"294\" r=\"18\" fill=\"#F5A623\"/><rect x=\"292\" y=\"288\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><path d=\"M350 328 v20 l24 0 v8\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\"/><path d=\"M364 354 l10 10 l10 -10\" fill=\"#9AA9B8\"/><rect x=\"270\" y=\"358\" width=\"260\" height=\"64\" rx=\"16\" fill=\"#0E2F56\"/><circle cx=\"306\" cy=\"390\" r=\"18\" fill=\"#F5A623\"/><rect x=\"342\" y=\"384\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><path d=\"M400 424 v20 l24 0 v8\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\"/><path d=\"M414 450 l10 10 l10 -10\" fill=\"#9AA9B8\"/><rect x=\"320\" y=\"454\" width=\"260\" height=\"64\" rx=\"16\" fill=\"#22B38F\"/><circle cx=\"356\" cy=\"486\" r=\"18\" fill=\"#FFFFFF\"/><rect x=\"392\" y=\"480\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><g transform=\"translate(110,470) scale(0.6)\"><circle r=\"70\" fill=\"#F3F6F9\" fill-opacity=\".35\" stroke=\"#0E2F56\" stroke-width=\"18\"/><rect x=\"48\" y=\"40\" width=\"30\" height=\"110\" rx=\"14\" fill=\"#0E2F56\" transform=\"rotate(-45 63 95)\"/></g></svg>",
+   "steps": [
+    [
+     "State",
+     "Write the problem as a clear, factual statement"
+    ],
+    [
+     "Ask why",
+     "Answer with a fact supported by evidence"
+    ],
+    [
+     "Repeat",
+     "Ask why again for each answer, about five times"
+    ],
+    [
+     "Stop",
+     "Stop at a cause the organisation can fix"
+    ]
+   ],
+   "notes": "Five is a guide, not a rule. Several branches are often needed because events rarely have one cause."
+  },
+  {
+   "id": "five-example",
+   "layout": "table",
+   "title": "5 Whys: worked example (illustrative)",
+   "head": [
+    "Why?",
+    "Answer"
+   ],
+   "rows": [
+    [
+     "Why was the worker's hand cut?",
+     "The grinder disc shattered"
+    ],
+    [
+     "Why did the disc shatter?",
+     "Disc rated for a lower speed than the grinder"
+    ],
+    [
+     "Why was the wrong disc fitted?",
+     "Mixed discs stored in one box in the store"
+    ],
+    [
+     "Why were they mixed?",
+     "No rule for issue and labelling of abrasive discs"
+    ],
+    [
+     "Why no rule?",
+     "Hand tools not covered by the equipment procedure"
+    ]
+   ],
+   "notes": "Illustrative example written for training, not a real incident. The last answer points to a system gap the organisation can close."
+  },
+  {
+   "id": "fishbone",
+   "layout": "cards",
+   "title": "Fishbone (Ishikawa) diagram",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 300 H470\" stroke=\"#0E2F56\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M470 240 L560 300 L470 360 Z\" fill=\"#D64545\"/><path d=\"M130 120 L200 300\" stroke=\"#9AA9B8\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M130 480 L200 300\" stroke=\"#9AA9B8\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"80\" y=\"80\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"80\" y=\"480\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#F5A623\"/><path d=\"M154.5 183.0 H94.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M154.5 417.0 H94.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M175.5 237.0 H115.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M175.5 363.0 H115.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M250 120 L320 300\" stroke=\"#9AA9B8\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M250 480 L320 300\" stroke=\"#9AA9B8\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"200\" y=\"80\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"200\" y=\"480\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#F5A623\"/><path d=\"M274.5 183.0 H214.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M274.5 417.0 H214.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M295.5 237.0 H235.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M295.5 363.0 H235.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M370 120 L440 300\" stroke=\"#9AA9B8\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M370 480 L440 300\" stroke=\"#9AA9B8\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"320\" y=\"80\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"320\" y=\"480\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#F5A623\"/><path d=\"M394.5 183.0 H334.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M394.5 417.0 H334.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M415.5 237.0 H355.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M415.5 363.0 H355.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/></svg>",
+   "cards": [
+    [
+     "Head",
+     "The event or problem statement"
+    ],
+    [
+     "Bones",
+     "Categories: people, methods, equipment, materials, environment, management"
+    ],
+    [
+     "Causes",
+     "Possible causes brainstormed under each category"
+    ],
+    [
+     "Verify",
+     "Test each possible cause against the evidence"
+    ]
+   ],
+   "notes": "A fishbone gives breadth; follow up the verified causes with 5 Whys for depth."
+  },
+  {
+   "id": "barriers",
+   "layout": "bullets",
+   "title": "Barrier analysis: which defences failed?",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M40 330 L560 250\" stroke=\"#D64545\" stroke-width=\"8\" stroke-dasharray=\"18 12\"/><path d=\"M545 236 l30 12 l-24 22 z\" fill=\"#D64545\"/><rect x=\"120\" y=\"120\" width=\"56\" height=\"360\" rx=\"14\" fill=\"#F5A623\"/><circle cx=\"148\" cy=\"180\" r=\"10\" fill=\"#F3F6F9\"/><circle cx=\"148\" cy=\"370\" r=\"14\" fill=\"#F3F6F9\"/><circle cx=\"148\" cy=\"430\" r=\"9\" fill=\"#F3F6F9\"/><circle cx=\"148\" cy=\"313\" r=\"20\" fill=\"#F3F6F9\"/><rect x=\"235\" y=\"120\" width=\"56\" height=\"360\" rx=\"14\" fill=\"#F5A623\"/><circle cx=\"263\" cy=\"180\" r=\"10\" fill=\"#F3F6F9\"/><circle cx=\"263\" cy=\"370\" r=\"14\" fill=\"#F3F6F9\"/><circle cx=\"263\" cy=\"430\" r=\"9\" fill=\"#F3F6F9\"/><circle cx=\"263\" cy=\"296\" r=\"20\" fill=\"#F3F6F9\"/><rect x=\"350\" y=\"120\" width=\"56\" height=\"360\" rx=\"14\" fill=\"#F5A623\"/><circle cx=\"378\" cy=\"180\" r=\"10\" fill=\"#F3F6F9\"/><circle cx=\"378\" cy=\"370\" r=\"14\" fill=\"#F3F6F9\"/><circle cx=\"378\" cy=\"430\" r=\"9\" fill=\"#F3F6F9\"/><circle cx=\"378\" cy=\"278\" r=\"20\" fill=\"#F3F6F9\"/><rect x=\"465\" y=\"120\" width=\"56\" height=\"360\" rx=\"14\" fill=\"#F5A623\"/><circle cx=\"493\" cy=\"180\" r=\"10\" fill=\"#F3F6F9\"/><circle cx=\"493\" cy=\"370\" r=\"14\" fill=\"#F3F6F9\"/><circle cx=\"493\" cy=\"430\" r=\"9\" fill=\"#F3F6F9\"/><circle cx=\"493\" cy=\"260\" r=\"20\" fill=\"#F3F6F9\"/><path d=\"M30 330 l0 0\" /><circle cx=\"60\" cy=\"330\" r=\"30\" fill=\"#0E2F56\"/></svg>",
+   "items": [
+    "List the barriers that should have prevented the event",
+    "For each: was it missing, inadequate or not used?",
+    "Include hardware barriers and human or procedural barriers",
+    "Look for holes that lined up at the same time",
+    "Ask why each barrier failed; that leads to root causes"
+   ],
+   "notes": "HSG245 step three asks which risk control measures were missing, inadequate or unused. The \"Swiss cheese\" picture comes from James Reason's model of organisational accidents. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+  },
+  {
+   "id": "bowtie",
+   "layout": "cards",
+   "title": "Bowtie: threats, barriers and consequences",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"300\" cy=\"300\" r=\"62\" fill=\"#D64545\"/><rect x=\"30\" y=\"120\" width=\"90\" height=\"60\" rx=\"12\" fill=\"#0E2F56\"/><rect x=\"480\" y=\"120\" width=\"90\" height=\"60\" rx=\"12\" fill=\"#081B33\"/><path d=\"M120 150 L238 300\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><path d=\"M362 300 L480 150\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><rect x=\"30\" y=\"270\" width=\"90\" height=\"60\" rx=\"12\" fill=\"#0E2F56\"/><rect x=\"480\" y=\"270\" width=\"90\" height=\"60\" rx=\"12\" fill=\"#081B33\"/><path d=\"M120 300 L238 300\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><path d=\"M362 300 L480 300\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><rect x=\"30\" y=\"420\" width=\"90\" height=\"60\" rx=\"12\" fill=\"#0E2F56\"/><rect x=\"480\" y=\"420\" width=\"90\" height=\"60\" rx=\"12\" fill=\"#081B33\"/><path d=\"M120 450 L238 300\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><path d=\"M362 300 L480 450\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><rect x=\"155\" y=\"177\" width=\"20\" height=\"56\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"180\" y=\"242\" width=\"20\" height=\"56\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"155\" y=\"367\" width=\"20\" height=\"56\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"410\" y=\"177\" width=\"20\" height=\"56\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"400\" y=\"302\" width=\"20\" height=\"56\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"430\" y=\"382\" width=\"20\" height=\"56\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"270\" y=\"190\" width=\"60\" height=\"40\" rx=\"8\" fill=\"#F5A623\"/></svg>",
+   "cards": [
+    [
+     "Top event",
+     "Loss of control, for example loss of containment or dropped load"
+    ],
+    [
+     "Left side",
+     "Threats and the preventive barriers that should stop them"
+    ],
+    [
+     "Right side",
+     "Consequences and the recovery barriers that limit them"
+    ],
+    [
+     "Use",
+     "Compare the event with the bowtie to see which barriers failed"
+    ]
+   ],
+   "notes": "Many oil and gas operators keep bowties for major accident hazards. Use them to check which barriers failed in an incident."
+  },
+  {
+   "id": "texas-city",
+   "layout": "cards",
+   "title": "Lesson from a real investigation: BP Texas City, 2005",
+   "cards": [
+    [
+     "Event",
+     "23 March 2005: overfill and release during ISOM unit startup; vapour ignited; 15 killed, about 180 injured"
+    ],
+    [
+     "Missed warnings",
+     "CSB found only three of eight earlier blowdown release incidents had been investigated"
+    ],
+    [
+     "Wrong measure",
+     "Managers relied on personal injury rates while process safety deteriorated"
+    ],
+    [
+     "Root causes",
+     "CSB found organisational and safety deficiencies at all levels of the corporation"
+    ]
+   ],
+   "notes": "Source: US Chemical Safety Board news release of 20 March 2007 on its final report into the BP Texas City refinery explosion (csb.gov)."
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "A lifting incident has many possible causes and the team cannot agree. Which tool helps to list them by category before testing them?",
+   "a": "A fishbone (Ishikawa) diagram. It organises possible causes by category; each is then checked against the evidence.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — Actions, report and lessons learned",
+   "num": "06",
+   "notes": "Part 6."
+  },
+  {
+   "id": "controls",
+   "layout": "bullets",
+   "title": "Choose actions using the hierarchy of controls",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"90.0\" y=\"80\" width=\"420\" height=\"76\" rx=\"14\" fill=\"#22B38F\"/><rect x=\"120.0\" y=\"112\" width=\"360\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"120.0\" y=\"172\" width=\"360\" height=\"76\" rx=\"14\" fill=\"#22B38F\"/><rect x=\"150.0\" y=\"204\" width=\"300\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"150.0\" y=\"264\" width=\"300\" height=\"76\" rx=\"14\" fill=\"#F5A623\"/><rect x=\"180.0\" y=\"296\" width=\"240\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"180.0\" y=\"356\" width=\"240\" height=\"76\" rx=\"14\" fill=\"#F5A623\"/><rect x=\"210.0\" y=\"388\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"210.0\" y=\"448\" width=\"180\" height=\"76\" rx=\"14\" fill=\"#D64545\"/><rect x=\"240.0\" y=\"480\" width=\"120\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\" opacity=\".85\"/><path d=\"M560 90 V520\" stroke=\"#0E2F56\" stroke-width=\"10\"/><path d=\"M540 110 L560 80 L580 110\" fill=\"#0E2F56\"/></svg>",
+   "items": [
+    "Eliminate the hazard",
+    "Substitute with something less hazardous",
+    "Engineering controls: guards, interlocks, barriers",
+    "Administrative controls: procedures, permits, training, signs",
+    "Personal protective equipment as the last line"
+   ],
+   "notes": "ISO 45001:2018 clause 8.1.2 sets out this hierarchy, and clause 10.2 asks for corrective actions in line with it."
+  },
+  {
+   "id": "smart",
+   "layout": "table",
+   "title": "Write SMART actions (HSG245)",
+   "head": [
+    "Letter",
+    "Meaning",
+    "Example"
+   ],
+   "rows": [
+    [
+     "S",
+     "Specific",
+     "Fit speed-rated labels to disc storage bins"
+    ],
+    [
+     "M",
+     "Measurable",
+     "All 4 site stores checked"
+    ],
+    [
+     "A",
+     "Agreed",
+     "Owner: stores supervisor"
+    ],
+    [
+     "R",
+     "Realistic",
+     "Labels and bins available"
+    ],
+    [
+     "T",
+     "Timescaled",
+     "Complete by a set date"
+    ]
+   ],
+   "notes": "HSG245 step four: an action plan with SMART objectives (Specific, Measurable, Agreed, Realistic, Timescaled). Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+  },
+  {
+   "id": "weak-actions",
+   "layout": "cards",
+   "title": "Strong and weak actions",
+   "cards": [
+    [
+     "Weak",
+     "\"Be more careful\", \"retrain the operator\", \"remind everyone at toolbox talk\""
+    ],
+    [
+     "Stronger",
+     "Change the design, remove the hazard, add a physical barrier or interlock"
+    ],
+    [
+     "Address root causes",
+     "Each root cause must have at least one action against it"
+    ],
+    [
+     "Check for new risks",
+     "Assess changes through management of change before applying them"
+    ]
+   ],
+   "notes": "ISO 45001 clause 10.2 requires assessing risks of new or changed hazards before taking action."
+  },
+  {
+   "id": "tracking",
+   "layout": "steps",
+   "title": "Closing out actions",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"110\" y=\"70\" width=\"380\" height=\"460\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"130\" y=\"92\" width=\"190.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"140\" y=\"150\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#22B38F\"/><path d=\"M149 170 l9 9 l15 -17\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\"/><rect x=\"200\" y=\"158\" width=\"150\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"154\" width=\"90\" height=\"26\" rx=\"13\" fill=\"#0E2F56\"/><rect x=\"140\" y=\"220\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#22B38F\"/><path d=\"M149 240 l9 9 l15 -17\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\"/><rect x=\"200\" y=\"228\" width=\"150\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"224\" width=\"90\" height=\"26\" rx=\"13\" fill=\"#0E2F56\"/><rect x=\"140\" y=\"290\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#22B38F\"/><path d=\"M149 310 l9 9 l15 -17\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\"/><rect x=\"200\" y=\"298\" width=\"150\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"294\" width=\"90\" height=\"26\" rx=\"13\" fill=\"#0E2F56\"/><rect x=\"140\" y=\"360\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#F5A623\" stroke-width=\"6\"/><rect x=\"200\" y=\"368\" width=\"150\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"364\" width=\"90\" height=\"26\" rx=\"13\" fill=\"#F5A623\"/><rect x=\"140\" y=\"430\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#F5A623\" stroke-width=\"6\"/><rect x=\"200\" y=\"438\" width=\"150\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"434\" width=\"90\" height=\"26\" rx=\"13\" fill=\"#F5A623\"/><circle cx=\"470\" cy=\"500\" r=\"56\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"10\"/><path d=\"M470 470 V500 L494 514\" stroke=\"#0E2F56\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+   "steps": [
+    [
+     "Track",
+     "Record every action in a register with owner and due date"
+    ],
+    [
+     "Follow up",
+     "Review overdue actions at management meetings"
+    ],
+    [
+     "Close",
+     "Close only with evidence that the action is done"
+    ],
+    [
+     "Verify",
+     "Later, check the action actually worked"
+    ]
+   ],
+   "notes": "HSG245 notes that implementation, monitoring and feedback are often overlooked. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+  },
+  {
+   "id": "report",
+   "layout": "bullets",
+   "title": "What the investigation report contains",
+   "items": [
+    "Summary, scope, team and methods used",
+    "Factual description and sequence of events",
+    "Immediate, underlying and root causes with supporting evidence",
+    "Actions with owners and dates, linked to each cause",
+    "Lessons learned written for people who were not there"
+   ],
+   "notes": "Write plainly. Avoid names in widely shared versions; the aim is learning."
+  },
+  {
+   "id": "lessons",
+   "layout": "cards",
+   "title": "Sharing lessons learned",
+   "cards": [
+    [
+     "Safety alert",
+     "One page: what happened, why, and what to do now"
+    ],
+    [
+     "Toolbox talk",
+     "Supervisors discuss the event with crews doing similar work"
+    ],
+    [
+     "Across sites",
+     "Send to other projects and contractors with similar hazards"
+    ],
+    [
+     "Feedback",
+     "Tell the reporter and the people involved what changed"
+    ]
+   ],
+   "notes": "Learning is only complete when other teams change what they do."
+  },
+  {
+   "id": "trends",
+   "layout": "bullets",
+   "title": "Learning from many events",
+   "items": [
+    "Review incident and near-miss data for repeating causes",
+    "Track leading indicators, not only injury rates",
+    "Use findings in risk assessments and management review",
+    "Audit a sample of closed investigations for quality"
+   ],
+   "notes": "The CSB found at Texas City that relying on injury rates hid deteriorating process safety. ISO 45001 clause 9.3 asks management review to consider incidents and corrective actions."
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "An action reads: \"Workers to be more careful when lifting.\" Why is it weak, and how could it be improved?",
+   "a": "It is not specific, measurable or aimed at a root cause. Replace it with a SMART action that changes the job, for example providing a lifting aid with an owner and due date.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "rules",
+   "layout": "rules",
+   "title": "Key rules for incident investigation",
+   "items": [
+    "People first: make safe and give first aid",
+    "Secure the scene and preserve evidence early",
+    "Scale the investigation on potential severity",
+    "Interview early, separately and without blame",
+    "Build the timeline from facts and evidence",
+    "Go past the immediate cause to root causes",
+    "Use the hierarchy of controls for actions",
+    "Write SMART actions and verify they work",
+    "Share the lessons and feed back to the reporter"
+   ],
+   "notes": "Summarise the course with these rules."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Find the system cause, fix it and share the lesson",
+   "sub": "Every incident and near miss is a free lesson. Investigate fairly, act on root causes and check that the fix works.",
+   "notes": "Close the content part of the course."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Final exam",
+   "items": [
+    "20 questions chosen at random from the course question bank",
+    "Multiple choice: one correct answer per question",
+    "30 minutes; pass mark 80% (16 of 20)",
+    "Two attempts; review the course before the second attempt",
+    "Successful candidates receive a numbered certificate of completion"
+   ],
+   "notes": "Explain the exam rules."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you — report, investigate and learn",
+   "sub": "Open the Exam tab to start your 20-question final exam.",
+   "notes": "Close the session and open the exam."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "What is the main purpose of an incident investigation?",
+   "o": [
+    "To identify the person to discipline",
+    "To prevent the same or a similar event from happening again",
+    "To complete the insurance claim",
+    "To prove the company followed the law"
+   ],
+   "a": 1,
+   "why": "Investigations are carried out with prevention in mind, not to place blame."
+  },
+  {
+   "part": 1,
+   "q": "According to HSG245, what is a near miss?",
+   "o": [
+    "An event that does not cause harm but has the potential to cause injury or ill health",
+    "An event that causes a minor injury",
+    "Any event reported by a subcontractor",
+    "An unsafe condition found during an audit"
+   ],
+   "a": 0,
+   "why": "A near miss has the potential to cause harm but did not."
+  },
+  {
+   "part": 1,
+   "q": "A set of conditions that could cause harm, such as untrained people doing heavy manual handling, is called:",
+   "o": [
+    "An accident",
+    "A dangerous occurrence",
+    "A lost-time injury",
+    "An undesired circumstance"
+   ],
+   "a": 3,
+   "why": "HSG245 calls conditions with potential to cause harm an undesired circumstance."
+  },
+  {
+   "part": 1,
+   "q": "Why are near misses often easier to investigate than accidents?",
+   "o": [
+    "They never need a written report",
+    "They do not involve any equipment",
+    "Nobody is hurt, evidence is intact and people speak more openly",
+    "The law does not apply to them"
+   ],
+   "a": 2,
+   "why": "Without injury, people are less defensive and the scene is usually undisturbed."
+  },
+  {
+   "part": 1,
+   "q": "Under US OSHA rules (29 CFR 1904.39), a work-related fatality must be reported to OSHA within:",
+   "o": [
+    "24 hours",
+    "8 hours",
+    "48 hours",
+    "7 days"
+   ],
+   "a": 1,
+   "why": "OSHA requires fatalities to be reported within 8 hours."
+  },
+  {
+   "part": 1,
+   "q": "Under US OSHA rules, an in-patient hospitalisation, amputation or loss of an eye must be reported within:",
+   "o": [
+    "24 hours",
+    "8 hours",
+    "72 hours",
+    "15 days"
+   ],
+   "a": 0,
+   "why": "These severe injuries must be reported to OSHA within 24 hours."
+  },
+  {
+   "part": 1,
+   "q": "Under UK RIDDOR, an over-seven-day incapacitation of a worker must be reported within:",
+   "o": [
+    "24 hours",
+    "7 days of the incident",
+    "30 days of the incident",
+    "15 days of the incident"
+   ],
+   "a": 3,
+   "why": "HSE states over-seven-day injuries must be notified within 15 days."
+  },
+  {
+   "part": 1,
+   "q": "Which ISO 45001:2018 clause covers incident, nonconformity and corrective action?",
+   "o": [
+    "Clause 6.1.2",
+    "Clause 7.4",
+    "Clause 10.2",
+    "Clause 9.2"
+   ],
+   "a": 2,
+   "why": "Clause 10.2 is titled Incident, nonconformity and corrective action."
+  },
+  {
+   "part": 1,
+   "q": "ISO 45001 requires that incidents are evaluated for corrective action:",
+   "o": [
+    "By top management only",
+    "With the participation of workers",
+    "By an external certification body",
+    "Only when the authority requests it"
+   ],
+   "a": 1,
+   "why": "Clause 10.2 requires worker participation in evaluating the need for corrective action."
+  },
+  {
+   "part": 2,
+   "q": "What is the first priority after a serious incident?",
+   "o": [
+    "Make the area safe and give first aid to injured people",
+    "Take photographs of the scene",
+    "Collect witness statements",
+    "Inform the client representative"
+   ],
+   "a": 0,
+   "why": "People come first; evidence is preserved only when it is safe to do so."
+  },
+  {
+   "part": 2,
+   "q": "Equipment must be moved to rescue a casualty. What should be done if possible?",
+   "o": [
+    "Leave the casualty until the investigator arrives",
+    "Move it and say nothing",
+    "Return it to the store",
+    "Photograph it and record its position before or soon after moving it"
+   ],
+   "a": 3,
+   "why": "Rescue comes first, but recording positions keeps the evidence useful."
+  },
+  {
+   "part": 2,
+   "q": "Why should control system logs and CCTV be saved quickly after an event?",
+   "o": [
+    "They are only valid for one shift",
+    "The authority does not accept old data",
+    "They may be overwritten automatically",
+    "They must be deleted after review"
+   ],
+   "a": 2,
+   "why": "Electronic records are often overwritten within hours or days."
+  },
+  {
+   "part": 2,
+   "q": "HSG245 bases the level of investigation on:",
+   "o": [
+    "The actual injury only",
+    "The worst potential consequence and the likelihood of recurrence",
+    "The cost of the damage only",
+    "The number of witnesses"
+   ],
+   "a": 1,
+   "why": "The level depends on potential severity and likelihood, not only the actual outcome."
+  },
+  {
+   "part": 2,
+   "q": "Under HSG245, a high-level investigation is:",
+   "o": [
+    "Team-based, under the supervision of senior management or directors",
+    "Done by the supervisor alone",
+    "Done only by an external lawyer",
+    "A short conversation with the injured person"
+   ],
+   "a": 0,
+   "why": "High-level investigations are team-based and supervised by senior management."
+  },
+  {
+   "part": 2,
+   "q": "Which person is least suitable to lead the analysis of an incident?",
+   "o": [
+    "A trained investigator from another area",
+    "A senior HSE adviser",
+    "A manager independent of the work",
+    "The supervisor who planned and supervised the job"
+   ],
+   "a": 3,
+   "why": "A conflict of interest can bias the analysis."
+  },
+  {
+   "part": 2,
+   "q": "Why include a worker representative in the investigation team?",
+   "o": [
+    "To decide on discipline",
+    "To approve the budget for actions",
+    "They bring the view of the people who do the job and build trust",
+    "To replace the technical expert"
+   ],
+   "a": 2,
+   "why": "HSG245 and ISO 45001 support worker involvement in investigations."
+  },
+  {
+   "part": 2,
+   "q": "What should the terms of reference of an investigation include?",
+   "o": [
+    "The conclusion expected by management",
+    "Scope, team, reporting line, deadlines and access to information",
+    "The names of people to be disciplined",
+    "Only the date of the event"
+   ],
+   "a": 1,
+   "why": "Terms of reference define what will be investigated and how."
+  },
+  {
+   "part": 3,
+   "q": "Which list best describes the four sources of evidence (4P)?",
+   "o": [
+    "People, position, parts, paper",
+    "Plant, permits, policies, profits",
+    "Police, press, public, partners",
+    "Planning, people, PPE, priority"
+   ],
+   "a": 0,
+   "why": "People, position, parts and paper is a common checklist for evidence."
+  },
+  {
+   "part": 3,
+   "q": "When should witnesses be interviewed?",
+   "o": [
+    "After the report is drafted",
+    "All together in one meeting",
+    "Only if the injured person agrees",
+    "As soon as possible and separately"
+   ],
+   "a": 3,
+   "why": "Memory fades and is influenced by discussion, so interview early and one at a time."
+  },
+  {
+   "part": 3,
+   "q": "Which is an open question?",
+   "o": [
+    "\"Did you check the sling?\"",
+    "\"Why did you ignore the procedure?\"",
+    "\"Tell me what you saw when the load started to move.\"",
+    "\"You were standing under the load, weren't you?\""
+   ],
+   "a": 2,
+   "why": "Open questions let the witness describe events in their own words."
+  },
+  {
+   "part": 3,
+   "q": "Why should \"Why did you not follow the procedure?\" be avoided early in an interview?",
+   "o": [
+    "It is too long",
+    "It assumes fault and makes the person defensive",
+    "It is a closed question",
+    "It is not relevant to the investigation"
+   ],
+   "a": 1,
+   "why": "Blame questions reduce openness and the quality of information."
+  },
+  {
+   "part": 3,
+   "q": "When taking photographs at the scene, what should be done?",
+   "o": [
+    "Take overview, medium and close-up shots and log each photo",
+    "Take only close-ups of the damage",
+    "Delete photos that do not show the cause",
+    "Ask witnesses to pose next to equipment"
+   ],
+   "a": 0,
+   "why": "A sequence of photos with a log keeps context and meaning."
+  },
+  {
+   "part": 3,
+   "q": "Why place a ruler or scale in close-up photographs?",
+   "o": [
+    "To meet a legal requirement for all photos",
+    "To identify the photographer",
+    "To show the time of the photo",
+    "To show the size of the item or damage"
+   ],
+   "a": 3,
+   "why": "A scale lets readers judge size and distance."
+  },
+  {
+   "part": 3,
+   "q": "Two witnesses give different accounts. What should the investigator do?",
+   "o": [
+    "Accept the account of the more senior person",
+    "Ignore both accounts",
+    "Record both, cross-check with other evidence and note the conflict",
+    "Ask them to agree one story"
+   ],
+   "a": 2,
+   "why": "Conflicts are recorded and tested against physical evidence."
+  },
+  {
+   "part": 3,
+   "q": "\"Work as imagined\" versus \"work as done\" refers to:",
+   "o": [
+    "The difference between day and night shifts",
+    "The difference between the written procedure and how the job is actually done",
+    "Planned and actual costs",
+    "Training records and exam results"
+   ],
+   "a": 1,
+   "why": "Investigations should find and understand gaps between procedure and practice."
+  },
+  {
+   "part": 3,
+   "q": "Which document shows what the crew was told about hazards before starting the job?",
+   "o": [
+    "The toolbox talk or pre-job briefing record",
+    "The purchase order",
+    "The organisation chart",
+    "The company annual report"
+   ],
+   "a": 0,
+   "why": "Briefing records show what information was given to the crew."
+  },
+  {
+   "part": 3,
+   "q": "An item in your notes is something a witness believes but cannot confirm. How should it be recorded?",
+   "o": [
+    "As a fact",
+    "It should not be recorded",
+    "As the root cause",
+    "As an opinion or assumption, not a fact"
+   ],
+   "a": 3,
+   "why": "Separating facts from opinions keeps the analysis objective."
+  },
+  {
+   "part": 4,
+   "q": "According to HSG245, the immediate cause is:",
+   "o": [
+    "The management failing from which all causes spring",
+    "The cost of the event",
+    "The most obvious reason why an adverse event happens",
+    "The person who was injured"
+   ],
+   "a": 2,
+   "why": "Immediate causes are the obvious reasons, such as a missing guard."
+  },
+  {
+   "part": 4,
+   "q": "According to HSG245, root causes are generally:",
+   "o": [
+    "Unsafe acts by workers",
+    "Management, planning or organisational failings",
+    "Faulty PPE",
+    "Bad weather"
+   ],
+   "a": 1,
+   "why": "HSG245 describes root causes as management, planning or organisational failings."
+  },
+  {
+   "part": 4,
+   "q": "A guard is missing from a machine. \"No pre-use inspection was carried out\" is best described as:",
+   "o": [
+    "An underlying cause",
+    "An immediate cause",
+    "The consequence",
+    "A dangerous occurrence"
+   ],
+   "a": 0,
+   "why": "Underlying causes are the less obvious system reasons behind the immediate cause."
+  },
+  {
+   "part": 4,
+   "q": "An operator presses the wrong one of two identical buttons placed side by side. This is a:",
+   "o": [
+    "Violation",
+    "Mistake",
+    "Lapse",
+    "Slip"
+   ],
+   "a": 3,
+   "why": "A slip is the right intention carried out with the wrong action."
+  },
+  {
+   "part": 4,
+   "q": "A technician forgets to refit a cover after maintenance because he was interrupted. This is a:",
+   "o": [
+    "Slip",
+    "Mistake",
+    "Lapse",
+    "Violation"
+   ],
+   "a": 2,
+   "why": "A lapse is a forgotten step or lost place in a task."
+  },
+  {
+   "part": 4,
+   "q": "A worker deliberately removes a guard to save time. This is a:",
+   "o": [
+    "Slip",
+    "Violation",
+    "Lapse",
+    "Mistake"
+   ],
+   "a": 1,
+   "why": "A violation is a deliberate breach of a rule or procedure."
+  },
+  {
+   "part": 4,
+   "q": "A crew uses the wrong method because they misunderstood the drawing and believed it was correct. This is a:",
+   "o": [
+    "Mistake",
+    "Slip",
+    "Lapse",
+    "Violation"
+   ],
+   "a": 0,
+   "why": "A mistake is a wrong decision or plan believed to be correct."
+  },
+  {
+   "part": 4,
+   "q": "Why is \"operator error\" rarely acceptable as the only cause?",
+   "o": [
+    "Operators never make errors",
+    "It is too difficult to prove",
+    "The law forbids naming operators",
+    "It does not explain the conditions that made the error likely"
+   ],
+   "a": 3,
+   "why": "HSG245 says conclusions of operator error as the sole cause are rarely acceptable."
+  },
+  {
+   "part": 4,
+   "q": "Why should any disciplinary process be kept separate from the investigation?",
+   "o": [
+    "Because discipline is never allowed",
+    "Because investigators cannot read HR files",
+    "So that witnesses can speak openly and learning is not blocked",
+    "Because the law requires two reports"
+   ],
+   "a": 2,
+   "why": "Fear of blame reduces openness and the quality of evidence."
+  },
+  {
+   "part": 4,
+   "q": "What should be built first to organise the facts before analysing causes?",
+   "o": [
+    "The action plan",
+    "A sequence of events or timeline",
+    "The safety alert",
+    "The cost estimate"
+   ],
+   "a": 1,
+   "why": "The timeline is the backbone of the analysis."
+  },
+  {
+   "part": 5,
+   "q": "Which tool is best for a simple event with one main causal chain?",
+   "o": [
+    "5 Whys",
+    "Fault tree analysis",
+    "A quantitative risk assessment",
+    "A Pareto chart"
+   ],
+   "a": 0,
+   "why": "5 Whys suits simple events with a single main chain."
+  },
+  {
+   "part": 5,
+   "q": "In the 5 Whys method, each answer should be:",
+   "o": [
+    "The first idea that comes to mind",
+    "The name of a person",
+    "A recommended action",
+    "A fact supported by evidence"
+   ],
+   "a": 3,
+   "why": "Answers must be factual or the chain leads to wrong conclusions."
+  },
+  {
+   "part": 5,
+   "q": "When should a 5 Whys chain stop?",
+   "o": [
+    "After exactly five questions",
+    "When a person can be blamed",
+    "At a cause the organisation can fix to prevent recurrence",
+    "When the team runs out of time"
+   ],
+   "a": 2,
+   "why": "Five is a guide; stop at a fixable system cause."
+  },
+  {
+   "part": 5,
+   "q": "A fishbone diagram is also known as:",
+   "o": [
+    "A bowtie",
+    "An Ishikawa diagram",
+    "A Gantt chart",
+    "A fault tree"
+   ],
+   "a": 1,
+   "why": "The fishbone diagram is named after Kaoru Ishikawa."
+  },
+  {
+   "part": 5,
+   "q": "What sits at the \"head\" of a fishbone diagram?",
+   "o": [
+    "The event or problem being analysed",
+    "The list of actions",
+    "The investigation team",
+    "The root cause"
+   ],
+   "a": 0,
+   "why": "Causes are grouped along the bones leading to the problem at the head."
+  },
+  {
+   "part": 5,
+   "q": "Barrier analysis asks, for each control, whether it was:",
+   "o": [
+    "Cheap, quick or popular",
+    "Written, signed or filed",
+    "Old, new or replaced",
+    "Missing, inadequate or not used"
+   ],
+   "a": 3,
+   "why": "HSG245 asks which risk controls were missing, inadequate or unused."
+  },
+  {
+   "part": 5,
+   "q": "In a bowtie diagram, what is on the right-hand side of the top event?",
+   "o": [
+    "Threats and preventive barriers",
+    "The root cause",
+    "Consequences and recovery barriers",
+    "The investigation team"
+   ],
+   "a": 2,
+   "why": "Threats and prevention are on the left; consequences and recovery on the right."
+  },
+  {
+   "part": 5,
+   "q": "What did the CSB find about previous blowdown release incidents at the BP Texas City ISOM unit?",
+   "o": [
+    "All previous incidents had been fully investigated",
+    "Only three of eight known previous incidents had been investigated",
+    "There had been no previous incidents",
+    "Previous incidents were investigated by OSHA"
+   ],
+   "a": 1,
+   "why": "The CSB found most earlier release incidents had not been investigated."
+  },
+  {
+   "part": 5,
+   "q": "The CSB found that BP relied on which measure to judge safety at Texas City?",
+   "o": [
+    "Personal injury rates",
+    "Process safety indicators",
+    "Number of audits completed",
+    "Near-miss reports"
+   ],
+   "a": 0,
+   "why": "Reliance on injury statistics hid deteriorating process safety."
+  },
+  {
+   "part": 5,
+   "q": "Which tool uses AND/OR logic to analyse complex technical failures?",
+   "o": [
+    "5 Whys",
+    "Toolbox talk",
+    "Pareto chart",
+    "Fault tree analysis"
+   ],
+   "a": 3,
+   "why": "Fault trees combine events using AND/OR gates."
+  },
+  {
+   "part": 6,
+   "q": "Which action is highest in the hierarchy of controls?",
+   "o": [
+    "Issue new PPE",
+    "Write a new procedure",
+    "Eliminate the hazard",
+    "Hold a toolbox talk"
+   ],
+   "a": 2,
+   "why": "Elimination is the most effective control."
+  },
+  {
+   "part": 6,
+   "q": "In HSG245 SMART actions, what does the \"T\" stand for?",
+   "o": [
+    "Tested",
+    "Timescaled",
+    "Targeted",
+    "Tracked"
+   ],
+   "a": 1,
+   "why": "SMART: Specific, Measurable, Agreed, Realistic, Timescaled."
+  },
+  {
+   "part": 6,
+   "q": "Which is the strongest action after a hand injury at an unguarded machine?",
+   "o": [
+    "Fit a fixed guard with an interlock to the machine",
+    "Tell operators to be more careful",
+    "Put up a warning sign",
+    "Issue thicker gloves"
+   ],
+   "a": 0,
+   "why": "Engineering controls are more reliable than warnings, behaviour or PPE."
+  },
+  {
+   "part": 6,
+   "q": "ISO 45001 requires that before corrective actions are taken:",
+   "o": [
+    "The certification body approves them",
+    "All workers sign them",
+    "The budget for the year is closed",
+    "The risks of new or changed hazards are assessed"
+   ],
+   "a": 3,
+   "why": "Clause 10.2 requires risk assessment of new or changed hazards before action."
+  },
+  {
+   "part": 6,
+   "q": "When can an action in the action register be closed?",
+   "o": [
+    "When the owner says it is in progress",
+    "When the due date passes",
+    "When there is evidence that it has been completed",
+    "When the investigation report is issued"
+   ],
+   "a": 2,
+   "why": "Closure needs objective evidence of completion."
+  },
+  {
+   "part": 6,
+   "q": "What should happen some time after actions are completed?",
+   "o": [
+    "Delete the investigation file",
+    "Check that the actions were effective",
+    "Repeat the investigation",
+    "Remove the action owner"
+   ],
+   "a": 1,
+   "why": "ISO 45001 requires a review of the effectiveness of corrective action."
+  },
+  {
+   "part": 6,
+   "q": "What is the main purpose of a safety alert after an investigation?",
+   "o": [
+    "To share what happened, why, and what others should do now",
+    "To name the person responsible",
+    "To report to the insurance company",
+    "To replace the investigation report"
+   ],
+   "a": 0,
+   "why": "Alerts spread the lessons to people who were not involved."
+  },
+  {
+   "part": 6,
+   "q": "Each root cause identified should have:",
+   "o": [
+    "A disciplinary outcome",
+    "A separate investigation team",
+    "No action if the event was a near miss",
+    "At least one action addressing it"
+   ],
+   "a": 3,
+   "why": "Root causes stay in place unless actions address them."
+  }
+ ]
+}

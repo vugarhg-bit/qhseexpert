@@ -1,0 +1,1708 @@
+{
+ "slug": "ncr-capa-corrective-action",
+ "code": "QE-NCR-01",
+ "title": "Nonconformance Reports (NCR) and CAPA",
+ "subtitle": "Raising NCRs, containment, disposition, root cause, corrective action and verification — course for QA/QC staff, engineers and supervisors",
+ "summary": "ISO 9000 terms, raising a clear NCR, containment and extent checks, rework, repair, concession and scrap, root cause analysis and 8D, effectiveness checks, closure, NCR registers and trends.",
+ "duration": "1 h 35 min",
+ "status": "Approved",
+ "date": "2026-12-04",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 4,
+  "4": 4,
+  "5": 3,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Nonconformance Reports (NCR) and CAPA",
+   "sub": "Find, contain, fix and prevent quality problems on projects and in production",
+   "meta": "QHSE Expert · Course QE-NCR-01",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"80\" width=\"260\" height=\"360\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"260\" y=\"102\" width=\"130.0\" height=\"18\" rx=\"9\" fill=\"#D64545\"/><rect x=\"270\" y=\"160\" width=\"36\" height=\"36\" rx=\"7\" fill=\"#22B38F\"/><path d=\"M278 178 l8 8 l14 -15\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\"/><rect x=\"320\" y=\"172\" width=\"140\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"222\" width=\"36\" height=\"36\" rx=\"7\" fill=\"#22B38F\"/><path d=\"M278 240 l8 8 l14 -15\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\"/><rect x=\"320\" y=\"234\" width=\"140\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"284\" width=\"36\" height=\"36\" rx=\"7\" fill=\"#22B38F\"/><path d=\"M278 302 l8 8 l14 -15\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\"/><rect x=\"320\" y=\"296\" width=\"140\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"346\" width=\"36\" height=\"36\" rx=\"7\" fill=\"#FFFFFF\" stroke=\"#F5A623\" stroke-width=\"5\"/><rect x=\"320\" y=\"358\" width=\"140\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><g transform=\"translate(130,540) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(470,430) scale(0.7)\"><circle r=\"70\" fill=\"#F3F6F9\" fill-opacity=\".35\" stroke=\"#0E2F56\" stroke-width=\"18\"/><rect x=\"48\" y=\"40\" width=\"30\" height=\"110\" rx=\"14\" fill=\"#0E2F56\" transform=\"rotate(-45 63 95)\"/></g></svg>",
+   "notes": "Welcome. This course explains how to raise and manage nonconformance reports and how to run corrective and preventive action (CAPA). A 20-question exam follows the course."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Use the ISO 9000 terms: nonconformity, correction, corrective action",
+    "Raise a clear NCR with evidence and the requirement it breaks",
+    "Contain and segregate nonconforming products and work",
+    "Choose and authorise a disposition: rework, repair, concession, scrap",
+    "Find root causes and run corrective action to closure",
+    "Verify effectiveness and use NCR data to improve"
+   ],
+   "notes": "Learning objectives. Each one is tested in the final exam."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "Nonconformity basics and ISO terms",
+     "15 min"
+    ],
+    [
+     "2",
+     "Raising an NCR and containment",
+     "20 min"
+    ],
+    [
+     "3",
+     "Disposition of nonconforming outputs",
+     "20 min"
+    ],
+    [
+     "4",
+     "Root cause and corrective action",
+     "15 min"
+    ],
+    [
+     "5",
+     "Verification, effectiveness and closure",
+     "15 min"
+    ],
+    [
+     "6",
+     "NCR register, trends and improvement",
+     "10 min"
+    ],
+    [
+     "—",
+     "Final exam: 20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Times are for online self-study (about 1 h 35 min). In a classroom, add an NCR-writing exercise."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — Nonconformity basics and ISO terms",
+   "num": "01",
+   "notes": "Part 1."
+  },
+  {
+   "id": "why",
+   "layout": "statement",
+   "title": "Found early, a nonconformity costs less than one the client finds",
+   "sub": "The NCR process turns quality problems into controlled decisions and lasting fixes, instead of hidden rework and repeat failures.",
+   "notes": "Ask learners for examples of problems found late: at hydrotest, at commissioning or by the client. No figures are quoted here; costs depend on the project."
+  },
+  {
+   "id": "terms",
+   "layout": "table",
+   "title": "Key terms from ISO 9000:2015",
+   "head": [
+    "Term",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Requirement (3.6.4)",
+     "Need or expectation: stated, implied or obligatory"
+    ],
+    [
+     "Nonconformity (3.6.9)",
+     "Non-fulfilment of a requirement"
+    ],
+    [
+     "Defect (3.6.10)",
+     "Nonconformity related to intended or specified use"
+    ],
+    [
+     "Correction (3.12.3)",
+     "Action to eliminate a detected nonconformity"
+    ],
+    [
+     "Corrective action (3.12.2)",
+     "Eliminate the cause and prevent recurrence"
+    ],
+    [
+     "Preventive action (3.12.1)",
+     "Eliminate the cause of a potential nonconformity"
+    ]
+   ],
+   "notes": "Definitions paraphrased from ISO 9000:2015 clauses 3.6 and 3.12."
+  },
+  {
+   "id": "correction-vs",
+   "layout": "cards",
+   "title": "Correction or corrective action?",
+   "cards": [
+    [
+     "Correction",
+     "Fixes the item in front of you: regrind and re-weld the defective joint"
+    ],
+    [
+     "Corrective action",
+     "Removes the cause: welder qualification gap, wrong procedure, poor fit-up"
+    ],
+    [
+     "Both needed",
+     "Correction alone means the same defect will appear again"
+    ],
+    [
+     "Preventive",
+     "Acts before a problem occurs, based on risk or trends"
+    ]
+   ],
+   "notes": "Correction fixes the product; corrective action fixes the system. Source: ISO 9000:2015 Quality management systems — Fundamentals and vocabulary, clause 3.12."
+  },
+  {
+   "id": "sources",
+   "layout": "cards",
+   "title": "Where nonconformities are found on projects",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"300\" width=\"230\" height=\"170\" rx=\"12\" fill=\"#0E2F56\"/><rect x=\"290\" y=\"360\" width=\"110\" height=\"110\" rx=\"12\" fill=\"#081B33\"/><rect x=\"310\" y=\"378\" width=\"60\" height=\"40\" rx=\"6\" fill=\"#F3F6F9\"/><circle cx=\"120\" cy=\"490\" r=\"34\" fill=\"#081B33\"/><circle cx=\"330\" cy=\"490\" r=\"34\" fill=\"#081B33\"/><circle cx=\"120\" cy=\"490\" r=\"14\" fill=\"#9AA9B8\"/><circle cx=\"330\" cy=\"490\" r=\"14\" fill=\"#9AA9B8\"/><rect x=\"90\" y=\"330\" width=\"80\" height=\"60\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"180\" y=\"330\" width=\"80\" height=\"60\" rx=\"6\" fill=\"#F5A623\"/><g transform=\"translate(490,540) scale(0.95)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"420\" y=\"90\" width=\"150\" height=\"190\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"440\" y=\"112\" width=\"75.0\" height=\"18\" rx=\"9\" fill=\"#D64545\"/><rect x=\"440\" y=\"154\" width=\"110\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"440\" y=\"190\" width=\"70\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"440\" y=\"226\" width=\"110\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/></svg>",
+   "cards": [
+    [
+     "Inspection",
+     "ITP hold and witness points, NDT, dimensional and visual checks"
+    ],
+    [
+     "Receiving",
+     "Material certificates, damaged goods, wrong grade or size"
+    ],
+    [
+     "Audits",
+     "Internal, client and certification body audits"
+    ],
+    [
+     "Feedback",
+     "Client complaints, field failures, commissioning problems"
+    ]
+   ],
+   "notes": "Encourage everyone, not only QC inspectors, to report nonconformities."
+  },
+  {
+   "id": "types",
+   "layout": "table",
+   "title": "Common categories of nonconformity",
+   "head": [
+    "Category",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Product",
+     "Weld defect, wrong coating thickness"
+    ],
+    [
+     "Process",
+     "Work done without an approved procedure"
+    ],
+    [
+     "Material",
+     "Missing or wrong material certificate"
+    ],
+    [
+     "Documentation",
+     "Superseded drawing used on site"
+    ],
+    [
+     "Supplier",
+     "Delivered valves not to specification"
+    ],
+    [
+     "System",
+     "Calibration overdue for a measuring device"
+    ]
+   ],
+   "notes": "Use the categories in your company procedure; they are needed for trend analysis in Part 6."
+  },
+  {
+   "id": "iso-clauses",
+   "layout": "cards",
+   "title": "Where ISO 9001 covers this topic",
+   "cards": [
+    [
+     "8.7",
+     "Control of nonconforming outputs: identify and control them to prevent unintended use or delivery"
+    ],
+    [
+     "10.2",
+     "Nonconformity and corrective action: react, find causes, act, review effectiveness"
+    ],
+    [
+     "6.1",
+     "Actions to address risks and opportunities: the preventive role of the system"
+    ],
+    [
+     "7.5",
+     "Documented information: NCRs and records must be controlled and retained"
+    ]
+   ],
+   "notes": "Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026). Certificates to ISO 9001:2015 remain valid until the end of the transition period set by the accreditation bodies (DNV reports 30 September 2029)."
+  },
+  {
+   "id": "preventive",
+   "layout": "statement",
+   "title": "ISO 9001:2015 has no separate clause for preventive action",
+   "sub": "Prevention is built into risk-based thinking: planning, risk assessment and trend analysis are meant to stop problems before they happen.",
+   "notes": "ISO 9001:2015 Annex A.4 explains that the concept of preventive action is expressed through risk-based thinking. Many companies still use the term CAPA."
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "A pipe spool has the wrong flange rating. The fitter replaces the flange. Is that corrective action?",
+   "a": "No. Replacing the flange is a correction. Corrective action finds why the wrong flange was fitted and removes that cause.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Raising an NCR and containment",
+   "num": "02",
+   "notes": "Part 2."
+  },
+  {
+   "id": "when",
+   "layout": "bullets",
+   "title": "When to raise an NCR",
+   "items": [
+    "A product, material or work does not meet a specified requirement",
+    "Work proceeded past a hold point without release",
+    "A required inspection, test or record is missing",
+    "A supplier delivers nonconforming goods",
+    "A minor issue fixed at once may be logged per your procedure"
+   ],
+   "notes": "Your quality plan defines thresholds. Some projects log minor issues corrected immediately on an inspection report instead of an NCR."
+  },
+  {
+   "id": "content",
+   "layout": "cards",
+   "title": "What a good NCR contains",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"150\" y=\"60\" width=\"300\" height=\"480\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"170\" y=\"82\" width=\"150.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"180\" y=\"80\" width=\"90\" height=\"34\" rx=\"8\" fill=\"#D64545\"/><rect x=\"180\" y=\"150\" width=\"240\" height=\"74\" rx=\"10\" fill=\"#F3F6F9\" stroke=\"#C9D3DE\" stroke-width=\"4\"/><rect x=\"196\" y=\"164\" width=\"80\" height=\"12\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"196\" y=\"190\" width=\"190\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"180\" y=\"242\" width=\"240\" height=\"74\" rx=\"10\" fill=\"#F3F6F9\" stroke=\"#C9D3DE\" stroke-width=\"4\"/><rect x=\"196\" y=\"256\" width=\"80\" height=\"12\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"196\" y=\"282\" width=\"190\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"180\" y=\"334\" width=\"240\" height=\"74\" rx=\"10\" fill=\"#F3F6F9\" stroke=\"#C9D3DE\" stroke-width=\"4\"/><rect x=\"196\" y=\"348\" width=\"80\" height=\"12\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"196\" y=\"374\" width=\"190\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"180\" y=\"426\" width=\"240\" height=\"74\" rx=\"10\" fill=\"#F3F6F9\" stroke=\"#C9D3DE\" stroke-width=\"4\"/><rect x=\"196\" y=\"440\" width=\"80\" height=\"12\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"196\" y=\"466\" width=\"190\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><path d=\"M300 520 q25 -30 50 0 t50 0\" stroke=\"#0E2F56\" stroke-width=\"6\" fill=\"none\"/></svg>",
+   "cards": [
+    [
+     "Identification",
+     "NCR number, project, location, item or tag number, quantity"
+    ],
+    [
+     "Requirement",
+     "The exact clause of the specification, drawing, code or procedure"
+    ],
+    [
+     "Evidence",
+     "What was found: measurements, photos, reports, references"
+    ],
+    [
+     "Responsibility",
+     "Who raised it, who must respond and by when"
+    ]
+   ],
+   "notes": "An NCR without the requirement and evidence is an opinion, and will be disputed."
+  },
+  {
+   "id": "statement",
+   "layout": "table",
+   "title": "Writing the nonconformity statement",
+   "head": [
+    "Weak",
+    "Strong"
+   ],
+   "rows": [
+    [
+     "Welding is bad",
+     "Weld W-14: undercut 1.2 mm; spec allows 0.5 mm"
+    ],
+    [
+     "Paint problem",
+     "DFT 180 µm at 6 of 10 points; spec minimum 250 µm"
+    ],
+    [
+     "Docs missing",
+     "No material certificate for heat no. on 4 plates"
+    ],
+    [
+     "Wrong bolts",
+     "12 bolts grade 8.8 fitted; drawing needs 10.9"
+    ]
+   ],
+   "notes": "Illustrative examples written for training; the numbers are not from a real specification. Always quote the actual project requirement. The pattern is: requirement, what was found, evidence."
+  },
+  {
+   "id": "containment",
+   "layout": "steps",
+   "title": "Contain first: stop it spreading",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"300\" width=\"300\" height=\"80\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"90\" y=\"300\" width=\"60\" height=\"80\" rx=\"12\" fill=\"#0E2F56\"/><rect x=\"330\" y=\"300\" width=\"60\" height=\"80\" rx=\"12\" fill=\"#0E2F56\"/><rect x=\"80\" y=\"380\" width=\"320\" height=\"18\" fill=\"#081B33\"/><rect x=\"120\" y=\"398\" width=\"20\" height=\"142\" fill=\"#081B33\"/><rect x=\"340\" y=\"398\" width=\"20\" height=\"142\" fill=\"#081B33\"/><path d=\"M240 300 L300 210\" stroke=\"#081B33\" stroke-width=\"4\"/><rect x=\"270\" y=\"90\" width=\"150\" height=\"130\" rx=\"14\" fill=\"#D64545\"/><circle cx=\"300\" cy=\"118\" r=\"10\" fill=\"#FFFFFF\"/><rect x=\"295\" y=\"150\" width=\"100\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\"/><rect x=\"295\" y=\"178\" width=\"70\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\"/><path d=\"M430 540 L430 420 L560 420 L560 540\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"20 12\"/><g transform=\"translate(500,540) scale(0.75)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>",
+   "steps": [
+    [
+     "Stop",
+     "Stop further processing or use of the item"
+    ],
+    [
+     "Identify",
+     "Fit a hold or nonconformance tag"
+    ],
+    [
+     "Segregate",
+     "Move to a quarantine area or barricade in place"
+    ],
+    [
+     "Check",
+     "Look for the same problem in other items or batches"
+    ]
+   ],
+   "notes": "ISO 9001:2015 clause 8.7.1 b) lists segregation, containment, return or suspension of provision as ways to deal with nonconforming outputs. Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026)."
+  },
+  {
+   "id": "extent",
+   "layout": "bullets",
+   "title": "Find the extent of the problem",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"120\" y=\"70\" width=\"260\" height=\"64\" rx=\"16\" fill=\"#0E2F56\"/><circle cx=\"156\" cy=\"102\" r=\"18\" fill=\"#F5A623\"/><rect x=\"192\" y=\"96\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><path d=\"M250 136 v20 l24 0 v8\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\"/><path d=\"M264 162 l10 10 l10 -10\" fill=\"#9AA9B8\"/><rect x=\"170\" y=\"166\" width=\"260\" height=\"64\" rx=\"16\" fill=\"#0E2F56\"/><circle cx=\"206\" cy=\"198\" r=\"18\" fill=\"#F5A623\"/><rect x=\"242\" y=\"192\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><path d=\"M300 232 v20 l24 0 v8\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\"/><path d=\"M314 258 l10 10 l10 -10\" fill=\"#9AA9B8\"/><rect x=\"220\" y=\"262\" width=\"260\" height=\"64\" rx=\"16\" fill=\"#0E2F56\"/><circle cx=\"256\" cy=\"294\" r=\"18\" fill=\"#F5A623\"/><rect x=\"292\" y=\"288\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><path d=\"M350 328 v20 l24 0 v8\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\"/><path d=\"M364 354 l10 10 l10 -10\" fill=\"#9AA9B8\"/><rect x=\"270\" y=\"358\" width=\"260\" height=\"64\" rx=\"16\" fill=\"#0E2F56\"/><circle cx=\"306\" cy=\"390\" r=\"18\" fill=\"#F5A623\"/><rect x=\"342\" y=\"384\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><path d=\"M400 424 v20 l24 0 v8\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\"/><path d=\"M414 450 l10 10 l10 -10\" fill=\"#9AA9B8\"/><rect x=\"320\" y=\"454\" width=\"260\" height=\"64\" rx=\"16\" fill=\"#22B38F\"/><circle cx=\"356\" cy=\"486\" r=\"18\" fill=\"#FFFFFF\"/><rect x=\"392\" y=\"480\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><g transform=\"translate(110,470) scale(0.6)\"><circle r=\"70\" fill=\"#F3F6F9\" fill-opacity=\".35\" stroke=\"#0E2F56\" stroke-width=\"18\"/><rect x=\"48\" y=\"40\" width=\"30\" height=\"110\" rx=\"14\" fill=\"#0E2F56\" transform=\"rotate(-45 63 95)\"/></g></svg>",
+   "items": [
+    "Same supplier, heat number or batch?",
+    "Same welder, crew, shift or machine?",
+    "Same drawing revision or procedure?",
+    "Already installed or delivered items?",
+    "Record the extent in the NCR"
+   ],
+   "notes": "Clause 10.2.1 b) asks whether similar nonconformities exist or could occur. The extent check often turns one NCR into a wider recall."
+  },
+  {
+   "id": "customer",
+   "layout": "cards",
+   "title": "When the client must be told",
+   "cards": [
+    [
+     "Contract",
+     "Many contracts require the client to be notified of NCRs and to approve dispositions"
+    ],
+    [
+     "Delivered product",
+     "If nonconforming output may already be with the client, inform them"
+    ],
+    [
+     "ISO 9001",
+     "Informing the customer is one way listed in clause 8.7.1 to deal with nonconforming outputs"
+    ],
+    [
+     "Honesty",
+     "Hiding an NCR destroys trust and can create safety risks later"
+    ]
+   ],
+   "notes": "Check the contract quality requirements and the project quality plan. Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026)."
+  },
+  {
+   "id": "raise-steps",
+   "layout": "steps",
+   "title": "NCR workflow at a glance",
+   "steps": [
+    [
+     "Raise",
+     "Identify, describe, contain and register"
+    ],
+    [
+     "Disposition",
+     "Decide what to do with the item; get approvals"
+    ],
+    [
+     "Correct",
+     "Carry out the disposition and re-inspect"
+    ],
+    [
+     "Cause",
+     "Root cause analysis and corrective action"
+    ],
+    [
+     "Close",
+     "Verify effectiveness, sign off and file"
+    ]
+   ],
+   "notes": "Correction and corrective action run in parallel: the item is fixed while the cause is investigated."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "You find two flanges with a missing material certificate. What do you do before deciding anything else?",
+   "a": "Stop their use, tag and segregate them, check other items from the same delivery, and raise an NCR quoting the requirement.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Disposition of nonconforming outputs",
+   "num": "03",
+   "notes": "Part 3."
+  },
+  {
+   "id": "dispositions",
+   "layout": "table",
+   "title": "Disposition options (ISO 9000:2015 terms)",
+   "head": [
+    "Option",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Rework (3.12.8)",
+     "Make it conform to the requirements"
+    ],
+    [
+     "Repair (3.12.9)",
+     "Make it acceptable for intended use, not conforming"
+    ],
+    [
+     "Regrade (3.12.4)",
+     "Change grade to meet other requirements"
+    ],
+    [
+     "Concession (3.12.5)",
+     "Permission to use or release as it is"
+    ],
+    [
+     "Scrap (3.12.10)",
+     "Prevent its originally intended use"
+    ],
+    [
+     "Return to supplier",
+     "Reject and send back for replacement"
+    ]
+   ],
+   "notes": "\"Use as is\" in many companies is a concession. Source: ISO 9000:2015 Quality management systems — Fundamentals and vocabulary, clause 3.12."
+  },
+  {
+   "id": "rework-repair",
+   "layout": "cards",
+   "title": "Rework and repair are not the same",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"240\" y=\"60\" width=\"120\" height=\"90\" rx=\"16\" fill=\"#D64545\"/><rect x=\"265\" y=\"95\" width=\"70\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\"/><path d=\"M300 150 V210 M90 210 H510 M90 210 V260 M230 210 V260 M370 210 V260 M510 210 V260\" stroke=\"#9AA9B8\" stroke-width=\"7\" fill=\"none\"/><rect x=\"35\" y=\"260\" width=\"110\" height=\"110\" rx=\"16\" fill=\"#22B38F\"/><rect x=\"175\" y=\"260\" width=\"110\" height=\"110\" rx=\"16\" fill=\"#F5A623\"/><rect x=\"315\" y=\"260\" width=\"110\" height=\"110\" rx=\"16\" fill=\"#0E2F56\"/><rect x=\"455\" y=\"260\" width=\"110\" height=\"110\" rx=\"16\" fill=\"#081B33\"/><g transform=\"translate(90,315) scale(0.9)\"><circle r=\"34\" fill=\"#FFFFFF\"/><path d=\"M-15 0 l10 11 l20 -22\" stroke=\"#22B38F\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/></g><path d=\"M210 300 a30 30 0 1 1 -8 34\" stroke=\"#FFFFFF\" stroke-width=\"9\" fill=\"none\"/><path d=\"M196 318 l8 22 l18 -14\" fill=\"#FFFFFF\"/><path d=\"M345 335 l40 -40 m-10 -10 l25 25\" stroke=\"#FFFFFF\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M490 295 h40 l-6 60 h-28 z\" fill=\"#FFFFFF\"/><rect x=\"484\" y=\"285\" width=\"52\" height=\"10\" rx=\"4\" fill=\"#FFFFFF\"/><rect x=\"60\" y=\"430\" width=\"480\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/></svg>",
+   "cards": [
+    [
+     "Rework",
+     "After rework the item fully meets the original requirements"
+    ],
+    [
+     "Repair",
+     "After repair it is fit for use but still does not meet all requirements"
+    ],
+    [
+     "Approval",
+     "Repair usually needs design authority and often client approval"
+    ],
+    [
+     "Record",
+     "Both need a procedure and re-inspection with results recorded"
+    ]
+   ],
+   "notes": "Repair is close to a concession: the item remains nonconforming but acceptable. Source: ISO 9000:2015 Quality management systems — Fundamentals and vocabulary, clause 3.12."
+  },
+  {
+   "id": "concession",
+   "layout": "cards",
+   "title": "Concession and deviation permit",
+   "cards": [
+    [
+     "Concession",
+     "Permission to use or release a product that does not conform, after it is made"
+    ],
+    [
+     "Deviation permit",
+     "Permission to depart from requirements before the product is made"
+    ],
+    [
+     "Who approves",
+     "A relevant authority, and the customer where applicable or required by contract"
+    ],
+    [
+     "Limits",
+     "Usually limited to a stated quantity or time and recorded"
+    ]
+   ],
+   "notes": "ISO 9000:2015 3.12.5 and 3.12.6; ISO 9001:2015 8.7.1 d) obtaining authorization for acceptance under concession."
+  },
+  {
+   "id": "authority",
+   "layout": "bullets",
+   "title": "Who decides the disposition?",
+   "items": [
+    "Defined in the quality plan: usually QA/QC with engineering",
+    "Design authority for repair and use-as-is decisions",
+    "Client approval where the contract requires it",
+    "Never the person whose work is nonconforming alone",
+    "The NCR records who decided and when"
+   ],
+   "notes": "ISO 9001:2015 clause 8.7.2 requires documented information identifying the authority deciding the action. Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026)."
+  },
+  {
+   "id": "reinspect",
+   "layout": "steps",
+   "title": "After correction: verify conformity",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"120\" y=\"360\" width=\"240\" height=\"60\" rx=\"30\" fill=\"#9AA9B8\"/><rect x=\"120\" y=\"360\" width=\"50\" height=\"60\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"310\" y=\"360\" width=\"50\" height=\"60\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"110\" y=\"420\" width=\"260\" height=\"16\" fill=\"#081B33\"/><rect x=\"140\" y=\"436\" width=\"16\" height=\"104\" fill=\"#081B33\"/><rect x=\"324\" y=\"436\" width=\"16\" height=\"104\" fill=\"#081B33\"/><rect x=\"200\" y=\"200\" width=\"150\" height=\"130\" rx=\"14\" fill=\"#22B38F\"/><circle cx=\"228\" cy=\"226\" r=\"10\" fill=\"#FFFFFF\"/><g transform=\"translate(285,275) scale(0.8)\"><circle r=\"34\" fill=\"#FFFFFF\"/><path d=\"M-15 0 l10 11 l20 -22\" stroke=\"#22B38F\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/></g><path d=\"M260 330 L250 360\" stroke=\"#081B33\" stroke-width=\"4\"/><g transform=\"translate(470,540) scale(0.95)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"500\" y=\"380\" width=\"56\" height=\"70\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"4\"/></svg>",
+   "steps": [
+    [
+     "Inspect",
+     "Repeat the original inspection or test after rework"
+    ],
+    [
+     "Record",
+     "Attach reports, NDT results, photos to the NCR"
+    ],
+    [
+     "Release",
+     "Remove hold tag only after acceptance"
+    ],
+    [
+     "Trace",
+     "Keep traceability of the item and its records"
+    ]
+   ],
+   "notes": "ISO 9001:2015 clause 8.7.1 requires conformity to be verified when nonconforming outputs are corrected. Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026)."
+  },
+  {
+   "id": "records-87",
+   "layout": "bullets",
+   "title": "Records required by ISO 9001 clause 8.7.2",
+   "items": [
+    "Description of the nonconformity",
+    "Actions taken",
+    "Concessions obtained",
+    "The authority that decided the action"
+   ],
+   "notes": "Paraphrase of ISO 9001:2015 clause 8.7.2. A well-designed NCR form covers all four."
+  },
+  {
+   "id": "safety",
+   "layout": "statement",
+   "title": "No safety-related concession without engineering approval",
+   "sub": "Pressure parts, lifting equipment, structural steel and safety systems need a documented technical justification before any concession.",
+   "notes": "Link quality and safety: many process safety incidents begin with an uncontrolled deviation."
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "A weld is ground out and re-welded, and passes NDT to the original acceptance criteria. Is this rework or repair?",
+   "a": "Rework. The item now fully conforms to the original requirements. A repair makes it fit for use but not fully conforming.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Root cause and corrective action",
+   "num": "04",
+   "notes": "Part 4."
+  },
+  {
+   "id": "clause102",
+   "layout": "steps",
+   "title": "ISO 9001 clause 10.2: the corrective action steps",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"300\" cy=\"300\" r=\"190\" fill=\"none\" stroke=\"#C9D3DE\" stroke-width=\"14\"/><circle cx=\"300\" cy=\"110\" r=\"58\" fill=\"#D64545\"/><rect x=\"272\" y=\"104\" width=\"56\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><circle cx=\"470\" cy=\"230\" r=\"58\" fill=\"#F5A623\"/><rect x=\"442\" y=\"224\" width=\"56\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><circle cx=\"410\" cy=\"430\" r=\"58\" fill=\"#0E2F56\"/><rect x=\"382\" y=\"424\" width=\"56\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><circle cx=\"190\" cy=\"430\" r=\"58\" fill=\"#22B38F\"/><rect x=\"162\" y=\"424\" width=\"56\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><circle cx=\"130\" cy=\"230\" r=\"58\" fill=\"#9AA9B8\"/><rect x=\"102\" y=\"224\" width=\"56\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><path d=\"M372 118 l26 12 l-22 18 z\" fill=\"#0E2F56\"/><g transform=\"translate(300,290) scale(0.55)\"><circle r=\"70\" fill=\"#F3F6F9\" fill-opacity=\".35\" stroke=\"#0E2F56\" stroke-width=\"18\"/><rect x=\"48\" y=\"40\" width=\"30\" height=\"110\" rx=\"14\" fill=\"#0E2F56\" transform=\"rotate(-45 63 95)\"/></g></svg>",
+   "steps": [
+    [
+     "React",
+     "Control and correct it; deal with the consequences"
+    ],
+    [
+     "Evaluate",
+     "Review it, find causes, check for similar cases"
+    ],
+    [
+     "Act",
+     "Implement the action needed"
+    ],
+    [
+     "Review",
+     "Check effectiveness; update risks and the QMS"
+    ]
+   ],
+   "notes": "Paraphrase of ISO 9001:2015 clause 10.2.1 a) to f). Corrective actions must be appropriate to the effects of the nonconformity. Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026)."
+  },
+  {
+   "id": "need",
+   "layout": "bullets",
+   "title": "Does every NCR need full root cause analysis?",
+   "items": [
+    "ISO 9001 asks you to evaluate the need for action",
+    "Actions must match the effects of the nonconformity",
+    "Repeat, serious or safety-related NCRs need full analysis",
+    "Record the decision and reason when no further action is taken"
+   ],
+   "notes": "Clause 10.2.1 b) and 10.2.1 last paragraph. Proportionate effort, but always a recorded decision. Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026)."
+  },
+  {
+   "id": "rca-tools",
+   "layout": "cards",
+   "title": "Root cause tools for quality problems",
+   "cards": [
+    [
+     "5 Whys",
+     "Ask why repeatedly until a system cause is reached"
+    ],
+    [
+     "Fishbone",
+     "Group possible causes: man, machine, method, material, measurement, environment"
+    ],
+    [
+     "Is / Is not",
+     "Compare where and when the problem occurs with where it does not"
+    ],
+    [
+     "Data",
+     "Check records, batches and trends to confirm the cause"
+    ]
+   ],
+   "notes": "The six \"M\" categories are a common fishbone checklist. Always confirm the cause with evidence."
+  },
+  {
+   "id": "eightd",
+   "layout": "table",
+   "title": "The 8D method (as described by ASQ)",
+   "head": [
+    "Step",
+    "Activity"
+   ],
+   "rows": [
+    [
+     "D0-D1",
+     "Plan; establish a team"
+    ],
+    [
+     "D2",
+     "Define and describe the problem"
+    ],
+    [
+     "D3",
+     "Develop and execute interim containment"
+    ],
+    [
+     "D4",
+     "Determine, identify and verify root causes"
+    ],
+    [
+     "D5-D6",
+     "Choose, verify, implement and validate actions"
+    ],
+    [
+     "D7",
+     "Take preventive measures"
+    ],
+    [
+     "D8",
+     "Congratulate the team"
+    ]
+   ],
+   "notes": "Source: ASQ, Eight Disciplines (8D) Problem Solving (asq.org). 8D is widely used in the automotive and manufacturing supply chain and is often requested for supplier NCRs."
+  },
+  {
+   "id": "retrain",
+   "layout": "cards",
+   "title": "Avoid weak root causes",
+   "cards": [
+    [
+     "\"Human error\"",
+     "Ask what made the error possible: unclear drawing, no check, time pressure"
+    ],
+    [
+     "\"Retrain the worker\"",
+     "Only effective if lack of knowledge was the verified cause"
+    ],
+    [
+     "\"Inspector missed it\"",
+     "Ask why the process allowed it to reach inspection"
+    ],
+    [
+     "\"Supplier fault\"",
+     "Also ask how our receiving inspection and supplier control missed it"
+    ]
+   ],
+   "notes": "Auditors often reject CAPAs whose only action is retraining."
+  },
+  {
+   "id": "example",
+   "layout": "table",
+   "title": "Worked example: repeated coating failures (illustrative)",
+   "head": [
+    "Step",
+    "Finding"
+   ],
+   "rows": [
+    [
+     "Problem",
+     "Low dry film thickness on 3 consecutive inspections"
+    ],
+    [
+     "Correction",
+     "Additional coat applied and re-measured"
+    ],
+    [
+     "Why?",
+     "Painters measured wet film thickness only at start"
+    ],
+    [
+     "Why?",
+     "No WFT check frequency in the procedure"
+    ],
+    [
+     "Root cause",
+     "Procedure did not define in-process checks"
+    ],
+    [
+     "Action",
+     "Revise procedure; add WFT checks to the ITP"
+    ]
+   ],
+   "notes": "Illustrative example written for training, not a real case. Note how the action changes the system, not only the coating."
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "A CAPA states: \"Root cause: welder error. Action: welder warned.\" Why would an auditor challenge it?",
+   "a": "It stops at the person. It does not show why the error happened or what system change prevents it, so recurrence is likely.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Verification, effectiveness and closure",
+   "num": "05",
+   "notes": "Part 5."
+  },
+  {
+   "id": "plan",
+   "layout": "cards",
+   "title": "A corrective action plan that can be checked",
+   "cards": [
+    [
+     "What",
+     "A specific change linked to the verified root cause"
+    ],
+    [
+     "Who",
+     "A named owner with the authority to make the change"
+    ],
+    [
+     "When",
+     "A realistic due date agreed with the owner"
+    ],
+    [
+     "Evidence",
+     "What will prove the action is done and working"
+    ]
+   ],
+   "notes": "Define the effectiveness check when you write the action, not when you close it."
+  },
+  {
+   "id": "done-vs-effective",
+   "layout": "statement",
+   "title": "\"Done\" is not the same as \"effective\"",
+   "sub": "A revised procedure proves the action was done. No repeat of the problem over the following inspections proves it was effective.",
+   "notes": "ISO 9001:2015 clause 10.2.1 d) requires reviewing the effectiveness of corrective action taken. Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026)."
+  },
+  {
+   "id": "effectiveness",
+   "layout": "bullets",
+   "title": "Ways to check effectiveness",
+   "items": [
+    "Follow-up inspections or audits of the changed process",
+    "No recurrence over an agreed period or number of lots",
+    "Trend data before and after the action",
+    "Interviews: do people know and use the new method?",
+    "Supplier performance after the supplier CAPA"
+   ],
+   "notes": "Choose a check period that matches how often the activity happens."
+  },
+  {
+   "id": "closure",
+   "layout": "steps",
+   "title": "Closing an NCR",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"110\" y=\"70\" width=\"380\" height=\"460\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"130\" y=\"92\" width=\"190.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"140\" y=\"150\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#22B38F\"/><path d=\"M149 170 l9 9 l15 -17\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\"/><rect x=\"200\" y=\"158\" width=\"150\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"154\" width=\"90\" height=\"26\" rx=\"13\" fill=\"#0E2F56\"/><rect x=\"140\" y=\"220\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#22B38F\"/><path d=\"M149 240 l9 9 l15 -17\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\"/><rect x=\"200\" y=\"228\" width=\"150\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"224\" width=\"90\" height=\"26\" rx=\"13\" fill=\"#0E2F56\"/><rect x=\"140\" y=\"290\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#22B38F\"/><path d=\"M149 310 l9 9 l15 -17\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\"/><rect x=\"200\" y=\"298\" width=\"150\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"294\" width=\"90\" height=\"26\" rx=\"13\" fill=\"#0E2F56\"/><rect x=\"140\" y=\"360\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#F5A623\" stroke-width=\"6\"/><rect x=\"200\" y=\"368\" width=\"150\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"364\" width=\"90\" height=\"26\" rx=\"13\" fill=\"#F5A623\"/><rect x=\"140\" y=\"430\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#F5A623\" stroke-width=\"6\"/><rect x=\"200\" y=\"438\" width=\"150\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"434\" width=\"90\" height=\"26\" rx=\"13\" fill=\"#F5A623\"/><circle cx=\"470\" cy=\"500\" r=\"56\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"10\"/><path d=\"M470 470 V500 L494 514\" stroke=\"#0E2F56\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+   "steps": [
+    [
+     "Disposition done",
+     "Item corrected, re-inspected and released, or scrapped"
+    ],
+    [
+     "Actions done",
+     "All corrective actions completed with evidence"
+    ],
+    [
+     "Verified",
+     "Effectiveness checked, or a date set for the check"
+    ],
+    [
+     "Signed off",
+     "Closed by the authorised person; client where needed"
+    ]
+   ],
+   "notes": "ISO 9001:2015 clause 10.2.2 requires documented information on the nature of nonconformities, actions taken and results of corrective action. Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026)."
+  },
+  {
+   "id": "update",
+   "layout": "cards",
+   "title": "Update the system after corrective action",
+   "cards": [
+    [
+     "Risks",
+     "Update risks and opportunities if the NCR revealed a new risk"
+    ],
+    [
+     "Documents",
+     "Revise procedures, ITPs, checklists and drawings"
+    ],
+    [
+     "Training",
+     "Brief the people affected on what changed"
+    ],
+    [
+     "Other sites",
+     "Apply the fix to similar processes elsewhere"
+    ]
+   ],
+   "notes": "ISO 9001:2015 clause 10.2.1 e) and f): update risks and opportunities and make changes to the QMS if necessary. Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026)."
+  },
+  {
+   "id": "ageing",
+   "layout": "bullets",
+   "title": "Managing overdue NCRs",
+   "items": [
+    "Track the age of every open NCR and corrective action",
+    "Escalate overdue items to the project or quality manager",
+    "Do not close NCRs just to improve the statistics",
+    "Agree revised dates only with a documented reason"
+   ],
+   "notes": "Old open NCRs at handover can delay completion certificates and final payment."
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "The procedure was revised and the CAPA closed the same day. Two weeks later the same defect appears. What went wrong?",
+   "a": "Effectiveness was not verified. The CAPA should stay open until checks show the change works, and the root cause should be reviewed.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — NCR register, trends and improvement",
+   "num": "06",
+   "notes": "Part 6."
+  },
+  {
+   "id": "register",
+   "layout": "table",
+   "title": "Fields in an NCR register",
+   "head": [
+    "Field",
+    "Use"
+   ],
+   "rows": [
+    [
+     "NCR number, date, raised by",
+     "Traceability"
+    ],
+    [
+     "Category, discipline, supplier",
+     "Trend analysis"
+    ],
+    [
+     "Disposition and approval",
+     "Control of the product"
+    ],
+    [
+     "Root cause category",
+     "Find system weaknesses"
+    ],
+    [
+     "Action owner and due date",
+     "Follow-up"
+    ],
+    [
+     "Status, closure and verification date",
+     "Ageing and effectiveness"
+    ]
+   ],
+   "notes": "A simple spreadsheet works if it is kept current and reviewed."
+  },
+  {
+   "id": "pareto",
+   "layout": "bullets",
+   "title": "Use a Pareto chart to focus effort",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M80 80 V520 H540\" stroke=\"#0E2F56\" stroke-width=\"8\" fill=\"none\"/><rect x=\"100\" y=\"180\" width=\"62\" height=\"330\" rx=\"6\" fill=\"#D64545\"/><rect x=\"172\" y=\"280\" width=\"62\" height=\"230\" rx=\"6\" fill=\"#D64545\"/><rect x=\"244\" y=\"360\" width=\"62\" height=\"150\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"316\" y=\"410\" width=\"62\" height=\"100\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"388\" y=\"440\" width=\"62\" height=\"70\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"460\" y=\"465\" width=\"62\" height=\"45\" rx=\"6\" fill=\"#9AA9B8\"/><polyline points=\"131,367 203,268 275,203 347,160 419,129 491,110\" fill=\"none\" stroke=\"#F5A623\" stroke-width=\"8\" stroke-linejoin=\"round\"/><circle cx=\"131\" cy=\"367\" r=\"10\" fill=\"#F5A623\"/><circle cx=\"203\" cy=\"268\" r=\"10\" fill=\"#F5A623\"/><circle cx=\"275\" cy=\"203\" r=\"10\" fill=\"#F5A623\"/><circle cx=\"347\" cy=\"160\" r=\"10\" fill=\"#F5A623\"/><circle cx=\"419\" cy=\"129\" r=\"10\" fill=\"#F5A623\"/><circle cx=\"491\" cy=\"110\" r=\"10\" fill=\"#F5A623\"/></svg>",
+   "items": [
+    "Count NCRs by category, cause, supplier or discipline",
+    "Sort from largest to smallest",
+    "Tackle the few biggest categories first",
+    "Repeat after actions to see the change"
+   ],
+   "notes": "The Pareto chart ranks categories so effort goes where most problems are. Do not quote fixed percentages; use your own data."
+  },
+  {
+   "id": "kpis",
+   "layout": "cards",
+   "title": "Useful NCR indicators",
+   "cards": [
+    [
+     "Open NCRs",
+     "Number open and their age profile"
+    ],
+    [
+     "Closure time",
+     "Average days from raising to closure"
+    ],
+    [
+     "Repeat rate",
+     "NCRs with the same root cause as an earlier one"
+    ],
+    [
+     "Cost of poor quality",
+     "Rework, scrap and delay costs where they can be measured"
+    ]
+   ],
+   "notes": "Avoid targets that discourage reporting, such as \"zero NCRs\"."
+  },
+  {
+   "id": "review",
+   "layout": "bullets",
+   "title": "NCR data in analysis and management review",
+   "items": [
+    "ISO 9001 9.1.3: analyse data, including on nonconformities",
+    "ISO 9001 9.3: review nonconformities and corrective actions",
+    "Feed results into supplier evaluation",
+    "Use trends to plan audits and training"
+   ],
+   "notes": "ISO 9001:2015 clauses 9.1.3 and 9.3.2. In the 2026 edition these remain in clause 9; check the exact wording in the edition your certificate uses."
+  },
+  {
+   "id": "culture",
+   "layout": "cards",
+   "title": "A healthy NCR culture",
+   "cards": [
+    [
+     "Report freely",
+     "An NCR describes a product or process, not a guilty person"
+    ],
+    [
+     "Respond fast",
+     "Quick containment and disposition keep the job moving"
+    ],
+    [
+     "Fix causes",
+     "Management supports real system changes, not only paperwork"
+    ],
+    [
+     "Share",
+     "Lessons from NCRs reach other crews, projects and suppliers"
+    ]
+   ],
+   "notes": "Where people fear NCRs, problems are hidden and found later at higher cost."
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Check your understanding",
+   "q": "Most NCRs on a project last quarter concerned bolt tightening. How should this be used?",
+   "a": "Treat it as a trend: analyse the common cause, take system-level corrective action and report it in management review.",
+   "notes": "Ask the question, give time to think, then reveal the answer."
+  },
+  {
+   "id": "rules",
+   "layout": "rules",
+   "title": "Key rules for NCR and CAPA",
+   "items": [
+    "State the requirement and the evidence in every NCR",
+    "Contain and segregate before anything else",
+    "Check the extent: same batch, crew, supplier",
+    "Disposition approved by the defined authority",
+    "Re-inspect after correction before release",
+    "Find and verify the root cause, not a person",
+    "Define the effectiveness check when you write the action",
+    "Close only with evidence",
+    "Trend the data and act on repeats"
+   ],
+   "notes": "Summarise the course with these rules."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Fix the item, fix the cause, prove it worked",
+   "sub": "Correction protects this job. Corrective action protects every job after it.",
+   "notes": "Close the content part of the course."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Final exam",
+   "items": [
+    "20 questions chosen at random from the course question bank",
+    "Multiple choice: one correct answer per question",
+    "30 minutes; pass mark 80% (16 of 20)",
+    "Two attempts; review the course before the second attempt",
+    "Successful candidates receive a numbered certificate of completion"
+   ],
+   "notes": "Explain the exam rules."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you — build quality in",
+   "sub": "Open the Exam tab to start your 20-question final exam.",
+   "notes": "Close the session and open the exam."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "In ISO 9000:2015, a nonconformity is:",
+   "o": [
+    "Any customer complaint",
+    "Non-fulfilment of a requirement",
+    "A defect found by the client only",
+    "A delay to the schedule"
+   ],
+   "a": 1,
+   "why": "ISO 9000 defines nonconformity as non-fulfilment of a requirement."
+  },
+  {
+   "part": 1,
+   "q": "In ISO 9000:2015, correction is:",
+   "o": [
+    "Action to eliminate a detected nonconformity",
+    "Action to eliminate the cause of a nonconformity",
+    "Action to prevent a potential nonconformity",
+    "Permission to use a nonconforming product"
+   ],
+   "a": 0,
+   "why": "Correction deals with the nonconformity itself, not its cause."
+  },
+  {
+   "part": 1,
+   "q": "In ISO 9000:2015, corrective action is:",
+   "o": [
+    "Action to eliminate a detected nonconformity",
+    "Repair of a defective item",
+    "Re-inspection of a product",
+    "Action to eliminate the cause of a nonconformity and prevent recurrence"
+   ],
+   "a": 3,
+   "why": "Corrective action addresses the cause so it does not happen again."
+  },
+  {
+   "part": 1,
+   "q": "Preventive action is taken to eliminate the cause of:",
+   "o": [
+    "A nonconformity that has already happened",
+    "A customer complaint",
+    "A potential nonconformity",
+    "A failed audit"
+   ],
+   "a": 2,
+   "why": "Preventive action acts before a nonconformity occurs."
+  },
+  {
+   "part": 1,
+   "q": "A welder grinds out and re-welds a defective joint. This is:",
+   "o": [
+    "A corrective action",
+    "A correction",
+    "A preventive action",
+    "A concession"
+   ],
+   "a": 1,
+   "why": "Fixing the defective item is a correction."
+  },
+  {
+   "part": 1,
+   "q": "ISO 9000 defines a defect as a nonconformity related to:",
+   "o": [
+    "An intended or specified use",
+    "A document error",
+    "A management system audit",
+    "A late delivery"
+   ],
+   "a": 0,
+   "why": "A defect relates to the intended or specified use."
+  },
+  {
+   "part": 1,
+   "q": "Which ISO 9001 clause covers control of nonconforming outputs?",
+   "o": [
+    "10.2",
+    "7.5",
+    "9.2",
+    "8.7"
+   ],
+   "a": 3,
+   "why": "Clause 8.7 covers control of nonconforming outputs."
+  },
+  {
+   "part": 1,
+   "q": "How does ISO 9001:2015 address preventive action?",
+   "o": [
+    "In a dedicated clause 8.5.3",
+    "It is not mentioned in any way",
+    "Through risk-based thinking rather than a separate clause",
+    "Only in the annex for suppliers"
+   ],
+   "a": 2,
+   "why": "Annex A.4 explains preventive action is expressed through risk-based thinking."
+  },
+  {
+   "part": 1,
+   "q": "Which is a \"requirement\" in ISO 9000 terms?",
+   "o": [
+    "Only a clause written in a contract",
+    "A need or expectation that is stated, generally implied or obligatory",
+    "Only a legal requirement",
+    "Only the client's verbal instruction"
+   ],
+   "a": 1,
+   "why": "Requirements can be stated, implied or obligatory."
+  },
+  {
+   "part": 2,
+   "q": "What must a good NCR state besides what was found?",
+   "o": [
+    "The specific requirement that is not met and the evidence",
+    "The name of the person to blame",
+    "The cost of the rework only",
+    "The planned completion date of the project"
+   ],
+   "a": 0,
+   "why": "Without the requirement and evidence, the NCR cannot be assessed."
+  },
+  {
+   "part": 2,
+   "q": "Which nonconformity statement is best?",
+   "o": [
+    "Welding quality is poor",
+    "Welder needs more training",
+    "Undercut seen on some welds",
+    "Weld W-14: undercut 1.2 mm; specification allows 0.5 mm maximum"
+   ],
+   "a": 3,
+   "why": "A strong statement gives location, finding, requirement and evidence."
+  },
+  {
+   "part": 2,
+   "q": "What is the first action when a nonconforming item is found?",
+   "o": [
+    "Scrap it immediately",
+    "Ship it and inform the client later",
+    "Contain it: stop use, tag it and segregate it",
+    "Start root cause analysis before anything else"
+   ],
+   "a": 2,
+   "why": "Containment stops the problem spreading while decisions are made."
+  },
+  {
+   "part": 2,
+   "q": "Which is listed in ISO 9001 clause 8.7.1 as a way to deal with nonconforming outputs?",
+   "o": [
+    "Destroying the records",
+    "Segregation, containment, return or suspension of provision",
+    "Changing the specification without approval",
+    "Reducing the inspection frequency"
+   ],
+   "a": 1,
+   "why": "Clause 8.7.1 b) lists these containment options."
+  },
+  {
+   "part": 2,
+   "q": "Why check other items from the same batch, heat number or crew?",
+   "o": [
+    "Similar nonconformities may exist elsewhere",
+    "To find someone else to blame",
+    "To delay the NCR",
+    "Because ISO requires all items to be scrapped"
+   ],
+   "a": 0,
+   "why": "Clause 10.2.1 asks whether similar nonconformities exist or could occur."
+  },
+  {
+   "part": 2,
+   "q": "Work continued past an ITP hold point without release. This is:",
+   "o": [
+    "Acceptable if the work looks good",
+    "Only a planning issue",
+    "A matter for the client to decide later",
+    "A nonconformity that should be reported"
+   ],
+   "a": 3,
+   "why": "Proceeding past a hold point without release breaks a requirement."
+  },
+  {
+   "part": 2,
+   "q": "A supplier delivers valves with the wrong pressure rating. The best immediate step is to:",
+   "o": [
+    "Install them and monitor",
+    "Return them without any record",
+    "Quarantine the valves and raise a supplier NCR",
+    "Change the drawing to match the valves"
+   ],
+   "a": 2,
+   "why": "Contain and record supplier nonconformities."
+  },
+  {
+   "part": 2,
+   "q": "Why might the client need to be informed of an NCR?",
+   "o": [
+    "Clients must approve every internal memo",
+    "The contract may require it, and nonconforming output may already be delivered",
+    "ISO forbids internal NCRs",
+    "To transfer responsibility for the fix"
+   ],
+   "a": 1,
+   "why": "Informing the customer is an ISO 9001 option and often a contract requirement."
+  },
+  {
+   "part": 2,
+   "q": "In the NCR workflow, correction and root cause analysis are usually:",
+   "o": [
+    "Carried out in parallel",
+    "Never both done",
+    "Done only after project completion",
+    "Done by the client"
+   ],
+   "a": 0,
+   "why": "The item is fixed while the cause is investigated."
+  },
+  {
+   "part": 3,
+   "q": "In ISO 9000:2015, rework is action on a nonconforming product to:",
+   "o": [
+    "Make it acceptable for intended use without conforming",
+    "Preclude its originally intended use",
+    "Change its grade",
+    "Make it conform to the requirements"
+   ],
+   "a": 3,
+   "why": "Rework makes the product fully conform."
+  },
+  {
+   "part": 3,
+   "q": "In ISO 9000:2015, repair is action on a nonconforming product to:",
+   "o": [
+    "Make it fully conform to requirements",
+    "Destroy it",
+    "Make it acceptable for the intended use",
+    "Return it to the supplier"
+   ],
+   "a": 2,
+   "why": "Repair makes it acceptable but it may still not meet all requirements."
+  },
+  {
+   "part": 3,
+   "q": "Permission to use or release a product that does not conform to specified requirements is a:",
+   "o": [
+    "Deviation permit",
+    "Concession",
+    "Release note",
+    "Rework order"
+   ],
+   "a": 1,
+   "why": "ISO 9000:2015 3.12.5 defines concession."
+  },
+  {
+   "part": 3,
+   "q": "Permission to depart from requirements before a product is made is a:",
+   "o": [
+    "Deviation permit",
+    "Concession",
+    "Regrade",
+    "Scrap note"
+   ],
+   "a": 0,
+   "why": "A deviation permit is given before realisation."
+  },
+  {
+   "part": 3,
+   "q": "Action on a nonconforming product to preclude its originally intended use is:",
+   "o": [
+    "Rework",
+    "Repair",
+    "Release",
+    "Scrap"
+   ],
+   "a": 3,
+   "why": "ISO 9000:2015 3.12.10 defines scrap."
+  },
+  {
+   "part": 3,
+   "q": "Who should NOT decide the disposition of a nonconformity alone?",
+   "o": [
+    "The authority defined in the quality plan",
+    "The design authority",
+    "The person whose work is nonconforming",
+    "The client where the contract requires"
+   ],
+   "a": 2,
+   "why": "Independent and authorised decisions protect product integrity."
+  },
+  {
+   "part": 3,
+   "q": "ISO 9001 clause 8.7.2 requires records that identify:",
+   "o": [
+    "The salary of the inspector",
+    "The authority that decided the action on the nonconformity",
+    "The supplier's profit margin",
+    "The insurance policy number"
+   ],
+   "a": 1,
+   "why": "Clause 8.7.2 includes identifying the authority deciding the action."
+  },
+  {
+   "part": 3,
+   "q": "After nonconforming outputs are corrected, ISO 9001 requires:",
+   "o": [
+    "Verification of conformity to the requirements",
+    "Immediate shipment",
+    "A new contract",
+    "Removal of the NCR from the register"
+   ],
+   "a": 0,
+   "why": "Clause 8.7.1 requires conformity to be verified after correction."
+  },
+  {
+   "part": 3,
+   "q": "A structural steel member is below specification but may be accepted. What is required before a concession?",
+   "o": [
+    "The site supervisor's verbal agreement",
+    "Painting the member to hide the defect",
+    "Nothing if the deviation is small",
+    "A documented engineering justification and approval by the defined authority"
+   ],
+   "a": 3,
+   "why": "Safety-related concessions need technical justification and authorised approval."
+  },
+  {
+   "part": 3,
+   "q": "When can a hold tag be removed from a reworked item?",
+   "o": [
+    "As soon as the rework starts",
+    "When the NCR is raised",
+    "After re-inspection shows it is acceptable and the release is recorded",
+    "When the shift ends"
+   ],
+   "a": 2,
+   "why": "Release follows verified acceptance."
+  },
+  {
+   "part": 4,
+   "q": "What does ISO 9001 clause 10.2 first require when a nonconformity occurs?",
+   "o": [
+    "Start a full audit of the company",
+    "React: take action to control and correct it and deal with the consequences",
+    "Inform the certification body",
+    "Update the quality policy"
+   ],
+   "a": 1,
+   "why": "Clause 10.2.1 a) starts with reacting to the nonconformity."
+  },
+  {
+   "part": 4,
+   "q": "According to ISO 9001, corrective actions must be:",
+   "o": [
+    "Appropriate to the effects of the nonconformities encountered",
+    "The same for every nonconformity",
+    "Approved by the certification body",
+    "Completed within 24 hours"
+   ],
+   "a": 0,
+   "why": "Clause 10.2.1 requires proportionate corrective actions."
+  },
+  {
+   "part": 4,
+   "q": "Which is the weakest root cause statement?",
+   "o": [
+    "\"The procedure did not define in-process checks\"",
+    "\"No receiving inspection for certificates\"",
+    "\"Drawing revision control did not reach site\"",
+    "\"Human error\""
+   ],
+   "a": 3,
+   "why": "Human error describes what happened, not why the system allowed it."
+  },
+  {
+   "part": 4,
+   "q": "When is \"retrain the worker\" an effective corrective action?",
+   "o": [
+    "Always",
+    "Never",
+    "Only when lack of knowledge or skill was the verified root cause",
+    "Whenever a supplier is involved"
+   ],
+   "a": 2,
+   "why": "Retraining fixes knowledge gaps, not system gaps."
+  },
+  {
+   "part": 4,
+   "q": "In the 8D method described by ASQ, which step develops interim containment?",
+   "o": [
+    "D1",
+    "D3",
+    "D5",
+    "D8"
+   ],
+   "a": 1,
+   "why": "D3 is develop and execute an interim containment plan."
+  },
+  {
+   "part": 4,
+   "q": "In the 8D method, root causes are determined and verified in:",
+   "o": [
+    "D4",
+    "D2",
+    "D6",
+    "D7"
+   ],
+   "a": 0,
+   "why": "D4 is determine, identify and verify root causes."
+  },
+  {
+   "part": 4,
+   "q": "The \"Is / Is not\" method helps by:",
+   "o": [
+    "Deciding who to discipline",
+    "Listing all procedures",
+    "Estimating the cost of the NCR",
+    "Comparing where and when the problem occurs with where it does not"
+   ],
+   "a": 3,
+   "why": "Comparing differences narrows down possible causes."
+  },
+  {
+   "part": 4,
+   "q": "In a fishbone diagram for a product defect, \"measurement\" covers causes such as:",
+   "o": [
+    "Supplier delivery times",
+    "Holiday rosters",
+    "Inaccurate or uncalibrated gauges",
+    "Office temperature only"
+   ],
+   "a": 2,
+   "why": "Measurement causes relate to how the characteristic is measured."
+  },
+  {
+   "part": 4,
+   "q": "A supplier delivers nonconforming goods. What else should be asked in the root cause analysis?",
+   "o": [
+    "Nothing; it is the supplier's fault only",
+    "Why our receiving inspection and supplier control did not catch it",
+    "Who signed the purchase order",
+    "How to hide it from the client"
+   ],
+   "a": 1,
+   "why": "Our own controls are part of the system that let the problem through."
+  },
+  {
+   "part": 4,
+   "q": "A possible root cause is identified in a fishbone session. What should happen next?",
+   "o": [
+    "Confirm it with evidence or data before acting",
+    "Accept it as fact",
+    "Close the NCR",
+    "Discipline the crew"
+   ],
+   "a": 0,
+   "why": "Causes must be verified before actions are chosen."
+  },
+  {
+   "part": 5,
+   "q": "Which shows a corrective action was effective, not just done?",
+   "o": [
+    "A signed revised procedure",
+    "An attendance sheet from a briefing",
+    "An email saying the action is complete",
+    "No recurrence of the problem in follow-up inspections over an agreed period"
+   ],
+   "a": 3,
+   "why": "Effectiveness means the problem does not come back."
+  },
+  {
+   "part": 5,
+   "q": "When should the effectiveness check be defined?",
+   "o": [
+    "At project completion",
+    "Only if the client asks",
+    "When the corrective action is written",
+    "After the NCR is closed"
+   ],
+   "a": 2,
+   "why": "Planning the check up front makes closure objective."
+  },
+  {
+   "part": 5,
+   "q": "ISO 9001 clause 10.2.1 requires the organisation to:",
+   "o": [
+    "Publish all NCRs on its website",
+    "Review the effectiveness of any corrective action taken",
+    "Report every NCR to the certification body",
+    "Close NCRs within 7 days"
+   ],
+   "a": 1,
+   "why": "Reviewing effectiveness is item d) of clause 10.2.1."
+  },
+  {
+   "part": 5,
+   "q": "Which documented information does ISO 9001 clause 10.2.2 require?",
+   "o": [
+    "The nature of nonconformities, actions taken and results of corrective action",
+    "Only the final invoice",
+    "Only photos of the defect",
+    "The names of all workers on site"
+   ],
+   "a": 0,
+   "why": "Clause 10.2.2 lists these records."
+  },
+  {
+   "part": 5,
+   "q": "An NCR may be closed when:",
+   "o": [
+    "The due date is reached",
+    "The client stops asking about it",
+    "The action owner changes job",
+    "The disposition and actions are complete with evidence and verification is done or scheduled"
+   ],
+   "a": 3,
+   "why": "Closure requires objective evidence."
+  },
+  {
+   "part": 5,
+   "q": "Why should NCRs not be closed early to improve statistics?",
+   "o": [
+    "Because closing NCRs is not allowed",
+    "Because statistics are not used",
+    "The problem stays and may recur, and records become misleading",
+    "Because only the client can close NCRs"
+   ],
+   "a": 2,
+   "why": "False closure hides real problems."
+  },
+  {
+   "part": 5,
+   "q": "After corrective action, ISO 9001 also asks the organisation, if necessary, to:",
+   "o": [
+    "Change certification body",
+    "Update risks and opportunities and make changes to the QMS",
+    "Issue a new quality policy each time",
+    "Stop internal audits"
+   ],
+   "a": 1,
+   "why": "Clause 10.2.1 e) and f)."
+  },
+  {
+   "part": 5,
+   "q": "Which action best checks that a revised procedure is used in practice?",
+   "o": [
+    "A follow-up audit or inspection of the work using the procedure",
+    "Checking the procedure revision number only",
+    "Asking the author if it is good",
+    "Counting pages in the procedure"
+   ],
+   "a": 0,
+   "why": "Effectiveness is seen in practice, not in the document."
+  },
+  {
+   "part": 6,
+   "q": "What does a Pareto chart show?",
+   "o": [
+    "The schedule of inspections",
+    "The organisation chart",
+    "The sequence of events in an incident",
+    "Categories ranked from largest to smallest so effort goes to the biggest problems"
+   ],
+   "a": 3,
+   "why": "Pareto charts rank categories by frequency or cost."
+  },
+  {
+   "part": 6,
+   "q": "Why is the root cause category recorded in the NCR register?",
+   "o": [
+    "To calculate salaries",
+    "To decide the disposition",
+    "To find repeating system weaknesses across NCRs",
+    "To identify the inspector"
+   ],
+   "a": 2,
+   "why": "Cause trends show where the system needs change."
+  },
+  {
+   "part": 6,
+   "q": "Which ISO 9001 clause requires analysis and evaluation of data, including on nonconformities?",
+   "o": [
+    "8.4.1",
+    "9.1.3",
+    "5.2",
+    "7.1.5"
+   ],
+   "a": 1,
+   "why": "Clause 9.1.3 covers analysis and evaluation."
+  },
+  {
+   "part": 6,
+   "q": "Why can a target of \"zero NCRs\" be harmful?",
+   "o": [
+    "It discourages people from reporting problems",
+    "ISO forbids targets",
+    "NCRs are always positive",
+    "It increases inspection costs"
+   ],
+   "a": 0,
+   "why": "Targets on reporting numbers can drive hiding of problems."
+  },
+  {
+   "part": 6,
+   "q": "Which indicator shows whether corrective actions are working over time?",
+   "o": [
+    "Number of pages in the quality manual",
+    "Number of inspectors employed",
+    "Number of meetings held",
+    "Repeat rate of NCRs with the same root cause"
+   ],
+   "a": 3,
+   "why": "Repeats show that causes were not removed."
+  },
+  {
+   "part": 6,
+   "q": "NCR trends and corrective action status should be reviewed by top management in:",
+   "o": [
+    "The toolbox talk only",
+    "The tender process",
+    "Management review",
+    "The payroll meeting"
+   ],
+   "a": 2,
+   "why": "ISO 9001 clause 9.3 includes nonconformities and corrective actions."
+  },
+  {
+   "part": 6,
+   "q": "A healthy NCR culture treats an NCR as:",
+   "o": [
+    "Evidence for disciplinary action",
+    "A description of a product or process problem to be fixed",
+    "A complaint against the QC department",
+    "Something to avoid raising near handover"
+   ],
+   "a": 1,
+   "why": "NCRs are improvement tools, not blame tools."
+  },
+  {
+   "part": 6,
+   "q": "Supplier NCR data is most useful for:",
+   "o": [
+    "Supplier evaluation and re-evaluation",
+    "Setting staff salaries",
+    "Designing the company logo",
+    "Planning public holidays"
+   ],
+   "a": 0,
+   "why": "ISO 9001 clause 8.4.1 requires evaluation and monitoring of external providers."
+  }
+ ]
+}
