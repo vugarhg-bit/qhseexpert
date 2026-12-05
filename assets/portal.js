@@ -280,7 +280,7 @@
           .filter(function (x) { return x[1]; }).map(function (x) { return "<div><b>" + esc(x[0]) + "</b>" + esc(x[1]) + "</div>"; }).join("");
         var links = (r.checklist ? '<a class="btn line" target="_blank" rel="noopener" href="' + esc(r.checklist) + '">' + esc(t("checklist")) + "</a>" : "") +
           (r.report ? '<a class="btn" target="_blank" rel="noopener" href="' + esc(r.report) + '">' + esc(t("report")) + "</a>" : "");
-        return '<article class="req-card"><div class="req-head"><h3>' + esc(r.id) + " · " + esc(r.type) + '</h3><span class="badge ' + cls + '">' + esc(st) + "</span></div>" +
+        return '<article class="req-card"><div class="req-head"><h3>' + esc(r.id) + " · " + esc((t("types")[EN.types.indexOf(r.type)]) || r.type) + '</h3><span class="badge ' + cls + '">' + esc(st) + "</span></div>" +
           (r.status !== "Cancelled" ? '<div class="track">' + track + "</div>" : "") + '<div class="kv">' + kv + "</div>" +
           (r.reply ? "<div><b>" + esc(t("fromUs")) + ':</b><div class="thread">' + esc(r.reply) + "</div></div>" : "") +
           (r.messages ? "<div><b>" + esc(t("yourMsgs")) + ':</b><div class="thread">' + esc(r.messages) + "</div></div>" : "") +
