@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Client portal | QHSE Expert</title><meta name="description" content="Order an on-site inspection, follow its status and download your report."><meta name="robots" content="noindex"><link rel="canonical" href="https://qhseexpert.com/portal/">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/portal.css">
+<script data-goatcounter="https://qhseexpert.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script src="/assets/visits.js"></script>
+</head><body>
+<div class="top"><div class="w"><b>QHSE Expert</b><a href="/" data-t="navHome">Home</a><a href="/inspection/" data-t="navInsp" class="hide-s">On-site inspection</a><a href="/portal/" data-t="navPortal">Client portal</a><a href="/#contact" data-t="navContact" class="hide-s">Contact</a><div class="lang" role="group" aria-label="Language"><button data-l="en">EN</button><button data-l="az">AZ</button><button data-l="ru">RU</button></div></div></div>
+<main id="portal">
+<h1 data-t="pH1">Client portal</h1><p class="lead" data-t="pLead"></p>
+<div class="tabs" role="tablist"><button role="tab" data-tab="new" data-t="tabNew">New request</button><button role="tab" data-tab="mine" data-t="tabMine">My requests</button></div>
+<section id="pane-new">
+<form id="newform" class="card" novalidate>
+ <div class="f">
+  <label><span data-t="fName"></span> <span class="req">*</span><input name="name" maxlength="120" autocomplete="name" required></label>
+  <label><span data-t="fCompany"></span><input name="company" maxlength="160" autocomplete="organization"></label>
+  <label><span data-t="fEmail"></span> <span class="req">*</span><input id="f-email" name="email" type="email" maxlength="200" autocomplete="email" required></label>
+  <label><span data-t="fPhone"></span><input name="phone" maxlength="40" autocomplete="tel"></label>
+  <label><span data-t="fCountry"></span> <span class="req">*</span><input name="country" maxlength="60" autocomplete="country-name" required></label>
+  <label><span data-t="fCity"></span> <span class="req">*</span><input name="city" maxlength="200" required></label>
+  <label><span data-t="fSite"></span><select id="f-site" name="site"></select></label>
+  <label><span data-t="fType"></span> <span class="req">*</span><select id="f-type" name="type"></select></label>
+  <label class="full"><span data-t="fStd"></span><input name="std" maxlength="300"><span class="hint" data-t="fStdH"></span></label>
+  <label><span data-t="fDate"></span><input name="date" type="date"></label>
+  <label><span data-t="fUrg"></span><select id="f-urg" name="urgency"></select></label>
+  <label><span data-t="fLang"></span><select id="f-lang" name="lang"></select></label>
+  <label class="full"><span data-t="fDesc"></span> <span class="req">*</span><textarea name="desc" maxlength="3000" required></textarea><span class="hint" data-t="fDescH"></span></label>
+  <label class="full"><span data-t="fFiles"></span><input name="files" type="file" multiple accept="image/jpeg,image/png,image/webp,application/pdf"><span class="hint" data-t="fFilesH"></span></label>
+  <label><span data-t="fKey"></span><input id="f-key" name="key" maxlength="20" autocomplete="off" style="text-transform:uppercase"><span class="hint" data-t="fKeyH"></span></label>
+  <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
+  <label class="chk full"><input name="consent" type="checkbox" required><span data-t="fConsent"></span></label>
+ </div>
+ <button class="btn" id="send" data-t="send">Send request</button>
+</form>
+<div id="new-out" aria-live="polite"></div>
+</section>
+<section id="pane-mine" hidden>
+ <div id="loginbox" class="card"><h3 data-t="loginH"></h3>
+  <form id="loginform" class="row2"><input id="l-email" type="email" placeholder="E-mail" autocomplete="email" required><input id="l-key" data-tp="fKey" placeholder="Access key" autocomplete="off" style="text-transform:uppercase" required><button class="btn dark" data-t="login">Sign in</button></form>
+ </div>
+ <div id="mine-out" aria-live="polite"></div>
+ <div id="mine-list"></div>
+ <button type="button" class="btn line" id="logout" hidden data-t="logout">Sign out</button>
+</section>
+</main>
+<footer>© QHSE Expert · <a href="/">qhseexpert.com</a> · info@qhseexpert.com · WhatsApp +994 50 628 77 31</footer>
+<script src="/assets/portal.js"></script>
+</body></html>

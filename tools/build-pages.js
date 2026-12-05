@@ -89,7 +89,7 @@ for (const lang of LANGS) {
 }
 // sitemap
 const today = new Date().toISOString().slice(0, 10);
-const all = [{ loc: SITE + "/" }].concat(urls);
+const all = [{ loc: SITE + "/" }, { loc: SITE + "/inspection/" }].concat(urls);
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` + all.map(u => `<url><loc>${u.loc}</loc><lastmod>${today}</lastmod></url>`).join("\n") + `\n</urlset>\n`);
 fs.writeFileSync(path.join(ROOT, "urls.txt"), all.map(u => u.loc).join("\n") + "\n");
 console.log("pages:", urls.length);
