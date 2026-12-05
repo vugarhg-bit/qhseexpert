@@ -1,0 +1,1550 @@
+{
+ "slug": "calibration-measuring-equipment",
+ "code": "QE-CAL-01",
+ "title": "Calibration and Control of Measuring Equipment",
+ "subtitle": "Traceability, intervals and out-of-tolerance action — course for QA/QC staff, technicians and supervisors",
+ "summary": "Calibration, verification and traceability, ISO 9001 7.1.5 requirements, certificates and uncertainty, equipment registers and labels, calibration intervals, out-of-tolerance impact assessment and field instruments.",
+ "duration": "1 h 35 min",
+ "status": "Approved",
+ "date": "2026-12-05",
+ "plan": {
+  "1": 4,
+  "2": 4,
+  "3": 3,
+  "4": 3,
+  "5": 4,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Calibration and Control of Measuring Equipment",
+   "sub": "Traceable, fit-for-purpose measurements you can trust",
+   "meta": "QHSE Expert · Course QE-CAL-01",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pressure gauge with a green calibration label\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"440\" width=\"60\" height=\"100\" fill=\"#9AA9B8\"/><rect x=\"200\" y=\"510\" width=\"200\" height=\"30\" rx=\"6\" fill=\"#0E2F56\"/><circle cx=\"300\" cy=\"260\" r=\"188\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"260\" r=\"170\" fill=\"#FFFFFF\"/><path d=\"M190 370 L208 352\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M152 308 L176 300\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M146 236 L172 240\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M174 168 L195 184\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M229 121 L241 144\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M300 104 L300 130\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M371 121 L359 144\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M426 168 L405 184\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M454 236 L428 240\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M448 308 L424 300\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M410 370 L392 352\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M300 260 L360 156\" stroke=\"#F28C28\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"300\" cy=\"260\" r=\"18\" fill=\"#081B33\"/><rect x=\"420\" y=\"60\" width=\"130\" height=\"80\" rx=\"10\" fill=\"#22B38F\" transform=\"rotate(12 485 100)\"/><path d=\"M450 100 l20 20 l40 -40\" stroke=\"#FFFFFF\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(12 485 100)\"/></svg>",
+   "notes": "Welcome learners. The course is for QA/QC inspectors, technicians, supervisors and storekeepers who use or control measuring equipment. A 20-question exam follows."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Explain calibration, verification, adjustment and traceability",
+    "Describe what ISO 9001 and ISO 45001 require for measuring equipment",
+    "Read a calibration certificate and judge if the instrument is fit for use",
+    "Run an equipment register with identification and status labels",
+    "Set and review calibration intervals and intermediate checks",
+    "Act correctly when an instrument is found out of tolerance"
+   ],
+   "notes": "Each objective is tested in the final exam."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "Why measurement matters: terms and requirements",
+     "18 min"
+    ],
+    [
+     "2",
+     "Traceability, uncertainty and certificates",
+     "18 min"
+    ],
+    [
+     "3",
+     "The equipment control system",
+     "15 min"
+    ],
+    [
+     "4",
+     "Calibration intervals and intermediate checks",
+     "15 min"
+    ],
+    [
+     "5",
+     "Out-of-tolerance results and impact assessment",
+     "15 min"
+    ],
+    [
+     "6",
+     "Field instruments and audit readiness",
+     "12 min"
+    ],
+    [
+     "—",
+     "Final exam: 20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Self-study time is about 1 h 35 min plus the exam."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — Why measurement matters: terms and requirements",
+   "num": "01",
+   "notes": "Part 1 introduces the requirements and vocabulary."
+  },
+  {
+   "id": "why",
+   "layout": "statement",
+   "title": "An accept or reject decision is only as good as its measurement",
+   "sub": "A pressure test, a bolt torque, a coating thickness or a gas reading can release work, product or people into danger if the instrument is wrong.",
+   "notes": "Introduce the idea that measuring equipment is part of the quality and safety system."
+  },
+  {
+   "id": "where",
+   "layout": "cards",
+   "title": "Measurements that decide acceptance on our projects",
+   "cards": [
+    [
+     "Pressure",
+     "Gauges and recorders on hydrostatic and pneumatic pressure tests, relief valve set-pressure tests"
+    ],
+    [
+     "Mechanical",
+     "Torque wrenches and bolt tensioners on flanges and structural bolting"
+    ],
+    [
+     "Dimensional",
+     "Calipers, micrometers, tapes, levels and weld gauges used for inspection"
+    ],
+    [
+     "Safety and process",
+     "Gas detectors, thermometers, multimeters, insulation testers and coating thickness gauges"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vernier caliper measuring a pipe fitting\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"120\" width=\"480\" height=\"50\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"80\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"100\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"120\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"140\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"160\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"180\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"200\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"220\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"240\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"260\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"280\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"300\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"320\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"340\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"360\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"380\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"400\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"420\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"440\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"460\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"480\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"500\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"60\" y=\"120\" width=\"40\" height=\"230\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"330\" y=\"100\" width=\"90\" height=\"90\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"380\" y=\"190\" width=\"40\" height=\"160\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"100\" y=\"240\" width=\"280\" height=\"110\" rx=\"14\" fill=\"#22B38F\"/><rect x=\"100\" y=\"270\" width=\"280\" height=\"50\" fill=\"#1C9A7A\"/></svg>",
+   "notes": "Ask learners which instruments decide acceptance in their own inspection and test plans."
+  },
+  {
+   "id": "consequences",
+   "layout": "bullets",
+   "title": "What a wrong measurement can cause",
+   "items": [
+    "Defective work accepted and later failing in service",
+    "Good work rejected, causing rework, delay and cost",
+    "Unsafe conditions not detected, for example gas or pressure",
+    "Product recalls and re-inspection of everything measured",
+    "Audit findings and loss of client confidence"
+   ],
+   "notes": "Link to the NCR and CAPA course: a measurement problem often becomes a nonconformity."
+  },
+  {
+   "id": "terms",
+   "layout": "cards",
+   "title": "Four terms you must not mix up (VIM)",
+   "cards": [
+    [
+     "Calibration",
+     "Compares the instrument with a measurement standard of known uncertainty and records the relation"
+    ],
+    [
+     "Verification",
+     "Objective evidence that the item meets specified requirements, such as a maximum permissible error"
+    ],
+    [
+     "Adjustment",
+     "Operations on the instrument so it indicates closer to the true value; it is not calibration"
+    ],
+    [
+     "Traceability",
+     "The result relates to a reference through an unbroken, documented chain of calibrations"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Instrument compared against a reference standard\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><circle cx=\"170\" cy=\"260\" r=\"128\" fill=\"#9AA9B8\"/><circle cx=\"170\" cy=\"260\" r=\"110\" fill=\"#FFFFFF\"/><path d=\"M102 328 L121 309\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M79 290 L103 282\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M75 245 L101 249\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M92 204 L113 219\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M126 174 L138 198\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M170 164 L170 190\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M214 174 L202 198\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M248 204 L227 219\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M265 245 L239 249\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M261 290 L237 282\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M238 328 L219 309\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M170 260 L180 201\" stroke=\"#F28C28\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"260\" r=\"18\" fill=\"#081B33\"/><circle cx=\"430\" cy=\"260\" r=\"128\" fill=\"#9AA9B8\"/><circle cx=\"430\" cy=\"260\" r=\"110\" fill=\"#E3F6F0\"/><path d=\"M362 328 L381 309\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M339 290 L363 282\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M335 245 L361 249\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M352 204 L373 219\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M386 174 L398 198\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M430 164 L430 190\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M474 174 L462 198\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M508 204 L487 219\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M525 245 L499 249\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M521 290 L497 282\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M498 328 L479 309\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M430 260 L440 201\" stroke=\"#F28C28\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"430\" cy=\"260\" r=\"18\" fill=\"#081B33\"/><rect x=\"70\" y=\"420\" width=\"200\" height=\"30\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"330\" y=\"420\" width=\"200\" height=\"30\" rx=\"8\" fill=\"#22B38F\"/><path d=\"M285 260 L315 260 M300 245 L300 275\" stroke=\"#F5A623\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>",
+   "notes": "Paraphrased from JCGM 200 International Vocabulary of Metrology (VIM), entries 2.39, 2.44 and 2.41 (jcgm.bipm.org). VIM notes that calibration should not be confused with adjustment or with verification."
+  },
+  {
+   "id": "iso9001",
+   "layout": "table",
+   "title": "ISO 9001 clause 7.1.5.2 — measurement traceability",
+   "head": [
+    "Requirement",
+    "In practice"
+   ],
+   "rows": [
+    [
+     "Calibrated or verified at intervals or before use",
+     "Calibration schedule and pre-use checks"
+    ],
+    [
+     "Against standards traceable to national or international",
+     "Certificates from competent labs"
+    ],
+    [
+     "No such standard: record the basis used",
+     "Documented method kept on file"
+    ],
+    [
+     "Identified to show calibration status",
+     "Unique ID and status label"
+    ],
+    [
+     "Safeguarded from adjustment, damage, deterioration",
+     "Seals, cases, storage, handling"
+    ],
+    [
+     "If found unfit: check validity of earlier results",
+     "Impact assessment and action"
+    ]
+   ],
+   "notes": "ISO 9001:2015 clause 7.1.5.2. ISO 9001 was revised in 2026; check the clause number in the edition your certificate uses."
+  },
+  {
+   "id": "iso9001-a",
+   "layout": "bullets",
+   "title": "ISO 9001 clause 7.1.5.1 — resources must be fit for purpose",
+   "items": [
+    "Measuring resources must suit the type of monitoring and measurement",
+    "They must be maintained so they stay fit for their purpose",
+    "Documented information is kept as evidence of fitness for purpose",
+    "Traceability applies when required, or when essential for confidence",
+    "The organisation decides which instruments need calibration"
+   ],
+   "notes": "ISO 9001:2015 clause 7.1.5.1 and the opening of 7.1.5.2."
+  },
+  {
+   "id": "other-iso",
+   "layout": "cards",
+   "title": "Other standards that touch measuring equipment",
+   "cards": [
+    [
+     "ISO 45001 9.1.1",
+     "Monitoring and measuring equipment is calibrated or verified as applicable, used and maintained"
+    ],
+    [
+     "ISO 14001 9.1.1",
+     "Calibrated or verified monitoring equipment is used and maintained, as appropriate"
+    ],
+    [
+     "ISO 10012:2026",
+     "Requirements for a measurement management system; replaced the 2003 edition"
+    ],
+    [
+     "ISO/IEC 17025:2017",
+     "Competence of testing and calibration laboratories; confirmed in 2023"
+    ]
+   ],
+   "notes": "Sources: iso.org catalogue pages for ISO 10012 (second edition published February 2026, replaces ISO 10012:2003) and ISO/IEC 17025:2017 (reviewed and confirmed 2023)."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 1",
+   "q": "A technician turns the zero screw of a pressure gauge so it reads zero. Has he calibrated it?",
+   "a": "No. That is an adjustment. Calibration compares the gauge with a reference standard and records the results with their uncertainty.",
+   "notes": "Stress the VIM distinction."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Traceability, uncertainty and certificates",
+   "num": "02",
+   "notes": "Part 2 covers how confidence is built."
+  },
+  {
+   "id": "chain",
+   "layout": "steps",
+   "title": "The traceability chain",
+   "steps": [
+    [
+     "SI and national standards",
+     "National metrology institutes realise the SI units and keep national standards"
+    ],
+    [
+     "Accredited calibration lab",
+     "Calibrates reference standards against national standards, with stated uncertainty"
+    ],
+    [
+     "In-house reference",
+     "Your reference gauges, weights or blocks, calibrated by the accredited lab"
+    ],
+    [
+     "Working instrument",
+     "The site gauge or wrench, calibrated against the reference standard"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Chain of linked calibrations from a reference down to a working instrument\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><circle cx=\"300\" cy=\"80\" r=\"46\" fill=\"#081B33\"/><circle cx=\"300\" cy=\"200\" r=\"52\" fill=\"#0E2F56\"/><circle cx=\"300\" cy=\"330\" r=\"58\" fill=\"#22B38F\"/><circle cx=\"300\" cy=\"465\" r=\"64\" fill=\"#F28C28\"/><path d=\"M300 126 L300 148\" stroke=\"#9AA9B8\" stroke-width=\"12\"/><path d=\"M300 252 L300 272\" stroke=\"#9AA9B8\" stroke-width=\"12\"/><path d=\"M300 388 L300 401\" stroke=\"#9AA9B8\" stroke-width=\"12\"/><rect x=\"420\" y=\"60\" width=\"120\" height=\"40\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"60\" y=\"440\" width=\"140\" height=\"50\" rx=\"8\" fill=\"#9AA9B8\"/></svg>",
+   "notes": "Each link adds uncertainty. VIM 2.41: traceability is an unbroken, documented chain of calibrations, each contributing to measurement uncertainty."
+  },
+  {
+   "id": "elements",
+   "layout": "bullets",
+   "title": "What makes a calibration traceable",
+   "items": [
+    "An unbroken chain to a national or international measurement standard",
+    "A documented measurement uncertainty for each step",
+    "A documented measurement procedure",
+    "Technical competence of the laboratory, usually shown by accreditation",
+    "Traceability to the SI units and suitable calibration intervals"
+   ],
+   "notes": "Elements listed by ILAC and quoted in the note to VIM entry 2.41 (see ILAC P10 policy on metrological traceability)."
+  },
+  {
+   "id": "accreditation",
+   "layout": "cards",
+   "title": "Choosing a calibration laboratory",
+   "cards": [
+    [
+     "Accreditation",
+     "Look for ISO/IEC 17025 accreditation by a recognised accreditation body"
+    ],
+    [
+     "Scope",
+     "Check the instrument type, range and uncertainty are inside the lab's accredited scope"
+    ],
+    [
+     "Mutual recognition",
+     "Accreditation bodies in international arrangements recognise each other's labs"
+    ],
+    [
+     "Client rules",
+     "Some clients specify approved labs or require accredited certificates only"
+    ]
+   ],
+   "notes": "An accredited certificate outside the lab's scope is not covered by its accreditation. Check the scope document on the accreditation body website."
+  },
+  {
+   "id": "uncertainty",
+   "layout": "bullets",
+   "title": "Measurement uncertainty in plain words",
+   "items": [
+    "Every measurement has a doubt: the result is a value plus or minus a range",
+    "Certificates state the expanded uncertainty and its coverage factor, often k = 2",
+    "The uncertainty must be small compared with the tolerance you check",
+    "A reading close to a limit may be inside or outside — the uncertainty decides",
+    "Uncertainty from use on site adds to the calibration uncertainty"
+   ],
+   "notes": "Concepts from JCGM 100 (GUM). A coverage factor k = 2 is commonly used for about 95 % coverage when the distribution is approximately normal."
+  },
+  {
+   "id": "tur",
+   "layout": "bullets",
+   "title": "Test uncertainty ratio (TUR)",
+   "items": [
+    "TUR compares the tolerance being checked with the uncertainty of the check",
+    "The higher the ratio, the lower the risk of a wrong accept decision",
+    "Many calibration programmes aim for a TUR of at least 4:1",
+    "With a low TUR, apply a guard band or use a better reference",
+    "Agree the decision rule with the laboratory before calibration"
+   ],
+   "notes": "NASA-HDBK-8739.19-4 discusses the 4:1 TUR alternative defined in ANSI/NCSL Z540.3. ISO/IEC 17025:2017 requires the decision rule to be agreed when a statement of conformity is requested."
+  },
+  {
+   "id": "certificate",
+   "layout": "table",
+   "title": "Checking a calibration certificate",
+   "head": [
+    "Check",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Instrument ID and serial number",
+     "Proves it is your instrument"
+    ],
+    [
+     "Date and laboratory, accreditation mark",
+     "Competence and traceability"
+    ],
+    [
+     "As-found and as-left results",
+     "Shows drift and any adjustment"
+    ],
+    [
+     "Uncertainty and coverage factor",
+     "Judge fitness for your tolerance"
+    ],
+    [
+     "Range and points calibrated",
+     "Covers the range you use?"
+    ],
+    [
+     "Statement of conformity, if any",
+     "Which decision rule was used"
+    ]
+   ],
+   "notes": "A certificate is a record, not an approval. The user still decides if the instrument is fit for its purpose."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 2",
+   "q": "A pressure gauge certificate shows readings only up to 100 bar. You need to test at 150 bar. Can you use the gauge?",
+   "a": "No. The gauge is not calibrated over the range you need. Use an instrument calibrated across the test range.",
+   "notes": "Discuss range coverage."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — The equipment control system",
+   "num": "03",
+   "notes": "Part 3 covers registers, labels and records."
+  },
+  {
+   "id": "register",
+   "layout": "table",
+   "title": "The measuring equipment register",
+   "head": [
+    "Field",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Unique ID",
+     "PG-0147"
+    ],
+    [
+     "Description, range, resolution",
+     "Pressure gauge 0–250 bar, 2 bar"
+    ],
+    [
+     "Location and owner",
+     "Hydrotest crew, site B"
+    ],
+    [
+     "Required accuracy or tolerance",
+     "From the procedure or ITP"
+    ],
+    [
+     "Calibration interval and due date",
+     "6 months, due 2027-03-15"
+    ],
+    [
+     "Status",
+     "In use / quarantined / retired"
+    ]
+   ],
+   "notes": "The example values are illustrative. Intervals must come from your own risk-based decision, not from this slide."
+  },
+  {
+   "id": "labels",
+   "layout": "cards",
+   "title": "Identification and status labels",
+   "cards": [
+    [
+     "Unique ID",
+     "Engraved or durable tag linking the instrument to its records"
+    ],
+    [
+     "Calibration label",
+     "Shows the ID, calibration date, due date and who calibrated"
+    ],
+    [
+     "Do not use",
+     "Red label or tag for failed, overdue, damaged or lost-status items"
+    ],
+    [
+     "Limited use",
+     "Label stating the restriction, such as a reduced range"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Calibration status labels: valid, out of service and limited use\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"80\" width=\"300\" height=\"130\" rx=\"18\" fill=\"#22B38F\"/><path d=\"M110 145 l30 30 l60 -60\" stroke=\"#FFFFFF\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"230\" y=\"120\" width=\"100\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\" opacity=\".8\"/><rect x=\"230\" y=\"150\" width=\"70\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\" opacity=\".8\"/><rect x=\"160\" y=\"240\" width=\"300\" height=\"130\" rx=\"18\" fill=\"#D64545\"/><path d=\"M210 270 l70 70 M280 270 l-70 70\" stroke=\"#FFFFFF\" stroke-width=\"16\" stroke-linecap=\"round\"/><rect x=\"330\" y=\"280\" width=\"100\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\" opacity=\".8\"/><rect x=\"260\" y=\"400\" width=\"300\" height=\"130\" rx=\"18\" fill=\"#F5A623\"/><path d=\"M330 430 l0 50 M330 505 l0 4\" stroke=\"#081B33\" stroke-width=\"16\" stroke-linecap=\"round\"/><rect x=\"400\" y=\"450\" width=\"120\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\" opacity=\".8\"/></svg>",
+   "notes": "ISO 9001 7.1.5.2 b) requires equipment to be identified to determine its status. Label colours vary by company — follow your procedure."
+  },
+  {
+   "id": "confirmation",
+   "layout": "steps",
+   "title": "Metrological confirmation cycle",
+   "steps": [
+    [
+     "Calibrate",
+     "Obtain as-found results against a traceable standard"
+    ],
+    [
+     "Compare",
+     "Check results against the required tolerance for the use"
+    ],
+    [
+     "Decide",
+     "Accept, adjust and recalibrate, restrict, repair or retire"
+    ],
+    [
+     "Record and label",
+     "Update the register, certificate file and status label"
+    ]
+   ],
+   "notes": "Metrological confirmation is the concept used in ISO 10012: calibration plus verification against the user's requirements."
+  },
+  {
+   "id": "safeguard",
+   "layout": "bullets",
+   "title": "Safeguarding equipment between calibrations",
+   "items": [
+    "Seal or lock adjustment points so users cannot change settings",
+    "Store instruments in their cases, clean and dry",
+    "Protect from shock, overload, heat and vibration in use and transport",
+    "Report any drop, overload or damage at once",
+    "Never lend instruments outside the control system"
+   ],
+   "notes": "ISO 9001 7.1.5.2 c): safeguard from adjustments, damage or deterioration that would invalidate the calibration status."
+  },
+  {
+   "id": "personal",
+   "layout": "bullets",
+   "title": "Hired, client and personal equipment",
+   "items": [
+    "Hired instruments need valid certificates checked on arrival",
+    "Add them to the register for the period they are on site",
+    "Client-supplied instruments are controlled like your own while you use them",
+    "Personal tools used for acceptance must enter the same system",
+    "Return hired items with a record of any damage or drop"
+   ],
+   "notes": "Gaps often arise with hired and subcontractor equipment."
+  },
+  {
+   "id": "records",
+   "layout": "bullets",
+   "title": "Records you need to keep",
+   "items": [
+    "Register and calibration schedule",
+    "Certificates with as-found and as-left results",
+    "Intermediate check and pre-use check records",
+    "Out-of-tolerance reports and impact assessments",
+    "Repair, adjustment and retirement records"
+   ],
+   "notes": "Documented information required by ISO 9001 7.1.5.1 and 7.1.5.2."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 3",
+   "q": "An inspector finds a torque wrench with no ID and no label in the toolbox. What should happen?",
+   "a": "Remove it from use, tag it \"do not use\" and check if it is in the register. It cannot be used for acceptance until identified and calibrated.",
+   "notes": "Link to identification and status."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Calibration intervals and intermediate checks",
+   "num": "04",
+   "notes": "Part 4 covers how often to calibrate."
+  },
+  {
+   "id": "initial",
+   "layout": "bullets",
+   "title": "Setting the first calibration interval",
+   "items": [
+    "Required uncertainty and the risk of exceeding permissible errors",
+    "Manufacturer recommendations, type of equipment, wear and drift",
+    "How often and how hard it is used, and the environment",
+    "Data on the same or similar equipment, and intermediate check results",
+    "Transport, user training and legal requirements"
+   ],
+   "notes": "Factors listed in ILAC-G24:2022 / OIML D 10:2022 \"Guidelines for the determination of calibration intervals of measuring equipment\". The decision should be made by technically competent people."
+  },
+  {
+   "id": "methods",
+   "layout": "table",
+   "title": "Methods for reviewing intervals (ILAC-G24 / OIML D 10)",
+   "head": [
+    "Method",
+    "Idea"
+   ],
+   "rows": [
+    [
+     "1 Automatic or staircase",
+     "Lengthen if in tolerance, shorten if not"
+    ],
+    [
+     "2 Control chart",
+     "Plot results over time and predict drift"
+    ],
+    [
+     "3 In-use time",
+     "Interval set in hours of use, not calendar time"
+    ],
+    [
+     "4 In-service checking (black box)",
+     "Frequent checks decide when to calibrate"
+    ],
+    [
+     "5 Other statistical approaches",
+     "Reliability analysis of a population"
+    ]
+   ],
+   "notes": "ILAC-G24:2022 / OIML D 10:2022, section 6. Each organisation chooses the method based on its needs and risk, and checks that it works."
+  },
+  {
+   "id": "drift",
+   "layout": "bullets",
+   "title": "Use calibration history",
+   "items": [
+    "Compare as-found results from calibration to calibration",
+    "Steady drift towards a limit means the interval may be too long",
+    "Repeated results well inside tolerance may justify a longer interval",
+    "A single failure needs investigation, not only a shorter interval",
+    "Document every interval change and the reason"
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Control chart of calibration results drifting towards a limit\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"60\" width=\"480\" height=\"420\" rx=\"12\" fill=\"#FFFFFF\"/><path d=\"M80 120 L520 120 M80 420 L520 420\" stroke=\"#D64545\" stroke-width=\"6\" stroke-dasharray=\"20 12\"/><path d=\"M80 270 L520 270\" stroke=\"#9AA9B8\" stroke-width=\"4\"/><path d=\"M100 280 L170 260 L240 250 L310 230 L380 200 L450 170 L500 150\" stroke=\"#0E2F56\" stroke-width=\"8\" fill=\"none\"/><circle cx=\"100\" cy=\"280\" r=\"12\" fill=\"#22B38F\"/><circle cx=\"170\" cy=\"260\" r=\"12\" fill=\"#22B38F\"/><circle cx=\"240\" cy=\"250\" r=\"12\" fill=\"#22B38F\"/><circle cx=\"310\" cy=\"230\" r=\"12\" fill=\"#22B38F\"/><circle cx=\"380\" cy=\"200\" r=\"12\" fill=\"#22B38F\"/><circle cx=\"450\" cy=\"170\" r=\"12\" fill=\"#F28C28\"/><circle cx=\"500\" cy=\"150\" r=\"12\" fill=\"#F28C28\"/></svg>",
+   "notes": "Based on the control chart approach in ILAC-G24:2022 / OIML D 10:2022."
+  },
+  {
+   "id": "intermediate",
+   "layout": "cards",
+   "title": "Intermediate checks",
+   "cards": [
+    [
+     "Purpose",
+     "Confirm the instrument still performs between full calibrations"
+    ],
+    [
+     "Examples",
+     "Gauge block on a micrometer, check weight on a balance, reference gauge comparison"
+    ],
+    [
+     "Procedure",
+     "Written method, acceptance criteria and a record of each check"
+    ],
+    [
+     "Failure",
+     "Stop using the instrument and treat it as out of tolerance"
+    ]
+   ],
+   "notes": "ISO/IEC 17025:2017 requires intermediate checks to be carried out according to a procedure when they are needed to maintain confidence."
+  },
+  {
+   "id": "gas",
+   "layout": "cards",
+   "title": "Gas detectors: bump test and calibration",
+   "cards": [
+    [
+     "Bump test",
+     "Short exposure to a known gas to confirm sensors and alarms respond"
+    ],
+    [
+     "Calibration",
+     "Sets and checks the readings against a certified gas concentration"
+    ],
+    [
+     "Frequency",
+     "As the manufacturer and your company rules state; many require a bump test before each day's use"
+    ],
+    [
+     "Failure",
+     "Remove from service, calibrate or repair; do not enter the area"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Portable gas detector connected to a bump test cylinder\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"120\" y=\"120\" width=\"170\" height=\"300\" rx=\"30\" fill=\"#0E2F56\"/><rect x=\"145\" y=\"150\" width=\"120\" height=\"80\" rx=\"10\" fill=\"#E3F6F0\"/><rect x=\"160\" y=\"170\" width=\"70\" height=\"14\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"160\" y=\"196\" width=\"50\" height=\"14\" rx=\"6\" fill=\"#22B38F\"/><circle cx=\"205\" cy=\"300\" r=\"26\" fill=\"#F5A623\"/><rect x=\"380\" y=\"200\" width=\"100\" height=\"320\" rx=\"40\" fill=\"#F5A623\"/><rect x=\"410\" y=\"160\" width=\"40\" height=\"50\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M430 160 C430 80 260 70 230 120\" stroke=\"#081B33\" stroke-width=\"10\" fill=\"none\"/></svg>",
+   "notes": "Follow the detector manufacturer manual. Links to the H2S Awareness and Confined Space Entry courses."
+  },
+  {
+   "id": "pre-use",
+   "layout": "bullets",
+   "title": "Pre-use checks by the user",
+   "items": [
+    "Label present and calibration not overdue",
+    "No visible damage, loose parts or broken seals",
+    "Zero or reference reading correct before use",
+    "Range and resolution suit the measurement to be made",
+    "Batteries, cables and connections in good condition"
+   ],
+   "notes": "Simple user checks catch many problems between calibrations."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 4",
+   "q": "A micrometer has been found in tolerance at its last six calibrations with almost no drift. What may the owner consider?",
+   "a": "Extending the interval using a documented method, for example the staircase or control chart method, and recording the reason.",
+   "notes": "Stress that interval changes must be documented."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Out-of-tolerance results and impact assessment",
+   "num": "05",
+   "notes": "Part 5 covers what to do when an instrument fails."
+  },
+  {
+   "id": "oot-statement",
+   "layout": "statement",
+   "title": "Instrument found unfit? Ask what you accepted with it",
+   "sub": "ISO 9001 requires the organisation to determine whether earlier measurement results are affected and to take appropriate action.",
+   "notes": "ISO 9001:2015 clause 7.1.5.2, final paragraph."
+  },
+  {
+   "id": "oot-steps",
+   "layout": "steps",
+   "title": "Responding to an out-of-tolerance result",
+   "steps": [
+    [
+     "Quarantine",
+     "Stop use, tag the instrument and segregate it"
+    ],
+    [
+     "Trace",
+     "List the work measured since the last good calibration or check"
+    ],
+    [
+     "Assess",
+     "Use the as-found error to decide if acceptance decisions were wrong"
+    ],
+    [
+     "Act",
+     "Re-inspect, raise NCRs, inform the client where required, fix the cause"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Measuring instruments in a red quarantine box\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"100\" y=\"260\" width=\"400\" height=\"260\" rx=\"16\" fill=\"#D64545\"/><rect x=\"80\" y=\"230\" width=\"440\" height=\"50\" rx=\"12\" fill=\"#A83232\"/><circle cx=\"220\" cy=\"190\" r=\"88\" fill=\"#9AA9B8\"/><circle cx=\"220\" cy=\"190\" r=\"70\" fill=\"#FFFFFF\"/><path d=\"M180 230 L199 211\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M167 207 L191 199\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M165 181 L190 185\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M175 157 L196 172\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M195 140 L206 163\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M220 134 L220 160\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M245 140 L234 163\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M265 157 L244 172\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M275 181 L250 185\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M273 207 L249 199\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M260 230 L241 211\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M220 190 L210 173\" stroke=\"#F28C28\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"220\" cy=\"190\" r=\"18\" fill=\"#081B33\"/><rect x=\"330\" y=\"110\" width=\"40\" height=\"150\" rx=\"10\" fill=\"#9AA9B8\" transform=\"rotate(20 350 185)\"/><path d=\"M240 340 l120 120 M360 340 l-120 120\" stroke=\"#FFFFFF\" stroke-width=\"24\" stroke-linecap=\"round\"/></svg>",
+   "notes": "Links to the NCR and CAPA course. The as-found data on the certificate is essential."
+  },
+  {
+   "id": "assess",
+   "layout": "bullets",
+   "title": "Impact assessment questions",
+   "items": [
+    "How large was the error and in which direction?",
+    "Which results were close enough to the limit to be affected?",
+    "Which lots, welds, joints or tests used this instrument?",
+    "Was the work also checked with another instrument?",
+    "Is any affected product already delivered or in service?"
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Instrument found out of tolerance traced back to the products it measured\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><circle cx=\"130\" cy=\"150\" r=\"98\" fill=\"#9AA9B8\"/><circle cx=\"130\" cy=\"150\" r=\"80\" fill=\"#FFFFFF\"/><path d=\"M83 197 L102 178\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M67 170 L92 162\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M65 140 L90 144\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M77 111 L98 126\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M100 91 L112 114\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M130 84 L130 110\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M160 91 L148 114\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M183 111 L162 126\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M195 140 L170 144\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M193 170 L168 162\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M177 197 L158 178\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M130 150 L125 120\" stroke=\"#F28C28\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"150\" r=\"18\" fill=\"#081B33\"/><path d=\"M110 130 l40 40 M150 130 l-40 40\" stroke=\"#D64545\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M220 150 L300 150\" stroke=\"#F5A623\" stroke-width=\"10\"/><rect x=\"320\" y=\"70\" width=\"100\" height=\"70\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"450\" y=\"70\" width=\"100\" height=\"70\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"320\" y=\"190\" width=\"100\" height=\"70\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"450\" y=\"190\" width=\"100\" height=\"70\" rx=\"10\" fill=\"#9AA9B8\"/><path d=\"M300 150 L320 105 M300 150 L320 225\" stroke=\"#F5A623\" stroke-width=\"8\"/><rect x=\"100\" y=\"360\" width=\"400\" height=\"120\" rx=\"14\" fill=\"#FFFFFF\"/><rect x=\"130\" y=\"390\" width=\"300\" height=\"14\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"130\" y=\"420\" width=\"240\" height=\"14\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"130\" y=\"450\" width=\"280\" height=\"14\" rx=\"7\" fill=\"#9AA9B8\"/></svg>",
+   "notes": "Good traceability from instrument ID to inspection records makes this assessment possible."
+  },
+  {
+   "id": "decision",
+   "layout": "table",
+   "title": "As-found results and actions",
+   "head": [
+    "As-found result",
+    "Typical action"
+   ],
+   "rows": [
+    [
+     "Within tolerance",
+     "Return to service; review interval if drifting"
+    ],
+    [
+     "Within tolerance, but adjusted by the lab",
+     "Record as-found; watch the drift trend"
+    ],
+    [
+     "Outside tolerance",
+     "Quarantine, impact assessment, NCR as needed"
+    ],
+    [
+     "Cannot be calibrated",
+     "Repair or retire; impact assessment"
+    ],
+    [
+     "Lost or overdue",
+     "Treat recent results as unconfirmed; assess"
+    ]
+   ],
+   "notes": "The key data is the as-found result: it shows how the instrument performed while in use."
+  },
+  {
+   "id": "overdue",
+   "layout": "bullets",
+   "title": "Overdue, dropped or overloaded equipment",
+   "items": [
+    "Overdue equipment must not be used for acceptance",
+    "Any drop or overload: stop using and send for checking",
+    "If found overdue after use, assess the work measured since the due date",
+    "Use the register's due-date report to prevent overdue items",
+    "Record the event and its cause"
+   ],
+   "notes": "An overdue instrument may still be accurate, but there is no evidence — confidence is lost."
+  },
+  {
+   "id": "root-cause",
+   "layout": "cards",
+   "title": "Find out why it happened",
+   "cards": [
+    [
+     "Equipment",
+     "Wrong type, range or resolution for the job; poor quality"
+    ],
+    [
+     "Handling",
+     "Dropped, overloaded, stored badly or transported without a case"
+    ],
+    [
+     "System",
+     "Interval too long, no intermediate checks, register incomplete"
+    ],
+    [
+     "People",
+     "Untrained users, pressure to finish, no pre-use checks"
+    ]
+   ],
+   "notes": "Use 5 Whys or a fishbone diagram. Fix the system, not only the instrument."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 5",
+   "q": "A hydrotest gauge is found reading 4 % low at calibration. What must be done about the tests it was used on?",
+   "a": "Identify every test since the last good calibration, assess if the real pressure met the requirement, and raise NCRs and re-test where it did not.",
+   "notes": "Discuss direction of error: a gauge reading low means the real pressure was higher."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — Field instruments and audit readiness",
+   "num": "06",
+   "notes": "Part 6 covers common site instruments."
+  },
+  {
+   "id": "torque",
+   "layout": "bullets",
+   "title": "Torque wrenches",
+   "items": [
+    "ISO 6789-1:2017 sets conformance requirements for hand torque tools",
+    "ISO 6789-2:2017 sets the calibration method and uncertainty",
+    "Store click-type wrenches at the lowest setting if the maker says so",
+    "Never use a torque wrench to loosen bolts or as a hammer",
+    "Use within the range the manufacturer specifies"
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Click-type torque wrench tightening a flange bolt\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"360\" width=\"200\" height=\"60\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"60\" y=\"430\" width=\"200\" height=\"60\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"120\" y=\"300\" width=\"60\" height=\"70\" rx=\"8\" fill=\"#9AA9B8\"/><g transform=\"rotate(-18 150 330)\"><circle cx=\"150\" cy=\"330\" r=\"38\" fill=\"#081B33\"/><rect x=\"170\" y=\"315\" width=\"380\" height=\"30\" rx=\"14\" fill=\"#9AA9B8\"/><rect x=\"380\" y=\"305\" width=\"170\" height=\"50\" rx=\"20\" fill=\"#F28C28\"/><rect x=\"300\" y=\"322\" width=\"70\" height=\"16\" rx=\"6\" fill=\"#FFFFFF\"/></g></svg>",
+   "notes": "Sources: iso.org catalogue entries for ISO 6789-1:2017 and ISO 6789-2:2017. Follow the wrench manufacturer instructions on storage and range."
+  },
+  {
+   "id": "pressure",
+   "layout": "bullets",
+   "title": "Pressure gauges and recorders for testing",
+   "items": [
+    "Select the range so the test pressure is well inside the scale",
+    "Calibrated certificates must cover the test pressure",
+    "Use the number of gauges and recorders the procedure requires",
+    "Protect gauges from pressure surges and vibration",
+    "Record gauge IDs on the test record for traceability"
+   ],
+   "notes": "Gauge selection rules come from the applicable code (for example the piping code) and the client test procedure — check them."
+  },
+  {
+   "id": "dimensional",
+   "layout": "cards",
+   "title": "Dimensional and other common instruments",
+   "cards": [
+    [
+     "Calipers and micrometers",
+     "Clean jaws, check zero, check with gauge blocks; avoid excessive force"
+    ],
+    [
+     "Coating thickness gauges",
+     "Verify on reference foils or standards before use, as the maker states"
+    ],
+    [
+     "Thermometers",
+     "Check the probe type and range; compare with a reference periodically"
+    ],
+    [
+     "Electrical testers",
+     "Prove on a known source before and after testing"
+    ]
+   ],
+   "notes": "Follow manufacturer instructions and the inspection procedure for each instrument."
+  },
+  {
+   "id": "roles",
+   "layout": "table",
+   "title": "Who does what",
+   "head": [
+    "Role",
+    "Responsibility"
+   ],
+   "rows": [
+    [
+     "QA/QC manager",
+     "Procedure, register, intervals, lab selection"
+    ],
+    [
+     "Equipment custodian",
+     "Schedule, labels, sending to lab, records"
+    ],
+    [
+     "User",
+     "Pre-use checks, care, reporting damage"
+    ],
+    [
+     "Supervisor",
+     "Only calibrated equipment used on the job"
+    ],
+    [
+     "Calibration lab",
+     "Competent, traceable calibration and certificates"
+    ]
+   ],
+   "notes": "Adapt the roles to your organisation chart."
+  },
+  {
+   "id": "audit",
+   "layout": "bullets",
+   "title": "What auditors usually ask for",
+   "items": [
+    "Show me the register and the overdue report",
+    "Pick an inspection record: which instrument, and was it valid that day?",
+    "Show the certificate: is the lab competent and the range covered?",
+    "What did you do with the last out-of-tolerance result?",
+    "How did you decide this calibration interval?"
+   ],
+   "notes": "Use these questions for an internal audit of your own system. Links to the Internal Audit course."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 6",
+   "q": "An auditor picks a weld inspection report from March. How can you prove the instrument used was valid that day?",
+   "a": "The report records the instrument ID; the register and certificate show it was calibrated and not overdue on that date.",
+   "notes": "Traceability from record to instrument."
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Golden rules for measuring equipment",
+   "items": [
+    "Every instrument has a unique ID",
+    "Check the label before every use",
+    "Never use overdue or damaged equipment",
+    "Calibration is not adjustment",
+    "Use accredited labs within their scope",
+    "Match range and accuracy to the job",
+    "Record the instrument ID on results",
+    "Report drops and overloads at once",
+    "Out of tolerance? Assess past results",
+    "Review intervals with data"
+   ],
+   "notes": "Summarise the course."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Trust a measurement only when you can prove it",
+   "sub": "Traceable calibration, clear status, careful handling and honest impact assessment turn numbers into evidence your client can rely on.",
+   "notes": "Key message of the course."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you — measure with confidence",
+   "sub": "Open the Exam tab to start your 20-question final exam.",
+   "notes": "Close the session and open the exam."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "According to the VIM, what is calibration?",
+   "o": [
+    "Adjusting an instrument until it reads correctly",
+    "An operation that relates instrument indications to values from measurement standards with known uncertainty",
+    "Checking that an instrument is clean",
+    "Replacing worn parts of an instrument"
+   ],
+   "a": 1,
+   "why": "VIM 2.39 defines calibration as establishing a relation between standard values (with uncertainties) and indications."
+  },
+  {
+   "part": 1,
+   "q": "What is the difference between calibration and adjustment?",
+   "o": [
+    "There is no difference",
+    "Adjustment is done only by laboratories",
+    "Calibration is done only on new instruments",
+    "Adjustment changes the instrument; calibration compares and records without necessarily changing it"
+   ],
+   "a": 3,
+   "why": "VIM notes that calibration should not be confused with adjustment of a measuring system."
+  },
+  {
+   "part": 1,
+   "q": "What does verification provide?",
+   "o": [
+    "A new serial number",
+    "Objective evidence that an item fulfils specified requirements",
+    "A repair of the instrument",
+    "A guarantee for five years"
+   ],
+   "a": 1,
+   "why": "VIM 2.44: verification is provision of objective evidence that a given item fulfils specified requirements."
+  },
+  {
+   "part": 1,
+   "q": "What is metrological traceability?",
+   "o": [
+    "Knowing who bought the instrument",
+    "Relating a result to a reference through a documented unbroken chain of calibrations",
+    "A GPS tag on the instrument",
+    "Keeping instruments in a locked store"
+   ],
+   "a": 1,
+   "why": "VIM 2.41 defines metrological traceability as an unbroken documented chain of calibrations, each contributing to uncertainty."
+  },
+  {
+   "part": 1,
+   "q": "Under ISO 9001 7.1.5.2, measuring equipment must be calibrated or verified against standards traceable to what?",
+   "o": [
+    "The manufacturer's catalogue",
+    "The last inspection report",
+    "The client's specification",
+    "International or national measurement standards"
+   ],
+   "a": 3,
+   "why": "Clause 7.1.5.2 a) requires traceability to international or national measurement standards."
+  },
+  {
+   "part": 1,
+   "q": "What does ISO 9001 require when no international or national standard exists?",
+   "o": [
+    "Calibration is not needed",
+    "Retain the basis used for calibration or verification as documented information",
+    "Use any similar instrument",
+    "Ask the certification body to calibrate it"
+   ],
+   "a": 1,
+   "why": "Clause 7.1.5.2 a) requires the basis used to be retained as documented information."
+  },
+  {
+   "part": 1,
+   "q": "Why must measuring equipment be identified under ISO 9001 7.1.5.2?",
+   "o": [
+    "To track who borrowed it last",
+    "For insurance purposes only",
+    "To show its purchase price",
+    "To determine its calibration status"
+   ],
+   "a": 3,
+   "why": "Clause 7.1.5.2 b) requires equipment to be identified in order to determine its status."
+  },
+  {
+   "part": 1,
+   "q": "Which ISO standard sets requirements for measurement management systems, with a new edition in 2026?",
+   "o": [
+    "ISO 10012",
+    "ISO 19011",
+    "ISO 45001",
+    "ISO 14001"
+   ],
+   "a": 0,
+   "why": "ISO 10012 second edition (2026) replaced ISO 10012:2003."
+  },
+  {
+   "part": 1,
+   "q": "Which standard covers the competence of testing and calibration laboratories?",
+   "o": [
+    "ISO 9001",
+    "ISO 50001",
+    "ISO 31000",
+    "ISO/IEC 17025"
+   ],
+   "a": 3,
+   "why": "ISO/IEC 17025:2017 sets general requirements for the competence of testing and calibration laboratories."
+  },
+  {
+   "part": 1,
+   "q": "What does ISO 45001 clause 9.1.1 require for monitoring and measuring equipment?",
+   "o": [
+    "That only the client may own it",
+    "That it is replaced every year",
+    "That it is calibrated or verified as applicable, and used and maintained as appropriate",
+    "Nothing; it applies only to ISO 9001"
+   ],
+   "a": 2,
+   "why": "ISO 45001 9.1.1 requires monitoring and measuring equipment to be calibrated or verified as applicable."
+  },
+  {
+   "part": 2,
+   "q": "In a traceability chain, what happens to measurement uncertainty at each step?",
+   "o": [
+    "It disappears",
+    "It is halved",
+    "Each step contributes to it",
+    "It is only relevant at the first step"
+   ],
+   "a": 2,
+   "why": "Each calibration in the chain adds to the overall uncertainty."
+  },
+  {
+   "part": 2,
+   "q": "Which is an element of traceable calibration recognised by ILAC?",
+   "o": [
+    "A documented measurement uncertainty",
+    "A colourful certificate",
+    "A low price",
+    "A lab located on site"
+   ],
+   "a": 0,
+   "why": "ILAC elements include an unbroken chain, documented uncertainty, documented procedure, competence, SI traceability and intervals."
+  },
+  {
+   "part": 2,
+   "q": "How is a calibration laboratory's competence usually shown?",
+   "o": [
+    "By accreditation to ISO/IEC 17025 from a recognised accreditation body",
+    "By its advertising",
+    "By ISO 9001 certification only",
+    "By the age of the company"
+   ],
+   "a": 0,
+   "why": "Accreditation to ISO/IEC 17025 demonstrates technical competence for the scope covered."
+  },
+  {
+   "part": 2,
+   "q": "An accredited lab calibrates a torque wrench outside its accredited scope. What is true?",
+   "o": [
+    "The certificate is fully accredited anyway",
+    "The calibration is not covered by its accreditation",
+    "The wrench is automatically rejected",
+    "The lab loses its accreditation"
+   ],
+   "a": 1,
+   "why": "Accreditation applies only to the scope listed; check it before ordering."
+  },
+  {
+   "part": 2,
+   "q": "What does a coverage factor k = 2 commonly indicate on a certificate?",
+   "o": [
+    "Two calibrations were made",
+    "The instrument has two ranges",
+    "The uncertainty is stated for about 95 % coverage for an approximately normal distribution",
+    "The result must be doubled"
+   ],
+   "a": 2,
+   "why": "Per GUM practice, k = 2 gives about 95 % coverage for approximately normal distributions."
+  },
+  {
+   "part": 2,
+   "q": "What does a higher test uncertainty ratio (TUR) give?",
+   "o": [
+    "A cheaper certificate",
+    "A longer calibration interval automatically",
+    "A lower risk of a wrong accept decision",
+    "A wider tolerance"
+   ],
+   "a": 2,
+   "why": "A larger ratio between tolerance and uncertainty reduces decision risk."
+  },
+  {
+   "part": 2,
+   "q": "Which TUR is commonly targeted in calibration programmes?",
+   "o": [
+    "At least 1:2",
+    "At least 1:1",
+    "At least 4:1",
+    "Exactly 10:1 always"
+   ],
+   "a": 2,
+   "why": "Many programmes aim for a TUR of at least 4:1; ANSI/NCSL Z540.3 includes a 4:1 TUR alternative."
+  },
+  {
+   "part": 2,
+   "q": "Why are \"as-found\" results on a certificate important?",
+   "o": [
+    "They replace the as-left results",
+    "They show the price",
+    "They are only for the lab",
+    "They show how the instrument performed while it was in use, before any adjustment"
+   ],
+   "a": 3,
+   "why": "As-found data show whether results made with the instrument were valid."
+  },
+  {
+   "part": 2,
+   "q": "A certificate covers 0–100 bar but the test needs 150 bar. What do you conclude?",
+   "o": [
+    "The gauge is not shown fit for the required range",
+    "Extrapolate the error",
+    "Use the gauge; it is calibrated",
+    "Ask the lab to update the date"
+   ],
+   "a": 0,
+   "why": "Calibration must cover the range of use."
+  },
+  {
+   "part": 3,
+   "q": "Which information should a measuring equipment register include?",
+   "o": [
+    "Only the purchase date",
+    "Unique ID, range, tolerance, interval, due date and status",
+    "The user's home address",
+    "The colour of the case"
+   ],
+   "a": 1,
+   "why": "The register links each instrument to its requirements, schedule and status."
+  },
+  {
+   "part": 3,
+   "q": "What should a red \"do not use\" tag mean?",
+   "o": [
+    "The instrument is new",
+    "The instrument is for supervisors only",
+    "The instrument is failed, overdue, damaged or awaiting checks",
+    "The instrument is borrowed"
+   ],
+   "a": 2,
+   "why": "A do-not-use tag prevents use of equipment of unknown or failed status."
+  },
+  {
+   "part": 3,
+   "q": "Which is part of metrological confirmation?",
+   "o": [
+    "Checking the supplier's invoice",
+    "Buying a new instrument every year",
+    "Painting the instrument",
+    "Comparing calibration results with the required tolerance and deciding on use"
+   ],
+   "a": 3,
+   "why": "Confirmation compares calibration results with user requirements and leads to a decision."
+  },
+  {
+   "part": 3,
+   "q": "Why should adjustment points be sealed?",
+   "o": [
+    "To prevent unauthorised adjustment that would invalidate calibration",
+    "For appearance",
+    "To keep dust out of the case",
+    "Because the law requires red paint"
+   ],
+   "a": 0,
+   "why": "ISO 9001 7.1.5.2 c) requires safeguarding from adjustments that would invalidate the calibration status."
+  },
+  {
+   "part": 3,
+   "q": "A hired gauge arrives on site with a certificate. What should be done?",
+   "o": [
+    "Use it immediately",
+    "Recalibrate it on site with another hired gauge",
+    "Check the certificate is valid and covers the range, and add the gauge to the register",
+    "Throw away the certificate"
+   ],
+   "a": 2,
+   "why": "Hired equipment must be checked and controlled while on site."
+  },
+  {
+   "part": 3,
+   "q": "Which record is NOT normally part of measuring equipment control?",
+   "o": [
+    "Calibration certificates",
+    "Workers' leave requests",
+    "Intermediate check records",
+    "Out-of-tolerance impact assessments"
+   ],
+   "a": 1,
+   "why": "Leave requests are unrelated to measuring equipment control."
+  },
+  {
+   "part": 3,
+   "q": "A worker uses his own personal caliper for acceptance measurements. What is required?",
+   "o": [
+    "Nothing, it is his own",
+    "It may be used only on night shift",
+    "It must be entered in the same control system and calibrated",
+    "Only a visual check"
+   ],
+   "a": 2,
+   "why": "Any instrument used for acceptance must be controlled, whoever owns it."
+  },
+  {
+   "part": 3,
+   "q": "What does an instrument label normally show?",
+   "o": [
+    "ID, calibration date, due date and who calibrated",
+    "Price and supplier",
+    "The user's name only",
+    "The project budget"
+   ],
+   "a": 0,
+   "why": "Labels give the status at a glance and link to records."
+  },
+  {
+   "part": 4,
+   "q": "Which factor is considered when setting an initial calibration interval?",
+   "o": [
+    "The user's shoe size",
+    "The colour of the instrument",
+    "Manufacturer recommendations and the tendency to drift",
+    "The day of the week"
+   ],
+   "a": 2,
+   "why": "ILAC-G24 lists manufacturer recommendations, drift, use, environment and other factors."
+  },
+  {
+   "part": 4,
+   "q": "In the \"staircase\" method of interval review, what happens when an instrument is found in tolerance?",
+   "o": [
+    "The interval is always halved",
+    "The instrument is retired",
+    "The interval may be extended",
+    "Nothing is recorded"
+   ],
+   "a": 2,
+   "why": "The automatic or staircase method lengthens intervals when results are in tolerance and shortens them when not."
+  },
+  {
+   "part": 4,
+   "q": "Which interval method sets intervals in hours of use instead of calendar time?",
+   "o": [
+    "Control chart",
+    "Black box",
+    "Staircase",
+    "\"In-use\" time method"
+   ],
+   "a": 3,
+   "why": "Method 3 in ILAC-G24 uses the time the instrument is actually in use."
+  },
+  {
+   "part": 4,
+   "q": "What is an intermediate check?",
+   "o": [
+    "A full calibration by an accredited lab",
+    "A check between calibrations to confirm the instrument still performs",
+    "A visual check of the label only",
+    "A check done only after repair"
+   ],
+   "a": 1,
+   "why": "Intermediate checks maintain confidence between full calibrations, carried out to a procedure."
+  },
+  {
+   "part": 4,
+   "q": "What is a bump test of a gas detector?",
+   "o": [
+    "A short exposure to known gas to confirm sensors and alarms respond",
+    "A full laboratory calibration",
+    "A battery check",
+    "Dropping it to test its case"
+   ],
+   "a": 0,
+   "why": "A bump test confirms response and alarms; calibration sets and checks the readings."
+  },
+  {
+   "part": 4,
+   "q": "Calibration history shows steady drift towards the tolerance limit. What does this suggest?",
+   "o": [
+    "The interval should be doubled",
+    "The instrument is perfect",
+    "The certificates are false",
+    "The interval may be too long"
+   ],
+   "a": 3,
+   "why": "Drift towards a limit suggests shortening the interval or improving the instrument."
+  },
+  {
+   "part": 4,
+   "q": "Who should decide calibration intervals according to ILAC-G24?",
+   "o": [
+    "Anyone who uses the instrument",
+    "The courier",
+    "The sales representative",
+    "Personnel with appropriate technical competence"
+   ],
+   "a": 3,
+   "why": "ILAC-G24 says interval decisions should be made by technically competent personnel."
+  },
+  {
+   "part": 4,
+   "q": "Which is a correct pre-use check?",
+   "o": [
+    "Confirm the label is present and not overdue and the zero is correct",
+    "Adjust the instrument every time",
+    "Skip checks if the job is urgent",
+    "Remove the seal to look inside"
+   ],
+   "a": 0,
+   "why": "Users confirm status, condition and zero before measuring."
+  },
+  {
+   "part": 5,
+   "q": "What is the first action when an instrument is found out of tolerance?",
+   "o": [
+    "Continue using it carefully",
+    "Adjust it on site",
+    "Quarantine it and stop its use",
+    "Throw it away"
+   ],
+   "a": 2,
+   "why": "Stop use and segregate the instrument before assessing impact."
+  },
+  {
+   "part": 5,
+   "q": "What does ISO 9001 require when measuring equipment is found unfit?",
+   "o": [
+    "Only buy a new instrument",
+    "Nothing",
+    "Inform the certification body within 24 hours",
+    "Determine if the validity of previous results has been adversely affected and act"
+   ],
+   "a": 3,
+   "why": "Clause 7.1.5.2 requires assessment of previous results and appropriate action."
+  },
+  {
+   "part": 5,
+   "q": "Which data are most important for the impact assessment?",
+   "o": [
+    "The instrument colour",
+    "The as-left results only",
+    "The lab invoice",
+    "The as-found error and the list of work measured"
+   ],
+   "a": 3,
+   "why": "The as-found error and traceability to the work measured show what may be affected."
+  },
+  {
+   "part": 5,
+   "q": "A gauge reads lower than the true pressure. During past tests, what was the real pressure?",
+   "o": [
+    "Higher than recorded",
+    "Exactly as recorded",
+    "Lower than recorded",
+    "Unknown and irrelevant"
+   ],
+   "a": 0,
+   "why": "If the gauge reads low, the real pressure was higher than recorded — check for overpressure as well as acceptance."
+  },
+  {
+   "part": 5,
+   "q": "An instrument is found overdue after it was used for two weeks. What should be done?",
+   "o": [
+    "Nothing, it was only two weeks",
+    "Calibrate it and assess the work measured since the due date",
+    "Change the due date",
+    "Retire the user"
+   ],
+   "a": 1,
+   "why": "Without evidence of validity, results since the due date must be assessed."
+  },
+  {
+   "part": 5,
+   "q": "A micrometer is dropped on concrete. What should happen?",
+   "o": [
+    "Stop using it and send it for checking or calibration",
+    "Use it if it looks fine",
+    "Tap it to realign it",
+    "Add a new label"
+   ],
+   "a": 0,
+   "why": "Drops can affect accuracy; the instrument must be checked before further use."
+  },
+  {
+   "part": 5,
+   "q": "What should be raised if accepted work may be nonconforming due to an instrument error?",
+   "o": [
+    "A nonconformance report (NCR)",
+    "A purchase order",
+    "A leave request",
+    "A press release"
+   ],
+   "a": 0,
+   "why": "Potentially nonconforming work is handled through the NCR process."
+  },
+  {
+   "part": 5,
+   "q": "Which is a system cause of out-of-tolerance results?",
+   "o": [
+    "The lab's logo",
+    "The weather on the calibration day",
+    "Interval too long and no intermediate checks",
+    "The instrument's serial number"
+   ],
+   "a": 2,
+   "why": "System causes such as intervals and checks must be fixed, not only the instrument."
+  },
+  {
+   "part": 5,
+   "q": "An instrument is within tolerance only after adjustment by the lab. What does this mean for past results?",
+   "o": [
+    "They are automatically valid",
+    "The as-found error must be assessed because it applied while in use",
+    "They must all be destroyed",
+    "Nothing; adjustment fixes the past"
+   ],
+   "a": 1,
+   "why": "The as-found state is how the instrument performed in use; assess its effect."
+  },
+  {
+   "part": 6,
+   "q": "Which standard specifies the calibration method for hand torque tools?",
+   "o": [
+    "ISO 6789-2:2017",
+    "ISO 9001:2015",
+    "ISO 14001:2015",
+    "ISO 19011:2018"
+   ],
+   "a": 0,
+   "why": "ISO 6789-2:2017 covers calibration of hand torque tools; ISO 6789-1 covers conformance."
+  },
+  {
+   "part": 6,
+   "q": "Which is poor practice with a torque wrench?",
+   "o": [
+    "Using it within its specified range",
+    "Storing it as the manufacturer instructs",
+    "Using it to loosen seized bolts",
+    "Checking its label before use"
+   ],
+   "a": 2,
+   "why": "Torque wrenches should not be used to loosen bolts; it can damage them."
+  },
+  {
+   "part": 6,
+   "q": "Why record gauge IDs on a pressure test record?",
+   "o": [
+    "To fill space on the form",
+    "So the test can be traced to calibrated instruments",
+    "For the client's marketing",
+    "Because gauges are expensive"
+   ],
+   "a": 1,
+   "why": "Recording IDs gives traceability from the result to the instrument and its certificate."
+  },
+  {
+   "part": 6,
+   "q": "Who is usually responsible for pre-use checks?",
+   "o": [
+    "The calibration laboratory",
+    "The user of the instrument",
+    "The client",
+    "The certification body"
+   ],
+   "a": 1,
+   "why": "Users perform pre-use checks and report damage."
+  },
+  {
+   "part": 6,
+   "q": "What should an electrician do with a voltage tester before and after testing?",
+   "o": [
+    "Nothing",
+    "Adjust it",
+    "Replace the batteries",
+    "Prove it on a known source"
+   ],
+   "a": 3,
+   "why": "Proving on a known source confirms the tester works."
+  },
+  {
+   "part": 6,
+   "q": "Which question would an auditor ask to test traceability of results?",
+   "o": [
+    "What is the price of this caliper?",
+    "Which instrument was used on this record, and was it valid on that date?",
+    "Who designed the logo?",
+    "How many staff are on leave?"
+   ],
+   "a": 1,
+   "why": "Auditors trace from records to instruments and certificates."
+  },
+  {
+   "part": 6,
+   "q": "How should coating thickness gauges be checked before use?",
+   "o": [
+    "Against reference foils or standards as the manufacturer states",
+    "By measuring a finger",
+    "They never need checking",
+    "By shaking them"
+   ],
+   "a": 0,
+   "why": "Verification on reference foils or standards before use follows manufacturer guidance."
+  }
+ ]
+}

@@ -1,0 +1,1542 @@
+{
+ "slug": "dropped-objects-prevention",
+ "code": "QE-DRO-01",
+ "title": "Dropped Objects Prevention",
+ "subtitle": "Identifying, securing and controlling objects at height — course for supervisors and workers",
+ "summary": "Static and dynamic dropped objects, energy and the law, surveys and risk assessment, primary fixing, secondary retention and safety securing, tool tethering, drop zones, inspection and reporting.",
+ "duration": "1 h 35 min",
+ "status": "Approved",
+ "date": "2026-12-05",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 4,
+  "4": 4,
+  "5": 3,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Dropped Objects Prevention",
+   "sub": "Identify, secure and control objects that can fall",
+   "meta": "QHSE Expert · Course QE-DRO-01",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Spanner falling from a platform edge towards a barricaded area below\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"40\" y=\"110\" width=\"330\" height=\"22\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"60\" y=\"132\" width=\"16\" height=\"408\" fill=\"#9AA9B8\"/><rect x=\"334\" y=\"132\" width=\"16\" height=\"408\" fill=\"#9AA9B8\"/><rect x=\"40\" y=\"40\" width=\"10\" height=\"70\" fill=\"#F5A623\"/><rect x=\"360\" y=\"40\" width=\"10\" height=\"70\" fill=\"#F5A623\"/><rect x=\"40\" y=\"40\" width=\"330\" height=\"10\" fill=\"#F5A623\"/><rect x=\"40\" y=\"96\" width=\"330\" height=\"14\" fill=\"#22B38F\"/><g transform=\"translate(470,230) rotate(35) scale(0.90)\"><rect x=\"-8\" y=\"-60\" width=\"16\" height=\"100\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M-22 -86 a24 24 0 1 0 44 0 l-10 0 l0 14 l-24 0 l0 -14 z\" fill=\"#9AA9B8\"/></g><path d=\"M470 120 l0 40 M450 140 l20 20 l20 -20\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"400\" y=\"470\" width=\"170\" height=\"16\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"410\" y=\"486\" width=\"12\" height=\"54\" fill=\"#0E2F56\"/><rect x=\"548\" y=\"486\" width=\"12\" height=\"54\" fill=\"#0E2F56\"/><path d=\"M430 470 l20 16 M470 470 l20 16 M510 470 l20 16\" stroke=\"#081B33\" stroke-width=\"8\"/></svg>",
+   "notes": "Welcome learners. Explain that the course is followed by a 20-question exam and that it applies to drilling rigs, plants, construction sites and workshops."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Explain static and dynamic dropped objects and why height and mass matter",
+    "Find potential dropped objects with surveys and task risk assessment",
+    "Apply primary fixing, secondary retention and safety securing",
+    "Select tool tethers, anchors and containers for work at height",
+    "Set up drop zones, barriers and edge protection and keep them in force",
+    "Inspect, report and learn from dropped object events"
+   ],
+   "notes": "Each objective is tested in the final exam."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "What dropped objects are and why they kill",
+     "15 min"
+    ],
+    [
+     "2",
+     "Finding potential dropped objects",
+     "18 min"
+    ],
+    [
+     "3",
+     "Securing fixtures and equipment",
+     "15 min"
+    ],
+    [
+     "4",
+     "Tools and materials at height",
+     "18 min"
+    ],
+    [
+     "5",
+     "Drop zones, barriers and lifting",
+     "15 min"
+    ],
+    [
+     "6",
+     "Inspection, reporting and leadership",
+     "12 min"
+    ],
+    [
+     "—",
+     "Final exam: 20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Self-study time is about 1 h 35 min plus the exam. In a classroom allow more time for discussion."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — What dropped objects are and why they kill",
+   "num": "01",
+   "notes": "Part 1 sets out the definitions and the law."
+  },
+  {
+   "id": "definition",
+   "layout": "statement",
+   "title": "A dropped object is any object that falls from its previous position",
+   "sub": "It can fall because something hit it, or simply because its fixing failed. Either way, anyone underneath can be struck — and a hard hat is not designed to stop a heavy object falling a long way.",
+   "notes": "Definitions follow the ABS Guide for Dropped Object Prevention (2017), which is based on industry DROPS practice."
+  },
+  {
+   "id": "static-dynamic",
+   "layout": "cards",
+   "title": "Two types of dropped object",
+   "cards": [
+    [
+     "Static",
+     "Falls from its position under its own weight, with no applied force — for example a corroded fitting or a loose bolt"
+    ],
+    [
+     "Dynamic",
+     "Falls because a force acts on it — struck by a load, snagged by a line, hit by equipment or blown by wind"
+    ],
+    [
+     "Why it matters",
+     "Static drops are prevented by good design, fixing and inspection; dynamic drops by planning the task and its movements"
+    ],
+    [
+     "Both",
+     "A single walk-down and a single task plan rarely cover both; you need inspection and task control together"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A corroded light fitting falling under its own weight and a pipe knocked off by a moving load\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"60\" width=\"200\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"110\" y=\"80\" width=\"10\" height=\"40\" fill=\"#9AA9B8\"/><rect x=\"200\" y=\"80\" width=\"10\" height=\"20\" fill=\"#F28C28\"/><rect x=\"90\" y=\"140\" width=\"140\" height=\"40\" rx=\"10\" fill=\"#9AA9B8\" transform=\"rotate(18 160 160)\"/><path d=\"M160 220 l0 60 M140 260 l20 20 l20 -20\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"350\" y=\"60\" width=\"16\" height=\"140\" fill=\"#9AA9B8\"/><rect x=\"320\" y=\"200\" width=\"90\" height=\"70\" rx=\"8\" fill=\"#0E2F56\"/><path d=\"M300 235 l-40 0 M280 220 l-20 15 l20 15\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"420\" y=\"300\" width=\"140\" height=\"18\" fill=\"#0E2F56\"/><rect x=\"440\" y=\"250\" width=\"110\" height=\"22\" rx=\"11\" fill=\"#22B38F\" transform=\"rotate(-25 495 260)\"/><path d=\"M500 340 l0 60 M480 380 l20 20 l20 -20\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+   "notes": "ABS Guide for Dropped Object Prevention (2017): static = falls under its own weight without applied force; dynamic = falls due to applied force."
+  },
+  {
+   "id": "where",
+   "layout": "cards",
+   "title": "Where dropped objects come from on our sites",
+   "cards": [
+    [
+     "Drilling and offshore",
+     "Derricks, monkey boards, top drives, crane booms, light fittings, sheaves and pipe handling"
+    ],
+    [
+     "Construction",
+     "Scaffolds, formwork, steel erection, roofs, floor edges, hoists and tower cranes"
+    ],
+    [
+     "Plants and refineries",
+     "Pipe racks, cable trays, valves, insulation cladding, ladders and platforms"
+    ],
+    [
+     "Workshops and stores",
+     "Racking, overhead cranes, shelves, stacked materials and loads on forklifts"
+    ]
+   ],
+   "notes": "Ask learners to name three places on their own site where objects are stored or used at height."
+  },
+  {
+   "id": "energy",
+   "layout": "bullets",
+   "title": "Height and mass decide the harm",
+   "items": [
+    "Energy at impact is roughly mass × gravity × height (E = m·g·h)",
+    "Double the height and you double the energy; double the mass, the same",
+    "A 1 kg object falling 10 m arrives with about 98 joules of energy",
+    "Small items fall a long way on rigs, towers and tall structures",
+    "Sharp or pointed items cause harm at lower energy than blunt ones"
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Bars showing impact energy growing with drop height\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"460\" width=\"70\" height=\"60\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"200\" y=\"390\" width=\"70\" height=\"130\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"320\" y=\"270\" width=\"70\" height=\"250\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"440\" y=\"100\" width=\"70\" height=\"420\" rx=\"8\" fill=\"#F28C28\"/><g transform=\"translate(110,400) rotate(20) scale(0.50)\"><rect x=\"-8\" y=\"-60\" width=\"16\" height=\"100\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M-22 -86 a24 24 0 1 0 44 0 l-10 0 l0 14 l-24 0 l0 -14 z\" fill=\"#9AA9B8\"/></g><g transform=\"translate(230,330) rotate(20) scale(0.50)\"><rect x=\"-8\" y=\"-60\" width=\"16\" height=\"100\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M-22 -86 a24 24 0 1 0 44 0 l-10 0 l0 14 l-24 0 l0 -14 z\" fill=\"#9AA9B8\"/></g><g transform=\"translate(350,210) rotate(20) scale(0.50)\"><rect x=\"-8\" y=\"-60\" width=\"16\" height=\"100\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M-22 -86 a24 24 0 1 0 44 0 l-10 0 l0 14 l-24 0 l0 -14 z\" fill=\"#9AA9B8\"/></g><g transform=\"translate(470,60) rotate(20) scale(0.50)\"><rect x=\"-8\" y=\"-60\" width=\"16\" height=\"100\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M-22 -86 a24 24 0 1 0 44 0 l-10 0 l0 14 l-24 0 l0 -14 z\" fill=\"#9AA9B8\"/></g></svg>",
+   "notes": "Basic physics: potential energy E = m × g × h with g ≈ 9.81 m/s². Industry DROPS calculators use mass and drop height to estimate the potential consequence."
+  },
+  {
+   "id": "wrench-chart",
+   "layout": "table",
+   "title": "Example: a 3.6 kg spanner dropped from height (manufacturer data)",
+   "head": [
+    "Drop height",
+    "Speed at impact",
+    "Impact force"
+   ],
+   "rows": [
+    [
+     "1.5 m",
+     "19 km/h",
+     "about 740 N"
+    ],
+    [
+     "3 m",
+     "27 km/h",
+     "about 1,480 N"
+    ],
+    [
+     "7.6 m",
+     "43 km/h",
+     "about 3,690 N"
+    ],
+    [
+     "15.2 m",
+     "63 km/h",
+     "about 7,380 N"
+    ],
+    [
+     "30.5 m",
+     "88 km/h",
+     "about 14,770 N"
+    ]
+   ],
+   "notes": "Source: 3M \"Introduction to Drop Prevention\" direct impact chart, 8.3 lb (3.6 kg) wrench, assuming a 7.6 cm deceleration distance. Real forces depend on what is hit."
+  },
+  {
+   "id": "consequences",
+   "layout": "bullets",
+   "title": "What a dropped object can cost",
+   "items": [
+    "Fatal or life-changing head, neck and shoulder injuries",
+    "Damage to process equipment, pipework, vessels and vehicles",
+    "Loss of containment if an object strikes live plant",
+    "Work stoppage, investigation, prosecution and loss of contracts",
+    "Near misses that signal the next event could be fatal"
+   ],
+   "notes": "Keep it human. Industry DROPS consequence charts classify outcomes from first aid to fatality."
+  },
+  {
+   "id": "law",
+   "layout": "table",
+   "title": "Legal reference points often used on projects",
+   "head": [
+    "Source",
+    "Requirement"
+   ],
+   "rows": [
+    [
+     "UK WAHR 2005 Reg. 10(1)",
+     "Prevent the fall of any object, so far as practicable"
+    ],
+    [
+     "UK WAHR 2005 Reg. 10(2)",
+     "If a fall cannot be prevented, stop people being struck"
+    ],
+    [
+     "UK WAHR 2005 Reg. 10(3)",
+     "No material thrown or tipped from height if liable to injure"
+    ],
+    [
+     "UK WAHR 2005 Reg. 10(4)",
+     "Store materials so they cannot collapse, overturn or move"
+    ],
+    [
+     "UK WAHR 2005 Reg. 11",
+     "Danger areas: stop unauthorised entry and mark them clearly"
+    ],
+    [
+     "OSHA 29 CFR 1926.501(c)",
+     "Hard hat plus toeboards, screens, canopy or barricade"
+    ]
+   ],
+   "notes": "Sources: legislation.gov.uk (SI 2005/735 regulations 10 and 11) and osha.gov 29 CFR 1926.501(c). Add national legislation and client standards and apply the stricter rule."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 1",
+   "q": "A corroded floodlight bracket breaks and the lamp falls with nobody touching it. What type of dropped object is this?",
+   "a": "A static dropped object: it fell under its own weight without any applied force. Inspection and secondary retention would have prevented it.",
+   "notes": "Ask what inspection could have found it."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Finding potential dropped objects",
+   "num": "02",
+   "notes": "Part 2 covers how to find hazards before they fall."
+  },
+  {
+   "id": "hierarchy",
+   "layout": "steps",
+   "title": "Apply the hierarchy of controls",
+   "steps": [
+    [
+     "Eliminate",
+     "Remove the object or the work at height: pre-assemble at ground level, remove redundant items"
+    ],
+    [
+     "Engineer",
+     "Fix, retain and secure items; guardrails, toeboards, nets, tethers and closed containers"
+    ],
+    [
+     "Administer",
+     "Drop zones, permits, surveys, inspections, task plans and supervision"
+    ],
+    [
+     "PPE",
+     "Hard hats with chin straps for those who must be near — the last line of defence"
+    ]
+   ],
+   "notes": "ABS Guide (2017) lists elimination, substitution, engineering controls, administrative controls and PPE as the hierarchy of controls."
+  },
+  {
+   "id": "survey",
+   "layout": "bullets",
+   "title": "Dropped object surveys (walk-downs)",
+   "items": [
+    "A planned, systematic check of every item installed or stored at height",
+    "Look for loose, corroded, damaged, unsecured or redundant items",
+    "Cover structures, lighting, signs, cameras, cable trays and pipe supports",
+    "Record each finding with location, photo, risk and an owner",
+    "Remove redundant items rather than securing them"
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Magnifying glass over a fixture on a structure during a dropped object survey\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"80\" width=\"30\" height=\"460\" fill=\"#0E2F56\"/><rect x=\"80\" y=\"160\" width=\"300\" height=\"22\" fill=\"#0E2F56\"/><rect x=\"250\" y=\"182\" width=\"16\" height=\"70\" fill=\"#9AA9B8\"/><rect x=\"220\" y=\"252\" width=\"76\" height=\"50\" rx=\"8\" fill=\"#9AA9B8\"/><circle cx=\"330\" cy=\"300\" r=\"110\" fill=\"#FFFFFF\" opacity=\".55\" stroke=\"#22B38F\" stroke-width=\"18\"/><rect x=\"400\" y=\"380\" width=\"40\" height=\"150\" rx=\"18\" fill=\"#22B38F\" transform=\"rotate(-40 420 455)\"/><path d=\"M300 300 l22 22 l44 -50\" stroke=\"#22B38F\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "notes": "Industry DROPS practice and the ABS Guide recommend routine inspections plus periodic independent surveys. Set frequency by risk and client requirements."
+  },
+  {
+   "id": "look-for",
+   "layout": "cards",
+   "title": "What to look for during a survey",
+   "cards": [
+    [
+     "Fixings",
+     "Missing or loose bolts, nuts without locking, cracked welds, corroded brackets"
+    ],
+    [
+     "Loose items",
+     "Tools, offcuts, bolts, rags and debris left on beams, gratings and ledges"
+    ],
+    [
+     "Fitted equipment",
+     "Lights, speakers, cameras, signs and junction boxes without safety securing"
+    ],
+    [
+     "Structures",
+     "Damaged gratings, missing kick plates, unsecured hatches and gates"
+    ]
+   ],
+   "notes": "Encourage photos and exact locations so the finding can be closed out."
+  },
+  {
+   "id": "task-risk",
+   "layout": "bullets",
+   "title": "Dropped objects in the task risk assessment",
+   "items": [
+    "Which items will be used, carried or installed above people?",
+    "Which movements could knock objects off: lifts, rotation, pipe handling?",
+    "Who is below, beside or passing by — including other crews?",
+    "What happens if the item falls: mass, height, shape, what it hits?",
+    "Which controls will prevent the fall, and which will protect people?"
+   ],
+   "notes": "Use the same risk matrix as your HIRA process. Include simultaneous operations from other crews."
+  },
+  {
+   "id": "drops-calc",
+   "layout": "cards",
+   "title": "Estimating the potential consequence",
+   "cards": [
+    [
+     "Inputs",
+     "Mass of the item and the distance it could fall to where people may be"
+    ],
+    [
+     "Output",
+     "A potential consequence band, from first aid case to fatality"
+    ],
+    [
+     "Use it to",
+     "Rank survey findings and decide where to act first"
+    ],
+    [
+     "Limits",
+     "It is a guide only — shape, sharp edges and what is struck change the result"
+    ]
+   ],
+   "notes": "The industry DROPS calculator uses mass and height to estimate potential consequence; it does not replace a risk assessment. Use the version your company or client specifies."
+  },
+  {
+   "id": "red-zone",
+   "layout": "bullets",
+   "title": "Zones around high-risk work",
+   "items": [
+    "Define the area where objects could fall during the task",
+    "Allow only people needed for the task, with a defined reason to be there",
+    "Mark the zone with barriers and signs and brief everyone",
+    "Extend the zone for wind, bounce and deflection off steel",
+    "Review the zone when the task, height or equipment changes"
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Barricaded drop zone under overhead work with workers kept outside\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"60\" width=\"300\" height=\"20\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"170\" y=\"80\" width=\"14\" height=\"80\" fill=\"#9AA9B8\"/><rect x=\"416\" y=\"80\" width=\"14\" height=\"80\" fill=\"#9AA9B8\"/><path d=\"M120 520 L480 520\" stroke=\"#F28C28\" stroke-width=\"10\" stroke-dasharray=\"30 18\"/><rect x=\"110\" y=\"440\" width=\"20\" height=\"100\" fill=\"#0E2F56\"/><rect x=\"470\" y=\"440\" width=\"20\" height=\"100\" fill=\"#0E2F56\"/><rect x=\"110\" y=\"440\" width=\"380\" height=\"18\" fill=\"#F5A623\"/><path d=\"M140 440 l24 18 M200 440 l24 18 M260 440 l24 18 M320 440 l24 18 M380 440 l24 18 M440 440 l24 18\" stroke=\"#081B33\" stroke-width=\"7\"/><path d=\"M300 180 l0 220 M270 370 l30 30 l30 -30\" stroke=\"#9AA9B8\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"20 14\" stroke-linecap=\"round\"/><g transform=\"translate(60,540) scale(1.40)\"><rect x=\"-20\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"5\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"76\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-26\" y=\"-104\" width=\"52\" height=\"8\" fill=\"#FFFFFF\" opacity=\".8\"/><circle cx=\"0\" cy=\"-150\" r=\"18\" fill=\"#E8B996\"/><path d=\"M-22 -154 a22 20 0 0 1 44 0 z\" fill=\"#F5A623\"/><rect x=\"-26\" y=\"-157\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#F5A623\"/></g><g transform=\"translate(545,540) scale(1.40)\"><rect x=\"-20\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"5\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"76\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-26\" y=\"-104\" width=\"52\" height=\"8\" fill=\"#FFFFFF\" opacity=\".8\"/><circle cx=\"0\" cy=\"-150\" r=\"18\" fill=\"#E8B996\"/><path d=\"M-22 -154 a22 20 0 0 1 44 0 z\" fill=\"#F5A623\"/><rect x=\"-26\" y=\"-157\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#F5A623\"/></g></svg>",
+   "notes": "Matches UK WAHR 2005 Reg. 11 (danger areas) and OSHA 1926.501(c)(3) (barricade and prohibit entry). Zone names vary by company."
+  },
+  {
+   "id": "wind-weather",
+   "layout": "bullets",
+   "title": "Wind, weather and vibration",
+   "items": [
+    "Wind lifts sheets, boards, insulation and packaging off decks",
+    "Vibration from machinery loosens fixings over time",
+    "Ice and snow can build up and fall from structures",
+    "Secure or remove light materials before wind picks up",
+    "Stop work at height when limits in the task plan are reached"
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Wind blowing loose sheets and a light board off an elevated deck\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"40\" y=\"260\" width=\"300\" height=\"22\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"60\" y=\"282\" width=\"16\" height=\"258\" fill=\"#9AA9B8\"/><rect x=\"300\" y=\"282\" width=\"16\" height=\"258\" fill=\"#9AA9B8\"/><path d=\"M40 80 q60 -30 120 0 t120 0\" stroke=\"#9AA9B8\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M40 140 q60 -30 120 0 t120 0\" stroke=\"#9AA9B8\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M40 200 q60 -30 120 0 t120 0\" stroke=\"#9AA9B8\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"380\" y=\"200\" width=\"120\" height=\"16\" rx=\"4\" fill=\"#F28C28\" transform=\"rotate(-20 440 208)\"/><rect x=\"420\" y=\"300\" width=\"90\" height=\"70\" rx=\"6\" fill=\"#FFFFFF\" transform=\"rotate(25 465 335)\"/><rect x=\"120\" y=\"230\" width=\"90\" height=\"30\" rx=\"4\" fill=\"#F5A623\"/></svg>",
+   "notes": "Set wind limits from equipment manufacturer data and client rules."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 2",
+   "q": "During a walk-down you find an old, unused bracket hanging by one bolt above a walkway. What is the best action?",
+   "a": "Make the area safe, then remove the redundant bracket. Elimination is better than securing an item that is not needed. Record the finding.",
+   "notes": "Elimination first."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Securing fixtures and equipment",
+   "num": "03",
+   "notes": "Part 3 covers the layers of securing."
+  },
+  {
+   "id": "layers",
+   "layout": "cards",
+   "title": "Layers of securing",
+   "cards": [
+    [
+     "Primary fixing",
+     "The main method that holds the item in place: bolts, nuts, screws, clamps, brackets or welds"
+    ],
+    [
+     "Secondary retention",
+     "Stops the primary fixing from loosening or backing out: split pins, lock nuts, lock wire, tab washers"
+    ],
+    [
+     "Safety securing",
+     "Catches the item if the primary fixing fails: safety wires, nets, chains or slings with rated parts"
+    ],
+    [
+     "Design",
+     "Each layer must be correctly specified and installed — not improvised on site"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Bolt with nut and split pin, and a lamp fitted with a safety wire\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"120\" width=\"220\" height=\"40\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"150\" y=\"70\" width=\"40\" height=\"230\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"120\" y=\"50\" width=\"100\" height=\"40\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"125\" y=\"190\" width=\"90\" height=\"44\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"110\" y=\"258\" width=\"120\" height=\"12\" rx=\"6\" fill=\"#F5A623\"/><circle cx=\"230\" cy=\"264\" r=\"12\" fill=\"none\" stroke=\"#F5A623\" stroke-width=\"6\"/><rect x=\"330\" y=\"80\" width=\"230\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"420\" y=\"100\" width=\"18\" height=\"90\" fill=\"#9AA9B8\"/><rect x=\"370\" y=\"190\" width=\"120\" height=\"70\" rx=\"12\" fill=\"#0E2F56\"/><rect x=\"390\" y=\"260\" width=\"80\" height=\"24\" rx=\"6\" fill=\"#FFE7A3\"/><path d=\"M370 225 C330 200 330 120 360 100\" stroke=\"#22B38F\" stroke-width=\"7\" fill=\"none\"/><circle cx=\"360\" cy=\"100\" r=\"9\" fill=\"#22B38F\"/><circle cx=\"372\" cy=\"228\" r=\"9\" fill=\"#22B38F\"/></svg>",
+   "notes": "ABS Guide (2017) defines primary securing methods and secondary retention. Industry DROPS guidance adds safety securing as the last barrier."
+  },
+  {
+   "id": "primary",
+   "layout": "bullets",
+   "title": "Primary fixing — good practice",
+   "items": [
+    "Use the fasteners and torque specified by the designer or manufacturer",
+    "Use fasteners of the right grade and material for the environment",
+    "Replace corroded or damaged fasteners; do not reuse damaged ones",
+    "Check full thread engagement through the nut",
+    "Never use cable ties as the primary fixing for equipment at height"
+   ],
+   "notes": "Follow the manufacturer installation instructions and your bolt-tightening procedure."
+  },
+  {
+   "id": "secondary",
+   "layout": "table",
+   "title": "Common secondary retention methods",
+   "head": [
+    "Method",
+    "Typical use"
+   ],
+   "rows": [
+    [
+     "Split pin (cotter pin) through castle nut",
+     "Shackle pins, sheaves, linkages"
+    ],
+    [
+     "Prevailing-torque lock nut",
+     "Vibrating equipment, brackets"
+    ],
+    [
+     "Lock wire",
+     "Bolt heads that must not turn"
+    ],
+    [
+     "Tab or lock washer bent to the nut",
+     "Machinery and rotating equipment"
+    ],
+    [
+     "Second nut (jam nut)",
+     "Where specified by the design"
+    ]
+   ],
+   "notes": "Select the method specified by the manufacturer. Check your company standard for accepted methods."
+  },
+  {
+   "id": "safety-securing",
+   "layout": "bullets",
+   "title": "Safety securing — the last barrier",
+   "items": [
+    "Fitted to items that could cause harm if the primary fixing fails",
+    "Typical items: lights, speakers, cameras, sheaves, covers and signs",
+    "Anchored to a separate structural point, not to the same bracket",
+    "Rated for the shock load of the item falling, as the supplier states",
+    "Kept as short as practical so the item cannot swing far"
+   ],
+   "notes": "Use certified safety wires or nets selected with the supplier. Do not improvise with tie wire or rope."
+  },
+  {
+   "id": "fitted-items",
+   "layout": "cards",
+   "title": "Fitted items that often fall",
+   "cards": [
+    [
+     "Lighting",
+     "Floodlights and fittings on masts, derricks and pipe racks"
+    ],
+    [
+     "Signs and cameras",
+     "Signs, CCTV, speakers and beacons added after construction"
+    ],
+    [
+     "Covers and hatches",
+     "Inspection covers, guards, hatch lids and grating clips"
+    ],
+    [
+     "Temporary items",
+     "Hoses, cables, cable ties, wedges and blocks left after a job"
+    ]
+   ],
+   "notes": "Items added after the original design often lack secondary retention or safety securing — survey them carefully."
+  },
+  {
+   "id": "mod-control",
+   "layout": "bullets",
+   "title": "When you add or change equipment at height",
+   "items": [
+    "Treat the addition as a change: use the management of change process",
+    "Design fixing, retention and safety securing before installation",
+    "Add the new item to the dropped object inspection register",
+    "Remove the old item fully; do not leave redundant brackets behind",
+    "Inspect the installation before returning the area to use"
+   ],
+   "notes": "Links to Management of Change. Many dropped objects are temporary items that were never removed."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 3",
+   "q": "A camera on a mast is held by two bolts with lock nuts. What extra layer protects people if both bolts fail?",
+   "a": "Safety securing — for example a certified safety wire anchored to a separate structural point, rated for the camera's mass and fall.",
+   "notes": "Ask which layer each item represents."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Tools and materials at height",
+   "num": "04",
+   "notes": "Part 4 covers hand tools, containers and materials."
+  },
+  {
+   "id": "tools-risk",
+   "layout": "bullets",
+   "title": "Why tools are a major source of dropped objects",
+   "items": [
+    "Tools are handled and put down hundreds of times during a shift",
+    "They are placed on beams, ledges and gratings within reach",
+    "A slip of the grip, a snag or a sudden movement can release them",
+    "Workers below often do not know tools are being used above",
+    "Tools of all sizes are carried up ladders and structures"
+   ],
+   "notes": "Plan tool control in every work-at-height task."
+  },
+  {
+   "id": "tethering",
+   "layout": "steps",
+   "title": "Tool tethering system",
+   "steps": [
+    [
+     "Tool attachment",
+     "Fitted to the tool: a factory point, a trap ring or a sleeve"
+    ],
+    [
+     "Tool tether",
+     "The lanyard between the tool and the anchor, rated for the tool mass"
+    ],
+    [
+     "Anchor attachment",
+     "Connects the tether to the anchor: wrist strap, belt or structure point"
+    ],
+    [
+     "Check",
+     "Inspect every part before each use and follow the manufacturer rating"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Spanner attached by a coiled tether to a wrist strap\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"70\" y=\"250\" width=\"210\" height=\"80\" rx=\"38\" fill=\"#E8B996\"/><rect x=\"230\" y=\"245\" width=\"60\" height=\"90\" rx=\"12\" fill=\"#22B38F\"/><path d=\"M290 290 c20 -30 40 30 60 0 c20 -30 40 30 60 0 c20 -30 40 30 60 0\" stroke=\"#F28C28\" stroke-width=\"8\" fill=\"none\"/><circle cx=\"470\" cy=\"290\" r=\"14\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"8\"/><g transform=\"translate(480,400) rotate(0) scale(1.00)\"><rect x=\"-8\" y=\"-60\" width=\"16\" height=\"100\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M-22 -86 a24 24 0 1 0 44 0 l-10 0 l0 14 l-24 0 l0 -14 z\" fill=\"#9AA9B8\"/></g></svg>",
+   "notes": "ANSI/ISEA 121-2018 covers anchor attachments, tool attachments, tool tethers and containers. It excludes netting, barricades and toe boards."
+  },
+  {
+   "id": "tether-rules",
+   "layout": "bullets",
+   "title": "Rules for tethering tools",
+   "items": [
+    "Choose the tether and anchor for the tool mass, as the manufacturer rates it",
+    "Anchor heavy tools to the structure, not to the body — follow the supplier",
+    "Do not attach tethers to your fall-arrest harness unless it is designed for it",
+    "Do not modify tools or tethers; use proper attachment points",
+    "Make sure the tether cannot swing the tool into people or equipment"
+   ],
+   "notes": "Manufacturers set body-anchored mass limits. Never connect tool tethers to fall-arrest anchorages or D-rings unless the harness maker allows it."
+  },
+  {
+   "id": "containers",
+   "layout": "cards",
+   "title": "Containers and lowering",
+   "cards": [
+    [
+     "Tool bags and pouches",
+     "Closable bags so tools and fixings cannot fall out when carried or tipped"
+    ],
+    [
+     "Buckets",
+     "Rated buckets with closures for lifting small tools and parts"
+    ],
+    [
+     "Lifting",
+     "Use a rated hoist line and hook; never throw items up or down"
+    ],
+    [
+     "Small parts",
+     "Nuts, bolts and pins in closed pouches, never in pockets or on ledges"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tools lowered in a closed bag on a rope from a platform\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"40\" y=\"80\" width=\"300\" height=\"22\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"40\" y=\"30\" width=\"10\" height=\"50\" fill=\"#F5A623\"/><rect x=\"40\" y=\"30\" width=\"300\" height=\"10\" fill=\"#F5A623\"/><rect x=\"40\" y=\"66\" width=\"300\" height=\"14\" fill=\"#22B38F\"/><rect x=\"370\" y=\"20\" width=\"14\" height=\"80\" fill=\"#9AA9B8\"/><rect x=\"310\" y=\"20\" width=\"200\" height=\"14\" fill=\"#9AA9B8\"/><circle cx=\"480\" cy=\"48\" r=\"20\" fill=\"#0E2F56\"/><rect x=\"478\" y=\"68\" width=\"4\" height=\"250\" fill=\"#081B33\"/><path d=\"M430 330 l100 0 l-10 110 l-80 0 z\" fill=\"#F28C28\"/><rect x=\"425\" y=\"318\" width=\"110\" height=\"18\" rx=\"6\" fill=\"#0E2F56\"/><path d=\"M440 320 L480 300 L520 320\" stroke=\"#081B33\" stroke-width=\"6\" fill=\"none\"/><g transform=\"translate(150,540) scale(1.80)\"><rect x=\"-20\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"5\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"76\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-26\" y=\"-104\" width=\"52\" height=\"8\" fill=\"#FFFFFF\" opacity=\".8\"/><circle cx=\"0\" cy=\"-150\" r=\"18\" fill=\"#E8B996\"/><path d=\"M-22 -154 a22 20 0 0 1 44 0 z\" fill=\"#F5A623\"/><rect x=\"-26\" y=\"-157\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#F5A623\"/></g></svg>",
+   "notes": "ANSI/ISEA 121-2018 includes containers (buckets, bags, pouches). UK WAHR Reg. 10(3) prohibits throwing or tipping material from height where it could injure."
+  },
+  {
+   "id": "tool-register",
+   "layout": "bullets",
+   "title": "Tool accountability",
+   "items": [
+    "List tools taken to height and check them back at the end of the task",
+    "Use shadow boards or tool checklists in drilling and maintenance areas",
+    "Report any missing tool at once and search before restarting work below",
+    "Keep a clean, clear work area — one job, the tools for that job",
+    "Never leave tools on handrails, beams or the top of equipment"
+   ],
+   "notes": "Tool counts and shadow boards are simple, effective accountability controls."
+  },
+  {
+   "id": "materials",
+   "layout": "bullets",
+   "title": "Materials and housekeeping at height",
+   "items": [
+    "Bring up only what you need for the task",
+    "Store materials away from edges and secure them against wind",
+    "Stack so loads cannot collapse, slide or roll",
+    "Clear offcuts, packaging and debris as you go",
+    "Lower waste in closed containers or chutes, never throw it"
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tools stored in a closed box and materials secured on a platform\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"40\" y=\"380\" width=\"520\" height=\"24\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"60\" y=\"404\" width=\"16\" height=\"136\" fill=\"#9AA9B8\"/><rect x=\"524\" y=\"404\" width=\"16\" height=\"136\" fill=\"#9AA9B8\"/><rect x=\"80\" y=\"290\" width=\"170\" height=\"90\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"80\" y=\"280\" width=\"170\" height=\"20\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"150\" y=\"320\" width=\"30\" height=\"12\" rx=\"4\" fill=\"#081B33\"/><rect x=\"300\" y=\"300\" width=\"220\" height=\"80\" rx=\"4\" fill=\"#9AA9B8\"/><rect x=\"300\" y=\"330\" width=\"220\" height=\"8\" fill=\"#9AA9B8\"/><rect x=\"350\" y=\"296\" width=\"14\" height=\"88\" fill=\"#F28C28\"/><rect x=\"460\" y=\"296\" width=\"14\" height=\"88\" fill=\"#F28C28\"/></svg>",
+   "notes": "UK WAHR 2005 Reg. 10(3) and 10(4)."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 4",
+   "q": "A scaffolder wants to clip a tool tether to the D-ring of his fall-arrest harness. What should he do?",
+   "a": "Not do it unless the harness maker allows it. Use an anchor point designed for tools, as the tether manufacturer specifies.",
+   "notes": "Discuss why the two systems are kept separate."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Drop zones, barriers and lifting",
+   "num": "05",
+   "notes": "Part 5 covers protecting people below."
+  },
+  {
+   "id": "edge",
+   "layout": "bullets",
+   "title": "Edge protection that stops objects",
+   "items": [
+    "Toeboards along open edges of platforms and scaffolds",
+    "Brick guards or mesh where materials are stacked above the toeboard",
+    "Kick plates on gratings, stairs and around openings",
+    "Debris nets and fans under work over walkways",
+    "Close and secure hatches and gates after use"
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Platform edge with guardrails, toeboard and mesh brick guard\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"400\" width=\"480\" height=\"24\" rx=\"4\" fill=\"#0E2F56\"/><rect x=\"80\" y=\"160\" width=\"16\" height=\"240\" fill=\"#9AA9B8\"/><rect x=\"500\" y=\"160\" width=\"16\" height=\"240\" fill=\"#9AA9B8\"/><rect x=\"70\" y=\"160\" width=\"460\" height=\"14\" fill=\"#F5A623\"/><rect x=\"70\" y=\"270\" width=\"460\" height=\"14\" fill=\"#F5A623\"/><rect x=\"70\" y=\"350\" width=\"460\" height=\"50\" fill=\"#22B38F\"/><path d=\"M110 174 L110 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M140 174 L140 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M170 174 L170 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M200 174 L200 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M230 174 L230 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M260 174 L260 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M290 174 L290 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M320 174 L320 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M350 174 L350 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M380 174 L380 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M410 174 L410 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M440 174 L440 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M470 174 L470 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M96 200 L500 200\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M96 230 L500 230\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M96 260 L500 260\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M96 290 L500 290\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M96 320 L500 320\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><rect x=\"140\" y=\"370\" width=\"60\" height=\"30\" rx=\"4\" fill=\"#F28C28\"/><rect x=\"60\" y=\"424\" width=\"16\" height=\"116\" fill=\"#9AA9B8\"/><rect x=\"524\" y=\"424\" width=\"16\" height=\"116\" fill=\"#9AA9B8\"/></svg>",
+   "notes": "OSHA 1926.501(c)(1) lists toeboards, screens and guardrails. OSHA 1926.502(j) sets detailed toeboard requirements."
+  },
+  {
+   "id": "osha-options",
+   "layout": "table",
+   "title": "OSHA options when workers are exposed to falling objects",
+   "head": [
+    "Option",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "Always",
+     "Each exposed worker wears a hard hat"
+    ],
+    [
+     "Option 1",
+     "Toeboards, screens or guardrails at the higher level"
+    ],
+    [
+     "Option 2",
+     "Canopy structure, objects kept back from the edge"
+    ],
+    [
+     "Option 3",
+     "Barricade the area, prohibit entry, keep objects back"
+    ]
+   ],
+   "notes": "Source: 29 CFR 1926.501(c), osha.gov."
+  },
+  {
+   "id": "barriers",
+   "layout": "cards",
+   "title": "Setting up a drop zone",
+   "cards": [
+    [
+     "Size",
+     "Cover where items could land, including bounce, deflection and wind drift"
+    ],
+    [
+     "Barrier",
+     "Rigid or tape barriers and signs on every access route"
+    ],
+    [
+     "Control",
+     "A person or system that stops entry while work is above"
+    ],
+    [
+     "Communication",
+     "Brief crews below, nearby and on the permit; radio contact if needed"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Drop zone barrier and signs below work at height\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"60\" width=\"300\" height=\"20\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"170\" y=\"80\" width=\"14\" height=\"80\" fill=\"#9AA9B8\"/><rect x=\"416\" y=\"80\" width=\"14\" height=\"80\" fill=\"#9AA9B8\"/><path d=\"M120 520 L480 520\" stroke=\"#F28C28\" stroke-width=\"10\" stroke-dasharray=\"30 18\"/><rect x=\"110\" y=\"440\" width=\"20\" height=\"100\" fill=\"#0E2F56\"/><rect x=\"470\" y=\"440\" width=\"20\" height=\"100\" fill=\"#0E2F56\"/><rect x=\"110\" y=\"440\" width=\"380\" height=\"18\" fill=\"#F5A623\"/><path d=\"M140 440 l24 18 M200 440 l24 18 M260 440 l24 18 M320 440 l24 18 M380 440 l24 18 M440 440 l24 18\" stroke=\"#081B33\" stroke-width=\"7\"/><path d=\"M300 180 l0 220 M270 370 l30 30 l30 -30\" stroke=\"#9AA9B8\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"20 14\" stroke-linecap=\"round\"/><g transform=\"translate(60,540) scale(1.40)\"><rect x=\"-20\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"5\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"76\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-26\" y=\"-104\" width=\"52\" height=\"8\" fill=\"#FFFFFF\" opacity=\".8\"/><circle cx=\"0\" cy=\"-150\" r=\"18\" fill=\"#E8B996\"/><path d=\"M-22 -154 a22 20 0 0 1 44 0 z\" fill=\"#F5A623\"/><rect x=\"-26\" y=\"-157\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#F5A623\"/></g><g transform=\"translate(545,540) scale(1.40)\"><rect x=\"-20\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"5\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"76\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-26\" y=\"-104\" width=\"52\" height=\"8\" fill=\"#FFFFFF\" opacity=\".8\"/><circle cx=\"0\" cy=\"-150\" r=\"18\" fill=\"#E8B996\"/><path d=\"M-22 -154 a22 20 0 0 1 44 0 z\" fill=\"#F5A623\"/><rect x=\"-26\" y=\"-157\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#F5A623\"/></g></svg>",
+   "notes": "UK WAHR Reg. 11 requires danger areas to be protected against unauthorised entry and clearly indicated."
+  },
+  {
+   "id": "lifting",
+   "layout": "bullets",
+   "title": "Dropped objects during lifting operations",
+   "items": [
+    "Never stand or walk under a suspended load",
+    "Check loads for loose items before lifting: tools, debris, packaging",
+    "Secure or remove items on top of containers and skids",
+    "Use tag lines to control loads that could strike structures",
+    "Plan the route so loads do not pass over people or live plant"
+   ],
+   "img": "falling",
+   "notes": "Links to the Lifting Operations course. Loose items on loads are a common cause of dynamic dropped objects."
+  },
+  {
+   "id": "mewp-scaffold",
+   "layout": "bullets",
+   "title": "MEWPs, scaffolds and towers",
+   "items": [
+    "Keep tools and materials inside the basket or within toeboards",
+    "Do not stack materials higher than the toeboard without mesh",
+    "Check the area below before moving or slewing a MEWP",
+    "Erect and dismantle scaffolds with the area below barricaded",
+    "Pass scaffold fittings by hand or lower them; never drop them"
+   ],
+   "img": "mewp",
+   "notes": "Follow the scaffold design and MEWP manufacturer instructions."
+  },
+  {
+   "id": "simops",
+   "layout": "bullets",
+   "title": "Work above other crews",
+   "items": [
+    "Avoid work directly above other teams; re-schedule where possible",
+    "Coordinate through the permit to work and the daily meeting",
+    "Use a physical barrier such as a deck, net or screen between levels",
+    "Tell the crews below before starting, and when you finish",
+    "Stop work if people enter the zone below"
+   ],
+   "notes": "Simultaneous operations need joint planning through the permit-to-work system."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 5",
+   "q": "Scaffolders are dismantling a scaffold next to a walkway. What two controls protect people below?",
+   "a": "Barricade and sign the area below so nobody can enter, and lower fittings and tubes in a controlled way instead of dropping them.",
+   "notes": "Accept any combination of zone control and controlled lowering."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — Inspection, reporting and leadership",
+   "num": "06",
+   "notes": "Part 6 covers sustaining controls."
+  },
+  {
+   "id": "inspection-regime",
+   "layout": "table",
+   "title": "A typical dropped object inspection regime",
+   "head": [
+    "Check",
+    "Who",
+    "When"
+   ],
+   "rows": [
+    [
+     "Pre-task area check",
+     "Work crew",
+     "Before every task at height"
+    ],
+    [
+     "Post-task check and tool count",
+     "Work crew",
+     "At the end of every task"
+    ],
+    [
+     "Routine walk-down",
+     "Area or rig crew",
+     "Daily or weekly, by risk"
+    ],
+    [
+     "Independent survey",
+     "Competent surveyor",
+     "Periodically, set by risk"
+    ],
+    [
+     "After events",
+     "Supervisor",
+     "After storms, impacts, heavy lifts"
+    ]
+   ],
+   "notes": "Frequencies are examples. Set them by risk, client standards and manufacturer guidance. The ABS Guide describes routine and independent inspections."
+  },
+  {
+   "id": "reporting",
+   "layout": "bullets",
+   "title": "Report every dropped object — even small ones",
+   "items": [
+    "Every drop is a free lesson; the next one may be heavier or higher",
+    "Record mass, height, location, what it hit and who was near",
+    "Report potential dropped objects found during work, not just falls",
+    "Make the area safe and secure similar items at once",
+    "Share the learning with other crews and shifts"
+   ],
+   "notes": "Links to the Incident Investigation and Root Cause Analysis course."
+  },
+  {
+   "id": "investigate",
+   "layout": "cards",
+   "title": "Investigating a dropped object",
+   "cards": [
+    [
+     "Facts",
+     "Photograph the object and where it came from before anything is moved"
+    ],
+    [
+     "Why it fell",
+     "Failed fixing? Missing retention? A snag or impact? Wind?"
+    ],
+    [
+     "Why it was there",
+     "Redundant item, poor housekeeping, design gap, missed inspection?"
+    ],
+    [
+     "Actions",
+     "Fix the system: design, inspection, task planning and training"
+    ]
+   ],
+   "notes": "Use your normal root cause method. Avoid stopping at \"worker was careless\"."
+  },
+  {
+   "id": "supervisor",
+   "layout": "bullets",
+   "title": "The supervisor's role",
+   "items": [
+    "Include dropped objects in every work-at-height task plan and toolbox talk",
+    "Check that tethers, bags and barriers are on site before work starts",
+    "Walk the area above and below before and after the task",
+    "Stop work when people enter the zone or controls are missing",
+    "Recognise crews who report potential dropped objects"
+   ],
+   "notes": "Supervision is a key control for dynamic dropped objects."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 6",
+   "q": "A small bolt falls 20 m from a pipe rack and hits nobody. Should it be reported?",
+   "a": "Yes. A bolt from that height could cause serious injury. Report it, find out why it fell and check similar fixings.",
+   "notes": "Reinforce the reporting culture."
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Golden rules for dropped objects prevention",
+   "items": [
+    "Remove what you do not need at height",
+    "Fix, retain and safety-secure fitted items",
+    "Tether tools at height",
+    "Carry small parts in closed bags",
+    "Never throw anything up or down",
+    "Keep materials back from edges",
+    "Barricade the drop zone",
+    "Never stand under a suspended load",
+    "Count your tools back",
+    "Report every drop"
+   ],
+   "notes": "Summarise the course with the golden rules."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Look up, secure it, keep people out from below",
+   "sub": "Find potential dropped objects before they fall, secure what must stay at height, and control the area below for the times when prevention fails.",
+   "notes": "Key message of the course."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you — keep everything where it belongs",
+   "sub": "Open the Exam tab to start your 20-question final exam.",
+   "notes": "Close the session and open the exam."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "Which describes a static dropped object?",
+   "o": [
+    "An object knocked off a beam by a swinging load",
+    "An object blown off a deck by wind",
+    "An object thrown from a scaffold",
+    "An object that falls under its own weight with no applied force"
+   ],
+   "a": 3,
+   "why": "A static dropped object falls from its position under its own weight, without any applied force."
+  },
+  {
+   "part": 1,
+   "q": "Which describes a dynamic dropped object?",
+   "o": [
+    "A corroded light that falls by itself",
+    "A clamp knocked off a pipe by a load being lifted",
+    "A bolt that rusts through and drops",
+    "A sign whose bracket fails from fatigue"
+   ],
+   "a": 1,
+   "why": "A dynamic dropped object falls because a force acts on it, such as an impact from a load."
+  },
+  {
+   "part": 1,
+   "q": "Ignoring air resistance, how does the impact energy of an object change if its drop height is doubled?",
+   "o": [
+    "It stays the same",
+    "It halves",
+    "It roughly doubles",
+    "It increases tenfold"
+   ],
+   "a": 2,
+   "why": "Energy is approximately m × g × h, so it is proportional to height."
+  },
+  {
+   "part": 1,
+   "q": "About how much energy does a 1 kg object have after falling 10 m?",
+   "o": [
+    "About 98 J",
+    "About 1 J",
+    "About 980 J",
+    "About 10 J"
+   ],
+   "a": 0,
+   "why": "E = 1 kg × 9.81 m/s² × 10 m ≈ 98 J."
+  },
+  {
+   "part": 1,
+   "q": "What does UK Work at Height Regulations 2005 Reg. 10(1) require first?",
+   "o": [
+    "Issue hard hats to everyone on site",
+    "Prevent, so far as reasonably practicable, the fall of any material or object",
+    "Install debris nets on all structures",
+    "Carry out a quarterly survey"
+   ],
+   "a": 1,
+   "why": "Regulation 10(1) requires steps to prevent the fall of any material or object, so far as reasonably practicable."
+  },
+  {
+   "part": 1,
+   "q": "Under UK WAHR 2005 Reg. 10(3), what is not allowed?",
+   "o": [
+    "Storing materials on scaffolds",
+    "Using tool bags at height",
+    "Throwing or tipping material from height where it is liable to cause injury",
+    "Lowering materials with a hoist"
+   ],
+   "a": 2,
+   "why": "Regulation 10(3) prohibits throwing or tipping material or objects from height where they could injure anyone."
+  },
+  {
+   "part": 1,
+   "q": "Under OSHA 29 CFR 1926.501(c), what must every worker exposed to falling objects wear?",
+   "o": [
+    "A hard hat",
+    "A fall-arrest harness",
+    "Safety glasses only",
+    "A high-visibility vest only"
+   ],
+   "a": 0,
+   "why": "1926.501(c) requires a hard hat plus one of the listed measures such as toeboards, a canopy or a barricade."
+  },
+  {
+   "part": 1,
+   "q": "Why is a hard hat not enough protection against dropped objects on its own?",
+   "o": [
+    "Hard hats are only for electrical work",
+    "Hard hats are not designed to protect against heavy objects falling from great height",
+    "Hard hats wear out within a week",
+    "Hard hats block vision upwards"
+   ],
+   "a": 1,
+   "why": "Manufacturer data shows that impact from a heavy tool falling far exceeds what a hard hat is designed for; PPE is the last line of defence."
+  },
+  {
+   "part": 1,
+   "q": "What does UK WAHR 2005 Reg. 11 require for danger areas?",
+   "o": [
+    "A written permit for every visitor",
+    "A full-time first aider in the area",
+    "Lighting at all times",
+    "Devices preventing unauthorised entry, and the area clearly indicated"
+   ],
+   "a": 3,
+   "why": "Regulation 11 requires danger areas to be protected against unauthorised entry and clearly indicated."
+  },
+  {
+   "part": 2,
+   "q": "Which is the most effective control for a redundant bracket at height?",
+   "o": [
+    "Tie it with tie wire",
+    "Paint it a bright colour",
+    "Put a warning sign under it",
+    "Remove it"
+   ],
+   "a": 3,
+   "why": "Elimination is the highest control in the hierarchy; redundant items should be removed."
+  },
+  {
+   "part": 2,
+   "q": "What is the main purpose of a dropped object survey (walk-down)?",
+   "o": [
+    "To count the number of workers at height",
+    "To measure noise at height",
+    "To check permits are signed",
+    "To find loose, damaged, corroded or unsecured items before they fall"
+   ],
+   "a": 3,
+   "why": "Surveys systematically identify potential dropped objects so they can be removed or secured."
+  },
+  {
+   "part": 2,
+   "q": "Which item is a typical survey finding?",
+   "o": [
+    "A closed tool bag",
+    "A correctly torqued flange",
+    "A light fitting without a safety wire",
+    "A barricaded drop zone"
+   ],
+   "a": 2,
+   "why": "Fitted items without safety securing are common potential dropped objects."
+  },
+  {
+   "part": 2,
+   "q": "What two inputs does a DROPS-type consequence calculator use?",
+   "o": [
+    "Wind speed and temperature",
+    "Number of workers and shift length",
+    "Mass of the object and the fall height",
+    "Object colour and material"
+   ],
+   "a": 2,
+   "why": "The calculator uses mass and drop height to estimate the potential consequence."
+  },
+  {
+   "part": 2,
+   "q": "What is a limitation of a mass-and-height consequence calculator?",
+   "o": [
+    "It ignores shape, sharp edges and what the object strikes",
+    "It only works for steel",
+    "It requires a laboratory",
+    "It cannot be used offshore"
+   ],
+   "a": 0,
+   "why": "It is a guide only; sharp shapes and the struck surface or body part change the outcome."
+  },
+  {
+   "part": 2,
+   "q": "Which question belongs in a task risk assessment for dropped objects?",
+   "o": [
+    "Who could be below or passing by during the task?",
+    "What brand of tools will be used?",
+    "How old is the scaffold supervisor?",
+    "Which canteen will the crew use?"
+   ],
+   "a": 0,
+   "why": "Identifying people who could be struck is central to the dropped object risk assessment."
+  },
+  {
+   "part": 2,
+   "q": "When setting a zone below overhead work, why should it be larger than the area directly below?",
+   "o": [
+    "To give room for parking",
+    "Because the law sets a 50 m radius",
+    "To reduce paperwork",
+    "Because objects can bounce, deflect off steel or be carried by wind"
+   ],
+   "a": 3,
+   "why": "Falling objects can bounce, deflect and drift, so the zone must cover where they could land."
+  },
+  {
+   "part": 2,
+   "q": "Which is an example of administrative control for dropped objects?",
+   "o": [
+    "A permit with a drop zone and inspection checklist",
+    "Safety wire on a light",
+    "Removing a redundant pipe clamp",
+    "Toeboards on a scaffold"
+   ],
+   "a": 0,
+   "why": "Permits, surveys, zones and procedures are administrative controls."
+  },
+  {
+   "part": 2,
+   "q": "Why does vibration matter in dropped object prevention?",
+   "o": [
+    "It makes tools heavier",
+    "It can loosen fixings over time",
+    "It removes corrosion",
+    "It only affects electrical items"
+   ],
+   "a": 1,
+   "why": "Vibrating equipment can loosen bolts and fixings unless secondary retention is used."
+  },
+  {
+   "part": 2,
+   "q": "Wind is increasing during work on an open deck. What should be done first with loose light materials?",
+   "o": [
+    "Leave them until the end of the shift",
+    "Secure them or remove them before the wind lifts them",
+    "Throw them to the ground quickly",
+    "Cover them with a cloth only"
+   ],
+   "a": 1,
+   "why": "Light materials should be secured or removed before wind can lift them; work stops at the planned limit."
+  },
+  {
+   "part": 3,
+   "q": "Which is a primary fixing?",
+   "o": [
+    "A safety wire",
+    "A bolt and nut holding a bracket",
+    "A split pin",
+    "A debris net"
+   ],
+   "a": 1,
+   "why": "Primary fixing is the main method holding the item: bolts, nuts, screws, clamps, brackets or welds."
+  },
+  {
+   "part": 3,
+   "q": "What is the purpose of secondary retention?",
+   "o": [
+    "To catch the item after it falls",
+    "To make inspection unnecessary",
+    "To stop the primary fixing from loosening or backing out",
+    "To label the item"
+   ],
+   "a": 2,
+   "why": "Secondary retention prevents loss of clamping force, backing out or loss of parts of the primary fixing."
+  },
+  {
+   "part": 3,
+   "q": "Which is an example of secondary retention?",
+   "o": [
+    "A split pin through a castle nut",
+    "A barrier tape",
+    "A tool tether",
+    "A hard hat"
+   ],
+   "a": 0,
+   "why": "A split pin through a castle nut stops the nut from backing off."
+  },
+  {
+   "part": 3,
+   "q": "What does safety securing do?",
+   "o": [
+    "Tightens bolts to torque",
+    "Replaces the primary fixing",
+    "Catches the item if the primary fixing fails",
+    "Marks the item for inspection"
+   ],
+   "a": 2,
+   "why": "Safety securing, such as a safety wire or net, retains the item if its primary fixing fails."
+  },
+  {
+   "part": 3,
+   "q": "Where should a safety wire for a floodlight be anchored?",
+   "o": [
+    "To the same bracket that holds the light",
+    "To a handrail chain",
+    "To a separate structural point",
+    "To the cable of the light"
+   ],
+   "a": 2,
+   "why": "Anchoring to a separate structural point means the wire still holds if the bracket fails."
+  },
+  {
+   "part": 3,
+   "q": "Which is NOT acceptable as the primary fixing for equipment at height?",
+   "o": [
+    "Plastic cable ties",
+    "A welded bracket",
+    "A clamp rated for the load",
+    "Bolts specified by the designer"
+   ],
+   "a": 0,
+   "why": "Cable ties are not a suitable primary fixing for equipment at height."
+  },
+  {
+   "part": 3,
+   "q": "A new camera is to be installed on a mast. What process should control this?",
+   "o": [
+    "The fire permit",
+    "No process; it is a small item",
+    "Only a verbal agreement with the electrician",
+    "Management of change, including design of fixing and safety securing"
+   ],
+   "a": 3,
+   "why": "Additions at height are changes; design securing and add the item to the inspection register."
+  },
+  {
+   "part": 3,
+   "q": "A corroded bolt is found on a fixture at height. What should be done?",
+   "o": [
+    "Replace it with the specified fastener and check retention",
+    "Paint over it",
+    "Record it for next year",
+    "Add a second cable tie"
+   ],
+   "a": 0,
+   "why": "Damaged or corroded fasteners must be replaced with the correct specification."
+  },
+  {
+   "part": 3,
+   "q": "Why should safety securing be kept as short as practical?",
+   "o": [
+    "To save material cost",
+    "Because long wires corrode faster",
+    "To make it invisible",
+    "So the item cannot swing far and strike people or equipment"
+   ],
+   "a": 3,
+   "why": "A short safety securing limits the swing and fall distance if the primary fixing fails."
+  },
+  {
+   "part": 4,
+   "q": "Which four categories of equipment does ANSI/ISEA 121-2018 cover?",
+   "o": [
+    "Nets, barricades, toeboards and signs",
+    "Hard hats, gloves, boots and glasses",
+    "Anchor attachments, tool attachments, tool tethers and containers",
+    "Cranes, hoists, slings and shackles"
+   ],
+   "a": 2,
+   "why": "ANSI/ISEA 121-2018 covers anchor attachments, tool attachments, tool tethers and containers."
+  },
+  {
+   "part": 4,
+   "q": "What decides which tool tether to use?",
+   "o": [
+    "The colour of the tool",
+    "The tool mass and the tether manufacturer's rating",
+    "The worker's preference",
+    "The length of the shift"
+   ],
+   "a": 1,
+   "why": "Tethers are rated by the manufacturer for tool mass; select accordingly."
+  },
+  {
+   "part": 4,
+   "q": "Where should a tool tether normally NOT be attached?",
+   "o": [
+    "A tool anchor designed for tethering",
+    "The fall-arrest D-ring of a harness, unless the harness maker allows it",
+    "A structural anchor rated for the tool",
+    "A wrist strap rated for the tool"
+   ],
+   "a": 1,
+   "why": "Fall-arrest components should not be used for tool tethering unless the harness manufacturer allows it."
+  },
+  {
+   "part": 4,
+   "q": "How should small parts like nuts and pins be carried at height?",
+   "o": [
+    "In trouser pockets",
+    "On a beam next to the job",
+    "In the hand while climbing",
+    "In a closed pouch or bag"
+   ],
+   "a": 3,
+   "why": "Closed pouches prevent small parts from falling when the worker moves or bends."
+  },
+  {
+   "part": 4,
+   "q": "A rigger needs to send a spanner to a colleague 6 m below. What is correct?",
+   "o": [
+    "Throw it gently",
+    "Lower it in a closed bag on a rope or hoist",
+    "Drop it onto a mat",
+    "Slide it down a ladder"
+   ],
+   "a": 1,
+   "why": "Never throw items; lower them in a controlled way in a closed container."
+  },
+  {
+   "part": 4,
+   "q": "What is the purpose of a tool count at the end of a task at height?",
+   "o": [
+    "To bill the client for tool use",
+    "To find out if any tool has been left at height before work restarts below",
+    "To check the tools are clean",
+    "To plan the next day's overtime"
+   ],
+   "a": 1,
+   "why": "Counting tools back shows whether any have been left where they could later fall."
+  },
+  {
+   "part": 4,
+   "q": "Which practice helps prevent tools becoming dropped objects?",
+   "o": [
+    "Resting tools on handrails within reach",
+    "Leaving tools on top of equipment",
+    "Carrying spare tools in case one falls",
+    "Shadow boards and tool checklists"
+   ],
+   "a": 3,
+   "why": "Shadow boards and checklists support tool accountability."
+  },
+  {
+   "part": 4,
+   "q": "Which of these is NOT covered by ANSI/ISEA 121-2018?",
+   "o": [
+    "Tool tethers",
+    "Containers",
+    "Debris netting and barricades",
+    "Anchor attachments"
+   ],
+   "a": 2,
+   "why": "The standard excludes netting, barricades and toe boards."
+  },
+  {
+   "part": 4,
+   "q": "What should be done before each use of a tool tethering system?",
+   "o": [
+    "Inspect all components for damage",
+    "Nothing, it is inspected annually",
+    "Wash it",
+    "Shorten it with a knot"
+   ],
+   "a": 0,
+   "why": "All components should be inspected before each use; damaged parts are removed from service."
+  },
+  {
+   "part": 5,
+   "q": "Which of these is an OSHA 1926.501(c) option for protecting workers from falling objects?",
+   "o": [
+    "Post a lookout with no barrier",
+    "Paint the edge yellow",
+    "Barricade the area, prohibit entry and keep objects back from the edge",
+    "Shorten the shift"
+   ],
+   "a": 2,
+   "why": "Barricading with prohibited entry is option (c)(3); toeboards/screens/guardrails and canopies are the others."
+  },
+  {
+   "part": 5,
+   "q": "What is the purpose of a toeboard?",
+   "o": [
+    "To support the platform",
+    "To mark the walkway",
+    "To prevent objects and materials from falling off the edge",
+    "To anchor harnesses"
+   ],
+   "a": 2,
+   "why": "Toeboards stop tools and materials sliding off platform edges."
+  },
+  {
+   "part": 5,
+   "q": "Materials must be stacked higher than the toeboard on a scaffold. What is needed?",
+   "o": [
+    "Nothing extra",
+    "Wider boards",
+    "A hard hat for the scaffolder",
+    "Brick guards or mesh screens"
+   ],
+   "a": 3,
+   "why": "Brick guards or mesh screens prevent stacked material falling over the toeboard."
+  },
+  {
+   "part": 5,
+   "q": "What must you never do during a lift?",
+   "o": [
+    "Use tag lines",
+    "Check the load for loose items",
+    "Plan the lift route",
+    "Stand or walk under the suspended load"
+   ],
+   "a": 3,
+   "why": "Nobody should stand or pass under a suspended load."
+  },
+  {
+   "part": 5,
+   "q": "Before a container is lifted, a rigger sees a hammer on its roof. What should he do?",
+   "o": [
+    "Lift it anyway; it will stay there",
+    "Tell the crane operator to lift slowly",
+    "Tie it with tape",
+    "Remove the hammer before the lift"
+   ],
+   "a": 3,
+   "why": "Loose items on loads must be removed before lifting."
+  },
+  {
+   "part": 5,
+   "q": "Which is an important part of drop zone control?",
+   "o": [
+    "Allowing only people needed for the task and briefing everyone",
+    "Letting people pass quickly",
+    "Covering the zone with a tarpaulin",
+    "Setting it up only after the work is finished"
+   ],
+   "a": 0,
+   "why": "Access must be limited to necessary people, with barriers, signs and a briefing."
+  },
+  {
+   "part": 5,
+   "q": "Two crews need to work at different levels of the same structure. What is the preferred approach?",
+   "o": [
+    "Let both work and rely on hard hats",
+    "Ask the lower crew to look up often",
+    "Re-schedule or separate them physically, coordinated through the permit system",
+    "Speed up the upper crew"
+   ],
+   "a": 2,
+   "why": "Avoid work above other teams; otherwise use physical separation and coordinate through permits."
+  },
+  {
+   "part": 5,
+   "q": "During scaffold dismantling, how should fittings be moved down?",
+   "o": [
+    "Passed by hand or lowered in a controlled way",
+    "Thrown to a colleague",
+    "Dropped into a skip",
+    "Kicked off the deck"
+   ],
+   "a": 0,
+   "why": "Fittings and tubes must be passed down or lowered, never dropped or thrown."
+  },
+  {
+   "part": 6,
+   "q": "Who normally carries out the pre-task dropped object check of the work area?",
+   "o": [
+    "The crane manufacturer",
+    "The client's finance department",
+    "The work crew doing the task",
+    "Nobody; it is optional"
+   ],
+   "a": 2,
+   "why": "The crew checks the area above and around before starting work at height."
+  },
+  {
+   "part": 6,
+   "q": "After a severe storm, what should happen?",
+   "o": [
+    "An inspection for loosened or damaged items at height",
+    "Nothing until the next scheduled survey",
+    "Only a check of the canteen",
+    "Remove all hard hats"
+   ],
+   "a": 0,
+   "why": "Storms and impacts can loosen items; inspect before normal work resumes."
+  },
+  {
+   "part": 6,
+   "q": "A small washer falls from a platform and hits nobody. What is the right response?",
+   "o": [
+    "Ignore it; nobody was hurt",
+    "Report it and find out why it fell",
+    "Hide it to avoid paperwork",
+    "Wait for a second event"
+   ],
+   "a": 1,
+   "why": "Every dropped object should be reported and investigated to prevent a more serious one."
+  },
+  {
+   "part": 6,
+   "q": "What is a weak conclusion in a dropped object investigation?",
+   "o": [
+    "\"The worker was careless\", with no further analysis",
+    "The redundant bracket was not removed after the project",
+    "The safety wire was never specified in the design",
+    "Inspection frequency did not reflect the vibration"
+   ],
+   "a": 0,
+   "why": "Investigations should look for system causes, not stop at individual blame."
+  },
+  {
+   "part": 6,
+   "q": "What should a supervisor do if people enter a drop zone while work is going on above?",
+   "o": [
+    "Shout and continue",
+    "Stop the work above until the zone is clear",
+    "Note it for the weekly report",
+    "Move the barrier further in"
+   ],
+   "a": 1,
+   "why": "Stop the work above, clear the zone, and restore control before restarting."
+  },
+  {
+   "part": 6,
+   "q": "Which information is most useful in a dropped object report?",
+   "o": [
+    "The weather forecast for next week",
+    "The brand of hard hat",
+    "The worker's home address",
+    "Mass, fall height, location, what it hit and who was near"
+   ],
+   "a": 3,
+   "why": "Mass, height and exposure help assess the potential consequence and the lessons."
+  },
+  {
+   "part": 6,
+   "q": "Who should decide the frequency of independent dropped object surveys?",
+   "o": [
+    "Any worker on the day",
+    "The company, based on risk, client standards and guidance",
+    "Nobody; surveys are once only",
+    "The equipment vendor's sales team"
+   ],
+   "a": 1,
+   "why": "Frequency is set by risk assessment, client requirements and industry guidance."
+  }
+ ]
+}
