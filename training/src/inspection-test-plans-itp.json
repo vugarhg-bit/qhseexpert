@@ -1,0 +1,1627 @@
+{
+ "slug": "inspection-test-plans-itp",
+ "code": "QE-ITP-01",
+ "title": "Inspection and Test Plans (ITP)",
+ "subtitle": "Planning, executing and closing out QA/QC inspections — course for QA/QC engineers, inspectors and supervisors",
+ "summary": "QA and QC basics, ITP columns and acceptance criteria, hold, witness, review and surveillance points, ITP approval, calibrated equipment, EN 10204 certificates, NCRs, release and dossiers.",
+ "duration": "1 h 40 min",
+ "status": "Approved",
+ "date": "2026-12-05",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 4,
+  "4": 3,
+  "5": 4,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Inspection and Test Plans (ITP)",
+   "sub": "Planning, executing and closing out QA/QC inspections",
+   "meta": "QHSE Expert · Course QE-ITP-01",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Inspection and test plan table with inspection point columns for each party\"><rect x=\"60\" y=\"80\" width=\"480\" height=\"440\" rx=\"18\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"60\" y=\"80\" width=\"480\" height=\"56\" rx=\"18\" fill=\"#0E2F56\"/><line x1=\"200\" y1=\"136\" x2=\"200\" y2=\"520\" stroke=\"#C9D3DE\" stroke-width=\"4\"/><line x1=\"330\" y1=\"136\" x2=\"330\" y2=\"520\" stroke=\"#C9D3DE\" stroke-width=\"4\"/><line x1=\"410\" y1=\"136\" x2=\"410\" y2=\"520\" stroke=\"#C9D3DE\" stroke-width=\"4\"/><line x1=\"475\" y1=\"136\" x2=\"475\" y2=\"520\" stroke=\"#C9D3DE\" stroke-width=\"4\"/><rect x=\"80\" y=\"160\" width=\"100\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"182\" width=\"70\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"220\" y=\"160\" width=\"90\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><circle cx=\"370\" cy=\"176\" r=\"15\" fill=\"#F5A623\"/><circle cx=\"442\" cy=\"176\" r=\"15\" fill=\"#D64545\"/><circle cx=\"507\" cy=\"176\" r=\"15\" fill=\"#22B38F\"/><rect x=\"80\" y=\"232\" width=\"100\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"254\" width=\"70\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"220\" y=\"232\" width=\"90\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><circle cx=\"370\" cy=\"248\" r=\"15\" fill=\"#22B38F\"/><circle cx=\"442\" cy=\"248\" r=\"15\" fill=\"#F5A623\"/><circle cx=\"507\" cy=\"248\" r=\"15\" fill=\"#22B38F\"/><rect x=\"80\" y=\"304\" width=\"100\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"326\" width=\"70\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"220\" y=\"304\" width=\"90\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><circle cx=\"370\" cy=\"320\" r=\"15\" fill=\"#D64545\"/><circle cx=\"442\" cy=\"320\" r=\"15\" fill=\"#22B38F\"/><circle cx=\"507\" cy=\"320\" r=\"15\" fill=\"#F5A623\"/><rect x=\"80\" y=\"376\" width=\"100\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"398\" width=\"70\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"220\" y=\"376\" width=\"90\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><circle cx=\"370\" cy=\"392\" r=\"15\" fill=\"#22B38F\"/><circle cx=\"442\" cy=\"392\" r=\"15\" fill=\"#22B38F\"/><circle cx=\"507\" cy=\"392\" r=\"15\" fill=\"#F5A623\"/><rect x=\"80\" y=\"448\" width=\"100\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"470\" width=\"70\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"220\" y=\"448\" width=\"90\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><circle cx=\"370\" cy=\"464\" r=\"15\" fill=\"#F5A623\"/><circle cx=\"442\" cy=\"464\" r=\"15\" fill=\"#D64545\"/><circle cx=\"507\" cy=\"464\" r=\"15\" fill=\"#22B38F\"/></svg>",
+   "notes": "Welcome learners. Explain the course length and that a 20-question exam follows. Ask who has signed an ITP or attended a witness point."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Explain what an ITP is and where it sits in the project quality system",
+    "Read every column of an ITP and the inspection point codes",
+    "Tell the difference between hold, witness, review and surveillance points",
+    "Prepare an ITP from specifications, codes and contract requirements",
+    "Run inspections: notifications, reports, calibrated equipment, certificates",
+    "Close out ITPs and compile the quality records for handover"
+   ],
+   "notes": "Learning objectives. Each one is tested in the final exam."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "Quality control basics and the role of the ITP",
+     "15 min"
+    ],
+    [
+     "2",
+     "Anatomy of an ITP",
+     "20 min"
+    ],
+    [
+     "3",
+     "Inspection points: hold, witness, review",
+     "20 min"
+    ],
+    [
+     "4",
+     "Preparing and approving an ITP",
+     "15 min"
+    ],
+    [
+     "5",
+     "Executing inspections and handling results",
+     "20 min"
+    ],
+    [
+     "6",
+     "Records, close-out and handover",
+     "10 min"
+    ],
+    [
+     "—",
+     "Final exam: 20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Times are for online self-study (about 1 h 40 min plus the exam)."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — Quality control basics and the role of the ITP",
+   "num": "01"
+  },
+  {
+   "id": "definition",
+   "layout": "statement",
+   "title": "An ITP is the agreed plan of every inspection and test for a scope",
+   "sub": "It lists each activity in sequence, the document that controls it, the acceptance criteria, the record produced and who must inspect, witness or review it — before the work starts.",
+   "notes": "Working definition used across oil and gas, construction and manufacturing. The contract or project quality plan says when ITPs are required."
+  },
+  {
+   "id": "qa-qc",
+   "layout": "cards",
+   "title": "QA and QC — not the same thing",
+   "cards": [
+    [
+     "Quality assurance",
+     "Planned activities that give confidence requirements will be met: procedures, audits, plans"
+    ],
+    [
+     "Quality control",
+     "Activities that check the product: inspections, tests, measurements against criteria"
+    ],
+    [
+     "The ITP",
+     "A QA document that plans the QC activities for a scope of work"
+    ],
+    [
+     "Both needed",
+     "Good QC finds defects; good QA prevents them from happening again"
+    ]
+   ],
+   "notes": "ISO 9000:2015 describes quality assurance as focused on providing confidence and quality control as focused on fulfilling requirements."
+  },
+  {
+   "id": "inspection-test",
+   "layout": "cards",
+   "title": "Inspection, test, verification",
+   "cards": [
+    [
+     "Inspection",
+     "Checking conformity to specified requirements, e.g. visual and dimensional checks"
+    ],
+    [
+     "Test",
+     "Determining a characteristic by a procedure, e.g. a pressure or load test"
+    ],
+    [
+     "Verification",
+     "Objective evidence that specified requirements have been fulfilled"
+    ],
+    [
+     "Validation",
+     "Objective evidence that requirements for a specific intended use are fulfilled"
+    ]
+   ],
+   "notes": "Paraphrased from ISO 9000:2015 Quality management systems — Fundamentals and vocabulary, clauses 3.8 and 3.11."
+  },
+  {
+   "id": "iso",
+   "layout": "table",
+   "title": "Where ITPs meet ISO 9001 requirements",
+   "head": [
+    "Clause",
+    "What it requires"
+   ],
+   "rows": [
+    [
+     "8.1",
+     "Plan and control operations, including acceptance criteria"
+    ],
+    [
+     "8.5.1",
+     "Monitoring and measurement at appropriate stages"
+    ],
+    [
+     "7.1.5",
+     "Suitable, calibrated or verified measuring resources"
+    ],
+    [
+     "8.6",
+     "Planned arrangements met before release"
+    ],
+    [
+     "8.7",
+     "Control of nonconforming outputs"
+    ],
+    [
+     "8.6 / 7.5",
+     "Retain documented evidence and who authorised release"
+    ]
+   ],
+   "notes": "Source: ISO 9001:2015. Check which edition your certificate refers to (ISO 9001:2026 was published in 2026). An ITP is one practical way to show these requirements are met."
+  },
+  {
+   "id": "document-tree",
+   "layout": "cards",
+   "title": "Where the ITP sits in the document hierarchy",
+   "cards": [
+    [
+     "Contract and specifications",
+     "Client requirements, codes and standards, drawings"
+    ],
+    [
+     "Project quality plan",
+     "How the project will meet quality requirements; ISO 10005 gives guidance"
+    ],
+    [
+     "ITPs and procedures",
+     "What is inspected, when, by whom, to which criteria"
+    ],
+    [
+     "Checklists and reports",
+     "The records that prove each ITP activity was done"
+    ]
+   ],
+   "notes": "ISO 10005:2018 Quality management — Guidelines for quality plans (iso.org). ITPs are often appendices to the project quality plan.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Hierarchy of quality documents from contract to inspection records\"><rect x=\"240\" y=\"70\" width=\"120\" height=\"100\" rx=\"14\" fill=\"#0E2F56\"/><rect x=\"180\" y=\"190\" width=\"240\" height=\"100\" rx=\"14\" fill=\"#22B38F\"/><rect x=\"120\" y=\"310\" width=\"360\" height=\"100\" rx=\"14\" fill=\"#F5A623\"/><rect x=\"60\" y=\"430\" width=\"480\" height=\"100\" rx=\"14\" fill=\"#9AA9B8\"/></svg>"
+  },
+  {
+   "id": "parties",
+   "layout": "cards",
+   "title": "Who is involved",
+   "cards": [
+    [
+     "Contractor or vendor",
+     "Performs the work and its own inspections; prepares the ITP"
+    ],
+    [
+     "Main contractor",
+     "Reviews subcontractor ITPs and adds its own points"
+    ],
+    [
+     "Client or company",
+     "Approves the ITP and selects hold and witness points"
+    ],
+    [
+     "Third party",
+     "Independent inspector, certifying authority or notified body where required"
+    ]
+   ],
+   "notes": "Each party usually has its own column on the ITP."
+  },
+  {
+   "id": "benefits",
+   "layout": "bullets",
+   "title": "What a good ITP gives the project",
+   "items": [
+    "Everyone agrees in advance what will be checked and how",
+    "Inspections happen at the right stage, before defects are covered up",
+    "Client attendance is planned, not improvised",
+    "Records are complete and traceable at handover",
+    "Fewer disputes, less rework and fewer delays"
+   ],
+   "notes": "Ask learners for an example where a missing inspection caused rework."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 1",
+   "q": "Is an ITP a quality assurance or a quality control document?",
+   "a": "It is a QA document (a plan) that controls the QC activities (the inspections and tests) for a scope of work.",
+   "notes": "Discuss before revealing the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Anatomy of an ITP",
+   "num": "02"
+  },
+  {
+   "id": "header",
+   "layout": "bullets",
+   "title": "The ITP header",
+   "items": [
+    "Project, contract and ITP number with revision and date",
+    "Scope: the discipline, system, item or work package covered",
+    "Contractor, subcontractor or vendor name",
+    "Legend of inspection codes (H, W, R, S, I) and their meaning",
+    "Approval signatures and review status"
+   ],
+   "notes": "The legend must be on the ITP; codes differ between companies."
+  },
+  {
+   "id": "columns",
+   "layout": "table",
+   "title": "Typical ITP columns",
+   "head": [
+    "Column",
+    "What it contains"
+   ],
+   "rows": [
+    [
+     "Item no. and activity",
+     "Each inspection step in work sequence"
+    ],
+    [
+     "Reference document",
+     "Specification, code clause, drawing or procedure"
+    ],
+    [
+     "Acceptance criteria",
+     "Measurable limits, or the clause that sets them"
+    ],
+    [
+     "Frequency / extent",
+     "Each item, sample percentage, per batch or lot"
+    ],
+    [
+     "Verifying document",
+     "Checklist, report or certificate produced"
+    ],
+    [
+     "Inspection points",
+     "One column per party: H, W, R, S or I"
+    ]
+   ],
+   "notes": "Layouts vary, but these columns appear on most oil and gas and construction ITPs."
+  },
+  {
+   "id": "criteria",
+   "layout": "cards",
+   "title": "Acceptance criteria must be measurable",
+   "cards": [
+    [
+     "Weak",
+     "“Good workmanship” or “as per specification” with no clause"
+    ],
+    [
+     "Better",
+     "The exact clause of the code or specification that sets the limits"
+    ],
+    [
+     "Best",
+     "The limit itself where practical, plus the clause it comes from"
+    ],
+    [
+     "Who decides",
+     "Criteria come from the contract, codes and design — not from the inspector"
+    ]
+   ],
+   "notes": "Vague criteria cause disputes at the inspection itself."
+  },
+  {
+   "id": "sequence",
+   "layout": "steps",
+   "title": "Typical ITP sequence for a fabrication scope",
+   "steps": [
+    [
+     "Before work",
+     "Document approval, material receipt and certificates, qualified procedures and personnel"
+    ],
+    [
+     "During work",
+     "Fit-up, in-process checks, visual and dimensional inspection"
+    ],
+    [
+     "Testing",
+     "Non-destructive testing, pressure or functional tests"
+    ],
+    [
+     "Final",
+     "Coating, marking, final inspection, release and dossier"
+    ]
+   ],
+   "notes": "Order the ITP in the same sequence as the work so no step is missed."
+  },
+  {
+   "id": "frequency",
+   "layout": "bullets",
+   "title": "Frequency and extent",
+   "items": [
+    "100%: every item, e.g. final visual inspection of each weld",
+    "Sampling: a stated percentage or number per lot, per the specification",
+    "Per batch: e.g. material test certificates per heat or batch",
+    "Periodic: e.g. daily checks of equipment or environmental conditions",
+    "Always state the extent; never leave the column blank"
+   ],
+   "notes": "Sampling extents must come from the code, specification or contract."
+  },
+  {
+   "id": "examples",
+   "layout": "table",
+   "title": "Examples of ITP lines (illustrative)",
+   "head": [
+    "Activity",
+    "Verifying document"
+   ],
+   "rows": [
+    [
+     "Material receipt",
+     "Receiving report and mill certificate"
+    ],
+    [
+     "Welder qualification",
+     "Welder qualification records"
+    ],
+    [
+     "Weld visual inspection",
+     "Visual inspection report"
+    ],
+    [
+     "Concrete pour",
+     "Pre-pour checklist and test results"
+    ],
+    [
+     "Pressure test",
+     "Test record and calibrated gauge certificate"
+    ],
+    [
+     "Final inspection",
+     "Release note signed by the parties"
+    ]
+   ],
+   "notes": "Examples only. Real ITPs take activities and criteria from the project specification."
+  },
+  {
+   "id": "revisions",
+   "layout": "bullets",
+   "title": "Document control of the ITP",
+   "items": [
+    "Each ITP has a number, revision and approval status",
+    "Only the latest approved revision is used on site",
+    "Changes are reviewed and approved by the same parties as the original",
+    "Superseded copies are withdrawn or clearly marked",
+    "Inspection records refer to the ITP number and revision"
+   ],
+   "notes": "ISO 9001:2015 clause 7.5.3 requires control of documented information, including version control."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 2",
+   "q": "An ITP line says “Weld visual inspection — acceptance: good workmanship”. What is wrong?",
+   "a": "The criteria are not measurable. Reference the code or specification clause that sets the acceptance limits.",
+   "notes": "Ask learners to rewrite the line."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Inspection points: hold, witness, review",
+   "num": "03"
+  },
+  {
+   "id": "codes",
+   "layout": "table",
+   "title": "Common inspection point codes",
+   "head": [
+    "Code",
+    "Meaning (typical)"
+   ],
+   "rows": [
+    [
+     "H — Hold",
+     "Work stops until the party inspects or releases in writing"
+    ],
+    [
+     "W — Witness",
+     "Party is notified and may attend; work may go on if absent"
+    ],
+    [
+     "R — Review",
+     "Party reviews the records or documents"
+    ],
+    [
+     "S — Surveillance",
+     "Party monitors at random, without a formal notice"
+    ],
+    [
+     "I — Inspect",
+     "Party performs the inspection (usually the contractor)"
+    ]
+   ],
+   "notes": "Codes and exact rules differ between companies. Always follow the legend on the approved ITP and the contract."
+  },
+  {
+   "id": "hold",
+   "layout": "cards",
+   "title": "Hold points",
+   "cards": [
+    [
+     "Mandatory stop",
+     "Work beyond the hold point cannot proceed without release"
+    ],
+    [
+     "When used",
+     "Before work that will hide or make inspection impossible, or for critical tests"
+    ],
+    [
+     "Release",
+     "Written release by the authorised party, recorded on the report"
+    ],
+    [
+     "Use sparingly",
+     "Too many hold points delay the job; choose the critical ones"
+    ]
+   ],
+   "notes": "ISO 9001:2015 8.6: release shall not proceed until planned arrangements are satisfactorily completed, unless approved by a relevant authority and, as applicable, by the customer.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Stop sign: work may not pass a hold point until it is released\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><path d=\"M230 120 h140 l100 100 v140 l-100 100 h-140 l-100 -100 v-140 z\" fill=\"#D64545\"/><rect x=\"245\" y=\"260\" width=\"110\" height=\"40\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"292\" y=\"470\" width=\"16\" height=\"70\" fill=\"#9AA9B8\"/></svg>"
+  },
+  {
+   "id": "witness",
+   "layout": "cards",
+   "title": "Witness points",
+   "cards": [
+    [
+     "Notified",
+     "The party receives notice of the date, time and place in advance"
+    ],
+    [
+     "Attend or waive",
+     "The party attends or waives attendance in writing"
+    ],
+    [
+     "If absent",
+     "Work may proceed as the contract allows; results are still recorded"
+    ],
+    [
+     "Records",
+     "Report shows who witnessed, or that attendance was waived"
+    ]
+   ],
+   "notes": "Notification periods are set by the contract or ITP legend (for example a number of working days). Use the project value.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Client inspector witnessing a test on a fabricated spool\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"250\" y=\"380\" width=\"300\" height=\"70\" rx=\"35\" fill=\"#9AA9B8\"/><ellipse cx=\"250\" cy=\"415\" rx=\"16\" ry=\"35\" fill=\"#081B33\"/><rect x=\"395\" y=\"370\" width=\"10\" height=\"90\" fill=\"#F5A623\"/><g transform=\"translate(130,540) scale(2.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(330,540) scale(1.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"400\" y=\"60\" width=\"170\" height=\"200\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"420\" y=\"82\" width=\"93.50000000000001\" height=\"18\" rx=\"9\" fill=\"#22B38F\"/><rect x=\"420\" y=\"120.0\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#F5A623\"/><rect x=\"450\" y=\"124.0\" width=\"90\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"420\" y=\"142.0\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#22B38F\"/><rect x=\"450\" y=\"146.0\" width=\"60\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"420\" y=\"164.0\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#22B38F\"/><rect x=\"450\" y=\"168.0\" width=\"30\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"420\" y=\"186.0\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#F5A623\"/><rect x=\"450\" y=\"190.0\" width=\"90\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"420\" y=\"208.0\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#22B38F\"/><rect x=\"450\" y=\"212.0\" width=\"60\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/></svg>"
+  },
+  {
+   "id": "review",
+   "layout": "bullets",
+   "title": "Review and surveillance points",
+   "items": [
+    "Review: documents are checked — certificates, procedures, test results",
+    "Review does not need the party on site, but it must be recorded",
+    "Surveillance: the party may visit at any time to observe the work",
+    "Surveillance findings are recorded and followed up like any other",
+    "Neither replaces the contractor's own inspection"
+   ],
+   "notes": "The contractor is always responsible for its own quality control."
+  },
+  {
+   "id": "choose-points",
+   "layout": "cards",
+   "title": "How clients choose hold and witness points",
+   "cards": [
+    [
+     "Criticality",
+     "Safety- or integrity-critical items and activities"
+    ],
+    [
+     "Cannot inspect later",
+     "Before backfill, concrete pour, coating, insulation or closing"
+    ],
+    [
+     "First of a kind",
+     "First article, first weld, first pour, procedure qualification"
+    ],
+    [
+     "Track record",
+     "Vendor history, previous nonconformities and audit results"
+    ]
+   ],
+   "notes": "Risk-based selection keeps attendance focused where it matters."
+  },
+  {
+   "id": "notification",
+   "layout": "steps",
+   "title": "Notification of inspection",
+   "steps": [
+    [
+     "Request",
+     "Contractor sends an inspection request with ITP line and location"
+    ],
+    [
+     "Lead time",
+     "Sent within the notice period stated in the contract or ITP"
+    ],
+    [
+     "Confirm",
+     "The party confirms attendance, or waives it in writing"
+    ],
+    [
+     "Inspect and sign",
+     "Inspection done, report signed, result recorded"
+    ]
+   ],
+   "notes": "Late notices are a common cause of rejected inspections and disputes.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Notification, inspection and release in sequence\"><rect x=\"40\" y=\"230\" width=\"150\" height=\"140\" rx=\"22\" fill=\"#0E2F56\"/><path d=\"M195 300 H220\" stroke=\"#081B33\" stroke-width=\"10\"/><path d=\"M220 285 l18 15 l-18 15 z\" fill=\"#081B33\"/><rect x=\"225\" y=\"230\" width=\"150\" height=\"140\" rx=\"22\" fill=\"#F5A623\"/><path d=\"M380 300 H405\" stroke=\"#081B33\" stroke-width=\"10\"/><path d=\"M405 285 l18 15 l-18 15 z\" fill=\"#081B33\"/><rect x=\"410\" y=\"230\" width=\"150\" height=\"140\" rx=\"22\" fill=\"#22B38F\"/><rect x=\"70\" y=\"255\" width=\"90\" height=\"90\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"90\" y=\"277\" width=\"49.50000000000001\" height=\"18\" rx=\"9\" fill=\"#FFFFFF\"/><rect x=\"90\" y=\"319.0\" width=\"50\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"319.0\" width=\"20\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><circle cx=\"300\" cy=\"300\" r=\"40\" fill=\"#FFFFFF\"/><path d=\"M300 275 v30 l18 10\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\"/><path d=\"M455 300 l18 18 l36 -40\" stroke=\"#FFFFFF\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "hold-breach",
+   "layout": "statement",
+   "title": "Passing a hold point without release is a nonconformity",
+   "sub": "The work may have to be opened up, retested or removed at the contractor's cost. Report it, raise an NCR and agree the recovery with the client.",
+   "notes": "Links to control of nonconforming outputs, ISO 9001:2015 8.7."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 3",
+   "q": "The client was properly notified of a witness point but did not attend. Can the work continue?",
+   "a": "Usually yes, if the contract allows: the contractor proceeds, records the result and notes the absence. A hold point would require written release.",
+   "notes": "Check the project contract wording."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Preparing and approving an ITP",
+   "num": "04"
+  },
+  {
+   "id": "inputs",
+   "layout": "cards",
+   "title": "Inputs to an ITP",
+   "cards": [
+    [
+     "Contract",
+     "Scope, quality requirements, inspection and certification clauses"
+    ],
+    [
+     "Codes and standards",
+     "Design and construction codes named in the specification"
+    ],
+    [
+     "Design",
+     "Drawings, datasheets and approved vendor documents"
+    ],
+    [
+     "Procedures",
+     "Work, welding, NDT and test procedures to be referenced"
+    ]
+   ],
+   "notes": "Never write an ITP from a template alone. Read the specification for the scope.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Material inspection certificate with a seal\"><rect x=\"110\" y=\"70\" width=\"340\" height=\"440\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"130\" y=\"92\" width=\"187.00000000000003\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"130\" y=\"134.0\" width=\"300\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"172.88888888888889\" width=\"270\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"211.77777777777777\" width=\"240\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"250.66666666666666\" width=\"300\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"289.55555555555554\" width=\"270\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"328.44444444444446\" width=\"240\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"367.3333333333333\" width=\"300\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"406.2222222222222\" width=\"270\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"445.1111111111111\" width=\"240\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><circle cx=\"400\" cy=\"450\" r=\"62\" fill=\"#F5A623\"/><circle cx=\"400\" cy=\"450\" r=\"40\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"8\"/><path d=\"M370 505 l-12 70 l42 -22 l42 22 l-12 -70\" fill=\"#F5A623\"/></svg>"
+  },
+  {
+   "id": "prepare",
+   "layout": "steps",
+   "title": "Preparing the ITP",
+   "steps": [
+    [
+     "Break down",
+     "List every activity in the order the work will be done"
+    ],
+    [
+     "Specify",
+     "Add references, criteria, extent and record for each line"
+    ],
+    [
+     "Propose points",
+     "Propose inspection points for the contractor's own QC"
+    ],
+    [
+     "Review",
+     "Internal review by QA/QC and the engineer responsible"
+    ]
+   ],
+   "notes": "Involve the people who will do the work — they know the real sequence."
+  },
+  {
+   "id": "approval",
+   "layout": "bullets",
+   "title": "Review and approval",
+   "items": [
+    "Submitted to the main contractor or client for review",
+    "Client adds or changes hold and witness points",
+    "Comments are resolved and the ITP is re-issued",
+    "Approved ITP before the related work starts",
+    "Third-party or authority points added where regulations require"
+   ],
+   "notes": "Starting work on an unapproved ITP is itself a nonconformity on many projects."
+  },
+  {
+   "id": "mistakes",
+   "layout": "cards",
+   "title": "Common ITP weaknesses",
+   "cards": [
+    [
+     "Generic",
+     "Copied from another project; wrong codes and criteria"
+    ],
+    [
+     "Gaps",
+     "Missing steps such as material receipt or final inspection"
+    ],
+    [
+     "Vague",
+     "No acceptance criteria or extent"
+    ],
+    [
+     "Too many holds",
+     "Holds on routine steps that delay work without adding value"
+    ]
+   ],
+   "notes": "Auditors check that ITPs are specific and actually used."
+  },
+  {
+   "id": "subcontract",
+   "layout": "bullets",
+   "title": "Vendor and subcontractor ITPs",
+   "items": [
+    "Ask for ITPs in the purchase order or subcontract",
+    "Review them against the specification before manufacturing starts",
+    "Mark your own hold and witness points on the vendor ITP",
+    "Include factory acceptance tests (FAT) where specified",
+    "Check that sub-suppliers are covered too"
+   ],
+   "notes": "ISO 9001:2015 clause 8.4 covers control of externally provided processes, products and services."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 4",
+   "q": "A subcontractor wants to start piping fabrication while its ITP is still “under review”. What do you do?",
+   "a": "Follow the contract: normally the ITP must be approved before the work starts. Escalate to resolve the comments quickly.",
+   "notes": "Discuss the risk of starting without agreed inspection points."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Executing inspections and handling results",
+   "num": "05"
+  },
+  {
+   "id": "before-insp",
+   "layout": "bullets",
+   "title": "Before the inspection",
+   "items": [
+    "Check the latest approved ITP, drawing and procedure revision",
+    "Confirm previous steps and hold points are released",
+    "Prepare the checklist and the measuring equipment",
+    "Confirm access, lighting and safety permits for the inspection",
+    "Confirm the parties have been notified"
+   ],
+   "notes": "An inspection without the right documents wastes everyone's time."
+  },
+  {
+   "id": "measuring",
+   "layout": "cards",
+   "title": "Measuring and test equipment",
+   "cards": [
+    [
+     "Calibrated",
+     "Calibrated or verified at set intervals against traceable standards"
+    ],
+    [
+     "Identified",
+     "Unique number and a label showing calibration status"
+    ],
+    [
+     "Protected",
+     "Safeguarded from adjustment, damage and deterioration"
+    ],
+    [
+     "Out of calibration",
+     "Assess whether earlier results are still valid; act if not"
+    ]
+   ],
+   "notes": "ISO 9001:2015 clause 7.1.5.2 measurement traceability: traceable to international or national measurement standards, or the basis recorded.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pressure gauge with a valid calibration label\"><circle cx=\"300\" cy=\"270\" r=\"190\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"22\"/><line x1=\"170.1\" y1=\"345.0\" x2=\"151.0\" y2=\"356.0\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"150.8\" y1=\"285.7\" x2=\"128.9\" y2=\"288.0\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"157.3\" y1=\"223.6\" x2=\"136.4\" y2=\"216.8\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"188.5\" y1=\"169.6\" x2=\"172.2\" y2=\"154.9\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"239.0\" y1=\"133.0\" x2=\"230.0\" y2=\"112.9\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"120.0\" x2=\"300.0\" y2=\"98.0\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"361.0\" y1=\"133.0\" x2=\"370.0\" y2=\"112.9\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"411.5\" y1=\"169.6\" x2=\"427.8\" y2=\"154.9\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"442.7\" y1=\"223.6\" x2=\"463.6\" y2=\"216.8\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"449.2\" y1=\"285.7\" x2=\"471.1\" y2=\"288.0\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"429.9\" y1=\"345.0\" x2=\"449.0\" y2=\"356.0\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M300 270 L400 170\" stroke=\"#D64545\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"300\" cy=\"270\" r=\"20\" fill=\"#081B33\"/><rect x=\"270\" y=\"460\" width=\"60\" height=\"70\" fill=\"#9AA9B8\"/><rect x=\"230\" y=\"520\" width=\"140\" height=\"30\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"400\" y=\"380\" width=\"140\" height=\"70\" rx=\"10\" fill=\"#22B38F\"/><path d=\"M430 415 l20 20 l40 -40\" stroke=\"#FFFFFF\" stroke-width=\"10\" fill=\"none\"/></svg>"
+  },
+  {
+   "id": "certificates",
+   "layout": "table",
+   "title": "EN 10204 material inspection documents",
+   "head": [
+    "Type",
+    "Document and validation"
+   ],
+   "rows": [
+    [
+     "2.1",
+     "Declaration of compliance; no test results; manufacturer"
+    ],
+    [
+     "2.2",
+     "Test report; non-specific inspection results; manufacturer"
+    ],
+    [
+     "3.1",
+     "Inspection certificate; specific; independent inspector"
+    ],
+    [
+     "3.2",
+     "As 3.1, plus purchaser's or official inspector"
+    ]
+   ],
+   "notes": "EN 10204:2004 Metallic products — Types of inspection documents. For 3.1 the manufacturer's authorised inspection representative is independent of the manufacturing department. Check the type the specification requires."
+  },
+  {
+   "id": "visual",
+   "layout": "bullets",
+   "title": "During the inspection",
+   "items": [
+    "Inspect against the stated criteria, not personal preference",
+    "Measure and record actual values, not just “OK”",
+    "Check identification and traceability markings",
+    "Record the equipment used and its calibration status",
+    "Note any deviations immediately and tell the responsible person"
+   ],
+   "notes": "Recorded actual values allow later review and trend analysis.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Visual inspection of a weld with a magnifier\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"400\" width=\"480\" height=\"60\" rx=\"10\" fill=\"#9AA9B8\"/><rect x=\"290\" y=\"400\" width=\"24\" height=\"60\" fill=\"#081B33\" opacity=\".6\"/><circle cx=\"300\" cy=\"250\" r=\"110\" fill=\"#F3F6F9\" stroke=\"#0E2F56\" stroke-width=\"22\"/><path d=\"M290 190 q20 30 0 60 q-20 30 0 60\" stroke=\"#081B33\" stroke-width=\"12\" fill=\"none\"/><path d=\"M380 330 L470 400\" stroke=\"#0E2F56\" stroke-width=\"30\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "report",
+   "layout": "cards",
+   "title": "A good inspection report",
+   "cards": [
+    [
+     "Identification",
+     "ITP number and line, item, location, drawing revision"
+    ],
+    [
+     "Results",
+     "Actual measurements and observations against the criteria"
+    ],
+    [
+     "Decision",
+     "Accepted, rejected or accepted with comments"
+    ],
+    [
+     "Signatures",
+     "Inspector and witnesses with date; or note of waiver"
+    ]
+   ],
+   "notes": "ISO 9001:2015 8.6 requires documented information on release, including evidence of conformity and traceability to the person authorising release."
+  },
+  {
+   "id": "nonconform",
+   "layout": "steps",
+   "title": "When the result does not conform",
+   "steps": [
+    [
+     "Identify and segregate",
+     "Mark the item; stop it moving to the next step"
+    ],
+    [
+     "Report",
+     "Raise a nonconformance report (NCR)"
+    ],
+    [
+     "Decide",
+     "Repair, rework, reject or concession by the authorised party"
+    ],
+    [
+     "Re-inspect",
+     "Verify the corrected item against the original criteria"
+    ]
+   ],
+   "notes": "ISO 9001:2015 clause 8.7 control of nonconforming outputs. See also our NCR and CAPA course.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Nonconformance report and a quarantined item\"><rect x=\"70\" y=\"80\" width=\"280\" height=\"400\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"90\" y=\"102\" width=\"154.0\" height=\"18\" rx=\"9\" fill=\"#D64545\"/><rect x=\"90\" y=\"144.0\" width=\"240\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"188.28571428571428\" width=\"210\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"232.57142857142856\" width=\"180\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"276.8571428571429\" width=\"240\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"321.1428571428571\" width=\"210\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"365.42857142857144\" width=\"180\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"409.7142857142857\" width=\"240\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"380\" y=\"300\" width=\"160\" height=\"200\" rx=\"14\" fill=\"#9AA9B8\"/><rect x=\"380\" y=\"300\" width=\"160\" height=\"44\" rx=\"14\" fill=\"#D64545\"/><path d=\"M420 380 l80 80 M500 380 l-80 80\" stroke=\"#FFFFFF\" stroke-width=\"14\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "release",
+   "layout": "statement",
+   "title": "Release only when every planned check is complete and accepted",
+   "sub": "An item with open ITP lines, unreleased hold points or open NCRs is not ready for the next stage or for shipping — unless the authorised parties approve in writing.",
+   "notes": "ISO 9001:2015 clause 8.6, release of products and services."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 5",
+   "q": "During a dimensional check you find the caliper's calibration expired last month. What do you do?",
+   "a": "Stop using it, quarantine it, report it and assess whether results measured since the last valid calibration are still valid.",
+   "notes": "ISO 9001:2015 7.1.5.2."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — Records, close-out and handover",
+   "num": "06"
+  },
+  {
+   "id": "closeout",
+   "layout": "bullets",
+   "title": "Closing out the ITP",
+   "items": [
+    "Every line signed off with its verifying document",
+    "All hold points released and witness points attended or waived",
+    "All NCRs closed or formally accepted",
+    "Punch list items cleared or agreed",
+    "Final ITP signed by all parties"
+   ],
+   "notes": "A fully signed ITP is the index of the quality evidence for that scope."
+  },
+  {
+   "id": "dossier",
+   "layout": "cards",
+   "title": "The quality dossier",
+   "cards": [
+    [
+     "Index",
+     "Signed ITP as the index of the records"
+    ],
+    [
+     "Certificates",
+     "Material certificates, calibration and test certificates"
+    ],
+    [
+     "Reports",
+     "Inspection, NDT and test reports, released NCRs"
+    ],
+    [
+     "As-built",
+     "As-built drawings and qualified procedures used"
+    ]
+   ],
+   "notes": "Names vary: manufacturing record book (MRB), quality dossier or handover file.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Quality dossier binders for handover\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"200\" width=\"72\" height=\"340\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"104\" y=\"240\" width=\"44\" height=\"60\" rx=\"4\" fill=\"#FFFFFF\" opacity=\".85\"/><circle cx=\"126\" cy=\"480\" r=\"10\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"175\" y=\"220\" width=\"72\" height=\"320\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"189\" y=\"260\" width=\"44\" height=\"60\" rx=\"4\" fill=\"#FFFFFF\" opacity=\".85\"/><circle cx=\"211\" cy=\"480\" r=\"10\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"260\" y=\"200\" width=\"72\" height=\"340\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"274\" y=\"240\" width=\"44\" height=\"60\" rx=\"4\" fill=\"#FFFFFF\" opacity=\".85\"/><circle cx=\"296\" cy=\"480\" r=\"10\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"345\" y=\"220\" width=\"72\" height=\"320\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"359\" y=\"260\" width=\"44\" height=\"60\" rx=\"4\" fill=\"#FFFFFF\" opacity=\".85\"/><circle cx=\"381\" cy=\"480\" r=\"10\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"430\" y=\"200\" width=\"72\" height=\"340\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"444\" y=\"240\" width=\"44\" height=\"60\" rx=\"4\" fill=\"#FFFFFF\" opacity=\".85\"/><circle cx=\"466\" cy=\"480\" r=\"10\" fill=\"#FFFFFF\" opacity=\".85\"/></svg>"
+  },
+  {
+   "id": "traceability",
+   "layout": "bullets",
+   "title": "Traceability",
+   "items": [
+    "Link each item to its material certificate, heat or batch number",
+    "Link each weld or joint to its welder, procedure and inspection report",
+    "Link each test to the calibrated equipment used",
+    "Keep records legible, retrievable and protected from loss"
+   ],
+   "notes": "ISO 9001:2015 clause 8.5.2 identification and traceability; 7.5.3 control of documented information."
+  },
+  {
+   "id": "lessons",
+   "layout": "cards",
+   "title": "Learn from ITP performance",
+   "cards": [
+    [
+     "Rejection rate",
+     "Which ITP lines fail most often, and why"
+    ],
+    [
+     "Late notices",
+     "Inspections rejected or delayed because of notification"
+    ],
+    [
+     "Repeat NCRs",
+     "Same defects on several items point to a system cause"
+    ],
+    [
+     "Improve",
+     "Update procedures, training and the next project's ITPs"
+    ]
+   ],
+   "notes": "Feeds analysis and evaluation of data and continual improvement."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 6",
+   "q": "At handover the client finds one weld with no inspection report. What does this tell you about the ITP process?",
+   "a": "Traceability failed: the ITP line was not closed with its verifying document. Investigate, recover the record or re-inspect, and fix the process.",
+   "notes": "Discuss how to prevent missing records."
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Golden rules for ITPs",
+   "items": [
+    "No approved ITP, no start of work",
+    "Measurable criteria on every line",
+    "Respect every hold point",
+    "Notify on time, in writing",
+    "Use calibrated equipment only",
+    "Record actual results, not just “OK”",
+    "Nonconformity? Stop, mark, report",
+    "Close every line before release"
+   ],
+   "notes": "Summarise the course with the golden rules."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "The ITP turns quality requirements into checks people can sign",
+   "sub": "Plan it with care, agree it before work starts, follow it in sequence and close it with complete records.",
+   "notes": "Key message of the course."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you — inspect, record, release",
+   "sub": "Open the Exam tab to start your 20-question final exam.",
+   "notes": "Close the session and open the exam."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "What is an Inspection and Test Plan (ITP)?",
+   "o": [
+    "A list of employees qualified as inspectors",
+    "A report written after a nonconformity",
+    "An agreed plan of inspections and tests for a scope of work, with criteria, records and responsibilities",
+    "A calibration certificate"
+   ],
+   "a": 2,
+   "why": "An ITP plans each inspection and test in sequence with references, acceptance criteria, records and inspection points."
+  },
+  {
+   "part": 1,
+   "q": "Which statement best describes quality control?",
+   "o": [
+    "Activities that check the product against requirements",
+    "The company's quality policy",
+    "Planning the management review",
+    "Selecting suppliers by price"
+   ],
+   "a": 0,
+   "why": "Quality control checks products and work: inspections, tests and measurements against criteria."
+  },
+  {
+   "part": 1,
+   "q": "Which statement best describes quality assurance?",
+   "o": [
+    "Repairing defects",
+    "Painting finished items",
+    "Testing every item twice",
+    "Planned activities that give confidence that requirements will be met"
+   ],
+   "a": 3,
+   "why": "Quality assurance focuses on providing confidence through planned and systematic activities such as procedures and audits."
+  },
+  {
+   "part": 1,
+   "q": "What is verification?",
+   "o": [
+    "Proof that a product suits an intended use in service",
+    "Objective evidence that specified requirements have been fulfilled",
+    "An opinion of the foreman",
+    "A price check"
+   ],
+   "a": 1,
+   "why": "Verification confirms, through objective evidence, that specified requirements are met."
+  },
+  {
+   "part": 1,
+   "q": "What is validation?",
+   "o": [
+    "Signing an invoice",
+    "Objective evidence that requirements for a specific intended use are fulfilled",
+    "A visual inspection only",
+    "Approval of a timesheet"
+   ],
+   "a": 1,
+   "why": "Validation confirms fitness for a specific intended use or application."
+  },
+  {
+   "part": 1,
+   "q": "Which ISO 9001:2015 clause covers the release of products and services?",
+   "o": [
+    "4.4",
+    "6.2",
+    "10.3",
+    "8.6"
+   ],
+   "a": 3,
+   "why": "Clause 8.6 requires planned arrangements to be completed before release, with documented evidence."
+  },
+  {
+   "part": 1,
+   "q": "Which ISO 9001:2015 clause covers monitoring and measuring resources such as calibrated gauges?",
+   "o": [
+    "7.1.5",
+    "5.2",
+    "9.3",
+    "8.3"
+   ],
+   "a": 0,
+   "why": "Clause 7.1.5 requires suitable monitoring and measuring resources and measurement traceability where required."
+  },
+  {
+   "part": 1,
+   "q": "Which ISO document gives guidance on quality plans?",
+   "o": [
+    "ISO 45001",
+    "ISO 14001",
+    "ISO 10005",
+    "ISO 27001"
+   ],
+   "a": 2,
+   "why": "ISO 10005:2018 gives guidelines for establishing, reviewing, accepting, applying and revising quality plans."
+  },
+  {
+   "part": 1,
+   "q": "Where does an ITP usually sit in the project document hierarchy?",
+   "o": [
+    "Above the contract",
+    "It replaces the specification",
+    "It is a financial document",
+    "Under the project quality plan, above checklists and reports"
+   ],
+   "a": 3,
+   "why": "ITPs implement the quality plan for a scope and are supported by checklists and reports."
+  },
+  {
+   "part": 2,
+   "q": "Which ITP column states the limits a result must meet?",
+   "o": [
+    "Verifying document",
+    "Frequency",
+    "Acceptance criteria",
+    "Item number"
+   ],
+   "a": 2,
+   "why": "The acceptance criteria column states the limits or the clause that sets them."
+  },
+  {
+   "part": 2,
+   "q": "What does the \"verifying document\" column show?",
+   "o": [
+    "The name of the client",
+    "The record produced by the inspection, e.g. a report or certificate",
+    "The price of the item",
+    "The inspector's phone number"
+   ],
+   "a": 1,
+   "why": "It shows the record that proves the activity was done and accepted."
+  },
+  {
+   "part": 2,
+   "q": "Which acceptance criterion is best?",
+   "o": [
+    "The specific code or specification clause, with the limit where practical",
+    "Good workmanship",
+    "As agreed on site",
+    "Inspector's judgement"
+   ],
+   "a": 0,
+   "why": "Criteria must be measurable and traceable to the code, specification or design."
+  },
+  {
+   "part": 2,
+   "q": "What should the frequency/extent column contain?",
+   "o": [
+    "The weather forecast",
+    "The cost of the inspection",
+    "How often or how much is inspected, e.g. 100% or a sampling rate",
+    "Nothing — it is optional"
+   ],
+   "a": 2,
+   "why": "Extent tells everyone whether every item or a sample is inspected."
+  },
+  {
+   "part": 2,
+   "q": "Why should ITP lines follow the sequence of the work?",
+   "o": [
+    "So no inspection is missed before work covers it up",
+    "To make the ITP longer",
+    "Because codes forbid other orders",
+    "To reduce the number of signatures"
+   ],
+   "a": 0,
+   "why": "A sequence that follows the work ensures each check happens at the right stage."
+  },
+  {
+   "part": 2,
+   "q": "Where must the meaning of the inspection codes (H, W, R, S) be stated?",
+   "o": [
+    "Only in the inspector's notebook",
+    "Nowhere — they are universal",
+    "On the invoice",
+    "In the legend of the approved ITP or the contract"
+   ],
+   "a": 3,
+   "why": "Codes vary between companies, so the legend on the ITP defines them."
+  },
+  {
+   "part": 2,
+   "q": "Which revision of an ITP should be used on site?",
+   "o": [
+    "Any revision available",
+    "The latest approved revision",
+    "The first revision",
+    "The draft with the most comments"
+   ],
+   "a": 1,
+   "why": "Only the latest approved revision is used; superseded copies are withdrawn or marked."
+  },
+  {
+   "part": 2,
+   "q": "Which is typically the FIRST group of activities on a fabrication ITP?",
+   "o": [
+    "Final coating",
+    "Document approval, material receipt and qualification of procedures and personnel",
+    "Shipping",
+    "Handover dossier"
+   ],
+   "a": 1,
+   "why": "Pre-work checks come first: approved documents, materials and qualified procedures and people."
+  },
+  {
+   "part": 2,
+   "q": "Where do sampling percentages on an ITP come from?",
+   "o": [
+    "The inspector's preference",
+    "The lowest price",
+    "The number of inspectors available",
+    "The code, specification or contract"
+   ],
+   "a": 3,
+   "why": "Sampling extents must come from the governing code, specification or contract."
+  },
+  {
+   "part": 2,
+   "q": "Which ISO 9001:2015 clause requires control of documented information, including version control?",
+   "o": [
+    "7.5.3",
+    "4.2",
+    "9.2",
+    "10.2"
+   ],
+   "a": 0,
+   "why": "Clause 7.5.3 covers control of documented information, including version control."
+  },
+  {
+   "part": 3,
+   "q": "What is a hold point?",
+   "o": [
+    "A point where the party may attend if convenient",
+    "A document review only",
+    "A point beyond which work cannot proceed without release by the designated party",
+    "A random site visit"
+   ],
+   "a": 2,
+   "why": "Work stops at a hold point until the designated party inspects or releases it in writing."
+  },
+  {
+   "part": 3,
+   "q": "What is a witness point?",
+   "o": [
+    "A point where work must always stop",
+    "A point for reviewing invoices",
+    "A point where no record is made",
+    "A point where the party is notified and may attend; work may proceed if absent as the contract allows"
+   ],
+   "a": 3,
+   "why": "At a witness point the party is notified and can attend; absence does not normally stop the work."
+  },
+  {
+   "part": 3,
+   "q": "What does a review point (R) normally involve?",
+   "o": [
+    "Physical testing by the client",
+    "Stopping all work",
+    "Review of documents and records by the party",
+    "A safety inspection only"
+   ],
+   "a": 2,
+   "why": "Review points involve checking records such as certificates, procedures and results."
+  },
+  {
+   "part": 3,
+   "q": "What does surveillance (S) mean on an ITP?",
+   "o": [
+    "The work is stopped",
+    "The party monitors the work at random without formal notification",
+    "The client performs all inspections",
+    "No one checks the work"
+   ],
+   "a": 1,
+   "why": "Surveillance lets the party observe at any time; it does not need a formal notice."
+  },
+  {
+   "part": 3,
+   "q": "Which activity is most likely to be a client hold point?",
+   "o": [
+    "Pressure test before insulation is applied",
+    "Daily housekeeping",
+    "Ordering stationery",
+    "Moving site cabins"
+   ],
+   "a": 0,
+   "why": "Critical tests and steps that cannot be inspected later are typical hold points."
+  },
+  {
+   "part": 3,
+   "q": "What happens if work passes a hold point without release?",
+   "o": [
+    "Nothing, if the result was good",
+    "The hold point becomes a witness point",
+    "It is a nonconformity; the work may need to be opened up or retested",
+    "The client loses the right to inspect"
+   ],
+   "a": 2,
+   "why": "Bypassing a hold point is a nonconformity and may require uncovering or retesting."
+  },
+  {
+   "part": 3,
+   "q": "Where is the notification period for inspections defined?",
+   "o": [
+    "In the contract or ITP legend",
+    "By the inspector on the day",
+    "In ISO 9001",
+    "There is never a notice period"
+   ],
+   "a": 0,
+   "why": "Notice periods are project-specific and set by the contract or the ITP legend."
+  },
+  {
+   "part": 3,
+   "q": "Why should clients avoid making every line a hold point?",
+   "o": [
+    "Hold points are illegal",
+    "Hold points need no records",
+    "Witness points are always better",
+    "Too many holds delay the work without adding value"
+   ],
+   "a": 3,
+   "why": "Hold points should be reserved for critical steps; excessive holds cause delay."
+  },
+  {
+   "part": 3,
+   "q": "Which is a good reason to place a witness or hold point on the FIRST item of a kind?",
+   "o": [
+    "It is cheaper to inspect",
+    "It confirms the process works before many items are produced",
+    "Later items are never inspected",
+    "It replaces procedure qualification"
+   ],
+   "a": 1,
+   "why": "Checking the first article catches process problems early, before they repeat."
+  },
+  {
+   "part": 3,
+   "q": "If the client waives attendance at a witness point, what should the record show?",
+   "o": [
+    "Nothing",
+    "That attendance was waived, with the inspection results",
+    "That the client attended",
+    "Only the date"
+   ],
+   "a": 1,
+   "why": "The report records the results and the written waiver so the evidence is complete."
+  },
+  {
+   "part": 4,
+   "q": "Which is a key input when preparing an ITP?",
+   "o": [
+    "Last year's holiday plan",
+    "The canteen menu",
+    "Only a template from another project",
+    "The project specification and named codes"
+   ],
+   "a": 3,
+   "why": "ITPs are built from the contract, specifications, codes, design and procedures for the scope."
+  },
+  {
+   "part": 4,
+   "q": "Who normally adds hold and witness points for the client?",
+   "o": [
+    "The client or main contractor during ITP review",
+    "The vendor's sales team",
+    "The shipping agent",
+    "The welder"
+   ],
+   "a": 0,
+   "why": "The reviewing party marks its own inspection points on the submitted ITP."
+  },
+  {
+   "part": 4,
+   "q": "When should an ITP normally be approved?",
+   "o": [
+    "After the work is complete",
+    "At handover",
+    "Before the related work starts",
+    "Only if a defect is found"
+   ],
+   "a": 2,
+   "why": "Approval before work starts ensures inspection points are agreed in time."
+  },
+  {
+   "part": 4,
+   "q": "Which is a common weakness of ITPs?",
+   "o": [
+    "Specific acceptance criteria",
+    "Lines in work sequence",
+    "Clear legend of codes",
+    "Generic content copied from another project with wrong codes"
+   ],
+   "a": 3,
+   "why": "Copied ITPs often reference wrong codes and miss project requirements."
+  },
+  {
+   "part": 4,
+   "q": "Where should the requirement for vendor ITPs be stated?",
+   "o": [
+    "Only verbally",
+    "In the vendor's marketing brochure",
+    "In the purchase order or subcontract",
+    "Nowhere"
+   ],
+   "a": 2,
+   "why": "Putting the requirement in the purchase order or subcontract makes it a contractual obligation."
+  },
+  {
+   "part": 4,
+   "q": "Which ISO 9001:2015 clause covers control of externally provided processes, products and services?",
+   "o": [
+    "7.4",
+    "8.4",
+    "9.1",
+    "6.3"
+   ],
+   "a": 1,
+   "why": "Clause 8.4 covers control of suppliers and subcontractors."
+  },
+  {
+   "part": 4,
+   "q": "Who should be involved in preparing an ITP?",
+   "o": [
+    "QA/QC with the engineers and supervisors who know the work",
+    "Only the document controller",
+    "Only the client",
+    "Only the procurement team"
+   ],
+   "a": 0,
+   "why": "People who do the work know the true sequence and practical checkpoints."
+  },
+  {
+   "part": 4,
+   "q": "What is a factory acceptance test (FAT) on a vendor ITP?",
+   "o": [
+    "A health check of factory workers",
+    "A financial audit",
+    "A test at the vendor's works before shipment, often witnessed by the client",
+    "A test performed after commissioning"
+   ],
+   "a": 2,
+   "why": "FATs verify equipment performance at the vendor's works before it is shipped."
+  },
+  {
+   "part": 5,
+   "q": "What should be checked before an inspection starts?",
+   "o": [
+    "That the latest approved ITP and drawings are used and previous hold points are released",
+    "Only the weather",
+    "That the client has paid",
+    "Nothing — inspect what you see"
+   ],
+   "a": 0,
+   "why": "Using current documents and confirming earlier releases prevents invalid inspections."
+  },
+  {
+   "part": 5,
+   "q": "What must be true of measuring equipment used for ITP inspections?",
+   "o": [
+    "It is new",
+    "It belongs to the client",
+    "It is the cheapest available",
+    "It is calibrated or verified, identified and its status is shown"
+   ],
+   "a": 3,
+   "why": "ISO 9001:2015 7.1.5 requires suitable equipment, calibrated or verified and identified with its status."
+  },
+  {
+   "part": 5,
+   "q": "A gauge is found out of calibration. What else must be done besides removing it?",
+   "o": [
+    "Nothing else",
+    "Assess whether previous results are still valid and act if needed",
+    "Re-label it as calibrated",
+    "Use it for non-critical work without records"
+   ],
+   "a": 1,
+   "why": "Organisations must determine if the validity of previous results has been affected and take action."
+  },
+  {
+   "part": 5,
+   "q": "Which EN 10204 document type is a test report with non-specific inspection results from the manufacturer?",
+   "o": [
+    "2.1",
+    "2.2",
+    "3.1",
+    "3.2"
+   ],
+   "a": 1,
+   "why": "Type 2.2 is a test report based on non-specific inspection, issued by the manufacturer."
+  },
+  {
+   "part": 5,
+   "q": "Which EN 10204 document type is validated by the manufacturer's authorised inspector independent of manufacturing?",
+   "o": [
+    "2.1",
+    "2.2",
+    "Delivery note",
+    "3.1"
+   ],
+   "a": 3,
+   "why": "Type 3.1 inspection certificates are validated by an inspection representative independent of the manufacturing department."
+  },
+  {
+   "part": 5,
+   "q": "What does an EN 10204 type 3.2 certificate add compared with 3.1?",
+   "o": [
+    "Validation also by the purchaser's or an official inspector",
+    "No test results",
+    "A lower price",
+    "Only a declaration of compliance"
+   ],
+   "a": 0,
+   "why": "Type 3.2 is also validated by the purchaser's authorised representative or an inspector designated by regulations."
+  },
+  {
+   "part": 5,
+   "q": "What should an inspection report record?",
+   "o": [
+    "Only \"OK\"",
+    "The inspector's opinion of the welder",
+    "Actual results against criteria, the decision, signatures and equipment used",
+    "The weather only"
+   ],
+   "a": 2,
+   "why": "Actual values and decisions provide objective evidence and traceability."
+  },
+  {
+   "part": 5,
+   "q": "What is the first action when an item fails inspection?",
+   "o": [
+    "Ship it quickly",
+    "Hide the report",
+    "Change the acceptance criteria",
+    "Identify and segregate it so it does not move to the next step"
+   ],
+   "a": 3,
+   "why": "Nonconforming items are marked and segregated to prevent unintended use (ISO 9001:2015 8.7)."
+  },
+  {
+   "part": 5,
+   "q": "Which decision on a nonconforming item needs authorisation by the relevant authority and, where applicable, the customer?",
+   "o": [
+    "Marking it red",
+    "Moving it to quarantine",
+    "Use under concession",
+    "Taking a photo"
+   ],
+   "a": 2,
+   "why": "Acceptance under concession requires authorisation, as described in ISO 9001:2015 8.7."
+  },
+  {
+   "part": 5,
+   "q": "When may an item be released to the next stage?",
+   "o": [
+    "When the foreman says so",
+    "When planned checks are complete and accepted, or release is approved by the authorised party",
+    "When the paint is dry",
+    "When the client is absent"
+   ],
+   "a": 1,
+   "why": "ISO 9001:2015 8.6: release only after planned arrangements are satisfactorily completed unless otherwise approved."
+  },
+  {
+   "part": 6,
+   "q": "Which is required to close out an ITP?",
+   "o": [
+    "All lines signed with records, holds released and NCRs closed or accepted",
+    "Only the final page signed",
+    "Payment of the invoice",
+    "Removal of the ITP from the dossier"
+   ],
+   "a": 0,
+   "why": "Close-out means every line has evidence and all open items are resolved."
+  },
+  {
+   "part": 6,
+   "q": "What is often used as the index of the quality dossier?",
+   "o": [
+    "The site diary",
+    "The organisation chart",
+    "The signed ITP",
+    "The purchase invoice"
+   ],
+   "a": 2,
+   "why": "The signed ITP lists every activity and its verifying document, so it serves as the index."
+  },
+  {
+   "part": 6,
+   "q": "What does traceability of a weld usually link?",
+   "o": [
+    "The weld to its welder, procedure and inspection report",
+    "The weld to the canteen",
+    "The weld to the paint colour only",
+    "The weld to the client's logo"
+   ],
+   "a": 0,
+   "why": "Traceability links each weld to who made it, how and how it was inspected."
+  },
+  {
+   "part": 6,
+   "q": "Which ISO 9001:2015 clause covers identification and traceability?",
+   "o": [
+    "6.1",
+    "9.3",
+    "5.3",
+    "8.5.2"
+   ],
+   "a": 3,
+   "why": "Clause 8.5.2 covers identification of outputs and traceability where it is a requirement."
+  },
+  {
+   "part": 6,
+   "q": "Several NCRs show the same defect on different items. What does this suggest?",
+   "o": [
+    "Bad luck",
+    "A system cause that needs corrective action",
+    "The ITP should be deleted",
+    "Inspection should stop"
+   ],
+   "a": 1,
+   "why": "Repeat defects point to a process or system cause needing corrective action."
+  },
+  {
+   "part": 6,
+   "q": "Which is another common name for the quality dossier?",
+   "o": [
+    "Safety data sheet",
+    "Manufacturing record book (MRB)",
+    "Purchase requisition",
+    "Time sheet"
+   ],
+   "a": 1,
+   "why": "The dossier is often called the MRB, quality dossier or handover file."
+  },
+  {
+   "part": 6,
+   "q": "Why track inspection rejection rates by ITP line?",
+   "o": [
+    "To punish inspectors",
+    "To reduce the number of inspections to zero",
+    "It has no use",
+    "To find where processes fail most and improve them"
+   ],
+   "a": 3,
+   "why": "Rejection data shows where procedures, training or ITPs need improvement."
+  }
+ ]
+}

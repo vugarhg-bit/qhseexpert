@@ -1,0 +1,1733 @@
+{
+ "slug": "manual-handling",
+ "code": "QE-MAN-01",
+ "title": "Manual Handling",
+ "subtitle": "Assessing and reducing lifting, carrying, pushing and pulling risks — course for supervisors and workers",
+ "summary": "Injuries and the law, TILE risk factors, HSE risk filters and MAC/RAPP tools, handling aids and task redesign, good lifting technique, team handling and site loads.",
+ "duration": "1 h 35 min",
+ "status": "Approved",
+ "date": "2026-12-05",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 4,
+  "4": 4,
+  "5": 3,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Manual Handling",
+   "sub": "Assess, reduce and handle loads safely",
+   "meta": "QHSE Expert · Course QE-MAN-01",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Worker lifting a box held close to the waist with knees slightly bent\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(260,540) scale(2.3)\"><path d=\"M-18 0 L-10 -30 L-20 -58\" stroke=\"#0E2F56\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 0 L22 -30 L8 -58\" stroke=\"#0E2F56\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-30\" y=\"-130\" width=\"54\" height=\"76\" rx=\"16\" fill=\"#F28C28\" transform=\"rotate(-10 0 -90)\"/><rect x=\"-30\" y=\"-104\" width=\"54\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\" transform=\"rotate(-10 0 -90)\"/><circle cx=\"-6\" cy=\"-152\" r=\"21\" fill=\"#E0A878\"/><path d=\"M-31 -156 A25 23 0 0 1 19 -156 Z\" fill=\"#FFFFFF\"/><rect x=\"-35\" y=\"-158\" width=\"58\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/><rect x=\"14\" y=\"-100\" width=\"50\" height=\"44\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"14\" y=\"-81.52\" width=\"50\" height=\"5.279999999999999\" fill=\"#081B33\" opacity=\".25\"/><path d=\"M8 -118 L28 -70\" stroke=\"#F28C28\" stroke-width=\"13\" stroke-linecap=\"round\"/></g><path d=\"M430 250 l40 40 l70 -90\" stroke=\"#22B38F\" stroke-width=\"22\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "notes": "Welcome learners. Explain the course length and that a 20-question exam follows. Ask who lifted, carried or pushed something heavy at work this week."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Recognise manual handling tasks and the injuries they cause",
+    "Explain what the law expects: avoid, assess, reduce",
+    "Assess a task using the task, load, environment and individual factors",
+    "Use the HSE risk filters to decide when a detailed assessment is needed",
+    "Choose mechanical aids and redesign tasks to reduce the risk",
+    "Lift, carry, push and pull using good handling technique"
+   ],
+   "notes": "Learning objectives. Each one is tested in the final exam."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "Manual handling, injuries and the law",
+     "15 min"
+    ],
+    [
+     "2",
+     "Assessing manual handling risk",
+     "20 min"
+    ],
+    [
+     "3",
+     "Reducing the risk: avoid, aid, redesign",
+     "15 min"
+    ],
+    [
+     "4",
+     "Good handling technique",
+     "20 min"
+    ],
+    [
+     "5",
+     "Typical site loads and team handling",
+     "15 min"
+    ],
+    [
+     "6",
+     "Health, reporting and supervision",
+     "10 min"
+    ],
+    [
+     "—",
+     "Final exam: 20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Times are for online self-study (about 1 h 35 min plus the exam)."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — Manual handling, injuries and the law",
+   "num": "01"
+  },
+  {
+   "id": "definition",
+   "layout": "statement",
+   "title": "Manual handling: moving or supporting a load by hand or bodily force",
+   "sub": "It includes lifting, lowering, pushing, pulling, moving and carrying. The load can be an object, a person or an animal, and holding a load still also counts.",
+   "notes": "Definition from HSE INDG143 (rev 4) and the EU Directive 90/269/EEC, Article 2 (\"transporting or supporting of a load\")."
+  },
+  {
+   "id": "examples",
+   "layout": "cards",
+   "title": "Manual handling on our sites",
+   "cards": [
+    [
+     "Construction",
+     "Cement bags, blocks, rebar, formwork panels, scaffold tubes and boards"
+    ],
+    [
+     "Oil and gas",
+     "Valves, flanges, spools, drums, gas cylinders, hand-operated valves and wheels"
+    ],
+    [
+     "Workshops",
+     "Pumps, motors, tools, gearboxes and spare parts on benches and shelves"
+    ],
+    [
+     "Offices and stores",
+     "Boxes of paper, water bottles, files, furniture and deliveries"
+    ]
+   ],
+   "notes": "Ask learners to add three loads they handle every week.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Stacked bags beside a pallet on a construction site\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"330\" y=\"480\" width=\"76\" height=\"50\" rx=\"14\" fill=\"#C9D3DE\"/><rect x=\"410\" y=\"480\" width=\"76\" height=\"50\" rx=\"14\" fill=\"#9AA9B8\"/><rect x=\"490\" y=\"480\" width=\"76\" height=\"50\" rx=\"14\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"428\" width=\"76\" height=\"50\" rx=\"14\" fill=\"#9AA9B8\"/><rect x=\"450\" y=\"428\" width=\"76\" height=\"50\" rx=\"14\" fill=\"#C9D3DE\"/><rect x=\"410\" y=\"376\" width=\"76\" height=\"50\" rx=\"14\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"430\" width=\"200\" height=\"110\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"80\" y=\"390\" width=\"160\" height=\"40\" rx=\"8\" fill=\"#F5A623\"/><circle cx=\"100\" cy=\"545\" r=\"0\" fill=\"none\"/><g transform=\"translate(300,540) scale(1.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "injuries",
+   "layout": "cards",
+   "title": "What poor manual handling does to the body",
+   "cards": [
+    [
+     "Back injuries",
+     "Strains and disc injuries, often in the lower back"
+    ],
+    [
+     "Upper limbs",
+     "Shoulder, neck, arm and wrist disorders from repetitive or awkward work"
+    ],
+    [
+     "Acute injuries",
+     "Cuts, crushed fingers and feet, and fractures from dropped loads"
+    ],
+    [
+     "Cumulative harm",
+     "Many disorders build up over time from repeated handling, not one lift"
+    ]
+   ],
+   "notes": "These are musculoskeletal disorders (MSDs). Stress that damage is often cumulative and can become permanent.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Common sites of strain: lower back, neck and shoulders\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(300,540) scale(3.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><circle cx=\"300\" cy=\"360\" r=\"34\" fill=\"#D64545\" opacity=\".35\"/><circle cx=\"300\" cy=\"360\" r=\"14\" fill=\"#D64545\"/><circle cx=\"300\" cy=\"210\" r=\"34\" fill=\"#D64545\" opacity=\".35\"/><circle cx=\"300\" cy=\"210\" r=\"14\" fill=\"#D64545\"/><circle cx=\"380\" cy=\"260\" r=\"34\" fill=\"#D64545\" opacity=\".35\"/><circle cx=\"380\" cy=\"260\" r=\"14\" fill=\"#D64545\"/></svg>"
+  },
+  {
+   "id": "why",
+   "layout": "bullets",
+   "title": "Why handling injuries happen",
+   "items": [
+    "The load is too heavy, bulky, unstable or hard to grip",
+    "The task needs twisting, stooping, reaching or holding the load away from the body",
+    "Handling is repeated often with too little rest or recovery time",
+    "Floors are uneven or slippery, space is tight, or lighting is poor",
+    "People are not trained, not fit for the task, or rushing to finish"
+   ],
+   "notes": "These points map onto the factors in Schedule 1 of the UK Manual Handling Operations Regulations 1992."
+  },
+  {
+   "id": "law-uk",
+   "layout": "table",
+   "title": "UK Manual Handling Operations Regulations 1992 (reference model)",
+   "head": [
+    "Regulation",
+    "Duty in practice"
+   ],
+   "rows": [
+    [
+     "Reg. 4(1)(a)",
+     "Avoid hazardous handling so far as reasonably practicable"
+    ],
+    [
+     "Reg. 4(1)(b)(i)",
+     "Suitable and sufficient assessment of what is not avoided"
+    ],
+    [
+     "Reg. 4(1)(b)(ii)",
+     "Reduce the risk to the lowest level reasonably practicable"
+    ],
+    [
+     "Reg. 4(1)(b)(iii)",
+     "Give information on load weight and the heaviest side"
+    ],
+    [
+     "Reg. 4(2)",
+     "Review the assessment when it may no longer be valid"
+    ],
+    [
+     "Reg. 5",
+     "Employees fully and properly use the system of work"
+    ]
+   ],
+   "notes": "Source: legislation.gov.uk, SI 1992/2793, regulations 4 and 5. UK law is used here as a well-documented model; apply your national law."
+  },
+  {
+   "id": "law-eu",
+   "layout": "cards",
+   "title": "EU Directive 90/269/EEC and international standards",
+   "cards": [
+    [
+     "Article 3",
+     "Avoid manual handling with organisational measures or mechanical equipment; if not possible, reduce the risk"
+    ],
+    [
+     "Article 6",
+     "Give workers information on load weight and centre of gravity, and proper training"
+    ],
+    [
+     "ISO 11228-1:2021",
+     "Ergonomics standard giving recommended limits for lifting, lowering and carrying"
+    ],
+    [
+     "ISO 11228-2:2007",
+     "Ergonomics standard giving recommended limits for whole-body pushing and pulling"
+    ]
+   ],
+   "notes": "Sources: EUR-Lex, Council Directive 90/269/EEC; iso.org pages for ISO 11228-1:2021 and ISO 11228-2:2007."
+  },
+  {
+   "id": "law-iso",
+   "layout": "cards",
+   "title": "How manual handling fits ISO 45001",
+   "cards": [
+    [
+     "6.1.2",
+     "Identify handling hazards and assess the OH&S risks of each task"
+    ],
+    [
+     "8.1.2",
+     "Eliminate hazards and reduce risks using the hierarchy of controls"
+    ],
+    [
+     "7.2",
+     "Competence: training in safe handling and in using handling aids"
+    ],
+    [
+     "5.4",
+     "Consult and involve workers: they know which loads are hard to handle"
+    ]
+   ],
+   "notes": "Auditors look for task-specific handling assessments, training records and evidence that controls are used."
+  },
+  {
+   "id": "law-local",
+   "layout": "statement",
+   "title": "No weight in the UK law is “safe” — risk depends on the whole task",
+   "sub": "The regulations set no specific weight limit. A 10 kg load lifted often from the floor with a twist can be riskier than 20 kg lifted once at waist height. Check national law and client standards and apply the stricter rule.",
+   "notes": "HSE risk filter page: \"The law does not set specific weight limits.\" Add your country-specific references before delivering the course."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 1",
+   "q": "A worker holds a heavy valve in position while a colleague bolts it. Is this manual handling?",
+   "a": "Yes. Supporting a load by hand or bodily force is manual handling, even if the load does not move.",
+   "notes": "Discuss before revealing the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Assessing manual handling risk",
+   "num": "02"
+  },
+  {
+   "id": "tile",
+   "layout": "cards",
+   "title": "The four main risk factors (TILE)",
+   "cards": [
+    [
+     "Task",
+     "Twisting, stooping, reaching, holding away from the body, long carries, frequent repetition"
+    ],
+    [
+     "Individual",
+     "Strength, height, health, pregnancy, new or young workers, training"
+    ],
+    [
+     "Load",
+     "Heavy, bulky, unstable, sharp, hot, hard to grip, centre of gravity off-centre"
+    ],
+    [
+     "Environment",
+     "Space, uneven or slippery floors, steps, slopes, heat, cold, wind, lighting"
+    ]
+   ],
+   "notes": "Schedule 1 of MHOR 1992 lists the tasks, the loads, the working environment, individual capability and other factors such as PPE.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Four risk factors: task, individual, load and environment\"><rect x=\"60\" y=\"60\" width=\"220\" height=\"220\" rx=\"28\" fill=\"#0E2F56\"/><rect x=\"320\" y=\"60\" width=\"220\" height=\"220\" rx=\"28\" fill=\"#22B38F\"/><rect x=\"60\" y=\"320\" width=\"220\" height=\"220\" rx=\"28\" fill=\"#F5A623\"/><rect x=\"320\" y=\"320\" width=\"220\" height=\"220\" rx=\"28\" fill=\"#F28C28\"/><path d=\"M110 170 a60 60 0 1 1 60 60\" stroke=\"#FFFFFF\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M170 210 l0 40 l-34 -20 z\" fill=\"#FFFFFF\"/><circle cx=\"430\" cy=\"130\" r=\"30\" fill=\"#FFFFFF\"/><rect x=\"390\" y=\"170\" width=\"80\" height=\"80\" rx=\"24\" fill=\"#FFFFFF\"/><rect x=\"110\" y=\"380\" width=\"120\" height=\"100\" rx=\"6\" fill=\"#FFFFFF\"/><rect x=\"110\" y=\"422.0\" width=\"120\" height=\"12.0\" fill=\"#081B33\" opacity=\".25\"/><circle cx=\"430\" cy=\"400\" r=\"34\" fill=\"#FFFFFF\"/><rect x=\"350\" y=\"470\" width=\"160\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\"/></svg>"
+  },
+  {
+   "id": "task-q",
+   "layout": "bullets",
+   "title": "Questions to ask about the task",
+   "items": [
+    "Must the load be held or handled away from the trunk?",
+    "Does the task need twisting, stooping or reaching upwards?",
+    "Are there large vertical movements, e.g. floor to shoulder?",
+    "Are there long carrying distances or strenuous pushing or pulling?",
+    "Is handling frequent or prolonged, with too little rest or recovery?",
+    "Is the work rate imposed by a process, machine or deadline?"
+   ],
+   "notes": "Based on the column 2 questions in Schedule 1 of MHOR 1992 (legislation.gov.uk)."
+  },
+  {
+   "id": "load-env",
+   "layout": "table",
+   "title": "Questions about the load and the environment",
+   "head": [
+    "Factor",
+    "Ask"
+   ],
+   "rows": [
+    [
+     "Load",
+     "Is it heavy, bulky, unwieldy or difficult to grasp?"
+    ],
+    [
+     "Load",
+     "Is it unstable, or are its contents likely to shift?"
+    ],
+    [
+     "Load",
+     "Is it sharp, hot or otherwise harmful to touch?"
+    ],
+    [
+     "Environment",
+     "Are there space limits preventing good posture?"
+    ],
+    [
+     "Environment",
+     "Are floors uneven, slippery or at different levels?"
+    ],
+    [
+     "Environment",
+     "Are temperature, humidity, wind or lighting a problem?"
+    ]
+   ],
+   "notes": "Schedule 1 MHOR 1992. On outdoor sites add wind on large panels and heat stress in summer."
+  },
+  {
+   "id": "individual",
+   "layout": "cards",
+   "title": "Individual capability",
+   "cards": [
+    [
+     "Unusual demands",
+     "Does the job need unusual strength or height?"
+    ],
+    [
+     "People at risk",
+     "New or expectant mothers, young workers, new starters, recent injury or health problem"
+    ],
+    [
+     "Knowledge",
+     "Does the job need special information or training to do it safely?"
+    ],
+    [
+     "PPE and clothing",
+     "Do gloves, coveralls or breathing apparatus restrict movement or grip?"
+    ]
+   ],
+   "notes": "Schedule 1 \"Individual capability\" and \"Other factors\"; HSE risk filter page lists people especially at risk."
+  },
+  {
+   "id": "filter-intro",
+   "layout": "bullets",
+   "title": "HSE risk filters: a quick first check",
+   "items": [
+    "Filters identify low-risk tasks so effort goes to the tasks that matter",
+    "Filters exist for lifting and lowering, carrying, pushing and pulling, and seated handling",
+    "If a task is within the filter, it is usually low risk — record that",
+    "If it is outside the filter, or you are unsure, do a more detailed assessment",
+    "Filters are not safe limits and do not apply to everyone"
+   ],
+   "notes": "Source: HSE \"Simple manual handling risk filters\" (hse.gov.uk/msd) and INDG143 rev 4."
+  },
+  {
+   "id": "filter-lift",
+   "layout": "table",
+   "title": "HSE lifting and lowering filter (guideline weights)",
+   "head": [
+    "Hand height zone",
+    "Men: close / extended",
+    "Women: close / extended"
+   ],
+   "rows": [
+    [
+     "Shoulder to full reach",
+     "10 kg / 5 kg",
+     "7 kg / 3 kg"
+    ],
+    [
+     "Elbow to shoulder",
+     "20 kg / 10 kg",
+     "13 kg / 7 kg"
+    ],
+    [
+     "Knuckle to elbow",
+     "25 kg / 15 kg",
+     "16 kg / 10 kg"
+    ],
+    [
+     "Mid lower leg to knuckle",
+     "20 kg / 10 kg",
+     "13 kg / 7 kg"
+    ],
+    [
+     "Floor to mid lower leg",
+     "10 kg / 5 kg",
+     "7 kg / 3 kg"
+    ]
+   ],
+   "notes": "Source: HSE INDG143 rev 4, Figure 1. Values assume two hands, good posture, a good grip, upright torso without twisting and no more than about one lift every two minutes."
+  },
+  {
+   "id": "zones",
+   "layout": "bullets",
+   "title": "Reading the lifting filter",
+   "items": [
+    "Close means the load is held near the body; extended means arms reaching out",
+    "The highest values are between knuckle and elbow height, close to the body",
+    "If the hands move across zones, use the smallest value",
+    "Twisting, frequent lifting or team handling: do a detailed assessment",
+    "Seated handling filter: men 5 kg, women 3 kg, two hands, close to the body"
+   ],
+   "notes": "Sources: HSE risk filter page and INDG143 rev 4. More frequent than one lift every two minutes, or any torso twisting, needs a detailed assessment.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Lifting zones from floor to above shoulder, close to the body and with arms extended\"><rect x=\"330\" y=\"70\" width=\"110\" height=\"94\" rx=\"8\" fill=\"#9AA9B8\" opacity=\".9\"/><rect x=\"450\" y=\"70\" width=\"110\" height=\"94\" rx=\"8\" fill=\"#9AA9B8\" opacity=\".45\"/><rect x=\"330\" y=\"170\" width=\"110\" height=\"74\" rx=\"8\" fill=\"#F5A623\" opacity=\".9\"/><rect x=\"450\" y=\"170\" width=\"110\" height=\"74\" rx=\"8\" fill=\"#F5A623\" opacity=\".45\"/><rect x=\"330\" y=\"250\" width=\"110\" height=\"74\" rx=\"8\" fill=\"#22B38F\" opacity=\".9\"/><rect x=\"450\" y=\"250\" width=\"110\" height=\"74\" rx=\"8\" fill=\"#22B38F\" opacity=\".45\"/><rect x=\"330\" y=\"330\" width=\"110\" height=\"94\" rx=\"8\" fill=\"#F5A623\" opacity=\".9\"/><rect x=\"450\" y=\"330\" width=\"110\" height=\"94\" rx=\"8\" fill=\"#F5A623\" opacity=\".45\"/><rect x=\"330\" y=\"430\" width=\"110\" height=\"104\" rx=\"8\" fill=\"#9AA9B8\" opacity=\".9\"/><rect x=\"450\" y=\"430\" width=\"110\" height=\"104\" rx=\"8\" fill=\"#9AA9B8\" opacity=\".45\"/><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(180,540) scale(3.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><line x1=\"60\" y1=\"167\" x2=\"320\" y2=\"167\" stroke=\"#0E2F56\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/><line x1=\"60\" y1=\"247\" x2=\"320\" y2=\"247\" stroke=\"#0E2F56\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/><line x1=\"60\" y1=\"327\" x2=\"320\" y2=\"327\" stroke=\"#0E2F56\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/><line x1=\"60\" y1=\"427\" x2=\"320\" y2=\"427\" stroke=\"#0E2F56\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/></svg>"
+  },
+  {
+   "id": "filter-carry-push",
+   "layout": "table",
+   "title": "Carrying and pushing or pulling filters",
+   "head": [
+    "Filter",
+    "Low risk when"
+   ],
+   "rows": [
+    [
+     "Carrying",
+     "Load against the body, about 10 m or less without rest"
+    ],
+    [
+     "Carrying on shoulder",
+     "Filter may apply up to 20 m if no lift is needed first"
+    ],
+    [
+     "Pushing / pulling",
+     "Force by the hands, torso upright and not twisted"
+    ],
+    [
+     "Pushing / pulling",
+     "Hands between hip and shoulder height, about 20 m or less"
+    ],
+    [
+     "Any filter",
+     "Unsure, slopes, uneven floors, tight space: assess fully"
+    ]
+   ],
+   "notes": "Source: HSE \"Simple manual handling risk filters\" and INDG143 rev 4. HSE does not give push-force numbers in the filter; it uses posture and conditions."
+  },
+  {
+   "id": "tools",
+   "layout": "cards",
+   "title": "Tools for a detailed assessment",
+   "cards": [
+    [
+     "MAC tool",
+     "HSE Manual handling Assessment Charts for lifting, carrying and team handling (INDG383)"
+    ],
+    [
+     "RAPP tool",
+     "HSE Risk Assessment of Pushing and Pulling (INDG478)"
+    ],
+    [
+     "Full checklist",
+     "HSE assessment checklist based on L23 for complex tasks"
+    ],
+    [
+     "NIOSH equation",
+     "US method for lifting; NIOSH recommends a lifting index of 1.0 or lower"
+    ]
+   ],
+   "notes": "Sources: HSE INDG143 rev 4 names MAC, RAPP and the full checklists; CDC/NIOSH page on the Revised NIOSH Lifting Equation states the LI ≤ 1.0 recommendation."
+  },
+  {
+   "id": "assess-steps",
+   "layout": "steps",
+   "title": "Doing the assessment",
+   "steps": [
+    [
+     "Observe",
+     "Watch the real task with the people who do it; take photos or video"
+    ],
+    [
+     "Collect facts",
+     "Weight, distances, heights, frequency, duration, floor and space"
+    ],
+    [
+     "Evaluate",
+     "Apply the filter, then MAC, RAPP or a checklist where needed"
+    ],
+    [
+     "Record and act",
+     "Record the findings and controls; tell the workers; review on change"
+    ]
+   ],
+   "notes": "Reg. 4(2) MHOR 1992: review when there is reason to suspect the assessment is no longer valid or there has been a significant change."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 2",
+   "q": "A storeman lifts 12 kg boxes from the floor to a shelf, with a twist, 3 times a minute. Is the filter enough?",
+   "a": "No. The hands cross the floor zone, the torso twists and lifts are more frequent than one every two minutes — do a detailed assessment, for example with the MAC tool.",
+   "notes": "Ask learners which features take the task outside the filter."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Reducing the risk: avoid, aid, redesign",
+   "num": "03"
+  },
+  {
+   "id": "hierarchy",
+   "layout": "steps",
+   "title": "The order of control",
+   "steps": [
+    [
+     "Avoid",
+     "Remove the need to move the load by hand: deliver to point of use, automate, mechanise"
+    ],
+    [
+     "Assess",
+     "Assess every hazardous task that cannot be avoided"
+    ],
+    [
+     "Reduce",
+     "Use handling aids, redesign the task, improve the load and the workplace"
+    ],
+    [
+     "Inform and train",
+     "Give load weights, train people and supervise the system of work"
+    ]
+   ],
+   "notes": "Order from MHOR 1992 Reg. 4 and Directive 90/269/EEC Art. 3 and 6. Training alone is never enough.",
+   "img": "pyramid"
+  },
+  {
+   "id": "avoid",
+   "layout": "bullets",
+   "title": "Ways to avoid manual handling",
+   "items": [
+    "Deliver materials by crane, forklift or telehandler directly to the work area",
+    "Order cement and aggregates in bulk bags or ready-mix instead of small bags",
+    "Use pumps for liquids instead of carrying containers",
+    "Design valve and equipment layouts that allow mechanical lifting",
+    "Assemble components where they will be installed"
+   ],
+   "notes": "Ask: does this load need to be moved at all? Can it be moved by machine?"
+  },
+  {
+   "id": "aids",
+   "layout": "cards",
+   "title": "Mechanical handling aids",
+   "cards": [
+    [
+     "Trolleys and carts",
+     "Platform trolleys, sack trucks, drum and cylinder trolleys"
+    ],
+    [
+     "Lifting devices",
+     "Hoists, chain blocks, vacuum lifters, lift tables, jib cranes"
+    ],
+    [
+     "Pallet equipment",
+     "Pallet trucks and stackers; forklifts by licensed operators"
+    ],
+    [
+     "Conveyors and chutes",
+     "Roller conveyors and chutes for repeated movement of loads"
+    ]
+   ],
+   "notes": "HSE INDG398 \"Making the best use of lifting and handling aids\". Lifting equipment needs inspection and trained users.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Load lifted with an overhead hoist instead of by hand\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"60\" width=\"480\" height=\"20\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"80\" y=\"80\" width=\"18\" height=\"460\" fill=\"#9AA9B8\"/><rect x=\"502\" y=\"80\" width=\"18\" height=\"460\" fill=\"#9AA9B8\"/><rect x=\"270\" y=\"72\" width=\"70\" height=\"40\" rx=\"8\" fill=\"#22B38F\"/><line x1=\"305\" y1=\"112\" x2=\"305\" y2=\"300\" stroke=\"#081B33\" stroke-width=\"6\"/><path d=\"M305 300 q-18 0 -18 18 q0 18 18 18\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\"/><rect x=\"240\" y=\"336\" width=\"130\" height=\"90\" rx=\"10\" fill=\"#0E2F56\"/><ellipse cx=\"305\" cy=\"336\" rx=\"65\" ry=\"10\" fill=\"#9AA9B8\"/><g transform=\"translate(160,540) scale(1.8)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"196\" y=\"300\" width=\"18\" height=\"60\" rx=\"6\" fill=\"#081B33\"/><line x1=\"205\" y1=\"300\" x2=\"290\" y2=\"112\" stroke=\"#081B33\" stroke-width=\"3\"/></svg>"
+  },
+  {
+   "id": "aids-use",
+   "layout": "bullets",
+   "title": "Make sure handling aids are actually used",
+   "items": [
+    "Choose aids with the workers who will use them",
+    "Keep them close to where the task is done",
+    "Train people and include the aid in the method statement",
+    "Inspect and maintain them; tag and remove defective equipment",
+    "Check floors, ramps and doorways suit wheels and trolleys"
+   ],
+   "notes": "An aid stored in another building will not be used. Supervisors should check use during site walks."
+  },
+  {
+   "id": "redesign-task",
+   "layout": "cards",
+   "title": "Redesign the task",
+   "cards": [
+    [
+     "Working height",
+     "Raise loads to between knuckle and elbow height; use stands and lift tables"
+    ],
+    [
+     "Reduce reach",
+     "Remove obstacles so the load can be held close to the body"
+    ],
+    [
+     "Reduce twisting",
+     "Turn with the feet; arrange the layout so loads move in a straight line"
+    ],
+    [
+     "Pace and rest",
+     "Rotate tasks, plan breaks, avoid imposed fast work rates"
+    ]
+   ],
+   "notes": "Small layout changes often remove the worst postures at low cost."
+  },
+  {
+   "id": "redesign-load",
+   "layout": "cards",
+   "title": "Improve the load",
+   "cards": [
+    [
+     "Lighter",
+     "Ask suppliers for smaller packs or split loads into smaller parts"
+    ],
+    [
+     "Easier to grip",
+     "Handles, hand holds, lifting points and non-slip surfaces"
+    ],
+    [
+     "Stable",
+     "Secure contents; know and mark the heaviest side"
+    ],
+    [
+     "Labelled",
+     "Weight marked on the load or on the delivery documents"
+    ]
+   ],
+   "notes": "Reg. 4(1)(b)(iii) MHOR 1992 and Directive 90/269/EEC Art. 6: give information on weight and the heaviest side."
+  },
+  {
+   "id": "environment-fix",
+   "layout": "bullets",
+   "title": "Improve the working environment",
+   "items": [
+    "Clear routes and enough space to keep good posture",
+    "Even, clean, dry floors; ramps instead of steps where trolleys run",
+    "Good lighting on routes and at pick-up and set-down points",
+    "Shelter and rest in heat, cold and wind; plan heavy work for cooler hours",
+    "Good housekeeping so no one steps over materials while carrying"
+   ],
+   "notes": "Environment factors from Schedule 1 MHOR 1992. Add local climate points, e.g. summer heat in Baku or the Gulf."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 3",
+   "q": "Masons lift 25 kg cement bags from the ground all day. Name one control higher in the hierarchy than training.",
+   "a": "Avoid or reduce: use bulk bags or ready-mix, deliver pallets by machine to working height, or order smaller bags.",
+   "notes": "Accept any answer that changes the task or the load rather than the person."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Good handling technique",
+   "num": "04"
+  },
+  {
+   "id": "before",
+   "layout": "bullets",
+   "title": "Think before you lift",
+   "items": [
+    "Where is the load going? Is the route clear and the set-down place ready?",
+    "How heavy is it? Check the label or tilt one corner to test",
+    "Can a handling aid be used? Do you need help from a colleague?",
+    "Is a rest point needed on a long carry?",
+    "Are gloves needed for sharp, hot or rough surfaces?"
+   ],
+   "notes": "Based on HSE good handling technique guidance. Planning prevents most awkward lifts."
+  },
+  {
+   "id": "lift-steps",
+   "layout": "steps",
+   "title": "Lifting a load",
+   "steps": [
+    [
+     "Stable position",
+     "Feet apart, one leg slightly forward, close to the load"
+    ],
+    [
+     "Good hold",
+     "Hug the load close; grip firmly with the hands"
+    ],
+    [
+     "Good posture",
+     "Slight bend of back, hips and knees; do not stoop or fully squat"
+    ],
+    [
+     "Lift smoothly",
+     "Keep the load close to the waist, head up, no jerking"
+    ]
+   ],
+   "notes": "Based on HSE good handling technique guidance (hse.gov.uk/msd). Demonstrate with a light box.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Worker lifting a box held close to the waist with knees slightly bent\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(260,540) scale(2.3)\"><path d=\"M-18 0 L-10 -30 L-20 -58\" stroke=\"#0E2F56\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 0 L22 -30 L8 -58\" stroke=\"#0E2F56\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-30\" y=\"-130\" width=\"54\" height=\"76\" rx=\"16\" fill=\"#F28C28\" transform=\"rotate(-10 0 -90)\"/><rect x=\"-30\" y=\"-104\" width=\"54\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\" transform=\"rotate(-10 0 -90)\"/><circle cx=\"-6\" cy=\"-152\" r=\"21\" fill=\"#E0A878\"/><path d=\"M-31 -156 A25 23 0 0 1 19 -156 Z\" fill=\"#FFFFFF\"/><rect x=\"-35\" y=\"-158\" width=\"58\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/><rect x=\"14\" y=\"-100\" width=\"50\" height=\"44\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"14\" y=\"-81.52\" width=\"50\" height=\"5.279999999999999\" fill=\"#081B33\" opacity=\".25\"/><path d=\"M8 -118 L28 -70\" stroke=\"#F28C28\" stroke-width=\"13\" stroke-linecap=\"round\"/></g><path d=\"M430 250 l40 40 l70 -90\" stroke=\"#22B38F\" stroke-width=\"22\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+  },
+  {
+   "id": "during",
+   "layout": "bullets",
+   "title": "While moving the load",
+   "items": [
+    "Keep the heaviest side of the load next to the body",
+    "Avoid twisting the back or leaning sideways — turn with your feet",
+    "Look ahead, not down at the load",
+    "Keep control: move smoothly and do not rush",
+    "Do not lift more than you can easily manage"
+   ],
+   "notes": "Based on HSE good handling technique guidance."
+  },
+  {
+   "id": "setdown",
+   "layout": "cards",
+   "title": "Putting the load down",
+   "cards": [
+    [
+     "Reverse the lift",
+     "Bend the knees and hips slightly; keep the back straight"
+    ],
+    [
+     "Then adjust",
+     "Put the load down first, then slide it into the exact position"
+    ],
+    [
+     "Protect fingers",
+     "Keep fingers clear of the underside when setting down"
+    ],
+    [
+     "Shelving",
+     "Heavy items on middle shelves; light items at high and low levels"
+    ]
+   ],
+   "notes": "Putting down then adjusting is a point in HSE good handling technique guidance."
+  },
+  {
+   "id": "carrying",
+   "layout": "bullets",
+   "title": "Carrying",
+   "items": [
+    "Hold the load against the body with a clear view ahead",
+    "Keep carries short — the HSE filter assumes about 10 m without rest",
+    "Split heavy loads between two hands or two trips",
+    "Use the stairs with a free hand on the handrail, or use a hoist instead",
+    "Never carry a load that blocks your view of the floor"
+   ],
+   "notes": "Carrying filter: HSE risk filter page and INDG143 rev 4.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Worker carrying a load held against the body along a short clear route\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(220,540) scale(2.4)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"255\" y=\"300\" width=\"90\" height=\"80\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"255\" y=\"333.6\" width=\"90\" height=\"9.6\" fill=\"#081B33\" opacity=\".25\"/><path d=\"M330 540 H560\" stroke=\"#F5A623\" stroke-width=\"8\" stroke-dasharray=\"18 12\"/><path d=\"M540 520 l20 20 l-20 20\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\"/></svg>"
+  },
+  {
+   "id": "push-pull",
+   "layout": "cards",
+   "title": "Pushing and pulling",
+   "cards": [
+    [
+     "Push, not pull",
+     "Pushing usually allows better posture and a better view of the route"
+    ],
+    [
+     "Hand height",
+     "Handles between hip and shoulder height; torso upright"
+    ],
+    [
+     "Wheels and floors",
+     "Maintain castors; avoid slopes, steps, cables and soft ground"
+    ],
+    [
+     "Starting force",
+     "Starting and stopping need the most force; get help or use a powered aid"
+    ]
+   ],
+   "notes": "HSE pushing and pulling filter conditions (INDG143 rev 4). For assessment use the RAPP tool (INDG478).",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Worker pushing a loaded cart with hands between hip and shoulder height\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"250\" y=\"360\" width=\"270\" height=\"130\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"270\" y=\"290\" width=\"100\" height=\"70\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"270\" y=\"319.4\" width=\"100\" height=\"8.4\" fill=\"#081B33\" opacity=\".25\"/><rect x=\"390\" y=\"300\" width=\"110\" height=\"60\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"390\" y=\"325.2\" width=\"110\" height=\"7.199999999999999\" fill=\"#081B33\" opacity=\".25\"/><circle cx=\"290\" cy=\"515\" r=\"24\" fill=\"#081B33\"/><circle cx=\"480\" cy=\"515\" r=\"24\" fill=\"#081B33\"/><path d=\"M250 380 L215 380\" stroke=\"#9AA9B8\" stroke-width=\"12\" stroke-linecap=\"round\"/><g transform=\"translate(150,540) scale(2.2)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M190 285 L215 380\" stroke=\"#F28C28\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M70 200 H170 M150 180 L172 200 L150 220\" stroke=\"#22B38F\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "gloves",
+   "layout": "table",
+   "title": "PPE for manual handling",
+   "head": [
+    "PPE",
+    "Purpose"
+   ],
+   "rows": [
+    [
+     "Gloves",
+     "Grip and protection from cuts, abrasion, heat and cold"
+    ],
+    [
+     "Safety footwear",
+     "Protects toes from dropped loads; slip-resistant soles"
+    ],
+    [
+     "Long sleeves or arm guards",
+     "Protection from sharp edges on sheet and bars"
+    ],
+    [
+     "Check the fit",
+     "Bulky gloves or clothing can reduce grip and movement"
+    ]
+   ],
+   "notes": "Schedule 1 \"Other factors\": PPE or clothing that hinders movement or posture. PPE does not reduce the weight of the load."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 4",
+   "q": "You need to place a heavy box exactly against a wall. What is the safer way to do it?",
+   "a": "Put the box down close to the wall first, then slide it into position. Do not try to place it exactly while holding it.",
+   "notes": "Demonstrate the difference."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Typical site loads and team handling",
+   "num": "05"
+  },
+  {
+   "id": "team",
+   "layout": "bullets",
+   "title": "Team handling",
+   "items": [
+    "Use team lifts only when aids are not reasonably practicable",
+    "A team can handle less than the sum of what each member can lift alone",
+    "Choose people of similar height and capability",
+    "One person leads and gives clear commands: “ready, lift”, “stop”, “lower”",
+    "Plan the route and the set-down point before lifting"
+   ],
+   "notes": "HSE filter: team handling needs a detailed assessment; the MAC tool includes a team handling section.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Two workers carrying a pipe together at the same height\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"330\" width=\"440\" height=\"34\" rx=\"17\" fill=\"#9AA9B8\"/><ellipse cx=\"80\" cy=\"347\" rx=\"10\" ry=\"17\" fill=\"#081B33\"/><g transform=\"translate(170,540) scale(2.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(430,540) scale(2.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "pipes",
+   "layout": "cards",
+   "title": "Pipes, bars and long loads",
+   "cards": [
+    [
+     "Plan the route",
+     "Check corners, doors, people and overhead obstructions"
+    ],
+    [
+     "Lift together",
+     "Carry on the same shoulder or at the same height and walk in step"
+    ],
+    [
+     "Long loads",
+     "Use pipe trolleys, rollers or lifting equipment rather than many people"
+    ],
+    [
+     "Ends",
+     "Watch the ends of long loads when turning; use a banksman in busy areas"
+    ]
+   ],
+   "notes": "Long loads create swing hazards to people nearby."
+  },
+  {
+   "id": "drums",
+   "layout": "cards",
+   "title": "Drums, containers and liquids",
+   "cards": [
+    [
+     "Drums",
+     "Use drum trolleys, lifters or pallet trucks; do not lift full drums by hand"
+    ],
+    [
+     "Containers",
+     "Close lids; liquids shift and make the load unstable"
+    ],
+    [
+     "Pumps",
+     "Decant with drum pumps rather than tipping or carrying"
+    ],
+    [
+     "Chemicals",
+     "Check the safety data sheet for handling and spill precautions"
+    ]
+   ],
+   "notes": "Unstable contents are a Schedule 1 load factor."
+  },
+  {
+   "id": "cylinders",
+   "layout": "bullets",
+   "title": "Gas cylinders",
+   "items": [
+    "Move cylinders on a purpose-made cylinder trolley with the cylinder secured",
+    "Keep the valve protected with its cap or guard during transport",
+    "Never lift a cylinder by its valve or valve cap",
+    "Do not drop cylinders or let them strike each other",
+    "Secure cylinders upright when in storage or use"
+   ],
+   "notes": "General good practice; follow the gas supplier's handling instructions.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Gas cylinder moved on a cylinder trolley\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"300\" y=\"190\" width=\"18\" height=\"350\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"330\" y=\"210\" width=\"90\" height=\"300\" rx=\"40\" fill=\"#22B38F\"/><rect x=\"355\" y=\"175\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#081B33\"/><path d=\"M318 260 H330 M318 440 H330\" stroke=\"#081B33\" stroke-width=\"10\"/><circle cx=\"330\" cy=\"520\" r=\"22\" fill=\"#081B33\"/><circle cx=\"440\" cy=\"520\" r=\"22\" fill=\"#081B33\"/><rect x=\"300\" y=\"505\" width=\"150\" height=\"12\" fill=\"#9AA9B8\"/><g transform=\"translate(170,540) scale(2.2)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M210 290 L300 200\" stroke=\"#F28C28\" stroke-width=\"14\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "valves",
+   "layout": "cards",
+   "title": "Valves, flanges and plant parts",
+   "cards": [
+    [
+     "Weight first",
+     "Check the weight on the datasheet or nameplate before handling"
+    ],
+    [
+     "Lifting points",
+     "Use designed lifting points and lifting equipment for heavy items"
+    ],
+    [
+     "Awkward spaces",
+     "Plan access in pipe racks and pits; avoid holding loads at arm's length"
+    ],
+    [
+     "Hand wheels",
+     "Use valve keys or actuators for stiff valves instead of jerking the wheel"
+    ]
+   ],
+   "notes": "Holding loads away from the trunk and forceful exertion are key task risk factors."
+  },
+  {
+   "id": "site-hot",
+   "layout": "bullets",
+   "title": "Weather and site conditions",
+   "items": [
+    "Heat increases fatigue: plan heavy tasks for cooler hours and give water and rest",
+    "Cold reduces grip and dexterity: wear suitable gloves and warm up",
+    "Wind makes sheets and panels act like sails: use tag lines or stop the task",
+    "Mud, rain and slopes: improve the route or use mechanical handling"
+   ],
+   "notes": "Environment factors in Schedule 1 MHOR 1992 include temperature, humidity and ventilation."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 5",
+   "q": "Four workers want to carry a 6 m steel pipe through a busy laydown yard. What should happen first?",
+   "a": "Consider mechanical handling first. If a team lift is still needed, plan the route, choose one leader for commands and clear the area.",
+   "notes": "Discuss why team handling needs a detailed assessment."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — Health, reporting and supervision",
+   "num": "06"
+  },
+  {
+   "id": "symptoms",
+   "layout": "cards",
+   "title": "Report early signs",
+   "cards": [
+    [
+     "Signs",
+     "Pain, stiffness, tingling or numbness in the back, neck, shoulders, arms or hands"
+    ],
+    [
+     "Why early",
+     "Early reporting allows the task to be changed before the injury is permanent"
+    ],
+    [
+     "What to do",
+     "Tell your supervisor; use the occupational health service if there is one"
+    ],
+    [
+     "Return to work",
+     "After injury the task may need adjusting while the person recovers"
+    ]
+   ],
+   "notes": "Encourage reporting without blame."
+  },
+  {
+   "id": "employees",
+   "layout": "bullets",
+   "title": "Your duties as a worker",
+   "items": [
+    "Follow the safe system of work and use the handling aids provided",
+    "Tell your supervisor about loads or tasks that are difficult",
+    "Do not attempt a lift you think is too heavy — ask for help or an aid",
+    "Report injuries, near misses and damaged handling equipment",
+    "Take part in training and in assessments of your tasks"
+   ],
+   "notes": "Reg. 5 MHOR 1992 requires full and proper use of the system of work. Workers also have general duties under national law."
+  },
+  {
+   "id": "supervisor",
+   "layout": "bullets",
+   "title": "The supervisor's role",
+   "items": [
+    "Make sure each handling task has an assessment and agreed controls",
+    "Check aids are available, working and used",
+    "Watch for stooping, twisting, overreaching and rushing; correct it",
+    "Rotate repetitive tasks and plan rest in heat",
+    "Act on complaints of discomfort and review the task"
+   ],
+   "notes": "Supervisors turn the assessment into daily practice."
+  },
+  {
+   "id": "records",
+   "layout": "table",
+   "title": "Records an auditor will ask for",
+   "head": [
+    "Record",
+    "Purpose"
+   ],
+   "rows": [
+    [
+     "Manual handling assessments",
+     "Show tasks were assessed and controls chosen"
+    ],
+    [
+     "Method statements and toolbox talks",
+     "Show controls were communicated"
+    ],
+    [
+     "Training records",
+     "Show workers were trained in handling and aids"
+    ],
+    [
+     "Inspection of handling aids",
+     "Show equipment is safe to use"
+    ],
+    [
+     "Incident and ill-health reports",
+     "Show trends and drive review of tasks"
+    ]
+   ],
+   "notes": "These records support ISO 45001 clauses 6.1.2, 7.2, 8.1.2 and 9.1."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 6",
+   "q": "A worker says her shoulder aches after a week of loading shelves above head height. What should the supervisor do?",
+   "a": "Take the report seriously, review the task (lower the storage height, add a step platform or rotate work) and refer her to occupational health if available.",
+   "notes": "Early action prevents long-term injury."
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Golden rules for manual handling",
+   "items": [
+    "Avoid manual handling if a machine can do it",
+    "Assess the task, the load, the place and the person",
+    "Use the handling aid provided",
+    "Plan the route and the set-down point",
+    "Keep the load close to the waist",
+    "Do not twist — turn with your feet",
+    "Ask for help with heavy or awkward loads",
+    "Report pain early"
+   ],
+   "notes": "Summarise the course with the golden rules."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Change the job before you ask the body to cope",
+   "sub": "Avoid the handling, use aids and redesign tasks first. Good technique protects you, but it does not make a poorly designed task safe.",
+   "notes": "Key message of the course."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you — lift smart, stay healthy",
+   "sub": "Open the Exam tab to start your 20-question final exam.",
+   "notes": "Close the session and open the exam."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "Which definition of manual handling is correct?",
+   "o": [
+    "Lifting loads over 25 kg only",
+    "Any work with hand tools",
+    "Transporting or supporting a load by hand or bodily force",
+    "Moving loads with a forklift"
+   ],
+   "a": 2,
+   "why": "Manual handling covers lifting, lowering, pushing, pulling, carrying, moving and supporting a load by hand or bodily force."
+  },
+  {
+   "part": 1,
+   "q": "Which of these activities is manual handling?",
+   "o": [
+    "Pushing a loaded trolley across the workshop",
+    "Driving a telehandler",
+    "Operating an overhead crane by remote control",
+    "Reading a valve datasheet"
+   ],
+   "a": 0,
+   "why": "Pushing and pulling a load by bodily force are manual handling."
+  },
+  {
+   "part": 1,
+   "q": "Which part of the body is most often linked with manual handling injuries?",
+   "o": [
+    "The eyes",
+    "The ears",
+    "The lungs",
+    "The lower back"
+   ],
+   "a": 3,
+   "why": "Back injuries, especially in the lower back, are among the most common handling injuries; upper limbs are also affected."
+  },
+  {
+   "part": 1,
+   "q": "Why are many handling injuries described as cumulative?",
+   "o": [
+    "They only affect older workers",
+    "They build up over time from repeated handling",
+    "They are always caused by one heavy lift",
+    "They are caused by chemicals"
+   ],
+   "a": 1,
+   "why": "Many musculoskeletal disorders develop gradually from repeated strain, not from a single event."
+  },
+  {
+   "part": 1,
+   "q": "Under UK MHOR 1992, what is the employer's first duty for hazardous manual handling?",
+   "o": [
+    "Provide back belts",
+    "Avoid the need for it so far as reasonably practicable",
+    "Train all workers in lifting technique",
+    "Set a 25 kg weight limit"
+   ],
+   "a": 1,
+   "why": "Regulation 4(1)(a) requires avoiding hazardous manual handling so far as reasonably practicable."
+  },
+  {
+   "part": 1,
+   "q": "What does the UK Manual Handling Operations Regulations 1992 say about weight limits?",
+   "o": [
+    "Men may lift up to 25 kg",
+    "No load above 20 kg may be lifted",
+    "Women may lift up to 10 kg",
+    "They set no specific weight limit"
+   ],
+   "a": 3,
+   "why": "The regulations set no specific weight limits; risk depends on the whole task. HSE filters are guidance only."
+  },
+  {
+   "part": 1,
+   "q": "Which information must workers be given about loads under MHOR 1992 Reg. 4 and Directive 90/269/EEC?",
+   "o": [
+    "The weight and the heaviest side or centre of gravity",
+    "The supplier's price",
+    "The date of manufacture",
+    "The colour code of the packaging"
+   ],
+   "a": 0,
+   "why": "Employers must give information on the weight of the load and the heaviest side where the centre of gravity is off-centre."
+  },
+  {
+   "part": 1,
+   "q": "What is the employee's duty under Reg. 5 of MHOR 1992?",
+   "o": [
+    "To carry out the risk assessment",
+    "To buy their own handling aids",
+    "To make full and proper use of the system of work provided",
+    "To refuse all lifting"
+   ],
+   "a": 2,
+   "why": "Regulation 5 requires employees to make full and proper use of any system of work provided by the employer."
+  },
+  {
+   "part": 1,
+   "q": "Which ISO standard gives recommended limits for lifting, lowering and carrying?",
+   "o": [
+    "ISO 9001",
+    "ISO 14001",
+    "ISO 19011",
+    "ISO 11228-1"
+   ],
+   "a": 3,
+   "why": "ISO 11228-1 (Ergonomics — Manual handling — Part 1) covers lifting, lowering and carrying; Part 2 covers pushing and pulling."
+  },
+  {
+   "part": 2,
+   "q": "What do the letters TILE stand for in manual handling assessment?",
+   "o": [
+    "Time, Injury, Load, Equipment",
+    "Training, Inspection, Lifting, Emergency",
+    "Task, Individual, Load, Environment",
+    "Task, Instruction, Lever, Effort"
+   ],
+   "a": 2,
+   "why": "TILE groups the risk factors: task, individual capability, load and working environment."
+  },
+  {
+   "part": 2,
+   "q": "Which is a TASK risk factor?",
+   "o": [
+    "A slippery floor",
+    "Twisting while holding the load",
+    "A load with sharp edges",
+    "Poor lighting"
+   ],
+   "a": 1,
+   "why": "Twisting, stooping, reaching and holding the load away from the body are task factors."
+  },
+  {
+   "part": 2,
+   "q": "Which is an ENVIRONMENT risk factor?",
+   "o": [
+    "Uneven floors and steps",
+    "A load that is difficult to grasp",
+    "A worker who is new to the job",
+    "Frequent repetition"
+   ],
+   "a": 0,
+   "why": "Floors, space, levels, temperature and lighting are environment factors."
+  },
+  {
+   "part": 2,
+   "q": "In the HSE lifting filter, in which zone are the guideline weights highest?",
+   "o": [
+    "Above shoulder height",
+    "Floor to mid lower leg",
+    "Between knuckle and elbow height, close to the body",
+    "At arm's length at shoulder height"
+   ],
+   "a": 2,
+   "why": "The filter values are highest between knuckle and elbow height with the load held close to the body."
+  },
+  {
+   "part": 2,
+   "q": "What is the HSE filter guideline weight for a man lifting close to the body between knuckle and elbow height?",
+   "o": [
+    "25 kg",
+    "10 kg",
+    "16 kg",
+    "20 kg"
+   ],
+   "a": 0,
+   "why": "HSE INDG143 Figure 1 gives 25 kg for men (16 kg for women) in that zone, close to the body."
+  },
+  {
+   "part": 2,
+   "q": "What happens to the filter value when the load is held with the arms extended?",
+   "o": [
+    "It increases",
+    "It stays the same",
+    "The filter no longer applies to any task",
+    "It is reduced"
+   ],
+   "a": 3,
+   "why": "Filter values are lower when handling is done with arms extended, or at high or low levels."
+  },
+  {
+   "part": 2,
+   "q": "When does the HSE lifting filter say a more detailed assessment is needed?",
+   "o": [
+    "Whenever the load is in a box",
+    "When lifts are more frequent than about one every two minutes",
+    "Only when the load exceeds 50 kg",
+    "Only for female workers"
+   ],
+   "a": 1,
+   "why": "More frequent handling, torso twisting, team handling or hands outside the zones all need a more detailed assessment."
+  },
+  {
+   "part": 2,
+   "q": "The HSE carrying filter assumes the load is carried about how far without resting?",
+   "o": [
+    "2 m",
+    "10 m",
+    "50 m",
+    "100 m"
+   ],
+   "a": 1,
+   "why": "The carrying filter applies when the load is held against the body and carried no further than about 10 m without resting."
+  },
+  {
+   "part": 2,
+   "q": "Which HSE tool is designed for assessing pushing and pulling?",
+   "o": [
+    "MAC",
+    "COSHH",
+    "HAZOP",
+    "RAPP"
+   ],
+   "a": 3,
+   "why": "RAPP (Risk Assessment of Pushing and Pulling, INDG478) assesses pushing and pulling tasks."
+  },
+  {
+   "part": 2,
+   "q": "When must a manual handling assessment be reviewed?",
+   "o": [
+    "When there is reason to think it is no longer valid or there is a significant change",
+    "Only every five years",
+    "Only after a fatality",
+    "Never, once signed"
+   ],
+   "a": 0,
+   "why": "MHOR 1992 Reg. 4(2) requires review when the assessment may no longer be valid or the work has changed significantly."
+  },
+  {
+   "part": 3,
+   "q": "Which control is highest in the order of control for manual handling?",
+   "o": [
+    "Training in lifting technique",
+    "Issuing gloves",
+    "Avoiding the manual handling altogether",
+    "Putting up posters"
+   ],
+   "a": 2,
+   "why": "Avoiding the manual handling comes first; training and PPE support other controls but do not replace them."
+  },
+  {
+   "part": 3,
+   "q": "Which is an example of avoiding manual handling of cement?",
+   "o": [
+    "Training masons to lift faster",
+    "Giving masons back belts",
+    "Stacking bags higher",
+    "Using ready-mix or bulk bags delivered by machine"
+   ],
+   "a": 3,
+   "why": "Changing the supply method removes the need to lift many individual bags by hand."
+  },
+  {
+   "part": 3,
+   "q": "Which is a mechanical handling aid?",
+   "o": [
+    "A toolbox talk",
+    "A warning sign",
+    "A vacuum lifter",
+    "A safety helmet"
+   ],
+   "a": 2,
+   "why": "Vacuum lifters, hoists, trolleys and lift tables reduce the force needed from the worker."
+  },
+  {
+   "part": 3,
+   "q": "A trolley is available but workers still carry loads by hand. What is the most likely fix?",
+   "o": [
+    "Discipline the workers immediately",
+    "Check that the trolley is suitable, nearby and the route allows its use",
+    "Remove the trolley",
+    "Increase the load weight"
+   ],
+   "a": 1,
+   "why": "Aids are used when they suit the task, are close at hand, and floors and doorways allow them."
+  },
+  {
+   "part": 3,
+   "q": "What is the best height for regularly handled loads?",
+   "o": [
+    "Between knuckle and elbow height",
+    "On the floor",
+    "Above shoulder height",
+    "At full reach"
+   ],
+   "a": 0,
+   "why": "Loads at about knuckle to elbow height can be handled with the least stooping or reaching."
+  },
+  {
+   "part": 3,
+   "q": "Which change reduces twisting in a repetitive task?",
+   "o": [
+    "Increasing the work rate",
+    "Adding more shelves at floor level",
+    "Arranging the layout so loads move in a straight line",
+    "Using heavier containers"
+   ],
+   "a": 2,
+   "why": "A straight-line layout and turning with the feet reduce twisting of the torso."
+  },
+  {
+   "part": 3,
+   "q": "Which improvement to the LOAD reduces risk?",
+   "o": [
+    "Adding hand holds and marking the weight",
+    "Removing handles to save space",
+    "Filling containers to the top with loose liquid",
+    "Wrapping it in slippery film"
+   ],
+   "a": 0,
+   "why": "Handles, hand holds and marked weights make loads easier and safer to handle."
+  },
+  {
+   "part": 3,
+   "q": "Which is an organisational measure to reduce handling risk?",
+   "o": [
+    "Longer shifts",
+    "Removing rest areas",
+    "Faster conveyor speeds",
+    "Job rotation and planned rest breaks"
+   ],
+   "a": 3,
+   "why": "Rotating tasks and planning rest reduce fatigue and cumulative strain."
+  },
+  {
+   "part": 3,
+   "q": "Why should handling aids be inspected and maintained?",
+   "o": [
+    "To meet the colour scheme",
+    "Defective aids can fail or need more force, increasing risk",
+    "Because they are expensive",
+    "Inspection is only needed for cranes"
+   ],
+   "a": 1,
+   "why": "Worn wheels or damaged lifters increase the force needed or can fail; defective aids must be removed."
+  },
+  {
+   "part": 3,
+   "q": "Training in lifting technique is best described as:",
+   "o": [
+    "The only control needed",
+    "A support to other controls, not a replacement for them",
+    "Unnecessary if a trolley exists",
+    "Required only for office workers"
+   ],
+   "a": 1,
+   "why": "Training supports the system of work but does not make a poorly designed task safe."
+  },
+  {
+   "part": 4,
+   "q": "What should you do before lifting a load?",
+   "o": [
+    "Lift quickly to test it",
+    "Hold your breath and twist",
+    "Ask someone to throw it to you",
+    "Plan the route, check the weight and the set-down place"
+   ],
+   "a": 3,
+   "why": "Thinking before lifting — route, weight, aids, help and set-down point — prevents awkward handling."
+  },
+  {
+   "part": 4,
+   "q": "Which foot position is recommended when lifting?",
+   "o": [
+    "Feet apart with one leg slightly forward",
+    "Feet together",
+    "Standing on one leg",
+    "Feet as far from the load as possible"
+   ],
+   "a": 0,
+   "why": "A stable base with feet apart and one leg slightly forward helps balance."
+  },
+  {
+   "part": 4,
+   "q": "Which starting posture is preferred for a lift from low level?",
+   "o": [
+    "Fully stooped with straight legs",
+    "Fully squatted with knees fully bent",
+    "Slight bending of the back, hips and knees",
+    "Leaning sideways"
+   ],
+   "a": 2,
+   "why": "A slight bend of back, hips and knees is preferred to full stooping or a full squat."
+  },
+  {
+   "part": 4,
+   "q": "Where should the load be held while moving?",
+   "o": [
+    "At arm's length",
+    "Above the head",
+    "On one side away from the body",
+    "Close to the waist"
+   ],
+   "a": 3,
+   "why": "Keeping the load close to the waist reduces the strain on the back."
+  },
+  {
+   "part": 4,
+   "q": "How should you change direction while carrying a load?",
+   "o": [
+    "Twist from the waist",
+    "Lean sideways",
+    "Turn by moving your feet",
+    "Throw the load"
+   ],
+   "a": 2,
+   "why": "Turning with the feet avoids twisting the back under load."
+  },
+  {
+   "part": 4,
+   "q": "Where should you look while lifting and carrying?",
+   "o": [
+    "Down at the load",
+    "Ahead, with the head up",
+    "Behind you",
+    "At the ceiling"
+   ],
+   "a": 1,
+   "why": "Keeping the head up and looking ahead helps posture and lets you see the route."
+  },
+  {
+   "part": 4,
+   "q": "What is the safest way to position a heavy load precisely?",
+   "o": [
+    "Put it down first, then slide it into position",
+    "Hold it at arm's length while adjusting",
+    "Drop it near the spot",
+    "Twist while lowering"
+   ],
+   "a": 0,
+   "why": "Putting the load down and then adjusting avoids holding the weight in a poor posture."
+  },
+  {
+   "part": 4,
+   "q": "Why is pushing usually preferred to pulling?",
+   "o": [
+    "Pulling is forbidden by law",
+    "Pushing needs no effort",
+    "Pushing usually allows better posture and a view of the route",
+    "Pulling uses machines"
+   ],
+   "a": 2,
+   "why": "Pushing usually allows an upright posture and a clear view; pulling often means walking backwards and twisting."
+  },
+  {
+   "part": 4,
+   "q": "When pushing a trolley, when is the force usually highest?",
+   "o": [
+    "When starting and stopping",
+    "At constant speed on a level floor",
+    "When the trolley is empty",
+    "When the wheels are maintained"
+   ],
+   "a": 0,
+   "why": "Starting and stopping a load need the most force; well-maintained wheels and level floors help."
+  },
+  {
+   "part": 4,
+   "q": "Which statement about gloves for manual handling is correct?",
+   "o": [
+    "Gloves reduce the weight of the load",
+    "Thicker gloves are always better",
+    "Gloves are never needed",
+    "Gloves should give grip and protection without restricting movement"
+   ],
+   "a": 3,
+   "why": "Gloves protect and help grip but bulky or poorly fitting gloves can reduce dexterity and grip."
+  },
+  {
+   "part": 5,
+   "q": "What is true about team handling?",
+   "o": [
+    "A team can always lift the sum of each person's capacity",
+    "A team can handle less than the sum of what each member can lift alone",
+    "Team lifts need no planning",
+    "Any number of people can share any load"
+   ],
+   "a": 1,
+   "why": "Team members cannot share the load perfectly, so team capacity is less than the sum of individual capacities."
+  },
+  {
+   "part": 5,
+   "q": "In a team lift, who should give the commands?",
+   "o": [
+    "Everyone at once",
+    "One nominated leader",
+    "The heaviest person",
+    "Nobody — just lift"
+   ],
+   "a": 1,
+   "why": "One leader gives clear commands so the team lifts, moves and lowers together."
+  },
+  {
+   "part": 5,
+   "q": "How should team members be chosen for a team lift?",
+   "o": [
+    "As different in height as possible",
+    "Only new starters",
+    "Whoever is nearest, regardless of fitness",
+    "Similar height and capability"
+   ],
+   "a": 3,
+   "why": "Similar height and capability help share the load evenly."
+  },
+  {
+   "part": 5,
+   "q": "How should a full gas cylinder be moved across the site?",
+   "o": [
+    "On a cylinder trolley with the cylinder secured",
+    "Rolled on its side",
+    "Carried by the valve",
+    "Dragged by the cap"
+   ],
+   "a": 0,
+   "why": "A purpose-made trolley with the cylinder secured protects the worker and the valve."
+  },
+  {
+   "part": 5,
+   "q": "Why are liquid-filled containers difficult to handle?",
+   "o": [
+    "They are always light",
+    "They cannot be labelled",
+    "The contents can shift and make the load unstable",
+    "They are always hot"
+   ],
+   "a": 2,
+   "why": "Moving contents shift the centre of gravity, making the load unstable."
+  },
+  {
+   "part": 5,
+   "q": "What should you check first before handling a valve or flange?",
+   "o": [
+    "Its colour",
+    "The supplier's address",
+    "The date of the drawing",
+    "Its weight from the nameplate or datasheet"
+   ],
+   "a": 3,
+   "why": "Knowing the weight lets you decide whether lifting equipment or help is needed."
+  },
+  {
+   "part": 5,
+   "q": "Why does strong wind increase the risk of handling sheets and panels?",
+   "o": [
+    "Wind makes them lighter",
+    "Wind cools the worker",
+    "Large surfaces catch the wind and can pull the worker off balance",
+    "Wind has no effect"
+   ],
+   "a": 2,
+   "why": "Large flat loads act like sails; use tag lines, mechanical aids or stop the task."
+  },
+  {
+   "part": 5,
+   "q": "How does hot weather affect manual handling risk?",
+   "o": [
+    "It reduces risk because muscles are warm",
+    "It increases fatigue and dehydration, so rest and water must be planned",
+    "It has no effect",
+    "It only affects office work"
+   ],
+   "a": 1,
+   "why": "Heat increases fatigue; plan heavy work for cooler hours with water and rest."
+  },
+  {
+   "part": 6,
+   "q": "Which of these is an early sign of a musculoskeletal problem that should be reported?",
+   "o": [
+    "Tingling or numbness in the hands",
+    "Feeling hungry",
+    "A sunny day",
+    "A new pair of boots"
+   ],
+   "a": 0,
+   "why": "Pain, stiffness, tingling and numbness are early signs that should be reported."
+  },
+  {
+   "part": 6,
+   "q": "Why is early reporting of discomfort important?",
+   "o": [
+    "It creates paperwork",
+    "It is needed only for insurance",
+    "The task can be changed before the injury becomes serious or permanent",
+    "It stops all work on site"
+   ],
+   "a": 2,
+   "why": "Early reporting lets the employer adjust the task and prevent lasting harm."
+  },
+  {
+   "part": 6,
+   "q": "What should a worker do if a load seems too heavy?",
+   "o": [
+    "Stop, ask for help or a handling aid",
+    "Lift it quickly",
+    "Drag it",
+    "Lift it and twist"
+   ],
+   "a": 0,
+   "why": "Workers should not attempt lifts they think are too heavy; they should ask for help or an aid."
+  },
+  {
+   "part": 6,
+   "q": "Which is part of the supervisor's role?",
+   "o": [
+    "Ignoring complaints of discomfort",
+    "Doing all lifting personally",
+    "Removing handling aids to save time",
+    "Checking aids are available and used, and correcting poor postures"
+   ],
+   "a": 3,
+   "why": "Supervisors make the assessment work in practice: aids used, postures corrected, tasks reviewed."
+  },
+  {
+   "part": 6,
+   "q": "Which record shows that a manual handling task was assessed?",
+   "o": [
+    "The canteen menu",
+    "The manual handling risk assessment",
+    "The car park plan",
+    "The supplier invoice"
+   ],
+   "a": 1,
+   "why": "The assessment records the findings and controls chosen for the task."
+  },
+  {
+   "part": 6,
+   "q": "Which ISO 45001 clause covers competence and training records?",
+   "o": [
+    "4.1",
+    "7.2",
+    "10.3",
+    "6.2"
+   ],
+   "a": 1,
+   "why": "Clause 7.2 covers competence, including training and keeping evidence of it."
+  },
+  {
+   "part": 6,
+   "q": "What should happen after a worker returns from a back injury?",
+   "o": [
+    "They return to the same task with no review",
+    "They must lift heavier loads to build strength",
+    "They are excluded from all work",
+    "The task may be adjusted while they recover"
+   ],
+   "a": 3,
+   "why": "Returning workers may need temporary adjustments; the task assessment should consider them."
+  }
+ ]
+}
