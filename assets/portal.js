@@ -4,6 +4,7 @@
   var STATUS = ["Received", "Under review", "Quote sent", "Inspector assigned", "Scheduled", "Inspection done", "Report ready", "Closed"];
   var T = {
     en: {
+      fContact: "Site contact person and phone", fContactH: "The person who will meet the inspector and arrange the pass on the day of the visit.", fAccessB: "Site access is the client's responsibility.", fAccess: "I confirm that we will arrange unhindered access for the inspector: gate pass, site induction, any permits and escort required by the site, and a site representative during the visit. If the inspector cannot enter or work on site for reasons on our side, the visit is charged as carried out.", fHasKey: "I already have an access key from an earlier request", accH: "Site access is arranged by the client", acc: "A mandatory condition: the client arranges unhindered access for our inspector — gate pass, site induction, permits and escort required by the site, and a site representative during the visit. If the inspector cannot enter or work on site for reasons on the client's side, the visit is charged as carried out.", e_access: "Please confirm that you will arrange site access.",
       navHome: "Home", navInsp: "On-site inspection", navPortal: "Client portal", navContact: "Contact",
       // inspection page
       kick: "New service", h1: "On-site HSE and QA/QC inspections, ordered online",
@@ -60,6 +61,7 @@
       e: { email: "Please enter a valid e-mail.", missing: "Please fill in all required fields.", consent: "Please confirm the data consent.", key_needed: "This e-mail already has requests. Enter your access key (field below) to add a new one.", login: "E-mail or access key is not correct.", rate: "Too many attempts. Please try again in an hour.", big: "A file is larger than 5 MB.", net: "Connection problem. Please try again or write to info@qhseexpert.com.", other: "Something went wrong. Please write to info@qhseexpert.com." }
     },
     az: {
+      fContact: "Obyektdə əlaqə şəxsi və telefonu", fContactH: "Səfər günü inspektoru qarşılayacaq və buraxılışı təşkil edəcək şəxs.", fAccessB: "Obyektə giriş sifarişçinin məsuliyyətidir.", fAccess: "Təsdiq edirəm ki, inspektor üçün maneəsiz girişi təşkil edəcəyik: buraxılış, obyekt üzrə giriş təlimatı, obyektin tələb etdiyi icazələr və müşayiət, səfər zamanı obyekt nümayəndəsi. İnspektor bizdən asılı səbəblərə görə obyektə daxil ola və ya işləyə bilməsə, səfər icra olunmuş kimi ödənilir.", fHasKey: "Əvvəlki sorğudan giriş açarım artıq var", accH: "Obyektə girişi sifarişçi təşkil edir", acc: "Məcburi şərt: sifarişçi inspektorumuz üçün maneəsiz girişi təşkil edir — buraxılış, obyekt üzrə giriş təlimatı, obyektin tələb etdiyi icazələr və müşayiət, səfər zamanı obyekt nümayəndəsi. İnspektor sifarişçidən asılı səbəblərə görə obyektə daxil ola və ya işləyə bilməsə, səfər icra olunmuş kimi ödənilir.", e_access: "Obyektə girişi təşkil edəcəyinizi təsdiqləyin.",
       navHome: "Ana səhifə", navInsp: "Obyektdə yoxlama", navPortal: "Müştəri kabineti", navContact: "Əlaqə",
       kick: "Yeni xidmət", h1: "Obyektdə SƏTƏM və QA/QC yoxlamaları — onlayn sifariş",
       lead: "Obyektdən uzaqsınız, amma orada peşəkar gözə ehtiyacınız var. Yoxlamanı onlayn sifariş edin: yoxlanılmış SƏTƏM və ya QA/QC mütəxəssisi obyektə gəlir, razılaşdırılmış yoxlama siyahısı üzrə yoxlayır, vaxt qeydli foto sübutlar toplayır, siz isə imzalı hesabatı müştəri kabinetində alırsınız.",
@@ -114,6 +116,7 @@
       e: { email: "Düzgün e-poçt daxil edin.", missing: "Bütün məcburi xanaları doldurun.", consent: "Məlumatların istifadəsinə razılığı təsdiqləyin.", key_needed: "Bu e-poçtla artıq sorğular var. Yeni sorğu üçün giriş açarınızı aşağıdakı xanaya daxil edin.", login: "E-poçt və ya giriş açarı yanlışdır.", rate: "Çox cəhd edildi. Bir saatdan sonra yenidən yoxlayın.", big: "Fayllardan biri 5 MB-dan böyükdür.", net: "Bağlantı problemi. Yenidən cəhd edin və ya info@qhseexpert.com ünvanına yazın.", other: "Xəta baş verdi. info@qhseexpert.com ünvanına yazın." }
     },
     ru: {
+      fContact: "Контактное лицо на объекте и телефон", fContactH: "Человек, который встретит инспектора и оформит пропуск в день выезда.", fAccessB: "Доступ на объект обеспечивает заказчик.", fAccess: "Подтверждаю, что мы обеспечим инспектору беспрепятственный доступ: пропуск, вводный инструктаж на объекте, необходимые наряды-допуски и сопровождение по правилам объекта, а также представителя объекта во время визита. Если инспектор не сможет попасть на объект или работать там по причинам на нашей стороне, выезд оплачивается как выполненный.", fHasKey: "У меня уже есть ключ доступа после прошлой заявки", accH: "Доступ на объект обеспечивает заказчик", acc: "Обязательное условие: заказчик обеспечивает нашему инспектору беспрепятственный доступ — пропуск, вводный инструктаж на объекте, наряды-допуски и сопровождение по правилам объекта, представителя объекта во время визита. Если инспектор не сможет попасть на объект или работать там по причинам на стороне заказчика, выезд оплачивается как выполненный.", e_access: "Подтвердите, что вы обеспечите доступ на объект.",
       navHome: "Главная", navInsp: "Инспекция объекта", navPortal: "Кабинет клиента", navContact: "Контакты",
       kick: "Новая услуга", h1: "Инспекции HSE и QA/QC на объекте — заказ онлайн",
       lead: "Вы далеко от объекта, но вам нужен там взгляд профессионала. Закажите инспекцию онлайн: проверенный специалист HSE или QA/QC приезжает на объект, проверяет его по согласованному чек-листу, собирает фотодоказательства с отметкой времени, а вы получаете подписанный отчёт в кабинете клиента.",
@@ -217,6 +220,9 @@
     if (saved.email) { $("#f-email").value = saved.email; $("#l-email").value = saved.email; }
     if (saved.key) { $("#f-key").value = saved.key; $("#l-key").value = saved.key; }
 
+    var hk = $("#f-haskey"), kw = $("#keywrap");
+    function syncKey() { kw.hidden = !hk.checked; }
+    if (saved.key) hk.checked = true; syncKey(); hk.addEventListener("change", syncKey);
     function readFiles(list) {
       var files = Array.prototype.slice.call(list || [], 0, 3);
       return Promise.all(files.map(function (f) {
@@ -233,14 +239,16 @@
       var d = {
         action: "insp_new", hp: f.elements.website.value, name: f.elements.name.value, company: f.elements.company.value, email: f.elements.email.value.trim(), phone: f.elements.phone.value,
         country: f.elements.country.value, city: f.elements.city.value, site: f.elements.site.value, type: f.elements.type.value, std: f.elements.std.value, date: f.elements.date.value,
-        urgency: f.elements.urgency.value, lang: f.elements.lang.value, desc: f.elements.desc.value, key: f.elements.key.value.trim(), consent: f.elements.consent.checked
+        urgency: f.elements.urgency.value, contact: f.elements.contact.value.trim(), lang: f.elements.lang.value, desc: f.elements.desc.value, key: f.elements.key.value.trim(), consent: f.elements.consent.checked
       };
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(d.email)) { out.innerHTML = '<div class="msg err">' + esc(errText("email")) + "</div>"; return; }
       if (!d.name || !d.country || !d.city || !d.desc) { out.innerHTML = '<div class="msg err">' + esc(errText("missing")) + "</div>"; return; }
+      if (!d.contact || !f.elements.access.checked) { out.innerHTML = '<div class="msg err">' + esc(t("e_access")) + "</div>"; return; }
       if (!d.consent) { out.innerHTML = '<div class="msg err">' + esc(errText("consent")) + "</div>"; return; }
+      d.desc = d.desc + "\n\n[Site contact: " + d.contact + "]\n[Client confirmed: site access, pass, induction, permits and escort will be arranged by the client]"; delete d.contact;
       btn.disabled = true; btn.textContent = t("sending");
       readFiles(f.elements.files.files).then(function (files) { d.files = files; return call(d); }).then(function (res) {
-        if (!res.ok) { out.innerHTML = '<div class="msg err">' + esc(errText(res.err)) + "</div>"; if (res.err === "key_needed") $("#f-key").focus(); return; }
+        if (!res.ok) { out.innerHTML = '<div class="msg err">' + esc(errText(res.err)) + "</div>"; if (res.err === "key_needed") { hk.checked = true; syncKey(); $("#f-key").focus(); } return; }
         count("inspection-request");
         store("qe-portal-email", d.email); $("#l-email").value = d.email;
         var html = '<div class="msg ok">' + esc(t("okNew")) + '</div><div class="keybox"><div>' + esc(t("yourId")) + ':</div><code>' + esc(res.id) + "</code>";
@@ -249,7 +257,7 @@
           html += '<div style="margin-top:10px">' + esc(t("yourKey")) + ':</div><code id="newkey">' + esc(res.key) + '</code> <button type="button" class="btn" id="copykey">' + esc(t("copy")) + '</button><p style="margin:8px 0 0;color:#C9CCD2">' + esc(t("keyNote")) + "</p>";
         }
         html += '</div><button type="button" class="btn dark" id="gomine">' + esc(t("toMine")) + "</button>";
-        out.innerHTML = html; f.reset(); fillSelects(); $("#f-email").value = d.email; $("#f-key").value = store("qe-portal-key") || "";
+        out.innerHTML = html; f.reset(); fillSelects(); $("#f-email").value = d.email; $("#f-key").value = store("qe-portal-key") || ""; hk.checked = !!store("qe-portal-key"); syncKey();
         var c = $("#copykey"); if (c) c.addEventListener("click", function () { try { navigator.clipboard.writeText(res.key); c.textContent = t("copied"); } catch (e) {} });
         $("#gomine").addEventListener("click", function () { show("mine"); });
         out.scrollIntoView({ behavior: "smooth", block: "start" });

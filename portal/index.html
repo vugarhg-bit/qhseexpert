@@ -26,7 +26,10 @@
   <label><span data-t="fLang"></span><select id="f-lang" name="lang"></select></label>
   <label class="full"><span data-t="fDesc"></span> <span class="req">*</span><textarea name="desc" maxlength="3000" required></textarea><span class="hint" data-t="fDescH"></span></label>
   <label class="full"><span data-t="fFiles"></span><input name="files" type="file" multiple accept="image/jpeg,image/png,image/webp,application/pdf"><span class="hint" data-t="fFilesH"></span></label>
-  <label><span data-t="fKey"></span><input id="f-key" name="key" maxlength="20" autocomplete="off" style="text-transform:uppercase"><span class="hint" data-t="fKeyH"></span></label>
+  <label class="full"><span data-t="fContact"></span> <span class="req">*</span><input name="contact" maxlength="200" required><span class="hint" data-t="fContactH"></span></label>
+  <label class="chk full"><input name="access" type="checkbox" required><span><b data-t="fAccessB"></b> <span data-t="fAccess"></span></span></label>
+  <label class="chk full"><input id="f-haskey" type="checkbox"><span data-t="fHasKey"></span></label>
+  <label id="keywrap" hidden><span data-t="fKey"></span><input id="f-key" name="key" maxlength="20" autocomplete="off" style="text-transform:uppercase"><span class="hint" data-t="fKeyH"></span></label>
   <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
   <label class="chk full"><input name="consent" type="checkbox" required><span data-t="fConsent"></span></label>
  </div>
