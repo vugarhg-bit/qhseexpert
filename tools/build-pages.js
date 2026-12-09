@@ -40,14 +40,21 @@ for (const lang of LANGS) {
   // documents
   const docLinks = DOCS.map(d => `<li><a href="${p}/documents/${slug(d.code)}/">${esc(d.code)} · ${esc(d.title)}</a> — ${esc(d.std)}</li>`).join("");
   page({ lang, rel: "/documents/", title: t.docsT, desc: DOCS.map(d => d.title).slice(0, 8).join(", "), crumbs: [home, [t.docs, "/documents/"]], body: `<h1>${t.docsT}</h1><p>${esc(tr(UI[lang] && UI[lang].dP, lang))}</p><ul class="l">${docLinks}</ul>` });
+  const G = require("./doc-guidance.js");
+  let DC = {}; try { DC = JSON.parse(fs.readFileSync(path.join(ROOT, "tools", "doc-contents.json"), "utf8")); } catch (e) {}
   for (const d of DOCS) {
     const rel = `/documents/${slug(d.code)}/`, title = t.docT(d), desc = tr(d.d, lang);
-    const rel2 = DOCS.filter(x => x.cat === d.cat && x !== d).slice(0, 5).map(x => `<li><a href="${p}/documents/${slug(x.code)}/">${esc(x.title)}</a></li>`).join("");
+    const gh = G.H[lang] || G.H.en, c = DC[d.code] || {}, list = (c.toc && c.toc.length >= 3) ? c.toc : (c.items || []);
+    const inside = list.length >= 3 ? `<h2>${gh.inside}</h2><ul class="l">${list.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p class="meta">${gh.more}</p>` : "";
+    const cat = G.CAT[d.cat], typ = G.TYPE[d.type];
+    const guide = (cat ? `<h2>${gh.who}</h2><p>${esc(cat[lang] || cat.en)}</p>` : "") + (typ ? `<h2>${gh.how}</h2><p>${esc(typ[lang] || typ.en)}</p>` : "");
+    const sameCat = DOCS.filter(x => x.cat === d.cat), ci = sameCat.indexOf(d);
+    const rel2 = [1, 2, 3, 4, 5].map(k => sameCat[(ci + k) % sameCat.length]).filter(x => x !== d).map(x => `<li><a href="${p}/documents/${slug(x.code)}/">${esc(x.title)}</a></li>`).join("");
     // AZ/RU document pages keep English titles and boilerplate text -> near-duplicates of the EN page.
     // Keep them for visitors but out of the index and sitemap so Google judges the site on the EN pages.
     page({ lang, rel, title, desc: `${desc} ${d.pages} ${t.pages}.`, crumbs: [home, [t.docs, "/documents/"], [d.code, rel]], noindex: lang !== "en", hl: false,
       ld: [{ "@context": "https://schema.org", "@type": "Product", name: d.title + " template", description: desc, category: d.cat, brand: { "@type": "Brand", name: "QHSE Expert" } }],
-      body: `<h1>${esc(title)}</h1><p class="meta"><span class="tag">${esc(d.cat)}</span>${esc(d.code)} · ${esc(d.std)} · ${d.pages} ${t.pages}</p><p>${esc(desc)}</p><p><a class="btn" href="/${esc(d.file)}">${t.sample}</a><a class="btn n" href="${WA}?text=${encodeURIComponent("QHSE Expert: " + d.code + " " + d.title)}">${t.order}</a></p><h2>${t.more}</h2><ul class="l">${rel2}</ul>` });
+      body: `<h1>${esc(title)}</h1><p class="meta"><span class="tag">${esc(d.cat)}</span>${esc(d.code)} · ${esc(d.std)} · ${d.pages} ${t.pages}</p><p>${esc(desc)}</p><p><a class="btn" href="/${esc(d.file)}">${t.sample}</a><a class="btn n" href="${WA}?text=${encodeURIComponent("QHSE Expert: " + d.code + " " + d.title)}">${t.order}</a></p>${inside}${guide}<h2>${t.more}</h2><ul class="l">${rel2}</ul>` });
   }
   // news
   const items = UPDATES.slice().sort((a, b) => (b.date || "").localeCompare(a.date || ""));
