@@ -53,7 +53,7 @@ for (const lang of LANGS) {
     // AZ/RU document pages keep English titles and boilerplate text -> near-duplicates of the EN page.
     // Keep them for visitors but out of the index and sitemap so Google judges the site on the EN pages.
     page({ lang, rel, title, desc: `${desc} ${d.pages} ${t.pages}.`, crumbs: [home, [t.docs, "/documents/"], [d.code, rel]], noindex: lang !== "en", hl: false,
-      ld: [{ "@context": "https://schema.org", "@type": "Product", name: d.title + " template", description: desc, category: d.cat, brand: { "@type": "Brand", name: "QHSE Expert" } }],
+      ld: [{ "@context": "https://schema.org", "@type": "DigitalDocument", name: d.title + " template", description: desc, genre: d.cat, publisher: { "@type": "Organization", name: "QHSE Expert", url: SITE + "/" } }],
       body: `<h1>${esc(title)}</h1><p class="meta"><span class="tag">${esc(d.cat)}</span>${esc(d.code)} · ${esc(d.std)} · ${d.pages} ${t.pages}</p><p>${esc(desc)}</p><p><a class="btn" href="/${esc(d.file)}">${t.sample}</a><a class="btn n" href="${WA}?text=${encodeURIComponent("QHSE Expert: " + d.code + " " + d.title)}">${t.order}</a></p>${inside}${guide}<h2>${t.more}</h2><ul class="l">${rel2}</ul>` });
   }
   // news
@@ -92,7 +92,7 @@ for (const lang of LANGS) {
   for (const k of KITS) {
     const rel = `/kits/${slug(k.name)}/`, title = t.kitT(k), li = (k.items[lang] || k.items.en), kp = typeof k.price === "string" ? k.price : (k.price[lang] || k.price.en), num = kp.replace(/[^0-9.]/g, "");
     page({ lang, rel, title, desc: li.join("; "), crumbs: [home, [t.kits, "/#kits"], [k.name, rel]],
-      ld: [{ "@context": "https://schema.org", "@type": "Product", name: title, description: li.join("; "), brand: { "@type": "Brand", name: "QHSE Expert" }, ...(num ? { offers: { "@type": "Offer", price: num, priceCurrency: "USD", availability: "https://schema.org/InStock", url: SITE + p + rel } } : {}) }],
+      ld: [{ "@context": "https://schema.org", "@type": num ? "Product" : "Service", name: title, description: li.join("; "), ...(num ? { brand: { "@type": "Brand", name: "QHSE Expert" } } : { provider: { "@type": "ProfessionalService", name: "QHSE Expert", url: SITE + "/" } }), ...(num ? { offers: { "@type": "Offer", price: num, priceCurrency: "USD", availability: "https://schema.org/InStock", url: SITE + p + rel } } : {}) }],
       body: `<h1>${esc(title)}</h1><p class="meta"><span class="tag">${esc(kp)}</span>${t.by}</p><ul class="l">${li.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p><a class="btn" href="${WA}?text=${encodeURIComponent("QHSE Expert: " + k.name + " kit")}">${t.order}</a><a class="btn n" href="${p}/documents/">${t.docs}</a></p>` });
   }
 }
