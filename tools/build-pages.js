@@ -99,7 +99,7 @@ for (const lang of LANGS) {
 // sitemap
 const today = new Date().toISOString().slice(0, 10);
 const seo = require("./build-seo.js")();
-const all = [...seo, { loc: SITE + "/inspection/" }, { loc: SITE + "/hse-training-baku/" }, { loc: SITE + "/hse-inspection-baku/" }, { loc: SITE + "/hse-consultancy-baku/" }].concat(urls);
+const all = [...seo, { loc: SITE + "/inspection/" }].concat((() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, "local", "urls.json"), "utf8")).map(loc => ({ loc })); } catch (e) { return []; } })()).concat(urls);
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` + all.map(u => `<url><loc>${u.loc}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ""}</url>`).join("\n") + `\n</urlset>\n`);
 fs.writeFileSync(path.join(ROOT, "urls.txt"), all.map(u => u.loc).join("\n") + "\n");
 console.log("pages:", urls.length);
