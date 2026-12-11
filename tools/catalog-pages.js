@@ -127,7 +127,7 @@ const L = {
     home: "Главная", contact: "Связаться",
   },
 };
-const STYLE = `<style>main{max-width:960px}.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin:12px 0 8px}.cg .card{margin:0}.cg h3{font-size:17px;margin:4px 0 6px}.cg p{font-size:14.5px;margin:6px 0}.cg small{color:var(--mute);font-size:13px}.tw{overflow-x:auto}table.rt{border-collapse:collapse;width:100%;font-size:15px;background:#fff}table.rt th,table.rt td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}table.rt th{background:#ECE9E2}ol.hc li,ul.ck li{margin:6px 0}</style>`;
+const STYLE = `<style>main{max-width:960px}.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px;margin:12px 0 8px}.cg .card{margin:0}.cg h3{font-size:17px;margin:4px 0 6px}.cg p{font-size:14.5px;margin:6px 0}.cg small{color:var(--mute);font-size:13px}.tw{overflow-x:auto}table.rt{border-collapse:collapse;width:100%;font-size:15px;background:#fff}table.rt th,table.rt td{border:1px solid var(--line);padding:9px 11px;text-align:left;vertical-align:top}table.rt th{background:#ECE9E2}ol.hc li,ul.ck li{margin:6px 0}@media(max-width:700px){.top a,.top span a,p.meta a,main p>a:only-child,header a,nav a,.cg a,footer a,table.rt a,li>a,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding-block:8px;box-sizing:border-box}.cg .card a{justify-content:flex-start}header .w{gap:2px 6px}.top .w{flex-wrap:wrap;gap:2px 4px}.top span a{padding-inline:8px}}</style>`;
 
 module.exports = function build(DOCS) {
   let courses = [];
