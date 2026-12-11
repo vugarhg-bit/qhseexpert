@@ -41,6 +41,7 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding:30px 16px;bord
 form .f{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px 18px}
 label{display:block;font-weight:700;font-size:14px}
 label span.req{color:var(--bad)}
+[hidden]{display:none!important}
 input,select,textarea{width:100%;font:16px Manrope,sans-serif;padding:11px 13px;border:1.5px solid #D6D2C9;border-radius:12px;background:#fff;margin-top:5px;color:var(--g)}
 textarea{min-height:130px;resize:vertical}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--o);border-color:var(--o)}
