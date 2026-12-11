@@ -11,7 +11,7 @@ module.exports = { WA, BUY, PAGES: [
   slug: "iso-9001-documents", buy: BUY.k9001, price: "$200",
   en: {
     title: "ISO 9001 Documentation Templates & Forms | QHSE Expert",
-    desc: "Editable ISO 9001:2015 documentation kit: Quality Manual, quality policy, 18 procedures, forms, registers, checklists and 22 job descriptions. Word and Excel, instant download.",
+    desc: "Editable ISO 9001:2015 documentation kit: Quality Manual, policy, 18 procedures, forms, registers, checklists, 22 job descriptions. Word and Excel.",
     kick: "ISO 9001:2015 · Word + Excel", h1: "ISO 9001 documentation templates",
     lead: "A complete, editable ISO 9001:2015 quality management system — 110 documents from a real implementation in manufacturing and installation, prepared by an ISO 9001 Lead Auditor.",
     buy: "Buy the ISO 9001 kit · $200", note: "Pay by Visa / Mastercard · instant download",
@@ -40,8 +40,8 @@ module.exports = { WA, BUY, PAGES: [
     home: "Ana səhifə", wa: "WhatsApp-da soruşun",
   },
   ru: {
-    title: "Документы ISO 9001: руководство по качеству, процедуры, формы — шаблоны | QHSE Expert",
-    desc: "Редактируемый комплект документов ISO 9001:2015: руководство по качеству, политика в области качества, 18 процедур, формы, реестры, чек-листы и 22 должностные инструкции. Word и Excel.",
+    title: "Документы ISO 9001: шаблоны и формы | QHSE Expert",
+    desc: "Редактируемый комплект документов ISO 9001:2015: руководство по качеству, политика, 18 процедур, формы, реестры, чек-листы, 22 должностные инструкции. Word и Excel.",
     kick: "ISO 9001:2015 · Word + Excel", h1: "Документы и шаблоны ISO 9001",
     lead: "Полная редактируемая система менеджмента качества ISO 9001:2015 — 110 документов из реального внедрения на производстве и монтаже, подготовлено ведущим аудитором ISO 9001.",
     buy: "Купить комплект ISO 9001 · $200", note: "Оплата картой Visa / Mastercard · скачивание сразу",
@@ -59,7 +59,7 @@ module.exports = { WA, BUY, PAGES: [
   slug: "iso-45001-documents", buy: BUY.k45001, price: "$200",
   en: {
     title: "ISO 45001 & 14001 HSE Document Templates | QHSE Expert",
-    desc: "Editable ISO 45001 and ISO 14001 HSE documentation kit: HSE manual, policies, 15 procedures, 14 safe work instructions, permits to work, JSA, inspection checklists and registers.",
+    desc: "Editable ISO 45001 and ISO 14001 HSE documentation kit: HSE manual, policies, 15 procedures, 14 work instructions, permits to work, JSA, checklists, registers.",
     kick: "ISO 45001:2018 · ISO 14001:2015", h1: "ISO 45001 and ISO 14001 HSE documentation templates",
     lead: "125 editable HSE documents from a real implementation in a manufacturing plant and on construction sites, prepared by an ISO 45001 Lead Auditor. English, with Azerbaijani versions of key forms.",
     buy: "Buy the ISO 45001 HSE kit · $200", note: "Pay by Visa / Mastercard · instant download",
@@ -88,8 +88,8 @@ module.exports = { WA, BUY, PAGES: [
     home: "Ana səhifə", wa: "WhatsApp-da soruşun",
   },
   ru: {
-    title: "Документы ISO 45001 и ISO 14001 по охране труда: процедуры, наряды-допуски, чек-листы | QHSE Expert",
-    desc: "Редактируемый комплект документов по охране труда и экологии ISO 45001 и ISO 14001: руководство HSE, политики, 15 процедур, 14 инструкций, наряды-допуски, JSA, чек-листы и реестры.",
+    title: "Документы ISO 45001 и 14001 по охране труда | QHSE Expert",
+    desc: "Редактируемый комплект документов по охране труда и экологии ISO 45001 и ISO 14001: руководство HSE, политики, 15 процедур, 14 инструкций, наряды-допуски, JSA, чек-листы.",
     kick: "ISO 45001:2018 · ISO 14001:2015", h1: "Документы по охране труда ISO 45001 и ISO 14001",
     lead: "125 редактируемых документов HSE из реального внедрения на заводе и строительных объектах, подготовлено ведущим аудитором ISO 45001. На английском, ключевые формы — также на азербайджанском.",
     buy: "Купить комплект ISO 45001 · $200", note: "Оплата картой Visa / Mastercard · скачивание сразу",

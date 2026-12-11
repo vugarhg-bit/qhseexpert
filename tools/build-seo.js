@@ -4,9 +4,9 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), SITE = "https://qhseexpert.com";
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const HOME_META = {
-  en: { t: "QHSE Expert — ISO 9001, 14001, 45001 Templates & HSE Consultant in Baku, Azerbaijan", d: "ISO 9001, ISO 14001 and ISO 45001 documentation templates, HSE and quality management system implementation, audits, HSE training and SafeToon safety films by Vugar Hasanov, ISO Lead Auditor. Baku, Azerbaijan · worldwide." },
-  az: { t: "QHSE Expert — SƏTƏM və keyfiyyət: ISO 9001, 14001, 45001 sənədləri və məsləhət · Bakı", d: "SƏTƏM (əməyin mühafizəsi və təhlükəsizlik), ISO 9001, ISO 14001 və ISO 45001 sənədləri, şablonları və tətbiqi Bakıda və Azərbaycanda: prosedurlar, iş icazələri, yoxlama siyahıları, auditlər və təlimlər. ISO Baş Auditoru Vüqar Həsənov." },
-  ru: { t: "QHSE Expert — охрана труда и качество: документы ISO 9001, 14001, 45001, консалтинг · Баку", d: "Документы и шаблоны по охране труда (HSE), ISO 9001, ISO 14001 и ISO 45001: процедуры, наряды-допуски, чек-листы, внедрение систем, аудит и обучение в Баку и Азербайджане. Ведущий аудитор ISO Вугар Гасанов." },
+  en: { t: "QHSE Expert — HSE Consultant & ISO Templates, Baku", d: "ISO 9001, 14001 and 45001 templates, HSE and quality system implementation, audits and training by Vugar Hasanov, ISO Lead Auditor. Baku, Azerbaijan." },
+  az: { t: "QHSE Expert — SƏTƏM məsləhətçisi və ISO şablonları, Bakı", d: "ISO 9001, 14001, 45001 sənədləri və şablonları, SƏTƏM və keyfiyyət sistemlərinin tətbiqi, audit və təlim. ISO Baş Auditoru Vüqar Həsənov, Bakı." },
+  ru: { t: "QHSE Expert — консультант HSE и шаблоны ISO, Баку", d: "Документы и шаблоны ISO 9001, 14001, 45001, внедрение систем HSE и качества, аудит и обучение в Баку. Ведущий аудитор ISO Вугар Гасанов." },
 };
 const LP = { en: "/", az: "/az/", ru: "/ru/" };
 const hre = rel => ["en", "az", "ru"].map(l => `<link rel="alternate" hreflang="${l}" href="${SITE}${l === "en" ? "" : "/" + l}${rel}">`).join("") + `<link rel="alternate" hreflang="x-default" href="${SITE}${rel}">`;

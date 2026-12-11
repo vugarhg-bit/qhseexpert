@@ -15,8 +15,8 @@ UI = {
 
 PAGES = [
  {"slug": "hse-training-baku", "service": "HSE training", "c": {
-  "en": {"title": "HSE Training in Baku, Azerbaijan — Courses with Certificate",
-         "desc": "HSE training in Baku: online HSE courses with exam and verifiable certificate, plus on-site HSE training and toolbox talks for companies in Azerbaijan. In English, Azerbaijani and Russian.",
+  "en": {"title": "HSE Training in Baku — Certified Courses",
+         "desc": "HSE training in Baku: online HSE courses with exam and verifiable certificate, plus on-site training for companies in Azerbaijan. EN, AZ, RU.",
          "h1": "HSE training in Baku and across Azerbaijan",
          "lead": "Practical HSE training for workers, supervisors and HSE teams — online with a verifiable certificate, or delivered on site for your company in Baku and the regions.",
          "s": [("Online HSE courses with exam and certificate", "Every course on qhseexpert.com is free to study: slides, examples and a 20-question exam. If you pass, you can register a certificate with a QR code that anyone can verify online. Topics include work at height, permit to work, lifting operations, fire safety, risk assessment, incident investigation, ISO 45001 awareness and more, with new courses added regularly.", [("Browse the online courses", "/#training"), ("Verify a certificate", "/verify/")]),
@@ -38,7 +38,7 @@ PAGES = [
                  ("Briqadamızı Bakıda obyektdə öyrədə bilərsiniz?", "Bəli. İnsanların sayı, mövzular, dil və istədiyiniz tarixlərlə sorğu göndərin, proqram və qiymət təklif edək."),
                  ("Hansı dillərdə?", "Azərbaycan, ingilis və rus dillərində.")]},
   "ru": {"title": "Обучение HSE в Баку — курсы с сертификатом",
-         "desc": "Обучение HSE в Баку: онлайн-курсы HSE с экзаменом и проверяемым сертификатом, а также обучение и инструктажи на объекте для компаний в Азербайджане. На английском, азербайджанском и русском.",
+         "desc": "Обучение HSE в Баку: онлайн-курсы HSE с экзаменом и проверяемым сертификатом, а также обучение и инструктажи на объекте для компаний в Азербайджане. EN, AZ, RU.",
          "h1": "Обучение HSE в Баку и по всему Азербайджану",
          "lead": "Практическое обучение HSE для рабочих, руководителей и HSE-специалистов — онлайн с проверяемым сертификатом или на объекте вашей компании в Баку и регионах.",
          "s": [("Онлайн-курсы HSE с экзаменом и сертификатом", "Каждый курс на qhseexpert.com можно пройти бесплатно: слайды, примеры и экзамен из 20 вопросов. После успешной сдачи можно зарегистрировать сертификат с QR-кодом, который любой может проверить онлайн. Темы: работы на высоте, наряды-допуски, грузоподъёмные операции, пожарная безопасность, оценка рисков, расследование происшествий, ISO 45001 и другие; новые курсы добавляются регулярно.", [("Смотреть онлайн-курсы", "/#training"), ("Проверить сертификат", "/verify/")]),
@@ -142,7 +142,7 @@ PAGES = [
          "faq": [("Sertifikatı siz verirsiniz?", "Xeyr. Sertifikatları akkreditə olunmuş sertifikatlaşdırma orqanları verir; biz şirkətinizi hazırlayırıq və onların auditi zamanı dəstək oluruq."),
                  ("Tətbiq nə qədər çəkir?", "Şirkətin ölçüsündən və artıq mövcud olanlardan asılıdır; uyğunsuzluq təhlili real plan verir."),
                  ("İlk danışıq pulsuzdur?", "Bəli, ilk 30 dəqiqəlik məsləhət danışığı pulsuzdur.")]},
-  "ru": {"title": "Консультант ISO 45001 и ISO 9001 в Азербайджане — от внедрения до сертификата",
+  "ru": {"title": "Консультант ISO 45001 и 9001 в Азербайджане",
          "desc": "ISO-консультант в Баку: анализ несоответствий ISO 45001, ISO 9001 и ISO 14001, документация, обучение, внутренний аудит и поддержка до сертификации. Есть готовые комплекты шаблонов.",
          "h1": "Консультант ISO 45001, ISO 9001 и ISO 14001 в Азербайджане",
          "lead": "Нужен сертификат для тендера, по требованию заказчика или для лучшего контроля работ? Проведём вас от анализа несоответствий до сертификационного аудита — с системой, которой команда реально сможет пользоваться.",
@@ -187,8 +187,8 @@ PAGES = [
                  ("Как заказать?", "Через кабинет клиента: опишите изделие, ITP или спецификацию и дату; предложение придёт в течение 2 рабочих дней.")]}}},
 
  {"slug": "hse-staffing-azerbaijan", "service": "HSE and QA/QC staffing", "c": {
-  "en": {"title": "HSE Staffing in Azerbaijan — HSE Managers, Advisers and QA/QC Inspectors",
-         "desc": "HSE and QA/QC staffing in Azerbaijan: vetted HSE managers, HSE advisers, QA/QC inspectors and auditors for projects, shutdowns and rotations. Fast shortlist from our network of 50+ specialists.",
+  "en": {"title": "HSE and QA/QC Staffing in Azerbaijan",
+         "desc": "HSE and QA/QC staffing in Azerbaijan: HSE managers, advisers and QA/QC inspectors for projects and shutdowns. Shortlist from 50+ specialists.",
          "h1": "HSE and QA/QC staffing in Azerbaijan",
          "lead": "Need an experienced HSE or QA/QC specialist for a project, a shutdown or a rotation? We shortlist from our network of 50+ vetted specialists.",
          "s": [("Roles we fill", "HSE managers and HSE leads, HSE advisers and supervisors, site safety officers, QA/QC managers and inspectors (civil, mechanical, welding, electrical), ISO auditors and environmental specialists.", [("Specialists section", "/#staffing")]),
@@ -207,8 +207,8 @@ PAGES = [
          "faq": [("Namizədləri nə qədər tez təklif edirsiniz?", "Vəzifədən və yerdən asılıdır; sorğunuzu aldıqda gözlənilən müddəti təsdiqləyirik."),
                  ("Sertifikatları yoxlayırsınız?", "Bəli, CV göndərilməzdən əvvəl təcrübə və sertifikatlar yoxlanılır."),
                  ("Mütəxəssislər Azərbaycandan kənarda işləyə bilər?", "Bəli, çoxu xaricdə növbəli işləyir; yeri bildirin.")]},
-  "ru": {"title": "Подбор HSE-специалистов в Азербайджане — HSE-менеджеры, советники и инспекторы QA/QC",
-         "desc": "Подбор HSE и QA/QC специалистов в Азербайджане: проверенные HSE-менеджеры, советники, инспекторы QA/QC и аудиторы для проектов, остановочных ремонтов и вахты. Быстрый шорт-лист из сети 50+ специалистов.",
+  "ru": {"title": "Подбор HSE и QA/QC специалистов в Азербайджане",
+         "desc": "Подбор HSE и QA/QC специалистов в Азербайджане: HSE-менеджеры, советники, инспекторы QA/QC для проектов и остановов. Шорт-лист из 50+ специалистов.",
          "h1": "Подбор HSE и QA/QC специалистов в Азербайджане",
          "lead": "Нужен опытный HSE или QA/QC специалист на проект, остановочный ремонт или вахту? Подберём кандидатов из нашей сети более чем 50 проверенных специалистов.",
          "s": [("Какие позиции закрываем", "HSE-менеджеры и руководители, HSE-советники и супервайзеры, инженеры по безопасности на объекте, менеджеры и инспекторы QA/QC (строительство, механика, сварка, электрика), аудиторы ISO и экологи.", [("Раздел «Специалисты»", "/#staffing")]),
