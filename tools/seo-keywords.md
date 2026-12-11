@@ -14,3 +14,10 @@ Each query maps to ONE page; use the words naturally in headings, FAQ and body.
 - SƏTƏM təlimi Bakı / SƏTƏM məsləhətçi / ISO 45001 tətbiqi / pulsuz SƏTƏM kursu / iş icazəsi şablonu / QA/QC inspektor Bakı
 ## RU
 - обучение охране труда Баку / консультант по охране труда Баку / внедрение ISO 45001 Азербайджан / шаблоны ISO 9001 / наряд-допуск шаблон / подбор HSE специалистов Азербайджан / вакансии HSE Азербайджан
+
+## GLOBAL (English-first; added 11 Dec 2026)
+Goal: be found outside Azerbaijan. Focus on 3 niches where we have real material; write English pages first, AZ/RU only if useful locally.
+- Niche 1, ISO templates: iso 9001 documentation template / iso 45001 manual template / hse management system template / quality manual template / iso 14001 procedures -> /iso-9001-documents/, /iso-45001-documents/, /kits/, /documents/
+- Niche 2, QA/QC for fabrication and panels: inspection and test plan template / en 1090 factory production control / iec 61439 design verification / welding inspection records -> /guides/ (ITP, EN 1090, IEC 61439), /qaqc-inspection-baku/, QA/QC kit
+- Niche 3, online HSE courses: work at height course online / confined space entry training / permit to work training / h2s awareness online / hse course with certificate -> /training/<slug>/, /free-hse-courses/
+Rules: no invented clients, ratings or prices; every claim traceable; one new guide per week per niche; link each guide to the matching kit/course/document page; ask for real backlinks (LinkedIn, YouTube description, industry directories) rather than buying them.
