@@ -16,7 +16,7 @@ function homes() {
   let src = fs.readFileSync(p, "utf8");
   // language buttons navigate between the static language URLs
   src = src.replace(/document\.querySelectorAll\("\.lang button"\)\.forEach\(b => b\.addEventListener\("click", \(\) => \{ lang = b\.dataset\.l; try \{ localStorage\.setItem\("vh-lang", lang\); \} catch \(e\) \{\} render\(\); \}\)\);/,
-    'document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => { try { localStorage.setItem("vh-lang", b.dataset.l); } catch (e) {} location.href = ({en:"/",az:"/az/",ru:"/ru/"})[b.dataset.l]; }));');
+    'document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => { try { localStorage.setItem("vh-lang", b.dataset.l); } catch (e) {} location.href = ({en:"/",az:"/az/",ru:"/ru/"})[b.dataset.l] + (location.hash || ""); }));');
   // the root URL is the English page for search engines
   src = src.replace(/let lang = "en";\ntry \{ const s = localStorage\.getItem\("vh-lang"\); if \(s && UI\[s\]\) lang = s; \} catch \(e\) \{\}/, 'let lang = "en";');
   src = src.replace(/<link rel="alternate" hreflang="[^"]+" href="[^"]+">/g, "");

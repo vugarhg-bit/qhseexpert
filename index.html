@@ -1113,7 +1113,7 @@ function render() {
   sel.innerHTML = SERVICES.map(s => `<option>${esc(s.t[lang])}</option>`).join("");
   sel.selectedIndex = cur > -1 ? cur : 0;
 }
-document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => { try { localStorage.setItem("vh-lang", b.dataset.l); } catch (e) {} location.href = ({en:"/",az:"/az/",ru:"/ru/"})[b.dataset.l]; }));
+document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => { try { localStorage.setItem("vh-lang", b.dataset.l); } catch (e) {} location.href = ({en:"/",az:"/az/",ru:"/ru/"})[b.dataset.l] + (location.hash || ""); }));
 
 
 /* NEWS v2 rendering */
