@@ -238,6 +238,7 @@ def main():
     h2 = re.sub(r'<!--COURSES-->.*?<!--/COURSES-->', lambda m: '<!--COURSES-->\n' + cards(cat) + '\n<!--/COURSES-->', h, flags=re.S)
     if h2 != h: idx.write_text(h2, encoding='utf-8')
     subprocess.run([sys.executable, str(ROOT / 'tools' / 'apply-theme.py')], check=True, stdout=subprocess.DEVNULL)
+    subprocess.run([sys.executable, str(ROOT / 'tools' / 'course' / 'seo-fix.py')], check=True)
     print(len(cat), 'courses in catalogue;', bad, 'skipped')
     return 1 if bad else 0
 
