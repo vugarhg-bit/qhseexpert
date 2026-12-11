@@ -218,3 +218,56 @@ PAGES = [
                  ("Проверяете сертификаты?", "Да, опыт и сертификаты проверяются до отправки резюме."),
                  ("Специалисты могут работать за пределами Азербайджана?", "Да, многие работают вахтой за рубежом; укажите место.")]}}},
 ]
+
+
+# ---- extra FAQ: natural search questions (added by design/SEO agent 2026-12-11) ----
+EXTRA_FAQ = {
+ "hse-training-baku": {
+  "en": [("Is there a free HSE course with a certificate in Azerbaijan?", "Yes. All online courses on qhseexpert.com are free to study and the exam is free. If you pass, you can register a certificate with a QR code for a fee of $20, and anyone can verify it online."),
+         ("Which HSE topics can I study online?", "Work at height, permit to work, lifting and rigging, confined space entry, hot work and fire prevention, electrical safety and LOTO, H2S awareness, manual handling, risk assessment, incident investigation, internal audit (ISO 19011) and more."),
+         ("Can you run HSE induction or toolbox talks for my contractor team in Baku?", "Yes. We deliver on-site HSE induction, supervisor HSE training and toolbox talks in English, Azerbaijani or Russian, adapted to your procedures and your client's requirements.")],
+  "az": [("Azərbaycanda sertifikatlı pulsuz SƏTƏM kursu varmı?", "Bəli. qhseexpert.com saytındakı bütün onlayn kurslar və imtahanlar pulsuzdur. İmtahandan keçsəniz, QR kodlu sertifikatı 20 $ ödənişlə qeydiyyatdan keçirə bilərsiniz, sertifikatı hər kəs onlayn yoxlaya bilər."),
+         ("Onlayn hansı SƏTƏM mövzularını öyrənə bilərəm?", "Hündürlükdə iş, iş icazəsi (permit to work), qaldırma əməliyyatları, qapalı məkana giriş, odlu işlər və yanğının qarşısının alınması, elektrik təhlükəsizliyi (LOTO), H2S, əl ilə qaldırma, risklərin qiymətləndirilməsi, insidentlərin araşdırılması və s."),
+         ("Bakıda podratçı komandam üçün SƏTƏM təlimi və ya toolbox talk keçirə bilərsiniz?", "Bəli. Obyektdə SƏTƏM giriş təlimatı, rəhbərlər üçün SƏTƏM təlimi və toolbox talk-lar ingilis, Azərbaycan və ya rus dilində, sizin prosedurlara uyğunlaşdırılmış şəkildə keçirilir.")],
+  "ru": [("Есть ли бесплатный курс по охране труда (HSE) с сертификатом в Азербайджане?", "Да. Все онлайн-курсы и экзамены на qhseexpert.com бесплатны. После сдачи экзамена можно оформить сертификат с QR-кодом за $20, его любой может проверить онлайн."),
+         ("Какие темы по охране труда можно изучить онлайн?", "Работы на высоте, наряд-допуск, грузоподъёмные операции, работы в замкнутых пространствах, огневые работы, электробезопасность и LOTO, H2S, ручное перемещение грузов, оценка рисков, расследование инцидентов, внутренний аудит ISO 19011 и другие."),
+         ("Проводите ли вы вводный инструктаж HSE и toolbox talks для подрядчиков в Баку?", "Да. Проводим вводный инструктаж HSE, обучение руководителей и toolbox talks на объекте на английском, азербайджанском или русском языке с учётом ваших процедур и требований заказчика.")]},
+ "hse-inspection-baku": {
+  "en": [("What does an HSE site inspection in Baku include?", "A walk-through against an agreed checklist, photo evidence of findings, risk ratings, corrective-action recommendations and a signed report you can use for your client or auditor."),
+         ("Can I order an HSE or QA/QC inspection online?", "Yes. You can order an on-site inspection online, agree the checklist, and receive the report in your client portal.")],
+  "az": [("Bakıda SƏTƏM yoxlamasına nələr daxildir?", "Razılaşdırılmış yoxlama siyahısı üzrə obyektin gəzilməsi, aşkarlamaların foto sübutu, risk dərəcələri, düzəldici tədbir tövsiyələri və müştəriniz və ya auditor üçün imzalanmış hesabat."),
+         ("SƏTƏM və ya QA/QC yoxlamasını onlayn sifariş edə bilərəmmi?", "Bəli. Yoxlamanı onlayn sifariş edir, yoxlama siyahısını razılaşdırır və hesabatı müştəri portalında alırsınız.")],
+  "ru": [("Что входит в инспекцию HSE на объекте в Баку?", "Обход по согласованному чек-листу, фотофиксация замечаний, оценка рисков, рекомендации по корректирующим действиям и подписанный отчёт для заказчика или аудитора."),
+         ("Можно ли заказать инспекцию HSE или QA/QC онлайн?", "Да. Инспекцию на объекте можно заказать онлайн, согласовать чек-лист и получить отчёт в клиентском портале.")]},
+ "hse-consultancy-baku": {
+  "en": [("Do you help implement ISO 45001 and ISO 14001 in Azerbaijan?", "Yes: gap analysis, documentation, risk and aspect registers, training, internal audit and support up to the certification audit."),
+         ("Can you prepare an HSE management system for a contractor tender?", "Yes. We can prepare HSE plans, procedures, risk assessments and permit-to-work documentation that match typical oil and gas, construction and industrial client requirements.")],
+  "az": [("Azərbaycanda ISO 45001 və ISO 14001-in tətbiqinə kömək edirsiniz?", "Bəli: boşluq təhlili, sənədləşmə, risk və aspekt reyestrləri, təlim, daxili audit və sertifikatlaşdırma auditinə qədər dəstək."),
+         ("Podratçı tenderi üçün SƏTƏM idarəetmə sistemi hazırlaya bilərsiniz?", "Bəli. Neft-qaz, tikinti və sənaye müştərilərinin tələblərinə uyğun SƏTƏM planları, prosedurlar, risk qiymətləndirmələri və iş icazəsi sənədləri hazırlaya bilərik.")],
+  "ru": [("Помогаете ли внедрять ISO 45001 и ISO 14001 в Азербайджане?", "Да: анализ несоответствий, документация, реестры рисков и аспектов, обучение, внутренний аудит и поддержка вплоть до сертификационного аудита."),
+         ("Можете ли подготовить систему управления HSE для тендера подрядчика?", "Да. Готовим планы HSE, процедуры, оценки рисков и документы наряда-допуска под типовые требования заказчиков в нефтегазе, строительстве и промышленности.")]},
+ "iso-consultant-azerbaijan": {
+  "en": [("How long does ISO 9001 or ISO 45001 implementation take?", "It depends on company size and existing processes. A small company with ready templates can often prepare the system in a few months, then run an internal audit and management review before the certification audit."),
+         ("Do you offer ready ISO 9001 and ISO 45001 templates?", "Yes. See the ISO 9001 and ISO 45001 template kits with manuals, procedures, forms and registers in Word and Excel.")],
+  "az": [("ISO 9001 və ya ISO 45001-in tətbiqi nə qədər çəkir?", "Şirkətin ölçüsündən və mövcud proseslərdən asılıdır. Hazır şablonlarla kiçik şirkət sistemi bir neçə ayda hazırlaya, sonra sertifikatlaşdırma auditindən əvvəl daxili audit və rəhbərliyin təhlilini keçirə bilər."),
+         ("Hazır ISO 9001 və ISO 45001 şablonları təklif edirsiniz?", "Bəli. Təlimat, prosedur, forma və reyestrlərdən ibarət Word və Excel formatında ISO 9001 və ISO 45001 şablon dəstlərinə baxın.")],
+  "ru": [("Сколько занимает внедрение ISO 9001 или ISO 45001?", "Зависит от размера компании и текущих процессов. Малая компания с готовыми шаблонами нередко подготавливает систему за несколько месяцев, затем проводит внутренний аудит и анализ руководством перед сертификационным аудитом."),
+         ("Есть ли готовые шаблоны ISO 9001 и ISO 45001?", "Да. Наборы шаблонов ISO 9001 и ISO 45001 с руководствами, процедурами, формами и реестрами в Word и Excel.")]},
+ "qaqc-inspection-baku": {
+  "en": [("What is an ITP and who prepares it?", "An Inspection and Test Plan lists inspection points, acceptance criteria, responsibilities and hold or witness points. We can prepare ITPs and attend witness and hold points."),
+         ("Do you cover welding and NDT inspection?", "We provide QA/QC inspectors for civil, mechanical, welding and electrical works; specific NDT methods depend on the qualified inspector assigned to your project.")],
+  "az": [("ITP nədir və onu kim hazırlayır?", "İnspeksiya və Test Planı yoxlama nöqtələrini, qəbul meyarlarını, məsuliyyətləri və hold/witness nöqtələrini göstərir. ITP hazırlaya və witness/hold nöqtələrində iştirak edə bilərik."),
+         ("Qaynaq və NDT inspeksiyasını əhatə edirsiniz?", "Mülki, mexaniki, qaynaq və elektrik işləri üzrə QA/QC inspektorları təqdim edirik; konkret NDT üsulları layihəyə təyin olunan ixtisaslı inspektordan asılıdır.")],
+  "ru": [("Что такое ITP и кто его готовит?", "План инспекции и испытаний (ITP) содержит точки контроля, критерии приёмки, ответственных и hold/witness-точки. Мы можем подготовить ITP и участвовать в witness и hold точках."),
+         ("Охватываете ли сварку и неразрушающий контроль?", "Предоставляем инспекторов QA/QC по гражданским, механическим, сварочным и электрическим работам; конкретные методы НК зависят от квалификации назначенного инспектора.")]},
+ "hse-staffing-azerbaijan": {
+  "en": [("Where can I hire an HSE manager or HSE officer in Azerbaijan?", "Send us the role, location, duration and start date. We shortlist from our network of 50+ vetted HSE and QA/QC specialists and send CVs for your interview."),
+         ("Do you supply QA/QC inspectors for projects and shutdowns?", "Yes: civil, mechanical, welding and electrical QA/QC inspectors, as well as ISO auditors and environmental specialists, for projects, shutdowns and rotations.")],
+  "az": [("Azərbaycanda SƏTƏM meneceri və ya SƏTƏM mütəxəssisini haradan tapa bilərəm?", "Vəzifəni, yeri, müddəti və başlanğıc tarixini göndərin. 50+ yoxlanılmış SƏTƏM və QA/QC mütəxəssisindən ibarət şəbəkəmizdən qısa siyahı hazırlayıb CV-ləri müsahibə üçün göndəririk."),
+         ("Layihə və dayanmalar üçün QA/QC inspektorları təmin edirsiniz?", "Bəli: layihələr, dayanmalar və növbələr üçün mülki, mexaniki, qaynaq və elektrik QA/QC inspektorları, ISO auditorları və ekoloq mütəxəssislər.")],
+  "ru": [("Где найти HSE-менеджера или специалиста по охране труда в Азербайджане?", "Пришлите должность, место, срок и дату начала. Мы подберём шорт-лист из сети 50+ проверенных специалистов HSE и QA/QC и отправим резюме для интервью."),
+         ("Предоставляете ли инспекторов QA/QC для проектов и остановов?", "Да: инспекторы QA/QC по гражданским, механическим, сварочным и электрическим работам, аудиторы ISO и экологи для проектов, остановов и вахтовых ротаций.")]},
+}
+for _p in PAGES:
+    for _l, _items in EXTRA_FAQ.get(_p["slug"], {}).items():
+        _p["c"][_l]["faq"] = list(_p["c"][_l]["faq"]) + _items
