@@ -103,7 +103,7 @@ for (const lang of LANGS) {
   for (const k of KITS) {
     const rel = `/kits/${slug(k.name)}/`, title = t.kitT(k), li = (k.items[lang] || k.items.en), kp = typeof k.price === "string" ? k.price : (k.price[lang] || k.price.en), num = kp.replace(/[^0-9.]/g, "");
     page({ lang, rel, title, desc: li.join("; "), crumbs: [home, [t.kits, "/#kits"], [k.name, rel]],
-      ld: [{ "@context": "https://schema.org", "@type": num ? "Product" : "Service", name: title, description: li.join("; "), ...(num ? { brand: { "@type": "Brand", name: "QHSE Expert" } } : { provider: { "@type": "ProfessionalService", name: "QHSE Expert", url: SITE + "/" } }), ...(num ? { offers: { "@type": "Offer", price: num, priceCurrency: "USD", availability: "https://schema.org/InStock", url: SITE + p + rel } } : {}) }],
+      ld: [{ "@context": "https://schema.org", "@type": "Service", name: title, description: li.join("; "), provider: { "@type": "ProfessionalService", name: "QHSE Expert", url: SITE + "/" }, ...(num ? { offers: { "@type": "Offer", price: num, priceCurrency: "USD", availability: "https://schema.org/InStock", url: SITE + p + rel } } : {}) }],
       body: `<h1>${esc(title)}</h1><p class="meta"><span class="tag">${esc(kp)}</span>${t.by}</p><ul class="l">${li.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p><a class="btn" href="${WA}?text=${encodeURIComponent("QHSE Expert: " + k.name + " kit")}">${t.order}</a><a class="btn n" href="${p}/documents/">${t.docs}</a></p>` });
   }
 }

@@ -10,7 +10,7 @@ module.exports = { WA, BUY, PAGES: [
 {
   slug: "iso-9001-documents", buy: BUY.k9001, price: "$200",
   en: {
-    title: "ISO 9001 Documentation Templates: Quality Manual, Procedures, Forms | QHSE Expert",
+    title: "ISO 9001 Documentation Templates & Forms | QHSE Expert",
     desc: "Editable ISO 9001:2015 documentation kit: Quality Manual, quality policy, 18 procedures, forms, registers, checklists and 22 job descriptions. Word and Excel, instant download.",
     kick: "ISO 9001:2015 · Word + Excel", h1: "ISO 9001 documentation templates",
     lead: "A complete, editable ISO 9001:2015 quality management system — 110 documents from a real implementation in manufacturing and installation, prepared by an ISO 9001 Lead Auditor.",
@@ -58,7 +58,7 @@ module.exports = { WA, BUY, PAGES: [
 {
   slug: "iso-45001-documents", buy: BUY.k45001, price: "$200",
   en: {
-    title: "ISO 45001 & ISO 14001 HSE Documentation Templates: Procedures, Permits, Checklists | QHSE Expert",
+    title: "ISO 45001 & 14001 HSE Document Templates | QHSE Expert",
     desc: "Editable ISO 45001 and ISO 14001 HSE documentation kit: HSE manual, policies, 15 procedures, 14 safe work instructions, permits to work, JSA, inspection checklists and registers.",
     kick: "ISO 45001:2018 · ISO 14001:2015", h1: "ISO 45001 and ISO 14001 HSE documentation templates",
     lead: "125 editable HSE documents from a real implementation in a manufacturing plant and on construction sites, prepared by an ISO 45001 Lead Auditor. English, with Azerbaijani versions of key forms.",

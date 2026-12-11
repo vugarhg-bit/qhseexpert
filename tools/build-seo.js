@@ -52,7 +52,7 @@ function landing() {
     const langs = pg.onlyLangs || ["en", "az", "ru"];
     for (const lang of langs) {
       const c = pg[lang], rel = `/${pg.slug}/`, url = SITE + (lang === "en" ? "" : "/" + lang) + rel;
-      const ld = [{ "@context": "https://schema.org", "@type": pg.buy ? "Product" : "Service", name: c.h1, description: c.desc, url, ...(pg.buy ? { brand: { "@type": "Brand", name: "QHSE Expert" }, offers: { "@type": "Offer", price: pg.price.replace("$", ""), priceCurrency: "USD", availability: "https://schema.org/InStock", url: pg.buy } } : { provider: { "@type": "ProfessionalService", name: "QHSE Expert", url: SITE + "/" }, areaServed: "Azerbaijan" }) },
+      const ld = [{ "@context": "https://schema.org", "@type": "Service", name: c.h1, description: c.desc, url, provider: { "@type": "ProfessionalService", name: "QHSE Expert", url: SITE + "/" }, ...(pg.buy ? { offers: { "@type": "Offer", price: pg.price.replace("$", ""), priceCurrency: "USD", availability: "https://schema.org/InStock", url: pg.buy } } : { provider: { "@type": "ProfessionalService", name: "QHSE Expert", url: SITE + "/" }, areaServed: "Azerbaijan" }) },
         { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: c.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }];
       const html = `<!DOCTYPE html>
 <html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
