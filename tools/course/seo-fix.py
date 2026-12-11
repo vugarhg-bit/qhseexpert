@@ -20,5 +20,11 @@ for c in courses:
     t = re.sub(r'<link rel="canonical"[^>]*>\s*', "", t)
     inject = (f'<meta name="description" content="{html.escape(desc, quote=True)}">\n'
               f'<link rel="canonical" href="{url}">\n')
+    t = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', "", t, flags=re.S)
+    ld = {"@context": "https://schema.org", "@type": "Course", "name": c["title"], "description": summ,
+          "url": url, "inLanguage": "en", "isAccessibleForFree": True,
+          "provider": {"@type": "Organization", "name": "QHSE Expert", "sameAs": "https://qhseexpert.com/"},
+          "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "online", "courseWorkload": c["duration"]}}
+    inject += '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>\n'
     t = t.replace("</title>", "</title>\n" + inject, 1)
     f.write_text(t, encoding="utf-8")
