@@ -11,7 +11,7 @@ module.exports = { WA, BUY, PAGES: [
   slug: "iso-9001-documents", buy: BUY.k9001, price: "$200",
   en: {
     title: "ISO 9001 Documentation Templates & Forms | QHSE Expert",
-    desc: "Editable ISO 9001:2015 documentation kit: Quality Manual, policy, 18 procedures, forms, registers, checklists, 22 job descriptions. Word and Excel.",
+    desc: "Editable ISO 9001:2015 kit: Quality Manual, policy, 18 procedures, forms, registers, checklists, 22 job descriptions. Word and Excel.",
     kick: "ISO 9001:2015 · Word + Excel", h1: "ISO 9001 documentation templates",
     lead: "A complete, editable ISO 9001:2015 quality management system — 110 documents from a real implementation in manufacturing and installation, prepared by an ISO 9001 Lead Auditor.",
     buy: "Buy the ISO 9001 kit · $200", note: "Pay by Visa / Mastercard · instant download",
@@ -25,8 +25,8 @@ module.exports = { WA, BUY, PAGES: [
     home: "Home", wa: "Ask on WhatsApp",
   },
   az: {
-    title: "ISO 9001 sənədləri və şablonları: Keyfiyyət təlimatı, prosedurlar, formalar | QHSE Expert",
-    desc: "Redaktə edilə bilən ISO 9001:2015 sənəd dəsti: Keyfiyyət təlimatı, keyfiyyət siyasəti, 18 prosedur, formalar, reyestrlər, yoxlama siyahıları və 22 vəzifə təlimatı. Word və Excel.",
+    title: "ISO 9001 sənədləri və şablonları | QHSE Expert",
+    desc: "Redaktə edilə bilən ISO 9001:2015 dəsti: təlimat, siyasət, 18 prosedur, formalar, reyestrlər, yoxlama siyahıları, 22 vəzifə təlimatı. Word, Excel.",
     kick: "ISO 9001:2015 · Word + Excel", h1: "ISO 9001 sənədləri və şablonları",
     lead: "Tam, redaktə edilə bilən ISO 9001:2015 keyfiyyət idarəetmə sistemi — istehsal və quraşdırma sahəsində real tətbiqdən 110 sənəd, ISO 9001 Baş Auditoru tərəfindən hazırlanıb.",
     buy: "ISO 9001 dəstini al · $200", note: "Visa / Mastercard ilə ödəniş · dərhal yükləmə",
@@ -41,7 +41,7 @@ module.exports = { WA, BUY, PAGES: [
   },
   ru: {
     title: "Документы ISO 9001: шаблоны и формы | QHSE Expert",
-    desc: "Редактируемый комплект документов ISO 9001:2015: руководство по качеству, политика, 18 процедур, формы, реестры, чек-листы, 22 должностные инструкции. Word и Excel.",
+    desc: "Редактируемый комплект ISO 9001:2015: руководство по качеству, политика, 18 процедур, формы, реестры, чек-листы, 22 должностные инструкции.",
     kick: "ISO 9001:2015 · Word + Excel", h1: "Документы и шаблоны ISO 9001",
     lead: "Полная редактируемая система менеджмента качества ISO 9001:2015 — 110 документов из реального внедрения на производстве и монтаже, подготовлено ведущим аудитором ISO 9001.",
     buy: "Купить комплект ISO 9001 · $200", note: "Оплата картой Visa / Mastercard · скачивание сразу",
@@ -58,8 +58,8 @@ module.exports = { WA, BUY, PAGES: [
 {
   slug: "iso-45001-documents", buy: BUY.k45001, price: "$200",
   en: {
-    title: "ISO 45001 & 14001 HSE Document Templates | QHSE Expert",
-    desc: "Editable ISO 45001 and ISO 14001 HSE documentation kit: HSE manual, policies, 15 procedures, 14 work instructions, permits to work, JSA, checklists, registers.",
+    title: "ISO 45001 and 14001 HSE Templates | QHSE Expert",
+    desc: "Editable ISO 45001 and 14001 HSE kit: manual, policies, 15 procedures, 14 work instructions, permits to work, JSA, checklists, registers.",
     kick: "ISO 45001:2018 · ISO 14001:2015", h1: "ISO 45001 and ISO 14001 HSE documentation templates",
     lead: "125 editable HSE documents from a real implementation in a manufacturing plant and on construction sites, prepared by an ISO 45001 Lead Auditor. English, with Azerbaijani versions of key forms.",
     buy: "Buy the ISO 45001 HSE kit · $200", note: "Pay by Visa / Mastercard · instant download",
@@ -73,8 +73,8 @@ module.exports = { WA, BUY, PAGES: [
     home: "Home", wa: "Ask on WhatsApp",
   },
   az: {
-    title: "ISO 45001 və ISO 14001 SƏTƏM sənədləri: prosedurlar, iş icazələri, yoxlama siyahıları | QHSE Expert",
-    desc: "Redaktə edilə bilən ISO 45001 və ISO 14001 SƏTƏM (əməyin mühafizəsi və təhlükəsizlik) sənəd dəsti: təlimat, siyasətlər, 15 prosedur, 14 iş təlimatı, iş icazələri, JSA, yoxlama siyahıları və reyestrlər.",
+    title: "ISO 45001 və 14001 SƏTƏM sənədləri | QHSE Expert",
+    desc: "Redaktə edilə bilən ISO 45001 və 14001 SƏTƏM dəsti: təlimat, siyasətlər, 15 prosedur, 14 iş təlimatı, iş icazələri, JSA, reyestrlər.",
     kick: "ISO 45001:2018 · ISO 14001:2015", h1: "ISO 45001 və ISO 14001 SƏTƏM sənədləri",
     lead: "İstehsal müəssisəsində və tikinti sahələrində real tətbiqdən 125 redaktə edilə bilən SƏTƏM sənədi, ISO 45001 Baş Auditoru tərəfindən hazırlanıb. Əsas formalar Azərbaycan dilində də var.",
     buy: "ISO 45001 SƏTƏM dəstini al · $200", note: "Visa / Mastercard ilə ödəniş · dərhal yükləmə",
@@ -89,7 +89,7 @@ module.exports = { WA, BUY, PAGES: [
   },
   ru: {
     title: "Документы ISO 45001 и 14001 по охране труда | QHSE Expert",
-    desc: "Редактируемый комплект документов по охране труда и экологии ISO 45001 и ISO 14001: руководство HSE, политики, 15 процедур, 14 инструкций, наряды-допуски, JSA, чек-листы.",
+    desc: "Редактируемый комплект ISO 45001 и 14001 по охране труда: руководство, политики, 15 процедур, 14 инструкций, наряды-допуски, JSA, реестры.",
     kick: "ISO 45001:2018 · ISO 14001:2015", h1: "Документы по охране труда ISO 45001 и ISO 14001",
     lead: "125 редактируемых документов HSE из реального внедрения на заводе и строительных объектах, подготовлено ведущим аудитором ISO 45001. На английском, ключевые формы — также на азербайджанском.",
     buy: "Купить комплект ISO 45001 · $200", note: "Оплата картой Visa / Mastercard · скачивание сразу",
@@ -106,8 +106,8 @@ module.exports = { WA, BUY, PAGES: [
 {
   slug: "hse-consultancy-baku", onlyLangs: ["az", "ru"],
   az: {
-    title: "Bakıda SƏTƏM və ISO məsləhətçi — ISO 45001, ISO 9001, ISO 14001 tətbiqi | QHSE Expert",
-    desc: "Bakıda və Azərbaycanda SƏTƏM (əməyin mühafizəsi və təhlükəsizlik) və keyfiyyət üzrə məsləhət: ISO 45001, ISO 9001, ISO 14001 tətbiqi, boşluq təhlili, daxili audit, tender sənədləri və SƏTƏM mütəxəssisləri.",
+    title: "Bakıda SƏTƏM və ISO məsləhətçi | QHSE Expert",
+    desc: "Bakıda və Azərbaycanda SƏTƏM və keyfiyyət məsləhəti: ISO 45001, 9001, 14001 tətbiqi, boşluq təhlili, daxili audit, tender sənədləri, kadrlar.",
     kick: "Bakı · Azərbaycan", h1: "Bakıda SƏTƏM və keyfiyyət məsləhət xidməti",
     lead: "Azərbaycandakı şirkətlər üçün SƏTƏM, keyfiyyət (QMS) və QA/QC dəstəyi — tender üçün bir prosedurdan sertifikasiyaya hazır tam ISO 45001, ISO 9001 və ya ISO 14001 sisteminə qədər.",
     buy: "", note: "",
@@ -121,8 +121,8 @@ module.exports = { WA, BUY, PAGES: [
     home: "Ana səhifə", wa: "WhatsApp-da soruşun",
   },
   ru: {
-    title: "Консультант по охране труда и ISO в Баку — внедрение ISO 45001, ISO 9001, ISO 14001 | QHSE Expert",
-    desc: "Консалтинг по охране труда (HSE) и качеству в Баку и Азербайджане: внедрение ISO 45001, ISO 9001, ISO 14001, аудит соответствия, внутренний аудит, документы для тендеров и специалисты HSE.",
+    title: "Консультант по охране труда и ISO в Баку | QHSE Expert",
+    desc: "Консалтинг по охране труда (HSE) и качеству в Баку: внедрение ISO 45001, 9001, 14001, анализ соответствия, внутренний аудит, документы для тендеров.",
     kick: "Баку · Азербайджан", h1: "Консалтинг по охране труда и качеству в Баку",
     lead: "Поддержка HSE, СМК и QA/QC для компаний в Азербайджане — от одной процедуры для тендера до полной системы ISO 45001, ISO 9001 или ISO 14001, готовой к сертификации.",
     buy: "", note: "",

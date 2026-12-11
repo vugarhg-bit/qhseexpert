@@ -16,6 +16,15 @@ SKIP = {("hse-consultancy-baku", "az"), ("hse-consultancy-baku", "ru")}
 INLANG = {"en": "English", "az": "Azerbaijani", "ru": "Russian"}
 
 
+def clip(s, n=155):
+    s = " ".join(str(s).split())
+    if len(s) <= n: return s
+    cut = s[:n]
+    end = max(cut.rfind(". "), cut.rfind("; "), cut.rfind(": "))
+    if end > n * 0.6: return cut[:end + 1] if cut[end] == "." else cut[:end]
+    sp = cut.rfind(" ")
+    return cut[:sp].rstrip(" ,;:–—-") + "…"
+
 def e(s):
     return html.escape(s, quote=True)
 
@@ -50,7 +59,7 @@ def build(p, lang):
     qs = "" if lang == "en" else "?lang=" + lang
     return f'''<!DOCTYPE html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(c["title"])} | QHSE Expert</title><meta name="description" content="{e(c["desc"])}"><link rel="canonical" href="{me}">{hre}
+<title>{e(c["title"])} | QHSE Expert</title><meta name="description" content="{e(clip(c["desc"]))}"><link rel="canonical" href="{me}">{hre}
 <meta property="og:title" content="{e(c["title"])}"><meta property="og:description" content="{e(c["desc"])}"><meta property="og:url" content="{me}"><meta property="og:image" content="{SITE}/thumb.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/portal.css?v=3"><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
