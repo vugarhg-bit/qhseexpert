@@ -13,7 +13,7 @@ Rule: never target single words (HSE, quality, safety, QA/QC). Use phrases a buy
 | 7 | emergency response plan manufacturing | M | /guides/emergency-response-plan-for-a-factory-eight-sections/ | /documents/ |
 | 8 | permit to work system / template | M | /guides/permit-to-work-what-a-safe-system-of-work-must-include/ | /training/permit-to-work/ |
 | 9 | ISO 45001 documents five documents audit | L | /guides/five-documents-auditors-ask-for-first-in-an-iso-45001-audit/ | /iso-45001-documents/ |
-| 10 | integrated management system ISO 9001 14001 45001 template | M | /kits/integrated-ims-kit-iso-9001-14001-45001/ | /documents/ |
+| 10 | integrated management system ISO 9001 14001 45001 template | M | /guides/integrated-management-system-iso-9001-14001-45001-one-set-of-documents/ | /kits/integrated-ims-kit-iso-9001-14001-45001/, /documents/ |
 | 11 | work at height course online with certificate | M | /training/work-at-height/ | /free-hse-courses/ |
 | 12 | confined space entry training online | M | /training/confined-space-entry/ | /free-hse-courses/ |
 | 13 | HSE consultant Baku | L (local) | /hse-consultancy-baku/ | Google Business Profile |
