@@ -20,6 +20,9 @@ Artifact database slug 691fa011-e1a4-4180-ba7b-c08913c32177 (db_get / db_write w
 4. SHAREABILITY: improve share features where useful (Open Graph images per page type, "Share on LinkedIn" on news, guides and jobs).
 5. After that, choose improvements yourself from evidence.
 
+## Google Business Profile (weekly, on the first growth day of the week)
+Prepare a DRAFT only: one short local-business post (EN, 60-90 words, with the site link and one honest call to action) about a new guide, course or service, plus draft replies to any new reviews found. Put the drafts in the report for Vugar. Never publish, post or reply yourself, and never invent reviews, ratings or results. If Windsor (connector google_my_business) shows no connected account, say so in one line instead.
+
 ## Each growth day
 1. Read memory; clone; WebFetch https://qhseexpert.com and a few generated pages over HTTPS (if the fetch is blocked, say so and rely on the repo).
 2. QUALITY: broken links, sample 404s, wrong AZ/RU text, SƏTƏM in EN/RU, invalid JS. Fix.
