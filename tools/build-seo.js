@@ -59,7 +59,7 @@ function landing() {
 <title>${esc(c.title)}</title><meta name="description" content="${esc(c.desc)}"><link rel="canonical" href="${url}">${hre(rel)}
 <meta property="og:title" content="${esc(c.title)}"><meta property="og:description" content="${esc(c.desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}/thumb.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/portal.css?v=3"><script type="application/ld+json">${JSON.stringify(ld)}</script></head>
+<link rel="stylesheet" href="/assets/portal.css?v=5"><script type="application/ld+json">${JSON.stringify(ld)}</script></head>
 <body>
 <div class="top"><div class="w"><b>QHSE Expert</b><a href="${LP[lang]}">${esc(c.home)}</a><a href="${LP[lang]}#kits" class="hide-s">ISO kits</a><a href="/portal/">Client portal</a><a href="${LP[lang]}#contact" class="hide-s">Contact</a><span style="margin-left:auto">${["en", "az", "ru"].filter(l => !pg.onlyLangs || pg.onlyLangs.includes(l) || l === "en").map(l => `<a href="${l === "en" ? "" : "/" + l}${rel}"${l === lang ? ' style="font-weight:800"' : ""}>${l.toUpperCase()}</a>`).join(" ")}</span></div></div>
 <main><p class="meta" style="font-size:14px"><a href="${LP[lang]}">${esc(c.home)}</a> › ${esc(c.h1)}</p><span class="kick">${esc(c.kick)}</span><h1>${esc(c.h1)}</h1><p class="lead">${esc(c.lead)}</p>

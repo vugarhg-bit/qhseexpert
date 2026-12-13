@@ -62,7 +62,7 @@ def build(p, lang):
 <title>{e(c["title"])} | QHSE Expert</title><meta name="description" content="{e(clip(c["desc"]))}"><link rel="canonical" href="{me}">{hre}
 <meta property="og:title" content="{e(c["title"])}"><meta property="og:description" content="{e(c["desc"])}"><meta property="og:url" content="{me}"><meta property="og:image" content="{SITE}/thumb.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/portal.css?v=3"><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<link rel="stylesheet" href="/assets/portal.css?v=5"><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <script data-goatcounter="https://qhseexpert.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script src="/assets/visits.js"></script>
 </head><body>
 <div class="top"><div class="w"><b>QHSE Expert</b><a href="{PFX[lang]}/">{e(u["home"])}</a><a href="/inspection/{qs}" class="hide-s">{e(u["insp"])}</a><a href="/portal/{qs}">{e(u["portal"])}</a><a href="/#contact" class="hide-s">{e(u["contact"])}</a><span class="lang" style="display:flex;gap:8px">{langsw}</span></div></div>

@@ -63,3 +63,5 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--o);border-color:
 .thread{white-space:pre-wrap;background:var(--paper);border-radius:12px;padding:10px 14px;font-size:14px;margin:8px 0}
 .row2{display:flex;gap:10px;flex-wrap:wrap;align-items:flex-end}.row2 input{flex:1;min-width:200px}
 @media(max-width:820px){.hero{grid-template-columns:1fr}.top a.hide-s{display:none}}
+/* QA 2026-12-13: finger-size header, language and list links on phones and tablets */
+@media(max-width:820px){.top{padding-top:6px;padding-bottom:6px}.top .w{row-gap:0}.top .lang{margin-left:auto}.top .w a:not(.hide-s),.top .lang button{display:inline-flex;align-items:center;justify-content:center;min-height:40px;min-width:40px}main li>a{display:inline-block;padding:9px 0;line-height:22px}.chk input{width:22px;height:22px}}
