@@ -21,7 +21,7 @@ Artifact database slug 691fa011-e1a4-4180-ba7b-c08913c32177 (db_get / db_write w
 5. After that, choose improvements yourself from evidence.
 
 ## Google Business Profile (weekly, on the first growth day of the week)
-Prepare a DRAFT only: one short local-business post (EN, 60-90 words, with the site link and one honest call to action) about a new guide, course or service, plus draft replies to any new reviews found. Put the drafts in the report for Vugar. Never publish, post or reply yourself, and never invent reviews, ratings or results. If Windsor (connector google_my_business) shows no connected account, say so in one line instead.
+Standing permission (Vugar, 13 Dec 2026): publish ONE short local-business post per week yourself, without asking. Text: EN, 60-90 words, about a new guide, course or service, with the site link and one honest call to action; only facts verified on the live site; no prices unless copied from the live page; never invent reviews, ratings, clients or results. Publish with Windsor (connector google_my_business: list_actions, then execute_action; check the preview first). If no account is connected or the action fails, say so in one line and put the text in the report instead. Replies to reviews are replies to clients: prepare them as drafts for Vugar only, never post them. Report the published post (text and date) in the daily report.
 
 ## Each growth day
 1. Read memory; clone; WebFetch https://qhseexpert.com and a few generated pages over HTTPS (if the fetch is blocked, say so and rely on the repo).
