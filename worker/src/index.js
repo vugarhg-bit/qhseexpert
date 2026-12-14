@@ -1,0 +1,70 @@
+// QHSE Expert: automatic certificate registration after payment.
+//  POST /checkout  {cert}  -> creates a Polar checkout ($20) that carries the certificate data, returns {url}
+//  POST /webhook           -> Polar "order.paid": registers the certificate in KV
+//  GET  /cert?id=ID        -> returns the registered certificate (used by /verify/ and the exam page)
+const ID_RE = /^[A-Z0-9]{2,8}(-[A-Z0-9]{2,12}){1,2}-\d{8}-[A-Z0-9]{4}$/;
+const cors = (env, req) => {
+  const o = req.headers.get("Origin") || "";
+  const ok = o === env.SITE || o === "http://localhost:8000";
+  return { "Access-Control-Allow-Origin": ok ? o : env.SITE, "Access-Control-Allow-Methods": "GET,POST,OPTIONS", "Access-Control-Allow-Headers": "Content-Type", "Vary": "Origin" };
+};
+const json = (env, req, data, status = 200) => new Response(JSON.stringify(data), { status, headers: { "Content-Type": "application/json", ...cors(env, req) } });
+const clip = (s, n) => String(s ?? "").trim().slice(0, n);
+
+async function verifySignature(env, req, body) {
+  const id = req.headers.get("webhook-id"), ts = req.headers.get("webhook-timestamp"), sig = req.headers.get("webhook-signature");
+  if (!id || !ts || !sig) return false;
+  if (Math.abs(Date.now() / 1000 - Number(ts)) > 300) return false;
+  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(String(env.POLAR_WEBHOOK_SECRET).trim()), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+  const mac = new Uint8Array(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(`${id}.${ts}.${body}`)));
+  const expected = btoa(String.fromCharCode(...mac));
+  return sig.split(" ").some(p => p.startsWith("v1,") && p.slice(3) === expected);
+}
+
+export default {
+  async fetch(req, env) {
+    const url = new URL(req.url);
+    if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(env, req) });
+
+    if (url.pathname === "/checkout" && req.method === "POST") {
+      let c; try { c = (await req.json()).cert; } catch { return json(env, req, { error: "bad json" }, 400); }
+      const cert = { id: clip(c?.id, 40).toUpperCase(), name: clip(c?.name, 120), company: clip(c?.company, 120), email: clip(c?.email, 160),
+        course: clip(c?.course, 160), code: clip(c?.code, 30), date: clip(c?.date, 10), score: clip(c?.score, 10) };
+      if (!ID_RE.test(cert.id) || cert.name.length < 3 || !/^\S+@\S+\.\S+$/.test(cert.email) || !/^\d{4}-\d{2}-\d{2}$/.test(cert.date) || !cert.course)
+        return json(env, req, { error: "invalid certificate data" }, 400);
+      if (await env.CERTS.get("cert:" + cert.id)) return json(env, req, { registered: true, verify: `${env.SITE}/verify/?id=${cert.id}` });
+      const r = await fetch(env.POLAR_API + "/v1/checkouts/", { method: "POST",
+        headers: { "Authorization": "Bearer " + String(env.POLAR_TOKEN).trim(), "Content-Type": "application/json", "User-Agent": "qhse-certs-worker/1.0" },
+        body: JSON.stringify({ products: [env.CERT_PRODUCT_ID], customer_email: cert.email, customer_name: cert.name,
+          success_url: `${env.SITE}/verify/?id=${cert.id}&paid=1`, allow_discount_codes: false,
+          metadata: Object.fromEntries(Object.entries({ cert_id: cert.id, name: cert.name, company: cert.company, course: cert.course, code: cert.code, date: cert.date, score: cert.score }).filter(([, v]) => v)) }) });
+      if (!r.ok) { console.log("polar checkout", r.status, (await r.text()).slice(0, 300)); return json(env, req, { error: "checkout failed", status: r.status }, 502); }
+      const co = await r.json();
+      return json(env, req, { url: co.url });
+    }
+
+    if (url.pathname === "/webhook" && req.method === "POST") {
+      const body = await req.text();
+      if (!(await verifySignature(env, req, body))) return new Response("bad signature", { status: 401 });
+      const ev = JSON.parse(body);
+      if (ev.type === "order.paid") {
+        const m = ev.data?.metadata || ev.data?.checkout?.metadata || {};
+        const id = String(m.cert_id || "").toUpperCase();
+        if (ID_RE.test(id) && !(await env.CERTS.get("cert:" + id))) {
+          await env.CERTS.put("cert:" + id, JSON.stringify({ id, name: m.name, company: m.company || "", course: m.course, code: m.code || "", date: m.date, score: m.score || "", paid_at: new Date().toISOString(), order: ev.data?.id }));
+        }
+      }
+      return new Response("ok");
+    }
+
+    if (url.pathname === "/cert" && req.method === "GET") {
+      const id = (url.searchParams.get("id") || "").toUpperCase();
+      if (!ID_RE.test(id)) return json(env, req, { error: "not found" }, 404);
+      const v = await env.CERTS.get("cert:" + id);
+      if (!v) return json(env, req, { error: "not found" }, 404);
+      const { id: i, name, company, course, code, date, score } = JSON.parse(v);
+      return json(env, req, { id: i, name, company, course, code, date, score });
+    }
+    return new Response("QHSE Expert certificates", { status: 200 });
+  }
+};

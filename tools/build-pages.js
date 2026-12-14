@@ -10,6 +10,8 @@ vm.runInContext(block + "\n;this.D={UI,SERVICES,KITS,UPDATES,EPISODES,ARTICLES,D
 const { UI, SERVICES, KITS, UPDATES, EPISODES, ARTICLES, DOCS, JOBS, JOBS_L, JOBS_UPDATED } = ctx.D;
 const LANGS = ["en", "az", "ru"], PFX = { en: "", az: "/az", ru: "/ru" };
 const WA = "https://wa.me/994506287731";
+const PL = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, "polar-links.json"), "utf8")); } catch (e) { return {}; } })();
+const BUY5 = { en: "Buy full file · $5 · pay by card", az: "Tam faylı al · $5 · kartla ödə", ru: "Купить полный файл · $5 · оплата картой" };
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const slug = s => String(s).toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/ı/g, "i").replace(/ə/g, "e").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 70);
 const tr = (o, l) => (o && typeof o === "object") ? (o[l] || o.en || "") : (o || "");
@@ -68,7 +70,7 @@ for (const lang of LANGS) {
     // Keep them for visitors but out of the index and sitemap so Google judges the site on the EN pages.
     page({ lang, rel, title, desc: `${desc} ${d.pages} ${t.pages}.`, crumbs: [home, [t.docs, "/documents/"], [d.code, rel]], noindex: lang !== "en", hl: false,
       ld: [{ "@context": "https://schema.org", "@type": "DigitalDocument", name: d.title + " template", description: desc, genre: d.cat, publisher: { "@type": "Organization", name: "QHSE Expert", url: SITE + "/" } }],
-      body: `<h1>${esc(title)}</h1><p class="meta"><span class="tag">${esc(d.cat)}</span>${esc(d.code)} · ${esc(d.std)} · ${d.pages} ${t.pages}</p><p>${esc(desc)}</p><p><a class="btn" href="/${esc(d.file)}">${t.sample}</a><a class="btn n" href="${WA}?text=${encodeURIComponent("QHSE Expert: " + d.code + " " + d.title)}">${t.order}</a></p>${inside}${guide}<h2>${t.more}</h2><ul class="l">${rel2}</ul>` });
+      body: `<h1>${esc(title)}</h1><p class="meta"><span class="tag">${esc(d.cat)}</span>${esc(d.code)} · ${esc(d.std)} · ${d.pages} ${t.pages}</p><p>${esc(desc)}</p><p><a class="btn" href="/${esc(d.file)}">${t.sample}</a>${PL[d.code] ? `<a class="btn" href="${PL[d.code]}" target="_blank" rel="noopener">${BUY5[lang]}</a>` : ""}<a class="btn n" href="${WA}?text=${encodeURIComponent("QHSE Expert: " + d.code + " " + d.title)}">${t.order}</a></p>${PL[d.code] ? `<p class="meta">Instant download of the editable Word/Excel file after payment.</p>` : ""}${inside}${guide}<h2>${t.more}</h2><ul class="l">${rel2}</ul>` });
   }
   // news
   const items = UPDATES.slice().sort((a, b) => (b.date || "").localeCompare(a.date || ""));

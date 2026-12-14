@@ -59,13 +59,16 @@ input{border-radius:12px!important}
 <p class="muted" style="margin-top:22px">Questions: info@qhseexpert.com · WhatsApp +994 50 628 77 31</p>
 </div></main>
 <script>
+window.QE_CERT_API = "https://qhse-certs.vugarhg.workers.dev";
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 async function check(){
   const id = document.getElementById("cid").value.trim().toUpperCase(), out = document.getElementById("out");
   if (!id) return;
   try {
     const list = await (await fetch("certificates.json", {cache: "no-store"})).json();
-    const c = list.find(x => x.id === id);
+    let c = list.find(x => x.id === id);
+    if (!c && window.QE_CERT_API) { try { const r = await fetch(window.QE_CERT_API + "/cert?id=" + encodeURIComponent(id)); if (r.ok) c = await r.json(); } catch (e) {} }
+    if (!c && new URLSearchParams(location.search).get("paid")) { out.innerHTML = `<div class="ok"><b>Payment received.</b><br>Your certificate is being registered. This page checks again automatically.</div>`; for (let i = 0; i < 12 && !c && window.QE_CERT_API; i++) { await new Promise(r => setTimeout(r, 4000)); try { const r = await fetch(window.QE_CERT_API + "/cert?id=" + encodeURIComponent(id)); if (r.ok) c = await r.json(); } catch (e) {} } }
     out.innerHTML = c ? `<div class="ok"><b>Valid certificate — registered in the QHSE Expert register.</b><br>Name: ${esc(c.name)}<br>Course: ${esc(c.course)}<br>Date: ${esc(c.date)}${c.score ? "<br>Score: " + esc(c.score) : ""}</div>
 <p><button onclick="window.print()">Print / save official certificate (PDF)</button></p>
 <div id="official">${QECert.html({course:c.course,code:c.code||"",name:c.name,company:c.company||"",pct:c.score||"",date:c.date,id:c.id,registered:true})}</div>`

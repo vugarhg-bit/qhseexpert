@@ -241,6 +241,15 @@ document.getElementById("begin").onclick = () => {
 };
 function tick(){ const s = Math.max(0, Math.round((endAt - Date.now()) / 1000)); document.getElementById("tleft").textContent = "Time left " + String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0"); if (s <= 0) finish(); }
 document.getElementById("submit").onclick = e => { e.preventDefault(); const left = paper.filter((_, n) => !document.querySelector(`input[name=q${n}]:checked`)).length; if (left && !confirm(left + " question(s) unanswered. Submit anyway?")) return; finish(); };
+window.QE_CERT_API = "https://qhse-certs.vugarhg.workers.dev";
+window.qePay = function(a, ev){
+  if (!window.QE_CERT_API) return true;
+  ev.preventDefault(); const t = a.textContent; a.textContent = "Opening payment…";
+  fetch(window.QE_CERT_API + "/checkout", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({cert: JSON.parse(a.dataset.cert)})})
+    .then(r => r.json()).then(d => { if (d.url) location.href = d.url; else if (d.registered) location.href = d.verify; else throw 0; })
+    .catch(() => { a.textContent = t; window.open(a.href, "_blank", "noopener"); });
+  return false;
+};
 function finish(){
   clearInterval(timer);
   let score = 0;
@@ -256,9 +265,9 @@ function finish(){
     const body = encodeURIComponent(`Certificate request\nCourse: QE-LOTO-01 Electrical Safety and Lockout/Tagout (LOTO)\nName: ${name}\nCompany: ${comp}\nE-mail: ${mail}\nScore: ${score}/${NQ} (${pct}%)\nDate: ${date}\nCertificate No.: ${id}`);
     done.innerHTML = `<p class="result" style="color:var(--grn)">Passed — ${score} of ${NQ} (${pct}%)</p>
 <p>Below is a <b>preview</b> of your certificate. It is <b>not registered yet</b> and cannot be printed or downloaded.</p>
-<div class="regbox"><b>How to get the official certificate</b><ol><li>Press <b>Register my certificate</b> — your result is sent to QHSE Expert.</li><li>Registration fee: <b>$20</b>. You receive the payment details by e-mail or WhatsApp.</li><li>After payment the number is entered in the official register and you receive the certificate as a PDF without the watermark.</li><li>Employers can then check it at qhseexpert.com/verify.</li></ol></div>
+<div class="regbox"><b>How to get the official certificate</b><ol><li>Press <b>Register my certificate</b> — your result is sent to QHSE Expert.</li><li>Registration fee: <b>$20</b>. Pay by card with <b>Pay $20 by card</b> (Visa, Mastercard) and quote your Certificate No. in the e-mail or WhatsApp message.</li><li>After payment the number is entered in the official register and you receive the certificate as a PDF without the watermark.</li><li>Employers can then check it at qhseexpert.com/verify.</li></ol></div>
 <p class="muted" style="margin-top:14px">Proud of your result? <a class="btn n" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent("https://qhseexpert.com/training/electrical-safety-loto/?utm_source=linkedin&utm_medium=share&utm_campaign=certificate")}">Share on LinkedIn</a></p>
-<p><a class="btn" href="mailto:info@qhseexpert.com?subject=${encodeURIComponent("Certificate registration " + id)}&body=${body}">Register my certificate</a> <a class="btn n" href="https://wa.me/994506287731?text=${body}" target="_blank" rel="noopener">Register via WhatsApp</a></p>
+<p><a class="btn" id="payCert" href="https://buy.polar.sh/polar_cl_46Za8Eol7ecvgJxLEeXof999wjyDd2Zb5kFiA0l0bol?customer_email=${encodeURIComponent(mail)}" target="_blank" rel="noopener" data-cert="${esc(JSON.stringify({id,name,company:comp,email:mail,course:'__TITLE__',code:'__CODE__',date,score:pct+'%'}))}" onclick="return qePay(this,event)">Pay $20 by card</a> <a class="btn n" href="mailto:info@qhseexpert.com?subject=${encodeURIComponent("Certificate registration " + id)}&body=${body}">Register my certificate</a> <a class="btn n" href="https://wa.me/994506287731?text=${body}" target="_blank" rel="noopener">Register via WhatsApp</a></p>
 <div id="certwrap" class="unreg" oncontextmenu="return false">${QECert.html({course:"Electrical Safety and Lockout/Tagout (LOTO)",code:"QE-LOTO-01",name,company:comp,pct:pct+"%",date,id,registered:false})}</div>
 <p class="muted">This certificate confirms completion of a QHSE Expert awareness course. It is not an accredited qualification. It is valid only after paid registration; registered numbers can be checked at qhseexpert.com/verify.</p>`;
   } else {
