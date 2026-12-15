@@ -1,0 +1,1536 @@
+{
+ "slug": "visual-weld-inspection",
+ "code": "QE-VWI-01",
+ "title": "Visual Weld Inspection Basics",
+ "subtitle": "Before, during and after welding: what to check, how to judge it and how to record it",
+ "summary": "Role of the inspector and standards, checks before and during welding, weld imperfections and causes, acceptance levels, records, repairs and when NDT is needed.",
+ "duration": "1 h 45 min",
+ "status": "New",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 4,
+  "2": 4,
+  "3": 4,
+  "4": 5,
+  "5": 3
+ },
+ "certSoon": true,
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Visual Weld Inspection Basics",
+   "sub": "Before, during and after welding: what to check, how to judge it and how to record it",
+   "meta": "QHSE Expert · Course QE-VWI-01",
+   "notes": "Welcome the group. Explain that visual testing is the first and cheapest inspection, and that most welding problems can be caught before the weld is finished. This is an awareness course, not a qualification as a certified welding inspector."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Explain the role of the QA/QC inspector in welded fabrication",
+    "Name the main standards used for welding quality and visual testing",
+    "Carry out checks before, during and after welding",
+    "Recognise common weld imperfections and their usual causes",
+    "Record results, raise NCRs and control repairs"
+   ],
+   "notes": "Read the objectives. Ask who has inspected welds before and what they usually find."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "The inspector, the standards and the documents",
+     "15 min"
+    ],
+    [
+     "2",
+     "Checks before welding",
+     "20 min"
+    ],
+    [
+     "3",
+     "Checks during welding",
+     "15 min"
+    ],
+    [
+     "4",
+     "The finished weld: imperfections and causes",
+     "25 min"
+    ],
+    [
+     "5",
+     "Acceptance, records, repairs and NDT",
+     "20 min"
+    ],
+    [
+     "Exam",
+     "20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Parts follow the order in which an inspector works on a weld."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — The inspector, the standards and the documents",
+   "num": "01",
+   "notes": "Set the framework before going to the weld."
+  },
+  {
+   "id": "why-vt",
+   "layout": "statement",
+   "title": "Welding is a special process: its quality cannot be fully checked in the finished product",
+   "sub": "That is why control of the process, the people and the materials matters as much as the final look of the weld.",
+   "notes": "ISO 3834 and ISO 9001 treat welding as a special process. Ask what could be hidden inside a finished weld."
+  },
+  {
+   "id": "role",
+   "layout": "cards",
+   "title": "The role of the inspector",
+   "cards": [
+    [
+     "Verify",
+     "Check that work follows the drawing, specification, WPS and ITP"
+    ],
+    [
+     "Witness",
+     "Hold and witness points are inspected when agreed, not afterwards"
+    ],
+    [
+     "Record",
+     "Write down what was inspected and the result"
+    ],
+    [
+     "Report",
+     "Raise a nonconformity when requirements are not met"
+    ]
+   ],
+   "notes": "The inspector reports facts. Decisions about concessions belong to the people named in the contract, not to the inspector alone."
+  },
+  {
+   "id": "standards",
+   "layout": "table",
+   "title": "Standards you will meet",
+   "head": [
+    "Standard",
+    "Subject"
+   ],
+   "rows": [
+    [
+     "ISO 3834",
+     "Quality requirements for fusion welding"
+    ],
+    [
+     "ISO 5817",
+     "Quality levels for imperfections in fusion-welded joints"
+    ],
+    [
+     "ISO 17637",
+     "Visual testing of fusion-welded joints"
+    ],
+    [
+     "ISO 6520-1",
+     "Classification of geometric imperfections in welds"
+    ],
+    [
+     "ISO 9712",
+     "Qualification of non-destructive testing personnel"
+    ],
+    [
+     "ISO 17635",
+     "General rules for non-destructive testing of welds"
+    ],
+    [
+     "EN 1090-2",
+     "Execution of steel structures (where it applies)"
+    ]
+   ],
+   "notes": "Always check which edition the contract names. Standards listed here are the commonly used ones; the project specification decides."
+  },
+  {
+   "id": "welding-docs",
+   "layout": "table",
+   "title": "Welding documents the inspector checks",
+   "head": [
+    "Document",
+    "What it confirms"
+   ],
+   "rows": [
+    [
+     "WPS",
+     "The approved procedure: process, parameters, consumables"
+    ],
+    [
+     "WPQR",
+     "The procedure was qualified by testing"
+    ],
+    [
+     "Welder qualification",
+     "The welder is approved for the process, material and position"
+    ],
+    [
+     "Material certificates",
+     "The material is what the drawing requires"
+    ],
+    [
+     "Consumable certificates",
+     "The filler and flux are correct and traceable"
+    ],
+    [
+     "ITP",
+     "Which inspections are done, when and by whom"
+    ]
+   ],
+   "notes": "Common reference standards: ISO 15609-1 for the WPS, ISO 15614-1 for procedure qualification, ISO 9606-1 for welder qualification of steels."
+  },
+  {
+   "id": "coordination",
+   "layout": "cards",
+   "title": "Who is responsible for what",
+   "cards": [
+    [
+     "Welding coordinator",
+     "Responsible for the welding activities and their control (ISO 14731)"
+    ],
+    [
+     "Welder",
+     "Follows the WPS and the drawing"
+    ],
+    [
+     "QC inspector",
+     "Verifies and records"
+    ],
+    [
+     "NDT personnel",
+     "Qualified for the method used (ISO 9712 or client rule)"
+    ]
+   ],
+   "notes": "Do not inspect your own work. Independence between the producer and the inspector is good practice and often a contract requirement."
+  },
+  {
+   "id": "competence",
+   "layout": "bullets",
+   "title": "Competence of the inspector",
+   "items": [
+    "Knows the standards and the project specification",
+    "Has the necessary vision acuity, checked at intervals",
+    "Qualified for visual testing as the client or standard requires",
+    "Understands welding processes and typical imperfections",
+    "Is trained to use gauges and to report clearly"
+   ],
+   "notes": "This course does not replace a recognized inspector qualification scheme. Say so clearly to the group."
+  },
+  {
+   "id": "tools",
+   "layout": "cards",
+   "title": "Basic inspection tools",
+   "cards": [
+    [
+     "Gauges",
+     "Fillet, throat, undercut and high-low gauges, steel rule"
+    ],
+    [
+     "Light and view",
+     "Torch, magnifier, mirror, borescope for limited access"
+    ],
+    [
+     "Temperature",
+     "Contact thermometer or crayons for preheat and interpass checks"
+    ],
+    [
+     "Records",
+     "Marker, camera, weld map and report forms"
+    ]
+   ],
+   "notes": "Gauges must be in good condition and, where required, within calibration. Check them before use."
+  },
+  {
+   "id": "conditions",
+   "layout": "statement",
+   "title": "Visual testing conditions: at least 350 lx at the surface, 500 lx recommended",
+   "sub": "For direct inspection the eye should be within 600 mm of the surface and at an angle not less than 30°. Use mirrors, borescopes or cameras when access is limited.",
+   "notes": "Source: ISO 17637:2016, clause 4 (test conditions and equipment). Wearing tinted goggles increases the minimum illuminance."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 1",
+   "q": "Which document proves that the welding procedure was qualified by testing?",
+   "a": "The WPQR (welding procedure qualification record). The WPS is the working instruction based on it.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Checks before welding",
+   "num": "02",
+   "notes": "Most problems are cheaper to stop here."
+  },
+  {
+   "id": "before-steps",
+   "layout": "steps",
+   "title": "Before welding: the inspector's sequence",
+   "steps": [
+    [
+     "Documents",
+     "Drawing, WPS, welder approval and material certificates are current"
+    ],
+    [
+     "Materials",
+     "Grade, size, marking and condition match the drawing"
+    ],
+    [
+     "Joint",
+     "Preparation, fit-up, alignment and cleanliness are correct"
+    ],
+    [
+     "Conditions",
+     "Preheat, consumables and weather protection are in place"
+    ]
+   ],
+   "notes": "ISO 17637 includes visual testing of joint preparation before welding. Hold the work if any check fails."
+  },
+  {
+   "id": "material",
+   "layout": "cards",
+   "title": "Parent material checks",
+   "cards": [
+    [
+     "Identification",
+     "Grade and heat or batch number traceable to the certificate"
+    ],
+    [
+     "Condition",
+     "No laminations, heavy rust, damage or contamination at the joint"
+    ],
+    [
+     "Dimensions",
+     "Plate thickness and profile size agree with the drawing"
+    ],
+    [
+     "Markings",
+     "Material marks are transferred when cutting, if required"
+    ]
+   ],
+   "notes": "Traceability is a core QC activity. If marks are lost, stop and ask the coordinator how to re-identify the material."
+  },
+  {
+   "id": "prep",
+   "layout": "bullets",
+   "title": "Joint preparation",
+   "items": [
+    "Bevel angle, root face and gap follow the WPS or drawing",
+    "Cut edges are smooth; no slag, gouges or laminations",
+    "Surface is clean: no paint, oil, grease, moisture or scale near the joint",
+    "Weld start and stop areas are accessible",
+    "Back gouging or backing is prepared where the WPS needs it"
+   ],
+   "notes": "Ask the group what could happen to the weld if there is moisture or oil in the joint (porosity)."
+  },
+  {
+   "id": "fitup",
+   "layout": "cards",
+   "title": "Fit-up and alignment",
+   "cards": [
+    [
+     "Root gap",
+     "Within the range allowed by the WPS for the process"
+    ],
+    [
+     "Misalignment",
+     "Edge offset is within the tolerance in the specification"
+    ],
+    [
+     "Tack welds",
+     "Made by qualified welders with the same procedure and checked for cracks"
+    ],
+    [
+     "Distortion",
+     "Fixtures, sequence and tacks control movement"
+    ]
+   ],
+   "notes": "Poor fit-up is a common cause of lack of fusion and distortion. Measure; do not judge by eye only."
+  },
+  {
+   "id": "welder",
+   "layout": "cards",
+   "title": "Welder and procedure approval",
+   "cards": [
+    [
+     "Qualification",
+     "The welder test covers the process, material group, thickness and position"
+    ],
+    [
+     "Validity",
+     "Approval is current and has been confirmed as required"
+    ],
+    [
+     "WPS available",
+     "The welder has the right WPS at the workplace"
+    ],
+    [
+     "Identification",
+     "Each welder has a personal stamp or ID for traceability"
+    ]
+   ],
+   "notes": "Check the welder's certificate against the joint to be welded, not only that a certificate exists."
+  },
+  {
+   "id": "consumables",
+   "layout": "bullets",
+   "title": "Welding consumables",
+   "items": [
+    "Type, size and batch match the WPS and certificates",
+    "Packaging is intact; electrodes and fluxes stored dry",
+    "Low-hydrogen electrodes are baked and kept in heated holders as instructed",
+    "Wire and gas are suitable for the process and material",
+    "Return unused and damaged consumables as instructed"
+   ],
+   "notes": "Follow the manufacturer's instructions for baking and storage. Do not quote times or temperatures from memory."
+  },
+  {
+   "id": "preheat",
+   "layout": "cards",
+   "title": "Preheat and the environment",
+   "cards": [
+    [
+     "Preheat",
+     "Applied and measured as the WPS requires, away from the joint edge"
+    ],
+    [
+     "Weather",
+     "Wind, rain and cold are controlled with screens and shelters"
+    ],
+    [
+     "Gas shielding",
+     "Draughts can blow away the shielding gas and cause porosity"
+    ],
+    [
+     "Access",
+     "The welder can reach and see the joint in a safe position"
+    ]
+   ],
+   "notes": "Preheat reduces the risk of hydrogen cracking in suitable steels. Values come from the WPS, not from the inspector."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 2",
+   "q": "You find paint and moisture at the joint just before welding starts. What do you do?",
+   "a": "Stop the work (hold point), have the joint cleaned and dried, then allow welding. Contamination can cause porosity and cracks.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Checks during welding",
+   "num": "03",
+   "notes": "Quality is built in layer by layer."
+  },
+  {
+   "id": "during",
+   "layout": "cards",
+   "title": "What the inspector watches during welding",
+   "cards": [
+    [
+     "Parameters",
+     "Current, voltage, speed and heat input follow the WPS"
+    ],
+    [
+     "Technique",
+     "Weld sequence, run size and number of passes as instructed"
+    ],
+    [
+     "Temperature",
+     "Interpass temperature does not exceed the WPS limit"
+    ],
+    [
+     "Cleaning",
+     "Slag and spatter removed between runs"
+    ]
+   ],
+   "notes": "ISO 17637 includes visual testing during welding. Surveillance of the first run on a new job is especially useful."
+  },
+  {
+   "id": "root",
+   "layout": "bullets",
+   "title": "The root pass",
+   "items": [
+    "The root run decides whether the joint will be sound",
+    "Check penetration, fusion and the appearance of the root bead",
+    "Grind out visible defects before the next pass",
+    "Do not cover a defective root run: stop and call the inspector",
+    "Record the root inspection when it is a hold point"
+   ],
+   "notes": "Many structures have a hold point at the root. Once the joint is closed, the root can no longer be seen."
+  },
+  {
+   "id": "interpass",
+   "layout": "steps",
+   "title": "Between passes",
+   "steps": [
+    [
+     "Clean",
+     "Remove slag completely; brush or grind as instructed"
+    ],
+    [
+     "Inspect",
+     "Look for cracks, porosity, poor fusion at the toes"
+    ],
+    [
+     "Repair",
+     "Remove defects by grinding before welding over them"
+    ],
+    [
+     "Control",
+     "Check interpass temperature before the next pass"
+    ]
+   ],
+   "notes": "A fault covered by the next run becomes a buried defect. This is why inspection during welding matters."
+  },
+  {
+   "id": "tack-seq",
+   "layout": "cards",
+   "title": "Tack welds, sequence and distortion",
+   "cards": [
+    [
+     "Tacks",
+     "Removed or fully fused into the weld as the WPS allows"
+    ],
+    [
+     "Sequence",
+     "Balanced welding reduces distortion and stress"
+    ],
+    [
+     "Restraint",
+     "High restraint increases the risk of cracking"
+    ],
+    [
+     "Back gouging",
+     "Sound metal reached before welding the second side"
+    ]
+   ],
+   "notes": "Distortion cannot always be avoided but can be controlled by sequence and fixtures. Ask what the drawing says about sequence."
+  },
+  {
+   "id": "deviations",
+   "layout": "bullets",
+   "title": "If the welder does not follow the WPS",
+   "items": [
+    "Stop the work and explain what the WPS requires",
+    "Check whether the welded part is acceptable and record the deviation",
+    "Inform the welding coordinator and the supervisor",
+    "Raise a nonconformity if requirements were not met",
+    "Do not allow welding to continue until the cause is corrected"
+   ],
+   "notes": "A deviation is not a personal attack. Focus on the procedure and the facts."
+  },
+  {
+   "id": "record-during",
+   "layout": "table",
+   "title": "What to record during welding",
+   "head": [
+    "Item",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Weld identification",
+     "Joint number from the weld map"
+    ],
+    [
+     "Welder",
+     "Name or stamp"
+    ],
+    [
+     "WPS",
+     "Number and revision"
+    ],
+    [
+     "Consumable",
+     "Type and batch"
+    ],
+    [
+     "Preheat / interpass",
+     "Measured values and time"
+    ],
+    [
+     "Hold or witness point",
+     "Signed and dated"
+    ]
+   ],
+   "notes": "Records must be made at the time of the work. Do not complete them later from memory."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 3",
+   "q": "Why is the root pass often a hold point?",
+   "a": "Because once the joint is closed up, a defective root can no longer be seen or easily repaired.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — The finished weld: imperfections and causes",
+   "num": "04",
+   "notes": "Now the weld is complete. What do you look for?"
+  },
+  {
+   "id": "after-steps",
+   "layout": "steps",
+   "title": "Inspecting the finished weld",
+   "steps": [
+    [
+     "Clean",
+     "Slag, spatter and coatings removed so the surface can be seen"
+    ],
+    [
+     "Look",
+     "Whole length, both toes, start and stop points, root if visible"
+    ],
+    [
+     "Measure",
+     "Use gauges for size, undercut, misalignment and profile"
+    ],
+    [
+     "Mark and record",
+     "Mark defects clearly and record the results"
+    ]
+   ],
+   "notes": "Do not paint or coat before the inspection is complete. Where delayed cracking is a risk, follow the waiting time in the specification before the final inspection."
+  },
+  {
+   "id": "groups",
+   "layout": "table",
+   "title": "Imperfection groups (ISO 6520-1)",
+   "head": [
+    "Group",
+    "Examples"
+   ],
+   "rows": [
+    [
+     "Cracks",
+     "Longitudinal, transverse, crater"
+    ],
+    [
+     "Cavities",
+     "Porosity, shrinkage cavities"
+    ],
+    [
+     "Solid inclusions",
+     "Slag, tungsten, oxide"
+    ],
+    [
+     "Lack of fusion and penetration",
+     "Sidewall, root, between runs"
+    ],
+    [
+     "Imperfect shape",
+     "Undercut, overlap, excess weld metal, misalignment"
+    ],
+    [
+     "Miscellaneous",
+     "Arc strike, spatter"
+    ]
+   ],
+   "notes": "ISO 6520-1 classifies imperfections. ISO 5817 then gives the limits for each quality level."
+  },
+  {
+   "id": "cracks",
+   "layout": "cards",
+   "title": "Cracks",
+   "cards": [
+    [
+     "What it is",
+     "A fracture in the weld or heat affected zone: the most dangerous imperfection"
+    ],
+    [
+     "Typical causes",
+     "Hydrogen, high restraint, rapid cooling, wrong filler, poor fit-up"
+    ],
+    [
+     "How to spot",
+     "Fine line, often at the toe or crater; use magnification and NDT if suspected"
+    ],
+    [
+     "Decision",
+     "Cracks are not permitted at levels B, C or D of ISO 5817"
+    ]
+   ],
+   "notes": "Micro-cracks are assessed separately in the standard. Suspected cracks must be confirmed by NDT, for example MT or PT. Do not grind them away without approval and a repair procedure."
+  },
+  {
+   "id": "porosity",
+   "layout": "cards",
+   "title": "Porosity and inclusions",
+   "cards": [
+    [
+     "Porosity",
+     "Gas pores in the weld, singly, in clusters or in lines"
+    ],
+    [
+     "Causes",
+     "Damp or dirty joint, wet electrodes, loss of shielding gas"
+    ],
+    [
+     "Slag",
+     "Trapped between runs when cleaning is poor"
+    ],
+    [
+     "Prevent",
+     "Clean joint, dry consumables, shelter from draughts, good cleaning"
+    ]
+   ],
+   "notes": "Acceptance depends on size, number and location according to ISO 5817. The inspector measures and compares to the table."
+  },
+  {
+   "id": "fusion",
+   "layout": "cards",
+   "title": "Lack of fusion and penetration",
+   "cards": [
+    [
+     "Lack of fusion",
+     "Weld metal does not bond to the parent metal or the previous run"
+    ],
+    [
+     "Incomplete penetration",
+     "The root of the joint is not fully fused"
+    ],
+    [
+     "Causes",
+     "Low heat, poor technique, gap too small, contamination"
+    ],
+    [
+     "Why serious",
+     "They reduce strength and can start fatigue cracks"
+    ]
+   ],
+   "notes": "Surface inspection may not show these defects. This is why the process checks and NDT are needed in important joints."
+  },
+  {
+   "id": "shape",
+   "layout": "cards",
+   "title": "Shape imperfections",
+   "cards": [
+    [
+     "Undercut",
+     "A groove at the weld toe in the parent metal; too much current or wrong angle"
+    ],
+    [
+     "Overlap",
+     "Weld metal lying on the surface without fusing; too slow or too much filler"
+    ],
+    [
+     "Excess weld metal",
+     "Convex, high cap; stress concentration at the toes"
+    ],
+    [
+     "Misalignment",
+     "Edges offset; poor fit-up or clamping"
+    ]
+   ],
+   "notes": "Undercut is measured with a gauge. Check the permitted depth in the standard for your quality level and thickness."
+  },
+  {
+   "id": "fillet",
+   "layout": "cards",
+   "title": "Fillet welds: what to check",
+   "cards": [
+    [
+     "Leg and throat",
+     "Measure leg length z and throat thickness a against the drawing"
+    ],
+    [
+     "Profile",
+     "Smooth transition at toes; no overlap or deep undercut"
+    ],
+    [
+     "Length and position",
+     "Full length, at the right place; start and stop sound"
+    ],
+    [
+     "Continuity",
+     "No cracks at the ends or craters; craters filled"
+    ]
+   ],
+   "notes": "Use a fillet gauge. A weld that looks large may still have too little throat if it is concave or poorly fused."
+  },
+  {
+   "id": "other",
+   "layout": "cards",
+   "title": "Other surface features",
+   "cards": [
+    [
+     "Arc strikes",
+     "Local burns on the parent metal; can create hard, crack-prone spots"
+    ],
+    [
+     "Spatter",
+     "Remove it where the specification requires, especially before coating"
+    ],
+    [
+     "Surface finish",
+     "Ripples and appearance consistent with the process and welder"
+    ],
+    [
+     "Marking",
+     "Weld and welder identification as specified"
+    ]
+   ],
+   "notes": "Do not accept a weld only because it looks neat. Always measure and compare to the requirement."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 4",
+   "q": "Which imperfection is not accepted at any quality level of ISO 5817?",
+   "a": "Cracks. All quality levels (B, C and D) of ISO 5817 do not allow cracks.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Acceptance, records, repairs and NDT",
+   "num": "05",
+   "notes": "Decide, record and follow up."
+  },
+  {
+   "id": "levels",
+   "layout": "cards",
+   "title": "Quality levels in ISO 5817",
+   "cards": [
+    [
+     "B",
+     "Stringent: the smallest permitted imperfections"
+    ],
+    [
+     "C",
+     "Intermediate"
+    ],
+    [
+     "D",
+     "Moderate: the largest permitted imperfections"
+    ],
+    [
+     "Who chooses",
+     "The design or specification states the level; the inspector does not choose"
+    ]
+   ],
+   "notes": "Typical project documents state the quality level on drawings or in the specification. If it is not stated, ask. Do not guess."
+  },
+  {
+   "id": "accept",
+   "layout": "steps",
+   "title": "Accept or reject",
+   "steps": [
+    [
+     "Find",
+     "Identify the imperfection and its location"
+    ],
+    [
+     "Measure",
+     "Size, depth, length and position"
+    ],
+    [
+     "Compare",
+     "Check the limit for the specified quality level"
+    ],
+    [
+     "Decide",
+     "Accept, repair or refer to the engineer; record the decision"
+    ]
+   ],
+   "notes": "If a result is borderline or unclear, say so and refer to the person responsible rather than approving by guess."
+  },
+  {
+   "id": "report",
+   "layout": "table",
+   "title": "A weld inspection report should show",
+   "head": [
+    "Item",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Project, drawing, weld ID",
+     "Links the result to the exact weld"
+    ],
+    [
+     "WPS and welder ID",
+     "Shows the procedure and who welded"
+    ],
+    [
+     "Inspection stage and method",
+     "Before, during or after; VT or NDT"
+    ],
+    [
+     "Result and measurements",
+     "Evidence for acceptance or rejection"
+    ],
+    [
+     "Inspector name and date",
+     "Responsibility and traceability"
+    ],
+    [
+     "Reference to NCR if raised",
+     "Closes the loop"
+    ]
+   ],
+   "notes": "A good report lets someone else understand the result years later without asking the inspector."
+  },
+  {
+   "id": "ncr",
+   "layout": "steps",
+   "title": "Nonconformity and repair",
+   "steps": [
+    [
+     "Mark",
+     "Clearly mark the defect on the weld and in the report"
+    ],
+    [
+     "Raise NCR",
+     "Describe what, where and which requirement is not met"
+    ],
+    [
+     "Repair",
+     "Only by the approved repair procedure and a qualified welder"
+    ],
+    [
+     "Re-inspect",
+     "Inspect the repair by the same methods and record the result"
+    ]
+   ],
+   "notes": "Repeated repairs of the same joint can damage the material. Many specifications limit the number of repair attempts."
+  },
+  {
+   "id": "ndt",
+   "layout": "table",
+   "title": "Beyond visual testing: common NDT methods",
+   "head": [
+    "Method",
+    "Typical use"
+   ],
+   "rows": [
+    [
+     "PT penetrant",
+     "Surface-breaking defects"
+    ],
+    [
+     "MT magnetic particle",
+     "Surface and near-surface defects in ferromagnetic steel"
+    ],
+    [
+     "UT ultrasonic",
+     "Internal defects such as lack of fusion"
+    ],
+    [
+     "RT radiography",
+     "Internal volume defects, with film or digital"
+    ],
+    [
+     "VT visual",
+     "First method; always done before other NDT"
+    ]
+   ],
+   "notes": "The extent of NDT is set by the specification, execution class and ITP, not by the inspector's feeling. Personnel are qualified, for example to ISO 9712."
+  },
+  {
+   "id": "itp",
+   "layout": "cards",
+   "title": "Weld inspection in the ITP",
+   "cards": [
+    [
+     "Hold point",
+     "Work stops until the inspector signs"
+    ],
+    [
+     "Witness point",
+     "Inspector is notified and may attend"
+    ],
+    [
+     "Review",
+     "Records are reviewed against requirements"
+    ],
+    [
+     "Release",
+     "Final documentation supports the dossier handed to the customer"
+    ]
+   ],
+   "notes": "Connect this to the project ITP and welding coordination plan. These documents define the points."
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Ten rules for the weld inspector",
+   "items": [
+    "Check documents before you check the weld",
+    "Inspect at the right time: before, during and after",
+    "Use light, distance and angle that allow a real look",
+    "Measure; do not judge only by eye",
+    "Never accept a crack",
+    "Do not allow covering of a defective root or run",
+    "Record at the time of the inspection",
+    "Raise nonconformities with facts, not opinions",
+    "Repair only to an approved procedure",
+    "Ask when unsure; do not guess"
+   ],
+   "notes": "Read the rules together. Ask which rule is the hardest to follow under production pressure."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "A good weld starts before the arc is struck",
+   "sub": "Prepared joints, approved procedures and qualified welders prevent most defects. Inspection confirms it, and records prove it.",
+   "notes": "Close the course and remind the group that this is an awareness course."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you",
+   "sub": "Open the Exam tab to take the 20-question test. You need 80% to pass.",
+   "notes": "Remind the group about the exam and the certificate of completion. State again that it is not an inspector qualification."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "What is the main purpose of a WPS?",
+   "o": [
+    "To give the welder the approved procedure for the joint",
+    "To record the welder's salary",
+    "To list the material suppliers",
+    "To replace the drawing"
+   ],
+   "a": 0,
+   "why": "The WPS gives the welding parameters and conditions based on the qualified procedure."
+  },
+  {
+   "part": 1,
+   "q": "Which standard covers visual testing of fusion-welded joints?",
+   "o": [
+    "ISO 9001",
+    "ISO 17637",
+    "ISO 45001",
+    "ISO 14731"
+   ],
+   "a": 1,
+   "why": "ISO 17637 specifies visual testing of fusion welds."
+  },
+  {
+   "part": 1,
+   "q": "Which standard defines quality levels B, C and D for imperfections?",
+   "o": [
+    "ISO 3834",
+    "ISO 17637",
+    "ISO 5817",
+    "ISO 9712"
+   ],
+   "a": 2,
+   "why": "ISO 5817 gives the limits for imperfections in fusion-welded joints."
+  },
+  {
+   "part": 1,
+   "q": "Minimum illuminance at the surface for visual testing is:",
+   "o": [
+    "50 lx",
+    "100 lx, with 150 lx recommended",
+    "1000 lx always",
+    "350 lx, with 500 lx recommended"
+   ],
+   "a": 3,
+   "why": "ISO 17637 requires at least 350 lx and recommends 500 lx."
+  },
+  {
+   "part": 1,
+   "q": "For direct visual testing the eye should be within:",
+   "o": [
+    "600 mm of the surface, at an angle of at least 30°",
+    "2 m, at any angle",
+    "100 mm, at 90° only",
+    "1 m, at 10°"
+   ],
+   "a": 0,
+   "why": "These access conditions are given in ISO 17637."
+  },
+  {
+   "part": 1,
+   "q": "Who should NOT inspect a weld in a formal inspection?",
+   "o": [
+    "A qualified QC inspector",
+    "The welder who made it, as the only inspector",
+    "A witness from the client",
+    "A qualified third-party inspector"
+   ],
+   "a": 1,
+   "why": "Inspection should be independent of the person who produced the weld."
+  },
+  {
+   "part": 1,
+   "q": "Welding is called a special process because:",
+   "o": [
+    "It is dangerous",
+    "It is expensive",
+    "Its quality cannot be fully verified in the finished product",
+    "It is done outdoors"
+   ],
+   "a": 2,
+   "why": "Control of the process is needed because later inspection cannot prove everything."
+  },
+  {
+   "part": 1,
+   "q": "The WPQR shows that:",
+   "o": [
+    "The welder is on holiday",
+    "The paint is dry",
+    "The crane is certified",
+    "The welding procedure was qualified by testing"
+   ],
+   "a": 3,
+   "why": "The procedure qualification record documents the tests that qualified the procedure."
+  },
+  {
+   "part": 1,
+   "q": "ISO 9712 deals with:",
+   "o": [
+    "Qualification of NDT personnel",
+    "Quality levels of welds",
+    "Welding coordination",
+    "Quality management systems"
+   ],
+   "a": 0,
+   "why": "ISO 9712 sets requirements for qualification and certification of NDT personnel."
+  },
+  {
+   "part": 2,
+   "q": "Which is a check made BEFORE welding?",
+   "o": [
+    "Weld bead surface after cooling",
+    "Joint preparation and fit-up",
+    "Repair of defects",
+    "Final dossier review"
+   ],
+   "a": 1,
+   "why": "Visual testing includes the joint preparation before welding."
+  },
+  {
+   "part": 2,
+   "q": "Paint, oil and moisture at the joint can cause:",
+   "o": [
+    "Better fusion",
+    "Lower hardness",
+    "Porosity and other imperfections",
+    "Faster welding"
+   ],
+   "a": 2,
+   "why": "Contamination is a common cause of porosity."
+  },
+  {
+   "part": 2,
+   "q": "Who determines the preheat temperature requirement?",
+   "o": [
+    "The inspector's preference",
+    "The welder's feeling",
+    "The paint supplier",
+    "The approved WPS"
+   ],
+   "a": 3,
+   "why": "The WPS states preheat and interpass temperatures."
+  },
+  {
+   "part": 2,
+   "q": "A welder's approval certificate should be checked for:",
+   "o": [
+    "Process, material group, thickness and position covered",
+    "Only the name",
+    "Only the date of issue",
+    "The photo only"
+   ],
+   "a": 0,
+   "why": "Validity must cover the joint to be welded."
+  },
+  {
+   "part": 2,
+   "q": "Low-hydrogen electrodes should be:",
+   "o": [
+    "Left in the rain",
+    "Stored and handled as the manufacturer instructs",
+    "Used from an open pack all week",
+    "Mixed with other electrodes"
+   ],
+   "a": 1,
+   "why": "Dry storage and conditioning reduce hydrogen cracking risk."
+  },
+  {
+   "part": 2,
+   "q": "Tack welds should be:",
+   "o": [
+    "Made quickly by anyone",
+    "Ignored in inspection",
+    "Made by qualified welders using a suitable procedure",
+    "Always removed"
+   ],
+   "a": 2,
+   "why": "Tacks may become part of the final weld and must be of adequate quality."
+  },
+  {
+   "part": 2,
+   "q": "A mismatched root gap outside the WPS range should be:",
+   "o": [
+    "Welded as is",
+    "Hidden with filler",
+    "Ignored if the welder agrees",
+    "Corrected before welding"
+   ],
+   "a": 3,
+   "why": "Poor fit-up can cause lack of fusion and distortion."
+  },
+  {
+   "part": 2,
+   "q": "Wind blowing at the arc in gas-shielded welding may cause:",
+   "o": [
+    "Porosity from loss of shielding",
+    "Better penetration",
+    "Less spatter",
+    "Faster cooling only"
+   ],
+   "a": 0,
+   "why": "Draughts disturb the shielding gas."
+  },
+  {
+   "part": 2,
+   "q": "Materials without traceable markings should be:",
+   "o": [
+    "Used anyway",
+    "Held until identified as the procedure requires",
+    "Painted over",
+    "Sold"
+   ],
+   "a": 1,
+   "why": "Traceability to the certificate is a core requirement."
+  },
+  {
+   "part": 3,
+   "q": "Interpass temperature is:",
+   "o": [
+    "Unimportant",
+    "Measured only after welding",
+    "Limited by the WPS between runs",
+    "Set by the inspector's guess"
+   ],
+   "a": 2,
+   "why": "Exceeding the limit can harm the properties of the joint."
+  },
+  {
+   "part": 3,
+   "q": "Why is slag removed between runs?",
+   "o": [
+    "To make the weld heavier",
+    "To save consumables",
+    "To change the color",
+    "To avoid slag inclusions and lack of fusion"
+   ],
+   "a": 3,
+   "why": "Trapped slag becomes a hidden defect."
+  },
+  {
+   "part": 3,
+   "q": "Why is the root run often a hold point?",
+   "o": [
+    "Because it cannot be inspected after the joint is closed",
+    "Because it is the last run",
+    "Because it is cosmetic",
+    "Because it is cheap"
+   ],
+   "a": 0,
+   "why": "A defect in the root can be hidden by subsequent runs."
+  },
+  {
+   "part": 3,
+   "q": "If the welder is not following the WPS, the inspector should:",
+   "o": [
+    "Say nothing",
+    "Stop the work and inform the coordinator",
+    "Let it continue and fix later",
+    "Take over welding"
+   ],
+   "a": 1,
+   "why": "The deviation must be corrected and recorded."
+  },
+  {
+   "part": 3,
+   "q": "Records of hold points should be made:",
+   "o": [
+    "At the end of the project",
+    "Never",
+    "At the time of the inspection",
+    "Only if there is a defect"
+   ],
+   "a": 2,
+   "why": "Contemporary records are reliable evidence."
+  },
+  {
+   "part": 3,
+   "q": "Balanced welding sequence is used mainly to:",
+   "o": [
+    "Increase spatter",
+    "Save time at any cost",
+    "Change the colour of the weld",
+    "Reduce distortion and residual stress"
+   ],
+   "a": 3,
+   "why": "Sequence and restraint influence distortion and cracking."
+  },
+  {
+   "part": 3,
+   "q": "A hold point means:",
+   "o": [
+    "Work must not proceed until the inspector releases it",
+    "The inspector can attend if he wishes",
+    "A break for lunch",
+    "A point on the drawing"
+   ],
+   "a": 0,
+   "why": "A hold point stops the work until the sign-off."
+  },
+  {
+   "part": 3,
+   "q": "Before welding over a run with a visible defect:",
+   "o": [
+    "Cover it with the next run",
+    "Remove the defect, for example by grinding",
+    "Paint it",
+    "Ignore it"
+   ],
+   "a": 1,
+   "why": "Defects must not be buried."
+  },
+  {
+   "part": 4,
+   "q": "Which is NOT an imperfection group in ISO 6520-1?",
+   "o": [
+    "Cracks",
+    "Cavities",
+    "Painting finish",
+    "Solid inclusions"
+   ],
+   "a": 2,
+   "why": "Painting is not a weld imperfection group; the others are."
+  },
+  {
+   "part": 4,
+   "q": "Cracks are:",
+   "o": [
+    "Allowed if short",
+    "Allowed in level D",
+    "Allowed if painted",
+    "Not accepted at any quality level of ISO 5817"
+   ],
+   "a": 3,
+   "why": "Cracks are not permitted in ISO 5817."
+  },
+  {
+   "part": 4,
+   "q": "A groove at the toe of the weld in the parent metal is called:",
+   "o": [
+    "Undercut",
+    "Overlap",
+    "Spatter",
+    "Excess penetration"
+   ],
+   "a": 0,
+   "why": "This is the definition of undercut."
+  },
+  {
+   "part": 4,
+   "q": "Weld metal lying on the surface without fusing is:",
+   "o": [
+    "Undercut",
+    "Overlap",
+    "Misalignment",
+    "Porosity"
+   ],
+   "a": 1,
+   "why": "Overlap is lack of fusion at the toe."
+  },
+  {
+   "part": 4,
+   "q": "Which is a typical cause of porosity?",
+   "o": [
+    "Too much preheat only",
+    "Correct technique",
+    "Moisture or loss of gas shield",
+    "Clean joint"
+   ],
+   "a": 2,
+   "why": "Contamination and lost shielding cause gas pores."
+  },
+  {
+   "part": 4,
+   "q": "A fillet weld is checked with:",
+   "o": [
+    "A ruler to the weld colour",
+    "A thermometer only",
+    "A scale for weight",
+    "A fillet gauge for leg length and throat thickness"
+   ],
+   "a": 3,
+   "why": "Gauges verify size against the drawing."
+  },
+  {
+   "part": 4,
+   "q": "Lack of fusion means:",
+   "o": [
+    "The weld metal does not bond to the parent metal or previous run",
+    "The weld is too large",
+    "The weld has cooled slowly",
+    "The paint is thick"
+   ],
+   "a": 0,
+   "why": "Lack of fusion is a planar defect."
+  },
+  {
+   "part": 4,
+   "q": "Before the final inspection, the weld should be:",
+   "o": [
+    "Painted first",
+    "Cleaned of slag and spatter, and not yet coated",
+    "Covered with insulation",
+    "Left with slag"
+   ],
+   "a": 1,
+   "why": "Coatings and slag hide imperfections."
+  },
+  {
+   "part": 4,
+   "q": "Why is excess weld metal an imperfection?",
+   "o": [
+    "It lowers the cost",
+    "It reduces strength to zero",
+    "It creates stress concentration at the toes",
+    "It is always a crack"
+   ],
+   "a": 2,
+   "why": "Excess convexity can reduce fatigue performance."
+  },
+  {
+   "part": 4,
+   "q": "Suspected cracks should be:",
+   "o": [
+    "Hidden under paint",
+    "Ignored",
+    "Polished away without recording",
+    "Confirmed by NDT and handled by an approved repair procedure"
+   ],
+   "a": 3,
+   "why": "Cracks need confirmation and a controlled repair."
+  },
+  {
+   "part": 5,
+   "q": "Who chooses the quality level in ISO 5817?",
+   "o": [
+    "The design or specification",
+    "The welder",
+    "The painter",
+    "The crane operator"
+   ],
+   "a": 0,
+   "why": "The inspector applies the stated level and does not choose it."
+  },
+  {
+   "part": 5,
+   "q": "If a result is borderline, the inspector should:",
+   "o": [
+    "Accept it without notes",
+    "Refer to the responsible person and record it",
+    "Reject it silently",
+    "Ask the welder to decide"
+   ],
+   "a": 1,
+   "why": "Uncertain results must be escalated, not guessed."
+  },
+  {
+   "part": 5,
+   "q": "A repair of a weld defect should follow:",
+   "o": [
+    "A quick grind and weld",
+    "No procedure",
+    "An approved repair procedure with a qualified welder",
+    "The welder's own method"
+   ],
+   "a": 2,
+   "why": "Repairs are controlled and re-inspected."
+  },
+  {
+   "part": 5,
+   "q": "A weld inspection report should include:",
+   "o": [
+    "Only the date",
+    "Only the result",
+    "Only the welder's name",
+    "Weld ID, WPS, welder, method, result, inspector and date"
+   ],
+   "a": 3,
+   "why": "These items make the report traceable."
+  },
+  {
+   "part": 5,
+   "q": "Which NDT method is best for internal lack of fusion?",
+   "o": [
+    "Ultrasonic testing",
+    "Visual testing only",
+    "Penetrant testing",
+    "Thermography only"
+   ],
+   "a": 0,
+   "why": "UT can detect internal planar defects."
+  },
+  {
+   "part": 5,
+   "q": "What does a witness point mean?",
+   "o": [
+    "The inspector must never attend",
+    "The inspector is notified and may attend",
+    "The work is cancelled",
+    "The weld is accepted"
+   ],
+   "a": 1,
+   "why": "The inspection can proceed if the inspector does not attend, unless a hold point is set."
+  },
+  {
+   "part": 5,
+   "q": "The extent of NDT is normally set by:",
+   "o": [
+    "The welder",
+    "The painter",
+    "The specification, execution class and ITP",
+    "The inspector's mood"
+   ],
+   "a": 2,
+   "why": "Project documents define the scope of inspection."
+  },
+  {
+   "part": 5,
+   "q": "After a repair, the inspector should:",
+   "o": [
+    "Skip the re-inspection",
+    "Only look at the paint",
+    "Accept without checking",
+    "Re-inspect by the same methods and record the result"
+   ],
+   "a": 3,
+   "why": "The repair must meet the same acceptance criteria."
+  }
+ ]
+}

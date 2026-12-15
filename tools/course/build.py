@@ -178,6 +178,9 @@ def build(c):
            '__TITLE__': e(c['title']), '__CODE__': e(c['code']), '__SLUG__': c['slug'],
            '__NS__': str(len(slides)), '__NP__': str(len(c['plan'])), '__STATUS__': e(c['status'])}
     for k, v in rep.items(): t = t.replace(k, v)
+    if c.get('certSoon'):  # certificate purchase not open yet: show a disabled button
+        t = re.sub(r'<p><a class="btn" id="payCert".*?</a></p>', '<p><span class="btn" id="payCert" aria-disabled="true" style="opacity:.65;cursor:default">Coming soon</span></p>', t, flags=re.S)
+        t = t.replace('<li>Press <b>Pay $20 and get my certificate</b> and pay the registration fee by card (Visa, Mastercard).</li>', '<li>Official certificate registration for this course will open soon.</li>')
     if c['status'] == 'Approved': t = t.replace('<meta name="robots" content="noindex,nofollow">', '')
     out = ROOT / 'training' / c['slug'] / 'index.html'
     out.parent.mkdir(parents=True, exist_ok=True); out.write_text(t, encoding='utf-8')

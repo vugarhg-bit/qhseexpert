@@ -1,0 +1,1421 @@
+{
+ "slug": "job-safety-analysis",
+ "code": "QE-JSA-01",
+ "title": "Job Safety Analysis (JSA)",
+ "subtitle": "Break a job into steps, find the hazards and agree controls before work starts, with toolbox talks",
+ "summary": "What a JSA is and when to use it, the four basic steps, hazard types and the hierarchy of control, doing a JSA with the team, toolbox talks, reviews and common mistakes.",
+ "duration": "1 h 35 min",
+ "status": "New",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 4,
+  "2": 4,
+  "3": 4,
+  "4": 4,
+  "5": 4
+ },
+ "certSoon": true,
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Job Safety Analysis (JSA)",
+   "sub": "Break a job into steps, find the hazards and agree controls before work starts, with toolbox talks",
+   "meta": "QHSE Expert · Course QE-JSA-01",
+   "notes": "Welcome the group. Explain that a JSA is a short, practical tool used by the crew who do the job. Ask who has filled in a JSA and whether it felt useful or just paperwork."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Explain what a JSA is and when it is needed",
+    "Carry out the four basic steps of a job hazard analysis",
+    "Identify common hazards and choose controls by the hierarchy of control",
+    "Run a JSA with the work team and brief the crew",
+    "Deliver an effective toolbox talk and keep the JSA up to date"
+   ],
+   "notes": "Read the objectives. JSA is also called job hazard analysis (JHA) or task risk assessment in some companies."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "What a JSA is and when to use it",
+     "15 min"
+    ],
+    [
+     "2",
+     "The four steps",
+     "20 min"
+    ],
+    [
+     "3",
+     "Hazards and the hierarchy of control",
+     "20 min"
+    ],
+    [
+     "4",
+     "Doing the JSA on site with the team",
+     "15 min"
+    ],
+    [
+     "5",
+     "Toolbox talks, review and common mistakes",
+     "15 min"
+    ],
+    [
+     "Exam",
+     "20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Everything in this course can be used on the same day on a real job."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — What a JSA is and when to use it",
+   "num": "01",
+   "notes": "Start from the purpose."
+  },
+  {
+   "id": "definition",
+   "layout": "statement",
+   "title": "A job safety analysis is a way to find hazards in a job before they cause harm",
+   "sub": "It focuses on the relationship between the worker, the task, the tools and the work environment, and sets controls for each step of the job.",
+   "notes": "This follows the description in OSHA publication 3071, Job Hazard Analysis. JSA and JHA mean the same technique."
+  },
+  {
+   "id": "why-jsa",
+   "layout": "cards",
+   "title": "Why do a JSA",
+   "cards": [
+    [
+     "Prevent harm",
+     "Hazards are found and controlled before work starts"
+    ],
+    [
+     "Shared understanding",
+     "The crew agrees the safe way to do the job"
+    ],
+    [
+     "Better procedures",
+     "Findings improve the method and the training"
+    ],
+    [
+     "Evidence",
+     "Records show hazards were considered and controls agreed"
+    ]
+   ],
+   "notes": "A good JSA also improves productivity, because the crew thinks through the job before starting."
+  },
+  {
+   "id": "when",
+   "layout": "bullets",
+   "title": "When to do a JSA",
+   "items": [
+    "Jobs with high injury potential or severe consequences",
+    "Jobs that are new, changed or done rarely",
+    "Jobs where a near miss or an incident has occurred",
+    "Jobs that are complex or involve several teams",
+    "When the work conditions change during the job"
+   ],
+   "notes": "OSHA suggests starting with the jobs with the highest injury rates or worst potential consequences."
+  },
+  {
+   "id": "relationships",
+   "layout": "table",
+   "title": "JSA, risk assessment and permit to work",
+   "head": [
+    "Tool",
+    "Level",
+    "Purpose"
+   ],
+   "rows": [
+    [
+     "Risk assessment",
+     "Activity or area",
+     "Overall hazards and controls, often made in advance"
+    ],
+    [
+     "JSA",
+     "The specific job",
+     "Step-by-step hazards and controls for the crew"
+    ],
+    [
+     "Permit to work",
+     "High-risk work",
+     "Formal authorization with isolation and checks"
+    ],
+    [
+     "Toolbox talk",
+     "The day's work",
+     "Short briefing; reminds the team of the JSA"
+    ]
+   ],
+   "notes": "They support each other. A JSA does not replace a permit where one is required. Follow your company's procedure for which tool is used when."
+  },
+  {
+   "id": "who",
+   "layout": "cards",
+   "title": "Who is involved",
+   "cards": [
+    [
+     "Crew",
+     "The people who do the job know it best"
+    ],
+    [
+     "Supervisor",
+     "Leads the JSA and makes sure controls are in place"
+    ],
+    [
+     "HSE advisor",
+     "Supports with advice on hazards and standards"
+    ],
+    [
+     "Others affected",
+     "Neighbouring teams or contractors who share the area"
+    ]
+   ],
+   "notes": "OSHA stresses involving workers who do the job, since they know the real hazards and can help find solutions."
+  },
+  {
+   "id": "jsa-vs-hira",
+   "layout": "bullets",
+   "title": "A JSA is not the same as a paper exercise",
+   "items": [
+    "It is done before the job, at the job location where possible",
+    "It uses real information: drawings, procedures, site conditions",
+    "It results in controls that are actually put in place",
+    "It is briefed to everyone doing the job",
+    "It is reviewed when something changes"
+   ],
+   "notes": "Ask: what happens to JSAs on your site after they are signed? If the answer is nothing, the process needs fixing."
+  },
+  {
+   "id": "benefits",
+   "layout": "cards",
+   "title": "What a good JSA gives you",
+   "cards": [
+    [
+     "Fewer surprises",
+     "Unusual conditions are considered in advance"
+    ],
+    [
+     "Clear roles",
+     "Everybody knows who does what and when to stop"
+    ],
+    [
+     "Learning",
+     "Experienced workers share knowledge with newer ones"
+    ],
+    [
+     "Trust",
+     "Workers see that their view matters"
+    ]
+   ],
+   "notes": "Link to ISO 45001: planning to address risks (6.1) and operational control (8.1)."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 1",
+   "q": "When should a JSA be reviewed or repeated during a job?",
+   "a": "When conditions, people, equipment or the method change, or after an incident or near miss.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — The four steps",
+   "num": "02",
+   "notes": "The classic method used in OSHA guidance."
+  },
+  {
+   "id": "four-steps",
+   "layout": "steps",
+   "title": "The four basic steps of a job hazard analysis",
+   "steps": [
+    [
+     "1 Select the job",
+     "Choose the job to analyse"
+    ],
+    [
+     "2 Break it into steps",
+     "List the steps in sequence"
+    ],
+    [
+     "3 Identify hazards",
+     "Find the hazards in each step"
+    ],
+    [
+     "4 Set controls",
+     "Decide the measures to eliminate or reduce each hazard"
+    ]
+   ],
+   "notes": "Source: OSHA 3071 (Job Hazard Analysis). Many companies add a fifth step: review and update."
+  },
+  {
+   "id": "select",
+   "layout": "cards",
+   "title": "Step 1 — Select the job",
+   "cards": [
+    [
+     "High risk",
+     "Jobs with serious injury or fatality potential"
+    ],
+    [
+     "Changed",
+     "New work or changed methods and equipment"
+    ],
+    [
+     "Incident history",
+     "Jobs with injuries, near misses or complaints"
+    ],
+    [
+     "Not too big",
+     "Break a very large job into separate tasks"
+    ]
+   ],
+   "notes": "A job that is too broad makes the JSA superficial. 'Maintenance of the plant' is not a job; 'replace a pump seal' is."
+  },
+  {
+   "id": "breakdown",
+   "layout": "bullets",
+   "title": "Step 2 — Break the job into steps",
+   "items": [
+    "List the steps in the order they are done",
+    "Use short action phrases: 'Isolate pump', 'Lift cover', 'Remove bolts'",
+    "Watch the job done or talk it through with the crew",
+    "Not too general and not too detailed",
+    "Photos or a drawing of the job help the discussion"
+   ],
+   "notes": "OSHA advises observing the job and listing each step as the worker takes it. For new jobs, walk through the plan with the crew."
+  },
+  {
+   "id": "hazard-types",
+   "layout": "cards",
+   "title": "Step 3 — Look for hazards in every step",
+   "cards": [
+    [
+     "Physical",
+     "Falls, struck by, caught in, noise, heat, electrical, vehicles"
+    ],
+    [
+     "Ergonomic",
+     "Heavy lifting, awkward positions, repetition"
+    ],
+    [
+     "Chemical",
+     "Fumes, dust, flammable or corrosive substances"
+    ],
+    [
+     "Environment",
+     "Weather, confined space, poor light, slippery surfaces"
+    ]
+   ],
+   "notes": "Ask for each step: what could go wrong, what could hurt someone, what energy is present?"
+  },
+  {
+   "id": "questions",
+   "layout": "bullets",
+   "title": "Useful questions to find hazards",
+   "items": [
+    "Can the person be struck by or against something?",
+    "Can they be caught in, on or between objects?",
+    "Can they slip, trip or fall, or fall objects hit people below?",
+    "Is there a hazardous energy source: electrical, pressure, stored energy?",
+    "Is there a chemical, heat, noise, dust or lack of oxygen?",
+    "Can other work in the area create a hazard?"
+   ],
+   "notes": "These questions are consistent with the hazard prompts in OSHA 3071. Add questions that suit your site."
+  },
+  {
+   "id": "controls",
+   "layout": "steps",
+   "title": "Step 4 — Decide the controls",
+   "steps": [
+    [
+     "Eliminate",
+     "Can the hazard be removed or the step avoided?"
+    ],
+    [
+     "Reduce",
+     "Can it be made less likely or less severe?"
+    ],
+    [
+     "Protect",
+     "What guards, barriers, PPE or training are needed?"
+    ],
+    [
+     "Assign",
+     "Who does it, with which resources, before which step?"
+    ]
+   ],
+   "notes": "OSHA recommends that controls should address the hazard first and not rely on training alone."
+  },
+  {
+   "id": "example",
+   "layout": "table",
+   "title": "Example: replacing a guard on a conveyor (extract)",
+   "head": [
+    "Step",
+    "Hazard",
+    "Control"
+   ],
+   "rows": [
+    [
+     "Isolate and lock out",
+     "Unexpected start-up",
+     "Isolate energy, lock and tag, test"
+    ],
+    [
+     "Remove old guard",
+     "Sharp edges, weight",
+     "Gloves, two-person lift"
+    ],
+    [
+     "Fit new guard",
+     "Pinch points, falling parts",
+     "Support the guard, keep hands clear"
+    ],
+    [
+     "Test and restore",
+     "Moving parts",
+     "Clear area, remove locks per procedure"
+    ]
+   ],
+   "notes": "This is a short illustrative extract, not a complete JSA. The controls depend on the equipment and procedure on your site."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 2",
+   "q": "Why is a very broad job description such as 'maintenance work' a poor basis for a JSA?",
+   "a": "It hides the individual steps and hazards. Break the work into specific tasks such as 'replace pump seal'.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Hazards and the hierarchy of control",
+   "num": "03",
+   "notes": "Choose controls that really work."
+  },
+  {
+   "id": "hierarchy",
+   "layout": "table",
+   "title": "Hierarchy of control",
+   "head": [
+    "Level",
+    "Meaning",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Elimination",
+     "Physically remove the hazard",
+     "Do the work at ground level"
+    ],
+    [
+     "Substitution",
+     "Replace with something less hazardous",
+     "Use a water-based cleaner"
+    ],
+    [
+     "Engineering",
+     "Isolate people from the hazard",
+     "Guards, ventilation, barriers"
+    ],
+    [
+     "Administrative",
+     "Change the way people work",
+     "Procedures, training, signs, permits"
+    ],
+    [
+     "PPE",
+     "Protect the worker; last line of defence",
+     "Gloves, goggles, harness"
+    ]
+   ],
+   "notes": "Source: NIOSH hierarchy of controls, widely used in OSHA, ISO 45001 and corporate standards. Controls higher up are more effective."
+  },
+  {
+   "id": "ppe-not",
+   "layout": "cards",
+   "title": "PPE is the last line of defence",
+   "cards": [
+    [
+     "Depends on people",
+     "It must be chosen, fitted, worn and maintained correctly"
+    ],
+    [
+     "Protects one person",
+     "Others in the area may not be protected"
+    ],
+    [
+     "Can fail",
+     "If it fails, nothing else stands between the person and the hazard"
+    ],
+    [
+     "Still needed",
+     "Use it together with higher controls where residual risk remains"
+    ]
+   ],
+   "notes": "A JSA that lists only 'wear PPE' for every step needs to be sent back for improvement."
+  },
+  {
+   "id": "energy",
+   "layout": "cards",
+   "title": "Look for energy sources",
+   "cards": [
+    [
+     "Gravity",
+     "Falling people and objects, suspended loads"
+    ],
+    [
+     "Electrical",
+     "Live conductors, stored charge"
+    ],
+    [
+     "Mechanical",
+     "Rotating, moving, pinch points"
+    ],
+    [
+     "Pressure and thermal",
+     "Pressurized systems, hot or cold surfaces"
+    ]
+   ],
+   "notes": "Thinking in terms of energy helps to find hazards that are easy to miss. See also the LOTO and electrical safety course."
+  },
+  {
+   "id": "people",
+   "layout": "cards",
+   "title": "Human factors",
+   "cards": [
+    [
+     "Time pressure",
+     "Rushing leads to shortcuts"
+    ],
+    [
+     "Fatigue and heat",
+     "Reduce attention and judgement"
+    ],
+    [
+     "Unfamiliarity",
+     "New people or tools increase risk"
+    ],
+    [
+     "Communication",
+     "Language, noise and unclear instructions"
+    ]
+   ],
+   "notes": "Include the people factors in the JSA discussion. Ask the crew what makes the job easy to get wrong."
+  },
+  {
+   "id": "risk-rating",
+   "layout": "steps",
+   "title": "Rating the remaining risk",
+   "steps": [
+    [
+     "Severity",
+     "How bad could the injury be?"
+    ],
+    [
+     "Likelihood",
+     "How likely is it with the controls in place?"
+    ],
+    [
+     "Rate",
+     "Combine them in your company's risk matrix"
+    ],
+    [
+     "Decide",
+     "If still high: add controls or do not start the work"
+    ]
+   ],
+   "notes": "Use the risk matrix of your own company. The matrix is an aid for decisions, not a substitute for thinking."
+  },
+  {
+   "id": "other-work",
+   "layout": "bullets",
+   "title": "Hazards from other work and the area",
+   "items": [
+    "Simultaneous operations: lifting above, hot work nearby, vehicle movement",
+    "Shared access routes, scaffolds or excavations",
+    "Weather: heat, cold, wind, rain, lightning",
+    "Changes to the area since the last time the job was done",
+    "Emergency access and muster points for the location"
+   ],
+   "notes": "Coordinate with neighbouring teams. SIMOPS planning is covered at higher level by the site HSE plan."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 3",
+   "q": "A JSA lists 'wear gloves' as the only control for a pinch-point hazard. Is that sufficient?",
+   "a": "Usually not. PPE is the last level of the hierarchy. Look first for a way to remove the pinch point, guard it or change the method.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Doing the JSA on site with the team",
+   "num": "04",
+   "notes": "From worksheet to action."
+  },
+  {
+   "id": "how-to",
+   "layout": "steps",
+   "title": "Running a JSA session",
+   "steps": [
+    [
+     "Gather",
+     "Supervisor, crew and anyone affected meet at the work location"
+    ],
+    [
+     "Analyse",
+     "Go through the steps, the hazards and the controls together"
+    ],
+    [
+     "Agree",
+     "Confirm who does what and what the stop-work triggers are"
+    ],
+    [
+     "Sign",
+     "Everyone who will do the job signs to confirm they understand"
+    ]
+   ],
+   "notes": "Do the JSA at the place of work where possible. Walk the route and look at the job instead of filling in a form in the office."
+  },
+  {
+   "id": "worksheet",
+   "layout": "table",
+   "title": "A typical JSA worksheet",
+   "head": [
+    "Column",
+    "Content"
+   ],
+   "rows": [
+    [
+     "Job and location",
+     "What, where, date, permit number if any"
+    ],
+    [
+     "Job steps",
+     "In sequence"
+    ],
+    [
+     "Hazards",
+     "For each step"
+    ],
+    [
+     "Controls",
+     "Specific, with the responsible person"
+    ],
+    [
+     "Team",
+     "Names and signatures"
+    ],
+    [
+     "Review",
+     "Changes during the job and sign-off at the end"
+    ]
+   ],
+   "notes": "Keep the form simple. A long form that nobody reads is worse than a short one that the crew uses."
+  },
+  {
+   "id": "good-controls",
+   "layout": "bullets",
+   "title": "Write controls that can be checked",
+   "items": [
+    "Be specific: 'barricade the area below the lift and post a lookout' is better than 'be careful'",
+    "Say who is responsible and when it must be in place",
+    "Reference the procedure, permit or equipment if relevant",
+    "Verify that the control is in place before the step starts",
+    "Avoid vague words: careful, aware, as needed"
+   ],
+   "notes": "Ask the group to rewrite 'Be careful of the hot surface' as a real control, for example: use insulated covers, allow the equipment to cool, post a warning sign."
+  },
+  {
+   "id": "stop-work",
+   "layout": "cards",
+   "title": "Stop work authority",
+   "cards": [
+    [
+     "Right",
+     "Anyone can stop the job if they see an unsafe condition"
+    ],
+    [
+     "Duty",
+     "Stop and tell the supervisor if the JSA no longer matches the job"
+    ],
+    [
+     "No blame",
+     "People who stop work are supported"
+    ],
+    [
+     "Restart",
+     "Update the JSA and re-brief before resuming"
+    ]
+   ],
+   "notes": "Stop work authority is part of many client HSE standards. Make sure everybody knows the process."
+  },
+  {
+   "id": "changes",
+   "layout": "bullets",
+   "title": "When the job changes",
+   "items": [
+    "New hazards appear: a different crew, equipment or weather",
+    "The method changes or a step is added",
+    "Another team begins work nearby",
+    "An incident or near miss occurs",
+    "Stop, update the JSA, tell the crew, and continue"
+   ],
+   "notes": "A JSA is a living document for the duration of the job. Do not let the crew work from a JSA that no longer matches reality."
+  },
+  {
+   "id": "close-out",
+   "layout": "steps",
+   "title": "At the end of the job",
+   "steps": [
+    [
+     "Check",
+     "Were all the controls actually used?"
+    ],
+    [
+     "Talk",
+     "What went well? What should change next time?"
+    ],
+    [
+     "Record",
+     "Note near misses, new hazards and improvement ideas"
+    ],
+    [
+     "File",
+     "Return the JSA for review and use in future jobs"
+    ]
+   ],
+   "notes": "A short debrief gives the best improvement ideas. Feed them back into procedures."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 4",
+   "q": "Where should a JSA ideally be prepared?",
+   "a": "At the place where the work will be done, with the crew who will do it.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Toolbox talks, review and common mistakes",
+   "num": "05",
+   "notes": "Keep the JSA alive every day."
+  },
+  {
+   "id": "toolbox",
+   "layout": "cards",
+   "title": "What a toolbox talk is",
+   "cards": [
+    [
+     "Short",
+     "A brief safety discussion with the crew before work"
+    ],
+    [
+     "Relevant",
+     "Linked to the day's job, the JSA and the conditions"
+    ],
+    [
+     "Two-way",
+     "The supervisor listens as well as talks"
+    ],
+    [
+     "Recorded",
+     "Topic, date, attendees and actions"
+    ]
+   ],
+   "notes": "Toolbox talks are not training courses. They remind and reinforce."
+  },
+  {
+   "id": "tbt-steps",
+   "layout": "steps",
+   "title": "How to deliver a good toolbox talk",
+   "steps": [
+    [
+     "Prepare",
+     "Choose one topic linked to today's work; know the key points"
+    ],
+    [
+     "Talk",
+     "Keep it short, in plain language, at the work area"
+    ],
+    [
+     "Ask",
+     "Ask the crew questions and invite their experience"
+    ],
+    [
+     "Agree",
+     "Confirm actions and who will do them"
+    ]
+   ],
+   "notes": "Avoid reading a sheet to a silent group. Use a real example from the site."
+  },
+  {
+   "id": "tbt-topics",
+   "layout": "cards",
+   "title": "Good toolbox topics",
+   "cards": [
+    [
+     "From the JSA",
+     "The key hazards and controls for today's job"
+    ],
+    [
+     "From events",
+     "A near miss or incident on site, shared openly"
+    ],
+    [
+     "From conditions",
+     "Weather, heat, other works in the area"
+    ],
+    [
+     "From inspections",
+     "A recurring unsafe condition or behaviour"
+    ]
+   ],
+   "notes": "Rotate the topics. Repeating the same talk every week quickly stops people listening."
+  },
+  {
+   "id": "mistakes",
+   "layout": "bullets",
+   "title": "Common JSA mistakes",
+   "items": [
+    "Copy-paste JSAs not adapted to the real job",
+    "Done in the office by one person, without the crew",
+    "Steps too general to show the hazards",
+    "Controls limited to 'wear PPE' and 'be careful'",
+    "Signed but not read, and never reviewed"
+   ],
+   "notes": "Ask which of these mistakes are visible on your site. Choose one to fix this month."
+  },
+  {
+   "id": "quality-check",
+   "layout": "table",
+   "title": "Checklist for a good JSA",
+   "head": [
+    "Question",
+    "Yes / No"
+   ],
+   "rows": [
+    [
+     "Was it prepared by the people doing the job?",
+     ""
+    ],
+    [
+     "Are all steps listed in order?",
+     ""
+    ],
+    [
+     "Are hazards identified for every step?",
+     ""
+    ],
+    [
+     "Are controls specific and assigned?",
+     ""
+    ],
+    [
+     "Was it briefed and understood by everyone?",
+     ""
+    ],
+    [
+     "Will it be updated if the job changes?",
+     ""
+    ]
+   ],
+   "notes": "The supervisor can use this as a quick self-check before signing."
+  },
+  {
+   "id": "records",
+   "layout": "cards",
+   "title": "Records and review",
+   "cards": [
+    [
+     "Keep",
+     "Store the JSA with the job records as your procedure requires"
+    ],
+    [
+     "Learn",
+     "Use completed JSAs to improve standard procedures"
+    ],
+    [
+     "Audit",
+     "Inspectors check that the JSA matches the real work"
+    ],
+    [
+     "Improve",
+     "Update templates after incidents and good ideas"
+    ]
+   ],
+   "notes": "Link to the company's document control and audit programme."
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Ten rules for effective JSAs",
+   "items": [
+    "Do the JSA before the job, at the job location",
+    "Involve the people who do the work",
+    "Break the job into clear steps",
+    "Look for energy sources and what can go wrong",
+    "Control the hazard first; PPE is the last line",
+    "Write specific controls and assign owners",
+    "Brief everyone and get the signatures",
+    "Stop work when conditions change",
+    "Update the JSA and re-brief before restarting",
+    "Review, learn and improve"
+   ],
+   "notes": "Read the rules together. Ask each person to pick the rule most often broken on their site."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "A JSA works when the crew uses it to think and talk, not when it is only filed",
+   "sub": "Break the job down, find the hazards, choose real controls, brief the team and update when things change.",
+   "notes": "Close with the idea that a JSA is a conversation before it is a document."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you",
+   "sub": "Open the Exam tab to take the 20-question test. You need 80% to pass.",
+   "notes": "Remind the group about the exam and the certificate of completion."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "What does a job safety analysis (JSA) do?",
+   "o": [
+    "Identifies hazards in the steps of a job and sets controls",
+    "Replaces all safety rules",
+    "Calculates the project budget",
+    "Records employee salaries"
+   ],
+   "a": 0,
+   "why": "A JSA breaks down a job, finds hazards for each step and defines controls."
+  },
+  {
+   "part": 1,
+   "q": "JSA and JHA are:",
+   "o": [
+    "Completely different methods",
+    "Two names for the same technique",
+    "A legal requirement in every country",
+    "Only for offices"
+   ],
+   "a": 1,
+   "why": "Job safety analysis and job hazard analysis refer to the same technique."
+  },
+  {
+   "part": 1,
+   "q": "Which job is a priority for a JSA?",
+   "o": [
+    "A routine desk task",
+    "A task that nobody does",
+    "A new or infrequent job with high injury potential",
+    "A task with no hazards"
+   ],
+   "a": 2,
+   "why": "High-risk, new or changed jobs are the priority."
+  },
+  {
+   "part": 1,
+   "q": "Who should take part in a JSA?",
+   "o": [
+    "Only the HSE advisor",
+    "Only senior managers",
+    "Only visitors",
+    "The people who do the job, with the supervisor"
+   ],
+   "a": 3,
+   "why": "The crew know the real job and hazards."
+  },
+  {
+   "part": 1,
+   "q": "A JSA replaces a permit to work when one is required:",
+   "o": [
+    "No, they work together",
+    "Yes, always",
+    "Only on Fridays",
+    "Yes, if the supervisor agrees"
+   ],
+   "a": 0,
+   "why": "A permit is a formal authorization; the JSA supports it."
+  },
+  {
+   "part": 1,
+   "q": "When should a JSA be repeated or reviewed?",
+   "o": [
+    "Never",
+    "When the job, people, equipment or conditions change",
+    "Only after an audit",
+    "Only at the end of the year"
+   ],
+   "a": 1,
+   "why": "A changed job may have new hazards."
+  },
+  {
+   "part": 1,
+   "q": "The JSA focuses on the relationship between:",
+   "o": [
+    "Price, quantity and time",
+    "Customer and supplier",
+    "Worker, task, tools and environment",
+    "Policy and objectives"
+   ],
+   "a": 2,
+   "why": "OSHA 3071 describes the JHA in these terms."
+  },
+  {
+   "part": 1,
+   "q": "What is a toolbox talk, compared with a JSA?",
+   "o": [
+    "The same as a permit",
+    "A formal exam",
+    "A weekly meeting for managers",
+    "A short briefing that reminds the crew of the day's job and hazards"
+   ],
+   "a": 3,
+   "why": "It reinforces the JSA before work starts."
+  },
+  {
+   "part": 1,
+   "q": "Which benefit is most directly linked to a JSA?",
+   "o": [
+    "Hazards are found and controlled before work starts",
+    "Higher fuel prices",
+    "Fewer customers",
+    "Longer meetings"
+   ],
+   "a": 0,
+   "why": "Prevention before the job is the main purpose."
+  },
+  {
+   "part": 2,
+   "q": "What is the first of the four basic steps?",
+   "o": [
+    "Sign the form",
+    "Select the job to analyse",
+    "Buy PPE",
+    "Write the final report"
+   ],
+   "a": 1,
+   "why": "The method begins with choosing the job."
+  },
+  {
+   "part": 2,
+   "q": "The second step is to:",
+   "o": [
+    "Order materials",
+    "Assess the supervisor",
+    "Break the job into a sequence of steps",
+    "Close the permit"
+   ],
+   "a": 2,
+   "why": "Steps are listed in order before looking for hazards."
+  },
+  {
+   "part": 2,
+   "q": "Which step identifies what could go wrong?",
+   "o": [
+    "Select the job",
+    "File the form",
+    "Sign the toolbox talk",
+    "Identify hazards in each step"
+   ],
+   "a": 3,
+   "why": "Hazards are identified for each job step."
+  },
+  {
+   "part": 2,
+   "q": "The last of the four steps is to:",
+   "o": [
+    "Determine controls to eliminate or reduce the hazards",
+    "Ignore minor hazards",
+    "Wait for an incident",
+    "Cancel the work"
+   ],
+   "a": 0,
+   "why": "Controls are the outcome of the analysis."
+  },
+  {
+   "part": 2,
+   "q": "Why should a job such as 'plant maintenance' be broken down?",
+   "o": [
+    "It is too short",
+    "It is too broad to show specific steps and hazards",
+    "It has no hazards",
+    "Nobody does it"
+   ],
+   "a": 1,
+   "why": "Specific tasks allow meaningful hazard identification."
+  },
+  {
+   "part": 2,
+   "q": "A good job step is written as:",
+   "o": [
+    "A long paragraph",
+    "A description of the company",
+    "A short action phrase, for example 'Isolate the pump'",
+    "A list of names"
+   ],
+   "a": 2,
+   "why": "Short action phrases keep the JSA clear."
+  },
+  {
+   "part": 2,
+   "q": "Which is a good question to find hazards?",
+   "o": [
+    "How much does the tool cost?",
+    "Who owns the site?",
+    "What colour is the helmet?",
+    "Can a person be struck by, caught in or fall from something?"
+   ],
+   "a": 3,
+   "why": "These are the hazard prompts used in job hazard analysis."
+  },
+  {
+   "part": 2,
+   "q": "Which item is a hazard-control column entry?",
+   "o": [
+    "Isolate and lock out the energy source before opening",
+    "Be careful",
+    "As needed",
+    "Work quickly"
+   ],
+   "a": 0,
+   "why": "Controls must be specific and verifiable."
+  },
+  {
+   "part": 3,
+   "q": "Which control is at the top of the hierarchy of control?",
+   "o": [
+    "PPE",
+    "Elimination",
+    "Signs",
+    "Training only"
+   ],
+   "a": 1,
+   "why": "Elimination removes the hazard completely."
+  },
+  {
+   "part": 3,
+   "q": "PPE is:",
+   "o": [
+    "The best control",
+    "A replacement for guarding",
+    "The last line of defence",
+    "Not needed"
+   ],
+   "a": 2,
+   "why": "It is used after higher controls and for residual risk."
+  },
+  {
+   "part": 3,
+   "q": "A guard fitted over a rotating part is:",
+   "o": [
+    "PPE",
+    "An administrative control",
+    "Substitution",
+    "An engineering control"
+   ],
+   "a": 3,
+   "why": "Guards isolate people from the hazard."
+  },
+  {
+   "part": 3,
+   "q": "Working at ground level instead of on a ladder is an example of:",
+   "o": [
+    "Elimination",
+    "PPE",
+    "Administrative control",
+    "Observation"
+   ],
+   "a": 0,
+   "why": "The hazard of falling from height is removed."
+  },
+  {
+   "part": 3,
+   "q": "Procedures, training and permits are examples of:",
+   "o": [
+    "Engineering controls",
+    "Administrative controls",
+    "Elimination",
+    "Substitution"
+   ],
+   "a": 1,
+   "why": "They change how people work."
+  },
+  {
+   "part": 3,
+   "q": "Which is an energy source to consider?",
+   "o": [
+    "Colour of the paper",
+    "The supervisor's lunch",
+    "Suspended load",
+    "Email"
+   ],
+   "a": 2,
+   "why": "Gravity acting on a suspended load can injure people."
+  },
+  {
+   "part": 3,
+   "q": "Risk is commonly assessed as a combination of:",
+   "o": [
+    "Cost and time",
+    "Colour and size",
+    "Name and date",
+    "Severity and likelihood"
+   ],
+   "a": 3,
+   "why": "A risk matrix combines severity and likelihood."
+  },
+  {
+   "part": 3,
+   "q": "Simultaneous work by another team above yours is:",
+   "o": [
+    "A hazard that should be considered in the JSA",
+    "Not relevant",
+    "Always safe",
+    "The auditor's problem"
+   ],
+   "a": 0,
+   "why": "Other work in the area can create hazards."
+  },
+  {
+   "part": 3,
+   "q": "Which factor increases the chance of a shortcut?",
+   "o": [
+    "Clear plan",
+    "Time pressure",
+    "Good rest",
+    "Good supervision"
+   ],
+   "a": 1,
+   "why": "Pressure to finish quickly leads to shortcuts."
+  },
+  {
+   "part": 4,
+   "q": "Where is the best place to prepare a JSA?",
+   "o": [
+    "Only in the office alone",
+    "At home",
+    "At the work location, with the crew",
+    "After the job is done"
+   ],
+   "a": 2,
+   "why": "Seeing the job helps identify real hazards."
+  },
+  {
+   "part": 4,
+   "q": "Who should sign the JSA?",
+   "o": [
+    "Only the manager",
+    "Nobody",
+    "Only visitors",
+    "Everyone who will do the job, after understanding it"
+   ],
+   "a": 3,
+   "why": "Signatures show the crew understand and agree."
+  },
+  {
+   "part": 4,
+   "q": "Anyone has the right to:",
+   "o": [
+    "Stop the work if they see an unsafe condition",
+    "Change the permit",
+    "Cancel the audit",
+    "Ignore the JSA"
+   ],
+   "a": 0,
+   "why": "Stop work authority applies to everyone."
+  },
+  {
+   "part": 4,
+   "q": "What should happen if the job changes during work?",
+   "o": [
+    "Continue and fix it later",
+    "Stop, update the JSA and re-brief the crew",
+    "Ask the visitors",
+    "Delete the JSA"
+   ],
+   "a": 1,
+   "why": "The JSA must match the actual job."
+  },
+  {
+   "part": 4,
+   "q": "Which is a good written control?",
+   "o": [
+    "Be careful",
+    "Watch out",
+    "Barricade the area below the lift and post a lookout before lifting",
+    "Use common sense"
+   ],
+   "a": 2,
+   "why": "Specific controls can be checked."
+  },
+  {
+   "part": 4,
+   "q": "At the end of the job, a good practice is to:",
+   "o": [
+    "Destroy the JSA",
+    "Never talk about it",
+    "Ignore near misses",
+    "Debrief and record lessons and new hazards"
+   ],
+   "a": 3,
+   "why": "Learning improves future JSAs."
+  },
+  {
+   "part": 4,
+   "q": "A JSA worksheet usually contains:",
+   "o": [
+    "Job steps, hazards, controls, responsible people and signatures",
+    "Only the date",
+    "Only a risk number",
+    "Only a photo"
+   ],
+   "a": 0,
+   "why": "These elements make the JSA usable."
+  },
+  {
+   "part": 4,
+   "q": "Why is a JSA done only in the office a problem?",
+   "o": [
+    "It is more expensive",
+    "It may not match the real conditions of the job",
+    "It is always better",
+    "It saves time"
+   ],
+   "a": 1,
+   "why": "The crew and the site are needed to find the real hazards."
+  },
+  {
+   "part": 5,
+   "q": "A toolbox talk should be:",
+   "o": [
+    "Long and one-way",
+    "Held once a year",
+    "Short, relevant and two-way",
+    "Read aloud silently"
+   ],
+   "a": 2,
+   "why": "Engagement makes the talk effective."
+  },
+  {
+   "part": 5,
+   "q": "A good toolbox topic is:",
+   "o": [
+    "Last year's financial results",
+    "Football",
+    "A product advert",
+    "A hazard from today's JSA or a recent near miss"
+   ],
+   "a": 3,
+   "why": "The topic should be relevant to the work."
+  },
+  {
+   "part": 5,
+   "q": "Which is a common JSA mistake?",
+   "o": [
+    "Copy-paste JSAs not adapted to the job",
+    "Involving the crew",
+    "Specific controls",
+    "Updating after changes"
+   ],
+   "a": 0,
+   "why": "Copied JSAs miss real hazards."
+  },
+  {
+   "part": 5,
+   "q": "A JSA that lists 'be careful' as a control:",
+   "o": [
+    "Is perfect",
+    "Needs a specific, checkable control",
+    "Is required by law",
+    "Should be filed"
+   ],
+   "a": 1,
+   "why": "Vague wording is not a control."
+  },
+  {
+   "part": 5,
+   "q": "What is the purpose of reviewing completed JSAs?",
+   "o": [
+    "To punish workers",
+    "To reduce paperwork to zero",
+    "To improve procedures and future JSAs",
+    "To hide incidents"
+   ],
+   "a": 2,
+   "why": "Review feeds improvement."
+  },
+  {
+   "part": 5,
+   "q": "Toolbox talks should be recorded with:",
+   "o": [
+    "Only the weather",
+    "Only the supervisor's name",
+    "Nothing",
+    "Topic, date, attendees and actions"
+   ],
+   "a": 3,
+   "why": "Records show that the talk took place and what was agreed."
+  },
+  {
+   "part": 5,
+   "q": "A supervisor asks workers to sign a JSA without reading it. This is:",
+   "o": [
+    "A weak practice that defeats the purpose of the JSA",
+    "Best practice",
+    "Required by law",
+    "A time saver"
+   ],
+   "a": 0,
+   "why": "Signing without understanding gives no protection."
+  },
+  {
+   "part": 5,
+   "q": "How often should toolbox topics be varied?",
+   "o": [
+    "Never",
+    "Regularly, to keep the crew engaged and cover current hazards",
+    "Once per decade",
+    "Never repeat any topic"
+   ],
+   "a": 1,
+   "why": "Rotating relevant topics keeps attention."
+  },
+  {
+   "part": 5,
+   "q": "Which statement is correct about a JSA?",
+   "o": [
+    "It is only paperwork",
+    "It is only for managers",
+    "It is a conversation first and a document second",
+    "It replaces training"
+   ],
+   "a": 2,
+   "why": "The value lies in the crew thinking through the job."
+  }
+ ]
+}

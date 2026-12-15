@@ -1,0 +1,1569 @@
+{
+ "slug": "iso-9001-awareness",
+ "code": "QE-ISO-01",
+ "title": "ISO 9001:2015 Awareness",
+ "subtitle": "What the standard requires and what it means for your daily work",
+ "summary": "Quality management principles, process approach, risk-based thinking, context and leadership, support and operation, performance evaluation, improvement and certification.",
+ "duration": "1 h 40 min",
+ "status": "New",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 4,
+  "2": 4,
+  "3": 4,
+  "4": 4,
+  "5": 4
+ },
+ "certSoon": true,
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "ISO 9001:2015 Awareness",
+   "sub": "What the standard requires and what it means for your daily work",
+   "meta": "QHSE Expert · Course QE-ISO-01",
+   "notes": "Welcome the group, explain the course length, the knowledge checks and the 20-question exam. Stress that the course is for everyone in the company, not only the quality team."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Explain what a quality management system is and why the company has one",
+    "Name the seven quality management principles and the PDCA cycle",
+    "Describe the requirements of clauses 4 to 10 in plain language",
+    "Explain your own role: policy, objectives, records, nonconformities",
+    "Prepare for an internal or certification audit"
+   ],
+   "notes": "Read the objectives aloud. Ask who has already been audited and what they remember."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "Quality, ISO 9001 and the basic ideas",
+     "15 min"
+    ],
+    [
+     "2",
+     "Context, leadership and planning (clauses 4-6)",
+     "20 min"
+    ],
+    [
+     "3",
+     "Support and operation (clauses 7-8)",
+     "25 min"
+    ],
+    [
+     "4",
+     "Performance evaluation and improvement (clauses 9-10)",
+     "20 min"
+    ],
+    [
+     "5",
+     "Your role, audits and certification",
+     "15 min"
+    ],
+    [
+     "Exam",
+     "20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Explain that parts 2 to 4 follow the order of the standard. Source for structure: ISO 9001:2015, clauses 4-10."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — Quality, ISO 9001 and the basic ideas",
+   "num": "01",
+   "notes": "Short introduction. Keep it practical."
+  },
+  {
+   "id": "what-is-quality",
+   "layout": "statement",
+   "title": "Quality means meeting customer and applicable requirements, every time",
+   "sub": "A quality management system (QMS) is how the organization plans, controls and improves its work so that products and services consistently meet those requirements.",
+   "notes": "Avoid abstract definitions. Ask what a customer complaint looks like in your own company."
+  },
+  {
+   "id": "why-iso",
+   "layout": "cards",
+   "title": "Why companies use ISO 9001",
+   "cards": [
+    [
+     "Customers",
+     "Many tenders and contracts require a certified QMS or evidence of one"
+    ],
+    [
+     "Consistency",
+     "Work is done the same agreed way, whoever does it"
+    ],
+    [
+     "Fewer failures",
+     "Problems are found early and causes are removed"
+    ],
+    [
+     "Trust",
+     "An independent certification body confirms the system works"
+    ]
+   ],
+   "notes": "ISO 9001 is generic: it applies to any organization, any size, product or service. Certification is voluntary unless a customer requires it."
+  },
+  {
+   "id": "iso-family",
+   "layout": "bullets",
+   "title": "The ISO 9000 family",
+   "items": [
+    "ISO 9000: fundamentals and vocabulary of quality management",
+    "ISO 9001: the requirements, the only one that is certified",
+    "ISO 9004: guidance for sustained success and wider improvement",
+    "ISO 19011: guidelines for auditing management systems",
+    "ISO 9001:2015 is the current edition of the requirements"
+   ],
+   "notes": "Source: ISO. Mention that other ISO management standards (14001, 45001) share the same high level structure."
+  },
+  {
+   "id": "principles-a",
+   "layout": "cards",
+   "title": "Seven quality management principles (1-4)",
+   "cards": [
+    [
+     "Customer focus",
+     "Meet requirements and try to exceed expectations"
+    ],
+    [
+     "Leadership",
+     "Leaders create unity of purpose and direction"
+    ],
+    [
+     "Engagement of people",
+     "Competent, empowered, engaged people at all levels"
+    ],
+    [
+     "Process approach",
+     "Consistent results come from managing activities as linked processes"
+    ]
+   ],
+   "notes": "Source: ISO quality management principles. The principles are not listed in priority order."
+  },
+  {
+   "id": "principles-b",
+   "layout": "cards",
+   "title": "Seven quality management principles (5-7)",
+   "cards": [
+    [
+     "Improvement",
+     "Successful organizations focus continually on improvement"
+    ],
+    [
+     "Evidence-based decisions",
+     "Decisions rest on analysis of data and information"
+    ],
+    [
+     "Relationship management",
+     "Manage relationships with suppliers and other interested parties"
+    ],
+    [
+     "Where you see them",
+     "Each principle shows up in the clauses you will see next"
+    ]
+   ],
+   "notes": "Ask participants to give one example of each principle from their workplace."
+  },
+  {
+   "id": "pdca",
+   "layout": "steps",
+   "title": "Plan-Do-Check-Act in the standard",
+   "steps": [
+    [
+     "Plan",
+     "Set objectives and processes; identify risks and opportunities (clauses 4-6)"
+    ],
+    [
+     "Do",
+     "Provide resources and carry out the work (clauses 7-8)"
+    ],
+    [
+     "Check",
+     "Monitor, measure, audit, review (clause 9)"
+    ],
+    [
+     "Act",
+     "Correct, improve and repeat (clause 10)"
+    ]
+   ],
+   "notes": "Clauses 4 to 10 can be grouped by PDCA. Leadership (clause 5) supports the whole cycle."
+  },
+  {
+   "id": "process-approach",
+   "layout": "cards",
+   "title": "The process approach",
+   "cards": [
+    [
+     "Input",
+     "What a process receives: requirements, materials, information"
+    ],
+    [
+     "Activities",
+     "What people and equipment do with the input"
+    ],
+    [
+     "Output",
+     "The product, service or information that goes to the next step or the customer"
+    ],
+    [
+     "Control",
+     "Owner, measures and criteria that show the process works"
+    ]
+   ],
+   "notes": "Draw a simple process on the board, for example order to delivery, and mark input, output and owner."
+  },
+  {
+   "id": "clauses",
+   "layout": "table",
+   "title": "Structure of ISO 9001:2015",
+   "head": [
+    "Clause",
+    "Title"
+   ],
+   "rows": [
+    [
+     "4",
+     "Context of the organization"
+    ],
+    [
+     "5",
+     "Leadership"
+    ],
+    [
+     "6",
+     "Planning"
+    ],
+    [
+     "7",
+     "Support"
+    ],
+    [
+     "8",
+     "Operation"
+    ],
+    [
+     "9",
+     "Performance evaluation"
+    ],
+    [
+     "10",
+     "Improvement"
+    ]
+   ],
+   "notes": "Clauses 1 to 3 (scope, references, terms) contain no requirements to audit. Source: ISO 9001:2015."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 1",
+   "q": "Which part of the PDCA cycle includes internal audit and management review?",
+   "a": "Check. Clause 9 (performance evaluation) monitors, measures, audits and reviews the system.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Context, leadership and planning",
+   "num": "02",
+   "notes": "Clauses 4, 5 and 6."
+  },
+  {
+   "id": "context",
+   "layout": "cards",
+   "title": "Clause 4.1 — Context of the organization",
+   "cards": [
+    [
+     "External issues",
+     "Market, customers, competitors, law, technology, economy"
+    ],
+    [
+     "Internal issues",
+     "Culture, knowledge, people, equipment, performance"
+    ],
+    [
+     "Why it matters",
+     "The QMS is built around what really affects your results"
+    ],
+    [
+     "Review",
+     "Monitor and review these issues; they change"
+    ]
+   ],
+   "notes": "Ask for two external and two internal issues that affect your company right now."
+  },
+  {
+   "id": "interested",
+   "layout": "bullets",
+   "title": "Clauses 4.2 and 4.3 — Interested parties and scope",
+   "items": [
+    "Interested parties: customers, owners, employees, suppliers, regulators",
+    "Determine their relevant needs and expectations",
+    "Scope defines the products, services, sites and activities covered",
+    "The scope is documented information and must be available",
+    "Exclusions are allowed only if they do not affect conformity of products and services"
+   ],
+   "notes": "Requirement 4.3: scope is maintained as documented information. Do not claim an exclusion that the company cannot justify."
+  },
+  {
+   "id": "qms-processes",
+   "layout": "bullets",
+   "title": "Clause 4.4 — The QMS and its processes",
+   "items": [
+    "Identify the processes needed and how they interact",
+    "Define inputs, outputs, sequence, owners and resources",
+    "Set measures and controls to ensure effective operation",
+    "Address risks and opportunities for each process",
+    "Keep documented information to support and confirm operation"
+   ],
+   "notes": "Show the company process map if one exists. Ask who owns each process."
+  },
+  {
+   "id": "leadership",
+   "layout": "cards",
+   "title": "Clause 5.1 — Leadership and commitment",
+   "cards": [
+    [
+     "Accountable",
+     "Top management takes accountability for the QMS effectiveness"
+    ],
+    [
+     "Aligned",
+     "Quality policy and objectives fit the strategy"
+    ],
+    [
+     "Resourced",
+     "Resources are available; people are directed and supported"
+    ],
+    [
+     "Customer focus",
+     "Customer and legal requirements and risks are understood and met"
+    ]
+   ],
+   "notes": "Top management cannot delegate accountability, although tasks can be delegated. Clause 5.1.2 covers customer focus."
+  },
+  {
+   "id": "policy",
+   "layout": "bullets",
+   "title": "Clause 5.2 — Quality policy",
+   "items": [
+    "Appropriate to the purpose and context of the organization",
+    "Provides a framework for quality objectives",
+    "Includes a commitment to satisfy applicable requirements",
+    "Includes a commitment to continual improvement of the QMS",
+    "Documented, communicated, understood and available to interested parties"
+   ],
+   "notes": "Ask participants to say the policy in their own words, not to recite it. Source: ISO 9001:2015 clause 5.2."
+  },
+  {
+   "id": "roles",
+   "layout": "cards",
+   "title": "Clause 5.3 — Roles and responsibilities",
+   "cards": [
+    [
+     "Assigned",
+     "Top management assigns responsibility and authority for QMS roles"
+    ],
+    [
+     "Communicated",
+     "Everyone knows their role and who to report to"
+    ],
+    [
+     "Reporting",
+     "Someone reports QMS performance and improvement needs to top management"
+    ],
+    [
+     "Your role",
+     "Check your job description and the process you work in"
+    ]
+   ],
+   "notes": "Many organizations name a quality manager, but process owners remain responsible for their own processes."
+  },
+  {
+   "id": "risks",
+   "layout": "steps",
+   "title": "Clause 6.1 — Risks and opportunities",
+   "steps": [
+    [
+     "Identify",
+     "What could affect the QMS results, positively or negatively"
+    ],
+    [
+     "Plan",
+     "Decide actions that address the risks and opportunities"
+    ],
+    [
+     "Integrate",
+     "Build actions into the processes and evaluate their effectiveness"
+    ],
+    [
+     "Proportion",
+     "Actions are proportionate to the effect on conformity"
+    ]
+   ],
+   "notes": "Risk-based thinking replaces the old idea of preventive action. A formal risk register is not mandatory, but the thinking must be shown."
+  },
+  {
+   "id": "objectives6",
+   "layout": "bullets",
+   "title": "Clauses 6.2 and 6.3 — Objectives and changes",
+   "items": [
+    "Quality objectives are consistent with the policy and measurable",
+    "They consider requirements, are monitored, communicated and updated",
+    "Plan what will be done, by whom, with which resources, by when, how evaluated",
+    "Changes to the QMS are carried out in a planned way",
+    "Consider purpose, consequences, resources and responsibilities"
+   ],
+   "notes": "Show an example of a good objective, for example on-time delivery measured monthly with a target."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 2",
+   "q": "Who is accountable for the effectiveness of the QMS?",
+   "a": "Top management. It can delegate tasks, but not accountability (clause 5.1.1).",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Support and operation",
+   "num": "03",
+   "notes": "Clauses 7 and 8: the clauses that touch daily work most."
+  },
+  {
+   "id": "resources",
+   "layout": "cards",
+   "title": "Clause 7.1 — Resources",
+   "cards": [
+    [
+     "People",
+     "Enough competent people for the QMS and its processes"
+    ],
+    [
+     "Infrastructure",
+     "Buildings, equipment, utilities, transport, information systems"
+    ],
+    [
+     "Environment",
+     "The working environment needed for conformity of products"
+    ],
+    [
+     "Measuring equipment",
+     "Suitable, calibrated or verified, and protected from adjustment"
+    ]
+   ],
+   "notes": "Clause 7.1.5: where traceability to measurement standards is required, equipment is calibrated or verified and records are kept."
+  },
+  {
+   "id": "knowledge",
+   "layout": "bullets",
+   "title": "Clause 7.1.6 — Organizational knowledge",
+   "items": [
+    "Determine the knowledge needed to run processes and achieve conformity",
+    "Sources: experience, lessons learned, standards, customers, suppliers",
+    "Keep it available to the extent necessary",
+    "Consider how to capture new knowledge when needs change",
+    "Plan for risk of knowledge loss, for example staff turnover"
+   ],
+   "notes": "Ask: what happens to the know-how when an experienced person leaves?"
+  },
+  {
+   "id": "competence",
+   "layout": "steps",
+   "title": "Clauses 7.2 and 7.3 — Competence and awareness",
+   "steps": [
+    [
+     "Determine",
+     "The competence needed for work that affects quality"
+    ],
+    [
+     "Ensure",
+     "People are competent on the basis of education, training or experience"
+    ],
+    [
+     "Act",
+     "Where needed, train or take other action and evaluate effectiveness"
+    ],
+    [
+     "Retain",
+     "Keep documented evidence of competence"
+    ]
+   ],
+   "notes": "Awareness (7.3): people know the policy, relevant objectives, their contribution and the implications of not conforming."
+  },
+  {
+   "id": "communication",
+   "layout": "bullets",
+   "title": "Clause 7.4 — Communication",
+   "items": [
+    "Decide what to communicate internally and externally",
+    "Decide when, with whom, how and who communicates",
+    "Include customer communication in clause 8.2",
+    "Use routines the team will really follow: meetings, boards, e-mail",
+    "Check that the message was understood"
+   ],
+   "notes": "A short toolbox-style quality briefing is an easy practical example."
+  },
+  {
+   "id": "docinfo",
+   "layout": "cards",
+   "title": "Clause 7.5 — Documented information",
+   "cards": [
+    [
+     "Documents",
+     "Procedures, instructions, forms: maintained and kept current"
+    ],
+    [
+     "Records",
+     "Evidence of results: retained, not changed"
+    ],
+    [
+     "Control",
+     "Identification, approval, distribution, access, storage, retention"
+    ],
+    [
+     "No fixed list",
+     "The standard no longer requires a quality manual or set procedures"
+    ]
+   ],
+   "notes": "ISO 9001:2015 uses the term documented information. The organization decides the extent based on size, complexity and competence."
+  },
+  {
+   "id": "customer-req",
+   "layout": "cards",
+   "title": "Clause 8.1 and 8.2 — Planning and customer requirements",
+   "cards": [
+    [
+     "Plan",
+     "Plan and control the processes needed to provide products and services"
+    ],
+    [
+     "Communicate",
+     "Give and obtain customer information, handle enquiries, orders and complaints"
+    ],
+    [
+     "Determine",
+     "Customer, legal and own requirements for products and services"
+    ],
+    [
+     "Review",
+     "Confirm you can meet them before committing to supply"
+    ]
+   ],
+   "notes": "Contract review before acceptance is a core control. Changes to requirements must reach the people concerned."
+  },
+  {
+   "id": "design",
+   "layout": "bullets",
+   "title": "Clause 8.3 — Design and development",
+   "items": [
+    "Applies when the organization designs products or services",
+    "Plan stages, reviews, verification and validation",
+    "Define inputs, then control the outputs against them",
+    "Manage changes made during or after design",
+    "Keep documented information on inputs, controls, outputs and changes"
+   ],
+   "notes": "If your company does not design, you may still need to justify that clause 8.3 does not apply, according to the scope."
+  },
+  {
+   "id": "suppliers",
+   "layout": "cards",
+   "title": "Clause 8.4 — Externally provided processes, products and services",
+   "cards": [
+    [
+     "Criteria",
+     "Evaluate, select, monitor and re-evaluate external providers"
+    ],
+    [
+     "Control",
+     "Make sure external supply does not harm conformity"
+    ],
+    [
+     "Information",
+     "Tell providers clearly what you need: specification, approval, competence"
+    ],
+    [
+     "Records",
+     "Keep evidence of evaluations and actions arising"
+    ]
+   ],
+   "notes": "Subcontractors and outsourced processes are included. Source: ISO 9001:2015 clause 8.4."
+  },
+  {
+   "id": "production",
+   "layout": "cards",
+   "title": "Clause 8.5 — Production and service provision",
+   "cards": [
+    [
+     "Controlled conditions",
+     "Instructions, suitable equipment, monitoring, competent people"
+    ],
+    [
+     "Identification and traceability",
+     "Identify outputs; keep traceability where required"
+    ],
+    [
+     "Customer property",
+     "Look after property of customers and external providers"
+    ],
+    [
+     "Preservation",
+     "Handling, storage, packaging and protection until delivery"
+    ]
+   ],
+   "notes": "Also covered here: post-delivery activities (8.5.5) and control of changes (8.5.6)."
+  },
+  {
+   "id": "release",
+   "layout": "steps",
+   "title": "Clauses 8.6 and 8.7 — Release and nonconforming outputs",
+   "steps": [
+    [
+     "Verify",
+     "Planned checks confirm requirements are met before release"
+    ],
+    [
+     "Release",
+     "Authorized person and evidence of conformity are recorded"
+    ],
+    [
+     "Identify",
+     "Nonconforming outputs are identified and controlled"
+    ],
+    [
+     "Deal with it",
+     "Correct, segregate, return or suspend; get authorization for concession"
+    ]
+   ],
+   "notes": "Do not release product until the planned arrangements are completed, unless approved by a relevant authority and, where applicable, the customer."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 3",
+   "q": "Does ISO 9001:2015 require a documented quality manual?",
+   "a": "No. The 2015 edition requires documented information, but not a quality manual as such. The organization decides what it needs.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Performance evaluation and improvement",
+   "num": "04",
+   "notes": "Clauses 9 and 10."
+  },
+  {
+   "id": "monitoring",
+   "layout": "cards",
+   "title": "Clause 9.1 — Monitoring and measurement",
+   "cards": [
+    [
+     "What",
+     "Decide what needs to be monitored and measured"
+    ],
+    [
+     "How",
+     "Methods that give valid results"
+    ],
+    [
+     "When",
+     "When monitoring and analysis are done"
+    ],
+    [
+     "Evaluate",
+     "Evaluate performance and effectiveness of the QMS"
+    ]
+   ],
+   "notes": "Examples: on-time delivery, rejection rate, customer complaints, supplier performance, audit results."
+  },
+  {
+   "id": "satisfaction",
+   "layout": "bullets",
+   "title": "Clause 9.1.2 — Customer satisfaction",
+   "items": [
+    "Monitor customers' perceptions that their needs and expectations were met",
+    "Methods: surveys, feedback, meetings, compliments, warranty claims",
+    "Determine the methods for obtaining, monitoring and reviewing information",
+    "Use the results as an input to management review",
+    "Complaints are a source of improvement, not only of blame"
+   ],
+   "notes": "Ask the group how customer feedback reaches them today."
+  },
+  {
+   "id": "analysis",
+   "layout": "bullets",
+   "title": "Clause 9.1.3 — Analysis and evaluation",
+   "items": [
+    "Analyse the data from monitoring and measurement",
+    "Conformity of products and services",
+    "Degree of customer satisfaction and process performance",
+    "Effectiveness of actions taken on risks and opportunities",
+    "Performance of external providers and need for improvement"
+   ],
+   "notes": "Link back to evidence-based decision making, one of the seven principles."
+  },
+  {
+   "id": "audit",
+   "layout": "steps",
+   "title": "Clause 9.2 — Internal audit",
+   "steps": [
+    [
+     "Plan",
+     "Audit programme at planned intervals with criteria and scope"
+    ],
+    [
+     "Objective",
+     "Auditors are objective and impartial; they do not audit their own work"
+    ],
+    [
+     "Report",
+     "Results go to relevant management"
+    ],
+    [
+     "Follow up",
+     "Corrections and corrective actions without undue delay; keep records"
+    ]
+   ],
+   "notes": "Guidance on auditing is in ISO 19011. Internal audits prepare the company for certification audits."
+  },
+  {
+   "id": "review",
+   "layout": "cards",
+   "title": "Clause 9.3 — Management review",
+   "cards": [
+    [
+     "When",
+     "At planned intervals, decided by the organization"
+    ],
+    [
+     "Inputs",
+     "Status of actions, changes, performance, audits, customer feedback, risks, improvement"
+    ],
+    [
+     "Outputs",
+     "Decisions on improvement, any change needed to the QMS, resource needs"
+    ],
+    [
+     "Record",
+     "Documented evidence of the results of management reviews"
+    ]
+   ],
+   "notes": "Top management should do the review itself; a quality manager's report alone is not enough."
+  },
+  {
+   "id": "nc",
+   "layout": "steps",
+   "title": "Clause 10.2 — Nonconformity and corrective action",
+   "steps": [
+    [
+     "React",
+     "Control and correct the nonconformity and deal with consequences"
+    ],
+    [
+     "Analyse",
+     "Review, find the cause, check whether similar ones exist"
+    ],
+    [
+     "Act",
+     "Implement the action needed and review its effectiveness"
+    ],
+    [
+     "Update",
+     "Update risks and opportunities and the QMS if necessary; keep records"
+    ]
+   ],
+   "notes": "A correction fixes the problem; a corrective action removes the cause so it does not return."
+  },
+  {
+   "id": "improvement",
+   "layout": "bullets",
+   "title": "Clause 10.3 — Continual improvement",
+   "items": [
+    "Continually improve the suitability, adequacy and effectiveness of the QMS",
+    "Use results of analysis, evaluation and management review",
+    "Decide whether there are needs or opportunities to address",
+    "Improvement can be small and everyday, or a large project",
+    "Everyone can raise improvement ideas"
+   ],
+   "notes": "Encourage participants to raise one improvement idea after this course."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 4",
+   "q": "What is the difference between a correction and a corrective action?",
+   "a": "A correction fixes the actual nonconformity; a corrective action removes its cause so that it does not happen again.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Your role, audits and certification",
+   "num": "05",
+   "notes": "Bring it back to day-to-day work."
+  },
+  {
+   "id": "your-role",
+   "layout": "cards",
+   "title": "What the QMS expects from every employee",
+   "cards": [
+    [
+     "Know",
+     "The quality policy, your objectives and your process"
+    ],
+    [
+     "Follow",
+     "Current procedures and instructions at your workplace"
+    ],
+    [
+     "Record",
+     "Complete records truthfully, on time and legibly"
+    ],
+    [
+     "Speak up",
+     "Report nonconformities, complaints and improvement ideas"
+    ]
+   ],
+   "notes": "Records are evidence for customers and auditors: never fill in a record in advance or change one without authorization."
+  },
+  {
+   "id": "records",
+   "layout": "bullets",
+   "title": "Good records: simple rules",
+   "items": [
+    "Use the current form, not an old copy",
+    "Fill in all fields, with date and signature or initials",
+    "Correct errors with a single line; do not erase or overwrite",
+    "Store records where they can be found and protected",
+    "Keep them for the period the company or customer requires"
+   ],
+   "notes": "Tie this to the document control procedure of your own company."
+  },
+  {
+   "id": "audit-types",
+   "layout": "cards",
+   "title": "Types of audits",
+   "cards": [
+    [
+     "First party",
+     "Internal audit by the organization itself"
+    ],
+    [
+     "Second party",
+     "Customer audit of a supplier"
+    ],
+    [
+     "Third party",
+     "Independent certification body audit"
+    ],
+    [
+     "Evidence",
+     "Auditors sample records, observe work and interview people"
+    ]
+   ],
+   "notes": "Third-party audits are the basis for ISO 9001 certification. Source: ISO 19011 and ISO/IEC 17021-1 concepts."
+  },
+  {
+   "id": "audit-tips",
+   "layout": "steps",
+   "title": "If an auditor asks you a question",
+   "steps": [
+    [
+     "Listen",
+     "Make sure you understand the question"
+    ],
+    [
+     "Answer",
+     "Answer honestly and only what is asked"
+    ],
+    [
+     "Show",
+     "Show the record or instruction; do not guess"
+    ],
+    [
+     "Say if unsure",
+     "It is fine to say you will find out, then ask your supervisor"
+    ]
+   ],
+   "notes": "Never hide a problem during an audit. Auditors respect honesty, and findings help improvement."
+  },
+  {
+   "id": "certification",
+   "layout": "steps",
+   "title": "The certification path",
+   "steps": [
+    [
+     "Implement",
+     "Build the QMS and run it, including internal audit and management review"
+    ],
+    [
+     "Stage 1",
+     "Certification body reviews documentation and readiness"
+    ],
+    [
+     "Stage 2",
+     "On-site audit of implementation and effectiveness"
+    ],
+    [
+     "Maintain",
+     "Surveillance audits during the certificate cycle and a recertification audit"
+    ]
+   ],
+   "notes": "Certificates are normally issued for a three-year cycle with surveillance audits in between. Check the rules of your certification body."
+  },
+  {
+   "id": "findings",
+   "layout": "table",
+   "title": "Audit results and what they mean",
+   "head": [
+    "Term",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Major nonconformity",
+     "Failure of a QMS element or a significant risk to the output"
+    ],
+    [
+     "Minor nonconformity",
+     "A single lapse that does not undermine the system"
+    ],
+    [
+     "Observation",
+     "Not a nonconformity; an opportunity to improve"
+    ],
+    [
+     "Corrective action",
+     "Correct, find the cause, remove it, check it worked"
+    ]
+   ],
+   "notes": "Terms can vary slightly between certification bodies; confirm with the body that audits your company."
+  },
+  {
+   "id": "common-gaps",
+   "layout": "bullets",
+   "title": "Typical weak points auditors find",
+   "items": [
+    "Objectives that cannot be measured or are not reviewed",
+    "Out-of-date documents in use at the workplace",
+    "Records filled in after the fact, or missing",
+    "Supplier evaluation not carried out or not used",
+    "Corrective actions that treat symptoms and not causes"
+   ],
+   "notes": "Ask the group which of these they have seen at their own workplace."
+  },
+  {
+   "id": "integration",
+   "layout": "cards",
+   "title": "ISO 9001 and the other management standards",
+   "cards": [
+    [
+     "ISO 14001",
+     "Environmental management, same high level structure"
+    ],
+    [
+     "ISO 45001",
+     "Occupational health and safety management"
+    ],
+    [
+     "Integrated",
+     "Shared policy, audits, reviews, documents and training"
+    ],
+    [
+     "Industry rules",
+     "Sector standards add specific technical requirements"
+    ]
+   ],
+   "notes": "Many companies run one integrated system rather than separate ones. Do not claim the standards are the same: only the structure is common."
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Ten rules to remember",
+   "items": [
+    "Know your quality policy and your objectives",
+    "Work to the current instruction and procedure",
+    "Think of the customer's requirement at every step",
+    "Record what you did, truthfully and on time",
+    "Report nonconformities and complaints immediately",
+    "Never release work you know is nonconforming",
+    "Look for the cause, not only the symptom",
+    "Suggest improvements",
+    "Be honest and open with auditors",
+    "Quality is everyone's job"
+   ],
+   "notes": "Read the rules together and ask each person to pick the one that matters most in their job."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "ISO 9001 is a simple promise: plan the work, do it as planned, check it, and improve it",
+   "sub": "Clauses 4 to 10 describe how. Your daily contribution is following the process, keeping honest records and speaking up.",
+   "notes": "Close with the PDCA idea and thank the group."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you",
+   "sub": "Open the Exam tab to take the 20-question test. You need 80% to pass.",
+   "notes": "Remind the group about the exam and the certificate of completion."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "What is ISO 9001:2015?",
+   "o": [
+    "A standard with requirements for a quality management system",
+    "A product standard that sets limits for materials",
+    "A law that every company must obey",
+    "A guide for health and safety audits"
+   ],
+   "a": 0,
+   "why": "ISO 9001 specifies requirements for a QMS and is the only standard in the ISO 9000 family that is certified."
+  },
+  {
+   "part": 1,
+   "q": "Which standard in the family provides guidelines for auditing management systems?",
+   "o": [
+    "ISO 9000",
+    "ISO 19011",
+    "ISO 9004",
+    "ISO 9001"
+   ],
+   "a": 1,
+   "why": "ISO 19011 gives guidance on auditing; ISO 9001 contains requirements and ISO 9000 contains fundamentals and vocabulary."
+  },
+  {
+   "part": 1,
+   "q": "How many quality management principles are there?",
+   "o": [
+    "Five",
+    "Eight",
+    "Seven",
+    "Ten"
+   ],
+   "a": 2,
+   "why": "ISO lists seven principles, starting from customer focus and leadership."
+  },
+  {
+   "part": 1,
+   "q": "Which principle says consistent results are achieved by managing activities as interrelated processes?",
+   "o": [
+    "Leadership",
+    "Relationship management",
+    "Evidence-based decision making",
+    "Process approach"
+   ],
+   "a": 3,
+   "why": "This is the definition of the process approach."
+  },
+  {
+   "part": 1,
+   "q": "What does PDCA stand for?",
+   "o": [
+    "Plan, Do, Check, Act",
+    "Prepare, Deliver, Confirm, Approve",
+    "Prevent, Detect, Correct, Audit",
+    "Plan, Document, Control, Assess"
+   ],
+   "a": 0,
+   "why": "PDCA is the improvement cycle on which the structure of the standard is based."
+  },
+  {
+   "part": 1,
+   "q": "Clauses 4 to 10 of the standard are best described as:",
+   "o": [
+    "Optional recommendations",
+    "The requirements of the QMS, ordered by the PDCA logic",
+    "A list of mandatory procedures",
+    "Guidance for certification bodies"
+   ],
+   "a": 1,
+   "why": "Clauses 4-10 contain the requirements that organizations must meet and auditors audit against."
+  },
+  {
+   "part": 1,
+   "q": "A process always has:",
+   "o": [
+    "Only a procedure document",
+    "A certificate",
+    "Inputs, activities and outputs",
+    "A supplier audit"
+   ],
+   "a": 2,
+   "why": "A process turns inputs into outputs through activities, with an owner and controls."
+  },
+  {
+   "part": 1,
+   "q": "Where does clause 9 sit in the PDCA cycle?",
+   "o": [
+    "Plan",
+    "Do",
+    "Act",
+    "Check"
+   ],
+   "a": 3,
+   "why": "Clause 9 covers monitoring, measurement, analysis, audit and review."
+  },
+  {
+   "part": 1,
+   "q": "Which statement about certification is correct?",
+   "o": [
+    "It is voluntary unless a customer or contract requires it",
+    "It is required by ISO for all companies",
+    "It is issued by the company itself",
+    "It never expires"
+   ],
+   "a": 0,
+   "why": "Certification is carried out by an independent body and is normally voluntary."
+  },
+  {
+   "part": 2,
+   "q": "Clause 4.1 requires the organization to determine:",
+   "o": [
+    "The names of all employees",
+    "External and internal issues relevant to its purpose and strategy",
+    "Only the legal requirements",
+    "Only customer complaints"
+   ],
+   "a": 1,
+   "why": "Understanding of the context is the starting point of the QMS."
+  },
+  {
+   "part": 2,
+   "q": "Which of these is an interested party?",
+   "o": [
+    "Only the quality manager",
+    "Only the certification body",
+    "A regulator",
+    "Nobody outside the company"
+   ],
+   "a": 2,
+   "why": "Customers, employees, suppliers, owners and regulators can all be interested parties."
+  },
+  {
+   "part": 2,
+   "q": "The scope of the QMS must be:",
+   "o": [
+    "Kept secret",
+    "Identical for all companies",
+    "Approved by the certification body in advance",
+    "Available and maintained as documented information"
+   ],
+   "a": 3,
+   "why": "Clause 4.3 requires the scope to be documented."
+  },
+  {
+   "part": 2,
+   "q": "Who is accountable for the effectiveness of the QMS?",
+   "o": [
+    "Top management",
+    "The internal auditor",
+    "The newest employee",
+    "The certification body"
+   ],
+   "a": 0,
+   "why": "Clause 5.1.1 makes top management accountable."
+  },
+  {
+   "part": 2,
+   "q": "The quality policy must include a commitment to:",
+   "o": [
+    "Reduce the number of employees",
+    "Satisfy applicable requirements and continually improve the QMS",
+    "Avoid all audits",
+    "Stop recording results"
+   ],
+   "a": 1,
+   "why": "These are the two commitments required by clause 5.2."
+  },
+  {
+   "part": 2,
+   "q": "Risk-based thinking in ISO 9001:2015 mainly means:",
+   "o": [
+    "Writing a risk register for everything",
+    "Avoiding all risk",
+    "Considering risks and opportunities when planning and running the QMS",
+    "Insuring every product"
+   ],
+   "a": 2,
+   "why": "Clause 6.1 asks for actions on risks and opportunities, proportionate to their effect."
+  },
+  {
+   "part": 2,
+   "q": "Quality objectives should be:",
+   "o": [
+    "Secret to avoid pressure",
+    "Identical in every company",
+    "Set only by the auditor",
+    "Measurable, monitored and consistent with the quality policy"
+   ],
+   "a": 3,
+   "why": "Clause 6.2 sets these requirements."
+  },
+  {
+   "part": 2,
+   "q": "When the QMS needs a change, it should be:",
+   "o": [
+    "Carried out in a planned manner",
+    "Made immediately without telling anyone",
+    "Postponed until the next certification",
+    "Approved by customers only"
+   ],
+   "a": 0,
+   "why": "Clause 6.3 covers planning of changes."
+  },
+  {
+   "part": 2,
+   "q": "Which is a typical example of an external issue?",
+   "o": [
+    "An old forklift in your workshop",
+    "A new legal requirement in your market",
+    "A shortage of skilled staff in your team",
+    "Your internal reporting form"
+   ],
+   "a": 1,
+   "why": "Legal, market and technology changes are external; equipment and people are internal."
+  },
+  {
+   "part": 3,
+   "q": "Clause 7.2 requires evidence of:",
+   "o": [
+    "Every employee's salary",
+    "Customer profits",
+    "Competence of people doing work that affects quality",
+    "The auditor's experience only"
+   ],
+   "a": 2,
+   "why": "Documented information is retained as evidence of competence."
+  },
+  {
+   "part": 3,
+   "q": "Measuring equipment that gives results used as evidence should be:",
+   "o": [
+    "Used until it fails",
+    "Replaced every year",
+    "Kept only by the quality manager",
+    "Calibrated or verified and protected from adjustments that invalidate results"
+   ],
+   "a": 3,
+   "why": "Clause 7.1.5 sets this requirement where traceability is required."
+  },
+  {
+   "part": 3,
+   "q": "What is the difference between documents and records?",
+   "o": [
+    "Documents are maintained and updated; records are evidence of results and are not changed",
+    "They are exactly the same",
+    "Records are only for auditors",
+    "Documents are only on paper"
+   ],
+   "a": 0,
+   "why": "Procedures are updated as needed, while records keep a true account of what happened."
+  },
+  {
+   "part": 3,
+   "q": "ISO 9001:2015 requires a quality manual:",
+   "o": [
+    "Yes, always",
+    "No, the organization decides what documented information it needs",
+    "Yes, only for services",
+    "Yes, for companies over 50 people"
+   ],
+   "a": 1,
+   "why": "The 2015 edition removed the mandatory quality manual and documented procedures."
+  },
+  {
+   "part": 3,
+   "q": "Before accepting an order, the company should:",
+   "o": [
+    "Ignore unclear requirements",
+    "Start production first",
+    "Review that it can meet the requirements",
+    "Ask the auditor"
+   ],
+   "a": 2,
+   "why": "Clause 8.2.3 requires a review of the ability to meet requirements before commitment."
+  },
+  {
+   "part": 3,
+   "q": "Which clause deals with external providers?",
+   "o": [
+    "8.2",
+    "9.2",
+    "10.3",
+    "8.4"
+   ],
+   "a": 3,
+   "why": "Clause 8.4 covers control of externally provided processes, products and services."
+  },
+  {
+   "part": 3,
+   "q": "What should happen to a nonconforming product?",
+   "o": [
+    "It is identified and controlled to prevent unintended use or delivery",
+    "It is mixed with good product",
+    "It is delivered if the customer does not notice",
+    "It is thrown away without a record"
+   ],
+   "a": 0,
+   "why": "Clause 8.7 requires identification and control of nonconforming outputs."
+  },
+  {
+   "part": 3,
+   "q": "Traceability is needed when:",
+   "o": [
+    "Never",
+    "It is a requirement, for example from the customer or standard",
+    "Only for imports",
+    "Only in design"
+   ],
+   "a": 1,
+   "why": "Clause 8.5.2 requires unique identification of outputs when traceability is a requirement."
+  },
+  {
+   "part": 3,
+   "q": "Property that belongs to a customer and is in your care should be:",
+   "o": [
+    "Used freely",
+    "Sold if not collected",
+    "Identified, verified, protected and safeguarded",
+    "Recorded only if damaged"
+   ],
+   "a": 2,
+   "why": "Clause 8.5.3 covers customer or external provider property."
+  },
+  {
+   "part": 4,
+   "q": "Internal audits must be conducted:",
+   "o": [
+    "Only before certification",
+    "Only when there is a complaint",
+    "Once, at the start",
+    "At planned intervals"
+   ],
+   "a": 3,
+   "why": "Clause 9.2 requires an audit programme at planned intervals."
+  },
+  {
+   "part": 4,
+   "q": "An internal auditor should:",
+   "o": [
+    "Be objective and impartial and not audit their own work",
+    "Audit only their own department",
+    "Be appointed by the certification body",
+    "Always be a manager"
+   ],
+   "a": 0,
+   "why": "Impartiality is a requirement of clause 9.2."
+  },
+  {
+   "part": 4,
+   "q": "Management review must be carried out:",
+   "o": [
+    "Only after a major nonconformity",
+    "At planned intervals by top management",
+    "Every day",
+    "By the supplier"
+   ],
+   "a": 1,
+   "why": "Clause 9.3 requires top management to review the QMS at planned intervals."
+  },
+  {
+   "part": 4,
+   "q": "What is a corrective action?",
+   "o": [
+    "Fixing only the defective item",
+    "Punishing the operator",
+    "Action to eliminate the cause of a nonconformity",
+    "Ignoring the complaint"
+   ],
+   "a": 2,
+   "why": "A correction fixes the item; corrective action removes the cause."
+  },
+  {
+   "part": 4,
+   "q": "Which is an input to management review?",
+   "o": [
+    "Employees' private opinions",
+    "Competitors' prices only",
+    "Certification body invoices",
+    "Customer feedback and process performance"
+   ],
+   "a": 3,
+   "why": "Clause 9.3.2 lists inputs such as customer satisfaction, performance, audit results and status of actions."
+  },
+  {
+   "part": 4,
+   "q": "Customer satisfaction is monitored to:",
+   "o": [
+    "Understand whether customers' needs and expectations were met",
+    "Reduce the price",
+    "Prove that no complaints exist",
+    "Replace internal audit"
+   ],
+   "a": 0,
+   "why": "Clause 9.1.2 requires monitoring customers' perceptions."
+  },
+  {
+   "part": 4,
+   "q": "Which is a good example of continual improvement?",
+   "o": [
+    "Keeping the same method for years",
+    "Changing a process after analysis shows repeated defects",
+    "Hiding data",
+    "Closing complaints without checking"
+   ],
+   "a": 1,
+   "why": "Improvement uses results of analysis, evaluation and review."
+  },
+  {
+   "part": 4,
+   "q": "After a corrective action is taken, the company should:",
+   "o": [
+    "Never check it",
+    "Wait for the next audit",
+    "Review its effectiveness",
+    "Replace the customer"
+   ],
+   "a": 2,
+   "why": "Clause 10.2.1 requires a review of the effectiveness of corrective action."
+  },
+  {
+   "part": 4,
+   "q": "Which record shows what top management decided about improvement?",
+   "o": [
+    "Employee timesheets",
+    "Invoices",
+    "Delivery notes",
+    "Management review minutes"
+   ],
+   "a": 3,
+   "why": "Outputs of management review, including improvement decisions, are retained as documented information."
+  },
+  {
+   "part": 5,
+   "q": "An employee finds a defective part. What should they do?",
+   "o": [
+    "Identify it, stop its use and report it",
+    "Hide it",
+    "Pass it to the next step",
+    "Wait until the end of the shift"
+   ],
+   "a": 0,
+   "why": "Nonconforming outputs must be identified and controlled, and reported."
+  },
+  {
+   "part": 5,
+   "q": "How should an error in a paper record be corrected?",
+   "o": [
+    "By erasing it",
+    "With a single line and initials, keeping the original readable",
+    "By tearing the page",
+    "By overwriting with correction fluid"
+   ],
+   "a": 1,
+   "why": "Records must stay legible and traceable."
+  },
+  {
+   "part": 5,
+   "q": "During an audit you do not know the answer. What is best?",
+   "o": [
+    "Make up an answer",
+    "Leave the room",
+    "Say you do not know and find out from your supervisor",
+    "Say there is no problem"
+   ],
+   "a": 2,
+   "why": "Honest answers are better than guesses."
+  },
+  {
+   "part": 5,
+   "q": "A third-party audit is carried out by:",
+   "o": [
+    "The company's own staff",
+    "The customer only",
+    "The supplier",
+    "An independent certification body"
+   ],
+   "a": 3,
+   "why": "Third-party audits are done by independent organizations."
+  },
+  {
+   "part": 5,
+   "q": "What is the usual certification cycle?",
+   "o": [
+    "Three years with surveillance audits in between",
+    "One week",
+    "Ten years",
+    "No cycle, certificate is lifelong"
+   ],
+   "a": 0,
+   "why": "ISO 9001 certificates are normally valid for three years with surveillance audits."
+  },
+  {
+   "part": 5,
+   "q": "What is a minor nonconformity?",
+   "o": [
+    "A failure of the whole system",
+    "A single lapse that does not undermine the QMS",
+    "A compliment from the auditor",
+    "A customer order"
+   ],
+   "a": 1,
+   "why": "Minor findings are isolated or limited lapses."
+  },
+  {
+   "part": 5,
+   "q": "Which statement about ISO 9001 and ISO 14001/45001 is correct?",
+   "o": [
+    "They are identical standards",
+    "They cannot be audited together",
+    "They share the same high level structure and can be integrated",
+    "ISO 9001 replaces them"
+   ],
+   "a": 2,
+   "why": "The shared structure makes integrated systems easier."
+  },
+  {
+   "part": 5,
+   "q": "Which behaviour helps the QMS most?",
+   "o": [
+    "Hiding mistakes to avoid blame",
+    "Filling in records in advance",
+    "Ignoring procedures",
+    "Reporting problems and suggesting improvements"
+   ],
+   "a": 3,
+   "why": "A reporting culture is central to continual improvement."
+  },
+  {
+   "part": 5,
+   "q": "Why are good records important?",
+   "o": [
+    "They give evidence that requirements were met",
+    "They are only for the quality manager",
+    "They replace work",
+    "They are needed only for audits"
+   ],
+   "a": 0,
+   "why": "Records show that the work was done as planned and the results."
+  }
+ ]
+}
