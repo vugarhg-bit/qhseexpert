@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="__LANG__">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -72,7 +72,7 @@ __DECKCSS__
 <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script><script src="/assets/cert.js"></script><script src="/assets/exam-log.js"></script>
 </head>
 <body class="app">
-<header class="top"><div class="w"><b>QHSE Expert · Training</b><a href="/">Website</a><a href="/verify/">Verify a certificate</a></div></header>
+<header class="top"><div class="w"><b>QHSE Expert · Training</b><a href="/">Website</a><a href="/verify/">Verify a certificate</a>__LANGS__</div></header>
 <main class="app">
 <div class="intro">
 <span class="pill">Online course</span><span class="pill a">__STATUS__</span>
@@ -159,7 +159,7 @@ document.getElementById("next").onclick = () => show(cur + 1);
 document.addEventListener("keydown", e => { if (document.getElementById("vCourse").hidden) return; if (e.key === "ArrowRight") show(cur + 1); if (e.key === "ArrowLeft") show(cur - 1); });
 window.addEventListener("resize", fit);
 const toc = document.getElementById("toc");
-DATA.titles.forEach((t, i) => { if (/^Part \d/.test(t) || i === 0) { const b = document.createElement("button"); b.textContent = i === 0 ? "Start" : t.split(" — ")[0]; b.onclick = () => show(i); toc.appendChild(b); } });
+DATA.titles.forEach((t, i) => { if (/^__PARTWORD__ \d/.test(t) || i === 0) { const b = document.createElement("button"); b.textContent = i === 0 ? "Start" : t.split(" — ")[0]; b.onclick = () => show(i); toc.appendChild(b); } });
 function tab(which){ document.getElementById("vCourse").hidden = which !== "c"; document.getElementById("vExam").hidden = which !== "e"; document.getElementById("tCourse").setAttribute("aria-pressed", which === "c"); document.getElementById("tExam").setAttribute("aria-pressed", which === "e"); if (which === "c") fit(); }
 document.getElementById("tCourse").onclick = () => tab("c");
 document.getElementById("tExam").onclick = () => { if (allDone()) tab("e"); };
@@ -216,7 +216,7 @@ function finish(){
 <div class="regbox"><b>How to get the official certificate</b><ol><li>Press <b>Pay $20 and get my certificate</b> and pay the registration fee by card (Visa, Mastercard).</li><li>You return to this site automatically, and your certificate number is entered in the official register within a minute.</li><li>Then you can print or save the official certificate as a PDF without the watermark.</li><li>Employers can then check it at qhseexpert.com/verify.</li></ol></div>
 <p class="muted" style="margin-top:14px">Proud of your result? <a class="btn n" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent("https://qhseexpert.com/training/__SLUG__/?utm_source=linkedin&utm_medium=share&utm_campaign=certificate")}">Share on LinkedIn</a></p>
 <p><a class="btn" id="payCert" href="https://buy.polar.sh/polar_cl_46Za8Eol7ecvgJxLEeXof999wjyDd2Zb5kFiA0l0bol?customer_email=${encodeURIComponent(mail)}" target="_blank" rel="noopener" data-cert="${esc(JSON.stringify({id,name,company:comp,email:mail,course:'__TITLE__',code:'__CODE__',date,score:pct+'%'}))}" onclick="return qePay(this,event)">Pay $20 and get my certificate</a></p>
-<div id="certwrap" class="unreg" oncontextmenu="return false">${QECert.html({course:"__TITLE__",code:"__CODE__",name,company:comp,pct:pct+"%",date,id,registered:false})}</div>
+<div id="certwrap" class="unreg" oncontextmenu="return false">${QECert.html({course:"__TITLE__",code:"__CODE__",name,company:comp,pct:pct+"%",date,id,registered:false,lang:"__LANG__"})}</div>
 <p class="muted">This certificate confirms completion of a QHSE Expert awareness course. It is not an accredited qualification. It is valid only after paid registration; registered numbers can be checked at qhseexpert.com/verify.</p>`;
   } else {
     done.innerHTML = `<p class="result" style="color:#d64545">Not passed — ${score} of ${NQ} (${pct}%)</p><p>The pass mark is ${PASS}%. Review the course and your answers below. ${attempts() < 2 ? "You have one more attempt." : "You have used both attempts; contact QHSE Expert to arrange a new attempt."}</p><p><button class="btn n" onclick="location.reload()">Back to the course</button></p>`;

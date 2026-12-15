@@ -4,9 +4,9 @@ Source: training/src/<slug>.json (format: training/src/README.md).
 Run: python3 tools/course/build.py  -> training/<slug>/index.html, training/courses.json, course cards in index.html, site theme."""
 import json, re, html, base64, pathlib, subprocess, sys
 HERE = pathlib.Path(__file__).resolve().parent; ROOT = HERE.parent.parent
-sys.path.insert(0, str(HERE)); import illus as I
+sys.path.insert(0, str(HERE)); import illus as I; import i18n as T
 e = html.escape
-CUR = {}
+CUR = {}; LANG = ['en']
 CSS = """
 h1,h2,h3,p,ul{margin:0;}
 :root{--navy:#0E2F56;--deep:#081B33;--grn:#22B38F;--amb:#F5A623;--light:#F3F6F9;--ink:#13202F;--mute:#4A5868;--line:#D5DDE6;}
@@ -73,7 +73,7 @@ def art_for(s):
     return I.ALL[s['img']]()
 
 def foot(dark=False):
-    return '<div class="foot"><p>' + e(CUR['code']) + ' · ' + e(CUR['title']) + ' · QHSE Expert</p><p class="pg">%s</p></div>'
+    return '<div class="foot"><p>' + e(CUR['code']) + ' · ' + e(CUR['title']) + ' · ' + T.SLIDE_UI[LANG[0]]['brand'] + '</p><p class="pg">%s</p></div>'
 
 def split(s, t, f, notes):
     art = art_for(s)
@@ -91,7 +91,7 @@ def slide(s, i):
     if (s.get('img') or s.get('svg')) and L != 'cover':
         return split(s, t, f, notes)
     if L == 'cover':
-        body = f'{art_for(s) if (s.get("img") or s.get("svg")) else ""}<p class="kicker">Online training · Course {e(CUR["code"])}</p><h1 style="width:1000px">{t}</h1><div class="bar"></div><p class="sub" style="width:980px">{e(s["sub"])}</p><p class="meta" style="width:980px">{e(s["meta"])}</p>'
+        body = f'{art_for(s) if (s.get("img") or s.get("svg")) else ""}<p class="kicker">{T.SLIDE_UI[LANG[0]]["kicker"]} {e(CUR["code"])}</p><h1 style="width:1000px">{t}</h1><div class="bar"></div><p class="sub" style="width:980px">{e(s["sub"])}</p><p class="meta" style="width:980px">{e(s["meta"])}</p>'
         return f'<section id="{s["id"]}" class="dark cover" style="justify-content:center;">{body}{notes}</section>'
     if L == 'divider':
         return f'<section id="{s["id"]}" class="dark divider"><p class="num">{e(s["num"])}</p><h2>{t}</h2>{f}{notes}</section>'
@@ -114,9 +114,9 @@ def slide(s, i):
         rows = ''.join('<tr>' + ''.join(f'<td>{e(x)}</td>' for x in r) + '</tr>' for r in s['rows'])
         return f'<section id="{s["id"]}"><h2>{t}</h2><table class="t"><tr>{hd}</tr>{rows}</table>{f}{notes}</section>'
     if L == 'quiz':
-        return (f'<section id="{s["id"]}" class="quiz"><p class="kicker">Knowledge check</p><h2>{t}</h2>'
+        return (f'<section id="{s["id"]}" class="quiz"><p class="kicker">{T.SLIDE_UI[LANG[0]]["check"]}</p><h2>{t}</h2>'
                 f'<div class="qbox"><p class="q">{e(s["q"])}</p></div>'
-                f'<div class="abox fragment"><p class="a"><b>Answer: </b>{e(s["a"])}</p></div>{f}{notes}</section>')
+                f'<div class="abox fragment"><p class="a"><b>{T.SLIDE_UI[LANG[0]]["answer"]}</b>{e(s["a"])}</p></div>{f}{notes}</section>')
     if L == 'rules':
         rs = ''.join(f'<div class="rule"><p class="n">{k+1}</p><p>{e(x)}</p></div>' for k, x in enumerate(s['items']))
         return f'<section id="{s["id"]}"><h2>{t}</h2><div class="rules">{rs}</div>{f}{notes}</section>'
@@ -166,8 +166,17 @@ def scoped_css():
         out.append(','.join('.canvas' if s.strip() == 'body' else '.canvas ' + s.strip() for s in sel.split(',')) + '{' + body + '}')
     return '\n'.join(out)
 
-def build(c):
-    CUR.clear(); CUR.update(c)
+def langlinks(slug, lang, avail):
+    if len(avail) < 2: return ''
+    a = ''
+    for l in ('en', 'ru', 'az'):
+        if l not in avail: continue
+        href = f'/training/{slug}/' + ('' if l == 'en' else l + '/')
+        a += f'<a href="{href}" hreflang="{l}"' + (' aria-current="page" style="font-weight:800;text-decoration:underline"' if l == lang else '') + f'>{T.LANGS[l]}</a>'
+    return a
+
+def build(c, lang='en', avail=('en',)):
+    CUR.clear(); CUR.update(c); LANG[0] = lang
     slides = [re.sub(r'<aside>.*?</aside>', '', slide(s, i), flags=re.S) for i, s in enumerate(c['slides'])]
     data = {'course': {k: c[k] for k in ('code','title','subtitle','duration')} | {'pass': 80},
             'slides': slides, 'notes': [s.get('notes', '') for s in c['slides']], 'titles': [s['title'] for s in c['slides']]}
@@ -176,13 +185,15 @@ def build(c):
     rep = {'__DECKCSS__': scoped_css(), '__COURSE__': json.dumps(data), '__QB__': b64,
            '__PLAN__': json.dumps({int(k): v for k, v in c['plan'].items()}),
            '__TITLE__': e(c['title']), '__CODE__': e(c['code']), '__SLUG__': c['slug'],
-           '__NS__': str(len(slides)), '__NP__': str(len(c['plan'])), '__STATUS__': e(c['status'])}
-    for k, v in rep.items(): t = t.replace(k, v)
+           '__NS__': str(len(slides)), '__NP__': str(len(c['plan'])), '__STATUS__': e({'New': {'ru': 'Новый', 'az': 'Yeni'}.get(lang, 'New')}.get(c['status'], c['status']) if False else ({'ru': 'Новый', 'az': 'Yeni'}.get(lang, c['status']) if c['status'] == 'New' else c['status'])),
+           '__LANG__': lang, '__PARTWORD__': T.PART_WORD[lang], '__LANGS__': langlinks(c['slug'], lang, avail)}
     if c.get('certSoon'):  # certificate purchase not open yet: show a disabled button
         t = re.sub(r'<p><a class="btn" id="payCert".*?</a></p>', '<p><span class="btn" id="payCert" aria-disabled="true" style="opacity:.65;cursor:default">Coming soon</span></p>', t, flags=re.S)
         t = t.replace('<li>Press <b>Pay $20 and get my certificate</b> and pay the registration fee by card (Visa, Mastercard).</li>', '<li>Official certificate registration for this course will open soon.</li>')
+    if lang != 'en': t = T.apply_ui(t, lang, soon=bool(c.get('certSoon')))
+    for k, v in rep.items(): t = t.replace(k, v)
     if c['status'] == 'Approved': t = t.replace('<meta name="robots" content="noindex,nofollow">', '')
-    out = ROOT / 'training' / c['slug'] / 'index.html'
+    out = ROOT / 'training' / c['slug'] / ('index.html' if lang == 'en' else lang + '/index.html')
     out.parent.mkdir(parents=True, exist_ok=True); out.write_text(t, encoding='utf-8')
 
 ICONS = {  # simple 24x24 stroke icons, matched by keywords in slug/title
@@ -224,17 +235,41 @@ def cards(cat):
         out.append(CARD.format(**d))
     return '\n'.join(out)
 
+def parity(en, tr, lang):
+    """A translation must keep the structure of the English source (ids, layouts, answer positions)."""
+    err = []
+    for k in ('slug', 'code', 'plan', 'status'):
+        if tr.get(k) != en.get(k): err.append(f'{lang}: field {k} differs from English')
+    if [(x['id'], x['layout']) for x in tr['slides']] != [(x['id'], x['layout']) for x in en['slides']]: err.append(f'{lang}: slide ids/layouts differ from English')
+    if [(x['part'], x['a']) for x in tr['questions']] != [(x['part'], x['a']) for x in en['questions']]: err.append(f'{lang}: question parts/answer positions differ from English')
+    return err
+
 def main():
     cat, bad = [], 0
-    for f in sorted((ROOT / 'training' / 'src').glob('*.json')):
+    src = ROOT / 'training' / 'src'
+    langs = {}   # slug -> {lang: path}
+    for f in sorted(src.glob('*.json')):
+        m = re.fullmatch(r'(.+)\.(ru|az)\.json', f.name)
+        if m: langs.setdefault(m.group(1), {})[m.group(2)] = f
+    for f in sorted(src.glob('*.json')):
+        if re.fullmatch(r'.+\.(ru|az)\.json', f.name): continue
         try: c = json.loads(f.read_text(encoding='utf-8'))
         except Exception as x: bad += 1; print('SKIPPED', f.name, 'invalid JSON:', x); continue
         err = validate(c)
         if err:
             bad += 1; print('SKIPPED', f.name, '\n  - ' + '\n  - '.join(err[:20])); continue
-        build(c)
-        cat.append({k: c[k] for k in ('slug','code','title','summary','duration','status','date')} | {'slides': len(c['slides']), 'questions': len(c['questions'])})
-        print('built', c['slug'], len(c['slides']), 'slides,', len(c['questions']), 'questions')
+        trs = {}
+        for lg, tf in langs.get(c['slug'], {}).items():
+            try: tc = json.loads(tf.read_text(encoding='utf-8'))
+            except Exception as x: bad += 1; print('SKIPPED', tf.name, 'invalid JSON:', x); continue
+            err = validate(tc) + parity(c, tc, lg)
+            if err: bad += 1; print('SKIPPED', tf.name, '\n  - ' + '\n  - '.join(err[:20])); continue
+            trs[lg] = tc
+        avail = ('en',) + tuple(sorted(trs))
+        build(c, 'en', avail)
+        for lg, tc in trs.items(): build(tc, lg, avail); print('built', c['slug'], lg)
+        cat.append({k: c[k] for k in ('slug','code','title','summary','duration','status','date')} | {'slides': len(c['slides']), 'questions': len(c['questions']), 'langs': list(avail)})
+        print('built', c['slug'], len(c['slides']), 'slides,', len(c['questions']), 'questions', '| languages:', ','.join(avail))
     cat.sort(key=lambda x: (x['date'], x['code']), reverse=True)
     (ROOT / 'training' / 'courses.json').write_text(json.dumps(cat, indent=1, ensure_ascii=False), encoding='utf-8')
     idx = ROOT / 'index.html'; h = idx.read_text(encoding='utf-8')

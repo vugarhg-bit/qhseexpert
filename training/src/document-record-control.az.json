@@ -1,0 +1,1626 @@
+{
+ "slug": "document-record-control",
+ "code": "QE-DOC-01",
+ "title": "Sənəd və qeydlərin idarə edilməsi",
+ "subtitle": "ISO 9001 üzrə sənədləşdirilmiş məlumatı necə yaratmaq, təsdiq etmək, dəyişmək, saxlamaq və qorumaq olar",
+ "summary": "Sənədləşdirilmiş məlumat, sənəd iyerarxiyası, nömrələmə və redaksiyalar, təsdiq və yayım, elektron idarəetmə, xarici sənədlər, qeydlər, saxlama müddətləri, dəyişikliklərin idarə edilməsi və auditə hazırlıq.",
+ "duration": "2 saat 00 dəq",
+ "status": "New",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 3,
+  "4": 4,
+  "5": 4,
+  "6": 3
+ },
+ "certSoon": true,
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Sənəd və qeydlərin idarə edilməsi",
+   "sub": "ISO 9001 üzrə sənədləşdirilmiş məlumatı necə yaratmaq, təsdiq etmək, dəyişmək, saxlamaq və qorumaq olar",
+   "meta": "QHSE Expert · Kurs QE-DOC-01",
+   "notes": "Qrupu salamlayın. Kimin köhnəlmiş forma və ya prosedurdan istifadə etdiyini və bunun nəyə gətirib çıxardığını soruşun."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə edə biləcəksiniz",
+   "items": [
+    "ISO 9001:2015-in 7.5-ci bəndinə görə sənədləşdirilmiş məlumatın nə demək olduğunu izah etmək",
+    "Sənədləri qeydlərdən fərqləndirmək və hər birinə düzgün idarəetmə tətbiq etmək",
+    "Sənədləri nəzarət altında yaratmaq, təsdiq etmək, yenidən baxmaq və ləğv etmək",
+    "Qeydləri tələb olunan müddət ərzində oxunaqlı, əlçatan və qorunan saxlamaq",
+    "Auditdən əvvəl sənədlərlə bağlı tipik qeydləri tapmaq və aradan qaldırmaq"
+   ],
+   "notes": "Məqsədləri ucadan oxuyun və qrupun nələri artıq bildiyini soruşun."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun xəritəsi",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Sənədləşdirilmiş məlumata niyə nəzarət lazımdır",
+     "15 dəq"
+    ],
+    [
+     "2",
+     "Sənədlərin strukturu və məzmunu",
+     "20 dəq"
+    ],
+    [
+     "3",
+     "Yaratma, təsdiq və dəyişdirmə",
+     "20 dəq"
+    ],
+    [
+     "4",
+     "Yayım, giriş və elektron idarəetmə",
+     "20 dəq"
+    ],
+    [
+     "5",
+     "Qeydlər və saxlama müddətləri",
+     "20 dəq"
+    ],
+    [
+     "6",
+     "Auditlər, problemlər və gündəlik təcrübə",
+     "15 dəq"
+    ],
+    [
+     "İmtahan",
+     "20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Strukturu izah edin: altı hissə, hər biri biliyin yoxlanması ilə bitir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Sənədləşdirilmiş məlumata niyə nəzarət lazımdır",
+   "num": "01",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "m1",
+   "layout": "statement",
+   "title": "Sənədləşdirilmiş məlumat sistemin mövcud olduğunu və işlədiyini sübut edir",
+   "sub": "ISO 9001:2015 sənəd və qeydlər üçün vahid termin işlədir: təşkilatın idarə etməli və saxlamalı olduğu sənədləşdirilmiş məlumat.",
+   "notes": "7.5-ci bənd ümumi müddəaları, yaratma və yeniləməni, sənədləşdirilmiş məlumatın idarə edilməsini əhatə edir."
+  },
+  {
+   "id": "c2",
+   "layout": "cards",
+   "title": "ISO 9001 nə tələb edir (bənd 7.5)",
+   "cards": [
+    [
+     "7.5.1 Ümumi",
+     "Standartın tələb etdiyi və səmərəlilik üçün lazım olan sənədləşdirilmiş məlumat"
+    ],
+    [
+     "7.5.2 Yaratma",
+     "İdentifikasiya, format, nəzərdən keçirmə və təsdiq"
+    ],
+    [
+     "7.5.3 İdarəetmə",
+     "Əlçatanlıq, qorunma, yayım, saxlama, dəyişikliklər, saxlama müddəti"
+    ],
+    [
+     "Həcm",
+     "Ölçüdən, fəaliyyətdən, proseslərin mürəkkəbliyindən və səriştədən asılıdır"
+    ]
+   ],
+   "notes": "Təşkilat özü nə qədər sənəd lazım olduğunu müəyyən edir. Başqa şirkətin həcmini kopyalamayın."
+  },
+  {
+   "id": "c3",
+   "layout": "cards",
+   "title": "Sənəd və qeyd fərqli anlayışlardır",
+   "cards": [
+    [
+     "Sənəd",
+     "Necə etməli olduğunu bildirir: siyasət, prosedur, təlimat, forma şablonu"
+    ],
+    [
+     "Qeyd",
+     "Nə edildiyini bildirir: doldurulmuş forma, hesabat, sertifikat"
+    ],
+    [
+     "Sənədə nəzarət",
+     "Cari versiyadan istifadə üçün saxlamaq və yeniləmək"
+    ],
+    [
+     "Qeydə nəzarət",
+     "Yaradıldığı kimi saxlamaq, dəyişməmək; lazım olanda tapmaq"
+    ]
+   ],
+   "notes": "Boş forma sənəddir. Doldurulduqdan sonra qeydə çevrilir."
+  },
+  {
+   "id": "b4",
+   "layout": "bullets",
+   "title": "Nəzarət olmadıqda nə baş verir",
+   "items": [
+    "İşçilər köhnə prosedurdan istifadə edir və düzəldilmiş səhvi təkrarlayır",
+    "İstehsalatda rəsmin iki versiyası işlədilir",
+    "Müştəri qeyd istəyir, amma heç kim tapa bilmir",
+    "Qeydlər dəyişdirilir və ya itir, sübutlara etibar olmur",
+    "Auditorlar çatışmayan və ya köhnə məlumata görə uyğunsuzluq yazır"
+   ],
+   "notes": "Qrupdan öz iş yerindən real nümunə istəyin."
+  },
+  {
+   "id": "t5",
+   "layout": "table",
+   "title": "ISO 9001-in tələb etdiyi sənədləşdirilmiş məlumat (nümunələr)",
+   "head": [
+    "Bənd",
+    "Sənədləşdirilmiş məlumat"
+   ],
+   "rows": [
+    [
+     "4.3",
+     "KİS-in əhatə dairəsi"
+    ],
+    [
+     "5.2",
+     "Keyfiyyət siyasəti"
+    ],
+    [
+     "6.2",
+     "Keyfiyyət məqsədləri"
+    ],
+    [
+     "7.2",
+     "Səriştənin sübutu"
+    ],
+    [
+     "8.2–8.7",
+     "Baxış, qiymətləndirmə, buraxılış, uyğunsuzluq nəticələri"
+    ],
+    [
+     "9.2 / 9.3",
+     "Audit proqramı, nəticələr, rəhbərliyin təhlili"
+    ]
+   ],
+   "notes": "Bu tam siyahı deyil. Sənədləşdirilmiş məlumatın tələb olunduğu bütün yerləri standartda yoxlayın."
+  },
+  {
+   "id": "c6",
+   "layout": "cards",
+   "title": "Kim məsuliyyət daşıyır",
+   "cards": [
+    [
+     "Yüksək rəhbərlik",
+     "Resurs ayırır və gözləntiləri müəyyən edir"
+    ],
+    [
+     "Sənəd nəzarətçisi",
+     "Reyestri və sistemi saxlayır"
+    ],
+    [
+     "Proses sahibləri",
+     "Öz sənədlərini yazır, nəzərdən keçirir və yeniləyir"
+    ],
+    [
+     "Hər işçi",
+     "Cari versiyadan istifadə edir və qeydləri düzgün aparır"
+    ]
+   ],
+   "notes": "Sənəd nəzarətçisi dəstək verir, amma başqalarının sənədlərinin məzmununa sahib deyil."
+  },
+  {
+   "id": "b7",
+   "layout": "bullets",
+   "title": "Yaxşı idarəetmənin prinsipləri",
+   "items": [
+    "Tapılması asan olan bir cari versiya",
+    "Aydın identifikasiya: ad, nömrə, redaksiya, tarix",
+    "İstifadədən əvvəl təsdiq və kimin təsdiq etdiyinin qeydi",
+    "Köhnə versiyalar iş yerindən çıxarılır və ya köhnəlmiş kimi işarələnir",
+    "İnsanların həqiqətən əməl etdiyi sadə qaydalar"
+   ],
+   "notes": "Sistemi sadə saxlayın. Mürəkkəblik yan yollara sövq edir."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 1",
+   "q": "Sənədlə qeyd arasında fərq nədir?",
+   "a": "Sənəd nəyisə necə etməli olduğunu bildirir və aktual saxlanılır; qeyd nə edildiyini göstərir və dəyişdirilmədən saxlanılır.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Sənədlərin strukturu və məzmunu",
+   "num": "02",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c8",
+   "layout": "cards",
+   "title": "Tipik sənəd iyerarxiyası",
+   "cards": [
+    [
+     "Siyasət və təlimat kitabçası",
+     "Sistemin istiqaməti və icmalı"
+    ],
+    [
+     "Prosedurlar",
+     "Kim nə edir, nə vaxt və proseslər necə qarşılıqlı əlaqədədir"
+    ],
+    [
+     "İş təlimatları",
+     "Tapşırığın addım-addım təsviri"
+    ],
+    [
+     "Formalar və şablonlar",
+     "Qeydlər yaratmaq üçün boş formatlar"
+    ]
+   ],
+   "notes": "ISO 9001 bu piramidanı tələb etmir. Təşkilatınıza uyğun struktur seçin."
+  },
+  {
+   "id": "b9",
+   "layout": "bullets",
+   "title": "Sənədləşdirilmiş prosedur nə vaxt lazımdır",
+   "items": [
+    "Proses mürəkkəb və ya yüksək riskli olduqda",
+    "Təlim keçməmiş insanlar bahalı səhv edə bildikdə",
+    "Müştərilər və ya qaydalar tələb etdikdə",
+    "İnsanlar və növbələr arasında eyniliyin vacib olduğu hallarda",
+    "Qısa təlimat və ya yoxlama vərəqi kifayət edirsə, lazım deyil"
+   ],
+   "notes": "Standart artıq məcburi prosedurların siyahısını vermir. Ehtiyaca görə qərar verin."
+  },
+  {
+   "id": "c10",
+   "layout": "cards",
+   "title": "Yaxşı yazı üslubu",
+   "cards": [
+    [
+     "Sadə dil",
+     "Qısa cümlələr, aktiv fellər, terminlərin izahı"
+    ],
+    [
+     "Aydın addımlar",
+     "İş ardıcıllığı ilə nömrələnmiş"
+    ],
+    [
+     "Məsuliyyət",
+     "Hər hərəkətin icraçısını rol ilə göstərin"
+    ],
+    [
+     "Vizuallar",
+     "Fayda verən yerdə foto, sxem və cədvəldən istifadə edin"
+    ]
+   ],
+   "notes": "Operator iş yerində təlimata əməl edə bilmirsə, onu yenidən yazın."
+  },
+  {
+   "id": "t11",
+   "layout": "table",
+   "title": "Prosedurun standart bölmələri",
+   "head": [
+    "Bölmə",
+    "Məzmun"
+   ],
+   "rows": [
+    [
+     "Məqsəd",
+     "Prosedur niyə mövcuddur"
+    ],
+    [
+     "Əhatə dairəsi",
+     "Harada və kimlər üçün tətbiq olunur"
+    ],
+    [
+     "Təriflər",
+     "Yalnız izah tələb edən terminlər"
+    ],
+    [
+     "Məsuliyyətlər",
+     "Rollar və vəzifələr"
+    ],
+    [
+     "Prosedur",
+     "Addımlar, nəzarət və qeydlər"
+    ],
+    [
+     "İstinadlar və qeydlər",
+     "Əlaqəli sənədlər və formalar"
+    ]
+   ],
+   "notes": "Oxucular məlumatı tez tapsın deyə sənədlərdə vahid format saxlayın."
+  },
+  {
+   "id": "c12",
+   "layout": "cards",
+   "title": "Sənədlərin identifikasiyası",
+   "cards": [
+    [
+     "Ad",
+     "Yalnız kodu deyil, məzmunu təsvir edir"
+    ],
+    [
+     "Unikal nömrə",
+     "Şirkətin nömrələmə qaydasına görə"
+    ],
+    [
+     "Redaksiya",
+     "Redaksiya nömrəsi və ya hərfi və tarix"
+    ],
+    [
+     "Sahib və təsdiq edən",
+     "Adlar və ya rollar"
+    ]
+   ],
+   "notes": "Adətən hər sənədin başlığında cədvəl olur. Hər yerdə eyni maketdən istifadə edin."
+  },
+  {
+   "id": "b13",
+   "layout": "bullets",
+   "title": "Sadə nömrələmə qaydası",
+   "items": [
+    "Növ prefiksi: P — prosedur, WI — iş təlimatı, F — forma",
+    "Proses və ya şöbə kodu, sonra sıra nömrəsi",
+    "Redaksiya nömrədən ayrıca göstərilir",
+    "Qayda sənəd idarəetmə prosedurunda yazılıb",
+    "Nömrəni başqa sənəd üçün təkrar işlətməyin"
+   ],
+   "notes": "Yalnız nümunə: P-07-01 Rev 02. Şirkətinizə uyğun qaydanı qəbul edin."
+  },
+  {
+   "id": "s14",
+   "layout": "steps",
+   "title": "Sənədlərin reyestri",
+   "steps": [
+    [
+     "Reyestr",
+     "Hər idarə olunan sənəd bir dəfə qeyd olunur"
+    ],
+    [
+     "Məlumat",
+     "Nömrə, ad, redaksiya, tarix, sahib, yer"
+    ],
+    [
+     "Yenilənmə",
+     "Sənəd buraxıldıqda və ya ləğv edildikdə dəyişir"
+    ],
+    [
+     "Yoxlama",
+     "Real iş yeri ilə tutuşdurulur"
+    ]
+   ],
+   "notes": "Reyestr auditorların ilk istədiyi şeydir. O, faktiki istifadə olunanlara uyğun olmalıdır."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 2",
+   "q": "Redaksiya nömrəsi niyə sənədin hər səhifəsində göstərilməlidir?",
+   "a": "Oxucu səhifənin və ya nüsxənin cari versiyaya aid olub-olmadığını dərhal görsün deyə.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Yaratma, təsdiq və dəyişdirmə",
+   "num": "03",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "s15",
+   "layout": "steps",
+   "title": "Sənədin həyat dövrü",
+   "steps": [
+    [
+     "Layihə",
+     "Müəllif şablon əsasında yazır"
+    ],
+    [
+     "Baxış",
+     "Proses sahibi və istifadəçilər məzmunu yoxlayır"
+    ],
+    [
+     "Təsdiq",
+     "İcazəli şəxs istifadədən əvvəl təsdiq edir"
+    ],
+    [
+     "Buraxılış və tətbiq",
+     "Dərc olunur, çatdırılır və təlim keçirilir"
+    ]
+   ],
+   "notes": "Sənəddən heç vaxt təsdiqdən əvvəl istifadə etməyin. Layihə idarə olunan sənəd deyil."
+  },
+  {
+   "id": "c16",
+   "layout": "cards",
+   "title": "Təsdiqdən əvvəl baxış",
+   "cards": [
+    [
+     "Dəqiqlik",
+     "İşin real görülmə qaydasına uyğundurmu?"
+    ],
+    [
+     "Tamlıq",
+     "Bütün addımlar, qeydlər və məsuliyyətlər varmı?"
+    ],
+    [
+     "Uyğunluq",
+     "Digər sənədlər və tələblərlə üst-üstə düşürmü?"
+    ],
+    [
+     "İstifadə rahatlığı",
+     "İstifadəçi köməksiz əməl edə bilərmi?"
+    ]
+   ],
+   "notes": "Baxışa yalnız rəhbərləri deyil, iş yerindən istifadəçiləri də cəlb edin."
+  },
+  {
+   "id": "b17",
+   "layout": "bullets",
+   "title": "Təsdiq",
+   "items": [
+    "Təsdiq səlahiyyəti rollar üzrə müəyyən edilir",
+    "Təsdiq edən sənədin adekvatlığını təsdiqləyir",
+    "Sübut: imza, elektron təsdiq və ya iş axını qeydi",
+    "Təsdiq tarixi və redaksiya qeyd olunur",
+    "Dəyişikliklər də yenidən təsdiq tələb edir, yalnız ilk buraxılış deyil"
+   ],
+   "notes": "Elektron təsdiq təhlükəsiz və izlənilə biləndirsə, məqbuldur."
+  },
+  {
+   "id": "s18",
+   "layout": "steps",
+   "title": "Dəyişikliyin edilməsi",
+   "steps": [
+    [
+     "Sorğu",
+     "Hər kəs əsaslandırma ilə dəyişiklik təklif edə bilər"
+    ],
+    [
+     "Qiymətləndirmə",
+     "Digər sənədlərə, təlimə, avadanlığa təsiri yoxlanılır"
+    ],
+    [
+     "Qərar",
+     "İcazəli şəxs qəbul və ya rədd edir"
+    ],
+    [
+     "Buraxılış",
+     "Yeni redaksiya buraxılır, köhnəsi ləğv edilir"
+    ]
+   ],
+   "notes": "Dəyişiklik sistemə təsir edirsə, sənəd dəyişikliyini dəyişikliklərin idarə edilməsi (bənd 6.3) ilə əlaqələndirin."
+  },
+  {
+   "id": "t19",
+   "layout": "table",
+   "title": "Redaksiya tarixçəsi",
+   "head": [
+    "Red.",
+    "Tarix",
+    "Dəyişiklik",
+    "Təsdiq edən"
+   ],
+   "rows": [
+    [
+     "00",
+     "2026-01-10",
+     "İlk buraxılış",
+     "Keyfiyyət meneceri"
+    ],
+    [
+     "01",
+     "2026-04-02",
+     "5-ci addım dəqiqləşdirildi; F-07 forması əlavə edildi",
+     "Keyfiyyət meneceri"
+    ],
+    [
+     "02",
+     "2026-09-15",
+     "Rollar yeniləndi",
+     "Keyfiyyət meneceri"
+    ]
+   ],
+   "notes": "Redaksiya cədvəli nəyin və nə vaxt dəyişdiyini göstərir. Bu nümunə şərtidir."
+  },
+  {
+   "id": "c20",
+   "layout": "cards",
+   "title": "Dəyişikliklərin çatdırılması",
+   "cards": [
+    [
+     "Bildirmək",
+     "Sənəddən istifadə edən hər kəsi məlumatlandırın"
+    ],
+    [
+     "Öyrətmək",
+     "Dəyişiklik işə təsir edirsə, təlimat keçin"
+    ],
+    [
+     "Əvəz etmək",
+     "İş yerlərindəki çap nüsxələrini əvəz edin"
+    ],
+    [
+     "Yoxlamaq",
+     "Yeni versiyanın tətbiq olunduğunu yerində yoxlayın"
+    ]
+   ],
+   "notes": "Heç kimin bilmədiyi yeni redaksiya köhnəsi qədər pisdir."
+  },
+  {
+   "id": "b21",
+   "layout": "bullets",
+   "title": "Müvəqqəti dəyişikliklər və təcili düzəlişlər",
+   "items": [
+    "Təcili dəyişikliklər üçün əl ilə düzəliş yox, müəyyən edilmiş yoldan istifadə edin",
+    "Müvəqqəti dəyişikliyi başlama və bitmə tarixi ilə işarələyin",
+    "Müvəqqəti dəyişikliyi icazəli şəxs imzalayır",
+    "Onu adi redaksiyaya çevirin və ya ləğv edin",
+    "Əl yazısı qeydlərin idarə olunan məzmunu əvəz etməsinə yol verməyin"
+   ],
+   "notes": "İdarə olunan nüsxələrdə əl ilə edilmiş düzəlişlər tez-tez rast gəlinən audit qeydidir."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 3",
+   "q": "Növbə rəhbəri sexdəki prosedur nüsxəsinə əl ilə düzəliş yazır. Bu məqbuldurmu?",
+   "a": "Xeyr. Dəyişikliklər təsdiq olunmuş yolla keçməli, idarə olunan nüsxə isə əvəz edilməlidir.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Yayım, giriş və elektron idarəetmə",
+   "num": "04",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c22",
+   "layout": "cards",
+   "title": "İş yerində əlçatanlıq",
+   "cards": [
+    [
+     "Düzgün insanlar",
+     "Sənədə ehtiyacı olan hər kəs ona çata bilir"
+    ],
+    [
+     "Düzgün yer",
+     "İş yerində və ya istifadə etdikləri sistemdə"
+    ],
+    [
+     "Düzgün versiya",
+     "Yalnız cari redaksiya əlçatandır"
+    ],
+    [
+     "Düzgün vaxt",
+     "Tapşırıq yerinə yetirilərkən"
+    ]
+   ],
+   "notes": "7.5.3.1-ci bənd: sənədləşdirilmiş məlumat lazım olan yerdə və vaxtda əlçatan və istifadə üçün yararlı olmalıdır."
+  },
+  {
+   "id": "b23",
+   "layout": "bullets",
+   "title": "Kağız nüsxələr",
+   "items": [
+    "Çap nüsxələrini idarə olunan və ya idarə olunmayan kimi işarələyin",
+    "İdarə olunmayan nüsxələrdə çap tarixini və «yalnız çap günü etibarlıdır» qeydini göstərin",
+    "İdarə olunan kağız nüsxələr üçün yayım siyahısı aparın",
+    "Köhnəlmiş nüsxələri əvəz edin və köhnələri yığın",
+    "Məhdud çapla tək elektron əsas nüsxəyə üstünlük verin"
+   ],
+   "notes": "Bir çox şirkət köhnəlmiş versiya riskini azaltmaq üçün kağız nüsxələri azaldır."
+  },
+  {
+   "id": "c24",
+   "layout": "cards",
+   "title": "Elektron sənəd idarəetməsi",
+   "cards": [
+    [
+     "Bir əsas nüsxə",
+     "Orijinal fayllar tək qovluqda və ya sistemdə saxlanılır"
+    ],
+    [
+     "İstifadəçilər üçün oxu rejimi",
+     "İstifadəçilər PDF açır; redaktə yalnız sahiblərə məxsusdur"
+    ],
+    [
+     "Adlandırma qaydası",
+     "Fayl adları nömrələmə qaydasına uyğundur"
+    ],
+    [
+     "Giriş hüquqları",
+     "Rollar kimin baxa, redaktə edə və təsdiq edə biləcəyini müəyyən edir"
+    ]
+   ],
+   "notes": "Ortaq disklər sərt qaydalarla işləyir. Böyük şirkətlərə xüsusi sənəd idarəetmə sistemləri kömək edir."
+  },
+  {
+   "id": "b25",
+   "layout": "bullets",
+   "title": "Sənədləşdirilmiş məlumatın qorunması",
+   "items": [
+    "İtkidən: mütəmadi ehtiyat nüsxələr və yoxlanılmış bərpa",
+    "İcazəsiz dəyişikliklərdən: giriş hüquqları və jurnallar",
+    "Məxfilik: müştəri və fərdi məlumatlar",
+    "Kağız qeydlərin zədələnməsindən: quru, təmiz saxlama",
+    "Qoruma tədbirləri yazılıb və yoxlanılır"
+   ],
+   "notes": "7.5.3.1 b) bəndi məxfiliyin itirilməsi və düzgün olmayan istifadə kimi hallardan adekvat qorunmanı tələb edir."
+  },
+  {
+   "id": "c26",
+   "layout": "cards",
+   "title": "Xarici sənədlər",
+   "cards": [
+    [
+     "Standartlar",
+     "Müqavilə və ya qanunun tələb etdiyi nəşri saxlayın"
+    ],
+    [
+     "Müştəri sənədləri",
+     "Rəsmlər, spesifikasiyalar, təlimatlar"
+    ],
+    [
+     "Normativlər",
+     "Tətbiq olunan hüquqi tələblər"
+    ],
+    [
+     "İdarəetmə",
+     "İdentifikasiya edin, siyahı aparın, yeniliklərə baxın, yayın"
+    ]
+   ],
+   "notes": "7.5.3.2-ci bənd KİS üçün lazım olan xarici mənşəli sənədlərin müəyyən edilməsini və idarə olunmasını tələb edir."
+  },
+  {
+   "id": "s27",
+   "layout": "steps",
+   "title": "Müştəri rəsmlərinin idarə edilməsi",
+   "steps": [
+    [
+     "Qəbul",
+     "Rəsmi, redaksiyanı və tarixi qeydə alın"
+    ],
+    [
+     "Yoxlama",
+     "Bunun cari buraxılış olduğunu təsdiqləyin"
+    ],
+    [
+     "Paylama",
+     "İstehsala idarə olunan möhürlə verin"
+    ],
+    [
+     "Yeniləmə",
+     "Yeni redaksiya gəldikdə köhnəni sexdən çıxarın"
+    ]
+   ],
+   "notes": "Rəsm redaksiyası səhvləri istehsal və tikintidə təkrar işin tez-tez rast gəlinən səbəbidir."
+  },
+  {
+   "id": "b28",
+   "layout": "bullets",
+   "title": "Bulud və ortaq alətlər",
+   "items": [
+    "Şəxsi hesabları yox, şirkət tərəfindən təsdiq olunmuş alətləri işlədin",
+    "Giriş hüquqlarını rollara görə verin və mütəmadi nəzərdən keçirin",
+    "Versiya tarixçəsini aktiv saxlayın və bərpanı bilin",
+    "İşçi şirkətdən ayrıldıqda nə olacağını müəyyən edin",
+    "Provayderin şərtlərini yoxlayın: məlumatların yeri və təhlükəsizlik"
+   ],
+   "notes": "Sənədləri buluda köçürməzdən əvvəl müqavilə və məlumat mühafizəsi tələblərini yoxlayın."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 4",
+   "q": "Sistemdən çap olunmuş prosedur niyə «idarə olunmayan nüsxə» kimi işarələnməlidir?",
+   "a": "Çünki köhnələ bilər. Oxucu cari redaksiyanı sistemdə yoxlamalıdır.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Qeydlər və saxlama müddətləri",
+   "num": "05",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c29",
+   "layout": "cards",
+   "title": "Qeyd nədir",
+   "cards": [
+    [
+     "Sübut",
+     "Əldə olunan nəticələri və ya görülən işləri göstərir"
+    ],
+    [
+     "Vaxtında yaradılır",
+     "İş görülərkən edilir, sonradan yox"
+    ],
+    [
+     "Dəyişdirilmir",
+     "Düzəlişlər görünən və izlənilə biləndir"
+    ],
+    [
+     "Əlçatandır",
+     "Lazım olanda tapıla bilər"
+    ]
+   ],
+   "notes": "Nümunələr: yoxlama hesabatları, kalibrləmə sertifikatları, təlim qeydləri, audit hesabatları, NCR."
+  },
+  {
+   "id": "b30",
+   "layout": "bullets",
+   "title": "Yaxşı qeyd aparma",
+   "items": [
+    "Cari formadan istifadə edin və bütün sahələri doldurun",
+    "Oxunaqlı yazın; imza və ya baş hərflər və tarix",
+    "Səhvi bir xətlə pozun, baş hərflər və tarix qoyun",
+    "Heç vaxt korrektordan istifadə etməyin və üstündən yazmayın",
+    "Etmədiyiniz və ya şahidi olmadığınız işi imzalamayın"
+   ],
+   "notes": "Boş və ya əvvəlcədən doldurulmuş formaların imzalanması saxtakarlıqdır. Bunun etibarı niyə məhv etdiyini müzakirə edin."
+  },
+  {
+   "id": "t31",
+   "layout": "table",
+   "title": "Qeydlərin idarə edilməsi cədvəli (nümunə)",
+   "head": [
+    "Qeyd",
+    "Sahib",
+    "Yer",
+    "Saxlama müddəti"
+   ],
+   "rows": [
+    [
+     "Yoxlama hesabatı",
+     "KN",
+     "Layihə qovluğu",
+     "Müqaviləyə görə"
+    ],
+    [
+     "Kalibrləmə sertifikatı",
+     "KN",
+     "Avadanlıq qovluğu",
+     "İstismar müddəti + baxış"
+    ],
+    [
+     "Təlim qeydi",
+     "Kadrlar",
+     "Şəxsi iş",
+     "Qanun və şirkət qaydası ilə"
+    ],
+    [
+     "Audit hesabatı",
+     "Keyfiyyət",
+     "Audit qovluğu",
+     "Audit dövrü + 1"
+    ],
+    [
+     "NCR",
+     "Keyfiyyət",
+     "NCR reyestri",
+     "Layihənin bağlanması + müddət"
+    ]
+   ],
+   "notes": "Müddətlər cədvəlin necə tərtib olunduğuna nümunədir. Real müddətləri qanun, müqavilə və şirkət tələblərinə görə təyin edin."
+  },
+  {
+   "id": "c32",
+   "layout": "cards",
+   "title": "Saxlama və məhvetmə",
+   "cards": [
+    [
+     "Müəyyən etmək",
+     "Hər qeyd növü üçün saxlama müddəti"
+    ],
+    [
+     "Hüquqi əsas",
+     "Qanunlar, müqavilələr, standartlar və müştəri tələbləri"
+    ],
+    [
+     "Baxış",
+     "Hansı qeydlərin silinə biləcəyini dövri yoxlayın"
+    ],
+    [
+     "Məhv etmək",
+     "Təhlükəsiz şəkildə, xüsusilə fərdi məlumatlı qeydləri"
+    ]
+   ],
+   "notes": "Hüquqi müddəti bilmirsinizsə, hüquqşünasdan və ya müştəridən soruşun. Təxmin etməyin."
+  },
+  {
+   "id": "b33",
+   "layout": "bullets",
+   "title": "Saxlama və axtarış",
+   "items": [
+    "Qeydləri qorunan, indeksləşdirilmiş yerdə saxlayın",
+    "Tez tapmaq üçün layihə və avadanlıq qovluqlarından istifadə edin",
+    "Elektron qeydləri ehtiyat nüsxə alınan sistemlərdə saxlayın",
+    "Rəqəmsallaşdırmanı diqqətlə edin: skanlar oxunaqlı və tam olsun",
+    "Axtarışı yoxlayın: bir qeyd götürün və nə qədər vaxt çəkdiyinə baxın"
+   ],
+   "notes": "Daxili auditdə sürətli axtarış testi sistemin işləyib-işləmədiyini göstərir."
+  },
+  {
+   "id": "s34",
+   "layout": "steps",
+   "title": "Qeyddəki səhvin düzəldilməsi",
+   "steps": [
+    [
+     "İşarələmək",
+     "Səhvi bir xətlə pozun"
+    ],
+    [
+     "Yazmaq",
+     "Düzgün dəyəri yanına yazın"
+    ],
+    [
+     "İmzalamaq",
+     "Düzəlişə baş hərflər və tarix qoyun"
+    ],
+    [
+     "İzah etmək",
+     "Dəyişiklik əhəmiyyətlidirsə, qısa səbəb əlavə edin"
+    ]
+   ],
+   "notes": "İlkin yazını heç vaxt silməyin. Tarixçə oxunaqlı qalmalıdır."
+  },
+  {
+   "id": "c35",
+   "layout": "cards",
+   "title": "Qeydlər sübut kimi",
+   "cards": [
+    [
+     "Müştərilər",
+     "Məhsulun uyğunluğunu və izlənilməsini təsdiq edir"
+    ],
+    [
+     "Auditorlar",
+     "Sistemin tətbiq olunduğunu təsdiq edir"
+    ],
+    [
+     "Dövlət orqanları",
+     "Qanunlara riayəti göstərir"
+    ],
+    [
+     "Öyrənmə",
+     "Meylləri və səbəbləri tapmağa kömək edir"
+    ]
+   ],
+   "notes": "Qeydlərin dəyəri dürüstlükdən və dəqiqlikdən asılıdır."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 5",
+   "q": "Kağız yoxlama qeydindəki yanlış yazı necə düzəldilməlidir?",
+   "a": "Bir xətlə pozulur, düzgün dəyər yazılır, düzəlişə baş hərflər və tarix qoyulur.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Auditlər, problemlər və gündəlik təcrübə",
+   "num": "06",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "b36",
+   "layout": "bullets",
+   "title": "Sənəd idarəetməsi üzrə tipik qeydlər",
+   "items": [
+    "İş yerində köhnəlmiş sənədlər",
+    "Redaksiyası, tarixi və ya təsdiqi olmayan sənədlər",
+    "Reyestr istifadədə olan sənədlərə uyğun gəlmir",
+    "İdarə olunan sənədlərdə əl ilə düzəlişlər",
+    "Xarici sənədlər (standartlar, rəsmlər) idarə olunmur"
+   ],
+   "notes": "Qrupdan keçən il bunlardan hansını gördüklərini soruşun."
+  },
+  {
+   "id": "b37",
+   "layout": "bullets",
+   "title": "Qeydlər üzrə tipik qeydlər",
+   "items": [
+    "Boş sahələr və ya çatışmayan imzalar",
+    "Əvvəlcədən və ya hadisədən çox sonra doldurulmuş qeydlər",
+    "Auditorun istədiyi nümunə üçün tapıla bilməyən qeydlər",
+    "Saxlama qaydası yoxdur və ya tətbiq olunmur",
+    "Qorunmayan cədvəllərin qeyd kimi istifadəsi"
+   ],
+   "notes": "Auditorlar bir sifarişi başdan sona izləyəcək və hər addımın qeydlərini istəyəcək."
+  },
+  {
+   "id": "s38",
+   "layout": "steps",
+   "title": "Auditor sənəd idarəetməsini necə yoxlayır",
+   "steps": [
+    [
+     "Xahiş edir",
+     "Sənədlər reyestrini göstərin"
+    ],
+    [
+     "Seçir",
+     "İş yerindən bir sənəd götürür"
+    ],
+    [
+     "Müqayisə edir",
+     "Redaksiyanı reyestrlə tutuşdurur"
+    ],
+    [
+     "İzləyir",
+     "Formadan qeydin saxlandığı yerə qədər gedir"
+    ]
+   ],
+   "notes": "İşçiləri hazırlayın: auditorun cari prosedurun tapılmasını xahiş etməsi normaldır."
+  },
+  {
+   "id": "c39",
+   "layout": "cards",
+   "title": "Gündəlik vərdişlər",
+   "cards": [
+    [
+     "Başlamazdan əvvəl",
+     "Cari redaksiyanın sizdə olduğunu yoxlayın"
+    ],
+    [
+     "İş zamanı",
+     "Qeydləri iş anında doldurun"
+    ],
+    [
+     "Dəyişiklik olanda",
+     "Sənəd sahibinə bildirin"
+    ],
+    [
+     "Sonda",
+     "Qeydləri düzgün yerdə saxlayın"
+    ]
+   ],
+   "notes": "Kiçik vərdişlər auditlər arasında sistemi canlı saxlayır."
+  },
+  {
+   "id": "b40",
+   "layout": "bullets",
+   "title": "Sisteminizin təkmilləşdirilməsi",
+   "items": [
+    "Anlaşılmaz sənədlər barədə istifadəçilərdən rəy toplayın",
+    "Təkrarlanan sənədləri birləşdirin, istifadə olunmayanları silin",
+    "Sənədləri qısa saxlamaq üçün şablon və yoxlama vərəqlərindən istifadə edin",
+    "Sənədlərə yalnız problemdən sonra yox, planlı şəkildə baxın",
+    "Göstəriciləri izləyin: gecikmiş baxışlar, tapılmış köhnə nüsxələr"
+   ],
+   "notes": "Az sayda aydın sənəd istifadə olunmayan böyük kitabxanadan yaxşıdır."
+  },
+  {
+   "id": "t41",
+   "layout": "table",
+   "title": "Sənəd nəzarətçisi üçün sürətli özünüyoxlama",
+   "head": [
+    "Sual",
+    "Bəli / Xeyr"
+   ],
+   "rows": [
+    [
+     "Reyestr tam və aktualdırmı?",
+     ""
+    ],
+    [
+     "Köhnəlmiş sənədlər iş yerlərindən çıxarılıbmı?",
+     ""
+    ],
+    [
+     "Hər sənəd istifadədən əvvəl təsdiq olunubmu?",
+     ""
+    ],
+    [
+     "Xarici sənədlər müəyyən edilib və aktualdırmı?",
+     ""
+    ],
+    [
+     "Nümunə qeyd dəqiqələr ərzində tapılırmı?",
+     ""
+    ],
+    [
+     "Ehtiyat nüsxələr yoxlanılırmı?",
+     ""
+    ]
+   ],
+   "notes": "Siyahıdan hər daxili auditdən əvvəl istifadə edin."
+  },
+  {
+   "id": "m42",
+   "layout": "statement",
+   "title": "Yaxşı idarəetmə kağız xətrinə kağızbazlıq deyil",
+   "sub": "O, hər kəsin düzgün məlumatla işləməsini və görülən işin sübutlarına etibar edilməsini təmin edir.",
+   "notes": "Məqsədə qayıdın: düzgün məlumat düzgün yerdə."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 6",
+   "q": "Sənəd idarəetməsini yoxlayarkən auditor çox vaxt ilk nəyi göstərməyi xahiş edir?",
+   "a": "İdarə olunan sənədlərin reyestrini, sonra isə onunla tutuşdurmaq üçün iş yerindən sənəd nümunəsini.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Yadda saxlamalı on qayda",
+   "items": [
+    "Yalnız cari təsdiq olunmuş redaksiyadan istifadə edin",
+    "Hər sənədi nömrə, redaksiya və tarixlə identifikasiya edin",
+    "İstifadədən əvvəl təsdiq edin; müəyyən edilmiş yolla dəyişin",
+    "Çap nüsxələrini idarə olunan və ya idarə olunmayan kimi işarələyin",
+    "Xarici sənədlərə və müştəri rəsmlərinə nəzarət edin",
+    "Qeydləri iş anında doldurun",
+    "Səhvləri bir xətt, baş hərflər və tarixlə düzəldin",
+    "Qeydləri oxunaqlı, qorunan və əlçatan saxlayın",
+    "Saxlama qaydasına əməl edin və təhlükəsiz məhv edin",
+    "Anlaşılmaz və ya köhnəlmiş sənədlər barədə bildirin"
+   ],
+   "notes": "Qaydaları birlikdə oxuyun."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "İdarə olunan məlumat insanları, müştəriləri və şirkəti qoruyur",
+   "sub": "Hansı versiyadan istifadə etdiyinizi bilin, işi düzgün qeyd edin və sübutları tapıla biləcək yerdə saxlayın.",
+   "notes": "Kursu yekunlaşdırın və qrupa imtahanı xatırladın."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik",
+   "sub": "«İmtahan» bölməsini açın və 20 suallıq testi verin. Keçmək üçün 80% lazımdır.",
+   "notes": "Qrupa imtahanı və tamamlama sertifikatını xatırladın."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "ISO 9001:2015 sənəd və qeydlər üçün birlikdə hansı termini işlədir?",
+   "o": [
+    "Sənədləşdirilmiş məlumat",
+    "Keyfiyyət faylları",
+    "Sübut kitabları",
+    "Təlimat kitabçaları"
+   ],
+   "a": 0,
+   "why": "2015-ci il nəşri hər ikisi üçün «sənədləşdirilmiş məlumat» terminini işlədir."
+  },
+  {
+   "part": 1,
+   "q": "Sənədləşdirilmiş məlumatı hansı bənd əhatə edir?",
+   "o": [
+    "4.1",
+    "7.5",
+    "9.2",
+    "10.3"
+   ],
+   "a": 1,
+   "why": "7.5-ci bənd ümumi müddəalara, yaratma və yeniləməyə, idarəetməyə tələblər qoyur."
+  },
+  {
+   "part": 1,
+   "q": "Doldurulmuş yoxlama forması:",
+   "o": [
+    "Proseduradır",
+    "Siyasətdir",
+    "Qeyddir",
+    "Şablondur"
+   ],
+   "a": 2,
+   "why": "Doldurulmuş forma nə edildiyinin sübutudur."
+  },
+  {
+   "part": 1,
+   "q": "Boş forma şablonu:",
+   "o": [
+    "Qeyddir",
+    "Audit qeydidir",
+    "Sertifikatdır",
+    "Sənəddir"
+   ],
+   "a": 3,
+   "why": "Şablon necə qeyd aparmağı göstərir; doldurulduqda qeydə çevrilir."
+  },
+  {
+   "part": 1,
+   "q": "Sənədləşdirilmiş məlumatın həcmi nədən asılıdır?",
+   "o": [
+    "Ölçüdən, fəaliyyətdən, proseslərin mürəkkəbliyindən və insanların səriştəsindən",
+    "Auditorun xoşuna gəlməsindən",
+    "Rəhbərlərin sayından",
+    "ISO 9001-dəki sabit siyahıdan"
+   ],
+   "a": 0,
+   "why": "Standart həcmi təşkilatın öz ixtiyarına buraxır."
+  },
+  {
+   "part": 1,
+   "q": "Öz proses sənədlərinin aktual qalmasına kim cavabdehdir?",
+   "o": [
+    "Yalnız sənəd nəzarətçisi",
+    "Proses sahibləri",
+    "Yalnız sertifikatlaşdırma orqanı",
+    "Yalnız yeni işçilər"
+   ],
+   "a": 1,
+   "why": "Nəzarətçi sistemi aparır, məzmunu isə sahiblər aktual saxlayır."
+  },
+  {
+   "part": 1,
+   "q": "Sənədlərə pis nəzarətin riski hansıdır?",
+   "o": [
+    "Daha sürətli auditlər",
+    "Həmişəlik aşağı xərclər",
+    "İşçilər köhnəlmiş təlimatlardan istifadə edir və səhvləri təkrarlayır",
+    "Daha yaxşı izlənilmə"
+   ],
+   "a": 2,
+   "why": "İdarə olunmayan versiyalar səhvlərə və təkrar işə yol açır."
+  },
+  {
+   "part": 2,
+   "q": "ISO 9001:2015 keyfiyyət üzrə təlimat kitabçası tələb edirmi?",
+   "o": [
+    "Bəli, həmişə",
+    "Bəli, 50-dən çox işçisi olan şirkətlər üçün",
+    "Bəli, yalnız istehsal üçün",
+    "Xeyr, təşkilat hansı sənədləşdirilmiş məlumata ehtiyacı olduğunu özü müəyyən edir"
+   ],
+   "a": 3,
+   "why": "2015-ci il nəşri artıq təlimat kitabçası və prosedurlar siyahısı tələb etmir."
+  },
+  {
+   "part": 2,
+   "q": "Hər idarə olunan sənəd nəyi göstərməlidir?",
+   "o": [
+    "Ad, nömrə, redaksiya və tarix",
+    "Yalnız ad",
+    "Yalnız müəllifin adı",
+    "Loqo"
+   ],
+   "a": 0,
+   "why": "İdentifikasiya idarəetməni və izlənilməni təmin edir."
+  },
+  {
+   "part": 2,
+   "q": "İş təlimatı əsasən nə üçündür?",
+   "o": [
+    "Şirkət strategiyasını müəyyən etmək",
+    "Tapşırığın addım-addım təsvirini vermək",
+    "Audit proqramını sadalamaq",
+    "Qeydləri əvəz etmək"
+   ],
+   "a": 1,
+   "why": "İş təlimatları tapşırığın necə yerinə yetiriləcəyini təsvir edir."
+  },
+  {
+   "part": 2,
+   "q": "Sənədlər reyestri nəyi göstərir?",
+   "o": [
+    "Yalnız formaları",
+    "Yalnız köhnə sənədləri",
+    "Hər idarə olunan sənədi cari redaksiyası ilə",
+    "Əmək haqqı siyahısını"
+   ],
+   "a": 2,
+   "why": "O, idarə olunan sənədlərin reyestridir."
+  },
+  {
+   "part": 2,
+   "q": "Yaxşı prosedur necə yazılır?",
+   "o": [
+    "Mürəkkəb hüquqi mətnlə",
+    "Məsuliyyətlər olmadan",
+    "Yalnız kənar məsləhətçilər tərəfindən",
+    "Sadə dildə, iş ardıcıllığı ilə, rolların göstərilməsi ilə"
+   ],
+   "a": 3,
+   "why": "İstifadəçi ona əməl edə bilməlidir."
+  },
+  {
+   "part": 2,
+   "q": "Nömrələmə qaydası niyə yazılı saxlanılır?",
+   "o": [
+    "Nömrələr unikal və vahid olsun deyə",
+    "İstifadəçiləri çaşdırmaq üçün",
+    "Kağıza qənaət üçün",
+    "Auditorlar kodları sevdiyi üçün"
+   ],
+   "a": 0,
+   "why": "Qayda təkrarlanma və qarışıqlığın qarşısını alır."
+  },
+  {
+   "part": 2,
+   "q": "Hansı sənəd deyil, qeyddir?",
+   "o": [
+    "Prosedur şablonu",
+    "İmzalanmış kalibrləmə sertifikatı",
+    "İş təlimatı",
+    "Keyfiyyət siyasəti"
+   ],
+   "a": 1,
+   "why": "Sertifikatlar nəticələri göstərir və qeyd kimi saxlanılır."
+  },
+  {
+   "part": 3,
+   "q": "Yeni prosedurdan nə vaxt istifadə etmək olar?",
+   "o": [
+    "Layihə yazılan kimi",
+    "Növbəti auditdən sonra",
+    "Təsdiq olunduqdan sonra",
+    "Müəllif özünü hazır hiss etdikdə"
+   ],
+   "a": 2,
+   "why": "Sənədlər istifadədən əvvəl adekvatlığa görə təsdiq olunmalıdır."
+  },
+  {
+   "part": 3,
+   "q": "İdarə olunan sənədə dəyişiklik necə edilməlidir?",
+   "o": [
+    "Nüsxəyə əl ilə yazılmalıdır",
+    "Şifahi razılaşdırılmalıdır",
+    "İstifadəçilərdən gizlədilməlidir",
+    "Təsdiq olunmuş yolla keçməli və yeni redaksiya yaratmalıdır"
+   ],
+   "a": 3,
+   "why": "İdarə olunan dəyişikliklər hər kəsi eyni versiyada saxlayır."
+  },
+  {
+   "part": 3,
+   "q": "Yeni redaksiya buraxıldıqdan sonra nə baş verməlidir?",
+   "o": [
+    "Köhnə nüsxələr çıxarılır, istifadəçilər məlumatlandırılır",
+    "Heç nə",
+    "Köhnə nüsxələr rəfdə qalır",
+    "Yalnız müəllifə deyilir"
+   ],
+   "a": 0,
+   "why": "Köhnəlmiş versiyalardan səhvən istifadə edilməməlidir."
+  },
+  {
+   "part": 3,
+   "q": "Redaksiya tarixçəsi cədvəli nəyi göstərir?",
+   "o": [
+    "Yalnız cari tarixi",
+    "Nəyin, nə vaxt dəyişdiyini və kimin təsdiq etdiyini",
+    "İşçilərin davamiyyətini",
+    "Qiyməti"
+   ],
+   "a": 1,
+   "why": "O, sənədin təkamülünü qeyd edir."
+  },
+  {
+   "part": 3,
+   "q": "Müvəqqəti dəyişiklik necə olmalıdır?",
+   "o": [
+    "Hər kəs tərəfindən əl ilə yazılmış",
+    "Sənədləşdirilməmiş",
+    "İcazəli, tarixli və müddətlə məhdud",
+    "Defolt olaraq daimi"
+   ],
+   "a": 2,
+   "why": "Müvəqqəti dəyişikliklər nəzarət və bitmə tarixi tələb edir."
+  },
+  {
+   "part": 3,
+   "q": "İş təlimatını təsdiqdən əvvəl kim nəzərdən keçirməlidir?",
+   "o": [
+    "Heç kim",
+    "Yalnız auditor",
+    "Yalnız müştəri",
+    "Ondan istifadə edən insanlar və proses sahibi"
+   ],
+   "a": 3,
+   "why": "İstifadəçilər praktiki səhvləri tapır."
+  },
+  {
+   "part": 3,
+   "q": "Sənəd dəyişdikdə işçilər niyə öyrədilməlidir?",
+   "o": [
+    "Yeni tələbləri tətbiq etsinlər deyə",
+    "Vaxt doldurmaq üçün",
+    "Yalnız auditor üçün",
+    "Lazım deyil"
+   ],
+   "a": 0,
+   "why": "İş metodunun dəyişməsi məlumatlılıq tələb edir."
+  },
+  {
+   "part": 4,
+   "q": "7.5.3.1-ci bənd sənədləşdirilmiş məlumatın necə olmasını tələb edir?",
+   "o": [
+    "Gizli",
+    "Lazım olan yerdə və vaxtda əlçatan və istifadə üçün yararlı",
+    "Yalnız kağızda",
+    "Yalnız rəhbərin kabinetində"
+   ],
+   "a": 1,
+   "why": "İş yerində əlçatanlıq tələb olunur."
+  },
+  {
+   "part": 4,
+   "q": "Sistemdən çap olunmuş prosedur nüsxəsi adətən:",
+   "o": [
+    "Həmişə idarə olunandır",
+    "Qeyddir",
+    "İdarə olunmayan və yalnız çap tarixinə etibarlıdır",
+    "Siyasətdir"
+   ],
+   "a": 2,
+   "why": "Çap nüsxələri köhnələ bilər."
+  },
+  {
+   "part": 4,
+   "q": "Elektron əsas sənədi kim redaktə edə bilməlidir?",
+   "o": [
+    "Hamı",
+    "Qonaqlar",
+    "Heç kim",
+    "Yalnız icazəli sahiblər"
+   ],
+   "a": 3,
+   "why": "Giriş hüquqları düzgün olmayan dəyişikliklərdən qoruyur."
+  },
+  {
+   "part": 4,
+   "q": "Standartlar və müştəri rəsmləri kimi xarici sənədlər necə olmalıdır?",
+   "o": [
+    "Müəyyən edilmiş və idarə olunan",
+    "Nəzərə alınmayan",
+    "Şəxsi qovluqlarda saxlanılan",
+    "Yalnız ildə bir dəfə yenilənən"
+   ],
+   "a": 0,
+   "why": "7.5.3.2-ci bənd xarici mənşəli sənədləri əhatə edir."
+  },
+  {
+   "part": 4,
+   "q": "Müştəri rəsmin yeni redaksiyasını buraxıb. Siz nə etməlisiniz?",
+   "o": [
+    "Hər ikisini saxlamalı",
+    "Sexdəki köhnə rəsmi əvəz edib istifadəçiləri məlumatlandırmalı",
+    "Növbəti auditi gözləməli",
+    "Köhnə rəsmdən istifadə etməli"
+   ],
+   "a": 1,
+   "why": "Köhnəlmiş rəsm təkrar işə səbəb olur."
+  },
+  {
+   "part": 4,
+   "q": "Elektron sənədlər üçün qoruma tədbiri hansıdır?",
+   "o": [
+    "Hamı üçün bir parol",
+    "Yalnız fləş kartda saxlama",
+    "Yoxlanılmış bərpa ilə mütəmadi ehtiyat nüsxələr",
+    "Giriş jurnallarını söndürmək"
+   ],
+   "a": 2,
+   "why": "Ehtiyat nüsxələr itkidən qoruyur."
+  },
+  {
+   "part": 4,
+   "q": "Bulud alətləri üçün yaxşı təcrübə hansıdır?",
+   "o": [
+    "Şəxsi hesablardan istifadə",
+    "Linkləri hər kəslə bölüşmək",
+    "Versiya tarixçəsini söndürmək",
+    "Rol əsaslı girişli şirkət tərəfindən təsdiq olunmuş alətlərdən istifadə"
+   ],
+   "a": 3,
+   "why": "Şirkət alətlərinə nəzarət etmək və onları qorumaq olar."
+  },
+  {
+   "part": 4,
+   "q": "Giriş hüquqlarının məqsədi nədir?",
+   "o": [
+    "Düzgün insanlara baxmağa, redaktə etməyə və təsdiq etməyə imkan vermək",
+    "Bütün istifadəçiləri bloklamaq",
+    "Qeydləri silmək",
+    "Kağız işini artırmaq"
+   ],
+   "a": 0,
+   "why": "Rollar kimin nə edə biləcəyini müəyyən edir."
+  },
+  {
+   "part": 5,
+   "q": "Qeyd adətən necə olmalıdır?",
+   "o": [
+    "Günlər sonra yaddaşdan doldurulmalıdır",
+    "İş anında yaradılmalı və dəyişdirilməməlidir",
+    "Sərbəst dəyişdirilməlidir",
+    "Əvvəlcədən imzalanmalıdır"
+   ],
+   "a": 1,
+   "why": "Vaxtında aparılan qeydlər etibarlıdır."
+  },
+  {
+   "part": 5,
+   "q": "Kağız qeyddəki səhv necə düzəldilir?",
+   "o": [
+    "Korrektor",
+    "Səhifəni cırmaq",
+    "Bir xətt, düzgün yazı, baş hərflər və tarix",
+    "Üstündən yazmaq"
+   ],
+   "a": 2,
+   "why": "İlkin yazı oxunaqlı qalmalıdır."
+  },
+  {
+   "part": 5,
+   "q": "Saxlama müddətlərini kim müəyyən edir?",
+   "o": [
+    "Kuryer",
+    "İstənilən işçi",
+    "Printer təchizatçısı",
+    "Təşkilat qanun, müqavilə və tələblər əsasında"
+   ],
+   "a": 3,
+   "why": "Saxlama hüquqi və müqavilə tələblərindən asılıdır."
+  },
+  {
+   "part": 5,
+   "q": "Aparılmamış yoxlama üçün forma imzalamaq:",
+   "o": [
+    "Saxtakarlıqdır",
+    "Vaxta qənaətdir",
+    "Normal təcrübədir",
+    "Rəhbərin razılığı ilə icazəlidir"
+   ],
+   "a": 0,
+   "why": "Qeydlər həqiqəti əks etdirməlidir."
+  },
+  {
+   "part": 5,
+   "q": "Qeydlərin axtarışı niyə yoxlanılır?",
+   "o": [
+    "Onları silmək üçün",
+    "Qeydlərin tez tapıldığına əmin olmaq üçün",
+    "Printer təchizatçısını sevindirmək üçün",
+    "Auditlərdən yayınmaq üçün"
+   ],
+   "a": 1,
+   "why": "Qeydi tapa bilmək idarəetmənin tərkib hissəsidir."
+  },
+  {
+   "part": 5,
+   "q": "Saxlama müddəti bitdikdə fərdi məlumatlı qeydlərlə nə edilməlidir?",
+   "o": [
+    "Açıq qutularda qalmalıdır",
+    "Elan lövhəsinə asılmalıdır",
+    "Təhlükəsiz şəkildə məhv edilməlidir",
+    "Şəxsi cihazlara köçürülməlidir"
+   ],
+   "a": 2,
+   "why": "Təhlükəsiz məhv etmə məxfiliyi qoruyur."
+  },
+  {
+   "part": 5,
+   "q": "Hansı nümunə qeyddir?",
+   "o": [
+    "Prosedur",
+    "Şablon",
+    "Siyasət bəyanatı",
+    "Audit hesabatı"
+   ],
+   "a": 3,
+   "why": "Audit hesabatları nəticələri göstərir."
+  },
+  {
+   "part": 5,
+   "q": "Qeydlər müştərilər üçün niyə vacibdir?",
+   "o": [
+    "Onlar uyğunluğu və izlənilməni təsdiq edir",
+    "Onlar bəzəkdir",
+    "Onlar məhsulu əvəz edir",
+    "Onlar həmişə pula qənaət edir"
+   ],
+   "a": 0,
+   "why": "Müştərilər qeydlərə sübut kimi arxalanır."
+  },
+  {
+   "part": 6,
+   "q": "Sənəd idarəetməsi üzrə tipik qeyd hansıdır?",
+   "o": [
+    "Çox təhlükəsiz qeydlər",
+    "İş yerində köhnəlmiş sənədlər",
+    "Səliqəli reyestr",
+    "Tamamlanmış təlim"
+   ],
+   "a": 1,
+   "why": "İstifadədə olan köhnəlmiş versiyalar tez-tez rast gəlinən qeyddir."
+  },
+  {
+   "part": 6,
+   "q": "Auditor sənəd idarəetməsini çox vaxt necə yoxlayır?",
+   "o": [
+    "İşçiləri sayır",
+    "Qiymət siyahısına baxır",
+    "İş yerindəki sənədi reyestrlə müqayisə edir",
+    "İş yerini atlayır"
+   ],
+   "a": 2,
+   "why": "Yoxlama sistemin reallığı əks etdirib-etdirmədiyini göstərir."
+  },
+  {
+   "part": 6,
+   "q": "Gündəlik işdə ən çox hansı vərdiş kömək edir?",
+   "o": [
+    "Ehtiyat üçün köhnə nüsxələri saxlamaq",
+    "İdarə olunan nüsxələrə qeydlər yazmaq",
+    "Sənədləri şəxsi messencerlə bölüşmək",
+    "Başlamazdan əvvəl cari redaksiyanın sizdə olduğunu yoxlamaq"
+   ],
+   "a": 3,
+   "why": "Cari redaksiya səhvlərin qarşısını alır."
+  },
+  {
+   "part": 6,
+   "q": "Sənədləri təkmilləşdirməyin yaxşı yolu hansıdır?",
+   "o": [
+    "İstifadəçilərdən rəy toplamaq və istifadə olunmayan sənədləri silmək",
+    "Hər ay yeni sənəd əlavə etmək",
+    "Şikayətləri gizlətmək",
+    "Yenidən baxışdan yayınmaq"
+   ],
+   "a": 0,
+   "why": "Sadə və faydalı sənədlərdən istifadə olunur."
+  },
+  {
+   "part": 6,
+   "q": "Hansı qeydlərə aid tapıntıdır?",
+   "o": [
+    "Oxunaqlı forma",
+    "Çatışmayan imzalar və ya boş sahələr",
+    "Tapıla bilən fayl",
+    "Saxlama qaydası"
+   ],
+   "a": 1,
+   "why": "Natamam qeydlər sübutları zəiflədir."
+  },
+  {
+   "part": 6,
+   "q": "İstifadədə olan sənədlərə uyğun gəlməyən reyestr nəyi göstərir?",
+   "o": [
+    "Şirkətin mükəmməl olduğunu",
+    "Auditorun yanıldığını",
+    "Sənəd idarəetmə sisteminin işləmədiyini",
+    "Heç nə"
+   ],
+   "a": 2,
+   "why": "Reyestrlər reallığı əks etdirməlidir."
+  },
+  {
+   "part": 6,
+   "q": "Sənəd və qeydlərin idarə edilməsinin məqsədi nədir?",
+   "o": [
+    "Daha çox kağız işi",
+    "İşçilərə nəzarət",
+    "Təlimi azaltmaq",
+    "Düzgün məlumat düzgün yerdə və etibarlı sübutlar"
+   ],
+   "a": 3,
+   "why": "İdarəetmə səmərəli və etibarlı işi dəstəkləyir."
+  }
+ ]
+}
