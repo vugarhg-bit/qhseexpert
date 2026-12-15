@@ -11,6 +11,10 @@ const { UI, SERVICES, KITS, UPDATES, EPISODES, ARTICLES, DOCS, JOBS, JOBS_L, JOB
 const LANGS = ["en", "az", "ru"], PFX = { en: "", az: "/az", ru: "/ru" };
 const WA = "https://wa.me/994506287731";
 const PL = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, "polar-links.json"), "utf8")); } catch (e) { return {}; } })();
+const KIT_BUY = { k9001: "https://buy.polar.sh/polar_cl_RFKkN4Ou24O24gVZ2zkuI1kFlFuhFxJqsF9c84eI4G2", k45001: "https://buy.polar.sh/polar_cl_uogIyRUtvSMKujXs0iPJvLvQjxYmqZ7j1GjNu1pBWjx", qaqc: "https://buy.polar.sh/polar_cl_ruY0FlsmLWSOhKs7fjuNPPTsnaDptP2Ry55GS3VRbA4", bundle: "https://buy.polar.sh/polar_cl_6rgTA5cn0BIB8nraLDIWdSM8BswULRjbNqXIo2uzWmj" };
+const kitBuy = k => /QAQC/.test(k.name) ? KIT_BUY.qaqc : /^ISO 9001/.test(k.name) ? KIT_BUY.k9001 : /^ISO 45001/.test(k.name) ? KIT_BUY.k45001 : /Integrated/.test(k.name) ? KIT_BUY.bundle : "";
+const KITBUYT = { en: "Buy now · pay by card", az: "İndi al · kartla ödə", ru: "Купить · оплата картой" };
+const KITMAIL = { en: "Order by e-mail", az: "E-poçtla sifariş", ru: "Заказать по e-mail" };
 const BUY5 = { en: "Buy full file · $5 · pay by card", az: "Tam faylı al · $5 · kartla ödə", ru: "Купить полный файл · $5 · оплата картой" };
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const slug = s => String(s).toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/ı/g, "i").replace(/ə/g, "e").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 70);
@@ -111,7 +115,7 @@ for (const lang of LANGS) {
     const rel = `/kits/${slug(k.name)}/`, title = t.kitT(k), li = (k.items[lang] || k.items.en), kp = typeof k.price === "string" ? k.price : (k.price[lang] || k.price.en), num = kp.replace(/[^0-9.]/g, "");
     page({ lang, rel, title, desc: li.join("; "), crumbs: [home, [t.kits, "/#kits"], [k.name, rel]],
       ld: [{ "@context": "https://schema.org", "@type": "Service", name: title, description: li.join("; "), provider: { "@type": "ProfessionalService", name: "QHSE Expert", url: SITE + "/" }, ...(num ? { offers: { "@type": "Offer", price: num, priceCurrency: "USD", availability: "https://schema.org/InStock", url: SITE + p + rel } } : {}) }],
-      body: `<h1>${esc(title)}</h1><p class="meta"><span class="tag">${esc(kp)}</span>${t.by}</p><ul class="l">${li.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p><a class="btn" href="${WA}?text=${encodeURIComponent("QHSE Expert: " + k.name + " kit")}">${t.order}</a><a class="btn n" href="${p}/documents/">${t.docs}</a></p>` });
+      body: `<h1>${esc(title)}</h1><p class="meta"><span class="tag">${esc(kp)}</span>${t.by}</p><ul class="l">${li.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p>${kitBuy(k) ? `<a class="btn" href="${kitBuy(k)}" rel="noopener">${KITBUYT[lang]}</a>` : ""}<a class="btn n" href="${WA}?text=${encodeURIComponent("QHSE Expert: " + k.name + " kit")}">${t.order}</a><a class="btn n" href="mailto:info@qhseexpert.com?subject=${encodeURIComponent("QHSE Expert: " + k.name + " kit")}">${KITMAIL[lang]}</a><a class="btn n" href="${p}/documents/">${t.docs}</a></p>` });
   }
 }
 // sitemap
