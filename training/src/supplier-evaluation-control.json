@@ -1,0 +1,1604 @@
+{
+ "slug": "supplier-evaluation-control",
+ "code": "QE-SUP-01",
+ "title": "Supplier Evaluation and Control",
+ "subtitle": "How to select, approve, monitor and develop external providers under ISO 9001 clause 8.4",
+ "summary": "External providers and clause 8.4, selection and evaluation criteria, approved supplier list, purchasing information, verification and incoming inspection, performance monitoring, supplier nonconformities and audit readiness.",
+ "duration": "2 h 00 min",
+ "status": "New",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 3,
+  "4": 4,
+  "5": 4,
+  "6": 3
+ },
+ "certSoon": true,
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Supplier Evaluation and Control",
+   "sub": "How to select, approve, monitor and develop external providers under ISO 9001 clause 8.4",
+   "meta": "QHSE Expert · Course QE-SUP-01",
+   "notes": "Welcome the group. Ask for a case where a supplier problem stopped or delayed a job."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Explain the requirements of ISO 9001 clause 8.4 for external providers",
+    "Define criteria and evaluate suppliers and subcontractors",
+    "Write clear purchasing information and verify what is received",
+    "Monitor supplier performance and act on poor results",
+    "Keep records and prepare for audit"
+   ],
+   "notes": "Read the objectives aloud and ask what the group already knows."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "Why control external providers",
+     "15 min"
+    ],
+    [
+     "2",
+     "Selecting and evaluating suppliers",
+     "20 min"
+    ],
+    [
+     "3",
+     "Purchasing information and agreement",
+     "20 min"
+    ],
+    [
+     "4",
+     "Verification and incoming inspection",
+     "20 min"
+    ],
+    [
+     "5",
+     "Monitoring, scorecards and nonconformities",
+     "20 min"
+    ],
+    [
+     "6",
+     "Special processes, records and audit",
+     "15 min"
+    ],
+    [
+     "Exam",
+     "20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Explain the structure: six parts, each ends with a knowledge check."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — Why control external providers",
+   "num": "01",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "m1",
+   "layout": "statement",
+   "title": "What your supplier gets wrong becomes your customer's problem",
+   "sub": "ISO 9001 clause 8.4 requires that externally provided processes, products and services conform to requirements.",
+   "notes": "The customer does not distinguish between your errors and those of your supplier."
+  },
+  {
+   "id": "c2",
+   "layout": "cards",
+   "title": "Types of external providers",
+   "cards": [
+    [
+     "Suppliers",
+     "Materials, components, equipment"
+    ],
+    [
+     "Subcontractors",
+     "Part of the work: welding, painting, installation"
+    ],
+    [
+     "Outsourced processes",
+     "A function of the QMS done by others"
+    ],
+    [
+     "Service providers",
+     "Calibration, laboratories, transport, training"
+    ]
+   ],
+   "notes": "Clause 8.4.1 covers all three forms: products, services and processes provided by others."
+  },
+  {
+   "id": "b3",
+   "layout": "bullets",
+   "title": "When clause 8.4 applies",
+   "items": [
+    "Products and services are incorporated into your own products",
+    "Products and services are provided directly to customers on your behalf",
+    "A process or part of a process is outsourced",
+    "The decision can be your own or the customer's, but you stay responsible",
+    "Applies even when the customer nominates the supplier"
+   ],
+   "notes": "Customer-nominated suppliers still need appropriate control."
+  },
+  {
+   "id": "c4",
+   "layout": "cards",
+   "title": "Responsibilities",
+   "cards": [
+    [
+     "Purchasing",
+     "Selects, orders, maintains approved list"
+    ],
+    [
+     "Quality",
+     "Sets criteria, audits, handles nonconformities"
+    ],
+    [
+     "Technical",
+     "Defines requirements and specifications"
+    ],
+    [
+     "Receiving and users",
+     "Verify what arrives and report problems"
+    ]
+   ],
+   "notes": "Supplier control works only when purchasing, quality and technical teams work together."
+  },
+  {
+   "id": "b5",
+   "layout": "bullets",
+   "title": "Control depends on risk",
+   "items": [
+    "How critical is the item for safety and conformity?",
+    "What is the supplier's history and capability?",
+    "Is the item standard or custom?",
+    "What is the effect of failure on the customer?",
+    "Higher risk means stronger control"
+   ],
+   "notes": "Proportionate control is the ISO 9001 principle. Do not audit everyone in the same way."
+  },
+  {
+   "id": "t6",
+   "layout": "table",
+   "title": "Clause 8.4 at a glance",
+   "head": [
+    "Sub-clause",
+    "Subject"
+   ],
+   "rows": [
+    [
+     "8.4.1",
+     "General: determine controls"
+    ],
+    [
+     "8.4.2",
+     "Type and extent of control"
+    ],
+    [
+     "8.4.3",
+     "Information for external providers"
+    ],
+    [
+     "4.1 / 6.1",
+     "Context and risk of supply"
+    ],
+    [
+     "9.1.3",
+     "Analysis of provider performance"
+    ],
+    [
+     "10.2",
+     "Corrective action"
+    ]
+   ],
+   "notes": "Source: ISO 9001:2015."
+  },
+  {
+   "id": "b7",
+   "layout": "bullets",
+   "title": "What can go wrong",
+   "items": [
+    "Wrong grade or size of material delivered",
+    "Missing certificates or no traceability",
+    "Late delivery stops production",
+    "Subcontractor work without approved procedures",
+    "Quality drifts because performance is never reviewed"
+   ],
+   "notes": "Share any recent events that match these examples."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 1",
+   "q": "Who is responsible for the conformity of a product bought from a supplier?",
+   "a": "The organization that buys and delivers it. The responsibility to the customer remains, so control of the supplier is needed.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Selecting and evaluating suppliers",
+   "num": "02",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "s8",
+   "layout": "steps",
+   "title": "Supplier approval process",
+   "steps": [
+    [
+     "Identify need",
+     "Define what is bought and the requirements"
+    ],
+    [
+     "Collect data",
+     "Questionnaire, certificates, references, samples"
+    ],
+    [
+     "Evaluate",
+     "Score against criteria"
+    ],
+    [
+     "Approve",
+     "Add to the approved list with scope and conditions"
+    ]
+   ],
+   "notes": "Clause 8.4.1 requires criteria for evaluation, selection, monitoring and re-evaluation."
+  },
+  {
+   "id": "c9",
+   "layout": "cards",
+   "title": "Typical selection criteria",
+   "cards": [
+    [
+     "Quality",
+     "Management system, product conformity, certificates"
+    ],
+    [
+     "Capability",
+     "Equipment, staff, capacity, experience"
+    ],
+    [
+     "Delivery",
+     "Lead time, reliability, flexibility"
+    ],
+    [
+     "Commercial",
+     "Price, terms, financial stability, support"
+    ]
+   ],
+   "notes": "Weights depend on the item. A critical material needs more weight on quality."
+  },
+  {
+   "id": "b10",
+   "layout": "bullets",
+   "title": "Evidence to ask for",
+   "items": [
+    "Certificates such as ISO 9001 where relevant",
+    "Product certificates and test reports",
+    "Qualified procedures and personnel for special processes",
+    "References and previous deliveries",
+    "Samples, trial orders or a site visit"
+   ],
+   "notes": "A certificate is useful evidence but does not replace checking the actual product."
+  },
+  {
+   "id": "t11",
+   "layout": "table",
+   "title": "Example supplier evaluation sheet",
+   "head": [
+    "Criterion",
+    "Weight",
+    "Score 1–5"
+   ],
+   "rows": [
+    [
+     "Quality system",
+     "30%",
+     ""
+    ],
+    [
+     "Product conformity",
+     "30%",
+     ""
+    ],
+    [
+     "Delivery",
+     "20%",
+     ""
+    ],
+    [
+     "Price and terms",
+     "10%",
+     ""
+    ],
+    [
+     "Communication",
+     "10%",
+     ""
+    ]
+   ],
+   "notes": "Weights shown are an illustration. Define your own and record the result."
+  },
+  {
+   "id": "c12",
+   "layout": "cards",
+   "title": "Approval decisions",
+   "cards": [
+    [
+     "Approved",
+     "Meets criteria for the stated scope"
+    ],
+    [
+     "Conditional",
+     "Approved with limits, extra inspection or an improvement plan"
+    ],
+    [
+     "Not approved",
+     "Does not meet criteria"
+    ],
+    [
+     "Re-evaluate",
+     "Periodically and after problems"
+    ]
+   ],
+   "notes": "Approval should state the scope, for example which products or processes."
+  },
+  {
+   "id": "b13",
+   "layout": "bullets",
+   "title": "Approved supplier list",
+   "items": [
+    "Name, address and contact",
+    "Scope of approval: products or services",
+    "Status and date of approval",
+    "Date of last and next evaluation",
+    "Kept current and available to purchasing"
+   ],
+   "notes": "Purchasing should order only from approved providers, or follow a defined exception route."
+  },
+  {
+   "id": "s14",
+   "layout": "steps",
+   "title": "Evaluation of new vs existing suppliers",
+   "steps": [
+    [
+     "New",
+     "Full evaluation before the first critical order"
+    ],
+    [
+     "Existing",
+     "Based on performance data and review"
+    ],
+    [
+     "Customer-nominated",
+     "Check capability and record the customer's choice"
+    ],
+    [
+     "One-off",
+     "Limited check proportionate to the risk"
+    ]
+   ],
+   "notes": "A simple route for low-risk, one-off purchases avoids bureaucracy."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 2",
+   "q": "Why should supplier evaluation criteria be stated before choosing a supplier?",
+   "a": "So that selection is objective, consistent and can be shown to auditors and customers.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Purchasing information and agreement",
+   "num": "03",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "c15",
+   "layout": "cards",
+   "title": "Information for the provider (8.4.3)",
+   "cards": [
+    [
+     "What",
+     "Processes, products and services to be provided"
+    ],
+    [
+     "Approval",
+     "Of products, methods, processes, equipment, release"
+    ],
+    [
+     "Competence",
+     "Required people and qualifications"
+    ],
+    [
+     "Interaction",
+     "How the provider interacts with the organization"
+    ]
+   ],
+   "notes": "The organization must ensure the adequacy of requirements before communicating them to the provider."
+  },
+  {
+   "id": "b16",
+   "layout": "bullets",
+   "title": "A good purchase order",
+   "items": [
+    "Clear description with grade, size, standard and quantity",
+    "Required certificates and inspection documents",
+    "Delivery date and place",
+    "Packing, marking and traceability requirements",
+    "Reference to technical specification and drawing revision"
+   ],
+   "notes": "A vague order produces a vague delivery. Review before sending."
+  },
+  {
+   "id": "t17",
+   "layout": "table",
+   "title": "Example: material order requirements",
+   "head": [
+    "Item",
+    "Requirement"
+   ],
+   "rows": [
+    [
+     "Material",
+     "Grade and standard stated"
+    ],
+    [
+     "Documents",
+     "Inspection certificate type required"
+    ],
+    [
+     "Marking",
+     "Heat or batch numbers on the product"
+    ],
+    [
+     "Packing",
+     "Protection against corrosion and damage"
+    ],
+    [
+     "Delivery",
+     "Date, place and notification"
+    ]
+   ],
+   "notes": "For EN 10204 certificate types see the material inspection and traceability course."
+  },
+  {
+   "id": "c18",
+   "layout": "cards",
+   "title": "Control and monitoring",
+   "cards": [
+    [
+     "Control to apply",
+     "Defined by the organization on the basis of risk"
+    ],
+    [
+     "Monitoring",
+     "How performance will be reviewed"
+    ],
+    [
+     "Verification",
+     "Checks at the provider or on receipt"
+    ],
+    [
+     "Records",
+     "Evidence of what was decided and done"
+    ]
+   ],
+   "notes": "Clause 8.4.3 f) and g) refer to control and monitoring and to verification at the provider's premises."
+  },
+  {
+   "id": "b19",
+   "layout": "bullets",
+   "title": "Purchase order review",
+   "items": [
+    "Is the specification complete and current?",
+    "Are special requirements, such as certificates, included?",
+    "Is the supplier approved for this scope?",
+    "Is the delivery date realistic?",
+    "Who will inspect and release the goods?"
+   ],
+   "notes": "Use a short checklist for the person who approves purchase orders."
+  },
+  {
+   "id": "s20",
+   "layout": "steps",
+   "title": "Verification at the supplier",
+   "steps": [
+    [
+     "Agree",
+     "State in the order that you may inspect"
+    ],
+    [
+     "Plan",
+     "Define hold or witness points"
+    ],
+    [
+     "Attend",
+     "Inspect, test or witness as planned"
+    ],
+    [
+     "Release",
+     "Record results before shipment is approved"
+    ]
+   ],
+   "notes": "Inspection at the supplier's premises reduces the risk of shipping nonconforming goods."
+  },
+  {
+   "id": "c21",
+   "layout": "cards",
+   "title": "Outsourced processes",
+   "cards": [
+    [
+     "Remain responsible",
+     "The organization retains control over outsourced processes"
+    ],
+    [
+     "Define control",
+     "Type and extent depend on risk and capability"
+    ],
+    [
+     "Include in QMS",
+     "Identify them in the process map"
+    ],
+    [
+     "Communicate",
+     "Procedures, criteria, records"
+    ]
+   ],
+   "notes": "Clause 8.1 note: outsourcing a process does not remove responsibility for conformity."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 3",
+   "q": "Why must purchasing information be reviewed before it is sent to a supplier?",
+   "a": "Because requirements that are unclear or wrong will lead to nonconforming products. The organization must ensure adequacy of requirements.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Verification and incoming inspection",
+   "num": "04",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "m22",
+   "layout": "statement",
+   "title": "Trust, but verify what arrives",
+   "sub": "Clause 8.4.2 requires verification activities to ensure externally provided products and services meet requirements.",
+   "notes": "The extent of verification depends on risk and the supplier's history."
+  },
+  {
+   "id": "s23",
+   "layout": "steps",
+   "title": "Receiving inspection steps",
+   "steps": [
+    [
+     "Check documents",
+     "Delivery note, order, certificates"
+    ],
+    [
+     "Check identity",
+     "Quantity, marking, heat numbers, condition"
+    ],
+    [
+     "Inspect",
+     "Visual, dimensional and tests as the plan requires"
+    ],
+    [
+     "Decide",
+     "Accept, reject or hold; record the result"
+    ]
+   ],
+   "notes": "Do not release materials to production before the inspection is complete."
+  },
+  {
+   "id": "c24",
+   "layout": "cards",
+   "title": "Levels of inspection",
+   "cards": [
+    [
+     "Full",
+     "Every item for critical or new suppliers"
+    ],
+    [
+     "Sampling",
+     "A defined sample for proven suppliers"
+    ],
+    [
+     "Documents only",
+     "Low-risk goods with reliable history"
+    ],
+    [
+     "Reduced or increased",
+     "Adjusted according to performance"
+    ]
+   ],
+   "notes": "Define the rule in the inspection plan. Do not leave it to chance."
+  },
+  {
+   "id": "b25",
+   "layout": "bullets",
+   "title": "Identification and segregation",
+   "items": [
+    "Mark accepted material as released",
+    "Keep unchecked or rejected material in a separate marked area",
+    "Maintain traceability to heat or batch",
+    "Protect material from damage and mixing",
+    "Never put unreleased material into production"
+   ],
+   "notes": "Colour-coded tags or zones help avoid mix-ups."
+  },
+  {
+   "id": "t26",
+   "layout": "table",
+   "title": "Example inspection plan for incoming goods",
+   "head": [
+    "Item",
+    "Checks",
+    "Record"
+   ],
+   "rows": [
+    [
+     "Steel plate",
+     "Certificate, grade marks, dimensions, surface",
+     "Receiving report"
+    ],
+    [
+     "Welding consumables",
+     "Type, batch, packaging, expiry",
+     "Consumable log"
+    ],
+    [
+     "Bolts",
+     "Class marking, manufacturer, certificate",
+     "Receiving report"
+    ],
+    [
+     "Paint",
+     "Type, batch, shelf life",
+     "Paint log"
+    ]
+   ],
+   "notes": "An example format. Define items and checks from your own products."
+  },
+  {
+   "id": "c27",
+   "layout": "cards",
+   "title": "If goods do not conform",
+   "cards": [
+    [
+     "Identify",
+     "Mark and segregate the goods"
+    ],
+    [
+     "Notify",
+     "Tell purchasing and the supplier"
+    ],
+    [
+     "Decide",
+     "Return, repair, use as is with approval, scrap"
+    ],
+    [
+     "Record",
+     "Open a nonconformity and follow it up"
+    ]
+   ],
+   "notes": "Use-as-is decisions need authorization, and the customer's approval where the contract requires it."
+  },
+  {
+   "id": "b28",
+   "layout": "bullets",
+   "title": "Customer property and free-issue material",
+   "items": [
+    "Material supplied by the customer must be identified and protected",
+    "Check on receipt and record any damage",
+    "Report loss or damage to the customer",
+    "Keep it separate from your own stock",
+    "Return or use as agreed"
+   ],
+   "notes": "Clause 8.5.3 covers property belonging to customers or external providers."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 4",
+   "q": "Material arrives without the required certificate. What should happen?",
+   "a": "It is held and not released to production until the certificate is received and checked, or a decision is made through the nonconformity process.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Monitoring, scorecards and nonconformities",
+   "num": "05",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "c29",
+   "layout": "cards",
+   "title": "Why monitor",
+   "cards": [
+    [
+     "Decisions",
+     "Keep, develop or replace a supplier"
+    ],
+    [
+     "Prevention",
+     "Spot trends before they cause failures"
+    ],
+    [
+     "Evidence",
+     "Show auditors that evaluation continues"
+    ],
+    [
+     "Improvement",
+     "Share results to improve together"
+    ]
+   ],
+   "notes": "Clause 9.1.3 requires analysis of the performance of external providers."
+  },
+  {
+   "id": "t30",
+   "layout": "table",
+   "title": "Typical supplier performance measures",
+   "head": [
+    "Measure",
+    "How it is calculated"
+   ],
+   "rows": [
+    [
+     "On-time delivery",
+     "Orders on time / total orders"
+    ],
+    [
+     "Quality",
+     "Accepted lots / total lots; defects"
+    ],
+    [
+     "Documentation",
+     "Orders with complete documents"
+    ],
+    [
+     "Responsiveness",
+     "Speed of reply to problems"
+    ],
+    [
+     "Cost",
+     "Price stability and total cost"
+    ]
+   ],
+   "notes": "Select a few simple measures that you can really collect."
+  },
+  {
+   "id": "b31",
+   "layout": "bullets",
+   "title": "A supplier scorecard",
+   "items": [
+    "Uses the same measures for similar suppliers",
+    "Reviewed at planned intervals, for example quarterly",
+    "Shared with the supplier",
+    "Triggers action when results fall below the agreed level",
+    "Feeds into re-evaluation and the approved list"
+   ],
+   "notes": "A scorecard is a conversation tool, not just a score."
+  },
+  {
+   "id": "s32",
+   "layout": "steps",
+   "title": "Handling supplier nonconformities",
+   "steps": [
+    [
+     "Report",
+     "Send a supplier corrective action request"
+    ],
+    [
+     "Contain",
+     "Segregate and protect your production"
+    ],
+    [
+     "Cause",
+     "Ask the supplier for root cause and action"
+    ],
+    [
+     "Verify",
+     "Check that the action worked on later deliveries"
+    ]
+   ],
+   "notes": "Do not close the request until effectiveness has been confirmed."
+  },
+  {
+   "id": "c33",
+   "layout": "cards",
+   "title": "Supplier corrective action request",
+   "cards": [
+    [
+     "Description",
+     "What, where, when and evidence"
+    ],
+    [
+     "Requirement",
+     "Which requirement was not met"
+    ],
+    [
+     "Response",
+     "Containment, cause and corrective action"
+    ],
+    [
+     "Closure",
+     "Verification and sign-off"
+    ]
+   ],
+   "notes": "Keep the request short and factual."
+  },
+  {
+   "id": "b34",
+   "layout": "bullets",
+   "title": "Escalation steps for poor performance",
+   "items": [
+    "Informal discussion and improvement plan",
+    "Formal corrective action request",
+    "Increase inspection or restrict scope",
+    "Re-audit or on-site visit",
+    "Suspend or remove from the approved list"
+   ],
+   "notes": "Document each step. Fairness and consistency protect the relationship and the company."
+  },
+  {
+   "id": "c35",
+   "layout": "cards",
+   "title": "Supplier development",
+   "cards": [
+    [
+     "Share expectations",
+     "Explain requirements and how performance is judged"
+    ],
+    [
+     "Support",
+     "Training, drawings, clearer specifications"
+    ],
+    [
+     "Joint improvement",
+     "Work on recurring problems together"
+    ],
+    [
+     "Recognition",
+     "Give feedback on good performance"
+    ]
+   ],
+   "notes": "Long-term relationships are the seventh quality management principle."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 5",
+   "q": "When can a supplier corrective action request be closed?",
+   "a": "When the supplier's cause analysis and action are accepted and later deliveries confirm that the action is effective.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — Special processes, records and audit",
+   "num": "06",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "c36",
+   "layout": "cards",
+   "title": "Special processes at subcontractors",
+   "cards": [
+    [
+     "Welding",
+     "Qualified procedures and welders"
+    ],
+    [
+     "NDT",
+     "Qualified personnel and procedures"
+    ],
+    [
+     "Heat treatment",
+     "Calibrated equipment and records"
+    ],
+    [
+     "Coating",
+     "Approved system and inspection records"
+    ]
+   ],
+   "notes": "Results cannot be fully verified by later inspection, so process control matters."
+  },
+  {
+   "id": "b37",
+   "layout": "bullets",
+   "title": "Control of a welding subcontractor",
+   "items": [
+    "Check approved WPS and welder qualifications",
+    "Review welding coordination arrangements",
+    "Agree inspection and test plan with hold points",
+    "Witness or review the NDT results",
+    "Receive the full documentation package"
+   ],
+   "notes": "Link to the welding coordination plan used by your own company."
+  },
+  {
+   "id": "c38",
+   "layout": "cards",
+   "title": "Records to keep",
+   "cards": [
+    [
+     "Evaluation",
+     "Criteria, results, approval decisions"
+    ],
+    [
+     "Orders",
+     "Purchasing documents and agreements"
+    ],
+    [
+     "Verification",
+     "Receiving inspections and test reports"
+    ],
+    [
+     "Performance",
+     "Scorecards, nonconformities, actions"
+    ]
+   ],
+   "notes": "Clause 8.4.1 requires documented information on evaluations, monitoring and actions arising."
+  },
+  {
+   "id": "b39",
+   "layout": "bullets",
+   "title": "Typical audit findings",
+   "items": [
+    "No evidence that suppliers were evaluated",
+    "Approved list not updated or not used",
+    "Purchase orders without required specifications",
+    "Performance monitoring not carried out",
+    "Nonconforming deliveries without corrective action"
+   ],
+   "notes": "Check your own system against these."
+  },
+  {
+   "id": "t40",
+   "layout": "table",
+   "title": "Audit questions you may be asked",
+   "head": [
+    "Question",
+    "Evidence"
+   ],
+   "rows": [
+    [
+     "How do you select suppliers?",
+     "Criteria and evaluations"
+    ],
+    [
+     "Show the approved supplier list",
+     "Current list with dates"
+    ],
+    [
+     "How do you monitor performance?",
+     "Scorecards and reviews"
+    ],
+    [
+     "How do you check deliveries?",
+     "Receiving records"
+    ],
+    [
+     "Show a supplier nonconformity",
+     "Request, cause, action and closure"
+    ]
+   ],
+   "notes": "Prepare examples in advance."
+  },
+  {
+   "id": "b41",
+   "layout": "bullets",
+   "title": "Risks in the supply chain",
+   "items": [
+    "Single-source supply of critical items",
+    "Long lead times and logistics disruption",
+    "Counterfeit or fraudulent certificates",
+    "Subcontractor capacity and financial stability",
+    "Changes in the supplier's process or location"
+   ],
+   "notes": "Ask for notice of changes and keep a plan for critical items."
+  },
+  {
+   "id": "m42",
+   "layout": "statement",
+   "title": "A well-controlled supply chain is part of your own quality",
+   "sub": "Clear requirements, fair evaluation, careful receiving, honest monitoring and shared improvement protect the customer and your business.",
+   "notes": "Close the course."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 6",
+   "q": "Why is control of special processes at subcontractors especially important?",
+   "a": "Because their quality cannot be completely verified in the finished product, so the process, people and procedures must be controlled.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Ten rules to remember",
+   "items": [
+    "Define requirements clearly before you order",
+    "Evaluate and approve suppliers on stated criteria",
+    "Keep the approved list current and use it",
+    "Include all needed information in purchase orders",
+    "Verify what arrives before using it",
+    "Segregate and record nonconforming goods",
+    "Monitor supplier performance regularly",
+    "Use corrective action requests and verify the result",
+    "Control special processes at subcontractors",
+    "Keep records of evaluations, verification and actions"
+   ],
+   "notes": "Read the rules together."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Supplier control protects customers and cuts rework",
+   "sub": "Select well, specify clearly, check on receipt, monitor results and help suppliers improve.",
+   "notes": "Close the course and remind the group about the exam."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you",
+   "sub": "Open the Exam tab to take the 20-question test. You need 80% to pass.",
+   "notes": "Remind the group about the exam and the certificate of completion."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "Which clause of ISO 9001:2015 covers externally provided processes, products and services?",
+   "o": [
+    "8.4",
+    "6.1",
+    "9.3",
+    "10.3"
+   ],
+   "a": 0,
+   "why": "Clause 8.4 covers control of external providers."
+  },
+  {
+   "part": 1,
+   "q": "Who remains responsible to the customer for a product made with a supplier's materials?",
+   "o": [
+    "The supplier only",
+    "The organization delivering the product",
+    "The certification body",
+    "Nobody"
+   ],
+   "a": 1,
+   "why": "Responsibility to the customer remains with the organization."
+  },
+  {
+   "part": 1,
+   "q": "Which is an external provider?",
+   "o": [
+    "The internal quality team",
+    "The company's own director",
+    "A subcontractor doing the welding",
+    "A new employee"
+   ],
+   "a": 2,
+   "why": "Subcontractors are external providers."
+  },
+  {
+   "part": 1,
+   "q": "The type and extent of control of a supplier should depend on:",
+   "o": [
+    "The size of the supplier's logo",
+    "The auditor's preference",
+    "The supplier's location only",
+    "The risk and effect on conformity"
+   ],
+   "a": 3,
+   "why": "Clause 8.4.2 requires control based on effect on conformity."
+  },
+  {
+   "part": 1,
+   "q": "If a customer nominates a supplier, the organization:",
+   "o": [
+    "Still needs appropriate control",
+    "Has no responsibility",
+    "Must stop ordering",
+    "Should ignore quality"
+   ],
+   "a": 0,
+   "why": "Responsibility remains even for nominated suppliers."
+  },
+  {
+   "part": 1,
+   "q": "Outsourcing a process means:",
+   "o": [
+    "The responsibility is transferred",
+    "The organization still has to control its conformity",
+    "The QMS no longer applies",
+    "No records are needed"
+   ],
+   "a": 1,
+   "why": "Outsourced processes remain within the QMS."
+  },
+  {
+   "part": 1,
+   "q": "Which problem may result from poor supplier control?",
+   "o": [
+    "Better delivery in all cases",
+    "Fewer records",
+    "Wrong material delivered and used",
+    "Lower risk"
+   ],
+   "a": 2,
+   "why": "Weak control can let defects reach the customer."
+  },
+  {
+   "part": 2,
+   "q": "Clause 8.4.1 requires criteria for:",
+   "o": [
+    "Only price comparison",
+    "Only payment",
+    "Only transport",
+    "Evaluation, selection, monitoring and re-evaluation of providers"
+   ],
+   "a": 3,
+   "why": "These four activities are required."
+  },
+  {
+   "part": 2,
+   "q": "A supplier certificate such as ISO 9001 is:",
+   "o": [
+    "Useful evidence but not a replacement for checking the product",
+    "A guarantee of every delivery",
+    "Never relevant",
+    "A legal document for customs"
+   ],
+   "a": 0,
+   "why": "Certification shows a system exists but does not prove each delivery."
+  },
+  {
+   "part": 2,
+   "q": "A conditional approval means:",
+   "o": [
+    "Rejected",
+    "Approved with limits or additional controls",
+    "Approved without limits",
+    "Pending payment"
+   ],
+   "a": 1,
+   "why": "Conditions reduce risk while the supplier improves."
+  },
+  {
+   "part": 2,
+   "q": "An approved supplier list should show:",
+   "o": [
+    "Only names",
+    "Only prices",
+    "Scope, status and date of evaluation",
+    "Only logos"
+   ],
+   "a": 2,
+   "why": "These data make the list useful."
+  },
+  {
+   "part": 2,
+   "q": "Weights on evaluation criteria should:",
+   "o": [
+    "Be the same for every item",
+    "Be secret",
+    "Be set by the supplier",
+    "Reflect the importance for the item bought"
+   ],
+   "a": 3,
+   "why": "Critical items need more weight on quality."
+  },
+  {
+   "part": 2,
+   "q": "Who should evaluate the supplier?",
+   "o": [
+    "Purchasing with quality and technical input",
+    "Only the accountant",
+    "Only the driver",
+    "Only the customer"
+   ],
+   "a": 0,
+   "why": "Cross-functional input gives a better result."
+  },
+  {
+   "part": 2,
+   "q": "When should a supplier be re-evaluated?",
+   "o": [
+    "Never",
+    "Periodically and after significant problems",
+    "Only when the price rises",
+    "Only at certification"
+   ],
+   "a": 1,
+   "why": "Re-evaluation is required by clause 8.4.1."
+  },
+  {
+   "part": 3,
+   "q": "Purchasing information must be adequate:",
+   "o": [
+    "After the delivery",
+    "Only if the supplier asks",
+    "Before it is communicated to the provider",
+    "Never"
+   ],
+   "a": 2,
+   "why": "Clause 8.4.3 requires adequacy to be ensured."
+  },
+  {
+   "part": 3,
+   "q": "Which item should a purchase order include?",
+   "o": [
+    "Only a price",
+    "Only a phone number",
+    "A greeting",
+    "Specification, quantity, certificates and delivery date"
+   ],
+   "a": 3,
+   "why": "A complete order prevents misunderstandings."
+  },
+  {
+   "part": 3,
+   "q": "Verification at the supplier's premises is:",
+   "o": [
+    "Possible if arranged in the order",
+    "Not allowed",
+    "Required for every item",
+    "Only done by customers"
+   ],
+   "a": 0,
+   "why": "Clause 8.4.3 allows verification at the provider."
+  },
+  {
+   "part": 3,
+   "q": "A hold point at a supplier means:",
+   "o": [
+    "A coffee break",
+    "Work or shipment stops until the inspection is released",
+    "The order is cancelled",
+    "A price discount"
+   ],
+   "a": 1,
+   "why": "Hold points protect critical steps."
+  },
+  {
+   "part": 3,
+   "q": "An outsourced process must be:",
+   "o": [
+    "Forgotten",
+    "Removed from the audit",
+    "Identified in the QMS and controlled",
+    "Left to the supplier alone"
+   ],
+   "a": 2,
+   "why": "The organization is still accountable."
+  },
+  {
+   "part": 3,
+   "q": "A purchase order review should check:",
+   "o": [
+    "Only the font",
+    "Only the number of pages",
+    "Nothing",
+    "Specification, approval status of the supplier and delivery date"
+   ],
+   "a": 3,
+   "why": "Review prevents errors before ordering."
+  },
+  {
+   "part": 3,
+   "q": "The competence required from the supplier's staff should be:",
+   "o": [
+    "Stated in purchasing information where relevant",
+    "Never mentioned",
+    "Left to chance",
+    "Only for customers"
+   ],
+   "a": 0,
+   "why": "Clause 8.4.3 refers to competence and qualification."
+  },
+  {
+   "part": 4,
+   "q": "What is the first step when goods arrive?",
+   "o": [
+    "Put them in production",
+    "Check documents and identity against the order",
+    "Throw away the packaging with the labels",
+    "Pay immediately"
+   ],
+   "a": 1,
+   "why": "Documents and marking confirm what was delivered."
+  },
+  {
+   "part": 4,
+   "q": "Why segregate nonconforming goods?",
+   "o": [
+    "To save space",
+    "To hide them",
+    "To prevent unintended use",
+    "To increase stock"
+   ],
+   "a": 2,
+   "why": "Clause 8.7 requires control of nonconforming outputs."
+  },
+  {
+   "part": 4,
+   "q": "Sampling may be used for:",
+   "o": [
+    "Every critical new supplier",
+    "Never",
+    "Only for customers",
+    "Proven suppliers with a defined plan"
+   ],
+   "a": 3,
+   "why": "Inspection level may be reduced based on performance."
+  },
+  {
+   "part": 4,
+   "q": "A use-as-is decision on nonconforming goods requires:",
+   "o": [
+    "Authorization, and customer approval where required",
+    "Nothing",
+    "A verbal comment",
+    "Only the driver's decision"
+   ],
+   "a": 0,
+   "why": "Concessions must be authorized."
+  },
+  {
+   "part": 4,
+   "q": "Customer-supplied material should be:",
+   "o": [
+    "Used without checking",
+    "Identified, protected and recorded if damaged",
+    "Mixed with own stock",
+    "Sold"
+   ],
+   "a": 1,
+   "why": "Clause 8.5.3 covers customer property."
+  },
+  {
+   "part": 4,
+   "q": "Material is delivered without the required certificate. You should:",
+   "o": [
+    "Use it anyway",
+    "Paint it",
+    "Hold it until the certificate is received and checked",
+    "Destroy it immediately"
+   ],
+   "a": 2,
+   "why": "Certificates are required evidence for conformity."
+  },
+  {
+   "part": 4,
+   "q": "An incoming inspection record should be:",
+   "o": [
+    "Thrown away",
+    "Written later",
+    "Not needed",
+    "Kept as evidence of verification"
+   ],
+   "a": 3,
+   "why": "Records support traceability and audits."
+  },
+  {
+   "part": 4,
+   "q": "Traceability on receipt usually means:",
+   "o": [
+    "Linking material to heat or batch numbers and certificates",
+    "Listing only prices",
+    "Counting boxes",
+    "Taking photos of trucks"
+   ],
+   "a": 0,
+   "why": "Heat or batch numbers link material to certificates."
+  },
+  {
+   "part": 5,
+   "q": "Which clause requires analysis of external provider performance?",
+   "o": [
+    "7.5",
+    "9.1.3",
+    "5.2",
+    "6.3"
+   ],
+   "a": 1,
+   "why": "Clause 9.1.3 covers analysis and evaluation."
+  },
+  {
+   "part": 5,
+   "q": "A supplier scorecard typically includes:",
+   "o": [
+    "Only the weather",
+    "Only the director's opinion",
+    "Delivery, quality and documentation performance",
+    "Only the colour of packaging"
+   ],
+   "a": 2,
+   "why": "These are practical measures."
+  },
+  {
+   "part": 5,
+   "q": "A supplier corrective action request is closed:",
+   "o": [
+    "Immediately when sent",
+    "When the invoice is paid",
+    "Never",
+    "After effectiveness is verified"
+   ],
+   "a": 3,
+   "why": "Closure requires evidence that the action worked."
+  },
+  {
+   "part": 5,
+   "q": "If a supplier's performance is poor, a good first step is:",
+   "o": [
+    "Discuss it and agree an improvement plan",
+    "Ignore it",
+    "Hide data",
+    "Order double"
+   ],
+   "a": 0,
+   "why": "Early dialogue can fix the problem."
+  },
+  {
+   "part": 5,
+   "q": "Escalation for repeated poor performance may end with:",
+   "o": [
+    "A reward",
+    "Suspension or removal from the approved list",
+    "A bigger order",
+    "Nothing"
+   ],
+   "a": 1,
+   "why": "Consistent escalation steps protect the company."
+  },
+  {
+   "part": 5,
+   "q": "Supplier development is related to which principle?",
+   "o": [
+    "Leadership only",
+    "Customer focus only",
+    "Relationship management",
+    "None"
+   ],
+   "a": 2,
+   "why": "Managing relationships with suppliers supports sustained success."
+  },
+  {
+   "part": 5,
+   "q": "On-time delivery as a measure is calculated as:",
+   "o": [
+    "Price divided by weight",
+    "Number of calls",
+    "Days of the week",
+    "Orders delivered on time divided by total orders"
+   ],
+   "a": 3,
+   "why": "It shows delivery reliability."
+  },
+  {
+   "part": 5,
+   "q": "Why share scorecards with suppliers?",
+   "o": [
+    "To agree improvement and set expectations",
+    "To embarrass them",
+    "To avoid audits",
+    "To reduce quality"
+   ],
+   "a": 0,
+   "why": "Shared data supports improvement."
+  },
+  {
+   "part": 6,
+   "q": "Why are special processes at subcontractors critical?",
+   "o": [
+    "They are cheap",
+    "Their results cannot be fully verified later",
+    "They are optional",
+    "They have no records"
+   ],
+   "a": 1,
+   "why": "Process control is needed when verification is limited."
+  },
+  {
+   "part": 6,
+   "q": "Which should be checked for a welding subcontractor?",
+   "o": [
+    "Colour of the helmets",
+    "Number of trucks",
+    "Approved procedures and welder qualifications",
+    "Social media"
+   ],
+   "a": 2,
+   "why": "Qualified procedures and welders are essential."
+  },
+  {
+   "part": 6,
+   "q": "What records are needed for supplier evaluation?",
+   "o": [
+    "None",
+    "Only invoices",
+    "Only e-mails",
+    "Criteria, results and approval decisions"
+   ],
+   "a": 3,
+   "why": "Clause 8.4.1 requires documented information on evaluations."
+  },
+  {
+   "part": 6,
+   "q": "Which is a typical audit finding?",
+   "o": [
+    "No evidence that suppliers were evaluated",
+    "A current approved list",
+    "Records kept",
+    "Performance reviewed"
+   ],
+   "a": 0,
+   "why": "Missing evidence of evaluation is common."
+  },
+  {
+   "part": 6,
+   "q": "A supply chain risk is:",
+   "o": [
+    "A complete list of alternatives",
+    "Single-source supply of a critical item",
+    "Regular reviews",
+    "Clear requirements"
+   ],
+   "a": 1,
+   "why": "Single-source dependence is a risk to continuity."
+  },
+  {
+   "part": 6,
+   "q": "An auditor asks to see a supplier nonconformity. You show:",
+   "o": [
+    "A blank folder",
+    "A price list",
+    "The request, cause, action and closure",
+    "A photo of the supplier"
+   ],
+   "a": 2,
+   "why": "The whole cycle is expected."
+  },
+  {
+   "part": 6,
+   "q": "The purpose of supplier control is:",
+   "o": [
+    "To increase paperwork",
+    "To reduce quality",
+    "To avoid customers",
+    "To ensure external provision meets requirements"
+   ],
+   "a": 3,
+   "why": "Clause 8.4 aims at conformity of externally provided items."
+  }
+ ]
+}

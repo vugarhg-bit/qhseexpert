@@ -1,0 +1,1629 @@
+{
+ "slug": "coating-inspection-basics",
+ "code": "QE-CPI-01",
+ "title": "Coating Inspection Basics",
+ "subtitle": "How to inspect surface preparation, application and finished coatings on steel",
+ "summary": "Corrosion and coating systems, surface preparation, environmental conditions, application and film thickness, defects and repairs, galvanizing, inspection records and hold points.",
+ "duration": "2 h 00 min",
+ "status": "New",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 3,
+  "4": 4,
+  "5": 4,
+  "6": 3
+ },
+ "certSoon": true,
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Coating Inspection Basics",
+   "sub": "How to inspect surface preparation, application and finished coatings on steel",
+   "meta": "QHSE Expert · Course QE-CPI-01",
+   "notes": "Welcome the group. This course is for QA/QC engineers and inspectors; it does not replace a coating inspector certification scheme."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Explain why coatings protect steel and how coating systems are specified",
+    "Inspect surface cleanliness, profile and environmental conditions",
+    "Check mixing, application and wet and dry film thickness",
+    "Recognise common coating defects and control repairs",
+    "Keep inspection records and use hold points"
+   ],
+   "notes": "Read the objectives aloud and ask what the group already knows."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "Corrosion and coating systems",
+     "15 min"
+    ],
+    [
+     "2",
+     "Surface preparation",
+     "20 min"
+    ],
+    [
+     "3",
+     "Environmental conditions",
+     "15 min"
+    ],
+    [
+     "4",
+     "Application and film thickness",
+     "25 min"
+    ],
+    [
+     "5",
+     "Defects, repairs and galvanizing",
+     "20 min"
+    ],
+    [
+     "6",
+     "Records, hold points and acceptance",
+     "15 min"
+    ],
+    [
+     "Exam",
+     "20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Explain the structure: six parts, each ends with a knowledge check."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — Corrosion and coating systems",
+   "num": "01",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "m1",
+   "layout": "statement",
+   "title": "A coating is only as good as the surface it is applied to and the conditions it is applied in",
+   "sub": "Most coating failures start with poor surface preparation or wrong conditions, not with the paint itself.",
+   "notes": "Use this as the theme throughout the course."
+  },
+  {
+   "id": "c2",
+   "layout": "cards",
+   "title": "Why steel corrodes",
+   "cards": [
+    [
+     "Oxygen",
+     "Needed for rust to form"
+    ],
+    [
+     "Moisture",
+     "Water acts as the electrolyte"
+    ],
+    [
+     "Contaminants",
+     "Salts and dirt speed up corrosion"
+    ],
+    [
+     "Result",
+     "Iron oxides that weaken and damage the steel"
+    ]
+   ],
+   "notes": "Coatings protect by barrier, inhibition or sacrificial action."
+  },
+  {
+   "id": "c3",
+   "layout": "cards",
+   "title": "How coatings protect",
+   "cards": [
+    [
+     "Barrier",
+     "Film keeps water and oxygen away"
+    ],
+    [
+     "Inhibitive",
+     "Pigments slow the corrosion reaction"
+    ],
+    [
+     "Sacrificial",
+     "Zinc corrodes in place of steel"
+    ],
+    [
+     "System",
+     "Primer, intermediate and topcoat work together"
+    ]
+   ],
+   "notes": "Each layer has a purpose. A missing coat weakens the system."
+  },
+  {
+   "id": "t4",
+   "layout": "table",
+   "title": "A typical coating system",
+   "head": [
+    "Layer",
+    "Function"
+   ],
+   "rows": [
+    [
+     "Primer",
+     "Adhesion and corrosion protection"
+    ],
+    [
+     "Intermediate",
+     "Build thickness and barrier"
+    ],
+    [
+     "Topcoat",
+     "Weather, colour and finish"
+    ],
+    [
+     "Stripe coat",
+     "Extra coat on edges, welds, corners"
+    ],
+    [
+     "Total DFT",
+     "Specified for the environment and life"
+    ]
+   ],
+   "notes": "The system, thickness and colours are specified by the project or the coating manufacturer."
+  },
+  {
+   "id": "b5",
+   "layout": "bullets",
+   "title": "Standards and documents",
+   "items": [
+    "ISO 12944 series: corrosion protection of steel structures by paint systems",
+    "Corrosivity categories describe the environment",
+    "Project coating specification and paint data sheets",
+    "ISO 8501, 8502 and 8503 for surface preparation",
+    "ISO 2808 and ISO 19840 for film thickness"
+   ],
+   "notes": "Always use the editions named in the specification. The coating specification overrides general knowledge."
+  },
+  {
+   "id": "c6",
+   "layout": "cards",
+   "title": "Key documents for the inspector",
+   "cards": [
+    [
+     "Specification",
+     "System, surface preparation, thickness, test requirements"
+    ],
+    [
+     "Product data sheet",
+     "Mixing, thinning, conditions, drying and recoat times"
+    ],
+    [
+     "Inspection and test plan",
+     "Hold and witness points"
+    ],
+    [
+     "Drawings",
+     "Areas, exclusions, masking"
+    ]
+   ],
+   "notes": "Read the data sheet for each product before the job."
+  },
+  {
+   "id": "b7",
+   "layout": "bullets",
+   "title": "Responsibilities",
+   "items": [
+    "Coating contractor: prepares, applies and self-inspects",
+    "QC inspector: verifies and records at hold points",
+    "Supplier technical rep: advises on products and problems",
+    "Client or third party: may witness or audit",
+    "Everyone: stops work if conditions or surface are wrong"
+   ],
+   "notes": "Inspect during the work, not only at the end."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 1",
+   "q": "Why do most coating failures start before the paint is applied?",
+   "a": "Because poor surface preparation or wrong conditions prevent adhesion and trap contaminants.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Surface preparation",
+   "num": "02",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "c8",
+   "layout": "cards",
+   "title": "Steps before blasting",
+   "cards": [
+    [
+     "Remove grease",
+     "Solvent or detergent cleaning"
+    ],
+    [
+     "Grind sharp edges",
+     "Round edges and remove weld spatter"
+    ],
+    [
+     "Repair defects",
+     "Weld defects and laminations as agreed"
+    ],
+    [
+     "Remove soluble salts",
+     "Wash when contamination is suspected"
+    ]
+   ],
+   "notes": "Surface defects such as sharp edges and spatter cause early coating failure."
+  },
+  {
+   "id": "t9",
+   "layout": "table",
+   "title": "Surface preparation grades (ISO 8501-1)",
+   "head": [
+    "Grade",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Sa 1",
+     "Light blast cleaning"
+    ],
+    [
+     "Sa 2",
+     "Thorough blast cleaning"
+    ],
+    [
+     "Sa 2½",
+     "Very thorough blast cleaning"
+    ],
+    [
+     "Sa 3",
+     "Blast cleaning to visually clean steel"
+    ],
+    [
+     "St 2 / St 3",
+     "Thorough / very thorough hand or power tool cleaning"
+    ]
+   ],
+   "notes": "The specification states the grade. Compare the surface with the photographic standards in ISO 8501-1."
+  },
+  {
+   "id": "b10",
+   "layout": "bullets",
+   "title": "Rust grades of the original surface",
+   "items": [
+    "A: steel largely covered with adherent mill scale",
+    "B: steel starting to rust, scale flaking",
+    "C: mill scale rusted away, slight pitting",
+    "D: heavily pitted, rusted surface",
+    "Heavier rust grades make good preparation harder"
+   ],
+   "notes": "The rust grade of the starting surface is recorded with the preparation grade."
+  },
+  {
+   "id": "c11",
+   "layout": "cards",
+   "title": "Abrasive and blasting",
+   "cards": [
+    [
+     "Abrasive type",
+     "Steel grit, mineral or other as specified"
+    ],
+    [
+     "Compressed air",
+     "Clean and dry; check for oil and water"
+    ],
+    [
+     "Operator",
+     "Skilled and using correct technique"
+    ],
+    [
+     "Timing",
+     "Prime before flash rusting"
+    ]
+   ],
+   "notes": "Contaminated air or abrasive ruins an otherwise good blast."
+  },
+  {
+   "id": "c12",
+   "layout": "cards",
+   "title": "Surface profile (ISO 8503)",
+   "cards": [
+    [
+     "What",
+     "Roughness depth that gives the coating a key"
+    ],
+    [
+     "How",
+     "Comparator, replica tape or gauge"
+    ],
+    [
+     "Why",
+     "Too low weakens adhesion; too high can leave peaks uncovered"
+    ],
+    [
+     "Where",
+     "Measure at several locations"
+    ]
+   ],
+   "notes": "The specification or data sheet gives the required range. Check it against the paint data sheet."
+  },
+  {
+   "id": "b13",
+   "layout": "bullets",
+   "title": "Cleanliness tests (ISO 8502)",
+   "items": [
+    "Dust: pressure-sensitive tape test (ISO 8502-3)",
+    "Soluble salts: extraction and measurement (for example ISO 8502-6)",
+    "Oil and grease: visual and solvent wipe",
+    "Moisture: surface dry and above the dew point",
+    "Record the result and the location tested"
+   ],
+   "notes": "Salts under the coating can cause blistering and rust under the film."
+  },
+  {
+   "id": "s14",
+   "layout": "steps",
+   "title": "Inspecting prepared steel",
+   "steps": [
+    [
+     "Look",
+     "Compare with standard and check coverage"
+    ],
+    [
+     "Test",
+     "Dust, profile, salts as specified"
+    ],
+    [
+     "Record",
+     "Grade, profile, readings, locations"
+    ],
+    [
+     "Release",
+     "Allow priming within the time limit"
+    ]
+   ],
+   "notes": "Surface prepared steel should be coated promptly. Do not release if flash rust or dust is present."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 2",
+   "q": "What does Sa 2½ mean in ISO 8501-1?",
+   "a": "Very thorough blast cleaning of the steel surface, as shown by the photographic reference standards.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Environmental conditions",
+   "num": "03",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "c15",
+   "layout": "cards",
+   "title": "Conditions to measure",
+   "cards": [
+    [
+     "Air temperature",
+     "Within the product data sheet limits"
+    ],
+    [
+     "Relative humidity",
+     "Measured at the work area"
+    ],
+    [
+     "Dew point",
+     "Calculated from temperature and humidity"
+    ],
+    [
+     "Steel temperature",
+     "Measured on the surface to be coated"
+    ]
+   ],
+   "notes": "Measure before starting, during application and as conditions change."
+  },
+  {
+   "id": "s16",
+   "layout": "steps",
+   "title": "Dew point check",
+   "steps": [
+    [
+     "Measure",
+     "Air temperature and relative humidity"
+    ],
+    [
+     "Find",
+     "Dew point from tables or instrument"
+    ],
+    [
+     "Compare",
+     "Steel temperature minus dew point"
+    ],
+    [
+     "Decide",
+     "Proceed only if the margin is sufficient"
+    ]
+   ],
+   "notes": "Unless otherwise agreed, steel temperature should be at least 3 °C above the dew point, according to ISO 8502-4 guidance."
+  },
+  {
+   "id": "b17",
+   "layout": "bullets",
+   "title": "Why condensation matters",
+   "items": [
+    "Invisible water film forms when steel is at or below the dew point",
+    "Coating over moisture traps water and weakens adhesion",
+    "Relative humidity of 85 % or more is critical",
+    "Steel can be colder than the air in the morning or in shade",
+    "Do not rely on feel; use instruments"
+   ],
+   "notes": "Some moisture-tolerant paints have different limits stated in their data sheet."
+  },
+  {
+   "id": "c18",
+   "layout": "cards",
+   "title": "Other conditions",
+   "cards": [
+    [
+     "Rain, fog, snow",
+     "Stop external work"
+    ],
+    [
+     "Wind",
+     "Dust and overspray; protect work"
+    ],
+    [
+     "Sun and heat",
+     "Fast drying, blistering, dry spray"
+    ],
+    [
+     "Cold",
+     "Slow cure; check minimum temperature"
+    ]
+   ],
+   "notes": "Follow the data sheet limits. Do not assume values from memory."
+  },
+  {
+   "id": "t19",
+   "layout": "table",
+   "title": "Environmental record (example)",
+   "head": [
+    "Reading",
+    "Value",
+    "Time",
+    "OK?"
+   ],
+   "rows": [
+    [
+     "Air temperature",
+     "°C",
+     "",
+     ""
+    ],
+    [
+     "Relative humidity",
+     "%",
+     "",
+     ""
+    ],
+    [
+     "Dew point",
+     "°C",
+     "",
+     ""
+    ],
+    [
+     "Steel temperature",
+     "°C",
+     "",
+     ""
+    ],
+    [
+     "Margin above dew point",
+     "°C",
+     "",
+     ""
+    ]
+   ],
+   "notes": "Fill in on the daily inspection report. Calibrated instruments are required."
+  },
+  {
+   "id": "b20",
+   "layout": "bullets",
+   "title": "Instruments",
+   "items": [
+    "Thermo-hygrometer or psychrometer for air conditions",
+    "Surface thermometer for steel temperature",
+    "Dew point calculator or table",
+    "All instruments calibrated or verified",
+    "Record instrument IDs and calibration dates"
+   ],
+   "notes": "Instrument accuracy affects the margin."
+  },
+  {
+   "id": "b21",
+   "layout": "bullets",
+   "title": "Enclosed spaces and tanks",
+   "items": [
+    "Ventilation to remove solvent vapour",
+    "Dehumidification and heating to control conditions",
+    "Fire and explosion risk from solvents",
+    "Safe access and lighting for application and inspection",
+    "Permit to work and gas tests where required"
+   ],
+   "notes": "Link to confined space and hot work courses."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 3",
+   "q": "Unless otherwise agreed, how far above the dew point should the steel temperature be before painting?",
+   "a": "At least 3 °C above the dew point, as in ISO 8502-4 guidance.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Application and film thickness",
+   "num": "04",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "s22",
+   "layout": "steps",
+   "title": "Before application",
+   "steps": [
+    [
+     "Check product",
+     "Type, batch, shelf life, colour"
+    ],
+    [
+     "Mix",
+     "Ratios, mixing time, induction, pot life"
+    ],
+    [
+     "Check equipment",
+     "Clean, correct tips and pressures"
+    ],
+    [
+     "Check surface and conditions",
+     "Pass preparation and environment checks"
+    ]
+   ],
+   "notes": "Follow the paint data sheet for ratios and times. Record batch numbers."
+  },
+  {
+   "id": "c23",
+   "layout": "cards",
+   "title": "Application methods",
+   "cards": [
+    [
+     "Brush",
+     "Small areas, stripe coats, touch-up"
+    ],
+    [
+     "Roller",
+     "Large flat areas with limits on some products"
+    ],
+    [
+     "Airless spray",
+     "Fast, high build for large surfaces"
+    ],
+    [
+     "Conventional spray",
+     "Good finish; more overspray"
+    ]
+   ],
+   "notes": "The specification or data sheet may limit methods for certain coats."
+  },
+  {
+   "id": "b24",
+   "layout": "bullets",
+   "title": "Two-component paints",
+   "items": [
+    "Mix base and hardener in the correct ratio",
+    "Allow induction time if the data sheet requires it",
+    "Use within pot life: after that, discard",
+    "Do not thin beyond the permitted amount",
+    "Keep mixing records: batch, time, thinner"
+   ],
+   "notes": "Wrong mixing is a cause of soft, tacky or brittle films."
+  },
+  {
+   "id": "c25",
+   "layout": "cards",
+   "title": "Wet film thickness (WFT)",
+   "cards": [
+    [
+     "Why",
+     "Check thickness while the paint can still be adjusted"
+    ],
+    [
+     "Tool",
+     "Comb or wheel gauge"
+    ],
+    [
+     "Calculate",
+     "WFT from the required dry film and volume solids"
+    ],
+    [
+     "Limit",
+     "Only for liquid coatings during application"
+    ]
+   ],
+   "notes": "WFT helps reach the dry film requirement without extra coats later."
+  },
+  {
+   "id": "c26",
+   "layout": "cards",
+   "title": "Dry film thickness (DFT)",
+   "cards": [
+    [
+     "Why",
+     "Specified minimum and sometimes maximum"
+    ],
+    [
+     "Tool",
+     "Magnetic or eddy current gauge, calibrated"
+    ],
+    [
+     "Method",
+     "ISO 2808 and ISO 19840 for rough surfaces"
+    ],
+    [
+     "Where",
+     "Many readings spread over the surface and different areas"
+    ]
+   ],
+   "notes": "ISO 19840 gives measurement and acceptance criteria for dry films on rough, blasted surfaces."
+  },
+  {
+   "id": "b27",
+   "layout": "bullets",
+   "title": "Measuring DFT correctly",
+   "items": [
+    "Calibrate the gauge on a suitable reference as the procedure requires",
+    "Adjust for surface roughness if required",
+    "Take readings across the area, away from edges",
+    "Compare with the specification; apply the acceptance rule given",
+    "Record the readings with locations and gauge ID"
+   ],
+   "notes": "The acceptance rule, such as the share of readings below minimum, comes from the specification, not from memory."
+  },
+  {
+   "id": "s28",
+   "layout": "steps",
+   "title": "Overcoating and curing",
+   "steps": [
+    [
+     "Drying time",
+     "Wait for the data sheet minimum"
+    ],
+    [
+     "Maximum interval",
+     "Do not exceed the overcoat limit"
+    ],
+    [
+     "Cleaning",
+     "Remove dust or contamination before the next coat"
+    ],
+    [
+     "Inspect",
+     "Check each coat before applying the next"
+    ]
+   ],
+   "notes": "Overcoating outside the interval can cause adhesion problems."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 4",
+   "q": "Why measure wet film thickness during application?",
+   "a": "To control thickness while the paint is still wet and can be corrected, so that the required dry film is achieved.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Defects, repairs and galvanizing",
+   "num": "05",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "c29",
+   "layout": "cards",
+   "title": "Common coating defects",
+   "cards": [
+    [
+     "Runs and sags",
+     "Too much paint or too slow application"
+    ],
+    [
+     "Orange peel",
+     "Rough surface from spray conditions"
+    ],
+    [
+     "Pinholes",
+     "Trapped air or solvent"
+    ],
+    [
+     "Blisters",
+     "Moisture, salts or contamination"
+    ]
+   ],
+   "notes": "Document the defect type, location and size."
+  },
+  {
+   "id": "c30",
+   "layout": "cards",
+   "title": "More defects",
+   "cards": [
+    [
+     "Cracking",
+     "Over-thick film or wrong overcoating"
+    ],
+    [
+     "Dry spray",
+     "Powdery coat from too much distance or heat"
+    ],
+    [
+     "Holidays",
+     "Missed areas or thin spots"
+    ],
+    [
+     "Peeling",
+     "Poor adhesion or contamination"
+    ]
+   ],
+   "notes": "Understand the cause to fix it and prevent repeats."
+  },
+  {
+   "id": "b31",
+   "layout": "bullets",
+   "title": "Edges, welds and corners",
+   "items": [
+    "Edges draw paint thin: apply stripe coats",
+    "Rough welds trap air and pits: grind smooth",
+    "Hidden corners and crevices need access or sealing",
+    "Check these areas first during inspection",
+    "Record stripe coat application"
+   ],
+   "notes": "Coating failure often begins at edges and welds."
+  },
+  {
+   "id": "s32",
+   "layout": "steps",
+   "title": "Repair of damage",
+   "steps": [
+    [
+     "Assess",
+     "Mark the damaged area and cause"
+    ],
+    [
+     "Prepare",
+     "Remove loose coating and prepare to the specified grade"
+    ],
+    [
+     "Apply",
+     "Repair coat with compatible product"
+    ],
+    [
+     "Check",
+     "Inspect, measure DFT and record"
+    ]
+   ],
+   "notes": "The repair procedure should be approved before work starts."
+  },
+  {
+   "id": "c33",
+   "layout": "cards",
+   "title": "Adhesion tests",
+   "cards": [
+    [
+     "Cross-cut (ISO 2409)",
+     "Grid cut and tape to check adhesion"
+    ],
+    [
+     "Pull-off (ISO 4624)",
+     "Dolly pulled from the coating to measure adhesion"
+    ],
+    [
+     "Destructive",
+     "Test on trial areas or panels"
+    ],
+    [
+     "Repair",
+     "Test spots must be repaired and recorded"
+    ]
+   ],
+   "notes": "Frequency and acceptance values come from the specification."
+  },
+  {
+   "id": "c34",
+   "layout": "cards",
+   "title": "Hot-dip galvanizing",
+   "cards": [
+    [
+     "What",
+     "Steel is dipped in molten zinc"
+    ],
+    [
+     "Standard",
+     "ISO 1461 for coatings on fabricated articles"
+    ],
+    [
+     "Checks",
+     "Visual, coating thickness, adhesion"
+    ],
+    [
+     "Repair",
+     "Repair damaged areas as specified"
+    ]
+   ],
+   "notes": "Check design details such as vent and drain holes before galvanizing to avoid hazards and defects."
+  },
+  {
+   "id": "b35",
+   "layout": "bullets",
+   "title": "Duplex systems and galvanized steel painting",
+   "items": [
+    "Paint over galvanizing for extra protection or colour",
+    "Surface preparation for galvanizing differs from blasting",
+    "Follow the paint maker's guidance for the zinc surface",
+    "Check compatibility of primer",
+    "Record preparation and thickness"
+   ],
+   "notes": "Wrong preparation of galvanized steel causes peeling."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 5",
+   "q": "Why apply a stripe coat to edges and welds?",
+   "a": "Because paint tends to pull thin on edges, so an extra coat gives the required film thickness where failure often starts.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — Records, hold points and acceptance",
+   "num": "06",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "t36",
+   "layout": "table",
+   "title": "Typical hold points",
+   "head": [
+    "Stage",
+    "Check"
+   ],
+   "rows": [
+    [
+     "Before blasting",
+     "Surface defects, oil, grinding"
+    ],
+    [
+     "After blasting",
+     "Grade, profile, cleanliness"
+    ],
+    [
+     "Before each coat",
+     "Conditions, previous coat, product"
+    ],
+    [
+     "After each coat",
+     "DFT, defects, curing"
+    ],
+    [
+     "Final",
+     "Total DFT, appearance, adhesion tests as required"
+    ]
+   ],
+   "notes": "Hold points are agreed in the ITP. Do not allow the next step without signed release."
+  },
+  {
+   "id": "b37",
+   "layout": "bullets",
+   "title": "Daily inspection report",
+   "items": [
+    "Date, job, location and weather",
+    "Environmental readings with instrument IDs",
+    "Surface preparation results",
+    "Paint products, batch numbers, mix records",
+    "DFT readings, defects, repairs and signatures"
+   ],
+   "notes": "A complete report allows someone to reconstruct the day."
+  },
+  {
+   "id": "c38",
+   "layout": "cards",
+   "title": "Acceptance criteria",
+   "cards": [
+    [
+     "Appearance",
+     "Even, free of runs, holidays and contamination"
+    ],
+    [
+     "Thickness",
+     "Meets minimum DFT and any maximum"
+    ],
+    [
+     "Adhesion",
+     "Meets tests where specified"
+    ],
+    [
+     "Documents",
+     "Reports and certificates complete"
+    ]
+   ],
+   "notes": "Acceptance criteria come from the project specification and standards."
+  },
+  {
+   "id": "b39",
+   "layout": "bullets",
+   "title": "Common QA/QC mistakes",
+   "items": [
+    "Releasing blasting without cleanliness checks",
+    "Painting without recording dew point",
+    "Not checking overcoat intervals",
+    "DFT readings taken only in easy spots",
+    "Missing batch numbers and mixing records"
+   ],
+   "notes": "Ask the group which of these they have seen."
+  },
+  {
+   "id": "t40",
+   "layout": "table",
+   "title": "Final coating dossier",
+   "head": [
+    "Item",
+    "Content"
+   ],
+   "rows": [
+    [
+     "Product data",
+     "Data sheets and batch certificates"
+    ],
+    [
+     "Daily reports",
+     "Environmental and process records"
+    ],
+    [
+     "Surface records",
+     "Preparation grade, profile, cleanliness"
+    ],
+    [
+     "DFT records",
+     "Readings and locations"
+    ],
+    [
+     "NCRs and repairs",
+     "With results"
+    ],
+    [
+     "Completion record",
+     "Final acceptance"
+    ]
+   ],
+   "notes": "Hand over a complete package to the client."
+  },
+  {
+   "id": "c41",
+   "layout": "cards",
+   "title": "Safety in coating work",
+   "cards": [
+    [
+     "Solvents",
+     "Flammable vapours and health hazards"
+    ],
+    [
+     "Blasting",
+     "Dust and noise; respiratory protection"
+    ],
+    [
+     "Access",
+     "Scaffolds, hoists, enclosed spaces"
+    ],
+    [
+     "Waste",
+     "Abrasive, paint and rags handled as required"
+    ]
+   ],
+   "notes": "Apply permit to work and use the safety data sheets for every product."
+  },
+  {
+   "id": "m42",
+   "layout": "statement",
+   "title": "A durable coating is the result of preparation, conditions, application and honest records",
+   "sub": "Inspect at every stage, measure instead of guess and release only when the requirement is met.",
+   "notes": "Close the course."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 6",
+   "q": "Who decides the acceptance criteria for dry film thickness?",
+   "a": "The project specification and the standards it references, not the inspector's judgement.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Ten rules to remember",
+   "items": [
+    "Check the surface before checking the paint",
+    "Prepare to the specified grade and profile",
+    "Test cleanliness: dust, salts, oil",
+    "Measure dew point and steel temperature",
+    "Follow the data sheet for mixing and recoat times",
+    "Measure wet and dry film thickness",
+    "Protect edges and welds with stripe coats",
+    "Repair defects by an approved procedure",
+    "Stop at hold points until released",
+    "Record everything with batch numbers and locations"
+   ],
+   "notes": "Read the rules together."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Coating quality is built at every step",
+   "sub": "Prepare well, apply in the right conditions, measure and record, and the coating will last.",
+   "notes": "Close the course and remind the group about the exam."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you",
+   "sub": "Open the Exam tab to take the 20-question test. You need 80% to pass.",
+   "notes": "Remind the group about the exam and the certificate of completion."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "Most coating failures start with:",
+   "o": [
+    "Poor surface preparation or wrong conditions",
+    "The colour of the paint",
+    "The brand of the brush",
+    "The driver"
+   ],
+   "a": 0,
+   "why": "Adhesion depends on preparation and conditions."
+  },
+  {
+   "part": 1,
+   "q": "Which standard series covers corrosion protection of steel structures by paint systems?",
+   "o": [
+    "ISO 17637",
+    "ISO 12944",
+    "ISO 5817",
+    "ISO 14731"
+   ],
+   "a": 1,
+   "why": "ISO 12944 is the coating systems series."
+  },
+  {
+   "part": 1,
+   "q": "A sacrificial coating such as zinc:",
+   "o": [
+    "Is always harmless",
+    "Does not protect",
+    "Corrodes in place of the steel",
+    "Is only decorative"
+   ],
+   "a": 2,
+   "why": "Zinc protects by corroding preferentially."
+  },
+  {
+   "part": 1,
+   "q": "A typical paint system has:",
+   "o": [
+    "Only one coat always",
+    "Only colour",
+    "Only varnish",
+    "Primer, intermediate and topcoat"
+   ],
+   "a": 3,
+   "why": "Layers have different functions."
+  },
+  {
+   "part": 1,
+   "q": "The product data sheet gives:",
+   "o": [
+    "Mixing, conditions, drying and recoat times",
+    "The inspector's salary",
+    "The weather forecast",
+    "The price list only"
+   ],
+   "a": 0,
+   "why": "It sets product limits."
+  },
+  {
+   "part": 1,
+   "q": "A stripe coat is applied to:",
+   "o": [
+    "Only the topcoat",
+    "Edges, welds and corners",
+    "The inside of boxes",
+    "Nothing"
+   ],
+   "a": 1,
+   "why": "These areas get thin coatings."
+  },
+  {
+   "part": 1,
+   "q": "Which document defines hold points?",
+   "o": [
+    "The invoice",
+    "The delivery note",
+    "The inspection and test plan",
+    "The brochure"
+   ],
+   "a": 2,
+   "why": "ITP defines the control points."
+  },
+  {
+   "part": 2,
+   "q": "Sa 2½ is:",
+   "o": [
+    "Light brushing",
+    "Hand cleaning only",
+    "No cleaning",
+    "Very thorough blast cleaning"
+   ],
+   "a": 3,
+   "why": "It is a grade from ISO 8501-1."
+  },
+  {
+   "part": 2,
+   "q": "ISO 8503 relates to:",
+   "o": [
+    "Surface profile (roughness)",
+    "Paint colour",
+    "Weld size",
+    "Radiography"
+   ],
+   "a": 0,
+   "why": "Surface roughness characteristics are covered."
+  },
+  {
+   "part": 2,
+   "q": "Dust on a blasted surface may be tested with:",
+   "o": [
+    "A ruler",
+    "Pressure-sensitive tape (ISO 8502-3)",
+    "A hammer",
+    "A scale"
+   ],
+   "a": 1,
+   "why": "The tape method assesses dust."
+  },
+  {
+   "part": 2,
+   "q": "Soluble salts on steel can cause:",
+   "o": [
+    "Better adhesion",
+    "Faster drying only",
+    "Blistering and rust under the coating",
+    "No effect"
+   ],
+   "a": 2,
+   "why": "Salts attract moisture under the film."
+  },
+  {
+   "part": 2,
+   "q": "Rust grade D means:",
+   "o": [
+    "Clean steel",
+    "New mill scale",
+    "Galvanized",
+    "Heavily pitted rusted surface"
+   ],
+   "a": 3,
+   "why": "Grade D is the worst starting condition."
+  },
+  {
+   "part": 2,
+   "q": "Prepared steel should be coated:",
+   "o": [
+    "Promptly, before flash rust forms",
+    "Next month",
+    "Whenever convenient",
+    "After rain"
+   ],
+   "a": 0,
+   "why": "Delays allow contamination and rust."
+  },
+  {
+   "part": 2,
+   "q": "Why round sharp edges before coating?",
+   "o": [
+    "To make them look pretty",
+    "Paint pulls thin on sharp edges",
+    "To use more paint",
+    "To change the colour"
+   ],
+   "a": 1,
+   "why": "Rounded edges hold the film better."
+  },
+  {
+   "part": 3,
+   "q": "Unless otherwise agreed, steel temperature should be above the dew point by at least:",
+   "o": [
+    "0.5 °C",
+    "10 °C",
+    "3 °C",
+    "20 °C"
+   ],
+   "a": 2,
+   "why": "ISO 8502-4 gives 3 °C as the usual margin."
+  },
+  {
+   "part": 3,
+   "q": "Relative humidity of 85 % or more is considered:",
+   "o": [
+    "Ideal",
+    "Irrelevant",
+    "Safe in all cases",
+    "Critical for painting"
+   ],
+   "a": 3,
+   "why": "Dew point is close at high humidity."
+  },
+  {
+   "part": 3,
+   "q": "Which readings are needed before painting?",
+   "o": [
+    "Air temperature, humidity, steel temperature, dew point",
+    "Only the date",
+    "Only the colour code",
+    "Only the brush size"
+   ],
+   "a": 0,
+   "why": "These determine condensation risk."
+  },
+  {
+   "part": 3,
+   "q": "Condensation on steel before coating:",
+   "o": [
+    "Improves adhesion",
+    "Traps moisture and weakens adhesion",
+    "Is harmless",
+    "Speeds curing"
+   ],
+   "a": 1,
+   "why": "Water film prevents proper bonding."
+  },
+  {
+   "part": 3,
+   "q": "Instruments for environmental readings must be:",
+   "o": [
+    "Borrowed without records",
+    "Broken",
+    "Calibrated or verified",
+    "Uncontrolled"
+   ],
+   "a": 2,
+   "why": "Accuracy matters."
+  },
+  {
+   "part": 3,
+   "q": "Rain and fog on exposed steel mean:",
+   "o": [
+    "Continue as usual",
+    "Paint faster",
+    "Use thinner",
+    "Stop external coating"
+   ],
+   "a": 3,
+   "why": "Wet surfaces cannot be coated."
+  },
+  {
+   "part": 3,
+   "q": "Environmental conditions should be measured:",
+   "o": [
+    "Before, during and when conditions change",
+    "Only once a month",
+    "Never",
+    "Only at the end"
+   ],
+   "a": 0,
+   "why": "Conditions vary during the day."
+  },
+  {
+   "part": 4,
+   "q": "Pot life is:",
+   "o": [
+    "The time to clean the pot",
+    "The time a mixed two-pack paint can be used",
+    "The paint price",
+    "The storage life"
+   ],
+   "a": 1,
+   "why": "After the pot life it should not be used."
+  },
+  {
+   "part": 4,
+   "q": "Wet film thickness is measured with:",
+   "o": [
+    "A magnet gauge",
+    "A radiograph",
+    "A comb or wheel gauge",
+    "A meter rule"
+   ],
+   "a": 2,
+   "why": "WFT gauges measure wet paint."
+  },
+  {
+   "part": 4,
+   "q": "DFT stands for:",
+   "o": [
+    "Direct film test",
+    "Double fabric thickness",
+    "Dark finish type",
+    "Dry film thickness"
+   ],
+   "a": 3,
+   "why": "It is the thickness of the dry coat."
+  },
+  {
+   "part": 4,
+   "q": "Which standard gives DFT measurement on rough surfaces?",
+   "o": [
+    "ISO 19840",
+    "ISO 9712",
+    "ISO 9001",
+    "ISO 14731"
+   ],
+   "a": 0,
+   "why": "ISO 19840 addresses DFT on rough surfaces."
+  },
+  {
+   "part": 4,
+   "q": "Overcoating after the maximum interval can cause:",
+   "o": [
+    "Better adhesion",
+    "Adhesion problems",
+    "Faster curing only",
+    "Nothing"
+   ],
+   "a": 1,
+   "why": "The data sheet limits the interval."
+  },
+  {
+   "part": 4,
+   "q": "DFT readings should be:",
+   "o": [
+    "Taken only in one spot",
+    "Estimated",
+    "Spread across areas and compared with the specification",
+    "Guessed"
+   ],
+   "a": 2,
+   "why": "Many readings give a representative result."
+  },
+  {
+   "part": 4,
+   "q": "Batch numbers of paint should be:",
+   "o": [
+    "Ignored",
+    "Thrown away",
+    "Written later from memory",
+    "Recorded for each application"
+   ],
+   "a": 3,
+   "why": "Traceability is needed for investigations."
+  },
+  {
+   "part": 4,
+   "q": "A DFT gauge must be:",
+   "o": [
+    "Calibrated on a suitable reference",
+    "Used without checking",
+    "Always set to zero",
+    "Ignored"
+   ],
+   "a": 0,
+   "why": "Calibration validates readings."
+  },
+  {
+   "part": 5,
+   "q": "Runs and sags are caused by:",
+   "o": [
+    "Too little paint only",
+    "Too much paint or poor application",
+    "Cold weather only",
+    "Dry spray"
+   ],
+   "a": 1,
+   "why": "Excess film flows."
+  },
+  {
+   "part": 5,
+   "q": "Pinholes can be caused by:",
+   "o": [
+    "Perfect technique",
+    "Correct mixing",
+    "Trapped air or solvent",
+    "Good cleaning"
+   ],
+   "a": 2,
+   "why": "Entrapped air creates holes."
+  },
+  {
+   "part": 5,
+   "q": "Pull-off adhesion testing is covered by:",
+   "o": [
+    "ISO 17637",
+    "ISO 5817",
+    "ISO 9712",
+    "ISO 4624"
+   ],
+   "a": 3,
+   "why": "ISO 4624 gives the pull-off test."
+  },
+  {
+   "part": 5,
+   "q": "Cross-cut tests are described in:",
+   "o": [
+    "ISO 2409",
+    "ISO 3834",
+    "ISO 17636",
+    "ISO 14731"
+   ],
+   "a": 0,
+   "why": "ISO 2409 is the cross-cut test."
+  },
+  {
+   "part": 5,
+   "q": "Hot-dip galvanizing of fabricated articles is covered by:",
+   "o": [
+    "ISO 8501",
+    "ISO 1461",
+    "ISO 12944-1",
+    "ISO 3834"
+   ],
+   "a": 1,
+   "why": "ISO 1461 applies to fabricated articles."
+  },
+  {
+   "part": 5,
+   "q": "Why check venting and draining of fabricated items for galvanizing?",
+   "o": [
+    "To save paint",
+    "To remove welds",
+    "To avoid hazards and defects during dipping",
+    "To change the grade"
+   ],
+   "a": 2,
+   "why": "Trapped air and liquids are dangerous."
+  },
+  {
+   "part": 5,
+   "q": "Repair of damaged coating requires:",
+   "o": [
+    "Painting over dirt",
+    "Ignoring the damage",
+    "Only a different colour",
+    "Proper preparation and compatible product"
+   ],
+   "a": 3,
+   "why": "Repairs must follow a procedure."
+  },
+  {
+   "part": 5,
+   "q": "Blisters are often caused by:",
+   "o": [
+    "Moisture or salts under the coating",
+    "Correct preparation",
+    "Dry film too low",
+    "No cause"
+   ],
+   "a": 0,
+   "why": "Contamination causes blistering."
+  },
+  {
+   "part": 6,
+   "q": "A hold point means:",
+   "o": [
+    "A rest period",
+    "Work stops until the inspector signs the release",
+    "An optional check",
+    "A price"
+   ],
+   "a": 1,
+   "why": "Hold points control critical steps."
+  },
+  {
+   "part": 6,
+   "q": "The daily inspection report should include:",
+   "o": [
+    "Only the date",
+    "Only the weather",
+    "Environmental readings, product batches and DFT readings",
+    "Nothing"
+   ],
+   "a": 2,
+   "why": "It records the day's evidence."
+  },
+  {
+   "part": 6,
+   "q": "Acceptance criteria for DFT come from:",
+   "o": [
+    "The inspector's opinion",
+    "The painter",
+    "The driver",
+    "The specification and referenced standards"
+   ],
+   "a": 3,
+   "why": "Specified criteria are used."
+  },
+  {
+   "part": 6,
+   "q": "A common QA/QC mistake is:",
+   "o": [
+    "Releasing blasting without cleanliness checks",
+    "Using hold points",
+    "Recording batches",
+    "Checking conditions"
+   ],
+   "a": 0,
+   "why": "Skipped checks cause failures."
+  },
+  {
+   "part": 6,
+   "q": "Coating work is hazardous because of:",
+   "o": [
+    "Colour only",
+    "Solvents, dust, enclosed spaces and access",
+    "Nothing",
+    "Paper"
+   ],
+   "a": 1,
+   "why": "Safety planning is required."
+  },
+  {
+   "part": 6,
+   "q": "The final coating dossier includes:",
+   "o": [
+    "Only an invoice",
+    "Only photos",
+    "Data sheets, daily reports, DFT records and NCRs",
+    "Only the brush"
+   ],
+   "a": 2,
+   "why": "It proves the work."
+  },
+  {
+   "part": 6,
+   "q": "The theme of this course is:",
+   "o": [
+    "Paint colour",
+    "Brush brand",
+    "Speed over all",
+    "Quality depends on preparation, conditions and records"
+   ],
+   "a": 3,
+   "why": "Good coatings need control at each step."
+  }
+ ]
+}

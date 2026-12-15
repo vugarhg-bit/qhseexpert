@@ -1,0 +1,1597 @@
+{
+ "slug": "management-review-kpis",
+ "code": "QE-MRV-01",
+ "title": "Management Review and KPIs",
+ "subtitle": "How to measure performance and run an effective management review under ISO 9001 clauses 9.1 and 9.3",
+ "summary": "Monitoring and measurement, KPI design, data and charts, analysis, management review inputs and outputs, preparing and running the meeting, minutes and follow-up, common problems.",
+ "duration": "2 h 00 min",
+ "status": "New",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 3,
+  "4": 4,
+  "5": 4,
+  "6": 3
+ },
+ "certSoon": true,
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Management Review and KPIs",
+   "sub": "How to measure performance and run an effective management review under ISO 9001 clauses 9.1 and 9.3",
+   "meta": "QHSE Expert · Course QE-MRV-01",
+   "notes": "Welcome the group. Ask how decisions on quality are made in the company today."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Explain what clauses 9.1 and 9.3 of ISO 9001:2015 require",
+    "Choose and define useful KPIs for processes and objectives",
+    "Collect data and present it with simple charts",
+    "Prepare the inputs and run a management review meeting",
+    "Record decisions and follow up actions"
+   ],
+   "notes": "Read the objectives aloud and ask what the group already knows."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "Monitoring and measurement",
+     "15 min"
+    ],
+    [
+     "2",
+     "Designing KPIs",
+     "20 min"
+    ],
+    [
+     "3",
+     "Data, charts and analysis",
+     "20 min"
+    ],
+    [
+     "4",
+     "Management review: inputs and outputs",
+     "20 min"
+    ],
+    [
+     "5",
+     "Preparing and running the review",
+     "20 min"
+    ],
+    [
+     "6",
+     "Follow-up, problems and audit",
+     "15 min"
+    ],
+    [
+     "Exam",
+     "20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Explain the structure: six parts, each ends with a knowledge check."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — Monitoring and measurement",
+   "num": "01",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "m1",
+   "layout": "statement",
+   "title": "What is not measured is hard to manage and hard to improve",
+   "sub": "Clause 9.1 requires the organization to determine what to monitor and measure, how, when, and how to analyse and evaluate the results.",
+   "notes": "Source: ISO 9001:2015 clause 9.1.1."
+  },
+  {
+   "id": "c2",
+   "layout": "cards",
+   "title": "Clause 9.1.1 asks four questions",
+   "cards": [
+    [
+     "What",
+     "Which items need to be monitored and measured"
+    ],
+    [
+     "How",
+     "Methods that give valid results"
+    ],
+    [
+     "When",
+     "When monitoring and measuring is carried out"
+    ],
+    [
+     "Evaluate",
+     "When results are analysed and evaluated"
+    ]
+   ],
+   "notes": "The organization must also evaluate performance and the effectiveness of the QMS and keep documented evidence."
+  },
+  {
+   "id": "b3",
+   "layout": "bullets",
+   "title": "Examples of what to measure",
+   "items": [
+    "Product and service conformity: rejection, rework, first-time pass",
+    "Process performance: cycle time, on-time delivery",
+    "Customer satisfaction and complaints",
+    "Supplier performance",
+    "Audit results and the status of corrective actions"
+   ],
+   "notes": "Choose measures linked to objectives and risks."
+  },
+  {
+   "id": "c4",
+   "layout": "cards",
+   "title": "Leading and lagging indicators",
+   "cards": [
+    [
+     "Lagging",
+     "Show results that already happened, such as complaints"
+    ],
+    [
+     "Leading",
+     "Predict results, such as overdue inspections"
+    ],
+    [
+     "Mix",
+     "Use both to manage and to learn"
+    ],
+    [
+     "Owner",
+     "Each measure has a person who can act"
+    ]
+   ],
+   "notes": "Lagging indicators tell the score. Leading indicators help change it."
+  },
+  {
+   "id": "t5",
+   "layout": "table",
+   "title": "Clause 9 structure",
+   "head": [
+    "Clause",
+    "Subject"
+   ],
+   "rows": [
+    [
+     "9.1.1",
+     "Monitoring, measurement, analysis, evaluation"
+    ],
+    [
+     "9.1.2",
+     "Customer satisfaction"
+    ],
+    [
+     "9.1.3",
+     "Analysis and evaluation"
+    ],
+    [
+     "9.2",
+     "Internal audit"
+    ],
+    [
+     "9.3",
+     "Management review"
+    ]
+   ],
+   "notes": "Management review is the top level of the performance evaluation."
+  },
+  {
+   "id": "b6",
+   "layout": "bullets",
+   "title": "Principles of good measurement",
+   "items": [
+    "Measure what matters, not what is easy",
+    "Use clear definitions: everyone calculates the same way",
+    "Collect data close to where it is generated",
+    "Keep the number of measures manageable",
+    "Use results to act, not only to report"
+   ],
+   "notes": "Too many KPIs hide the important ones."
+  },
+  {
+   "id": "c7",
+   "layout": "cards",
+   "title": "Measurement equipment and data quality",
+   "cards": [
+    [
+     "Accuracy",
+     "Instruments are suitable and calibrated"
+    ],
+    [
+     "Source",
+     "Data come from reliable records"
+    ],
+    [
+     "Timeliness",
+     "Data available in time to act"
+    ],
+    [
+     "Integrity",
+     "No manual changes without trace"
+    ]
+   ],
+   "notes": "Link to clause 7.1.5 on monitoring and measuring resources."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 1",
+   "q": "What is the difference between a leading and a lagging indicator?",
+   "a": "A lagging indicator reports a result after it happened; a leading indicator gives an early signal that helps prevent a problem.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Designing KPIs",
+   "num": "02",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "s8",
+   "layout": "steps",
+   "title": "From objective to KPI",
+   "steps": [
+    [
+     "Objective",
+     "What do we want to achieve?"
+    ],
+    [
+     "Question",
+     "How will we know we are on track?"
+    ],
+    [
+     "Measure",
+     "Choose a measure and its definition"
+    ],
+    [
+     "Target",
+     "Set a level and a review frequency"
+    ]
+   ],
+   "notes": "KPIs should flow from objectives and risks, not from the data that happens to be available."
+  },
+  {
+   "id": "c9",
+   "layout": "cards",
+   "title": "A KPI definition card",
+   "cards": [
+    [
+     "Name and purpose",
+     "What it shows and why it matters"
+    ],
+    [
+     "Formula",
+     "Exactly how it is calculated"
+    ],
+    [
+     "Data source",
+     "Where the data come from and who supplies them"
+    ],
+    [
+     "Owner, frequency, target",
+     "Who acts, how often and the goal"
+    ]
+   ],
+   "notes": "A KPI without a definition will be calculated in different ways."
+  },
+  {
+   "id": "t10",
+   "layout": "table",
+   "title": "Example KPIs by process",
+   "head": [
+    "Process",
+    "KPI example"
+   ],
+   "rows": [
+    [
+     "Sales",
+     "Quotation response time"
+    ],
+    [
+     "Production",
+     "First-time pass rate"
+    ],
+    [
+     "QC",
+     "NCR closure within agreed time"
+    ],
+    [
+     "Purchasing",
+     "Supplier on-time delivery"
+    ],
+    [
+     "HR",
+     "Training plan completion"
+    ],
+    [
+     "Customer service",
+     "Complaints per period"
+    ]
+   ],
+   "notes": "Examples only. Select KPIs that are meaningful for your processes."
+  },
+  {
+   "id": "b11",
+   "layout": "bullets",
+   "title": "Balanced set of KPIs",
+   "items": [
+    "Customer: satisfaction, complaints, delivery",
+    "Process: efficiency, rework, cycle time",
+    "People: competence, training",
+    "Supplier: performance",
+    "Improvement: actions closed, ideas implemented"
+   ],
+   "notes": "A balanced set avoids improving one area at the cost of another."
+  },
+  {
+   "id": "c12",
+   "layout": "cards",
+   "title": "Targets",
+   "cards": [
+    [
+     "Based on data",
+     "Use history and customer needs"
+    ],
+    [
+     "Realistic",
+     "A stretch but achievable"
+    ],
+    [
+     "Reviewed",
+     "Changed when conditions change"
+    ],
+    [
+     "Understood",
+     "People know what the target means"
+    ]
+   ],
+   "notes": "Targets should not be copied from other companies without checking."
+  },
+  {
+   "id": "b13",
+   "layout": "bullets",
+   "title": "Avoid bad KPIs",
+   "items": [
+    "Measures nobody can influence",
+    "Measures that encourage hiding problems",
+    "Too many measures per process",
+    "Percentages without the underlying numbers",
+    "Measures that are collected but never discussed"
+   ],
+   "notes": "If a KPI does not drive any decision, remove it."
+  },
+  {
+   "id": "t14",
+   "layout": "table",
+   "title": "KPI definition example",
+   "head": [
+    "Field",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Name",
+     "On-time delivery"
+    ],
+    [
+     "Formula",
+     "Orders delivered by the promised date / total orders delivered"
+    ],
+    [
+     "Source",
+     "ERP delivery records"
+    ],
+    [
+     "Owner / frequency",
+     "Operations manager / monthly"
+    ],
+    [
+     "Target",
+     "Set by management"
+    ]
+   ],
+   "notes": "Illustrative only."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 2",
+   "q": "Why should each KPI have a written definition?",
+   "a": "So that everyone calculates and understands it in the same way and results can be compared over time.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Data, charts and analysis",
+   "num": "03",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "s15",
+   "layout": "steps",
+   "title": "From data to decisions",
+   "steps": [
+    [
+     "Collect",
+     "Gather data as planned"
+    ],
+    [
+     "Check",
+     "Verify completeness and accuracy"
+    ],
+    [
+     "Analyse",
+     "Look at trends, causes and comparisons"
+    ],
+    [
+     "Decide",
+     "Agree actions and owners"
+    ]
+   ],
+   "notes": "Clause 9.1.3 requires analysis and evaluation of appropriate data and information."
+  },
+  {
+   "id": "c16",
+   "layout": "cards",
+   "title": "Simple charts that work",
+   "cards": [
+    [
+     "Trend line",
+     "Shows change over time"
+    ],
+    [
+     "Bar chart",
+     "Compares categories or periods"
+    ],
+    [
+     "Pareto",
+     "Shows the biggest causes first"
+    ],
+    [
+     "Table with colours",
+     "Quick status against target"
+    ]
+   ],
+   "notes": "Keep each chart simple, with a title, a target and units."
+  },
+  {
+   "id": "b17",
+   "layout": "bullets",
+   "title": "How to read a trend",
+   "items": [
+    "Compare with the target and the previous period",
+    "Look at several periods, not a single point",
+    "Note sudden jumps and ask what changed",
+    "Separate normal variation from real change",
+    "Record the explanation next to the chart"
+   ],
+   "notes": "A single bad month may be noise. A steady decline is a signal."
+  },
+  {
+   "id": "c18",
+   "layout": "cards",
+   "title": "Pareto principle",
+   "cards": [
+    [
+     "Idea",
+     "A few causes often explain most of the problems"
+    ],
+    [
+     "Method",
+     "Count by cause, sort from largest to smallest"
+    ],
+    [
+     "Use",
+     "Focus improvement on the largest causes"
+    ],
+    [
+     "Limit",
+     "Needs good categories and enough data"
+    ]
+   ],
+   "notes": "Often described as the 80/20 rule. It is a pattern, not a law."
+  },
+  {
+   "id": "b19",
+   "layout": "bullets",
+   "title": "Analysis required by clause 9.1.3",
+   "items": [
+    "Conformity of products and services",
+    "Degree of customer satisfaction",
+    "Performance and effectiveness of the QMS",
+    "Whether planning was implemented effectively",
+    "Effectiveness of actions on risks and opportunities and performance of external providers"
+   ],
+   "notes": "These are the areas where analysis should provide results; the last point also includes the need for improvements to the QMS."
+  },
+  {
+   "id": "t20",
+   "layout": "table",
+   "title": "Example monthly KPI table",
+   "head": [
+    "KPI",
+    "Target",
+    "Month",
+    "Status"
+   ],
+   "rows": [
+    [
+     "On-time delivery",
+     "Agreed",
+     "Actual value",
+     "Green / amber / red"
+    ],
+    [
+     "First-time pass",
+     "Agreed",
+     "Actual value",
+     "Green / amber / red"
+    ],
+    [
+     "Complaints",
+     "Agreed",
+     "Number",
+     "Green / amber / red"
+    ],
+    [
+     "NCR closure time",
+     "Agreed",
+     "Days",
+     "Green / amber / red"
+    ]
+   ],
+   "notes": "Use colours with a note. Colours alone do not explain causes."
+  },
+  {
+   "id": "b21",
+   "layout": "bullets",
+   "title": "Be honest with data",
+   "items": [
+    "Do not adjust numbers to look better",
+    "Explain exclusions and changes in method",
+    "Show the data behind percentages",
+    "Admit when data is missing",
+    "Use the same method over time"
+   ],
+   "notes": "Honest data builds trust and drives real improvement."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 3",
+   "q": "What does a Pareto chart help you to decide?",
+   "a": "Which causes or categories are the largest, so that improvement effort can focus on them.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Management review: inputs and outputs",
+   "num": "04",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "m22",
+   "layout": "statement",
+   "title": "Management review is where top management decides on the future of the QMS",
+   "sub": "ISO 9001 clause 9.3 requires top management to review the QMS at planned intervals to ensure its continuing suitability, adequacy, effectiveness and alignment with strategy.",
+   "notes": "Source: ISO 9001:2015 clause 9.3.1."
+  },
+  {
+   "id": "c23",
+   "layout": "cards",
+   "title": "Why management review matters",
+   "cards": [
+    [
+     "Direction",
+     "Links the QMS to strategy"
+    ],
+    [
+     "Resources",
+     "Decides what is needed"
+    ],
+    [
+     "Accountability",
+     "Top management owns results"
+    ],
+    [
+     "Evidence",
+     "Shows the system is actively led"
+    ]
+   ],
+   "notes": "Auditors often start with management review because it shows how seriously leaders take the QMS."
+  },
+  {
+   "id": "b24",
+   "layout": "bullets",
+   "title": "Inputs (9.3.2), part 1",
+   "items": [
+    "a) status of actions from previous management reviews",
+    "b) changes in external and internal issues relevant to the QMS",
+    "c) information on performance and effectiveness, including customer satisfaction and feedback",
+    "c) the extent to which quality objectives are met",
+    "c) process performance and conformity of products and services"
+   ],
+   "notes": "The inputs are listed in clause 9.3.2. Check the full text of the standard when preparing."
+  },
+  {
+   "id": "b25",
+   "layout": "bullets",
+   "title": "Inputs (9.3.2), part 2",
+   "items": [
+    "c) nonconformities and corrective actions",
+    "c) monitoring and measurement results and audit results",
+    "c) performance of external providers",
+    "d) adequacy of resources",
+    "e) effectiveness of actions taken to address risks and opportunities, and f) opportunities for improvement"
+   ],
+   "notes": "All inputs must be considered. Some will be brief if there is little to report."
+  },
+  {
+   "id": "c26",
+   "layout": "cards",
+   "title": "Outputs (9.3.3)",
+   "cards": [
+    [
+     "Improvement",
+     "Decisions on opportunities for improvement"
+    ],
+    [
+     "QMS changes",
+     "Any need for changes to the system"
+    ],
+    [
+     "Resources",
+     "Decisions on resource needs"
+    ],
+    [
+     "Records",
+     "Documented evidence of the results"
+    ]
+   ],
+   "notes": "The outputs show decisions, not only discussion."
+  },
+  {
+   "id": "t27",
+   "layout": "table",
+   "title": "Input checklist for the meeting",
+   "head": [
+    "Input",
+    "Source"
+   ],
+   "rows": [
+    [
+     "Actions status",
+     "Previous minutes"
+    ],
+    [
+     "Context changes",
+     "Management and process owners"
+    ],
+    [
+     "Customer satisfaction",
+     "Surveys, complaints"
+    ],
+    [
+     "Objectives and KPIs",
+     "KPI report"
+    ],
+    [
+     "NCR and CAPA",
+     "NCR register"
+    ],
+    [
+     "Audits and suppliers",
+     "Audit reports and scorecards"
+    ]
+   ],
+   "notes": "A single template with these headings simplifies the preparation."
+  },
+  {
+   "id": "b28",
+   "layout": "bullets",
+   "title": "Frequency and participants",
+   "items": [
+    "The standard says at planned intervals; the organization decides",
+    "Many companies hold the review at least once a year, with interim reviews",
+    "Top management must take part",
+    "Invite process owners for their topics",
+    "Prepare in advance so the meeting is for decisions"
+   ],
+   "notes": "Choose a frequency that allows real action. Annual reviews alone are often too late."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 4",
+   "q": "Name three outputs of a management review.",
+   "a": "Opportunities for improvement, any need for changes to the QMS, and resource needs.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Preparing and running the review",
+   "num": "05",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "s29",
+   "layout": "steps",
+   "title": "Preparation timeline",
+   "steps": [
+    [
+     "Plan",
+     "Set date, participants and agenda"
+    ],
+    [
+     "Collect",
+     "Gather inputs from process owners"
+    ],
+    [
+     "Summarise",
+     "Prepare a short report with charts"
+    ],
+    [
+     "Send",
+     "Distribute before the meeting"
+    ]
+   ],
+   "notes": "A concise pre-read of a few pages is better than long slides read aloud."
+  },
+  {
+   "id": "b30",
+   "layout": "bullets",
+   "title": "A practical agenda",
+   "items": [
+    "Review actions from the previous meeting",
+    "Context changes and risks",
+    "Customer feedback, objectives and KPIs",
+    "Audits, nonconformities and suppliers",
+    "Resources, improvements and decisions"
+   ],
+   "notes": "Allocate time to decisions, not only to presentations."
+  },
+  {
+   "id": "c31",
+   "layout": "cards",
+   "title": "Roles in the meeting",
+   "cards": [
+    [
+     "Chair",
+     "Top management leads and decides"
+    ],
+    [
+     "Quality manager",
+     "Presents the system performance"
+    ],
+    [
+     "Process owners",
+     "Report on their results and risks"
+    ],
+    [
+     "Secretary",
+     "Records decisions and actions"
+    ]
+   ],
+   "notes": "The chair should ask questions and challenge, not only listen."
+  },
+  {
+   "id": "b32",
+   "layout": "bullets",
+   "title": "Good questions for top management",
+   "items": [
+    "Are we meeting our objectives? If not, why?",
+    "What is the customer telling us?",
+    "Which risks are rising?",
+    "Do we have the resources to deliver?",
+    "What should we change or improve?"
+   ],
+   "notes": "Make sure each question leads to an owner and a date."
+  },
+  {
+   "id": "t33",
+   "layout": "table",
+   "title": "Minutes: what to record",
+   "head": [
+    "Item",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Date and attendees",
+     "Who was present"
+    ],
+    [
+     "Inputs reviewed",
+     "Reference to the documents"
+    ],
+    [
+     "Decisions",
+     "Clear statements"
+    ],
+    [
+     "Actions",
+     "What, owner, due date"
+    ],
+    [
+     "Resources",
+     "Approved or declined"
+    ],
+    [
+     "Next review",
+     "Date"
+    ]
+   ],
+   "notes": "Minutes are the documented evidence required by clause 9.3.3."
+  },
+  {
+   "id": "c34",
+   "layout": "cards",
+   "title": "Writing good actions",
+   "cards": [
+    [
+     "Specific",
+     "Clear outcome, not a vague wish"
+    ],
+    [
+     "Owner",
+     "One named person"
+    ],
+    [
+     "Date",
+     "A realistic deadline"
+    ],
+    [
+     "Check",
+     "How completion will be verified"
+    ]
+   ],
+   "notes": "Actions without owners or dates do not get done."
+  },
+  {
+   "id": "b35",
+   "layout": "bullets",
+   "title": "Online and combined meetings",
+   "items": [
+    "Share the pre-read in advance",
+    "Record decisions in the minutes the same day",
+    "Make sure all participants can see the data",
+    "Do not skip the meeting because of schedules",
+    "Keep the focus on decisions"
+   ],
+   "notes": "Remote meetings are acceptable if top management is truly involved."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 5",
+   "q": "Why is a pre-read useful for a management review?",
+   "a": "Participants arrive prepared, so the time can be used for discussion and decisions instead of presentation.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — Follow-up, problems and audit",
+   "num": "06",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "s36",
+   "layout": "steps",
+   "title": "Follow-up of actions",
+   "steps": [
+    [
+     "Register",
+     "Enter actions in an action log"
+    ],
+    [
+     "Remind",
+     "Check progress at set intervals"
+    ],
+    [
+     "Report",
+     "Show status in the next review"
+    ],
+    [
+     "Close",
+     "Verify effectiveness and record"
+    ]
+   ],
+   "notes": "Clause 9.3.2 a) makes the status of previous actions the first input."
+  },
+  {
+   "id": "c37",
+   "layout": "cards",
+   "title": "Linking review to the rest of the QMS",
+   "cards": [
+    [
+     "Objectives",
+     "Adjust targets or plans"
+    ],
+    [
+     "Risks",
+     "Update the risk assessment"
+    ],
+    [
+     "Resources",
+     "Provide budget, people, equipment"
+    ],
+    [
+     "Policy",
+     "Check it still fits strategy"
+    ]
+   ],
+   "notes": "Management review should change something in the organization, not just file a report."
+  },
+  {
+   "id": "b38",
+   "layout": "bullets",
+   "title": "Common problems",
+   "items": [
+    "Review held only before the audit",
+    "Top management absent",
+    "Only the quality manager speaks",
+    "Inputs incomplete or very late",
+    "Minutes show no decisions, no owners"
+   ],
+   "notes": "Ask the group which of these appears in their company."
+  },
+  {
+   "id": "b39",
+   "layout": "bullets",
+   "title": "What auditors look for",
+   "items": [
+    "Evidence that all required inputs were reviewed",
+    "Evidence of top management involvement",
+    "Decisions on improvement, changes and resources",
+    "Follow-up of previous actions",
+    "Link to objectives, risks and strategy"
+   ],
+   "notes": "They may ask top management to explain results in their own words."
+  },
+  {
+   "id": "t40",
+   "layout": "table",
+   "title": "Audit questions you may be asked",
+   "head": [
+    "Question",
+    "Evidence"
+   ],
+   "rows": [
+    [
+     "When was the last review?",
+     "Minutes and date"
+    ],
+    [
+     "Who attended?",
+     "Attendance list"
+    ],
+    [
+     "What did you decide?",
+     "Outputs and actions"
+    ],
+    [
+     "What happened to last year's actions?",
+     "Action log"
+    ],
+    [
+     "How are KPIs reviewed?",
+     "KPI reports"
+    ]
+   ],
+   "notes": "Prepare examples in advance."
+  },
+  {
+   "id": "b41",
+   "layout": "bullets",
+   "title": "Improving the review itself",
+   "items": [
+    "Ask participants whether it was useful",
+    "Shorten reports; use charts instead of long text",
+    "Hold shorter reviews more often",
+    "Track closure rate of actions",
+    "Align with the company business review where possible"
+   ],
+   "notes": "Combine QMS review with business meetings if all inputs are covered and records are kept."
+  },
+  {
+   "id": "m42",
+   "layout": "statement",
+   "title": "Management review turns data into decisions",
+   "sub": "Measure the right things, present them clearly, decide, assign actions and follow through.",
+   "notes": "Close the course."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 6",
+   "q": "What should be the first item reviewed at the next management review?",
+   "a": "The status of actions decided at previous management reviews.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Ten rules to remember",
+   "items": [
+    "Measure what matters to customers and processes",
+    "Define every KPI clearly",
+    "Give each KPI an owner and a target",
+    "Show data honestly, with trends and causes",
+    "Prepare inputs before the review",
+    "Involve top management personally",
+    "Record decisions, resources and actions",
+    "Give every action an owner and a date",
+    "Follow up actions at the next review",
+    "Use review results to improve the QMS"
+   ],
+   "notes": "Read the rules together."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Good KPIs and a good review keep the QMS aimed at results",
+   "sub": "Honest data, clear decisions and consistent follow-up make the system better each cycle.",
+   "notes": "Close the course and remind the group about the exam."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you",
+   "sub": "Open the Exam tab to take the 20-question test. You need 80% to pass.",
+   "notes": "Remind the group about the exam and the certificate of completion."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "Clause 9.1.1 requires the organization to determine:",
+   "o": [
+    "What, how and when to monitor, measure, analyse and evaluate",
+    "Only the price",
+    "Only who is the auditor",
+    "Only the number of employees"
+   ],
+   "a": 0,
+   "why": "These are the points of clause 9.1.1."
+  },
+  {
+   "part": 1,
+   "q": "A lagging indicator:",
+   "o": [
+    "Predicts the future",
+    "Reports a result after it has happened",
+    "Measures only suppliers",
+    "Replaces the audit"
+   ],
+   "a": 1,
+   "why": "Lagging indicators measure results already achieved."
+  },
+  {
+   "part": 1,
+   "q": "A leading indicator:",
+   "o": [
+    "Is always a customer complaint",
+    "Is never useful",
+    "Gives an early signal that helps prevent problems",
+    "Is a policy"
+   ],
+   "a": 2,
+   "why": "Leading indicators help act before results suffer."
+  },
+  {
+   "part": 1,
+   "q": "Measurement data should be:",
+   "o": [
+    "Estimated freely",
+    "Changed to look better",
+    "Collected once a decade",
+    "Reliable and timely"
+   ],
+   "a": 3,
+   "why": "Data quality supports decisions."
+  },
+  {
+   "part": 1,
+   "q": "Which clause covers management review?",
+   "o": [
+    "9.3",
+    "7.5",
+    "8.4",
+    "10.3"
+   ],
+   "a": 0,
+   "why": "Clause 9.3 covers management review."
+  },
+  {
+   "part": 1,
+   "q": "Too many KPIs:",
+   "o": [
+    "Always help",
+    "Hide the important ones",
+    "Reduce data",
+    "Are required by ISO"
+   ],
+   "a": 1,
+   "why": "Focus on a manageable set."
+  },
+  {
+   "part": 1,
+   "q": "Monitoring equipment used for measures should be:",
+   "o": [
+    "Always new",
+    "Uncontrolled",
+    "Suitable and calibrated or verified",
+    "Owned by customers"
+   ],
+   "a": 2,
+   "why": "Clause 7.1.5 covers monitoring and measuring resources."
+  },
+  {
+   "part": 2,
+   "q": "KPIs should be derived from:",
+   "o": [
+    "Whatever data is easiest",
+    "Competitors only",
+    "The auditor's choice",
+    "Objectives, risks and process needs"
+   ],
+   "a": 3,
+   "why": "Link KPIs to what the organization wants to achieve."
+  },
+  {
+   "part": 2,
+   "q": "A KPI definition should include:",
+   "o": [
+    "Formula, data source, owner, frequency and target",
+    "Only a name",
+    "Only a colour",
+    "Only a logo"
+   ],
+   "a": 0,
+   "why": "A definition ensures consistent calculation."
+  },
+  {
+   "part": 2,
+   "q": "Which is an example of a process KPI?",
+   "o": [
+    "Number of chairs",
+    "First-time pass rate",
+    "Name of the CEO",
+    "The color of the building"
+   ],
+   "a": 1,
+   "why": "It measures process effectiveness."
+  },
+  {
+   "part": 2,
+   "q": "A balanced set of KPIs covers:",
+   "o": [
+    "Only costs",
+    "Only complaints",
+    "Customers, processes, people, suppliers and improvement",
+    "Only audits"
+   ],
+   "a": 2,
+   "why": "Balance avoids optimizing one area at the cost of others."
+  },
+  {
+   "part": 2,
+   "q": "A target should be:",
+   "o": [
+    "Random",
+    "Set once and never reviewed",
+    "The same as a competitor's",
+    "Based on data and realistic"
+   ],
+   "a": 3,
+   "why": "Targets need a basis and review."
+  },
+  {
+   "part": 2,
+   "q": "A bad KPI is one that:",
+   "o": [
+    "Nobody can influence or use for decisions",
+    "Is simple and clear",
+    "Has an owner",
+    "Is reviewed monthly"
+   ],
+   "a": 0,
+   "why": "Useless measures waste effort."
+  },
+  {
+   "part": 2,
+   "q": "Who should own a KPI?",
+   "o": [
+    "A person with no authority",
+    "A person who can influence the result",
+    "An external consultant",
+    "The customer"
+   ],
+   "a": 1,
+   "why": "Ownership drives action."
+  },
+  {
+   "part": 3,
+   "q": "Which clause requires analysis and evaluation of data?",
+   "o": [
+    "4.3",
+    "5.2",
+    "9.1.3",
+    "6.3"
+   ],
+   "a": 2,
+   "why": "Clause 9.1.3 covers analysis and evaluation."
+  },
+  {
+   "part": 3,
+   "q": "A Pareto chart shows:",
+   "o": [
+    "Time zones",
+    "Salary levels",
+    "Supplier addresses",
+    "Largest causes first"
+   ],
+   "a": 3,
+   "why": "Pareto helps prioritize."
+  },
+  {
+   "part": 3,
+   "q": "A trend should be assessed by looking at:",
+   "o": [
+    "Several periods, not a single point",
+    "A single day only",
+    "Only the best month",
+    "Only the worst month"
+   ],
+   "a": 0,
+   "why": "Trends need more than one point."
+  },
+  {
+   "part": 3,
+   "q": "A chart should include:",
+   "o": [
+    "Only colours",
+    "Title, units and target",
+    "Nothing",
+    "A joke"
+   ],
+   "a": 1,
+   "why": "Clear labelling helps interpretation."
+  },
+  {
+   "part": 3,
+   "q": "Which practice damages trust in data?",
+   "o": [
+    "Showing underlying numbers",
+    "Using the same method over time",
+    "Adjusting numbers to look better",
+    "Admitting missing data"
+   ],
+   "a": 2,
+   "why": "Honest data is essential."
+  },
+  {
+   "part": 3,
+   "q": "Analysis under 9.1.3 includes:",
+   "o": [
+    "Only the weather",
+    "Only holiday plans",
+    "Nothing",
+    "Customer satisfaction and performance of external providers"
+   ],
+   "a": 3,
+   "why": "These are listed areas of analysis."
+  },
+  {
+   "part": 3,
+   "q": "A colour status (green, amber, red) should be accompanied by:",
+   "o": [
+    "An explanation of causes and actions",
+    "Nothing",
+    "A secret code",
+    "A price"
+   ],
+   "a": 0,
+   "why": "Colours alone do not explain."
+  },
+  {
+   "part": 4,
+   "q": "Management review must be carried out:",
+   "o": [
+    "By the auditor",
+    "By top management at planned intervals",
+    "Only by the quality manager alone",
+    "Never"
+   ],
+   "a": 1,
+   "why": "Clause 9.3.1 assigns the review to top management."
+  },
+  {
+   "part": 4,
+   "q": "The first input in 9.3.2 is:",
+   "o": [
+    "Staff birthdays",
+    "Price list",
+    "Status of actions from previous reviews",
+    "The weather"
+   ],
+   "a": 2,
+   "why": "Previous actions come first."
+  },
+  {
+   "part": 4,
+   "q": "Which is an output of management review?",
+   "o": [
+    "A new colour for the logo",
+    "The auditor's name",
+    "A holiday calendar",
+    "Decisions on resource needs"
+   ],
+   "a": 3,
+   "why": "Outputs include improvement, QMS changes and resources."
+  },
+  {
+   "part": 4,
+   "q": "Management review must consider:",
+   "o": [
+    "Changes in external and internal issues",
+    "Only internal gossip",
+    "Only prices",
+    "Nothing external"
+   ],
+   "a": 0,
+   "why": "Context changes are an input."
+  },
+  {
+   "part": 4,
+   "q": "Evidence of management review should be:",
+   "o": [
+    "Destroyed",
+    "Retained as documented information",
+    "Never recorded",
+    "Only verbal"
+   ],
+   "a": 1,
+   "why": "Clause 9.3.3 requires documented evidence."
+  },
+  {
+   "part": 4,
+   "q": "Which is an input about suppliers?",
+   "o": [
+    "Supplier birthdays",
+    "Supplier logos",
+    "Performance of external providers",
+    "Supplier names only"
+   ],
+   "a": 2,
+   "why": "Provider performance is listed in 9.3.2."
+  },
+  {
+   "part": 4,
+   "q": "Which is also an input?",
+   "o": [
+    "Favourite lunch",
+    "Public holidays",
+    "Fuel prices only",
+    "Adequacy of resources"
+   ],
+   "a": 3,
+   "why": "Resource adequacy is an input."
+  },
+  {
+   "part": 4,
+   "q": "How often must management review be held?",
+   "o": [
+    "At planned intervals set by the organization",
+    "Every day by law",
+    "Never",
+    "Only after complaints"
+   ],
+   "a": 0,
+   "why": "The standard says planned intervals."
+  },
+  {
+   "part": 5,
+   "q": "A pre-read helps by:",
+   "o": [
+    "Replacing the meeting",
+    "Preparing participants for discussion and decisions",
+    "Hiding data",
+    "Removing minutes"
+   ],
+   "a": 1,
+   "why": "Preparation improves quality of discussion."
+  },
+  {
+   "part": 5,
+   "q": "Who should chair the review?",
+   "o": [
+    "The newest employee",
+    "An external customer",
+    "Top management",
+    "The cleaner"
+   ],
+   "a": 2,
+   "why": "Top management leads the review."
+  },
+  {
+   "part": 5,
+   "q": "A good action in minutes has:",
+   "o": [
+    "Only a topic",
+    "No date",
+    "Only a department",
+    "A specific outcome, an owner and a date"
+   ],
+   "a": 3,
+   "why": "These make follow-up possible."
+  },
+  {
+   "part": 5,
+   "q": "Minutes should record:",
+   "o": [
+    "Decisions, actions and resources",
+    "Only the lunch menu",
+    "Nothing",
+    "Only names"
+   ],
+   "a": 0,
+   "why": "These are the key outputs."
+  },
+  {
+   "part": 5,
+   "q": "If a participant cannot attend in person:",
+   "o": [
+    "The review is cancelled forever",
+    "They can join remotely if top management is truly involved",
+    "The minutes are skipped",
+    "Nobody is told"
+   ],
+   "a": 1,
+   "why": "Remote participation is acceptable."
+  },
+  {
+   "part": 5,
+   "q": "A good question for top management is:",
+   "o": [
+    "Who wants coffee?",
+    "Where is the car?",
+    "Are we meeting our objectives and if not why?",
+    "What is the weather?"
+   ],
+   "a": 2,
+   "why": "Questions should lead to decisions."
+  },
+  {
+   "part": 5,
+   "q": "Which agenda item belongs in a review?",
+   "o": [
+    "A raffle",
+    "A party plan",
+    "A jokes round",
+    "Customer feedback and objectives"
+   ],
+   "a": 3,
+   "why": "Customer and objective performance are core."
+  },
+  {
+   "part": 5,
+   "q": "Why avoid long presentations?",
+   "o": [
+    "Time is needed for decisions",
+    "They are illegal",
+    "They cost nothing",
+    "They are required"
+   ],
+   "a": 0,
+   "why": "Discussion and decisions should dominate."
+  },
+  {
+   "part": 6,
+   "q": "Follow-up of actions is done by:",
+   "o": [
+    "Memory only",
+    "An action log with owners and dates",
+    "Ignoring them",
+    "Waiting for the next audit"
+   ],
+   "a": 1,
+   "why": "A log gives visibility."
+  },
+  {
+   "part": 6,
+   "q": "A common problem is:",
+   "o": [
+    "Regular reviews",
+    "Top management involved",
+    "A review held only before the audit",
+    "Clear decisions"
+   ],
+   "a": 2,
+   "why": "Late, audit-driven reviews are weak."
+  },
+  {
+   "part": 6,
+   "q": "Auditors often check management review to see:",
+   "o": [
+    "The colour of slides",
+    "The number of pages",
+    "The food",
+    "Top management involvement and decisions"
+   ],
+   "a": 3,
+   "why": "Leadership is central to the QMS."
+  },
+  {
+   "part": 6,
+   "q": "Management review should change something when:",
+   "o": [
+    "Results or context show a need",
+    "Never",
+    "Only in January",
+    "Only in the audit"
+   ],
+   "a": 0,
+   "why": "Review exists to improve the system."
+  },
+  {
+   "part": 6,
+   "q": "What is a good way to improve the review?",
+   "o": [
+    "Make it longer",
+    "Ask participants for feedback and shorten reports",
+    "Remove decisions",
+    "Skip it"
+   ],
+   "a": 1,
+   "why": "Continuous improvement applies to the review itself."
+  },
+  {
+   "part": 6,
+   "q": "Can the QMS review be combined with a business meeting?",
+   "o": [
+    "No, never",
+    "Only on Fridays",
+    "Yes, if all required inputs are covered and records kept",
+    "Only with auditors"
+   ],
+   "a": 2,
+   "why": "Combination is acceptable if requirements are met."
+  },
+  {
+   "part": 6,
+   "q": "The purpose of management review is:",
+   "o": [
+    "To blame employees",
+    "To avoid audits",
+    "To reduce training",
+    "To keep the QMS suitable, adequate, effective and aligned with strategy"
+   ],
+   "a": 3,
+   "why": "This is the stated purpose in clause 9.3.1."
+  }
+ ]
+}

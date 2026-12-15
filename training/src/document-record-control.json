@@ -1,0 +1,1626 @@
+{
+ "slug": "document-record-control",
+ "code": "QE-DOC-01",
+ "title": "Document and Record Control",
+ "subtitle": "How to create, approve, change, store and protect documented information under ISO 9001",
+ "summary": "Documented information, document hierarchy, numbering and revisions, approval and distribution, electronic control, external documents, records, retention, change control and audit readiness.",
+ "duration": "2 h 00 min",
+ "status": "New",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 3,
+  "4": 4,
+  "5": 4,
+  "6": 3
+ },
+ "certSoon": true,
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Document and Record Control",
+   "sub": "How to create, approve, change, store and protect documented information under ISO 9001",
+   "meta": "QHSE Expert · Course QE-DOC-01",
+   "notes": "Welcome the group. Ask who has used an out-of-date form or procedure, and what happened."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Explain what documented information means in ISO 9001:2015 clause 7.5",
+    "Tell documents from records and apply the right control to each",
+    "Create, approve, revise and withdraw documents in a controlled way",
+    "Keep records legible, retrievable and protected for the required period",
+    "Find and fix typical document control findings before an audit"
+   ],
+   "notes": "Read the objectives aloud and ask what the group already knows."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "Why control documented information",
+     "15 min"
+    ],
+    [
+     "2",
+     "Document structure and content",
+     "20 min"
+    ],
+    [
+     "3",
+     "Creating, approving and changing",
+     "20 min"
+    ],
+    [
+     "4",
+     "Distribution, access and electronic control",
+     "20 min"
+    ],
+    [
+     "5",
+     "Records and retention",
+     "20 min"
+    ],
+    [
+     "6",
+     "Audits, problems and daily practice",
+     "15 min"
+    ],
+    [
+     "Exam",
+     "20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Explain the structure: six parts, each ends with a knowledge check."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — Why control documented information",
+   "num": "01",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "m1",
+   "layout": "statement",
+   "title": "Documented information is the evidence that the system exists and works",
+   "sub": "ISO 9001:2015 uses one term for documents and records: documented information that the organization must control and maintain.",
+   "notes": "Clause 7.5 covers general, creating and updating, and control of documented information."
+  },
+  {
+   "id": "c2",
+   "layout": "cards",
+   "title": "What ISO 9001 requires (clause 7.5)",
+   "cards": [
+    [
+     "7.5.1 General",
+     "Documented information required by the standard and needed for effectiveness"
+    ],
+    [
+     "7.5.2 Creating",
+     "Identification, format, review and approval"
+    ],
+    [
+     "7.5.3 Control",
+     "Availability, protection, distribution, storage, change control, retention"
+    ],
+    [
+     "Extent",
+     "Depends on size, activities, process complexity and competence"
+    ]
+   ],
+   "notes": "The organization decides how much documentation it needs. Do not copy another company's volume."
+  },
+  {
+   "id": "c3",
+   "layout": "cards",
+   "title": "Documents and records are different",
+   "cards": [
+    [
+     "Document",
+     "States how to do things: policy, procedure, instruction, form template"
+    ],
+    [
+     "Record",
+     "States what was done: a completed form, report, certificate"
+    ],
+    [
+     "Document control",
+     "Maintain and update, so people use the current version"
+    ],
+    [
+     "Record control",
+     "Keep as created, do not change; retrieve when needed"
+    ]
+   ],
+   "notes": "A blank form is a document. Once completed, it becomes a record."
+  },
+  {
+   "id": "b4",
+   "layout": "bullets",
+   "title": "What can go wrong without control",
+   "items": [
+    "Staff use an old procedure and repeat a fixed mistake",
+    "Two versions of a drawing are used in the workshop",
+    "A customer asks for a record and nobody can find it",
+    "Records are changed or lost, so evidence is not reliable",
+    "Auditors raise nonconformities for missing or outdated information"
+   ],
+   "notes": "Ask the group for a real example from their workplace."
+  },
+  {
+   "id": "t5",
+   "layout": "table",
+   "title": "Documented information required by ISO 9001 (examples)",
+   "head": [
+    "Clause",
+    "Documented information"
+   ],
+   "rows": [
+    [
+     "4.3",
+     "Scope of the QMS"
+    ],
+    [
+     "5.2",
+     "Quality policy"
+    ],
+    [
+     "6.2",
+     "Quality objectives"
+    ],
+    [
+     "7.2",
+     "Evidence of competence"
+    ],
+    [
+     "8.2 to 8.7",
+     "Results of reviews, evaluations, releases, nonconformities"
+    ],
+    [
+     "9.2 / 9.3",
+     "Audit programme, results, management review"
+    ]
+   ],
+   "notes": "This is not a complete list. Check the standard for every place where documented information is required."
+  },
+  {
+   "id": "c6",
+   "layout": "cards",
+   "title": "Who is responsible",
+   "cards": [
+    [
+     "Top management",
+     "Provides resources and sets the expectation"
+    ],
+    [
+     "Document controller",
+     "Maintains the master list and the system"
+    ],
+    [
+     "Process owners",
+     "Write, review and keep their documents current"
+    ],
+    [
+     "Every employee",
+     "Uses the current version and keeps records correctly"
+    ]
+   ],
+   "notes": "The document controller supports, but does not own, the content of everyone's documents."
+  },
+  {
+   "id": "b7",
+   "layout": "bullets",
+   "title": "Principles of good control",
+   "items": [
+    "One current version, easy to find",
+    "Clear identification: title, number, revision, date",
+    "Approval before use, and a clear record of who approved",
+    "Old versions removed from the workplace or marked obsolete",
+    "Simple rules that people really follow"
+   ],
+   "notes": "Keep the system simple. Complexity encourages shortcuts."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 1",
+   "q": "What is the difference between a document and a record?",
+   "a": "A document says how to do something and is kept current; a record shows what was done and is kept unchanged.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Document structure and content",
+   "num": "02",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "c8",
+   "layout": "cards",
+   "title": "A typical document hierarchy",
+   "cards": [
+    [
+     "Policy and manual",
+     "Direction and overview of the system"
+    ],
+    [
+     "Procedures",
+     "Who does what, when, and how processes interact"
+    ],
+    [
+     "Work instructions",
+     "Step-by-step detail for a task"
+    ],
+    [
+     "Forms and templates",
+     "Blank formats used to create records"
+    ]
+   ],
+   "notes": "ISO 9001 does not require this pyramid. Use the structure that suits your organization."
+  },
+  {
+   "id": "b9",
+   "layout": "bullets",
+   "title": "When do you need a documented procedure",
+   "items": [
+    "When the process is complex or has high risk",
+    "When untrained people could make costly mistakes",
+    "When customers or regulations require it",
+    "When consistency between people or shifts is important",
+    "Not when a short instruction or a checklist is enough"
+   ],
+   "notes": "The standard no longer lists mandatory procedures. Decide on the basis of need."
+  },
+  {
+   "id": "c10",
+   "layout": "cards",
+   "title": "Good writing",
+   "cards": [
+    [
+     "Plain language",
+     "Short sentences; active verbs; define terms"
+    ],
+    [
+     "Clear steps",
+     "Numbered, in the order of work"
+    ],
+    [
+     "Responsibility",
+     "Say who does each action by role"
+    ],
+    [
+     "Visuals",
+     "Use photos, flowcharts and tables where they help"
+    ]
+   ],
+   "notes": "If an operator cannot follow the instruction at the workstation, rewrite it."
+  },
+  {
+   "id": "t11",
+   "layout": "table",
+   "title": "Standard sections of a procedure",
+   "head": [
+    "Section",
+    "Content"
+   ],
+   "rows": [
+    [
+     "Purpose",
+     "Why the procedure exists"
+    ],
+    [
+     "Scope",
+     "Where and for whom it applies"
+    ],
+    [
+     "Definitions",
+     "Only terms that need explaining"
+    ],
+    [
+     "Responsibilities",
+     "Roles and duties"
+    ],
+    [
+     "Procedure",
+     "Steps, controls and records"
+    ],
+    [
+     "References and records",
+     "Related documents and forms"
+    ]
+   ],
+   "notes": "Keep the format consistent across documents so readers find information quickly."
+  },
+  {
+   "id": "c12",
+   "layout": "cards",
+   "title": "Identification of documents",
+   "cards": [
+    [
+     "Title",
+     "Describes the content, not only a code"
+    ],
+    [
+     "Unique number",
+     "From the company numbering rule"
+    ],
+    [
+     "Revision",
+     "Revision number or letter, and date"
+    ],
+    [
+     "Owner and approver",
+     "Names or roles"
+    ]
+   ],
+   "notes": "A header table on every document is the usual way. Use the same layout everywhere."
+  },
+  {
+   "id": "b13",
+   "layout": "bullets",
+   "title": "A simple numbering rule",
+   "items": [
+    "Type prefix, for example P for procedure, WI for work instruction, F for form",
+    "Process or department code, then a serial number",
+    "Revision shown separately from the number",
+    "Keep the rule written in the document control procedure",
+    "Do not reuse a number for a different document"
+   ],
+   "notes": "Example only: P-07-01 Rev 02. Adopt the rule that fits your company."
+  },
+  {
+   "id": "s14",
+   "layout": "steps",
+   "title": "Master list of documents",
+   "steps": [
+    [
+     "Register",
+     "Every controlled document is listed once"
+    ],
+    [
+     "Data",
+     "Number, title, revision, date, owner, location"
+    ],
+    [
+     "Update",
+     "Changed when a document is issued or withdrawn"
+    ],
+    [
+     "Check",
+     "Reviewed against the real workplace"
+    ]
+   ],
+   "notes": "The master list is the first thing auditors ask for. It must match what is really in use."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 2",
+   "q": "Why should the revision number be shown on every page of a document?",
+   "a": "So that readers can see immediately whether a page or copy belongs to the current version.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Creating, approving and changing",
+   "num": "03",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "s15",
+   "layout": "steps",
+   "title": "Lifecycle of a document",
+   "steps": [
+    [
+     "Draft",
+     "Author writes using the template"
+    ],
+    [
+     "Review",
+     "Process owner and users check content"
+    ],
+    [
+     "Approve",
+     "Authorized person approves before use"
+    ],
+    [
+     "Issue and use",
+     "Released, communicated and trained"
+    ]
+   ],
+   "notes": "Never use a document before it is approved. A draft is not a controlled document."
+  },
+  {
+   "id": "c16",
+   "layout": "cards",
+   "title": "Review before approval",
+   "cards": [
+    [
+     "Accuracy",
+     "Does it match how the work is really done?"
+    ],
+    [
+     "Completeness",
+     "Are all steps, records and responsibilities there?"
+    ],
+    [
+     "Consistency",
+     "Does it agree with other documents and requirements?"
+    ],
+    [
+     "Usability",
+     "Can the user follow it without help?"
+    ]
+   ],
+   "notes": "Ask users from the workplace to review, not only managers."
+  },
+  {
+   "id": "b17",
+   "layout": "bullets",
+   "title": "Approval",
+   "items": [
+    "Approval authority is defined by role",
+    "The approver confirms the document is adequate",
+    "Evidence: signature, electronic approval or workflow record",
+    "Approval date and revision are recorded",
+    "Changes need approval again, not only the first issue"
+   ],
+   "notes": "Electronic approval is acceptable if it is secure and traceable."
+  },
+  {
+   "id": "s18",
+   "layout": "steps",
+   "title": "Making a change",
+   "steps": [
+    [
+     "Request",
+     "Anyone can propose a change with a reason"
+    ],
+    [
+     "Assess",
+     "Check impact on other documents, training, equipment"
+    ],
+    [
+     "Approve",
+     "Authorized person accepts or rejects"
+    ],
+    [
+     "Issue",
+     "New revision released and the old one withdrawn"
+    ]
+   ],
+   "notes": "Link document change to management of change (clause 6.3) when the change affects the system."
+  },
+  {
+   "id": "t19",
+   "layout": "table",
+   "title": "Revision history",
+   "head": [
+    "Rev",
+    "Date",
+    "Change",
+    "Approved by"
+   ],
+   "rows": [
+    [
+     "00",
+     "2026-01-10",
+     "First issue",
+     "Quality manager"
+    ],
+    [
+     "01",
+     "2026-04-02",
+     "Step 5 clarified; form F-07 added",
+     "Quality manager"
+    ],
+    [
+     "02",
+     "2026-09-15",
+     "Roles updated",
+     "Quality manager"
+    ]
+   ],
+   "notes": "A revision table shows what changed and when. This example is illustrative."
+  },
+  {
+   "id": "c20",
+   "layout": "cards",
+   "title": "Communicating changes",
+   "cards": [
+    [
+     "Tell",
+     "Inform everyone who uses the document"
+    ],
+    [
+     "Train",
+     "Brief or retrain when the change affects work"
+    ],
+    [
+     "Replace",
+     "Replace printed copies at the point of use"
+    ],
+    [
+     "Verify",
+     "Check on the floor that the new version is in use"
+    ]
+   ],
+   "notes": "A new revision that nobody knows about is as bad as an old one."
+  },
+  {
+   "id": "b21",
+   "layout": "bullets",
+   "title": "Temporary changes and urgent corrections",
+   "items": [
+    "Use a defined route for urgent changes, not hand-written edits",
+    "Mark any temporary change with a start and end date",
+    "Authorized person signs the temporary change",
+    "Convert to a normal revision or withdraw it",
+    "Do not let handwritten notes replace controlled content"
+   ],
+   "notes": "Handwritten changes on controlled copies are a common audit finding."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 3",
+   "q": "A supervisor writes a correction by hand on the workshop copy of a procedure. Is this acceptable?",
+   "a": "No. Changes must go through the approved change route, and the controlled copy replaced.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Distribution, access and electronic control",
+   "num": "04",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "c22",
+   "layout": "cards",
+   "title": "Availability at the point of use",
+   "cards": [
+    [
+     "Right people",
+     "Everyone who needs the document can reach it"
+    ],
+    [
+     "Right place",
+     "At the workstation or in the system they use"
+    ],
+    [
+     "Right version",
+     "Only the current revision is available"
+    ],
+    [
+     "Right time",
+     "When the task is carried out"
+    ]
+   ],
+   "notes": "Clause 7.5.3.1: documented information is available and suitable for use, where and when needed."
+  },
+  {
+   "id": "b23",
+   "layout": "bullets",
+   "title": "Paper copies",
+   "items": [
+    "Mark printouts as controlled or uncontrolled",
+    "Print date and 'valid only on the day of printing' for uncontrolled copies",
+    "Keep a distribution list for controlled paper copies",
+    "Replace superseded copies and collect old ones",
+    "Prefer a single electronic master with limited printing"
+   ],
+   "notes": "Many companies reduce paper copies to cut the risk of obsolete versions."
+  },
+  {
+   "id": "c24",
+   "layout": "cards",
+   "title": "Electronic document control",
+   "cards": [
+    [
+     "One master",
+     "A single folder or system holds the master files"
+    ],
+    [
+     "Read-only for users",
+     "Users open a PDF or a view; only owners can edit"
+    ],
+    [
+     "Naming rule",
+     "File names follow the numbering rule"
+    ],
+    [
+     "Access rights",
+     "Roles decide who can view, edit and approve"
+    ]
+   ],
+   "notes": "Shared drives work if rules are strict. Specialised document management tools help larger companies."
+  },
+  {
+   "id": "b25",
+   "layout": "bullets",
+   "title": "Protection of documented information",
+   "items": [
+    "Protect against loss: regular backups, tested restore",
+    "Protect against unauthorised change: permissions and logs",
+    "Protect confidentiality: customer and personal data",
+    "Protect against damage for paper records: dry, clean storage",
+    "Keep protection arrangements written and checked"
+   ],
+   "notes": "Clause 7.5.3.1 b) requires adequate protection, for example from loss of confidentiality or improper use."
+  },
+  {
+   "id": "c26",
+   "layout": "cards",
+   "title": "External documents",
+   "cards": [
+    [
+     "Standards",
+     "Keep the edition required by the contract or law"
+    ],
+    [
+     "Customer documents",
+     "Drawings, specifications, instructions"
+    ],
+    [
+     "Regulations",
+     "Legal requirements that apply"
+    ],
+    [
+     "Control",
+     "Identify, list, check for updates, distribute"
+    ]
+   ],
+   "notes": "Clause 7.5.3.2 requires that documented information of external origin needed for the QMS is identified and controlled."
+  },
+  {
+   "id": "s27",
+   "layout": "steps",
+   "title": "Controlling customer drawings",
+   "steps": [
+    [
+     "Receive",
+     "Log the drawing, revision and date"
+    ],
+    [
+     "Check",
+     "Confirm it is the current issue"
+    ],
+    [
+     "Distribute",
+     "Issue to production with a controlled stamp"
+    ],
+    [
+     "Update",
+     "On a new revision, remove the old one from the workshop"
+    ]
+   ],
+   "notes": "Drawing revision errors are a frequent cause of rework in fabrication and construction."
+  },
+  {
+   "id": "b28",
+   "layout": "bullets",
+   "title": "Cloud and shared tools",
+   "items": [
+    "Use company-approved tools, not personal accounts",
+    "Set access rights by role and review them regularly",
+    "Keep version history on and know how to restore",
+    "Define what happens when someone leaves the company",
+    "Check the tool provider's terms for data location and security"
+   ],
+   "notes": "Check contract and data protection requirements before moving documents to a cloud service."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 4",
+   "q": "Why mark a printed procedure as 'uncontrolled copy' when it is printed from the system?",
+   "a": "Because it can become out of date. The reader must check the system for the current revision.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Records and retention",
+   "num": "05",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "c29",
+   "layout": "cards",
+   "title": "What a record is",
+   "cards": [
+    [
+     "Evidence",
+     "Shows results achieved or activities performed"
+    ],
+    [
+     "Created at the time",
+     "Made when the work is done, not later"
+    ],
+    [
+     "Not changed",
+     "Corrections are visible and traceable"
+    ],
+    [
+     "Retrievable",
+     "Can be found when needed"
+    ]
+   ],
+   "notes": "Examples: inspection reports, calibration certificates, training records, audit reports, NCRs."
+  },
+  {
+   "id": "b30",
+   "layout": "bullets",
+   "title": "Good record keeping",
+   "items": [
+    "Use the current form and complete all fields",
+    "Write legibly; sign or initial and date",
+    "Correct with one line through the error, initial and date",
+    "Never use correction fluid or overwrite",
+    "Do not sign for something you did not do or witness"
+   ],
+   "notes": "Signing blank or completed forms in advance is falsification. Discuss why it destroys trust."
+  },
+  {
+   "id": "t31",
+   "layout": "table",
+   "title": "Record control table (example)",
+   "head": [
+    "Record",
+    "Owner",
+    "Location",
+    "Retention"
+   ],
+   "rows": [
+    [
+     "Inspection report",
+     "QC",
+     "Project folder",
+     "As per contract"
+    ],
+    [
+     "Calibration certificate",
+     "QC",
+     "Equipment file",
+     "Life of equipment + review"
+    ],
+    [
+     "Training record",
+     "HR",
+     "Personnel file",
+     "As per law and company rule"
+    ],
+    [
+     "Audit report",
+     "Quality",
+     "Audit folder",
+     "Audit cycle + 1"
+    ],
+    [
+     "NCR",
+     "Quality",
+     "NCR register",
+     "Project close + period"
+    ]
+   ],
+   "notes": "The retention periods are examples of how to write the table. Set real periods from legal, contract and company requirements."
+  },
+  {
+   "id": "c32",
+   "layout": "cards",
+   "title": "Retention and disposal",
+   "cards": [
+    [
+     "Define",
+     "Retention period for each record type"
+    ],
+    [
+     "Legal basis",
+     "Laws, contracts, standards and customer requests"
+    ],
+    [
+     "Review",
+     "Check periodically which records can go"
+    ],
+    [
+     "Dispose",
+     "Securely, especially records with personal data"
+    ]
+   ],
+   "notes": "If you do not know the legal period, ask the legal advisor or the customer. Do not guess."
+  },
+  {
+   "id": "b33",
+   "layout": "bullets",
+   "title": "Storage and retrieval",
+   "items": [
+    "Store records where they are protected and indexed",
+    "Use project or equipment folders so records can be found quickly",
+    "Keep electronic records on backed-up systems",
+    "Digitise carefully: scans must be legible and complete",
+    "Test retrieval: pick a record and see how long it takes"
+   ],
+   "notes": "A quick retrieval test during an internal audit shows whether the system works."
+  },
+  {
+   "id": "s34",
+   "layout": "steps",
+   "title": "Correcting an error on a record",
+   "steps": [
+    [
+     "Mark",
+     "Draw a single line through the error"
+    ],
+    [
+     "Write",
+     "Enter the correct value next to it"
+    ],
+    [
+     "Sign",
+     "Initial and date the correction"
+    ],
+    [
+     "Explain",
+     "Add a short reason if the change is significant"
+    ]
+   ],
+   "notes": "Never remove the original entry. The history must stay readable."
+  },
+  {
+   "id": "c35",
+   "layout": "cards",
+   "title": "Records as evidence",
+   "cards": [
+    [
+     "Customers",
+     "Prove product conformity and traceability"
+    ],
+    [
+     "Auditors",
+     "Prove the system is implemented"
+    ],
+    [
+     "Authorities",
+     "Show legal compliance"
+    ],
+    [
+     "Learning",
+     "Help find trends and causes"
+    ]
+   ],
+   "notes": "The value of records depends on honesty and accuracy."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 5",
+   "q": "How should you correct a wrong entry on a paper inspection record?",
+   "a": "Strike it through with one line, write the correct value, then initial and date the correction.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — Audits, problems and daily practice",
+   "num": "06",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "b36",
+   "layout": "bullets",
+   "title": "Typical document control findings",
+   "items": [
+    "Obsolete documents found at the workplace",
+    "Documents without revision, date or approval",
+    "Master list not matching the documents in use",
+    "Handwritten changes on controlled documents",
+    "External documents (standards, drawings) not controlled"
+   ],
+   "notes": "Ask which of these the group has seen in the last year."
+  },
+  {
+   "id": "b37",
+   "layout": "bullets",
+   "title": "Typical record findings",
+   "items": [
+    "Blank fields or missing signatures",
+    "Records completed in advance or long after the event",
+    "Records that cannot be found for a sample requested by the auditor",
+    "No retention rule or rule not applied",
+    "Uncontrolled spreadsheets used as records without protection"
+   ],
+   "notes": "Auditors will trace one job from start to finish and ask for the records of each step."
+  },
+  {
+   "id": "s38",
+   "layout": "steps",
+   "title": "How an auditor checks document control",
+   "steps": [
+    [
+     "Ask",
+     "Show me the master list of documents"
+    ],
+    [
+     "Sample",
+     "Pick a document at the workplace"
+    ],
+    [
+     "Compare",
+     "Check revision against the master list"
+    ],
+    [
+     "Trace",
+     "Follow a record from the form to storage"
+    ]
+   ],
+   "notes": "Prepare staff by explaining that it is normal for an auditor to ask them to find the current procedure."
+  },
+  {
+   "id": "c39",
+   "layout": "cards",
+   "title": "Daily habits",
+   "cards": [
+    [
+     "Before you start",
+     "Check you have the current revision"
+    ],
+    [
+     "While working",
+     "Fill in records at the time of work"
+    ],
+    [
+     "When something changes",
+     "Tell the document owner"
+    ],
+    [
+     "At the end",
+     "Store records in the right place"
+    ]
+   ],
+   "notes": "Small habits keep the system alive between audits."
+  },
+  {
+   "id": "b40",
+   "layout": "bullets",
+   "title": "Improving your system",
+   "items": [
+    "Collect feedback from users on unclear documents",
+    "Merge duplicate documents and remove unused ones",
+    "Use templates and checklists to keep documents short",
+    "Review documents at planned intervals, not only after problems",
+    "Track metrics: number of overdue reviews, obsolete copies found"
+   ],
+   "notes": "A smaller set of clear documents beats a large unused library."
+  },
+  {
+   "id": "t41",
+   "layout": "table",
+   "title": "Quick self-check for the document controller",
+   "head": [
+    "Question",
+    "Yes / No"
+   ],
+   "rows": [
+    [
+     "Is the master list complete and current?",
+     ""
+    ],
+    [
+     "Are obsolete documents removed from the workplace?",
+     ""
+    ],
+    [
+     "Is every document approved before use?",
+     ""
+    ],
+    [
+     "Are external documents identified and current?",
+     ""
+    ],
+    [
+     "Can a sample record be found within minutes?",
+     ""
+    ],
+    [
+     "Are backups tested?",
+     ""
+    ]
+   ],
+   "notes": "Use this list before each internal audit."
+  },
+  {
+   "id": "m42",
+   "layout": "statement",
+   "title": "Good control is not paperwork for its own sake",
+   "sub": "It makes sure that everyone works from the right information and that evidence of the work can be trusted.",
+   "notes": "Link back to the purpose: the right information at the right place."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 6",
+   "q": "What is the first thing an auditor often asks to see when checking document control?",
+   "a": "The master list of controlled documents, and then a sample of documents at the workplace to compare with it.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Ten rules to remember",
+   "items": [
+    "Use only the current approved revision",
+    "Identify every document with number, revision and date",
+    "Approve before use; change through the approved route",
+    "Mark printed copies as controlled or uncontrolled",
+    "Control external documents and customer drawings",
+    "Fill in records at the time of the work",
+    "Correct errors with one line, initials and date",
+    "Keep records legible, protected and retrievable",
+    "Follow the retention rule and dispose securely",
+    "Report unclear or outdated documents"
+   ],
+   "notes": "Read the rules together."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Controlled information protects people, customers and the company",
+   "sub": "Know which version you are using, record work truthfully, and keep evidence where it can be found.",
+   "notes": "Close the course and remind the group about the exam."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you",
+   "sub": "Open the Exam tab to take the 20-question test. You need 80% to pass.",
+   "notes": "Remind the group about the exam and the certificate of completion."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "Which term does ISO 9001:2015 use for documents and records together?",
+   "o": [
+    "Documented information",
+    "Quality files",
+    "Evidence books",
+    "Manuals"
+   ],
+   "a": 0,
+   "why": "The 2015 edition uses documented information for both."
+  },
+  {
+   "part": 1,
+   "q": "Which clause covers documented information?",
+   "o": [
+    "4.1",
+    "7.5",
+    "9.2",
+    "10.3"
+   ],
+   "a": 1,
+   "why": "Clause 7.5 sets requirements for general, creating and updating, and control."
+  },
+  {
+   "part": 1,
+   "q": "A completed inspection form is:",
+   "o": [
+    "A procedure",
+    "A policy",
+    "A record",
+    "A template"
+   ],
+   "a": 2,
+   "why": "A completed form is evidence of what was done."
+  },
+  {
+   "part": 1,
+   "q": "A blank form template is:",
+   "o": [
+    "A record",
+    "An audit finding",
+    "A certificate",
+    "A document"
+   ],
+   "a": 3,
+   "why": "The template says how to record; it becomes a record when filled in."
+  },
+  {
+   "part": 1,
+   "q": "The extent of documented information depends on:",
+   "o": [
+    "Size, activities, process complexity and competence of people",
+    "The preference of the auditor",
+    "The number of managers",
+    "A fixed list in ISO 9001"
+   ],
+   "a": 0,
+   "why": "The standard leaves the extent to the organization."
+  },
+  {
+   "part": 1,
+   "q": "Who is responsible for keeping their own process documents current?",
+   "o": [
+    "Only the document controller",
+    "Process owners",
+    "Only the certification body",
+    "Only new employees"
+   ],
+   "a": 1,
+   "why": "The controller manages the system, but owners keep content current."
+  },
+  {
+   "part": 1,
+   "q": "Which is a risk of poor document control?",
+   "o": [
+    "Faster audits",
+    "Lower costs for ever",
+    "Staff use outdated instructions and repeat mistakes",
+    "Better traceability"
+   ],
+   "a": 2,
+   "why": "Uncontrolled versions cause errors and rework."
+  },
+  {
+   "part": 2,
+   "q": "Does ISO 9001:2015 require a quality manual?",
+   "o": [
+    "Yes, always",
+    "Yes, for companies above 50 staff",
+    "Yes, for manufacturing only",
+    "No, the organization decides which documented information it needs"
+   ],
+   "a": 3,
+   "why": "The 2015 edition no longer requires a manual or listed procedures."
+  },
+  {
+   "part": 2,
+   "q": "What should every controlled document show?",
+   "o": [
+    "Title, number, revision and date",
+    "Only a title",
+    "Only the author's name",
+    "A logo"
+   ],
+   "a": 0,
+   "why": "Identification enables control and traceability."
+  },
+  {
+   "part": 2,
+   "q": "A work instruction is mainly used to:",
+   "o": [
+    "Set company strategy",
+    "Give step-by-step detail for a task",
+    "List the audit programme",
+    "Replace records"
+   ],
+   "a": 1,
+   "why": "Work instructions describe how to carry out a task."
+  },
+  {
+   "part": 2,
+   "q": "The master list of documents shows:",
+   "o": [
+    "Only forms",
+    "Only old documents",
+    "Every controlled document with its current revision",
+    "The staff salary list"
+   ],
+   "a": 2,
+   "why": "It is the register of controlled documents."
+  },
+  {
+   "part": 2,
+   "q": "A good procedure is written:",
+   "o": [
+    "In complex legal text",
+    "Without responsibilities",
+    "Only by external consultants",
+    "In plain language, in the order of work, with roles"
+   ],
+   "a": 3,
+   "why": "Users must be able to follow it."
+  },
+  {
+   "part": 2,
+   "q": "Why keep the numbering rule written down?",
+   "o": [
+    "So that numbers are unique and consistent",
+    "To confuse users",
+    "To save paper",
+    "Because auditors like codes"
+   ],
+   "a": 0,
+   "why": "A rule avoids duplicates and confusion."
+  },
+  {
+   "part": 2,
+   "q": "Which is a record, not a document?",
+   "o": [
+    "A procedure template",
+    "A signed calibration certificate",
+    "A work instruction",
+    "The quality policy"
+   ],
+   "a": 1,
+   "why": "Certificates show results and are kept as records."
+  },
+  {
+   "part": 3,
+   "q": "When may a new procedure be used?",
+   "o": [
+    "As soon as it is drafted",
+    "After the next audit",
+    "After it has been approved",
+    "When the author feels ready"
+   ],
+   "a": 2,
+   "why": "Documents must be approved for adequacy before use."
+  },
+  {
+   "part": 3,
+   "q": "A change to a controlled document should:",
+   "o": [
+    "Be written by hand on the copy",
+    "Be agreed verbally",
+    "Be hidden from users",
+    "Follow the approved change route and create a new revision"
+   ],
+   "a": 3,
+   "why": "Controlled changes keep everyone on the same version."
+  },
+  {
+   "part": 3,
+   "q": "What should happen after a new revision is issued?",
+   "o": [
+    "Old copies are withdrawn and users informed",
+    "Nothing",
+    "Old copies are kept on the shelf",
+    "Only the author is told"
+   ],
+   "a": 0,
+   "why": "Obsolete versions must not be used by mistake."
+  },
+  {
+   "part": 3,
+   "q": "A revision history table shows:",
+   "o": [
+    "Only the current date",
+    "What changed, when and who approved",
+    "Staff attendance",
+    "The price"
+   ],
+   "a": 1,
+   "why": "It records the evolution of the document."
+  },
+  {
+   "part": 3,
+   "q": "A temporary change should be:",
+   "o": [
+    "Handwritten by anyone",
+    "Undocumented",
+    "Authorized, dated and time-limited",
+    "Permanent by default"
+   ],
+   "a": 2,
+   "why": "Temporary changes need control and an end date."
+  },
+  {
+   "part": 3,
+   "q": "Who should review a work instruction before approval?",
+   "o": [
+    "Nobody",
+    "Only the auditor",
+    "Only the customer",
+    "People who use it, plus the process owner"
+   ],
+   "a": 3,
+   "why": "Users find practical errors."
+  },
+  {
+   "part": 3,
+   "q": "Why train staff when a document changes?",
+   "o": [
+    "So they apply the new requirements",
+    "To fill time",
+    "For the auditor only",
+    "It is not needed"
+   ],
+   "a": 0,
+   "why": "A change in work method requires awareness."
+  },
+  {
+   "part": 4,
+   "q": "Clause 7.5.3.1 requires documented information to be:",
+   "o": [
+    "Hidden",
+    "Available and suitable for use where and when needed",
+    "Only on paper",
+    "Only in the manager's office"
+   ],
+   "a": 1,
+   "why": "Availability at the point of use is required."
+  },
+  {
+   "part": 4,
+   "q": "A printed copy of a procedure from the system is usually:",
+   "o": [
+    "Always controlled",
+    "A record",
+    "Uncontrolled and valid only on the date printed",
+    "A policy"
+   ],
+   "a": 2,
+   "why": "Printed copies can become obsolete."
+  },
+  {
+   "part": 4,
+   "q": "An electronic master document should be editable by:",
+   "o": [
+    "Everyone",
+    "Visitors",
+    "Nobody",
+    "Authorized owners only"
+   ],
+   "a": 3,
+   "why": "Access rights protect against improper changes."
+  },
+  {
+   "part": 4,
+   "q": "External documents such as standards and customer drawings should be:",
+   "o": [
+    "Identified and controlled",
+    "Ignored",
+    "Kept in personal folders",
+    "Updated yearly only"
+   ],
+   "a": 0,
+   "why": "Clause 7.5.3.2 covers documented information of external origin."
+  },
+  {
+   "part": 4,
+   "q": "A customer issues a new revision of a drawing. You should:",
+   "o": [
+    "Keep both",
+    "Replace the old drawing in the workshop and inform users",
+    "Wait for the next audit",
+    "Use the older drawing"
+   ],
+   "a": 1,
+   "why": "Using an obsolete drawing causes rework."
+  },
+  {
+   "part": 4,
+   "q": "Which is a protection measure for electronic documents?",
+   "o": [
+    "Sharing one password",
+    "Storing only on a USB stick",
+    "Regular backups with tested restore",
+    "Disabling access logs"
+   ],
+   "a": 2,
+   "why": "Backups protect against loss."
+  },
+  {
+   "part": 4,
+   "q": "Which is a good practice for cloud tools?",
+   "o": [
+    "Use personal accounts",
+    "Share links with anyone",
+    "Disable version history",
+    "Use approved company tools with role-based access"
+   ],
+   "a": 3,
+   "why": "Company tools can be controlled and protected."
+  },
+  {
+   "part": 4,
+   "q": "The aim of access rights is to:",
+   "o": [
+    "Allow the right people to view, edit and approve",
+    "Block all users",
+    "Remove records",
+    "Increase paperwork"
+   ],
+   "a": 0,
+   "why": "Roles define who can do what."
+  },
+  {
+   "part": 5,
+   "q": "A record should normally be:",
+   "o": [
+    "Completed days later from memory",
+    "Created at the time of the work and not altered",
+    "Changed freely",
+    "Signed in advance"
+   ],
+   "a": 1,
+   "why": "Contemporaneous records are reliable."
+  },
+  {
+   "part": 5,
+   "q": "How is an error on a paper record corrected?",
+   "o": [
+    "Correction fluid",
+    "Tearing the page",
+    "One line through it, correct entry, initials and date",
+    "Overwriting"
+   ],
+   "a": 2,
+   "why": "The original must remain legible."
+  },
+  {
+   "part": 5,
+   "q": "Who decides retention periods?",
+   "o": [
+    "The courier",
+    "Any employee",
+    "The printer supplier",
+    "The organization, based on law, contracts and requirements"
+   ],
+   "a": 3,
+   "why": "Legal and contractual requirements drive retention."
+  },
+  {
+   "part": 5,
+   "q": "Signing a form for an inspection that was not done is:",
+   "o": [
+    "Falsification",
+    "A time saver",
+    "A normal practice",
+    "Allowed with the manager's consent"
+   ],
+   "a": 0,
+   "why": "Records must be truthful."
+  },
+  {
+   "part": 5,
+   "q": "Why test retrieval of records?",
+   "o": [
+    "To delete them",
+    "To check that records can be found quickly",
+    "To please the printer",
+    "To avoid audits"
+   ],
+   "a": 1,
+   "why": "Finding a record is part of control."
+  },
+  {
+   "part": 5,
+   "q": "What should happen to records with personal data at the end of retention?",
+   "o": [
+    "Be left in open boxes",
+    "Be posted on notice boards",
+    "Be disposed of securely",
+    "Be copied to personal devices"
+   ],
+   "a": 2,
+   "why": "Secure disposal protects confidentiality."
+  },
+  {
+   "part": 5,
+   "q": "Which is an example of a record?",
+   "o": [
+    "A procedure",
+    "A template",
+    "A policy statement",
+    "An audit report"
+   ],
+   "a": 3,
+   "why": "Audit reports show results."
+  },
+  {
+   "part": 5,
+   "q": "Why are records important to customers?",
+   "o": [
+    "They prove conformity and traceability",
+    "They are decorative",
+    "They replace products",
+    "They save money in all cases"
+   ],
+   "a": 0,
+   "why": "Customers rely on records as evidence."
+  },
+  {
+   "part": 6,
+   "q": "Which is a typical document control finding?",
+   "o": [
+    "Too many safe records",
+    "Obsolete documents found at the workplace",
+    "A tidy master list",
+    "Training completed"
+   ],
+   "a": 1,
+   "why": "Obsolete versions in use are a frequent finding."
+  },
+  {
+   "part": 6,
+   "q": "How does an auditor often check document control?",
+   "o": [
+    "Counts the staff",
+    "Reviews the price list",
+    "Compares a document at the workplace with the master list",
+    "Skips the workplace"
+   ],
+   "a": 2,
+   "why": "The check shows whether the system reflects reality."
+  },
+  {
+   "part": 6,
+   "q": "Which habit helps most in daily work?",
+   "o": [
+    "Keep old copies as a backup",
+    "Write notes on controlled copies",
+    "Share documents by personal messenger",
+    "Check you have the current revision before starting"
+   ],
+   "a": 3,
+   "why": "The current revision prevents errors."
+  },
+  {
+   "part": 6,
+   "q": "A good way to improve documents is to:",
+   "o": [
+    "Collect user feedback and remove unused documents",
+    "Add more documents every month",
+    "Hide complaints",
+    "Avoid revision"
+   ],
+   "a": 0,
+   "why": "Simple, useful documents are used."
+  },
+  {
+   "part": 6,
+   "q": "Which is a record finding?",
+   "o": [
+    "A legible form",
+    "Missing signatures or blank fields",
+    "A retrievable file",
+    "A retention rule"
+   ],
+   "a": 1,
+   "why": "Incomplete records weaken evidence."
+  },
+  {
+   "part": 6,
+   "q": "A master list that does not match the documents in use shows:",
+   "o": [
+    "The company is perfect",
+    "The auditor is wrong",
+    "The document control system is not working",
+    "Nothing"
+   ],
+   "a": 2,
+   "why": "Registers must reflect reality."
+  },
+  {
+   "part": 6,
+   "q": "What is the purpose of document and record control?",
+   "o": [
+    "More paperwork",
+    "Staff supervision",
+    "Reducing training",
+    "Right information at the right place and trustworthy evidence"
+   ],
+   "a": 3,
+   "why": "Control supports effective, reliable work."
+  }
+ ]
+}

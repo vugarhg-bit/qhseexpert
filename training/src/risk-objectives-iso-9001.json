@@ -1,0 +1,1639 @@
+{
+ "slug": "risk-objectives-iso-9001",
+ "code": "QE-RBT-01",
+ "title": "Risk and Quality Objectives",
+ "subtitle": "How to identify risks and opportunities and set measurable objectives under ISO 9001:2015",
+ "summary": "Risk-based thinking, context and interested parties, identifying and rating risks, treatment and integration, opportunities, quality objectives, KPIs, planning to achieve them and review.",
+ "duration": "2 h 00 min",
+ "status": "New",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 3,
+  "4": 4,
+  "5": 4,
+  "6": 3
+ },
+ "certSoon": true,
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Risk and Quality Objectives",
+   "sub": "How to identify risks and opportunities and set measurable objectives under ISO 9001:2015",
+   "meta": "QHSE Expert · Course QE-RBT-01",
+   "notes": "Welcome the group. Ask what 'risk' means to them in their daily work."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Explain risk-based thinking and where it appears in ISO 9001:2015",
+    "Identify risks and opportunities linked to context and processes",
+    "Rate risks and choose proportionate actions",
+    "Write quality objectives that are measurable and consistent with the policy",
+    "Plan, monitor and review actions and objectives"
+   ],
+   "notes": "Read the objectives aloud and ask what the group already knows."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "Risk-based thinking in ISO 9001",
+     "15 min"
+    ],
+    [
+     "2",
+     "Context and interested parties",
+     "20 min"
+    ],
+    [
+     "3",
+     "Identifying and rating risks",
+     "20 min"
+    ],
+    [
+     "4",
+     "Treating risks and using opportunities",
+     "20 min"
+    ],
+    [
+     "5",
+     "Quality objectives and KPIs",
+     "20 min"
+    ],
+    [
+     "6",
+     "Monitoring, review and common problems",
+     "15 min"
+    ],
+    [
+     "Exam",
+     "20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Explain the structure: six parts, each ends with a knowledge check."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — Risk-based thinking in ISO 9001",
+   "num": "01",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "m1",
+   "layout": "statement",
+   "title": "Risk is the effect of uncertainty on the results you want",
+   "sub": "In ISO 9000, risk means the effect of uncertainty. It can be negative or positive; positive effects create opportunities.",
+   "notes": "Definition follows ISO 9000:2015. Many people think of risk only as danger, which is too narrow."
+  },
+  {
+   "id": "c2",
+   "layout": "cards",
+   "title": "Where risk appears in ISO 9001:2015",
+   "cards": [
+    [
+     "Clause 4",
+     "Risks linked to context and processes"
+    ],
+    [
+     "Clause 5",
+     "Leaders promote risk-based thinking"
+    ],
+    [
+     "Clause 6.1",
+     "Actions to address risks and opportunities"
+    ],
+    [
+     "Clauses 8 to 10",
+     "Operational control, evaluation and improvement"
+    ]
+   ],
+   "notes": "The 2015 edition replaced the separate preventive action requirement with risk-based thinking across the system."
+  },
+  {
+   "id": "b3",
+   "layout": "bullets",
+   "title": "What the standard does and does not require",
+   "items": [
+    "It requires planning actions to address risks and opportunities",
+    "It does not require a formal risk management process",
+    "It does not require a documented risk register",
+    "Actions must be proportionate to the effect on conformity",
+    "The organization decides the method"
+   ],
+   "notes": "Clause 6.1 note: options can include avoiding risk, taking risk to pursue an opportunity, removing the source, changing likelihood or consequences, sharing or retaining risk."
+  },
+  {
+   "id": "c4",
+   "layout": "cards",
+   "title": "Why do it",
+   "cards": [
+    [
+     "Prevent problems",
+     "Think before things go wrong"
+    ],
+    [
+     "Meet customer needs",
+     "Protect delivery, quality and trust"
+    ],
+    [
+     "Use opportunities",
+     "Improve and innovate on purpose"
+    ],
+    [
+     "Better decisions",
+     "Resources go where the risk is highest"
+    ]
+   ],
+   "notes": "Risk-based thinking is part of everyday management, not a separate paper exercise."
+  },
+  {
+   "id": "t5",
+   "layout": "table",
+   "title": "Risk-based thinking versus risk management",
+   "head": [
+    "Topic",
+    "ISO 9001",
+    "ISO 31000"
+   ],
+   "rows": [
+    [
+     "Purpose",
+     "Confidence in QMS outcomes",
+     "General risk management guidance"
+    ],
+    [
+     "Formality",
+     "Organization decides",
+     "Structured framework and process"
+    ],
+    [
+     "Documents",
+     "Not mandated",
+     "Recommended records"
+    ],
+    [
+     "Use",
+     "Requirement for QMS",
+     "Guidance, not certifiable"
+    ]
+   ],
+   "notes": "ISO 31000 is a useful guideline if the organization wants a more formal approach."
+  },
+  {
+   "id": "b6",
+   "layout": "bullets",
+   "title": "Risk language",
+   "items": [
+    "Hazard or cause: what could trigger the event",
+    "Event: what could happen",
+    "Consequence: the effect on objectives",
+    "Likelihood: how probable it is",
+    "Control: what already reduces the risk"
+   ],
+   "notes": "Use one simple format: because of cause, event, which leads to consequence."
+  },
+  {
+   "id": "c7",
+   "layout": "cards",
+   "title": "Everyone thinks in risk",
+   "cards": [
+    [
+     "Operators",
+     "Notice and report abnormal conditions"
+    ],
+    [
+     "Supervisors",
+     "Plan work to avoid known failure points"
+    ],
+    [
+     "Managers",
+     "Choose priorities with risk in mind"
+    ],
+    [
+     "Top management",
+     "Set direction and provide resources"
+    ]
+   ],
+   "notes": "Ask each participant to name one risk in their own job."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 1",
+   "q": "Does ISO 9001:2015 require a documented risk register?",
+   "a": "No. It requires actions to address risks and opportunities, but the method and documentation are up to the organization.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Context and interested parties",
+   "num": "02",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "c8",
+   "layout": "cards",
+   "title": "Context of the organization (4.1)",
+   "cards": [
+    [
+     "External issues",
+     "Market, competition, law, economy, technology, climate"
+    ],
+    [
+     "Internal issues",
+     "Culture, people, knowledge, equipment, performance"
+    ],
+    [
+     "Intended results",
+     "What the QMS should achieve"
+    ],
+    [
+     "Review",
+     "Monitor changes in these issues"
+    ]
+   ],
+   "notes": "Context is the main source of strategic risks and opportunities."
+  },
+  {
+   "id": "b9",
+   "layout": "bullets",
+   "title": "Methods to understand context",
+   "items": [
+    "SWOT: strengths, weaknesses, opportunities, threats",
+    "PESTLE: political, economic, social, technological, legal, environmental",
+    "Customer feedback and market data",
+    "Audit, performance and incident data",
+    "Workshops with managers and process owners"
+   ],
+   "notes": "Use one method that managers will really use. Keep the output on one page."
+  },
+  {
+   "id": "t10",
+   "layout": "table",
+   "title": "Example: SWOT for a steel fabrication company (extract)",
+   "head": [
+    "Area",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Strength",
+     "Experienced welders and in-house NDT"
+    ],
+    [
+     "Weakness",
+     "Dependence on one key supplier"
+    ],
+    [
+     "Opportunity",
+     "Demand for certified structures"
+    ],
+    [
+     "Threat",
+     "Price pressure from imports"
+    ]
+   ],
+   "notes": "Illustrative only. Real SWOT must come from the company's own situation."
+  },
+  {
+   "id": "c11",
+   "layout": "cards",
+   "title": "Interested parties (4.2)",
+   "cards": [
+    [
+     "Customers",
+     "Quality, delivery, price, service"
+    ],
+    [
+     "Employees",
+     "Safe work, competence, fairness"
+    ],
+    [
+     "Suppliers",
+     "Clear requirements, fair payment"
+    ],
+    [
+     "Regulators",
+     "Legal and permit compliance"
+    ]
+   ],
+   "notes": "Relevant interested parties are those that can affect the ability to provide conforming products."
+  },
+  {
+   "id": "b12",
+   "layout": "bullets",
+   "title": "From needs to risks",
+   "items": [
+    "List relevant interested parties",
+    "Note their needs and expectations",
+    "Ask: what could prevent us from meeting them?",
+    "Record the result in a simple table",
+    "Review at least at management review"
+   ],
+   "notes": "The link between context, interested parties and risks is the core of clause 6.1."
+  },
+  {
+   "id": "c13",
+   "layout": "cards",
+   "title": "Process view of risk (4.4)",
+   "cards": [
+    [
+     "Inputs",
+     "Late or defective inputs create risk"
+    ],
+    [
+     "Activities",
+     "Weak steps, skills gaps, equipment failure"
+    ],
+    [
+     "Outputs",
+     "Nonconforming results reach the customer"
+    ],
+    [
+     "Interfaces",
+     "Handovers between departments or suppliers"
+    ]
+   ],
+   "notes": "Walk through your process map and ask where it can fail."
+  },
+  {
+   "id": "s14",
+   "layout": "steps",
+   "title": "Linking the pieces",
+   "steps": [
+    [
+     "Context",
+     "Understand issues and parties"
+    ],
+    [
+     "Risks",
+     "Identify what could affect results"
+    ],
+    [
+     "Actions",
+     "Plan responses in the processes"
+    ],
+    [
+     "Review",
+     "Check results and update"
+    ]
+   ],
+   "notes": "This sequence is the practical flow behind clauses 4 and 6."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 2",
+   "q": "Why are interested parties relevant to risk?",
+   "a": "Their needs and expectations can create risks to conformity and customer satisfaction if they are not met.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Identifying and rating risks",
+   "num": "03",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "b15",
+   "layout": "bullets",
+   "title": "Where to find risks",
+   "items": [
+    "Previous nonconformities, complaints and audit findings",
+    "Process maps and flow charts",
+    "Brainstorming with the people who do the work",
+    "Supplier performance and delivery data",
+    "Changes: new product, equipment, people, law"
+   ],
+   "notes": "Real data is better than imagination. Start with what has already gone wrong."
+  },
+  {
+   "id": "s16",
+   "layout": "steps",
+   "title": "A simple risk identification workshop",
+   "steps": [
+    [
+     "Prepare",
+     "Choose a process and bring data"
+    ],
+    [
+     "Brainstorm",
+     "List what could go wrong or be improved"
+    ],
+    [
+     "Group",
+     "Merge duplicates and clarify wording"
+    ],
+    [
+     "Select",
+     "Keep the significant ones for rating"
+    ]
+   ],
+   "notes": "Keep the workshop short and involve people from different roles."
+  },
+  {
+   "id": "c17",
+   "layout": "cards",
+   "title": "Rating a risk",
+   "cards": [
+    [
+     "Likelihood",
+     "How likely is it? Rare to almost certain"
+    ],
+    [
+     "Consequence",
+     "How serious for product, customer, cost, safety?"
+    ],
+    [
+     "Existing controls",
+     "What is already in place and how reliable?"
+    ],
+    [
+     "Priority",
+     "Likelihood and consequence together give a rating"
+    ]
+   ],
+   "notes": "A simple 3 x 3 or 5 x 5 scale is enough for most companies."
+  },
+  {
+   "id": "t18",
+   "layout": "table",
+   "title": "Example 3 x 3 risk matrix",
+   "head": [
+    "Likelihood \\ Consequence",
+    "Low",
+    "Medium",
+    "High"
+   ],
+   "rows": [
+    [
+     "High",
+     "Medium",
+     "High",
+     "High"
+    ],
+    [
+     "Medium",
+     "Low",
+     "Medium",
+     "High"
+    ],
+    [
+     "Low",
+     "Low",
+     "Low",
+     "Medium"
+    ]
+   ],
+   "notes": "The scale and ratings are examples. The organization defines its own and writes down what each level means."
+  },
+  {
+   "id": "b19",
+   "layout": "bullets",
+   "title": "Define your scales clearly",
+   "items": [
+    "Describe likelihood by frequency, for example 'once a year'",
+    "Describe consequence by effect: rework, delay, customer loss, injury",
+    "Agree what rating needs action",
+    "Keep the scale the same across processes",
+    "Review the scale if it does not help decisions"
+   ],
+   "notes": "If people do not understand the scale, ratings will be arbitrary."
+  },
+  {
+   "id": "t20",
+   "layout": "table",
+   "title": "Example: risk entry",
+   "head": [
+    "Field",
+    "Content"
+   ],
+   "rows": [
+    [
+     "Process",
+     "Incoming inspection"
+    ],
+    [
+     "Risk",
+     "Wrong material grade accepted because certificate not checked"
+    ],
+    [
+     "Likelihood / consequence",
+     "Medium / High"
+    ],
+    [
+     "Rating",
+     "High"
+    ],
+    [
+     "Existing control",
+     "Checklist; not always completed"
+    ],
+    [
+     "Action",
+     "Make certificate check a hold point"
+    ]
+   ],
+   "notes": "This is an illustrative entry in plain language."
+  },
+  {
+   "id": "c21",
+   "layout": "cards",
+   "title": "FMEA in short",
+   "cards": [
+    [
+     "Failure mode",
+     "How could this step fail?"
+    ],
+    [
+     "Effect",
+     "What would be the effect on the customer?"
+    ],
+    [
+     "Cause",
+     "Why would it fail?"
+    ],
+    [
+     "Controls",
+     "How do we prevent or detect it?"
+    ]
+   ],
+   "notes": "FMEA is a detailed method used for products and critical processes. It is optional under ISO 9001."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 3",
+   "q": "Why do you need a clear definition for each level of likelihood and consequence?",
+   "a": "So that people rate risks in the same way and the results can support decisions.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Treating risks and using opportunities",
+   "num": "04",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "c22",
+   "layout": "cards",
+   "title": "Options for risk treatment",
+   "cards": [
+    [
+     "Avoid",
+     "Do not do the activity that creates the risk"
+    ],
+    [
+     "Reduce",
+     "Lower likelihood or consequence"
+    ],
+    [
+     "Share",
+     "Transfer part, for example insurance or contract terms"
+    ],
+    [
+     "Accept",
+     "Retain the risk knowingly, with monitoring"
+    ]
+   ],
+   "notes": "ISO 9001 clause 6.1.1 note lists similar options. Choose the one that suits the risk."
+  },
+  {
+   "id": "b23",
+   "layout": "bullets",
+   "title": "Prefer controls that prevent",
+   "items": [
+    "Remove the cause where possible",
+    "Add a check or hold point where errors are costly",
+    "Improve training or competence",
+    "Improve equipment, tools or layout",
+    "Use warnings and reminders only where nothing better is possible"
+   ],
+   "notes": "Preventive and engineered controls are more reliable than reminders."
+  },
+  {
+   "id": "s24",
+   "layout": "steps",
+   "title": "From risk to action",
+   "steps": [
+    [
+     "Decide",
+     "Choose the treatment for each priority risk"
+    ],
+    [
+     "Plan",
+     "Who, what, by when, with which resources"
+    ],
+    [
+     "Do",
+     "Implement as part of normal processes"
+    ],
+    [
+     "Check",
+     "Evaluate whether the action worked"
+    ]
+   ],
+   "notes": "Clause 6.1.2 requires planning how to integrate and implement actions and how to evaluate their effectiveness."
+  },
+  {
+   "id": "t25",
+   "layout": "table",
+   "title": "Example risk actions",
+   "head": [
+    "Risk",
+    "Action",
+    "Owner"
+   ],
+   "rows": [
+    [
+     "Late supplier delivery",
+     "Second supplier approved",
+     "Purchasing"
+    ],
+    [
+     "Unqualified welder assigned",
+     "Welder matrix checked at job release",
+     "Welding coordinator"
+    ],
+    [
+     "Wrong drawing revision used",
+     "Revision check at start of job",
+     "Production"
+    ],
+    [
+     "Key engineer leaves",
+     "Document know-how; cross-train",
+     "Technical manager"
+    ]
+   ],
+   "notes": "Examples only. Every action should have an owner and a date."
+  },
+  {
+   "id": "c26",
+   "layout": "cards",
+   "title": "Opportunities",
+   "cards": [
+    [
+     "New market",
+     "Enter a sector or country with demand"
+    ],
+    [
+     "Technology",
+     "Use new equipment or software"
+    ],
+    [
+     "Process",
+     "Shorten cycle time and reduce waste"
+    ],
+    [
+     "Customers",
+     "Add services and improve loyalty"
+    ]
+   ],
+   "notes": "Clause 6.1 requires addressing opportunities as well as risks."
+  },
+  {
+   "id": "b27",
+   "layout": "bullets",
+   "title": "Evaluate an opportunity",
+   "items": [
+    "What is the benefit for customers or the QMS?",
+    "What resources are needed?",
+    "What new risks does it bring?",
+    "Who owns it and by when?",
+    "How will you know it worked?"
+   ],
+   "notes": "Treat opportunities like risks: assess and decide with data."
+  },
+  {
+   "id": "c28",
+   "layout": "cards",
+   "title": "Integration into the QMS",
+   "cards": [
+    [
+     "Processes",
+     "Add controls inside the procedures"
+    ],
+    [
+     "Objectives",
+     "Link to quality objectives"
+    ],
+    [
+     "Training",
+     "Brief staff on the changes"
+    ],
+    [
+     "Review",
+     "Report in management review"
+    ]
+   ],
+   "notes": "A separate risk file that nobody opens is not integration."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 4",
+   "q": "Which risk treatment is the most reliable, a warning sign or removing the cause?",
+   "a": "Removing the cause. Controls that prevent the problem are more reliable than reminders.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Quality objectives and KPIs",
+   "num": "05",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "c29",
+   "layout": "cards",
+   "title": "Requirements for objectives (6.2.1)",
+   "cards": [
+    [
+     "Consistent",
+     "With the quality policy"
+    ],
+    [
+     "Measurable",
+     "A number or clear criterion"
+    ],
+    [
+     "Relevant",
+     "To conformity and customer satisfaction"
+    ],
+    [
+     "Monitored and updated",
+     "Communicated to the people concerned"
+    ]
+   ],
+   "notes": "Objectives apply at relevant functions, levels and processes."
+  },
+  {
+   "id": "b30",
+   "layout": "bullets",
+   "title": "Good objectives are SMART",
+   "items": [
+    "Specific: clear about what is to be achieved",
+    "Measurable: a number, rate or criterion",
+    "Achievable: realistic with the resources",
+    "Relevant: linked to customers and the strategy",
+    "Time-bound: with a date or period"
+   ],
+   "notes": "SMART is a helpful method, not a requirement of the standard."
+  },
+  {
+   "id": "t31",
+   "layout": "table",
+   "title": "Example objectives",
+   "head": [
+    "Weak",
+    "Better"
+   ],
+   "rows": [
+    [
+     "Improve quality",
+     "Reduce customer complaints to a stated number per quarter"
+    ],
+    [
+     "Deliver on time",
+     "On-time delivery at least the target % each month"
+    ],
+    [
+     "Fewer defects",
+     "Reduce rework hours by the stated % this year"
+    ],
+    [
+     "Train staff",
+     "All welders have valid qualifications before job release"
+    ]
+   ],
+   "notes": "Use real targets agreed by management. The table shows the style only."
+  },
+  {
+   "id": "s32",
+   "layout": "steps",
+   "title": "Set an objective",
+   "steps": [
+    [
+     "Start from policy",
+     "Which commitment does it support?"
+    ],
+    [
+     "Choose measure",
+     "Rate, count, time or percentage"
+    ],
+    [
+     "Set target",
+     "Based on history and customer needs"
+    ],
+    [
+     "Assign owner",
+     "A named person who can influence the result"
+    ]
+   ],
+   "notes": "Check that data to measure it can be collected without a heavy effort."
+  },
+  {
+   "id": "c33",
+   "layout": "cards",
+   "title": "KPIs and objectives",
+   "cards": [
+    [
+     "Objective",
+     "What you want to achieve"
+    ],
+    [
+     "KPI",
+     "The measure of progress"
+    ],
+    [
+     "Target",
+     "The value to reach"
+    ],
+    [
+     "Data",
+     "Where and how often it is collected"
+    ]
+   ],
+   "notes": "Not every KPI is an objective. Objectives are the few important results management is working on."
+  },
+  {
+   "id": "b34",
+   "layout": "bullets",
+   "title": "Planning to achieve objectives (6.2.2)",
+   "items": [
+    "What will be done",
+    "What resources will be required",
+    "Who will be responsible",
+    "When it will be completed",
+    "How the results will be evaluated"
+   ],
+   "notes": "The standard lists these five points. A simple action plan table is enough."
+  },
+  {
+   "id": "t35",
+   "layout": "table",
+   "title": "Objective action plan (example format)",
+   "head": [
+    "Item",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Objective",
+     "On-time delivery above the agreed target"
+    ],
+    [
+     "Action",
+     "Weekly planning meeting; supplier follow-up"
+    ],
+    [
+     "Resources",
+     "Planner time; reporting tool"
+    ],
+    [
+     "Owner",
+     "Operations manager"
+    ],
+    [
+     "Date",
+     "Quarterly review"
+    ],
+    [
+     "Evaluation",
+     "Monthly on-time delivery report"
+    ]
+   ],
+   "notes": "Illustrative layout only."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 5",
+   "q": "Name three requirements for quality objectives in ISO 9001 clause 6.2.1.",
+   "a": "For example: consistent with the quality policy, measurable, monitored, communicated and updated as appropriate.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — Monitoring, review and common problems",
+   "num": "06",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "c36",
+   "layout": "cards",
+   "title": "Monitor and review",
+   "cards": [
+    [
+     "Frequency",
+     "Check measures at planned intervals"
+    ],
+    [
+     "Trends",
+     "Look at direction, not a single number"
+    ],
+    [
+     "Causes",
+     "If off target, ask why"
+    ],
+    [
+     "Update",
+     "Adjust actions, targets and risks"
+    ]
+   ],
+   "notes": "Review risks and objectives at management review (clause 9.3)."
+  },
+  {
+   "id": "b37",
+   "layout": "bullets",
+   "title": "Management review inputs related to risk",
+   "items": [
+    "Status of actions from previous reviews",
+    "Changes in context and interested parties",
+    "Performance and QMS effectiveness",
+    "Effectiveness of actions taken on risks and opportunities",
+    "Opportunities for improvement"
+   ],
+   "notes": "Clause 9.3.2 includes the effectiveness of actions taken to address risks and opportunities."
+  },
+  {
+   "id": "s38",
+   "layout": "steps",
+   "title": "Review of a risk register",
+   "steps": [
+    [
+     "Check",
+     "Are the risks still valid?"
+    ],
+    [
+     "Re-rate",
+     "Update with new data and controls"
+    ],
+    [
+     "Close",
+     "Remove risks that no longer apply"
+    ],
+    [
+     "Add",
+     "New risks from changes, events and audits"
+    ]
+   ],
+   "notes": "A register is a living tool. Date every review."
+  },
+  {
+   "id": "b39",
+   "layout": "bullets",
+   "title": "Common problems with risk-based thinking",
+   "items": [
+    "Risk register written once for the audit and never used",
+    "Only negative risks, no opportunities",
+    "Actions without owners or dates",
+    "Rating scales that nobody understands",
+    "No link to processes, objectives or management review"
+   ],
+   "notes": "Ask which problems exist in your company and choose one to fix first."
+  },
+  {
+   "id": "b40",
+   "layout": "bullets",
+   "title": "Common problems with objectives",
+   "items": [
+    "Objectives not measurable or not measured",
+    "Too many objectives, so nothing gets attention",
+    "Targets set without data or resources",
+    "Objectives not communicated to the people who affect them",
+    "No review or update when the target is reached or unrealistic"
+   ],
+   "notes": "Five to ten meaningful objectives are better than thirty."
+  },
+  {
+   "id": "t41",
+   "layout": "table",
+   "title": "Audit questions you may be asked",
+   "head": [
+    "Question",
+    "Evidence"
+   ],
+   "rows": [
+    [
+     "How do you identify risks and opportunities?",
+     "Method and records"
+    ],
+    [
+     "How were risks linked to context?",
+     "Context and parties analysis"
+    ],
+    [
+     "What are your quality objectives?",
+     "Objectives and plans"
+    ],
+    [
+     "How do you monitor them?",
+     "KPI reports and reviews"
+    ],
+    [
+     "What changed after review?",
+     "Management review minutes"
+    ]
+   ],
+   "notes": "Prepare staff to answer in their own words using real examples."
+  },
+  {
+   "id": "m42",
+   "layout": "statement",
+   "title": "Risk-based thinking turns the QMS from a reaction system into a planned one",
+   "sub": "Know your context, rate what matters, act in proportion, set measurable objectives and keep reviewing.",
+   "notes": "Close the course."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 6",
+   "q": "Where should the effectiveness of actions on risks and opportunities be reviewed?",
+   "a": "In management review, as an input under clause 9.3.2, and in regular process monitoring.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Ten rules to remember",
+   "items": [
+    "Think about risk before you start the work",
+    "Link risks to context and interested parties",
+    "Use clear scales for likelihood and consequence",
+    "Prefer actions that remove the cause",
+    "Give every action an owner and a date",
+    "Look for opportunities as well as risks",
+    "Make objectives measurable and consistent with the policy",
+    "Plan what, who, when, resources and evaluation",
+    "Monitor, review and update regularly",
+    "Speak up when you see a risk"
+   ],
+   "notes": "Read the rules together."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Plan for what could go wrong and what could go better",
+   "sub": "Proportionate actions and measurable objectives keep the QMS effective.",
+   "notes": "Close the course and remind the group about the exam."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you",
+   "sub": "Open the Exam tab to take the 20-question test. You need 80% to pass.",
+   "notes": "Remind the group about the exam and the certificate of completion."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "In ISO 9000, risk is defined as:",
+   "o": [
+    "The effect of uncertainty",
+    "A guaranteed loss",
+    "A danger to people only",
+    "An audit finding"
+   ],
+   "a": 0,
+   "why": "Risk is the effect of uncertainty, which can be positive or negative."
+  },
+  {
+   "part": 1,
+   "q": "Which clause of ISO 9001:2015 requires actions to address risks and opportunities?",
+   "o": [
+    "7.5",
+    "6.1",
+    "9.2",
+    "10.3"
+   ],
+   "a": 1,
+   "why": "Clause 6.1 covers actions to address risks and opportunities."
+  },
+  {
+   "part": 1,
+   "q": "Does ISO 9001 require a formal risk management process?",
+   "o": [
+    "Yes, ISO 31000 is mandatory",
+    "Yes, a register is mandatory",
+    "No, the organization decides the method",
+    "Yes, certified by an authority"
+   ],
+   "a": 2,
+   "why": "The standard does not mandate a formal process."
+  },
+  {
+   "part": 1,
+   "q": "What replaced preventive action in ISO 9001:2015?",
+   "o": [
+    "Corrective action only",
+    "Quality manual",
+    "External audit",
+    "Risk-based thinking"
+   ],
+   "a": 3,
+   "why": "Preventive action is built in through risk-based thinking."
+  },
+  {
+   "part": 1,
+   "q": "Positive effects of uncertainty are called:",
+   "o": [
+    "Opportunities",
+    "Hazards",
+    "Failures",
+    "Audits"
+   ],
+   "a": 0,
+   "why": "Risk can create opportunities."
+  },
+  {
+   "part": 1,
+   "q": "Actions on risks should be:",
+   "o": [
+    "As large as possible",
+    "Proportionate to the potential effect on conformity",
+    "Always documented in a procedure",
+    "Left to the auditor"
+   ],
+   "a": 1,
+   "why": "Clause 6.1 requires proportionate actions."
+  },
+  {
+   "part": 1,
+   "q": "Who needs to think in terms of risk?",
+   "o": [
+    "Only the quality manager",
+    "Only auditors",
+    "Everyone in the organization",
+    "Only customers"
+   ],
+   "a": 2,
+   "why": "Risk-based thinking is part of everyday work."
+  },
+  {
+   "part": 2,
+   "q": "Context of the organization includes:",
+   "o": [
+    "Only legal issues",
+    "Only competitor names",
+    "Only budgets",
+    "External and internal issues"
+   ],
+   "a": 3,
+   "why": "Clause 4.1 covers external and internal issues."
+  },
+  {
+   "part": 2,
+   "q": "Which is an external issue?",
+   "o": [
+    "A new regulation in the market",
+    "An old machine in the workshop",
+    "Staff competence",
+    "Internal culture"
+   ],
+   "a": 0,
+   "why": "Law, market and technology are external issues."
+  },
+  {
+   "part": 2,
+   "q": "SWOT stands for:",
+   "o": [
+    "Safety, work, objectives, targets",
+    "Strengths, weaknesses, opportunities, threats",
+    "Standards, welding, orders, tests",
+    "Suppliers, workers, owners, tasks"
+   ],
+   "a": 1,
+   "why": "SWOT is a context analysis method."
+  },
+  {
+   "part": 2,
+   "q": "Relevant interested parties can include:",
+   "o": [
+    "Only owners",
+    "Only auditors",
+    "Customers, employees, suppliers and regulators",
+    "Only the quality team"
+   ],
+   "a": 2,
+   "why": "Any party that can affect conformity is relevant."
+  },
+  {
+   "part": 2,
+   "q": "From the needs of interested parties you can derive:",
+   "o": [
+    "Only prices",
+    "Only holidays",
+    "Audit dates",
+    "Risks and opportunities"
+   ],
+   "a": 3,
+   "why": "Unmet needs create risks."
+  },
+  {
+   "part": 2,
+   "q": "A process view of risk asks:",
+   "o": [
+    "Where could each step or handover fail?",
+    "Who is the best employee?",
+    "What is the colour of the forms?",
+    "How many pages are in the manual?"
+   ],
+   "a": 0,
+   "why": "The process map shows where failures can arise."
+  },
+  {
+   "part": 2,
+   "q": "Context and risks should be reviewed:",
+   "o": [
+    "Never",
+    "Regularly, since they change",
+    "Only at certification",
+    "Only by customers"
+   ],
+   "a": 1,
+   "why": "Clause 4.1 requires monitoring and review of issues."
+  },
+  {
+   "part": 3,
+   "q": "A good source for identifying risks is:",
+   "o": [
+    "Pure guesswork",
+    "Only the internet",
+    "Previous complaints, nonconformities and audit findings",
+    "The weather"
+   ],
+   "a": 2,
+   "why": "Real data shows where things go wrong."
+  },
+  {
+   "part": 3,
+   "q": "Risk rating usually combines:",
+   "o": [
+    "Cost and colour",
+    "Name and date",
+    "Audit and policy",
+    "Likelihood and consequence"
+   ],
+   "a": 3,
+   "why": "A matrix uses likelihood and consequence."
+  },
+  {
+   "part": 3,
+   "q": "Why define the scale for likelihood?",
+   "o": [
+    "So that people rate consistently",
+    "To impress auditors",
+    "It is not needed",
+    "To increase paperwork"
+   ],
+   "a": 0,
+   "why": "A defined scale gives consistent ratings."
+  },
+  {
+   "part": 3,
+   "q": "In a 3 x 3 matrix, a high-likelihood, high-consequence risk is rated:",
+   "o": [
+    "Low",
+    "High",
+    "Not rated",
+    "Medium only"
+   ],
+   "a": 1,
+   "why": "The combination gives the highest rating."
+  },
+  {
+   "part": 3,
+   "q": "FMEA is:",
+   "o": [
+    "A mandatory ISO 9001 requirement",
+    "A customer survey",
+    "An optional method to analyse failure modes and effects",
+    "A supplier certificate"
+   ],
+   "a": 2,
+   "why": "FMEA is a detailed technique used where appropriate."
+  },
+  {
+   "part": 3,
+   "q": "An entry in a risk list should include:",
+   "o": [
+    "Only the date",
+    "Only the owner's name",
+    "Only a number",
+    "The risk, rating, existing controls and action"
+   ],
+   "a": 3,
+   "why": "These items make the entry useful."
+  },
+  {
+   "part": 3,
+   "q": "Who should take part in risk identification?",
+   "o": [
+    "People who do the work",
+    "Only senior managers",
+    "Only external parties",
+    "Nobody"
+   ],
+   "a": 0,
+   "why": "Operators know the real weak points."
+  },
+  {
+   "part": 4,
+   "q": "Which is a risk treatment option?",
+   "o": [
+    "Ignore without monitoring",
+    "Reduce likelihood or consequence",
+    "Hide the risk",
+    "Delay the audit"
+   ],
+   "a": 1,
+   "why": "Reduce is one of the options."
+  },
+  {
+   "part": 4,
+   "q": "Which control is generally most reliable?",
+   "o": [
+    "A reminder note",
+    "A warning sign",
+    "Removing the cause",
+    "Verbal instruction"
+   ],
+   "a": 2,
+   "why": "Preventive controls are more reliable."
+  },
+  {
+   "part": 4,
+   "q": "Each action in a risk plan should have:",
+   "o": [
+    "A logo",
+    "A fee",
+    "A signature of the auditor",
+    "An owner and a date"
+   ],
+   "a": 3,
+   "why": "Without an owner and date, actions are not done."
+  },
+  {
+   "part": 4,
+   "q": "Clause 6.1 requires addressing:",
+   "o": [
+    "Risks and opportunities",
+    "Only risks",
+    "Only opportunities",
+    "Neither"
+   ],
+   "a": 0,
+   "why": "Both are covered."
+  },
+  {
+   "part": 4,
+   "q": "Which is an opportunity?",
+   "o": [
+    "A late supplier",
+    "A growing demand for certified products",
+    "An accident",
+    "A complaint"
+   ],
+   "a": 1,
+   "why": "Demand growth can be turned into benefit."
+  },
+  {
+   "part": 4,
+   "q": "Integration of actions into the QMS means:",
+   "o": [
+    "Keeping a separate file",
+    "Only informing the manager",
+    "Building them into processes, objectives and training",
+    "Adding a new logo"
+   ],
+   "a": 2,
+   "why": "Actions should be part of normal work."
+  },
+  {
+   "part": 4,
+   "q": "Accepting a risk means:",
+   "o": [
+    "Pretending it does not exist",
+    "Transferring it to the customer without telling",
+    "Removing all controls",
+    "Knowingly retaining it, with monitoring"
+   ],
+   "a": 3,
+   "why": "Informed acceptance is a legitimate option."
+  },
+  {
+   "part": 4,
+   "q": "Who is responsible for risk actions?",
+   "o": [
+    "A named owner with authority",
+    "Nobody in particular",
+    "The external auditor",
+    "The accountant only"
+   ],
+   "a": 0,
+   "why": "Ownership is needed for follow-through."
+  },
+  {
+   "part": 5,
+   "q": "Quality objectives must be:",
+   "o": [
+    "Secret",
+    "Measurable and consistent with the quality policy",
+    "Unrelated to customers",
+    "Changed daily"
+   ],
+   "a": 1,
+   "why": "Clause 6.2.1 sets these requirements."
+  },
+  {
+   "part": 5,
+   "q": "What does the 'M' in SMART stand for?",
+   "o": [
+    "Management",
+    "Material",
+    "Measurable",
+    "Monthly"
+   ],
+   "a": 2,
+   "why": "Objectives should be measurable."
+  },
+  {
+   "part": 5,
+   "q": "Which objective is better?",
+   "o": [
+    "Improve quality",
+    "Be better",
+    "Work harder",
+    "Reduce rework hours by a stated percentage this year"
+   ],
+   "a": 3,
+   "why": "The first is specific and measurable."
+  },
+  {
+   "part": 5,
+   "q": "Planning to achieve objectives includes:",
+   "o": [
+    "What, resources, who, when and how evaluated",
+    "Only the budget",
+    "Only who",
+    "Only when"
+   ],
+   "a": 0,
+   "why": "These five points are in clause 6.2.2."
+  },
+  {
+   "part": 5,
+   "q": "A KPI is:",
+   "o": [
+    "A type of audit",
+    "A measure of progress toward a target",
+    "A customer",
+    "A policy"
+   ],
+   "a": 1,
+   "why": "KPIs show performance."
+  },
+  {
+   "part": 5,
+   "q": "Why not set too many objectives?",
+   "o": [
+    "Auditors dislike numbers",
+    "They are not allowed",
+    "Attention and resources get spread too thin",
+    "They cost nothing"
+   ],
+   "a": 2,
+   "why": "Fewer, meaningful objectives are easier to achieve."
+  },
+  {
+   "part": 5,
+   "q": "Objectives should be communicated to:",
+   "o": [
+    "Nobody",
+    "Only the auditor",
+    "Only suppliers",
+    "The people who can influence them"
+   ],
+   "a": 3,
+   "why": "People need to know the targets."
+  },
+  {
+   "part": 5,
+   "q": "If an objective is already always met, the organization should:",
+   "o": [
+    "Review and update it",
+    "Never change it",
+    "Delete the policy",
+    "Stop measuring everything"
+   ],
+   "a": 0,
+   "why": "Objectives should be updated as appropriate."
+  },
+  {
+   "part": 6,
+   "q": "Where is the effectiveness of actions on risks reviewed?",
+   "o": [
+    "In the car park",
+    "In management review",
+    "Only by customers",
+    "Only in procurement"
+   ],
+   "a": 1,
+   "why": "Clause 9.3.2 includes it as an input."
+  },
+  {
+   "part": 6,
+   "q": "A risk register should be:",
+   "o": [
+    "Written once and filed",
+    "Hidden from staff",
+    "Reviewed and updated regularly",
+    "Replaced by a slogan"
+   ],
+   "a": 2,
+   "why": "Risks change over time."
+  },
+  {
+   "part": 6,
+   "q": "Which is a common problem?",
+   "o": [
+    "Actions with owners",
+    "Measured objectives",
+    "Regular reviews",
+    "A register written for the audit and never used"
+   ],
+   "a": 3,
+   "why": "A paper exercise has little value."
+  },
+  {
+   "part": 6,
+   "q": "An auditor may ask:",
+   "o": [
+    "How do you identify risks and opportunities?",
+    "What is your favourite colour?",
+    "How many cars do you own?",
+    "Where do you live?"
+   ],
+   "a": 0,
+   "why": "Auditors ask about the method and evidence."
+  },
+  {
+   "part": 6,
+   "q": "Which statement is correct?",
+   "o": [
+    "Risk is only negative",
+    "Risk-based thinking helps plan instead of only reacting",
+    "Objectives do not need measurement",
+    "Management review is optional"
+   ],
+   "a": 1,
+   "why": "It supports planned, proactive management."
+  },
+  {
+   "part": 6,
+   "q": "If an action did not work, you should:",
+   "o": [
+    "Ignore it",
+    "Close it as done",
+    "Review the cause and change the action",
+    "Blame the operator"
+   ],
+   "a": 2,
+   "why": "Effectiveness must be checked and actions adjusted."
+  },
+  {
+   "part": 6,
+   "q": "A strong QMS combines:",
+   "o": [
+    "Only documents",
+    "Only audits",
+    "Only certificates",
+    "Context, risk, objectives, review"
+   ],
+   "a": 3,
+   "why": "These elements form the planning and review cycle."
+  }
+ ]
+}

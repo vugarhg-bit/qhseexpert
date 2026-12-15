@@ -1,0 +1,1501 @@
+{
+ "slug": "bolted-connections-inspection",
+ "code": "QE-BOL-01",
+ "title": "Bolted Connections Inspection",
+ "subtitle": "Components, assembly, preloading methods and records",
+ "summary": "Types of bolted connections, bolt components and marking, storage and handling, assembly and fit-up, preloading methods, inspection of tightening, defects and records.",
+ "duration": "2 h 00 min",
+ "status": "New",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 3,
+  "4": 4,
+  "5": 4,
+  "6": 3
+ },
+ "certSoon": true,
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Bolted Connections Inspection",
+   "sub": "How to check structural bolting: components, storage, assembly, preloading methods and records",
+   "meta": "QHSE Expert · Course QE-BOL-01",
+   "notes": "Welcome the group. Ask who has seen a bolt tightened by feel only."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "What you will be able to do after this course",
+   "items": [
+    "Distinguish non-preloaded and preloaded connections",
+    "Check bolt, nut and washer components and their marking",
+    "Control storage, handling and assembly",
+    "Describe the preloading methods of EN 1090-2",
+    "Inspect tightening and keep records"
+   ],
+   "notes": "Read the objectives aloud and ask what the group already knows."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Time"
+   ],
+   "rows": [
+    [
+     "1",
+     "Bolted connections in steel structures",
+     "15 min"
+    ],
+    [
+     "2",
+     "Components and marking",
+     "20 min"
+    ],
+    [
+     "3",
+     "Storage and handling",
+     "15 min"
+    ],
+    [
+     "4",
+     "Assembly and fit-up",
+     "20 min"
+    ],
+    [
+     "5",
+     "Preloading and tightening methods",
+     "25 min"
+    ],
+    [
+     "6",
+     "Inspection, defects and records",
+     "15 min"
+    ],
+    [
+     "Exam",
+     "20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Explain the structure: six parts, each ends with a knowledge check."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Part 1 — Bolted connections in steel structures",
+   "num": "01",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "m1",
+   "layout": "statement",
+   "title": "A bolted connection is only as reliable as its weakest component and its last tightening step",
+   "sub": "Bolts, nuts and washers must be the right system, stored well, assembled correctly and tightened by an approved method.",
+   "notes": "Use this as the theme."
+  },
+  {
+   "id": "c2",
+   "layout": "cards",
+   "title": "Why bolts are used",
+   "cards": [
+    [
+     "Site assembly",
+     "Fast joining without welding on site"
+    ],
+    [
+     "Quality",
+     "Controlled shop and site conditions"
+    ],
+    [
+     "Inspection",
+     "Visible and checkable"
+    ],
+    [
+     "Maintenance",
+     "Can be replaced or dismantled"
+    ]
+   ],
+   "notes": "Welding and bolting are often combined in one structure."
+  },
+  {
+   "id": "c3",
+   "layout": "cards",
+   "title": "Types of connection",
+   "cards": [
+    [
+     "Non-preloaded",
+     "Bearing type with normal tightening"
+    ],
+    [
+     "Preloaded",
+     "Controlled tension in the bolt"
+    ],
+    [
+     "Slip-resistant",
+     "Friction between surfaces carries load"
+    ],
+    [
+     "Tension",
+     "Bolts loaded in tension"
+    ]
+   ],
+   "notes": "The design specifies which type is used for each joint."
+  },
+  {
+   "id": "b4",
+   "layout": "bullets",
+   "title": "Why preloading is used",
+   "items": [
+    "Prevents slip under load in slip-resistant joints",
+    "Improves fatigue resistance in tension connections",
+    "Reduces loosening under vibration",
+    "Needs controlled tightening and checks",
+    "Required where the design says so"
+   ],
+   "notes": "Preloaded joints need extra inspection effort."
+  },
+  {
+   "id": "t5",
+   "layout": "table",
+   "title": "Relevant standards (examples)",
+   "head": [
+    "Standard",
+    "Topic"
+   ],
+   "rows": [
+    [
+     "EN 1090-2",
+     "Execution requirements, including bolting"
+    ],
+    [
+     "EN 14399 series",
+     "High-strength structural bolting assemblies for preloading"
+    ],
+    [
+     "EN 15048 series",
+     "Non-preloaded structural bolting assemblies"
+    ],
+    [
+     "ISO 898-1",
+     "Mechanical properties of fasteners, bolts"
+    ],
+    [
+     "EN 1993-1-8",
+     "Design of joints (Eurocode 3)"
+    ]
+   ],
+   "notes": "Use the editions named in the project specification."
+  },
+  {
+   "id": "b6",
+   "layout": "bullets",
+   "title": "Responsibilities",
+   "items": [
+    "Designer: type, class, preload and surface requirements",
+    "Fabricator: assembly, tightening and inspection",
+    "Inspector: verify components, method and records",
+    "Supplier: correct products with certificates",
+    "Site team: follow procedures and protect components"
+   ],
+   "notes": "Clear responsibility prevents gaps."
+  },
+  {
+   "id": "b7",
+   "layout": "bullets",
+   "title": "Documents for bolting inspection",
+   "items": [
+    "Drawings and connection details",
+    "Project specification and execution class",
+    "Bolting procedure and tightening method statement",
+    "Component certificates and batch lists",
+    "Calibration records of tools"
+   ],
+   "notes": "Check them before starting."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 1",
+   "q": "Why are some joints preloaded?",
+   "a": "To prevent slip, improve fatigue resistance and resist loosening, as the design requires.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Part 2 — Components and marking",
+   "num": "02",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "c8",
+   "layout": "cards",
+   "title": "Parts of a bolting assembly",
+   "cards": [
+    [
+     "Bolt",
+     "Head and threaded shank"
+    ],
+    [
+     "Nut",
+     "Matching strength class"
+    ],
+    [
+     "Washers",
+     "Used as required by the system"
+    ],
+    [
+     "System",
+     "Components tested and supplied as a set for preloading"
+    ]
+   ],
+   "notes": "For preloading, use the components from the same assembly system and batch."
+  },
+  {
+   "id": "b9",
+   "layout": "bullets",
+   "title": "Property classes",
+   "items": [
+    "Class 8.8 and 10.9 are common structural bolt classes",
+    "The first number relates to tensile strength, the second to the yield ratio",
+    "Class 10.9 is the usual choice for preloaded joints",
+    "Nuts have a matching class, for example 8 or 10",
+    "Mixing classes is not allowed unless the standard says so"
+   ],
+   "notes": "Source: ISO 898-1 for the meaning of property class markings."
+  },
+  {
+   "id": "c10",
+   "layout": "cards",
+   "title": "Marking on components",
+   "cards": [
+    [
+     "Bolt head",
+     "Manufacturer's mark and property class"
+    ],
+    [
+     "Nut",
+     "Manufacturer's mark and class"
+    ],
+    [
+     "Preloading assemblies",
+     "Marked with the system identification, for example HR or HV"
+    ],
+    [
+     "Packaging",
+     "Label with batch and system"
+    ]
+   ],
+   "notes": "Check marks on the actual items, not only on the box."
+  },
+  {
+   "id": "b11",
+   "layout": "bullets",
+   "title": "Preloading system types",
+   "items": [
+    "HR system: high-strength, bolts in class 8.8 or 10.9 (EN 14399-3)",
+    "HV system: hard washer, class 10.9 (EN 14399-4)",
+    "HRC system: control by torque shear (EN 14399-10)",
+    "HRD: direct tension indicator system (EN 14399-9)",
+    "Check the specific part of EN 14399 for each system"
+   ],
+   "notes": "Do not mix systems. Follow the supplier and the procedure."
+  },
+  {
+   "id": "c12",
+   "layout": "cards",
+   "title": "Certification of assemblies",
+   "cards": [
+    [
+     "Manufacturer",
+     "Declares conformity with the standard"
+    ],
+    [
+     "Batch",
+     "Traced by lot number"
+    ],
+    [
+     "Test data",
+     "Includes k-class for preloading assemblies"
+    ],
+    [
+     "Documents",
+     "Certificate or declaration of conformity"
+    ]
+   ],
+   "notes": "Keep documents with the batch used on the job."
+  },
+  {
+   "id": "b13",
+   "layout": "bullets",
+   "title": "K-class in brief",
+   "items": [
+    "k-class describes the friction behaviour of the assembly",
+    "Classes K0, K1 and K2 are defined in EN 14399",
+    "The supplier declares the class and values",
+    "Tightening torque is based on the declared values",
+    "Without the class, torque tightening cannot be justified"
+   ],
+   "notes": "The k-class matters for the torque and combined methods."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 2",
+   "q": "Why must preloading components come from the same assembly system and batch?",
+   "a": "Because they are tested and declared as a set, and their friction behaviour is the basis for the tightening method.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Part 3 — Storage and handling",
+   "num": "03",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "m14",
+   "layout": "statement",
+   "title": "Rust, dirt and lost lubrication change how a bolt tightens",
+   "sub": "Preloading assemblies must stay in their packaging until use and be protected from weather and contamination.",
+   "notes": "Link to the receiving inspection course."
+  },
+  {
+   "id": "b15",
+   "layout": "bullets",
+   "title": "Storage rules",
+   "items": [
+    "Keep in original packaging until needed",
+    "Store dry, off the ground and protected from weather",
+    "Separate batches and systems clearly",
+    "Do not mix components from different lots",
+    "Keep documents with the batch"
+   ],
+   "notes": "Follow the supplier's instructions."
+  },
+  {
+   "id": "c16",
+   "layout": "cards",
+   "title": "Condition of components",
+   "cards": [
+    [
+     "Surface",
+     "No heavy rust or damage"
+    ],
+    [
+     "Threads",
+     "Clean and undamaged"
+    ],
+    [
+     "Lubrication",
+     "As supplied; do not wash off or add"
+    ],
+    [
+     "Contamination",
+     "No dirt, paint or weld spatter"
+    ]
+   ],
+   "notes": "Components that have been damaged or contaminated should not be used for preloading."
+  },
+  {
+   "id": "b17",
+   "layout": "bullets",
+   "title": "On-site handling",
+   "items": [
+    "Take only what is needed for the shift",
+    "Use containers that protect against rain and dirt",
+    "Return unused components to storage in proper packaging",
+    "Do not reuse preloaded bolts unless the rules allow",
+    "Keep records of the batch used"
+   ],
+   "notes": "Mix-ups at site are common. Label containers."
+  },
+  {
+   "id": "b18",
+   "layout": "bullets",
+   "title": "Reuse of bolts",
+   "items": [
+    "Preloaded bolts tightened to full preload are normally not reused",
+    "Non-preloaded ones may be reused if the rules allow",
+    "Check EN 1090-2 and the project specification",
+    "Damaged or deformed components are replaced",
+    "Record any deviation"
+   ],
+   "notes": "When in doubt, replace."
+  },
+  {
+   "id": "c19",
+   "layout": "cards",
+   "title": "Before assembly",
+   "cards": [
+    [
+     "Documents",
+     "Batch certificate and k-class available"
+    ],
+    [
+     "Components",
+     "Right system, class and size"
+    ],
+    [
+     "Tools",
+     "Calibrated tightening tools"
+    ],
+    [
+     "Surface",
+     "Contact surfaces as specified"
+    ]
+   ],
+   "notes": "Check these before the work begins."
+  },
+  {
+   "id": "b20",
+   "layout": "bullets",
+   "title": "Common storage and handling errors",
+   "items": [
+    "Components left outdoors in open boxes",
+    "Bolt lots mixed in the same container",
+    "Cleaning or re-oiling without approval",
+    "No batch record at the joint",
+    "Using rusted or contaminated bolts"
+   ],
+   "notes": "Share an example from experience."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 3",
+   "q": "Should preloading components be washed and re-lubricated before use?",
+   "a": "No, not without approval. Their lubrication condition is part of the tested system.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Part 4 — Assembly and fit-up",
+   "num": "04",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "s21",
+   "layout": "steps",
+   "title": "Typical assembly sequence",
+   "steps": [
+    [
+     "Prepare",
+     "Check fit-up, surfaces and holes"
+    ],
+    [
+     "Insert",
+     "Place bolts, washers and nuts correctly"
+    ],
+    [
+     "Snug",
+     "Bring plies into contact with initial tightening"
+    ],
+    [
+     "Tighten",
+     "Final tightening by the specified method"
+    ]
+   ],
+   "notes": "Follow the method statement. Do not skip the snug-tight stage for preloaded joints."
+  },
+  {
+   "id": "c22",
+   "layout": "cards",
+   "title": "Holes and fit-up",
+   "cards": [
+    [
+     "Hole size",
+     "Nominal clearance holes as specified"
+    ],
+    [
+     "Alignment",
+     "Holes aligned without forcing"
+    ],
+    [
+     "Burrs",
+     "Removed so plies sit tightly"
+    ],
+    [
+     "Gaps",
+     "Within allowed limits"
+    ]
+   ],
+   "notes": "Do not enlarge or drift holes without approval."
+  },
+  {
+   "id": "b23",
+   "layout": "bullets",
+   "title": "Washers and orientation",
+   "items": [
+    "Use washers where the system requires them",
+    "Place washers under the part that is turned",
+    "Chamfer or side orientation as stated in the standard",
+    "Correct number of threads show beyond the nut",
+    "Check against the drawing and procedure"
+   ],
+   "notes": "Details differ by system; follow the standard."
+  },
+  {
+   "id": "b24",
+   "layout": "bullets",
+   "title": "Contact surfaces for slip-resistant joints",
+   "items": [
+    "Surface treatment according to the slip factor in design",
+    "Free of oil, dirt and loose rust",
+    "Coating, if used, must be of the tested type",
+    "Do not paint over the contact area unless specified",
+    "Record the surface treatment"
+   ],
+   "notes": "Slip-resistant joints depend on surface condition."
+  },
+  {
+   "id": "b25",
+   "layout": "bullets",
+   "title": "Tightening sequence",
+   "items": [
+    "Start from the stiffest part of the joint",
+    "Work towards the free edges",
+    "Tighten in stages as the method says",
+    "Repeat the sequence to reach the final value",
+    "Mark finished bolts to avoid missing or repeating"
+   ],
+   "notes": "The method statement states the sequence."
+  },
+  {
+   "id": "c26",
+   "layout": "cards",
+   "title": "Tools for tightening",
+   "cards": [
+    [
+     "Torque wrench",
+     "Calibrated manual or powered"
+    ],
+    [
+     "Impact tools",
+     "Used for snug-tight only where allowed"
+    ],
+    [
+     "Special tools",
+     "Shear wrench for HRC, calibrated gauges for DTI"
+    ],
+    [
+     "Calibration",
+     "Checked at the intervals required"
+    ]
+   ],
+   "notes": "Use calibrated tools and record the calibration."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 4",
+   "q": "Why is a snug-tight stage used before final tightening?",
+   "a": "To bring the plies into firm contact so that the final tightening produces the intended preload.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Part 5 — Preloading and tightening methods",
+   "num": "05",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "t27",
+   "layout": "table",
+   "title": "Methods in EN 1090-2",
+   "head": [
+    "Method",
+    "Principle"
+   ],
+   "rows": [
+    [
+     "Torque method",
+     "Tighten to a calculated torque based on the k-class"
+    ],
+    [
+     "Combined method",
+     "Torque to a first value, then an additional turn angle"
+    ],
+    [
+     "HRC method",
+     "Special bolt with a spline that shears at the torque"
+    ],
+    [
+     "DTI method",
+     "Direct tension indicator washer shows the preload"
+    ]
+   ],
+   "notes": "Source: EN 1090-2 section on preloaded bolting. Always follow the method in the project specification."
+  },
+  {
+   "id": "c28",
+   "layout": "cards",
+   "title": "Torque method",
+   "cards": [
+    [
+     "Principle",
+     "Torque relates to preload through friction"
+    ],
+    [
+     "Needs",
+     "k-class and calibrated torque wrench"
+    ],
+    [
+     "Weakness",
+     "Friction scatter affects preload"
+    ],
+    [
+     "Control",
+     "Calibration and stated tightening procedure"
+    ]
+   ],
+   "notes": "Use only with assemblies that are declared for the torque method."
+  },
+  {
+   "id": "c29",
+   "layout": "cards",
+   "title": "Combined method",
+   "cards": [
+    [
+     "Stage 1",
+     "Tighten to a first torque to seat the plies"
+    ],
+    [
+     "Stage 2",
+     "Add a specified turn angle"
+    ],
+    [
+     "Result",
+     "Preload less affected by friction"
+    ],
+    [
+     "Control",
+     "Mark the position and check the angle"
+    ]
+   ],
+   "notes": "Values come from the standard and from the method statement for the joint."
+  },
+  {
+   "id": "c30",
+   "layout": "cards",
+   "title": "HRC method",
+   "cards": [
+    [
+     "Bolt",
+     "Spline end that shears at a set torque"
+    ],
+    [
+     "Tool",
+     "Special shear wrench"
+    ],
+    [
+     "Check",
+     "Spline sheared off for each bolt"
+    ],
+    [
+     "Records",
+     "Batch and tool control"
+    ]
+   ],
+   "notes": "HRC bolts are part of EN 14399-10 and must be used as a system."
+  },
+  {
+   "id": "c31",
+   "layout": "cards",
+   "title": "DTI method",
+   "cards": [
+    [
+     "Washer",
+     "Direct tension indicator with protrusions"
+    ],
+    [
+     "Principle",
+     "Protrusions flatten as the bolt tension rises"
+    ],
+    [
+     "Check",
+     "Gap measurement with a feeler gauge"
+    ],
+    [
+     "Control",
+     "Use the gauge and the acceptance rule given by the standard"
+    ]
+   ],
+   "notes": "Follow the supplier's instructions and the standard."
+  },
+  {
+   "id": "b32",
+   "layout": "bullets",
+   "title": "Choosing and controlling the method",
+   "items": [
+    "The project specifies the allowed methods",
+    "Method must suit the components supplied",
+    "Method statement states values and sequence",
+    "Pilot test or trial joint where required",
+    "Trained personnel apply the method"
+   ],
+   "notes": "Wrong method for the components is a frequent error."
+  },
+  {
+   "id": "b33",
+   "layout": "bullets",
+   "title": "What not to do",
+   "items": [
+    "Tighten by feel or experience only",
+    "Use impact wrenches for final tightening unless allowed",
+    "Mix methods on the same joint without approval",
+    "Re-tighten bolts already at full preload",
+    "Use uncalibrated tools"
+   ],
+   "notes": "Many failures start with improvised tightening."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 5",
+   "q": "Name the four preloading methods in EN 1090-2.",
+   "a": "Torque, combined, HRC and DTI methods.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Part 6 — Inspection, defects and records",
+   "num": "06",
+   "notes": "Introduce the part."
+  },
+  {
+   "id": "s34",
+   "layout": "steps",
+   "title": "Inspection of bolted joints",
+   "steps": [
+    [
+     "Before",
+     "Check components, documents and tools"
+    ],
+    [
+     "During",
+     "Observe the method and sequence"
+    ],
+    [
+     "After",
+     "Verify marks, gaps or sheared splines"
+    ],
+    [
+     "Record",
+     "Document results and deviations"
+    ]
+   ],
+   "notes": "Inspect a sample or all joints as the specification requires."
+  },
+  {
+   "id": "b35",
+   "layout": "bullets",
+   "title": "Visual inspection checks",
+   "items": [
+    "All bolts present, correct size and class",
+    "Washers and nuts correct and oriented",
+    "Thread projection adequate",
+    "Marks show that bolts were tightened",
+    "No damaged or deformed components or plies"
+   ],
+   "notes": "Visual inspection is the first check on every joint."
+  },
+  {
+   "id": "b36",
+   "layout": "bullets",
+   "title": "Checking torque and angle",
+   "items": [
+    "Inspection torque checks follow the method statement",
+    "Use a calibrated wrench with the stated procedure",
+    "Do not re-tighten bolts as part of inspection unless stated",
+    "Combined method: check the turn angle marks",
+    "Record readings and acceptance"
+   ],
+   "notes": "The standard states how inspection of preloaded joints is done."
+  },
+  {
+   "id": "c37",
+   "layout": "cards",
+   "title": "Defects found in bolted joints",
+   "cards": [
+    [
+     "Missing parts",
+     "No washer or wrong washer"
+    ],
+    [
+     "Wrong component",
+     "Wrong class or system"
+    ],
+    [
+     "Under-tightening",
+     "No evidence of preload"
+    ],
+    [
+     "Damage",
+     "Rust, burrs, deformed plies"
+    ]
+   ],
+   "notes": "Raise a nonconformity report and agree repair."
+  },
+  {
+   "id": "b38",
+   "layout": "bullets",
+   "title": "Corrective actions",
+   "items": [
+    "Replace damaged or wrong components",
+    "Tighten to the method again where allowed",
+    "Re-inspect after the correction",
+    "Investigate cause: training, tools or procedure",
+    "Keep a record of the correction"
+   ],
+   "notes": "Do not hide defects. Record and fix them."
+  },
+  {
+   "id": "t39",
+   "layout": "table",
+   "title": "Bolting inspection record (example)",
+   "head": [
+    "Item",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Joint ID",
+     ""
+    ],
+    [
+     "Component system and batch",
+     ""
+    ],
+    [
+     "Method",
+     ""
+    ],
+    [
+     "Tool ID and calibration",
+     ""
+    ],
+    [
+     "Inspector and date",
+     ""
+    ],
+    [
+     "Result",
+     ""
+    ]
+   ],
+   "notes": "Fill in for each joint or group as the ITP requires."
+  },
+  {
+   "id": "c40",
+   "layout": "cards",
+   "title": "Records to keep",
+   "cards": [
+    [
+     "Component documents",
+     "Batch, certificate, k-class"
+    ],
+    [
+     "Method statement",
+     "Approved procedure"
+    ],
+    [
+     "Tool records",
+     "Calibration and maintenance"
+    ],
+    [
+     "Inspection reports",
+     "Joint results and NCRs"
+    ]
+   ],
+   "notes": "Include them in the final dossier for the structure."
+  },
+  {
+   "id": "m41",
+   "layout": "statement",
+   "title": "A reliable bolted joint is proved by documents, marks and measured results, not by trust",
+   "sub": "Check the system, control the method, inspect each joint and keep the records.",
+   "notes": "Close the course."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Knowledge check — Part 6",
+   "q": "What should you do when bolts are found without any tightening evidence?",
+   "a": "Raise a nonconformity, have them tightened or replaced by the specified method, then re-inspect and record.",
+   "notes": "Ask the group first, then reveal the answer."
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Ten rules to remember",
+   "items": [
+    "Use the system and class the design requires",
+    "Check marks and certificates on delivery",
+    "Store in packaging, dry and separated by batch",
+    "Keep lubrication as supplied",
+    "Check holes, surfaces and washers before assembly",
+    "Snug-tighten first, then use the specified method",
+    "Use calibrated tools only",
+    "Never tighten by feel",
+    "Inspect every joint and mark the result",
+    "Record batches, tools and results"
+   ],
+   "notes": "Read the rules together."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Good bolting is controlled bolting",
+   "sub": "Right components, right method, calibrated tools and complete records.",
+   "notes": "Close the course and remind the group about the exam."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Thank you",
+   "sub": "Open the Exam tab to take the 20-question test. You need 80% to pass.",
+   "notes": "Remind the group about the exam and the certificate of completion."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "Preloaded joints are used to:",
+   "o": [
+    "Prevent slip and resist loosening or fatigue",
+    "Look nicer",
+    "Save steel only",
+    "Avoid inspection"
+   ],
+   "a": 0,
+   "why": "Preload gives controlled clamping."
+  },
+  {
+   "part": 1,
+   "q": "Who specifies the type of bolted connection?",
+   "o": [
+    "The courier",
+    "The designer",
+    "The supplier's driver",
+    "The visitor"
+   ],
+   "a": 1,
+   "why": "Design defines connection type."
+  },
+  {
+   "part": 1,
+   "q": "EN 14399 relates to:",
+   "o": [
+    "Paint",
+    "Welding procedure",
+    "High-strength structural bolting assemblies for preloading",
+    "NDT"
+   ],
+   "a": 2,
+   "why": "It covers preloading assemblies."
+  },
+  {
+   "part": 1,
+   "q": "EN 1090-2 covers:",
+   "o": [
+    "Only paint",
+    "Only aluminium",
+    "Only design",
+    "Execution of steel structures, including bolting"
+   ],
+   "a": 3,
+   "why": "It sets execution requirements."
+  },
+  {
+   "part": 1,
+   "q": "Slip-resistant joints depend on:",
+   "o": [
+    "Friction between prepared surfaces",
+    "Only paint colour",
+    "Washer colour",
+    "Luck"
+   ],
+   "a": 0,
+   "why": "Friction carries the load."
+  },
+  {
+   "part": 1,
+   "q": "Which document states the tightening method?",
+   "o": [
+    "The invoice",
+    "The method statement",
+    "The brochure",
+    "The delivery note"
+   ],
+   "a": 1,
+   "why": "The procedure defines the method."
+  },
+  {
+   "part": 1,
+   "q": "Mechanical properties of bolts are covered by:",
+   "o": [
+    "ISO 9001",
+    "ISO 3834",
+    "ISO 898-1",
+    "ISO 8501"
+   ],
+   "a": 2,
+   "why": "ISO 898-1 defines property classes."
+  },
+  {
+   "part": 2,
+   "q": "Common structural bolt property classes include:",
+   "o": [
+    "1.1 and 2.2",
+    "99.9 only",
+    "0.5",
+    "8.8 and 10.9"
+   ],
+   "a": 3,
+   "why": "These are typical structural classes."
+  },
+  {
+   "part": 2,
+   "q": "For preloaded joints the usual class is:",
+   "o": [
+    "10.9 (or 8.8 where allowed by the system)",
+    "4.6 only",
+    "Anything",
+    "No class"
+   ],
+   "a": 0,
+   "why": "High-strength classes are used."
+  },
+  {
+   "part": 2,
+   "q": "Marking on bolt heads shows:",
+   "o": [
+    "Price",
+    "Manufacturer and property class",
+    "Delivery date",
+    "Colour of paint"
+   ],
+   "a": 1,
+   "why": "Marks identify source and class."
+  },
+  {
+   "part": 2,
+   "q": "The k-class describes:",
+   "o": [
+    "Colour",
+    "Length",
+    "Friction behaviour of the assembly",
+    "Cost"
+   ],
+   "a": 2,
+   "why": "It matters for torque tightening."
+  },
+  {
+   "part": 2,
+   "q": "HRC bolts are tightened until:",
+   "o": [
+    "They squeak",
+    "They turn red",
+    "They are hot",
+    "The spline end shears off"
+   ],
+   "a": 3,
+   "why": "The spline indicates the torque reached."
+  },
+  {
+   "part": 2,
+   "q": "Mixing bolts and nuts from different systems is:",
+   "o": [
+    "Not allowed for preloaded assemblies",
+    "Always fine",
+    "Recommended",
+    "Required"
+   ],
+   "a": 0,
+   "why": "Systems are tested as sets."
+  },
+  {
+   "part": 2,
+   "q": "Batch certificates for preloaded assemblies should include:",
+   "o": [
+    "Only the price",
+    "System and k-class data",
+    "Only the colour",
+    "Nothing"
+   ],
+   "a": 1,
+   "why": "Data supports the method."
+  },
+  {
+   "part": 3,
+   "q": "Preloading components should be stored:",
+   "o": [
+    "Outdoors in the rain",
+    "Loose on the ground",
+    "In original packaging, dry and protected",
+    "Mixed with other batches"
+   ],
+   "a": 2,
+   "why": "Condition affects tightening."
+  },
+  {
+   "part": 3,
+   "q": "Should you wash off the lubrication before use?",
+   "o": [
+    "Yes always",
+    "Yes with petrol",
+    "It does not matter",
+    "No, not without approval"
+   ],
+   "a": 3,
+   "why": "Lubrication is part of the tested system."
+  },
+  {
+   "part": 3,
+   "q": "Heavily rusted bolts should be:",
+   "o": [
+    "Not used for preloading",
+    "Used anyway",
+    "Painted",
+    "Mixed in"
+   ],
+   "a": 0,
+   "why": "Corrosion changes friction."
+  },
+  {
+   "part": 3,
+   "q": "On site take:",
+   "o": [
+    "The whole pallet",
+    "Only what is needed for the shift",
+    "Random handfuls",
+    "Nothing"
+   ],
+   "a": 1,
+   "why": "Limits exposure to weather."
+  },
+  {
+   "part": 3,
+   "q": "Preloaded bolts tightened to full preload are normally:",
+   "o": [
+    "Always reused",
+    "Reused ten times",
+    "Not reused",
+    "Painted and reused"
+   ],
+   "a": 2,
+   "why": "Reuse is generally not allowed for preloaded bolts."
+  },
+  {
+   "part": 3,
+   "q": "Unused components after the shift should be:",
+   "o": [
+    "Left on the beam",
+    "Thrown away",
+    "Mixed with others",
+    "Returned to proper storage"
+   ],
+   "a": 3,
+   "why": "Protect and record them."
+  },
+  {
+   "part": 3,
+   "q": "Mixed batches in one container cause:",
+   "o": [
+    "Loss of traceability and risk of wrong use",
+    "No problem",
+    "Better results",
+    "Cheaper work"
+   ],
+   "a": 0,
+   "why": "Keep batches apart."
+  },
+  {
+   "part": 4,
+   "q": "The snug-tight stage:",
+   "o": [
+    "Is the final tightening",
+    "Brings plies into firm contact before final tightening",
+    "Is skipped",
+    "Is for painting"
+   ],
+   "a": 1,
+   "why": "It prepares the joint."
+  },
+  {
+   "part": 4,
+   "q": "Holes should be:",
+   "o": [
+    "Enlarged freely",
+    "Drifted with a hammer",
+    "Aligned without forcing",
+    "Ignored"
+   ],
+   "a": 2,
+   "why": "Do not force or enlarge holes."
+  },
+  {
+   "part": 4,
+   "q": "Burrs around holes should be:",
+   "o": [
+    "Left in place",
+    "Painted",
+    "Welded",
+    "Removed so plies sit tightly"
+   ],
+   "a": 3,
+   "why": "Burrs prevent contact."
+  },
+  {
+   "part": 4,
+   "q": "Contact surfaces of slip-resistant joints should be:",
+   "o": [
+    "As specified for the slip factor",
+    "Oiled",
+    "Covered with dirt",
+    "Painted randomly"
+   ],
+   "a": 0,
+   "why": "Surface condition governs slip."
+  },
+  {
+   "part": 4,
+   "q": "Tightening should start from:",
+   "o": [
+    "The free edge",
+    "The stiffest part of the joint",
+    "The outside corner",
+    "Anywhere"
+   ],
+   "a": 1,
+   "why": "Work towards the free edges."
+  },
+  {
+   "part": 4,
+   "q": "Tightening tools must be:",
+   "o": [
+    "Borrowed",
+    "Uncontrolled",
+    "Calibrated",
+    "Painted"
+   ],
+   "a": 2,
+   "why": "Calibration is required."
+  },
+  {
+   "part": 4,
+   "q": "Impact wrenches for final tightening are:",
+   "o": [
+    "Always the best",
+    "Recommended",
+    "Required",
+    "Allowed only if the specification permits"
+   ],
+   "a": 3,
+   "why": "Check the specification."
+  },
+  {
+   "part": 4,
+   "q": "Marking finished bolts helps to:",
+   "o": [
+    "Show which ones are tightened and avoid missing or repeats",
+    "Decorate",
+    "Advertise",
+    "Cool them"
+   ],
+   "a": 0,
+   "why": "Marks aid control."
+  },
+  {
+   "part": 5,
+   "q": "The torque method uses:",
+   "o": [
+    "Guessing",
+    "A calculated torque based on the k-class",
+    "Hand feel only",
+    "Welding"
+   ],
+   "a": 1,
+   "why": "Torque relates to preload via friction."
+  },
+  {
+   "part": 5,
+   "q": "The combined method uses:",
+   "o": [
+    "Only paint",
+    "Only heat",
+    "Torque followed by a turn angle",
+    "Only weight"
+   ],
+   "a": 2,
+   "why": "Combines torque and rotation."
+  },
+  {
+   "part": 5,
+   "q": "The DTI method uses:",
+   "o": [
+    "A paint indicator",
+    "A bell",
+    "A thermometer",
+    "A washer with protrusions that flatten as tension rises"
+   ],
+   "a": 3,
+   "why": "The gap shows preload."
+  },
+  {
+   "part": 5,
+   "q": "Tightening by feel is:",
+   "o": [
+    "Not acceptable as a method",
+    "Fine for all joints",
+    "The best method",
+    "Required"
+   ],
+   "a": 0,
+   "why": "Use specified methods."
+  },
+  {
+   "part": 5,
+   "q": "Changing methods on a joint:",
+   "o": [
+    "Is free",
+    "Needs approval",
+    "Is recommended",
+    "Is irrelevant"
+   ],
+   "a": 1,
+   "why": "Mixing methods can invalidate the joint."
+  },
+  {
+   "part": 5,
+   "q": "Re-tightening bolts already at full preload is:",
+   "o": [
+    "Required daily",
+    "Always good",
+    "Not recommended without procedure",
+    "Cheap"
+   ],
+   "a": 2,
+   "why": "It may overload the bolt."
+  },
+  {
+   "part": 5,
+   "q": "Which method uses a shear wrench?",
+   "o": [
+    "Torque",
+    "Combined",
+    "Visual",
+    "HRC"
+   ],
+   "a": 3,
+   "why": "HRC spline is sheared by a special wrench."
+  },
+  {
+   "part": 5,
+   "q": "Values for tightening come from:",
+   "o": [
+    "The standard and the method statement",
+    "Guesswork",
+    "Social media",
+    "Rumours"
+   ],
+   "a": 0,
+   "why": "Authorised documents."
+  },
+  {
+   "part": 6,
+   "q": "Visual inspection of a joint checks:",
+   "o": [
+    "The weather",
+    "Parts present, right size and class, thread projection",
+    "The price",
+    "The colour of the hat"
+   ],
+   "a": 1,
+   "why": "These are basic checks."
+  },
+  {
+   "part": 6,
+   "q": "A missing washer is:",
+   "o": [
+    "Normal",
+    "Ignored",
+    "A nonconformity to be corrected",
+    "Decorative"
+   ],
+   "a": 2,
+   "why": "It must be fixed and recorded."
+  },
+  {
+   "part": 6,
+   "q": "A joint record should include:",
+   "o": [
+    "Only the date",
+    "Only the weather",
+    "Nothing",
+    "Component batch, method, tool ID and result"
+   ],
+   "a": 3,
+   "why": "Records prove control."
+  },
+  {
+   "part": 6,
+   "q": "When bolts show no tightening evidence:",
+   "o": [
+    "Raise an NCR, correct and re-inspect",
+    "Ignore",
+    "Paint over",
+    "Hide"
+   ],
+   "a": 0,
+   "why": "Correct and record."
+  },
+  {
+   "part": 6,
+   "q": "Inspection torque checks should follow:",
+   "o": [
+    "Opinion",
+    "The method statement",
+    "Random values",
+    "Guess"
+   ],
+   "a": 1,
+   "why": "Procedures define checks."
+  },
+  {
+   "part": 6,
+   "q": "Bolting records belong in:",
+   "o": [
+    "The trash",
+    "Nowhere",
+    "The final dossier of the structure",
+    "Only an email"
+   ],
+   "a": 2,
+   "why": "They prove conformity."
+  },
+  {
+   "part": 6,
+   "q": "Who is responsible for ensuring calibrated tools are used?",
+   "o": [
+    "Nobody",
+    "The courier",
+    "The visitor",
+    "The fabricator and the inspector verify it"
+   ],
+   "a": 3,
+   "why": "Calibration is controlled by the fabricator."
+  }
+ ]
+}
