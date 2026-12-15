@@ -7,7 +7,7 @@ from reportlab.pdfbase.ttfonts import TTFont
 FONT='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'; FONTB='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 pdfmetrics.registerFont(TTFont('DV',FONT)); pdfmetrics.registerFont(TTFont('DVB',FONTB))
 ORG=HexColor('#FF5B1F'); INK=HexColor('#0B0C0E')
-def wm(w,h,code,cover=0.0):
+def wm(w,h,code,cover=0.0,soon=False):
     b=io.BytesIO(); c=canvas.Canvas(b,pagesize=(w,h))
     c.saveState(); c.setFillColor(Color(1,0.36,0.12,alpha=0.10)); c.setFont('DVB',30)
     for y in range(-200,int(h)+200,150):
@@ -22,9 +22,9 @@ def wm(w,h,code,cover=0.0):
         c.setFillColor(HexColor('#ffffff')); c.setFont('DV',9.5); c.drawCentredString(w/2,top/2-12,f'{code} · editable file · qhseexpert.com')
     c.setFillColor(INK); c.rect(0,0,w,18,fill=1,stroke=0)
     c.setFillColor(HexColor('#ffffff')); c.setFont('DV',7.5)
-    c.drawCentredString(w/2,6,f'{code}  |  Preview by QHSE Expert — HSE, Quality & Compliance Solutions  |  Full editable version: qhseexpert.com  |  WhatsApp +994 50 628 77 31')
+    c.drawCentredString(w/2,6,(f'{code}  |  Preview by QHSE Expert — HSE, Quality & Compliance Solutions  |  Full editable version: coming soon at qhseexpert.com' if soon else f'{code}  |  Preview by QHSE Expert — HSE, Quality & Compliance Solutions  |  Full editable version: qhseexpert.com  |  WhatsApp +994 50 628 77 31'))
     c.save(); b.seek(0); return PdfReader(b).pages[0]
-def endpage(w,h,title,code,shown,total,fmt):
+def endpage(w,h,title,code,shown,total,fmt,soon=False):
     b=io.BytesIO(); c=canvas.Canvas(b,pagesize=(w,h))
     c.setFillColor(INK); c.rect(0,0,w,h,fill=1,stroke=0)
     c.setFillColor(ORG); c.rect(56,h-150,64,6,fill=1,stroke=0)
@@ -35,8 +35,10 @@ def endpage(w,h,title,code,shown,total,fmt):
      '  •  placeholders for your company name, logo, people and sites,','  •  ready to adapt for ISO 9001 / 14001 / 45001 certification audits.','',
      'Order this document or a complete template kit (from $200 per standard):','  qhseexpert.com/#documents   ·   qhseexpert.com/#kits','  WhatsApp +994 50 628 77 31   ·   info@qhseexpert.com','',
      'QHSE Expert — HSE, Quality & Compliance Solutions','Prepared by an ISO 9001 and ISO 45001 Lead Auditor with 25+ years in Quality and HSE.']
+    if soon:
+        lines=lines[:9]+['The full version will be available soon:','  qhseexpert.com/#documents   ·   qhseexpert.com/#kits','','QHSE Expert — HSE, Quality & Compliance Solutions']
     for l in lines:
-        if l.startswith('Order'): c.setFillColor(ORG); c.setFont('DVB',12)
+        if l.startswith('Order') or l.startswith('The full version will'): c.setFillColor(ORG); c.setFont('DVB',12)
         else: c.setFillColor(HexColor('#ffffff')); c.setFont('DV',12)
         c.drawString(56,y,l); y-=21
     c.save(); b.seek(0); return PdfReader(b).pages[0]
@@ -58,9 +60,9 @@ def main(masters_dir, names):
         w=PdfWriter()
         for x in range(k):
             p=r.pages[x]; pw,ph=float(p.mediabox.width),float(p.mediabox.height)
-            p.merge_page(wm(pw,ph,code,0.55 if n==1 else 0)); w.add_page(p)
+            p.merge_page(wm(pw,ph,code,0.55 if n==1 else 0,d.get('soon',False))); w.add_page(p)
         pw,ph=float(r.pages[0].mediabox.width),float(r.pages[0].mediabox.height)
-        w.add_page(endpage(pw,ph,d['title'],code,k if n>1 else 'part of 1',n,d.get('fmt','Word')))
+        w.add_page(endpage(pw,ph,d['title'],code,k if n>1 else 'part of 1',n,d.get('fmt','Word'),d.get('soon',False)))
         w.add_metadata({'/Title':f"{code} {d['title']} (preview)",'/Author':'QHSE Expert'})
         w.write(os.path.join(ROOT,d['file']))
         subprocess.run(['pdftoppm','-png','-r','28','-f','1','-l','1','-singlefile',os.path.join(ROOT,d['file']),'/tmp/libthumb'],check=True)

@@ -36,13 +36,16 @@
 "items": [
 "Risk Assessment, Method Statements and Work Control",
 "Document Information",
-"For Review / Implementation",
+"HSE Responsible Person",
 "Managing Director / Authorized Manager",
-"Appendix A – Routine Work Register",
-"Appendix B – Reassessment Triggers",
-"Appendix C – Pre-Start Confirmation",
-"Appendix D – Required Forms",
-"PPE, report hazards and stop unsafe work. Contractors shall meet the same or higher requirements."
+"Appendix A - Routine work register",
+"Appendix B - Reassessment triggers",
+"Appendix C - Pre-start confirmation card",
+"Appendix D - SSOW field verification checklist",
+"Appendix E - Method statement minimum contents",
+"Not covered: the response to emergencies (see HSE-P-04 / HP-09) and the detailed permit-to-work rules for high-risk work",
+"Relevant requirement",
+"ILO Guidelines on occupational safety and health management systems - planning and implementation, prevention and control measures."
 ]
 },
 "HSE-P-04": {
@@ -177,6 +180,7 @@
 "QAQC-F-08-01": {
 "toc": [],
 "items": [
+"Incoming·Inspection Report",
 "Complete one report for each delivery (or for each material group of a delivery). Attach the certificates and the reports of the supplier.",
 "Delivery note / invoice No.",
 "Customer order No. (if the purchase is for an order)",
@@ -187,8 +191,7 @@
 "Complete substation or switchgear cell",
 "Packaging and accessories",
 "Outsourced process on return",
-"Item and specification (grade, size, type)",
-"Heat / lot / serial"
+"Item and specification (grade, size, type)"
 ]
 },
 "QAQC-F-09-04": {
@@ -201,7 +204,9 @@
 "Equipment (instrument, probes, reference blocks) and calibration valid until",
 "Inspector (name, qualification level, certificate No.)",
 "Defect type and position",
-"Repair and re-test result"
+"Repair and re-test result",
+"All inspected welds are accepted",
+"Rejected welds were repaired and re-tested; all are accepted"
 ]
 },
 "QAQC-ITP-01": {
@@ -273,6 +278,7 @@
 "QMS-CL-05-01": {
 "toc": [],
 "items": [
+"Order·Risk Checklist",
 "Are the drawings, the specification and the standards complete and clear?",
 "Are there special or non-standard requirements (new product, coating system, tests, certificates)?",
 "Is the delivery date realistic with the capacity and the material availability?",
@@ -283,8 +289,7 @@
 "Is there work at height, near live lines or with heavy lifting?",
 "Are permits or approvals needed from the customer or the authorities?",
 "Are the penalties, the warranty and the payment terms acceptable?",
-"Are there legal or customer requirements that are new to the",
-"Risk level of the order"
+"Are there legal or customer requirements that are new to the"
 ]
 },
 "QAQC-CL-09-01": {
@@ -320,6 +325,7 @@
 "QMS-CL-10-01": {
 "toc": [],
 "items": [
+"Induction Checklist",
 "Position; department",
 "Company, structure, products, rules of work, documents of the person, job description signed",
 "Safety induction, fire and first aid rules, protective equipment issued, hazards of the workplace",
@@ -330,8 +336,7 @@
 "Mentor appointed; the training programme and the skills to be reached agreed",
 "Qualification and permits checked (for special occupations); practical test where required",
 "Assessment after the induction: the level of the skills, permission for the independent work",
-"Employee (acknowledged)",
-"HR Manager (filed in the personnel file)"
+"Employee (acknowledged)"
 ]
 },
 "QAQC-CL-11-01": {
@@ -354,6 +359,7 @@
 "QMS-CL-12-01": {
 "toc": [],
 "items": [
+"Pre-Use Checklist of the Lifting",
 "Equipment number and name",
 "Operator or driver",
 "Place (workshop, site)",
@@ -364,8 +370,7 @@
 "Brakes, steering, tyres, outriggers and hydraulics are in order",
 "Levels of fuel, oil and coolant are sufficient; the battery and the electrical parts are in order",
 "Load limits and the load chart are available; the working area and the ground are safe",
-"Defects found and the actions taken (the equipment is tagged if it is not safe)",
-"Foreman (reviewed)"
+"Defects found and the actions taken (the equipment is tagged if it is not safe)"
 ]
 },
 "QMS-CL-15-01": {
@@ -476,10 +481,18 @@
 "HSE-POL-02": {
 "toc": [],
 "items": [
-"Director e PR e PR",
-"Contractors and subcontractors are required to comply with this Policy and applicable project requirements.",
-"Non-compliance may result in removal of personnel from the workplace and appropriate contractual or disciplinary action.",
-"HSE-POL-02 · you have seen part of 1 of 1 page(s)"
+"Company premises, at project and client sites, in Company vehicles and while on Company business;",
+"This Policy supports the Company's HSE Policy and its occupational health and safety management system",
+"Company locations, client sites, in Company vehicles and during business travel and Company events.",
+"Client or project rules apply in addition where they are stricter.",
+"Traffic and transport rules of the country of operation for drivers [insert the legal limit and reference].",
+"Client and project requirements (contract HSE specification, client drug and alcohol standard) [list].",
+"Data protection law of the country of operation for test results and medical information [insert reference].",
+"Impaired / under the influence",
+"Safety-critical work",
+"Post-incident test",
+"Medical Review Officer (MRO)",
+"Possession or sale of illegal drugs at work will be reported to the authorities where the law requires."
 ]
 },
 "HSE-PL-01": {
@@ -631,18 +644,18 @@
 "QMS-F-05-01": {
 "toc": [],
 "items": [
-"Production Manager Define the share of welds tested by",
-"Coating thickness or adhesion is below the",
-"Production Manager Record the coating parameters for each",
-"Nonconforming or uncertified material is received Incoming inspection (QP-08); certificates EN and used, which causes defects and loss of",
-"Head of Purchasing Require the 3.1 certificate in every",
-"Installation errors (foundation, verticality, earthing, connection) cause rework, claims or a safety hazard",
-"Installation Manager Appoint the Installation Manager; use the",
-"Steel, zinc, resin or components are delivered late (supply shortage, single supplier), and the production and the delivery dates are missed",
-"Head of Purchasing Qualify a second source for the main",
-"The requirements of the customer are",
 "Risk (cause, event, effect)",
-"Installation plan, foundation inspection and installation checklist (QP-11); tests after installation"
+"Coating thickness or adhesion is below the",
+"Nonconforming or uncertified material is received Incoming inspection (QP-08); certificates EN and used, which causes defects and loss of",
+"Installation errors (foundation, verticality, earthing, connection) cause rework, claims or a safety hazard",
+"Installation plan, foundation inspection and installation checklist (QP-11); tests after installation",
+"Steel, zinc, resin or components are delivered late (supply shortage, single supplier), and the production and the delivery dates are missed",
+"Supplier evaluation (F-07-02); follow-up of the deliveries; safety stock of the standard items",
+"Action (required for High)",
+"Action status P after C after",
+"Production Manager Record the coating parameters for each",
+"Head of Purchasing Require the 3.1 certificate in every",
+"Installation Manager Appoint the Installation Manager; use the"
 ]
 },
 "QMS-F-05-02": {
@@ -761,6 +774,7 @@
 "QAQC-F-07-06": {
 "toc": [],
 "items": [
+"Inspection Before Shipment",
 "Report No. / date of the inspection",
 "Purchase order No. (F-07-05) / customer order No.",
 "Manufacturer; place of the inspection",
@@ -771,8 +785,7 @@
 "Technical specification and drawings of the order are available and agreed (single-line diagram, arrangement)",
 "Type test reports of the model are available and acceptable",
 "Unit identified; nameplate data agree with the order (ratings, voltage, frequency, short-circuit rating)",
-"Visual and dimensional inspection: finish, welds, painting, labels, accessories",
-"Routine test witnessed: mechanical operation and interlocks"
+"Visual and dimensional inspection: finish, welds, painting, labels, accessories"
 ]
 },
 "QAQC-F-07-07": {
@@ -817,6 +830,7 @@
 "QAQC-F-08-03": {
 "toc": [],
 "items": [
+"Acceptance of Galvanized",
 "Order / project No.",
 "Date of receipt and inspection",
 "Products, drawing No. and quantity (items / kg)",
@@ -827,8 +841,7 @@
 "Steel, thickness 6 mm and over",
 "Steel, thickness 3 mm up to 6 mm",
 "Steel, thickness 1,5 mm up to 3 mm",
-"Steel, thickness less than 1,5 mm",
-"Castings, 6 mm and over"
+"Steel, thickness less than 1,5 mm"
 ]
 },
 "QMS-F-09-01": {
@@ -851,6 +864,7 @@
 "QAQC-F-09-02": {
 "toc": [],
 "items": [
+"Final Inspection Report",
 "Part A - Final inspection report (completed by the QC Inspector; stays in the order file)",
 "Production order No. / date",
 "Customer; customer order No.",
@@ -861,8 +875,7 @@
 "Coating: thickness and adhesion accepted; coating record F-0905 attached",
 "Appearance: no damage, runs, bare spots or contamination",
 "Marking, nameplate and serial number are correct",
-"Accessories complete (base plate, anchor bolts, door, fixings, covers)",
-"Panels: routine test protocol F-09-07 signed and attached"
+"Accessories complete (base plate, anchor bolts, door, fixings, covers)"
 ]
 },
 "QAQC-F-09-03": {
@@ -871,9 +884,9 @@
 "Filled in by the welder or the foreman during the work, one log for each order and welding procedure.",
 "Production order No.; product and drawing",
 "Welding procedure specification (WPS) No.; standard",
-"Material and thickness",
 "Consumables (type, batch No.); shielding gas",
-"Preheat / interpass (°C)"
+"Preheat / interpass (°C)",
+"Material and thickness"
 ]
 },
 "QAQC-F-09-05": {
@@ -901,6 +914,7 @@
 "QAQC-F-09-07": {
 "toc": [],
 "items": [
+"Routine Test Protocol",
 "Routine verification of each panel before release, as required by IEC 61439. Attach to the final inspection report (F-09-02).",
 "Panel designation and type",
 "Serial No.; production order No.",
@@ -911,8 +925,7 @@
 "Method and requirement",
 "Inspection of the assembly and the wiring",
 "Agrees with the drawing and the single-line diagram; labels and identification",
-"Degree of protection (IP)",
-"Enclosure, doors, seals and cable entries as specified"
+"Degree of protection (IP)"
 ]
 },
 "QAQC-F-09-08": {
@@ -935,6 +948,7 @@
 "QAQC-F-09-09": {
 "toc": [],
 "items": [
+"Welding Procedure Specification",
 "Used for every welding procedure specification (WPS) applied in the factory and on site. A WPS is issued by the Welding",
 "Welding process (EN ISO 4063)",
 "Application (product, order or standard joint)",
@@ -945,13 +959,13 @@
 "Parent material group (CEN ISO/TR 15608) and grade",
 "Thickness range (mm) and outside diameter range (mm)",
 "Weld preparation and sketch (include reference to drawing)",
-"Welding position (EN ISO 6947)",
-"Backing, back gouging, root treatment"
+"Welding position (EN ISO 6947)"
 ]
 },
 "QAQC-F-09-10": {
 "toc": [],
 "items": [
+"Non-Destructive Testing",
 "Report No. and date",
 "Order / project and drawing No.",
 "Product and weld joints tested",
@@ -968,6 +982,7 @@
 "QAQC-F-09-11": {
 "toc": [],
 "items": [
+"Low-Voltage Panel Design",
 "Panel type and designation, order No. and drawing No.",
 "Rated voltage Un / Ue (V), frequency (Hz) and system earthing",
 "Rated current of the assembly InA and of the busbars (A)",
@@ -978,13 +993,13 @@
 "Reference design (test report No., laboratory) or own test",
 "Standard edition applied",
 "Comparison with reference design (C)",
-"Reference document / result",
-"Strength of materials and parts: corrosion resistance, thermal stability of insulating materials, UV, lifting, mechanical impact"
+"Reference document / result"
 ]
 },
 "QMS-F-10-01": {
 "toc": [],
 "items": [
+"Annual Training·Plan and Training Record",
 "Part A. Annual training plan, year: ________",
 "Subject and purpose",
 "Approval of the plan",
@@ -1012,6 +1027,7 @@
 "QAQC-F-11-01": {
 "toc": [],
 "items": [
+"Installation Checklist",
 "Part A - Installation checklist",
 "Order No.; contract; customer",
 "Lighting installation",
@@ -1022,8 +1038,7 @@
 "Period of the works",
 "Installation Manager; foreman",
 "Pre-installation checklist CL-11-01 completed; permissions obtained",
-"Foundations inspected and accepted (F-11-02) before the erection",
-"Products agree with the order; passports and certificates available; no damage from the delivery"
+"Foundations inspected and accepted (F-11-02) before the erection"
 ]
 },
 "QAQC-F-11-02": {
@@ -1172,6 +1187,7 @@
 "QMS-F-14-02": {
 "toc": [],
 "items": [
+"Design Review, Verification",
 "Part A. Design review",
 "Design No.; stage; date",
 "The design inputs are met; the requirements are complete and consistent",
@@ -1182,13 +1198,13 @@
 "The product can be installed as designed; the foundation and the connection are adequate",
 "The materials and the components are available",
 "The risks and the safety of the design are considered (QP-05)",
-"The outputs are complete: drawings, bill of materials, instructions",
-"Decisions and actions (owner, date)"
+"The outputs are complete: drawings, bill of materials, instructions"
 ]
 },
 "QMS-F-14-03": {
 "toc": [],
 "items": [
+"Design·Change Notice",
 "Source of the change",
 "Description of the change and the reason",
 "Effect on the inputs, the calculations, the outputs, the cost, the delivery date and the risk",
@@ -1225,6 +1241,7 @@
 "QMS-F-16-01": {
 "toc": [],
 "items": [
+"Customer·Satisfaction Survey",
 "Customer; order and site; date",
 "Person who completes the survey (name, position, optional)",
 "Quality of the products (conformity, coating, appearance)",
@@ -1235,8 +1252,7 @@
 "Professionalism and competence of the personnel",
 "Safety of the work and the products",
 "Warranty and service (if you had a need of it)",
-"Overall opinion on the cooperation",
-"Would you recommend the Company to others?"
+"Overall opinion on the cooperation"
 ]
 },
 "QMS-F-16-02": {
@@ -1263,6 +1279,7 @@
 "QMS-F-17-02": {
 "toc": [],
 "items": [
+"Process Report for",
 "Indicator, target, result for the last periods, trend, comment",
 "Objectives of the process; progress of the action plans (F-06-01); achieved or not, and the reasons",
 "Inspection and test results; nonconformities and complaints of the process; corrective actions and their effectiveness",
@@ -1702,17 +1719,17 @@
 "toc": [],
 "items": [
 "Induction ·and Briefing Record",
-"Type of the briefing",
-"Given by (name and position)",
-"Topics (tick what was covered)",
-"Policy PC-04 and the Life-Saving Rules",
-"Hazards and the rules of the workplace",
-"PPE: issue and use",
-"Emergency plan, alarms, assembly point, first aid",
-"Right and duty to stop the work; reporting",
-"Alcohol and drugs; fitness for work",
-"Waste, spills and the environmental rules",
-"Permits to work and the isolation"
+"A. Briefing details",
+"Introductory (before the first working day) ☐ Initial at the work place",
+"Repeat (periodic) ☐ Unscheduled (after a change, an incident, new law or rules, absence)",
+"Targeted (one-off task, e.g. under a permit to work)",
+"Reason for an unscheduled or targeted briefing",
+"Date, start and end time (duration)",
+"Place / department / site",
+"Given by (name, position, training certificate no.)",
+"Language(s) of the briefing; interpreter (name)",
+"Electronic record no. (if recorded in the electronic system)",
+"B. Topics covered (tick)"
 ]
 },
 "HSE-HF-05-02": {
@@ -1731,29 +1748,35 @@
 "HSE-HF-05-03": {
 "toc": [],
 "items": [
-"Date; time; place or site",
-"Foreman (leader of the talk)",
-"Daily task and the hazards ☐ Incident of the month ☐ LifeSaving Rule of the month ☐ Other: ______________",
-"Hazards and the controls that were discussed",
-"Weather, conditions of the day; the changes since yesterday",
-"Questions and ideas of the workers"
+"Record of a short task briefing (toolbox talk) held by the work leader before the task or shift and whenever conditions change.",
+"Keep it short (10-15 minutes), specific to today's work, and check that every worker understood the key controls.",
+"Date; start and end time; place or site",
+"Order / area / work; permit no. (if any)",
+"Talk given by (work leader, foreman)",
+"Language of the talk; interpreter",
+"Pre-task / start of shift ☐ Change of conditions ☐ After an incident or safety alert",
+"B. Today's task, hazards and controls",
+"Task and main steps",
+"Documents used (JSA / MRA, method statement, work instruction)",
+"Control (what we do)",
+"Conditions today: weather, lighting, ground, other trades nearby, changes since yesterday"
 ]
 },
 "HSE-HF-06-01": {
 "toc": [],
 "items": [
 "Hazard and Near-Miss",
-"Date and time; place",
-"What was seen or what happened",
-"What could have happened (the worst credible outcome)",
-"Unsafe condition ☐ Unsafe act ☐ Near miss ☐ Environmental",
-"Idea for improvement ☐ Other",
-"What was done at once (the work stopped? the place made safe?)",
-"Reported by (name; optional: the report can be anonymous)",
-"Handling (HSE Engineer)",
-"Register number (HF-10-03)",
-"Low ☐ Medium ☐ High ☐ Intolerable",
-"Action, owner and date"
+"Part A. Report (completed by the person who saw it)",
+"Date and time of the event or observation",
+"Place: site, building, area, equipment no.",
+"Department / contractor company",
+"Unsafe condition ☐ Unsafe act / behaviour ☐ Near miss (no injury or damage, but it could have happened)",
+"Environmental (spill, leak, waste, dust, noise) ☐ Good practice seen",
+"Improvement idea ☐ Other",
+"Activity or hazard involved (tick all that apply)",
+"What did you see or what happened? (facts: who, what, where, how - not blame)",
+"What is the worst outcome that could credibly have happened?",
+"First aid ☐ Medical treatment ☐ Lost-time injury ☐ Permanent injury or fatality"
 ]
 },
 "HSE-HF-06-01-AZ": {
@@ -1801,18 +1824,18 @@
 "HSE-HF-07-02": {
 "toc": [],
 "items": [
-"Permit no. (register)",
-"Order, site and the exact place of the work",
-"Description of the work",
-"Valid from (date, time) to (date, time) (not longer than one shift)",
-"Leader of the work; the persons who work (names)",
-"JSA HF-01-02 attached",
-"Type of the hot work",
-"Welding ☐ Cutting (gas or plasma) ☐ Grinding ☐ Brazing",
-"Fire watch (name); the extinguisher type and number",
-"Controls (tick when done; \"n/a\" if not applicable)",
-"The work cannot be done in the designated welding bay or the work place is not controlled",
-"The flammable materials are removed from [10] m or are covered with the fire blankets; the floor and the walls are checked"
+"Permit no. (from the permit register)",
+"Linked permits and certificates",
+"Work at height HF-07-03 ☐ Confined space ☐ Gas-free certificate no.",
+"Order / project, site, building",
+"Exact place (level, grid line, room, equipment no.)",
+"Description of the work and method",
+"Equipment used (ID no.)",
+"Valid from (date, time) to (date, time) - max. one shift",
+"Work leader (performing authority)",
+"Workers (name, qualification / welder certificate no.)",
+"Fire watch (name) - trained in extinguisher use",
+"Task risk assessment / JSA HF-01-02 no."
 ]
 },
 "HSE-HF-07-02-AZ": {
@@ -2010,13 +2033,18 @@
 "HSE-HF-10-03": {
 "toc": [],
 "items": [
-"Person or the party",
-"Description (short)",
-"Lost days investigatio",
-"Corrective actions and the owner",
-"Root cause (short)",
-"Reported to the authority",
-"Effectiveness Contractor checked (date) ? (Y/N)"
+"Incident KPI Dashboard",
+"Actual (year to date)",
+"Lost-time injuries (incl. fatalities and serious)",
+"High-potential events",
+"Overdue corrective actions (now)",
+"Actions closed on time",
+"Effectiveness checks done",
+"Average days to close",
+"Days since the last lost-time injury",
+"Open register rows (all years)",
+"Restricted work case",
+"Environmental incident"
 ]
 },
 "HSE-HF-11-01": {
@@ -2129,16 +2157,18 @@
 "HSE-HF-14-03": {
 "toc": [],
 "items": [
-"Lost-time Recordable",
-"Inspections Inspections",
-"Lost days and hazard injuries injuries planned done reports",
-"Permit audit noncompliances",
-"Hazardous the valid waste (kg) training (%)",
-"NonRecycled or Electricity hazardous sold (kg)",
-"Inspections Findings",
-"Waste kWh per done (%) closed (%) recycled (%) tonne",
-"Comments, the main events, the proposals",
-"Rules of use of this form. Values in square brackets are proposals; they are confirmed by the owner of the form (QP-02)."
+"Monthly HSE Report - Dashboard",
+"Lost-time injuries",
+"Near misses per recordable case",
+"Unsafe acts / conditions reported",
+"Overdue corrective actions (latest)",
+"Training hours per worker",
+"Workers with valid mandatory training",
+"Permit audit compliance",
+"Injury frequency rates (monthly and year to date)",
+"LTIFR year to date",
+"Unsafe acts / conditions reported (HF-06-01)",
+"Medical treatment cases"
 ]
 },
 "HSE-HF-14-04": {
@@ -3674,6 +3704,7 @@
 "HSE-POL-08": {
 "toc": [],
 "items": [
+"STOP WORK·AUTHORITY POLICY",
 "Work shall be stopped where, for example",
 "HSE-POL-08 · you have seen part of 1 of 1 page(s)"
 ]
@@ -3870,5 +3901,124 @@
 "HSE-P-02-AZ": {
 "toc": [],
 "items": []
+},
+"QAQC-M-02": {
+"toc": [],
+"items": [
+"QAQC-M-02 · Factory Production Control (FPC) Manual, EN 1090-1",
+"Factory Production Control (FPC) Manual, EN",
+"Manufacturing sites: [address]. Processes: [cutting, forming, welding, bolting, surface treatment].",
+"EN 1090-1: Execution of steel structures and aluminium structures, Part 1: Requirements for conformity assessment of structural components.",
+"EN 1090-2: Technical requirements for steel structures.",
+"EN 10025 (hot rolled structural steels), EN 10204 (inspection documents), EN 15048 and EN",
+"FPC Representative / Quality",
+"Responsible Welding",
+"Production Manager",
+"Production to drawings, ITP and work instructions",
+"Inspection and testing, inspection records",
+"Purchasing / Logistics"
+]
+},
+"QAQC-P-14": {
+"toc": [],
+"items": [
+"QAQC-P-14 · Execution Class Determination Procedure and Record",
+"Execution Class Determination Procedure and",
+"The execution class is specified by the designer or the customer in the execution specification",
+"Different parts of one structure may have different execution classes. They are listed separately on the record.",
+"Consequence class (CC)",
+"Design basis, EN 1990 Annex B",
+"Service category (SC)",
+"Design basis; depends on fatigue loading, seismic activity",
+"Production category (PC)",
+"Type of components and joints, welded or not, steel grade",
+"Execution class stated by customer",
+"Execution specification"
+]
+},
+"QAQC-P-15": {
+"toc": [],
+"items": [
+"QAQC-P-15 · Declaration of Performance and CE Marking Procedure",
+"Declaration of Performance and CE Marking",
+"Initial type testing or calculation results available where EN 1090-1 requires them, kept in the technical file.",
+"Execution class and essential characteristics specified for the product (see the DoP).",
+"Product released by the FPC Representative after final inspection (QAQC-F-09-02).",
+"Prepare the DoP and CE label data for each product or delivery",
+"Check the DoP against the order, ITP results and certificate",
+"Sign the DoP and take responsibility for conformity",
+"Apply CE marking and issue DoP to the customer",
+"Keep copies of the DoP and technical documentation",
+"Confirm that the FPC certificate is valid and covers the product (steel grades, processes, execution class).",
+"Confirm that final inspection is complete and that all nonconformities are closed."
+]
+},
+"QAQC-P-16": {
+"toc": [],
+"items": [
+"Welding Coordination Plan (EN ISO 14731, EN",
+"Qualification and experience",
+"Responsible Welding",
+"Welding Coordinator(s) for site / shift",
+"Technical knowledge level",
+"The Responsible Welding Coordinator covers the following tasks (EN ISO 14731), each recorded in the project file",
+"Review of requirements: contract, specification, drawings, weld quality level (EN ISO 5817) and weld symbols, with QAQC-F-07-09.",
+"Technical review: base material, joints, accessibility, testing, tolerances, required welding procedures.",
+"Subcontracting: approval of subcontractors for welding or NDT, and flow-down of requirements.",
+"Production planning: sequence, preheat, interpass temperature, distortion control, handling.",
+"Equipment: suitability, maintenance and calibration of welding and ancillary equipment.",
+"Welding procedures: choice of qualified WPS per joint, issue to the workshop, WPS register"
+]
+},
+"QAQC-F-07-09": {
+"toc": [],
+"items": [
+"QAQC-F-07-09 · Contract and Execution Specification Review Record",
+"Contract and Execution Specification Review",
+"Project / order No. and name",
+"Customer and contact",
+"Designer / engineer of record",
+"Contract / purchase order and date",
+"Planned delivery date",
+"Reviewed by / date",
+"Mark Yes / No / N/A. Every \"No\" needs a comment and an agreed action before the order is accepted.",
+"Requirement to check",
+"Scope of supply and work is defined (fabrication, galvanizing, coating, delivery, erection)",
+"Execution specification is available (EN 1090-2, Annex A) and its options and requirements are clear"
+]
+},
+"QAQC-F-09-12": {
+"toc": [],
+"items": [
+"QAQC-F-09-12 · Welding Inspection and NDT Plan",
+"Project / order No.",
+"Execution class and weld quality level (EN ISO",
+"Specification and drawings",
+"Responsible Welding Coordinator",
+"NDT provider and personnel certificates (EN",
+"Fill in one row per group of joints with the same type, thickness and requirements. Extents of additional",
+"NDT come from the table in EN 1090-2 for the execution class and from the specification; if they differ, the stricter applies.",
+"Joint group / weld IDs",
+"Visual inspection before welding (fit-up, preparation, preheat) and after welding.",
+"NDT after the waiting time required for the steel grade and weld type [state the waiting time from the specification or EN 1090-2].",
+"Welds in the first production items or new WPS: extent increased as set by the Responsible"
+]
+},
+"QAQC-F-09-13": {
+"toc": [],
+"items": [
+"QAQC-F-09-13 · Bolted Connection Tightening and Inspection Record",
+"Bolted Connection Tightening and Inspection",
+"Project / order No.",
+"Bolting assemblies",
+"Lot / certificate No.",
+"Tightening method (EN 1090-2, clause 8)",
+"Tool, ID and calibration due date",
+"Assemblies match the specification and the lot is traceable to the certificate",
+"Contact surfaces clean, free of paint, burrs and oil; slip-resistant treatment as specified",
+"Holes and clearances within tolerance; no force-fitting",
+"Bolt, nut and washers combined and oriented as required; threads and lubrication as delivered",
+"Tightening method and torque or preload values defined and verified on the test sample where required"
+]
 }
 }

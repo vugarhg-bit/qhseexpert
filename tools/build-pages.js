@@ -10,6 +10,7 @@ vm.runInContext(block + "\n;this.D={UI,SERVICES,KITS,UPDATES,EPISODES,ARTICLES,D
 const { UI, SERVICES, KITS, UPDATES, EPISODES, ARTICLES, DOCS, JOBS, JOBS_L, JOBS_UPDATED } = ctx.D;
 const LANGS = ["en", "az", "ru"], PFX = { en: "", az: "/az", ru: "/ru" };
 const WA = "https://wa.me/994506287731";
+const SOON = { en: "Coming soon", az: "Tezliklə", ru: "Скоро в продаже" };
 const PL = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, "polar-links.json"), "utf8")); } catch (e) { return {}; } })();
 const KIT_BUY = { k9001: "https://buy.polar.sh/polar_cl_RFKkN4Ou24O24gVZ2zkuI1kFlFuhFxJqsF9c84eI4G2", k45001: "https://buy.polar.sh/polar_cl_uogIyRUtvSMKujXs0iPJvLvQjxYmqZ7j1GjNu1pBWjx", qaqc: "https://buy.polar.sh/polar_cl_ruY0FlsmLWSOhKs7fjuNPPTsnaDptP2Ry55GS3VRbA4", bundle: "https://buy.polar.sh/polar_cl_6rgTA5cn0BIB8nraLDIWdSM8BswULRjbNqXIo2uzWmj" };
 const kitBuy = k => /QAQC/.test(k.name) ? KIT_BUY.qaqc : /^ISO 9001/.test(k.name) ? KIT_BUY.k9001 : /^ISO 45001/.test(k.name) ? KIT_BUY.k45001 : /Integrated/.test(k.name) ? KIT_BUY.bundle : "";
@@ -74,7 +75,7 @@ for (const lang of LANGS) {
     // Keep them for visitors but out of the index and sitemap so Google judges the site on the EN pages.
     page({ lang, rel, title, desc: `${desc} ${d.pages} ${t.pages}.`, crumbs: [home, [t.docs, "/documents/"], [d.code, rel]], noindex: lang !== "en", hl: false,
       ld: [{ "@context": "https://schema.org", "@type": "DigitalDocument", name: d.title + " template", description: desc, genre: d.cat, publisher: { "@type": "Organization", name: "QHSE Expert", url: SITE + "/" } }],
-      body: `<h1>${esc(title)}</h1><p class="meta"><span class="tag">${esc(d.cat)}</span>${esc(d.code)} · ${esc(d.std)} · ${d.pages} ${t.pages}</p><p>${esc(desc)}</p><p><a class="btn" href="/${esc(d.file)}">${t.sample}</a>${PL[d.code] ? `<a class="btn" href="${PL[d.code]}" target="_blank" rel="noopener">${BUY5[lang]}</a>` : ""}<a class="btn n" href="${WA}?text=${encodeURIComponent("QHSE Expert: " + d.code + " " + d.title)}">${t.order}</a></p>${PL[d.code] ? `<p class="meta">Instant download of the editable Word/Excel file after payment.</p>` : ""}${inside}${guide}<h2>${t.more}</h2><ul class="l">${rel2}</ul>` });
+      body: `<h1>${esc(title)}</h1><p class="meta"><span class="tag">${esc(d.cat)}</span>${esc(d.code)} · ${esc(d.std)} · ${d.pages} ${t.pages}</p><p>${esc(desc)}</p><p><a class="btn" href="/${esc(d.file)}">${t.sample}</a>${PL[d.code] ? `<a class="btn" href="${PL[d.code]}" target="_blank" rel="noopener">${BUY5[lang]}</a>` : ""}${d.soon ? `<span class="btn n" aria-disabled="true" style="opacity:.65;cursor:default">${SOON[lang]}</span>` : `<a class="btn n" href="${WA}?text=${encodeURIComponent("QHSE Expert: " + d.code + " " + d.title)}">${t.order}</a>`}</p>${PL[d.code] ? `<p class="meta">Instant download of the editable Word/Excel file after payment.</p>` : ""}${inside}${guide}<h2>${t.more}</h2><ul class="l">${rel2}</ul>` });
   }
   // news
   const items = UPDATES.slice().sort((a, b) => (b.date || "").localeCompare(a.date || ""));
