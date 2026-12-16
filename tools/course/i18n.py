@@ -15,6 +15,9 @@ SLIDE_UI = {
 PART_WORD = {'en': 'Part', 'ru': 'Часть', 'az': 'Hissə'}
 
 ROWS = [
+ ('<h2>Next step</h2><p>Put it into practice with ready documents, or ask us to build the system for your company.</p><p><a class="btn" href="/documents/">Document packages</a> <a class="btn n" href="https://app.qhseexpert.com">QHSE Platform</a> <a class="btn n" href="/#contact">Request a proposal</a></p>',
+  '<h2>Следующий шаг</h2><p>Примените знания на практике с готовыми документами или закажите построение системы для вашей компании.</p><p><a class="btn" href="/ru/documents/">Пакеты документов</a> <a class="btn n" href="https://app.qhseexpert.com">QHSE-платформа</a> <a class="btn n" href="/ru/#contact">Запросить предложение</a></p>',
+  '<h2>Növbəti addım</h2><p>Bilikləri hazır sənədlərlə tətbiq edin və ya şirkətiniz üçün sistemi qurmağımızı istəyin.</p><p><a class="btn" href="/az/documents/">Sənəd paketləri</a> <a class="btn n" href="https://app.qhseexpert.com">QHSE Platforma</a> <a class="btn n" href="/az/#contact">Təklif istəyin</a></p>'),
  ('— Online course and exam | QHSE Expert', '— онлайн-курс и экзамен | QHSE Expert', '— onlayn kurs və imtahan | QHSE Expert'),
  ('QHSE Expert · Training', 'QHSE Expert · Обучение', 'QHSE Expert · Təlim'),
  ('>Website</a>', '>Сайт</a>', '>Sayt</a>'),
