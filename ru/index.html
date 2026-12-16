@@ -194,6 +194,20 @@ footer{background:var(--deep);color:#9fb0c5;font-size:14px;padding:26px max(5vw,
 .hpromo{max-width:620px;margin:6px auto 24px;position:relative;z-index:1}.hpromo .media img{width:100%;height:100%;object-fit:cover;display:block}.hpromo p{max-width:none;width:100%;margin:12px 0 0;text-align:center;font-weight:700;color:#fff;opacity:.92}
 @media(max-width:700px){footer a,.more,.src,.nmore,.hbfoot,main li>a,.l a{display:inline-block;padding:9px 0;min-height:40px;line-height:22px}.brand{padding:8px 0}}
 #contact p>a{display:inline-block;padding:12px 0}
+
+/* simplified nav: main links + menu */
+.menu-btn{display:inline-flex!important;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;padding:0 11px;border-radius:12px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);cursor:pointer;margin-left:10px;order:4;flex:none}
+.menu-btn span{display:block;height:2.5px;border-radius:2px;background:#fff;transition:transform .2s,opacity .2s}
+.menu-btn[aria-expanded=true] span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.menu-btn[aria-expanded=true] span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded=true] span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+#navmore{position:fixed;top:64px;right:16px;z-index:60;min-width:250px;max-height:calc(100vh - 90px);overflow:auto;padding:10px;border-radius:18px;background:rgba(14,18,30,.97);border:1px solid rgba(255,255,255,.14);box-shadow:0 24px 60px rgba(0,0,0,.5);backdrop-filter:blur(12px)}
+#navmore[hidden]{display:none}
+#navmore a{display:block;padding:14px 16px;min-height:44px;border-radius:12px;color:#e6ecf7;font:600 16px/1.2 var(--text,Arial,sans-serif);text-decoration:none}
+#navmore a:hover,#navmore a[aria-current=page]{background:rgba(255,255,255,.09);color:#fff}
+#navmore a.mo{display:none}
+@media(max-width:900px){nav .links{display:none!important}#navmore a.mo{display:block}#navmore{left:16px}}
+@media(min-width:901px){nav .links a{font-size:14px!important;padding:8px 12px!important}}
 </style>
 <style>
 /* REDESIGN 2027 test
@@ -741,8 +755,10 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:#FF5B1F;box-sh
 <a class="skip-link" href="#main">Skip to content</a>
 <nav><div class="wrap">
   <a class="brand" href="#home"><i></i><span class="bname">QHSE Expert<small>HSE, Quality &amp; Compliance Solutions</small></span></a>
-  <div class="links" id="navlinks"><a href="#home" data-i="nHome" title="Home" aria-label="Home">Главная</a><a href="#services" data-i="nServices">Услуги</a><a href="/portal/" data-i="nPortal">Кабинет клиента</a><a href="https://app.qhseexpert.com" data-i="nPlat">QHSE-платформа</a><a href="#staffing" data-i="nStf">Специалисты</a><a href="#jobs" data-i="nJobs">Вакансии HSE</a><a href="#documents" data-i="nDocs">Документы</a><a href="#kits" data-i="nKits">Комплекты шаблонов</a><a href="#training" data-i="nTrain">Обучение</a><a href="#safetoon">SafeToon</a><a href="#news" data-i="nNews">Новости</a><a href="#guides" data-i="nLib">Статьи</a><a href="#about" data-i="nAbout">Обо мне</a><a href="#contact" data-i="nContact">Контакты</a></div>
+  <div class="links" id="navlinks"><a href="#home" data-i="nHome" title="Home" aria-label="Home">Главная</a><a href="#services" data-i="nServices">Услуги</a><a href="#training" data-i="nTrain">Обучение</a><a href="#documents" data-i="nDocs">Документы</a><a href="https://app.qhseexpert.com" data-i="nPlat">QHSE-платформа</a><a href="#jobs" data-i="nJobs">Вакансии HSE</a><a href="#contact" data-i="nContact">Контакты</a></div>
   <div class="lang" role="group" aria-label="Language"><button id="l-en" data-l="en">EN</button><button id="l-az" data-l="az">AZ</button><button id="l-ru" data-l="ru">RU</button></div>
+  <button class="menu-btn" id="menubtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navmore"><span></span><span></span><span></span></button>
+  <div id="navmore" hidden><a class="mo" href="#services" data-i="nServices">Услуги</a><a class="mo" href="#training" data-i="nTrain">Обучение</a><a class="mo" href="#documents" data-i="nDocs">Документы</a><a class="mo" href="https://app.qhseexpert.com" data-i="nPlat">QHSE-платформа</a><a class="mo" href="#jobs" data-i="nJobs">Вакансии HSE</a><a class="mo" href="#contact" data-i="nContact">Контакты</a><a href="/portal/" data-i="nPortal">Кабинет клиента</a><a href="#staffing" data-i="nStf">Специалисты</a><a href="#kits" data-i="nKits">Комплекты шаблонов</a><a href="#safetoon">SafeToon</a><a href="#news" data-i="nNews">Новости</a><a href="#guides" data-i="nLib">Статьи</a><a href="#about" data-i="nAbout">Обо мне</a></div>
 </div></nav>
 
 <header class="band hero" id="top" data-pg="home"><div class="grain"></div><div class="shapes" aria-hidden="true"><i class="s s1" data-d="0.04"></i><i class="s s2" data-d="0.08"></i><i class="s s3" data-d="0.18"></i><i class="s s4" data-d="0.3"></i><i class="s s5" data-d="0.12"></i></div><div class="wrap">
@@ -1415,7 +1431,7 @@ function route() {
   if (pg === "top" || pg === "library") pg = pg === "library" ? "guides" : "home";
   if (!PAGES.includes(pg)) pg = "home";
   document.querySelectorAll("[data-pg]").forEach(el => { el.hidden = !el.dataset.pg.split(" ").includes(pg); });
-  document.querySelectorAll("#navlinks a").forEach(a => { if (a.getAttribute("href") === "#" + pg) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  document.querySelectorAll("#navlinks a, #navmore a").forEach(a => { if (a.getAttribute("href") === "#" + pg) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
   window.scrollTo(0, 0);
 }
 window.addEventListener("hashchange", route);
@@ -1547,6 +1563,14 @@ route();
     el.animate([{opacity:0,transform:'translateY(28px)'},{opacity:1,transform:'none'}],{duration:900,delay:120+i*110,easing:'cubic-bezier(.2,.7,.2,1)',fill:'backwards'});
   });
 })();
+</script>
+<script>
+(function(){var b=document.getElementById("menubtn"),m=document.getElementById("navmore");if(!b||!m)return;
+function t(o){m.hidden=!o;b.setAttribute("aria-expanded",o?"true":"false")}
+b.addEventListener("click",function(e){e.stopPropagation();t(m.hidden)});
+m.addEventListener("click",function(e){if(e.target.closest("a"))t(false)});
+document.addEventListener("click",function(e){if(!m.hidden&&!m.contains(e.target))t(false)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")t(false)});})();
 </script>
 </body>
 </html>
