@@ -1,0 +1,1629 @@
+{
+ "slug": "coating-inspection-basics",
+ "code": "QE-CPI-01",
+ "title": "Örtük nəzarətinin əsasları",
+ "subtitle": "Poladda səthin hazırlanmasını, çəkilməsini və hazır örtükləri necə yoxlamaq olar",
+ "summary": "Korroziya və örtük sistemləri, səthin hazırlanması, ətraf mühit şəraiti, çəkilmə və təbəqə qalınlığı, qüsurlar və təmir, sinklənmə, yoxlama qeydləri və dayanma nöqtələri.",
+ "duration": "2 saat 00 dəq",
+ "status": "New",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 3,
+  "4": 4,
+  "5": 4,
+  "6": 3
+ },
+ "certSoon": true,
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Örtük nəzarətinin əsasları",
+   "sub": "Poladda səthin hazırlanmasını, çəkilməsini və hazır örtükləri necə yoxlamaq olar",
+   "meta": "QHSE Expert · Kurs QE-CPI-01",
+   "notes": "Qrupu salamlayın. Bu kurs QA/QC mühəndisləri və inspektorlar üçündür; örtük inspektorlarının sertifikatlaşdırma sxemini əvəz etmir."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə edə biləcəksiniz",
+   "items": [
+    "Örtüklərin poladı niyə qoruduğunu və örtük sistemlərinin necə müəyyən edildiyini izah etmək",
+    "Səthin təmizliyini, profilini və ətraf mühit şəraitini yoxlamaq",
+    "Qarışdırmanı, çəkilməni, yaş və quru təbəqə qalınlığını yoxlamaq",
+    "Tipik örtük qüsurlarını tanımaq və təmirə nəzarət etmək",
+    "Yoxlama qeydləri aparmaq və dayanma nöqtələrindən istifadə etmək"
+   ],
+   "notes": "Məqsədləri ucadan oxuyun və qrupun nələri artıq bildiyini soruşun."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun xəritəsi",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Korroziya və örtük sistemləri",
+     "15 dəq"
+    ],
+    [
+     "2",
+     "Səthin hazırlanması",
+     "20 dəq"
+    ],
+    [
+     "3",
+     "Ətraf mühit şəraiti",
+     "15 dəq"
+    ],
+    [
+     "4",
+     "Çəkilmə və təbəqə qalınlığı",
+     "25 dəq"
+    ],
+    [
+     "5",
+     "Qüsurlar, təmir və sinklənmə",
+     "20 dəq"
+    ],
+    [
+     "6",
+     "Qeydlər, dayanma nöqtələri və qəbul",
+     "15 dəq"
+    ],
+    [
+     "İmtahan",
+     "20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Strukturu izah edin: altı hissə, hər biri biliyin yoxlanması ilə bitir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Korroziya və örtük sistemləri",
+   "num": "01",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "m1",
+   "layout": "statement",
+   "title": "Örtük çəkildiyi səth və şərait qədər yaxşıdır",
+   "sub": "Örtük nasazlıqlarının çoxu boyanın özündən yox, zəif səth hazırlığından və ya yanlış şəraitdən başlayır.",
+   "notes": "Bunu kurs boyu əsas mövzu kimi istifadə edin."
+  },
+  {
+   "id": "c2",
+   "layout": "cards",
+   "title": "Polad niyə korroziyaya uğrayır",
+   "cards": [
+    [
+     "Oksigen",
+     "Pasın əmələ gəlməsi üçün lazımdır"
+    ],
+    [
+     "Nəmlik",
+     "Su elektrolit rolunu oynayır"
+    ],
+    [
+     "Çirklər",
+     "Duzlar və kir korroziyanı sürətləndirir"
+    ],
+    [
+     "Nəticə",
+     "Poladı zəiflədən və zədələyən dəmir oksidləri"
+    ]
+   ],
+   "notes": "Örtüklər baryer, inhibitor və ya qurban təsiri ilə qoruyur."
+  },
+  {
+   "id": "c3",
+   "layout": "cards",
+   "title": "Örtüklər necə qoruyur",
+   "cards": [
+    [
+     "Baryer",
+     "Təbəqə suyu və oksigeni uzaq tutur"
+    ],
+    [
+     "İnhibitor",
+     "Piqmentlər korroziya reaksiyasını yavaşladır"
+    ],
+    [
+     "Qurban",
+     "Sink polad əvəzinə korroziyaya uğrayır"
+    ],
+    [
+     "Sistem",
+     "Qrunt, aralıq və üst qat birlikdə işləyir"
+    ]
+   ],
+   "notes": "Hər qatın məqsədi var. Çatışmayan qat sistemi zəiflədir."
+  },
+  {
+   "id": "t4",
+   "layout": "table",
+   "title": "Tipik örtük sistemi",
+   "head": [
+    "Qat",
+    "Funksiya"
+   ],
+   "rows": [
+    [
+     "Qrunt",
+     "Yapışma və korroziyadan qorunma"
+    ],
+    [
+     "Aralıq",
+     "Qalınlıq yığımı və baryer"
+    ],
+    [
+     "Üst qat",
+     "Hava təsirinə davamlılıq, rəng və görünüş"
+    ],
+    [
+     "Zolaq qatı",
+     "Kənar, qaynaq və künclərdə əlavə qat"
+    ],
+    [
+     "Ümumi DFT",
+     "Mühit və xidmət müddəti üçün müəyyən edilir"
+    ]
+   ],
+   "notes": "Sistemi, qalınlığı və rəngləri layihə və ya örtük istehsalçısı müəyyən edir."
+  },
+  {
+   "id": "b5",
+   "layout": "bullets",
+   "title": "Standartlar və sənədlər",
+   "items": [
+    "ISO 12944 seriyası: polad konstruksiyaların boya sistemləri ilə korroziyadan qorunması",
+    "Korroziya kateqoriyaları mühiti təsvir edir",
+    "Layihənin örtük spesifikasiyası və boya texniki pasportları",
+    "Səthin hazırlanması üçün ISO 8501, 8502 və 8503",
+    "Təbəqə qalınlığı üçün ISO 2808 və ISO 19840"
+   ],
+   "notes": "Həmişə spesifikasiyada göstərilən nəşrlərdən istifadə edin. Örtük spesifikasiyası ümumi biliklərdən üstündür."
+  },
+  {
+   "id": "c6",
+   "layout": "cards",
+   "title": "İnspektor üçün əsas sənədlər",
+   "cards": [
+    [
+     "Spesifikasiya",
+     "Sistem, səth hazırlığı, qalınlıq, sınaq tələbləri"
+    ],
+    [
+     "Məhsulun texniki pasportu",
+     "Qarışdırma, durulaşdırma, şərait, quruma və üstündən çəkmə vaxtı"
+    ],
+    [
+     "Yoxlama və sınaq planı",
+     "Dayanma və müşahidə nöqtələri"
+    ],
+    [
+     "Rəsmlər",
+     "Sahələr, istisnalar, maskalama"
+    ]
+   ],
+   "notes": "İşdən əvvəl hər məhsulun pasportunu oxuyun."
+  },
+  {
+   "id": "b7",
+   "layout": "bullets",
+   "title": "Məsuliyyətlər",
+   "items": [
+    "Örtük podratçısı: hazırlayır, çəkir və özünü yoxlayır",
+    "QC inspektoru: dayanma nöqtələrində yoxlayır və qeyd edir",
+    "Təchizatçının texniki nümayəndəsi: məhsul və problemlər üzrə məsləhət verir",
+    "Müştəri və ya üçüncü tərəf: müşahidə edə və ya audit apara bilər",
+    "Hamı: şərait və ya səth yanlışdırsa, işi dayandırır"
+   ],
+   "notes": "İşin gedişində yoxlayın, yalnız sonda yox."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 1",
+   "q": "Örtük nasazlıqlarının çoxu niyə boya çəkilməmişdən əvvəl başlayır?",
+   "a": "Çünki zəif səth hazırlığı və ya yanlış şərait yapışmaya mane olur və çirkləri tutub saxlayır.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Səthin hazırlanması",
+   "num": "02",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c8",
+   "layout": "cards",
+   "title": "Qumlamadan əvvəl addımlar",
+   "cards": [
+    [
+     "Yağı çıxarmaq",
+     "Həlledici və ya yuyucu ilə təmizləmə"
+    ],
+    [
+     "Kəskin kənarları daşlamaq",
+     "Kənarları yumrulamaq və qaynaq sıçrayışlarını çıxarmaq"
+    ],
+    [
+     "Qüsurları düzəltmək",
+     "Qaynaq qüsurları və laminasiya razılaşdırıldığı kimi"
+    ],
+    [
+     "Həll olan duzları çıxarmaq",
+     "Çirklənmə şübhəsi olduqda yuyun"
+    ]
+   ],
+   "notes": "Kəskin kənarlar və sıçrayışlar kimi səth qüsurları örtüyün vaxtından əvvəl pozulmasına səbəb olur."
+  },
+  {
+   "id": "t9",
+   "layout": "table",
+   "title": "Səth hazırlığı dərəcələri (ISO 8501-1)",
+   "head": [
+    "Dərəcə",
+    "Mənası"
+   ],
+   "rows": [
+    [
+     "Sa 1",
+     "Yüngül qumlama ilə təmizləmə"
+    ],
+    [
+     "Sa 2",
+     "Hərtərəfli qumlama ilə təmizləmə"
+    ],
+    [
+     "Sa 2½",
+     "Çox hərtərəfli qumlama ilə təmizləmə"
+    ],
+    [
+     "Sa 3",
+     "Gözlə təmiz polada qədər qumlama"
+    ],
+    [
+     "St 2 / St 3",
+     "Hərtərəfli / çox hərtərəfli əl və ya mexaniki alətlə təmizləmə"
+    ]
+   ],
+   "notes": "Dərəcəni spesifikasiya göstərir. Səthi ISO 8501-1 foto etalonları ilə müqayisə edin."
+  },
+  {
+   "id": "b10",
+   "layout": "bullets",
+   "title": "İlkin səthin pas dərəcələri",
+   "items": [
+    "A: polad əsasən yapışqan prokat qabığı ilə örtülüb",
+    "B: polad paslanmağa başlayır, qabıq qopur",
+    "C: prokat qabığı paslanıb, yüngül çuxurlar",
+    "D: güclü çuxurlu, paslı səth",
+    "Ağır pas dərəcələri yaxşı hazırlığı çətinləşdirir"
+   ],
+   "notes": "İlkin səthin pas dərəcəsi hazırlıq dərəcəsi ilə birlikdə qeyd olunur."
+  },
+  {
+   "id": "c11",
+   "layout": "cards",
+   "title": "Aşındırıcı və qumlama",
+   "cards": [
+    [
+     "Aşındırıcı növü",
+     "Polad dənəcik, mineral və ya spesifikasiyada göstərilən digər"
+    ],
+    [
+     "Sıxılmış hava",
+     "Təmiz və quru; yağ və suyu yoxlayın"
+    ],
+    [
+     "Operator",
+     "Bacarıqlı və düzgün texnikadan istifadə edir"
+    ],
+    [
+     "Vaxt",
+     "Yüngül paslanmadan əvvəl qrunt çəkin"
+    ]
+   ],
+   "notes": "Çirkli hava və ya aşındırıcı əks halda yaxşı qumlamanı korlayır."
+  },
+  {
+   "id": "c12",
+   "layout": "cards",
+   "title": "Səth profili (ISO 8503)",
+   "cards": [
+    [
+     "Nə",
+     "Örtüyə tutuşma verən kələ-kötürlük dərinliyi"
+    ],
+    [
+     "Necə",
+     "Komparator, replika lent və ya cihaz"
+    ],
+    [
+     "Niyə",
+     "Çox az yapışmanı zəiflədir; çox yüksək olsa zirvələr örtülməmiş qala bilər"
+    ],
+    [
+     "Harada",
+     "Bir neçə yerdə ölçün"
+    ]
+   ],
+   "notes": "Tələb olunan diapazonu spesifikasiya və ya pasport verir. Boya pasportu ilə yoxlayın."
+  },
+  {
+   "id": "b13",
+   "layout": "bullets",
+   "title": "Təmizlik sınaqları (ISO 8502)",
+   "items": [
+    "Toz: təzyiqə həssas lent sınağı (ISO 8502-3)",
+    "Həll olan duzlar: ekstraksiya və ölçmə (məsələn ISO 8502-6)",
+    "Yağ və piy: vizual və həlledici ilə silmə",
+    "Nəmlik: səth quru və şeh nöqtəsindən yuxarıdır",
+    "Nəticəni və sınaq yerini qeyd edin"
+   ],
+   "notes": "Örtük altındakı duzlar qabarmaya və təbəqə altında paslanmaya səbəb ola bilər."
+  },
+  {
+   "id": "s14",
+   "layout": "steps",
+   "title": "Hazırlanmış poladın yoxlanması",
+   "steps": [
+    [
+     "Baxış",
+     "Standartla müqayisə edin və əhatəni yoxlayın"
+    ],
+    [
+     "Sınaq",
+     "Toz, profil, duzlar spesifikasiyaya görə"
+    ],
+    [
+     "Qeyd",
+     "Dərəcə, profil, göstəricilər, yerlər"
+    ],
+    [
+     "Buraxılış",
+     "Müddət daxilində qrunt çəkməyə icazə verin"
+    ]
+   ],
+   "notes": "Hazırlanmış poladı tez örtmək lazımdır. Yüngül pas və ya toz varsa, buraxmayın."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 2",
+   "q": "ISO 8501-1-də Sa 2½ nə deməkdir?",
+   "a": "Foto etalonlarda göstərildiyi kimi polad səthin çox hərtərəfli qumlama ilə təmizlənməsi.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Ətraf mühit şəraiti",
+   "num": "03",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c15",
+   "layout": "cards",
+   "title": "Ölçüləcək şərait",
+   "cards": [
+    [
+     "Havanın temperaturu",
+     "Məhsul pasportunun hədləri daxilində"
+    ],
+    [
+     "Nisbi rütubət",
+     "İş sahəsində ölçülür"
+    ],
+    [
+     "Şeh nöqtəsi",
+     "Temperatur və rütubətdən hesablanır"
+    ],
+    [
+     "Poladın temperaturu",
+     "Örtüləcək səthdə ölçülür"
+    ]
+   ],
+   "notes": "Başlamazdan əvvəl, çəkilmə zamanı və şərait dəyişdikcə ölçün."
+  },
+  {
+   "id": "s16",
+   "layout": "steps",
+   "title": "Şeh nöqtəsinin yoxlanması",
+   "steps": [
+    [
+     "Ölçmək",
+     "Havanın temperaturu və nisbi rütubət"
+    ],
+    [
+     "Tapmaq",
+     "Şeh nöqtəsini cədvəl və ya cihazdan"
+    ],
+    [
+     "Müqayisə",
+     "Poladın temperaturu minus şeh nöqtəsi"
+    ],
+    [
+     "Qərar",
+     "Ehtiyat kifayətdirsə davam edin"
+    ]
+   ],
+   "notes": "Başqa cür razılaşdırılmayıbsa, polad temperaturu ISO 8502-4 tövsiyəsinə görə şeh nöqtəsindən ən azı 3 °C yüksək olmalıdır."
+  },
+  {
+   "id": "b17",
+   "layout": "bullets",
+   "title": "Kondensasiya niyə vacibdir",
+   "items": [
+    "Polad şeh nöqtəsində və ya ondan aşağı olduqda görünməz su təbəqəsi əmələ gəlir",
+    "Nəmin üstündən örtük suyu tutub yapışmanı zəiflədir",
+    "85 % və daha yüksək nisbi rütubət kritikdir",
+    "Səhər və ya kölgədə polad havadan soyuq ola bilər",
+    "Hisslərə etibar etməyin; cihazlardan istifadə edin"
+   ],
+   "notes": "Bəzi nəmə davamlı boyaların pasportunda fərqli hədlər göstərilir."
+  },
+  {
+   "id": "c18",
+   "layout": "cards",
+   "title": "Digər şərait",
+   "cards": [
+    [
+     "Yağış, duman, qar",
+     "Xarici işi dayandırın"
+    ],
+    [
+     "Külək",
+     "Toz və artıq səpilmə; işi qoruyun"
+    ],
+    [
+     "Günəş və istilik",
+     "Sürətli quruma, qabarma, quru səpmə"
+    ],
+    [
+     "Soyuq",
+     "Yavaş bərkimə; minimum temperaturu yoxlayın"
+    ]
+   ],
+   "notes": "Pasportun hədlərinə əməl edin. Qiymətləri yaddan verməyin."
+  },
+  {
+   "id": "t19",
+   "layout": "table",
+   "title": "Şərait qeydi (nümunə)",
+   "head": [
+    "Göstərici",
+    "Qiymət",
+    "Vaxt",
+    "Normal?"
+   ],
+   "rows": [
+    [
+     "Havanın temperaturu",
+     "°C",
+     "",
+     ""
+    ],
+    [
+     "Nisbi rütubət",
+     "%",
+     "",
+     ""
+    ],
+    [
+     "Şeh nöqtəsi",
+     "°C",
+     "",
+     ""
+    ],
+    [
+     "Poladın temperaturu",
+     "°C",
+     "",
+     ""
+    ],
+    [
+     "Şeh nöqtəsindən ehtiyat",
+     "°C",
+     "",
+     ""
+    ]
+   ],
+   "notes": "Gündəlik yoxlama hesabatında doldurun. Kalibrlənmiş cihazlar tələb olunur."
+  },
+  {
+   "id": "b20",
+   "layout": "bullets",
+   "title": "Cihazlar",
+   "items": [
+    "Hava şəraiti üçün termohiqrometr və ya psixrometr",
+    "Poladın temperaturu üçün səth termometri",
+    "Şeh nöqtəsi kalkulyatoru və ya cədvəli",
+    "Bütün cihazlar kalibrlənib və ya verifikasiya olunub",
+    "Cihaz identifikatorlarını və kalibrləmə tarixlərini qeyd edin"
+   ],
+   "notes": "Cihazın dəqiqliyi ehtiyata təsir edir."
+  },
+  {
+   "id": "b21",
+   "layout": "bullets",
+   "title": "Qapalı məkanlar və çənlər",
+   "items": [
+    "Həlledici buxarını çıxarmaq üçün ventilyasiya",
+    "Şəraiti idarə etmək üçün nəmsizləşdirmə və qızdırma",
+    "Həlledicilərdən yanğın və partlayış riski",
+    "Çəkilmə və yoxlama üçün təhlükəsiz giriş və işıqlandırma",
+    "Tələb olunduqda iş icazəsi və qaz sınaqları"
+   ],
+   "notes": "Qapalı məkan və odlu iş kurslarına əlaqə."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 3",
+   "q": "Başqa cür razılaşdırılmayıbsa, boyamadan əvvəl polad temperaturu şeh nöqtəsindən nə qədər yuxarı olmalıdır?",
+   "a": "ISO 8502-4 tövsiyəsində olduğu kimi şeh nöqtəsindən ən azı 3 °C yuxarı.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Çəkilmə və təbəqə qalınlığı",
+   "num": "04",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "s22",
+   "layout": "steps",
+   "title": "Çəkilmədən əvvəl",
+   "steps": [
+    [
+     "Məhsulu yoxlamaq",
+     "Növ, partiya, saxlanma müddəti, rəng"
+    ],
+    [
+     "Qarışdırmaq",
+     "Nisbətlər, qarışdırma vaxtı, inkubasiya, işləmə müddəti"
+    ],
+    [
+     "Avadanlığı yoxlamaq",
+     "Təmiz, düzgün nozzlar və təzyiq"
+    ],
+    [
+     "Səthi və şəraiti yoxlamaq",
+     "Hazırlıq və mühit yoxlamalarından keçmək"
+    ]
+   ],
+   "notes": "Nisbət və vaxtlar üçün boya pasportuna əməl edin. Partiya nömrələrini qeyd edin."
+  },
+  {
+   "id": "c23",
+   "layout": "cards",
+   "title": "Çəkilmə üsulları",
+   "cards": [
+    [
+     "Fırça",
+     "Kiçik sahələr, zolaq qatları, düzəliş"
+    ],
+    [
+     "Valik",
+     "Böyük düz sahələr, bəzi məhsullarda məhdudiyyətlərlə"
+    ],
+    [
+     "Havasız səpmə",
+     "Böyük səthlər üçün sürətli, yüksək qalınlıq"
+    ],
+    [
+     "Adi səpmə",
+     "Yaxşı görünüş; daha çox artıq səpilmə"
+    ]
+   ],
+   "notes": "Spesifikasiya və ya pasport bəzi qatlar üçün üsulları məhdudlaşdıra bilər."
+  },
+  {
+   "id": "b24",
+   "layout": "bullets",
+   "title": "İki komponentli boyalar",
+   "items": [
+    "Əsası və bərkidicini düzgün nisbətdə qarışdırın",
+    "Pasport tələb edirsə inkubasiya vaxtını gözləyin",
+    "İşləmə müddəti daxilində istifadə edin: sonra atın",
+    "İcazə verilən miqdardan çox durulaşdırmayın",
+    "Qarışdırma qeydləri aparın: partiya, vaxt, durulaşdırıcı"
+   ],
+   "notes": "Yanlış qarışdırma yumşaq, yapışqan və ya kövrək təbəqələrin səbəbidir."
+  },
+  {
+   "id": "c25",
+   "layout": "cards",
+   "title": "Yaş təbəqə qalınlığı (WFT)",
+   "cards": [
+    [
+     "Niyə",
+     "Boya hələ düzəldilə bilərkən qalınlığı yoxlamaq"
+    ],
+    [
+     "Alət",
+     "Daraq və ya təkər ölçən"
+    ],
+    [
+     "Hesab",
+     "Tələb olunan quru təbəqə və həcmi quru qalıqdan WFT"
+    ],
+    [
+     "Məhdudiyyət",
+     "Yalnız çəkilmə zamanı maye örtüklər üçün"
+    ]
+   ],
+   "notes": "WFT sonradan əlavə qat çəkmədən quru təbəqə tələbinə çatmağa kömək edir."
+  },
+  {
+   "id": "c26",
+   "layout": "cards",
+   "title": "Quru təbəqə qalınlığı (DFT)",
+   "cards": [
+    [
+     "Niyə",
+     "Minimum, bəzən maksimum müəyyən edilir"
+    ],
+    [
+     "Alət",
+     "Maqnit və ya burulğan cərəyanlı kalibrlənmiş cihaz"
+    ],
+    [
+     "Üsul",
+     "Kələ-kötür səthlər üçün ISO 2808 və ISO 19840"
+    ],
+    [
+     "Harada",
+     "Səth boyu və müxtəlif sahələrdə çoxlu ölçmə"
+    ]
+   ],
+   "notes": "ISO 19840 qumlanmış kələ-kötür səthlərdə quru təbəqələrin ölçülməsini və qəbul meyarlarını verir."
+  },
+  {
+   "id": "b27",
+   "layout": "bullets",
+   "title": "DFT-nin düzgün ölçülməsi",
+   "items": [
+    "Cihazı prosedurun tələb etdiyi kimi uyğun etalonda kalibrləyin",
+    "Lazım olduqda səth kələ-kötürlüyünə düzəliş edin",
+    "Kənarlardan uzaq, sahə boyu ölçün",
+    "Spesifikasiya ilə müqayisə edin; verilmiş qəbul qaydasını tətbiq edin",
+    "Göstəriciləri yerləri və cihaz ID ilə qeyd edin"
+   ],
+   "notes": "Qəbul qaydası, məsələn minimumdan aşağı göstəricilərin payı, yaddan yox, spesifikasiyadan götürülür."
+  },
+  {
+   "id": "s28",
+   "layout": "steps",
+   "title": "Üstündən çəkmə və bərkimə",
+   "steps": [
+    [
+     "Quruma vaxtı",
+     "Pasportdakı minimumu gözləyin"
+    ],
+    [
+     "Maksimum interval",
+     "Üstündən çəkmə həddini aşmayın"
+    ],
+    [
+     "Təmizləmə",
+     "Növbəti qatdan əvvəl toz və çirki çıxarın"
+    ],
+    [
+     "Yoxlama",
+     "Növbəti qatdan əvvəl hər qatı yoxlayın"
+    ]
+   ],
+   "notes": "İntervaldan kənar üstündən çəkmə yapışma problemlərinə səbəb ola bilər."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 4",
+   "q": "Çəkilmə zamanı yaş təbəqə qalınlığı niyə ölçülür?",
+   "a": "Boya hələ yaş və düzəldilə biləndə qalınlığı idarə etmək, tələb olunan quru təbəqəyə nail olmaq üçün.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Qüsurlar, təmir və sinklənmə",
+   "num": "05",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c29",
+   "layout": "cards",
+   "title": "Tipik örtük qüsurları",
+   "cards": [
+    [
+     "Axıntılar və sallanmalar",
+     "Çox boya və ya çox yavaş çəkilmə"
+    ],
+    [
+     "Portağal qabığı",
+     "Səpmə şəraitindən kələ-kötür səth"
+    ],
+    [
+     "Deşiklər",
+     "Tutulmuş hava və ya həlledici"
+    ],
+    [
+     "Qabarcıqlar",
+     "Nəmlik, duz və ya çirklənmə"
+    ]
+   ],
+   "notes": "Qüsur növünü, yerini və ölçüsünü sənədləşdirin."
+  },
+  {
+   "id": "c30",
+   "layout": "cards",
+   "title": "Digər qüsurlar",
+   "cards": [
+    [
+     "Çatlama",
+     "Həddindən qalın təbəqə və ya yanlış üstündən çəkmə"
+    ],
+    [
+     "Quru səpmə",
+     "Çox məsafə və ya istidən tozlu qat"
+    ],
+    [
+     "Boşluqlar",
+     "Qaçırılmış sahələr və ya nazik yerlər"
+    ],
+    [
+     "Soyulma",
+     "Zəif yapışma və ya çirklənmə"
+    ]
+   ],
+   "notes": "Düzəltmək və təkrarın qarşısını almaq üçün səbəbi anlayın."
+  },
+  {
+   "id": "b31",
+   "layout": "bullets",
+   "title": "Kənarlar, qaynaqlar və künclər",
+   "items": [
+    "Kənarlar boyanı nazik çəkir: zolaq qatları çəkin",
+    "Kələ-kötür qaynaqlar hava və çuxur tutur: hamarlayın",
+    "Gizli künc və çatlara giriş və ya doldurma lazımdır",
+    "Yoxlama zamanı bu sahələri əvvəlcə yoxlayın",
+    "Zolaq qatının çəkilməsini qeyd edin"
+   ],
+   "notes": "Örtük nasazlığı çox vaxt kənar və qaynaqlardan başlayır."
+  },
+  {
+   "id": "s32",
+   "layout": "steps",
+   "title": "Zədənin təmiri",
+   "steps": [
+    [
+     "Qiymətləndirmə",
+     "Zədələnmiş sahəni və səbəbi işarələyin"
+    ],
+    [
+     "Hazırlıq",
+     "Boş örtüyü çıxarın və göstərilən dərəcəyə qədər hazırlayın"
+    ],
+    [
+     "Çəkmək",
+     "Uyğun məhsulla təmir qatı çəkin"
+    ],
+    [
+     "Yoxlama",
+     "Baxın, DFT ölçün və qeyd edin"
+    ]
+   ],
+   "notes": "Təmir prosedurunu iş başlamazdan əvvəl təsdiq edin."
+  },
+  {
+   "id": "c33",
+   "layout": "cards",
+   "title": "Yapışma sınaqları",
+   "cards": [
+    [
+     "Çarpaz kəsik (ISO 2409)",
+     "Yapışmanı yoxlamaq üçün tor kəsiyi və lent"
+    ],
+    [
+     "Qopartma (ISO 4624)",
+     "Yapışmanı ölçmək üçün örtükdən kiçik silindr qoparılır"
+    ],
+    [
+     "Dağıdıcı",
+     "Sınaq sahələrində və ya panellərdə sınaq"
+    ],
+    [
+     "Təmir",
+     "Sınaq yerləri təmir edilib qeyd olunmalıdır"
+    ]
+   ],
+   "notes": "Tezlik və qəbul qiymətləri spesifikasiyadan götürülür."
+  },
+  {
+   "id": "c34",
+   "layout": "cards",
+   "title": "İsti sinklənmə",
+   "cards": [
+    [
+     "Nə",
+     "Polad əridilmiş sinkə batırılır"
+    ],
+    [
+     "Standart",
+     "İstehsal olunmuş məmulatlarda örtüklər üçün ISO 1461"
+    ],
+    [
+     "Yoxlamalar",
+     "Vizual, örtük qalınlığı, yapışma"
+    ],
+    [
+     "Təmir",
+     "Zədələnmiş yerləri göstərildiyi kimi təmir edin"
+    ]
+   ],
+   "notes": "Təhlükə və qüsurlardan qaçmaq üçün sinklənmədən əvvəl hava və drenaj dəlikləri kimi konstruktiv detalları yoxlayın."
+  },
+  {
+   "id": "b35",
+   "layout": "bullets",
+   "title": "Dupleks sistemlər və sinklənmiş poladın boyanması",
+   "items": [
+    "Əlavə qoruma və ya rəng üçün sinkin üstündən boyayın",
+    "Sinklənmə üçün səth hazırlığı qumlamadan fərqlidir",
+    "Sink səthi üçün boya istehsalçısının təlimatına əməl edin",
+    "Qruntun uyğunluğunu yoxlayın",
+    "Hazırlıq və qalınlığı qeyd edin"
+   ],
+   "notes": "Sinklənmiş poladın yanlış hazırlığı soyulmaya səbəb olur."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 5",
+   "q": "Kənar və qaynaqlara niyə zolaq qatı çəkilir?",
+   "a": "Çünki boya kənarlarda nazik çəkilir, əlavə qat nasazlığın tez-tez başladığı yerdə tələb olunan qalınlığı verir.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Qeydlər, dayanma nöqtələri və qəbul",
+   "num": "06",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "t36",
+   "layout": "table",
+   "title": "Tipik dayanma nöqtələri",
+   "head": [
+    "Mərhələ",
+    "Yoxlama"
+   ],
+   "rows": [
+    [
+     "Qumlamadan əvvəl",
+     "Səth qüsurları, yağ, daşlama"
+    ],
+    [
+     "Qumlamadan sonra",
+     "Dərəcə, profil, təmizlik"
+    ],
+    [
+     "Hər qatdan əvvəl",
+     "Şərait, əvvəlki qat, məhsul"
+    ],
+    [
+     "Hər qatdan sonra",
+     "DFT, qüsurlar, bərkimə"
+    ],
+    [
+     "Yekun",
+     "Ümumi DFT, görünüş, tələb olunduqda yapışma sınaqları"
+    ]
+   ],
+   "notes": "Dayanma nöqtələri ITP-də razılaşdırılır. İmzalı buraxılışsız növbəti addıma icazə verməyin."
+  },
+  {
+   "id": "b37",
+   "layout": "bullets",
+   "title": "Gündəlik yoxlama hesabatı",
+   "items": [
+    "Tarix, iş, yer və hava",
+    "Cihaz identifikatorları ilə şərait göstəriciləri",
+    "Səth hazırlığı nəticələri",
+    "Boya məhsulları, partiya nömrələri, qarışdırma qeydləri",
+    "DFT göstəriciləri, qüsurlar, təmir və imzalar"
+   ],
+   "notes": "Tam hesabat günü bərpa etməyə imkan verir."
+  },
+  {
+   "id": "c38",
+   "layout": "cards",
+   "title": "Qəbul meyarları",
+   "cards": [
+    [
+     "Görünüş",
+     "Bərabər, axıntı, boşluq və çirklənməsiz"
+    ],
+    [
+     "Qalınlıq",
+     "Minimum DFT və hər hansı maksimuma cavab verir"
+    ],
+    [
+     "Yapışma",
+     "Göstərildikdə sınaqlara cavab verir"
+    ],
+    [
+     "Sənədlər",
+     "Hesabat və sertifikatlar tamdır"
+    ]
+   ],
+   "notes": "Qəbul meyarları layihə spesifikasiyası və standartlardan götürülür."
+  },
+  {
+   "id": "b39",
+   "layout": "bullets",
+   "title": "Tipik QA/QC səhvləri",
+   "items": [
+    "Təmizlik yoxlamaları olmadan qumlamanı buraxmaq",
+    "Şeh nöqtəsini qeyd etmədən boyamaq",
+    "Üstündən çəkmə intervallarını yoxlamamaq",
+    "DFT göstəricilərini yalnız asan yerlərdə götürmək",
+    "Partiya nömrələri və qarışdırma qeydlərinin olmaması"
+   ],
+   "notes": "Qrupdan soruşun: hansını görüblər."
+  },
+  {
+   "id": "t40",
+   "layout": "table",
+   "title": "Yekun örtük dosyesi",
+   "head": [
+    "Element",
+    "Məzmun"
+   ],
+   "rows": [
+    [
+     "Məhsul məlumatı",
+     "Pasportlar və partiya sertifikatları"
+    ],
+    [
+     "Gündəlik hesabatlar",
+     "Şərait və proses qeydləri"
+    ],
+    [
+     "Səth qeydləri",
+     "Hazırlıq dərəcəsi, profil, təmizlik"
+    ],
+    [
+     "DFT qeydləri",
+     "Göstəricilər və yerlər"
+    ],
+    [
+     "NCR və təmir",
+     "Nəticələrlə"
+    ],
+    [
+     "Tamamlanma qeydi",
+     "Yekun qəbul"
+    ]
+   ],
+   "notes": "Müştəriyə tam paket təhvil verin."
+  },
+  {
+   "id": "c41",
+   "layout": "cards",
+   "title": "Örtük işlərində təhlükəsizlik",
+   "cards": [
+    [
+     "Həlledicilər",
+     "Yanıcı buxarlar və sağlamlıq təhlükələri"
+    ],
+    [
+     "Qumlama",
+     "Toz və səs-küy; tənəffüs qorunması"
+    ],
+    [
+     "Giriş",
+     "Pillələr, qaldırıcılar, qapalı məkanlar"
+    ],
+    [
+     "Tullantılar",
+     "Aşındırıcı, boya və cındırlar tələb olunduğu kimi idarə olunur"
+    ]
+   ],
+   "notes": "İş icazəsini tətbiq edin və hər məhsul üçün təhlükəsizlik pasportlarından istifadə edin."
+  },
+  {
+   "id": "m42",
+   "layout": "statement",
+   "title": "Davamlı örtük hazırlıq, şərait, çəkilmə və dürüst qeydlərin nəticəsidir",
+   "sub": "Hər mərhələdə yoxlayın, təxmin yox, ölçün və yalnız tələb yerinə yetirildikdə buraxın.",
+   "notes": "Kursu yekunlaşdırın."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 6",
+   "q": "Quru təbəqə qalınlığı üzrə qəbul meyarlarını kim müəyyən edir?",
+   "a": "Layihə spesifikasiyası və onun istinad etdiyi standartlar, inspektorun mühakiməsi yox.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Yadda saxlamalı on qayda",
+   "items": [
+    "Boyanı yoxlamazdan əvvəl səthi yoxlayın",
+    "Göstərilən dərəcə və profilə qədər hazırlayın",
+    "Təmizliyi yoxlayın: toz, duzlar, yağ",
+    "Şeh nöqtəsini və poladın temperaturunu ölçün",
+    "Qarışdırma və üstündən çəkmə vaxtları üçün pasporta əməl edin",
+    "Yaş və quru təbəqə qalınlığını ölçün",
+    "Kənar və qaynaqları zolaq qatları ilə qoruyun",
+    "Qüsurları təsdiq olunmuş prosedurla düzəldin",
+    "Buraxılana qədər dayanma nöqtələrində dayanın",
+    "Hər şeyi partiya nömrələri və yerlərlə qeyd edin"
+   ],
+   "notes": "Qaydaları birlikdə oxuyun."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Örtük keyfiyyəti hər addımda yaradılır",
+   "sub": "Yaxşı hazırlayın, düzgün şəraitdə çəkin, ölçün və qeyd edin, örtük uzun müddət xidmət edəcək.",
+   "notes": "Kursu yekunlaşdırın və qrupa imtahanı xatırladın."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik",
+   "sub": "«İmtahan» bölməsini açın və 20 suallıq testi verin. Keçmək üçün 80% lazımdır.",
+   "notes": "Qrupa imtahanı və tamamlama sertifikatını xatırladın."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "Örtük nasazlıqlarının çoxu nədən başlayır?",
+   "o": [
+    "Zəif səth hazırlığı və ya yanlış şəraitdən",
+    "Boyanın rəngindən",
+    "Fırçanın markasından",
+    "Sürücüdən"
+   ],
+   "a": 0,
+   "why": "Yapışma hazırlıq və şəraitdən asılıdır."
+  },
+  {
+   "part": 1,
+   "q": "Hansı standart seriyası polad konstruksiyaların boya sistemləri ilə korroziyadan qorunmasını əhatə edir?",
+   "o": [
+    "ISO 17637",
+    "ISO 12944",
+    "ISO 5817",
+    "ISO 14731"
+   ],
+   "a": 1,
+   "why": "ISO 12944 örtük sistemləri seriyasıdır."
+  },
+  {
+   "part": 1,
+   "q": "Sink kimi qurban örtüyü:",
+   "o": [
+    "Həmişə zərərsizdir",
+    "Qorumur",
+    "Polad əvəzinə korroziyaya uğrayır",
+    "Yalnız dekorativdir"
+   ],
+   "a": 2,
+   "why": "Sink üstünlüklə korroziyaya uğrayaraq qoruyur."
+  },
+  {
+   "part": 1,
+   "q": "Tipik boya sistemində nə var?",
+   "o": [
+    "Həmişə yalnız bir qat",
+    "Yalnız rəng",
+    "Yalnız lak",
+    "Qrunt, aralıq və üst qat"
+   ],
+   "a": 3,
+   "why": "Qatların fərqli funksiyaları var."
+  },
+  {
+   "part": 1,
+   "q": "Məhsulun texniki pasportu nəyi verir?",
+   "o": [
+    "Qarışdırma, şərait, quruma və üstündən çəkmə vaxtı",
+    "İnspektorun maaşı",
+    "Hava proqnozu",
+    "Yalnız qiymət siyahısı"
+   ],
+   "a": 0,
+   "why": "O, məhsul hədlərini müəyyən edir."
+  },
+  {
+   "part": 1,
+   "q": "Zolaq qatı harada çəkilir?",
+   "o": [
+    "Yalnız üst qatda",
+    "Kənar, qaynaq və künclərdə",
+    "Qutuların içində",
+    "Heç yerdə"
+   ],
+   "a": 1,
+   "why": "Bu yerlərdə örtük nazik olur."
+  },
+  {
+   "part": 1,
+   "q": "Dayanma nöqtələrini hansı sənəd müəyyən edir?",
+   "o": [
+    "Faktura",
+    "Qaimə",
+    "Yoxlama və sınaq planı",
+    "Broşür"
+   ],
+   "a": 2,
+   "why": "ITP nəzarət nöqtələrini müəyyən edir."
+  },
+  {
+   "part": 2,
+   "q": "Sa 2½ nədir?",
+   "o": [
+    "Yüngül fırça ilə təmizləmə",
+    "Yalnız əllə təmizləmə",
+    "Təmizləməmə",
+    "Çox hərtərəfli qumlama ilə təmizləmə"
+   ],
+   "a": 3,
+   "why": "Bu, ISO 8501-1 dərəcəsidir."
+  },
+  {
+   "part": 2,
+   "q": "ISO 8503 nəyə aiddir?",
+   "o": [
+    "Səth profilinə (kələ-kötürlüyə)",
+    "Boyanın rənginə",
+    "Qaynaq ölçüsünə",
+    "Radioqrafiyaya"
+   ],
+   "a": 0,
+   "why": "Səth kələ-kötürlüyü xüsusiyyətləri əhatə olunur."
+  },
+  {
+   "part": 2,
+   "q": "Qumlanmış səthdə tozu nə ilə yoxlamaq olar?",
+   "o": [
+    "Xətkeş",
+    "Təzyiqə həssas lent (ISO 8502-3)",
+    "Çəkic",
+    "Tərəzi"
+   ],
+   "a": 1,
+   "why": "Lent üsulu tozu qiymətləndirir."
+  },
+  {
+   "part": 2,
+   "q": "Poladdakı həll olan duzlar nəyə səbəb ola bilər?",
+   "o": [
+    "Daha yaxşı yapışma",
+    "Yalnız sürətli quruma",
+    "Örtük altında qabarma və pas",
+    "Heç nəyə"
+   ],
+   "a": 2,
+   "why": "Duzlar təbəqə altına nəm çəkir."
+  },
+  {
+   "part": 2,
+   "q": "D pas dərəcəsi nə deməkdir?",
+   "o": [
+    "Təmiz polad",
+    "Yeni prokat qabığı",
+    "Sinklənmiş",
+    "Güclü çuxurlu paslı səth"
+   ],
+   "a": 3,
+   "why": "D dərəcəsi ən pis ilkin vəziyyətdir."
+  },
+  {
+   "part": 2,
+   "q": "Hazırlanmış polad nə vaxt örtülməlidir?",
+   "o": [
+    "Tez, yüngül pas əmələ gəlməzdən əvvəl",
+    "Gələn ay",
+    "Əlverişli vaxt",
+    "Yağışdan sonra"
+   ],
+   "a": 0,
+   "why": "Gecikmə çirklənmə və paslanmaya yol verir."
+  },
+  {
+   "part": 2,
+   "q": "Örtükdən əvvəl kəskin kənarları niyə yumrulamaq lazımdır?",
+   "o": [
+    "Gözəl görünsün deyə",
+    "Boya kəskin kənarlarda nazik çəkilir",
+    "Daha çox boya işlətmək üçün",
+    "Rəngi dəyişmək üçün"
+   ],
+   "a": 1,
+   "why": "Yumrulanmış kənarlar təbəqəni daha yaxşı saxlayır."
+  },
+  {
+   "part": 3,
+   "q": "Başqa cür razılaşdırılmayıbsa, polad temperaturu şeh nöqtəsindən ən azı nə qədər yuxarı olmalıdır?",
+   "o": [
+    "0,5 °C",
+    "10 °C",
+    "3 °C",
+    "20 °C"
+   ],
+   "a": 2,
+   "why": "ISO 8502-4 adi ehtiyat kimi 3 °C verir."
+  },
+  {
+   "part": 3,
+   "q": "85 % və daha yüksək nisbi rütubət necə qəbul edilir?",
+   "o": [
+    "İdeal",
+    "Əhəmiyyətsiz",
+    "Bütün hallarda təhlükəsiz",
+    "Boyama üçün kritik"
+   ],
+   "a": 3,
+   "why": "Yüksək rütubətdə şeh nöqtəsi yaxındır."
+  },
+  {
+   "part": 3,
+   "q": "Boyamadan əvvəl hansı göstəricilər lazımdır?",
+   "o": [
+    "Havanın temperaturu, rütubət, poladın temperaturu, şeh nöqtəsi",
+    "Yalnız tarix",
+    "Yalnız rəng kodu",
+    "Yalnız fırça ölçüsü"
+   ],
+   "a": 0,
+   "why": "Bunlar kondensasiya riskini müəyyən edir."
+  },
+  {
+   "part": 3,
+   "q": "Örtükdən əvvəl poladda kondensasiya:",
+   "o": [
+    "Yapışmanı yaxşılaşdırır",
+    "Nəmi tutur və yapışmanı zəiflədir",
+    "Zərərsizdir",
+    "Bərkiməni sürətləndirir"
+   ],
+   "a": 1,
+   "why": "Su təbəqəsi düzgün bağlanmaya mane olur."
+  },
+  {
+   "part": 3,
+   "q": "Ətraf mühit göstəriciləri üçün cihazlar necə olmalıdır?",
+   "o": [
+    "Qeydsiz götürülmüş",
+    "Sınıq",
+    "Kalibrlənmiş və ya verifikasiya olunmuş",
+    "Nəzarətsiz"
+   ],
+   "a": 2,
+   "why": "Dəqiqlik vacibdir."
+  },
+  {
+   "part": 3,
+   "q": "Açıq poladda yağış və duman nə deməkdir?",
+   "o": [
+    "Həmişəki kimi davam etmək",
+    "Daha sürətli boyamaq",
+    "Durulaşdırıcı işlətmək",
+    "Xarici örtük işlərini dayandırmaq"
+   ],
+   "a": 3,
+   "why": "Yaş səthləri örtmək olmaz."
+  },
+  {
+   "part": 3,
+   "q": "Ətraf mühit şəraiti nə vaxt ölçülməlidir?",
+   "o": [
+    "İşdən əvvəl, iş zamanı və şərait dəyişəndə",
+    "Ayda bir dəfə",
+    "Heç vaxt",
+    "Yalnız sonda"
+   ],
+   "a": 0,
+   "why": "Şərait gün ərzində dəyişir."
+  },
+  {
+   "part": 4,
+   "q": "İşləmə müddəti (pot life) nədir?",
+   "o": [
+    "Qabı təmizləmə vaxtı",
+    "Qarışdırılmış iki komponentli boyadan istifadə oluna bilən vaxt",
+    "Boyanın qiyməti",
+    "Saxlanma müddəti"
+   ],
+   "a": 1,
+   "why": "İşləmə müddətindən sonra istifadə edilməməlidir."
+  },
+  {
+   "part": 4,
+   "q": "Yaş təbəqə qalınlığı nə ilə ölçülür?",
+   "o": [
+    "Maqnit cihazla",
+    "Radioqrafiya ilə",
+    "Daraq və ya təkər ölçənlə",
+    "Metrlik xətkeşlə"
+   ],
+   "a": 2,
+   "why": "WFT ölçənlər yaş boyanı ölçür."
+  },
+  {
+   "part": 4,
+   "q": "DFT nə deməkdir?",
+   "o": [
+    "Birbaşa təbəqə sınağı",
+    "İkiqat parça qalınlığı",
+    "Tünd bitmə növü",
+    "Quru təbəqə qalınlığı"
+   ],
+   "a": 3,
+   "why": "Bu, quru qatın qalınlığıdır."
+  },
+  {
+   "part": 4,
+   "q": "Kələ-kötür səthlərdə DFT ölçməsini hansı standart verir?",
+   "o": [
+    "ISO 19840",
+    "ISO 9712",
+    "ISO 9001",
+    "ISO 14731"
+   ],
+   "a": 0,
+   "why": "ISO 19840 kələ-kötür səthlərdə DFT-yə aiddir."
+  },
+  {
+   "part": 4,
+   "q": "Maksimum intervaldan sonra üstündən çəkmə nəyə səbəb ola bilər?",
+   "o": [
+    "Daha yaxşı yapışmaya",
+    "Yapışma problemlərinə",
+    "Yalnız sürətli bərkiməyə",
+    "Heç nəyə"
+   ],
+   "a": 1,
+   "why": "Pasport intervalı məhdudlaşdırır."
+  },
+  {
+   "part": 4,
+   "q": "DFT göstəriciləri necə olmalıdır?",
+   "o": [
+    "Yalnız bir yerdə götürülmüş",
+    "Təxmin edilmiş",
+    "Sahələrə yayılmış və spesifikasiya ilə müqayisə edilmiş",
+    "Güman edilmiş"
+   ],
+   "a": 2,
+   "why": "Çoxlu ölçmə təmsilçi nəticə verir."
+  },
+  {
+   "part": 4,
+   "q": "Boyanın partiya nömrələri necə olmalıdır?",
+   "o": [
+    "Nəzərə alınmamalı",
+    "Atılmalı",
+    "Sonradan yaddan yazılmalı",
+    "Hər çəkilmə üçün qeyd edilməli"
+   ],
+   "a": 3,
+   "why": "Araşdırmalar üçün izlənilmə lazımdır."
+  },
+  {
+   "part": 4,
+   "q": "DFT cihazı necə olmalıdır?",
+   "o": [
+    "Uyğun etalonda kalibrlənmiş",
+    "Yoxlanmadan istifadə olunan",
+    "Həmişə sıfıra qurulmuş",
+    "Nəzərə alınmayan"
+   ],
+   "a": 0,
+   "why": "Kalibrləmə göstəriciləri təsdiqləyir."
+  },
+  {
+   "part": 5,
+   "q": "Axıntı və sallanmalar nədən yaranır?",
+   "o": [
+    "Yalnız az boyadan",
+    "Çox boya və ya zəif çəkilmədən",
+    "Yalnız soyuq havadan",
+    "Quru səpmədən"
+   ],
+   "a": 1,
+   "why": "Artıq təbəqə axır."
+  },
+  {
+   "part": 5,
+   "q": "Deşiklər nədən yarana bilər?",
+   "o": [
+    "Mükəmməl texnikadan",
+    "Düzgün qarışdırmadan",
+    "Tutulmuş hava və ya həlledicidən",
+    "Yaxşı təmizləmədən"
+   ],
+   "a": 2,
+   "why": "Tutulmuş hava dəliklər yaradır."
+  },
+  {
+   "part": 5,
+   "q": "Qopartma ilə yapışma sınağı hansı standartda var?",
+   "o": [
+    "ISO 17637",
+    "ISO 5817",
+    "ISO 9712",
+    "ISO 4624"
+   ],
+   "a": 3,
+   "why": "ISO 4624 qopartma sınağını verir."
+  },
+  {
+   "part": 5,
+   "q": "Çarpaz kəsik sınaqları harada təsvir olunub?",
+   "o": [
+    "ISO 2409",
+    "ISO 3834",
+    "ISO 17636",
+    "ISO 14731"
+   ],
+   "a": 0,
+   "why": "ISO 2409 çarpaz kəsik sınağıdır."
+  },
+  {
+   "part": 5,
+   "q": "İstehsal olunmuş məmulatların isti sinklənməsini hansı standart əhatə edir?",
+   "o": [
+    "ISO 8501",
+    "ISO 1461",
+    "ISO 12944-1",
+    "ISO 3834"
+   ],
+   "a": 1,
+   "why": "ISO 1461 istehsal olunmuş məmulatlara tətbiq olunur."
+  },
+  {
+   "part": 5,
+   "q": "Sinklənmədən əvvəl məmulatların havalandırılması və drenajı niyə yoxlanılır?",
+   "o": [
+    "Boya qənaəti üçün",
+    "Qaynaqları çıxarmaq üçün",
+    "Batırma zamanı təhlükə və qüsurlardan qaçmaq üçün",
+    "Markanı dəyişmək üçün"
+   ],
+   "a": 2,
+   "why": "Tutulmuş hava və maye təhlükəlidir."
+  },
+  {
+   "part": 5,
+   "q": "Zədələnmiş örtüyün təmiri nə tələb edir?",
+   "o": [
+    "Kirin üstündən boyamaq",
+    "Zədəni nəzərə almamaq",
+    "Yalnız fərqli rəng",
+    "Düzgün hazırlıq və uyğun məhsul"
+   ],
+   "a": 3,
+   "why": "Təmir prosedura əməl etməlidir."
+  },
+  {
+   "part": 5,
+   "q": "Qabarcıqlar çox vaxt nədən yaranır?",
+   "o": [
+    "Örtük altındakı nəm və ya duzlardan",
+    "Düzgün hazırlıqdan",
+    "Çox az quru təbəqədən",
+    "Səbəbsiz"
+   ],
+   "a": 0,
+   "why": "Çirklənmə qabarmaya səbəb olur."
+  },
+  {
+   "part": 6,
+   "q": "Dayanma nöqtəsi nə deməkdir?",
+   "o": [
+    "İstirahət dövrü",
+    "İnspektor buraxılışı imzalayana qədər iş dayanır",
+    "İxtiyari yoxlama",
+    "Qiymət"
+   ],
+   "a": 1,
+   "why": "Dayanma nöqtələri kritik addımlara nəzarət edir."
+  },
+  {
+   "part": 6,
+   "q": "Gündəlik yoxlama hesabatına nə daxil olmalıdır?",
+   "o": [
+    "Yalnız tarix",
+    "Yalnız hava",
+    "Şərait göstəriciləri, məhsul partiyaları və DFT göstəriciləri",
+    "Heç nə"
+   ],
+   "a": 2,
+   "why": "O, günün sübutlarını qeyd edir."
+  },
+  {
+   "part": 6,
+   "q": "DFT üzrə qəbul meyarları haradan götürülür?",
+   "o": [
+    "İnspektorun rəyindən",
+    "Boyaçıdan",
+    "Sürücüdən",
+    "Spesifikasiyadan və istinad edilən standartlardan"
+   ],
+   "a": 3,
+   "why": "Müəyyən edilmiş meyarlardan istifadə olunur."
+  },
+  {
+   "part": 6,
+   "q": "Tipik QA/QC səhvi hansıdır?",
+   "o": [
+    "Təmizlik yoxlamaları olmadan qumlamanı buraxmaq",
+    "Dayanma nöqtələrindən istifadə",
+    "Partiyaları qeyd etmək",
+    "Şəraiti yoxlamaq"
+   ],
+   "a": 0,
+   "why": "Buraxılmış yoxlamalar nasazlığa səbəb olur."
+  },
+  {
+   "part": 6,
+   "q": "Örtük işləri niyə təhlükəlidir?",
+   "o": [
+    "Yalnız rəngə görə",
+    "Həlledicilər, toz, qapalı məkanlar və giriş səbəbindən",
+    "Heç nəyə görə",
+    "Kağıza görə"
+   ],
+   "a": 1,
+   "why": "Təhlükəsizlik planlaşdırması tələb olunur."
+  },
+  {
+   "part": 6,
+   "q": "Yekun örtük dosyesinə nə daxildir?",
+   "o": [
+    "Yalnız faktura",
+    "Yalnız fotolar",
+    "Pasportlar, gündəlik hesabatlar, DFT qeydləri və NCR",
+    "Yalnız fırça"
+   ],
+   "a": 2,
+   "why": "O, işi sübut edir."
+  },
+  {
+   "part": 6,
+   "q": "Bu kursun mövzusu nədir?",
+   "o": [
+    "Boyanın rəngi",
+    "Fırçanın markası",
+    "Hər şeydən üstün sürət",
+    "Keyfiyyət hazırlıq, şərait və qeydlərdən asılıdır"
+   ],
+   "a": 3,
+   "why": "Yaxşı örtüklər hər addımda nəzarət tələb edir."
+  }
+ ]
+}
