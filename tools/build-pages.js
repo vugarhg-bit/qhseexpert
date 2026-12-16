@@ -115,6 +115,46 @@ const firstSentence = (x, n = 170) => { const m = String(x || "").match(/^[^.!?]
 const words = x => new Set(String(x).toLowerCase().replace(/[^a-z0-9 ]+/g, " ").split(" ").filter(w => w.length > 3 && !["template", "procedure", "checklist", "form", "register", "policy", "plan", "work", "instruction"].includes(w)));
 const siblings = d => { const wd = words(d.title); return DOCS.filter(x => x !== d && x.cat === d.cat && x.lang === d.lang).map(x => { let sc = x.type === d.type ? 1 : 0; for (const w of words(x.title)) if (wd.has(w)) sc += 2; return [sc, x]; }).filter(r => r[0] > 0).sort((a, b) => b[0] - a[0] || a[1].code.localeCompare(b[1].code)).slice(0, 3).map(r => r[1]); };
 const docsForGuide = gt => { const e = DOC_GUIDE.find(g => g[1] === gt); if (!e) return []; return DOCS.filter(d => e[0].test(docHay(d))).sort((a, b) => b.pages - a.pages).slice(0, 5); };
+
+// Hand-written overviews for the main manuals, procedures and plans (EN pages).
+const DOC_OV = {
+  "HSE-M-01": "The top-level manual of an integrated HSE management system. It walks through clauses 4 to 10 of ISO 45001 and ISO 14001 and points to the procedures that implement each clause, so it is the first document an auditor reads. The HSE-HP procedures listed in the library are the working documents behind it.",
+  "HSE-HP-15": "Sets out how special equipment such as lifting gear and pressure equipment is registered, inspected and kept under control, supporting operational control under clause 8.1. Use it with the equipment pre-use checklists, which record the daily checks this procedure requires.",
+  "HSE-P-02": "A standalone hazard identification and risk assessment method with a risk matrix, the hierarchy of controls and review triggers, supporting clause 6.1.2 of ISO 45001. HSE-HP-01 covers the same subject as part of the numbered HSE-HP procedure set, while this one is the shorter method you can issue on its own.",
+  "QMS-M-01": "The quality manual for an ISO 9001 system: scope, company profile, quality policy and a clause-by-clause description of how the system meets clauses 4 to 10. The QMS procedures in the library are the detailed documents it refers to.",
+  "QMS-P-10": "Describes how risks and opportunities, and legal requirements, are identified, assessed and followed up in the quality system, supporting clause 6.1 of ISO 9001. It pairs with the risk and opportunity register used to record the results.",
+  "QMS-QP-01": "Controls how documents are created, approved, issued, changed and withdrawn, supporting clause 7.5 of ISO 9001. It deals with documents only; QMS-P-04 covers records, which are kept as evidence and not revised.",
+  "HSE-HP-14": "Covers performance evaluation: monitoring and measurement, inspections, internal audits and management review, matching clause 9 of ISO 45001 and ISO 14001. Use it to plan the audit programme and the management review in one place.",
+  "QMS-P-09": "Controls how production is planned, carried out and checked, supporting clause 8.5 of ISO 9001. It is written for manufacturing and installation companies and links to the inspection and test documents used on the shop floor.",
+  "QMS-QP-03": "Defines how nonconformities are classified, recorded, corrected and followed up with corrective action, supporting clause 10.2 of ISO 9001. The nonconformity report and log forms in the library are the records it uses.",
+  "QMS-QP-04": "Sets the rules for the internal audit programme: types of audit, auditor independence, planning, reporting and follow-up, supporting clause 9.2 of ISO 9001. Pair it with the audit plan, audit report and auditor register forms.",
+  "QMS-QP-07": "Controls the selection, evaluation and monitoring of suppliers and the purchasing process, supporting clause 8.4 of ISO 9001. It leads to the approved supplier list and the supplier evaluation records.",
+  "HSE-HP-02": "Describes how environmental aspects are identified and their impacts evaluated to find the significant ones, which is the core of clause 6.1.2 of ISO 14001. Use it with the environmental legal requirements register.",
+  "HSE-HP-09": "Covers emergency preparedness and response: identifying possible emergencies, planning the response, training and drills, supporting clause 8.2 of ISO 45001 and ISO 14001. The factory emergency response plan in the library is a site-level example built on it.",
+  "HSE-HP-10": "Defines how incidents and near misses are reported, investigated and closed with corrective action, supporting clause 10.2 of ISO 45001 and ISO 14001. It focuses on finding the root cause, not on blame.",
+  "QMS-P-02": "Controls how customer enquiries and contracts are reviewed before they are accepted, supporting clause 8.2 of ISO 9001. The contract review sheet is the record it produces.",
+  "HSE-HP-01": "The numbered HSE procedure for hazard identification, risk assessment and determination of controls, supporting clause 6.1.2 of ISO 45001. It follows the same structure as every HSE-HP procedure: purpose, definitions, responsibilities, procedure, records and performance indicators.",
+  "HSE-HP-05": "Covers competence, training, induction and awareness, supporting clauses 7.2 and 7.3 of ISO 45001 and ISO 14001. Use it as the base for the training matrix and induction checklist.",
+  "HSE-HP-11": "Controls waste, hazardous substances and use of resources, supporting operational control under clause 8.1 of ISO 14001. It matters most for sites that store chemicals or generate regulated waste.",
+  "HSE-HP-12": "Covers occupational health, personal protective equipment and workplace monitoring, supporting clauses 8.1 and 9.1 of ISO 45001. It states when PPE is the last control and how exposure is measured.",
+  "QMS-QP-17": "Sets the agenda, inputs and outputs of the management review and what the minutes must record, supporting clause 9.3 of ISO 9001. It is one of the documents certification auditors ask for first.",
+  "QMS-P-07": "Controls preventive and corrective maintenance of the equipment and infrastructure the company relies on, supporting clause 7.1.3 of ISO 9001. It is the base for maintenance plans and equipment logs.",
+  "HSE-HP-03": "Describes how legal and other requirements are identified, kept up to date and checked for compliance, supporting clauses 6.1.3 and 9.1.2 of ISO 45001 and ISO 14001.",
+  "HSE-HP-04": "Covers setting HSE objectives and the programmes that achieve them, supporting clause 6.2 of ISO 45001 and ISO 14001. It ties objectives to responsibilities, resources and dates.",
+  "HSE-HP-06": "Covers internal and external communication and the consultation and participation of workers, supporting clauses 5.4 and 7.4 of ISO 45001. It records how workers take part in decisions that affect their safety.",
+  "HSE-HP-08": "Controls contractors, visitors and procurement from the HSE point of view, supporting clause 8.1.4 of ISO 45001. Use it to set the HSE requirements you place on contractors before they start.",
+  "HSE-HP-13": "Defines how changes to processes, equipment, materials and organisation are assessed for HSE risk before they are made, supporting clause 8.1.3 of ISO 45001. It is also a core element of process safety.",
+  "QMS-QP-11": "Controls installation on the customer's site and the site acceptance handover, supporting clause 8.5 of ISO 9001. It fits companies whose scope includes installation of the supplied equipment.",
+  "QMS-P-01": "Covers determining the competence needed, providing training and checking its effectiveness, supporting clauses 7.2 and 7.3 of ISO 9001. It leads to the training plan, competence matrix and induction records.",
+  "QMS-P-04": "Controls how records are identified, stored, protected, retained and disposed of, supporting clause 7.5 of ISO 9001. Records are kept as evidence and are not revised, which separates this procedure from QMS-QP-01.",
+  "QMS-P-06": "Controls design and development: planning, inputs, review, verification, validation and changes, supporting clause 8.3 of ISO 9001. Companies that only build to the customer's design can usually justify excluding it.",
+  "QMS-QP-08": "Defines how purchased materials and components are inspected and accepted or rejected on receipt, supporting clauses 8.4 and 8.6 of ISO 9001. The incoming inspection report is the record it produces.",
+  "QMS-P-11": "Covers warranty claims and after-sales service, supporting clause 8.5.5 of ISO 9001 on post-delivery activities.",
+  "QMS-P-03": "Controls the calibration and verification of measuring and monitoring equipment, supporting clause 7.1.5 of ISO 9001. It matters wherever inspection results depend on instruments.",
+  "QMS-P-05": "Covers how customer satisfaction is monitored and how complaints are received, investigated and closed, supporting clause 9.1.2 of ISO 9001.",
+  "HSE-PL-02": "A worked risk assessment example for a manufacturing plant, with activity-based entries and a hierarchy of controls from elimination to PPE. Use it as a model to adapt to your own site next to the risk assessment procedure.",
+  "QMS-PD-02": "Contains the process map and the description of each process in the quality system, supporting clause 4.4 of ISO 9001. It shows auditors how the processes interact."
+};
 // clean generated dirs
 for (const l of LANGS) for (const d of ["documents", "news", "guides", "kits", "jobs", "tenders"]) fs.rmSync(path.join(ROOT, (PFX[l] + "/" + d).replace(/^\//, "")), { recursive: true, force: true });
 for (const lang of LANGS) {
@@ -134,10 +174,11 @@ for (const lang of LANGS) {
     const inside = list.length >= 3 ? `<h2>${gh.inside}</h2><ul class="l">${list.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p class="meta">${gh.more}</p>` : "";
     const cat = G.CAT[d.cat], typ = G.TYPE[d.type];
     const guide = (cat ? `<h2>${gh.who}</h2><p>${esc(cat[lang] || cat.en)}</p>` : "") + (typ ? `<h2>${gh.how}</h2><p>${esc(typ[lang] || typ.en)}</p>` : "");
-    let glance = "", why = "", relg = "", kitl = "", diff = "";
+    let overview = "", glance = "", why = "", relg = "", kitl = "", diff = "";
     if (lang === "en") {
       const hay = (d.title + " " + tr(d.d, "en")).toLowerCase();
       const w = DOC_WHY.find(([re]) => re.test(hay));
+      overview = DOC_OV[d.code] ? `<h2>Overview</h2><p>${esc(DOC_OV[d.code])}</p>` : "";
       glance = `<h2>At a glance</h2><table class="gl"><tr><td>Document code</td><td>${esc(d.code)}</td></tr><tr><td>Type</td><td>${esc(d.type)}</td></tr><tr><td>Area</td><td>${esc(d.cat)}</td></tr><tr><td>Standard</td><td>${esc(d.std)}</td></tr><tr><td>Format</td><td>${esc(d.fmt)}, editable</td></tr><tr><td>Length</td><td>${d.pages} pages (${d.shown} in the free preview)</td></tr></table>`;
       why = w ? `<h2>Why you need it</h2><p>${esc(w[1])}</p>` : "";
       const gl = []; for (const [re, gt] of DOC_GUIDE) if (re.test(hay) && gl.length < 2 && !gl.includes(gt)) gl.push(gt);
@@ -155,7 +196,7 @@ for (const lang of LANGS) {
     // Keep them for visitors but out of the index and sitemap so Google judges the site on the EN pages.
     page({ lang, rel, title, desc: `${desc} ${d.pages} ${t.pages}.`, crumbs: [home, [t.docs, "/documents/"], [d.code, rel]], noindex: lang !== "en", hl: false,
       ld: [{ "@context": "https://schema.org", "@type": "DigitalDocument", name: d.title + " template", description: desc, genre: d.cat, publisher: { "@type": "Organization", name: "QHSE Expert", url: SITE + "/" } }],
-      body: `<h1>${esc(title)}</h1><p class="meta"><span class="tag">${esc(d.cat)}</span>${esc(d.code)} · ${esc(d.std)} · ${d.pages} ${t.pages}</p><p>${esc(desc)}</p><p><a class="btn" href="/${esc(d.file)}">${t.sample}</a>${PL[d.code] ? `<a class="btn" href="${PL[d.code]}" target="_blank" rel="noopener">${BUY5[lang]}</a>` : ""}${d.soon ? `<span class="btn n" aria-disabled="true" style="opacity:.65;cursor:default">${SOON[lang]}</span>` : `<a class="btn n" href="${WA}?text=${encodeURIComponent("QHSE Expert: " + d.code + " " + d.title)}">${t.order}</a>`}</p>${PL[d.code] ? `<p class="meta">Instant download of the editable Word/Excel file after payment.</p>` : ""}${glance}${why}${inside}${diff}${guide}${relg}${kitl}<h2>${t.more}</h2><ul class="l">${rel2}</ul>` });
+      body: `<h1>${esc(title)}</h1><p class="meta"><span class="tag">${esc(d.cat)}</span>${esc(d.code)} · ${esc(d.std)} · ${d.pages} ${t.pages}</p><p>${esc(desc)}</p><p><a class="btn" href="/${esc(d.file)}">${t.sample}</a>${PL[d.code] ? `<a class="btn" href="${PL[d.code]}" target="_blank" rel="noopener">${BUY5[lang]}</a>` : ""}${d.soon ? `<span class="btn n" aria-disabled="true" style="opacity:.65;cursor:default">${SOON[lang]}</span>` : `<a class="btn n" href="${WA}?text=${encodeURIComponent("QHSE Expert: " + d.code + " " + d.title)}">${t.order}</a>`}</p>${PL[d.code] ? `<p class="meta">Instant download of the editable Word/Excel file after payment.</p>` : ""}${overview}${glance}${why}${inside}${diff}${guide}${relg}${kitl}<h2>${t.more}</h2><ul class="l">${rel2}</ul>` });
   }
   // news
   const items = UPDATES.slice().sort((a, b) => (b.date || "").localeCompare(a.date || ""));
