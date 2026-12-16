@@ -965,7 +965,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:#FF5B1F;box-sh
   </div>
   <div class="sbody">
     <div class="adslot" data-ads="section"></div>
-    <div class="jbbar"><input id="jbq" type="search" autocomplete="off"><select id="jbr"></select><select id="jbt"></select><select id="jbc"></select><select id="jbco"></select><select id="jbdt"></select><select id="jbso"></select></div><div class="jbaz" id="jbaz"></div><button type="button" class="jbrst" id="jbrst"></button>
+    <div class="jbbar"><input id="jbq" type="search" autocomplete="off"><select id="jbr"></select><select id="jbt"></select><select id="jbc"></select><select id="jbco"></select><select id="jbdt"></select><select id="jbso"></select></div><button type="button" class="jbrst" id="jbrst"></button>
     <p class="jbcount" id="jbcount"></p>
     <div class="jbgrid" id="jblist"></div>
     <p class="jbemp"><span data-i="jbEmp">Employers: need HSE staff? QHSE Expert helps with HSE recruitment —</span> <a href="#contact" data-i="jbEmpL">contact us</a></p>
@@ -1428,10 +1428,6 @@ function renderJobs() {
     sel("jbco", u.jbAllCo, [["", u.jbAllCo], ...cs.map(c => [c, c])], jbF.co);
     sel("jbdt", u.jbAnyD, [["", u.jbAnyD], ["1", u.jbD1], ["3", u.jbD3], ["7", u.jbD7], ["30", u.jbD30]], jbF.dt);
     sel("jbso", u.jbSoN, [["n", u.jbSoN], ["a", u.jbSoA], ["c", u.jbSoC]], jbF.so);
-    const first = j => ((j.company || "").trim()[0] || "").toUpperCase();
-    const have = new Set(JOBS.map(first));
-    const letters = [...have].filter(x => x).sort((a, b) => a.localeCompare(b));
-    document.getElementById("jbaz").innerHTML = `<span>${esc(u.jbLet)}</span><button type="button" data-ab="" class="${jbF.ab ? "" : "on"}">${esc(u.jbAllL)}</button>` + letters.map(l => `<button type="button" data-ab="${esc(l)}" class="${jbF.ab === l ? "on" : ""}">${esc(l)}</button>`).join("");
     document.getElementById("jbrst").textContent = u.jbRst; }
   const [d, tm] = JOBS_UPDATED.split(" ");
   document.getElementById("jbupd").textContent = fmt(d) + (tm ? ", " + tm + " (Baku)" : "");
@@ -1444,7 +1440,6 @@ function renderJobs() {
 }
 document.getElementById("jbq").addEventListener("input", e => { jbF.q = e.target.value; renderJobs(); });
 [["jbr","r"],["jbt","t"],["jbc","c"],["jbco","co"],["jbdt","dt"],["jbso","so"]].forEach(([id, k]) => document.getElementById(id).addEventListener("change", e => { jbF[k] = e.target.value; renderJobs(); }));
-document.getElementById("jbaz").addEventListener("click", e => { const b = e.target.closest("button[data-ab]"); if (!b) return; jbF.ab = b.dataset.ab; renderJobs(); });
 document.getElementById("jbrst").addEventListener("click", () => { Object.assign(jbF, {q:"", r:"", t:"", c:"", co:"", dt:"", ab:"", so:"n"}); document.getElementById("jbq").value = ""; renderJobs(); });
 const PAGES = ["home","services","staffing","jobs","documents","kits","training","safetoon","news","guides","about","contact"];
 function route() {
