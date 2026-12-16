@@ -23,7 +23,7 @@ h3{font-size:19px;font-family:var(--text);font-weight:800;letter-spacing:-.01em}
 /* NAV */
 nav{background:rgba(11,12,14,.94);backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid rgba(255,255,255,.07);padding-block:14px}
 .brand{font:600 18px var(--disp);letter-spacing:-.02em}
-.brand i{width:28px;height:33px;border-radius:0;background:url(/assets/logo-icon.svg) center/contain no-repeat;box-shadow:none;filter:drop-shadow(0 2px 3px rgba(10,42,102,.35))}
+.brand i{width:30px;height:30px;border-radius:0;background:url(/assets/logo-icon.svg) center/contain no-repeat;box-shadow:none;filter:drop-shadow(0 2px 3px rgba(10,42,102,.35))}
 .brand i::after{display:none}
 .links{gap:4px}
 .links a{font:600 14px var(--text);color:#B9BCC3;padding:8px 12px;border-radius:999px;transition:background .2s,color .2s}
@@ -247,7 +247,7 @@ h2{font-size:clamp(24px,2.4vw,34px);margin-bottom:14px}
 /* v4: compact scale, more information on the first screen */
 body{font-size:15px;line-height:1.6}
 .wrap{max-width:1320px}
-nav{padding-block:9px}.brand{font-size:16px}.brand i{width:24px;height:28px}
+nav{padding-block:9px}.brand{font-size:16px}.brand i{width:26px;height:26px}
 .links a{font-size:13.5px;padding:7px 10px}.lang button{font-size:12px}
 .btn{min-height:44px;padding:0 20px;font-size:14px}
 .band{padding-block:clamp(40px,4.5vw,72px)}
