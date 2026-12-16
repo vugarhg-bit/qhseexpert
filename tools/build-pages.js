@@ -26,7 +26,7 @@ const T = {
   ru: { home: "Главная", docs: "Библиотека документов", news: "Новости HSE", guides: "Руководства", kits: "Комплекты шаблонов", services: "Услуги", contact: "Контакты", order: "Заказать в WhatsApp", sample: "Скачать бесплатный образец (PDF)", pages: "стр.", lesson: "Урок для вашего объекта", source: "Источник", read: "Читать", more: "Другие документы", allNews: "Все новости HSE", allGuides: "Все руководства", cta: "Нужно для вашей компании? QHSE Expert готовит системы HSE, QMS и QAQC, готовые к аудиту.", ctaBtn: "Запросить предложение", min: "мин чтения", by: "Автор: Вугар Гасанов, ведущий аудитор ISO 9001 и ISO 45001", docT: (d) => `Шаблон: ${d.title} (${d.std})`, newsT: "Новости HSE и извлечённые уроки", guidesT: "Практические руководства по HSE, QMS и QAQC", docsT: "Шаблоны документов HSE, QMS и QAQC", kitT: k => `Комплект шаблонов документации ${k.name}`, video: "Смотреть видео", moreNews: "Другие новости и уроки HSE", useful: "Примените урок на практике", train: "Онлайн-курсы HSE с сертификатом", allCrs: "Все бесплатные курсы HSE с сертификатом", crs: c => `Бесплатный онлайн-курс: ${c} (экзамен и сертификат)` }
 };
 const urls = [];
-const PGCSS = `main{max-width:900px}.pg{background:#fff;border-radius:26px;padding:38px 42px;box-shadow:0 10px 40px rgba(11,12,14,.07);margin-top:8px}.pg>h1:first-child{font-size:clamp(26px,3.6vw,38px);line-height:1.15;margin:0 0 14px}.pg h2{font:600 22px/1.25 Unbounded,Manrope,sans-serif;letter-spacing:-.02em;margin:34px 0 12px;color:#0B0C0E}.pg p{color:#222831}.pg .meta{color:#4a5868}.pg ul.l{padding-left:0;list-style:none}.pg ul.l>li{position:relative;padding-left:26px;margin:10px 0}.pg ul.l>li:before{content:"";position:absolute;left:4px;top:.62em;width:9px;height:9px;border-radius:50%;background:#FF5B1F}.pg ol.l{counter-reset:o;padding-left:0;list-style:none}.pg ol.l>li{counter-increment:o;position:relative;padding-left:44px;margin:12px 0}.pg ol.l>li:before{content:counter(o);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:#0B0C0E;color:#fff;font:800 14px/30px Manrope,sans-serif;text-align:center}.pg .lesson{border-radius:16px}.pg .v{border-radius:18px;overflow:hidden}.cta{border-radius:22px!important}@media(max-width:600px){.pg{padding:26px 20px;border-radius:20px}}`;
+const PGCSS = `main{max-width:900px}.pg{background:#fff;border-radius:26px;padding:38px 42px;box-shadow:0 10px 40px rgba(11,12,14,.07);margin-top:8px}.pg>h1:first-child{font-size:clamp(26px,3.6vw,38px);line-height:1.15;margin:0 0 14px}.pg h2{font:600 22px/1.25 Unbounded,Manrope,sans-serif;letter-spacing:-.02em;margin:34px 0 12px;color:#0B0C0E}.pg p{color:#222831}.pg .meta{color:#4a5868}.pg ul.l{padding-left:0;list-style:none}.pg ul.l>li{position:relative;padding-left:26px;margin:10px 0}.pg ul.l>li:before{content:"";position:absolute;left:4px;top:.62em;width:9px;height:9px;border-radius:50%;background:#FF5B1F}.pg ol.l{counter-reset:o;padding-left:0;list-style:none}.pg ol.l>li{counter-increment:o;position:relative;padding-left:44px;margin:12px 0}.pg ol.l>li:before{content:counter(o);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:#0B0C0E;color:#fff;font:800 14px/30px Manrope,sans-serif;text-align:center}.pg .lesson{border-radius:16px}.pg .v{border-radius:18px;overflow:hidden}.cta{border-radius:22px!important}.gl{width:100%;border-collapse:collapse;margin:6px 0 4px;font-size:15px}.gl td{padding:9px 0;border-bottom:1px solid #ECE9E2}.gl td:first-child{color:#4a5868;width:40%}@media(max-width:600px){.pg{padding:26px 20px;border-radius:20px}}`;
 const wrapBody = b => /class="dp"|btn3d/.test(b) ? b : `<article class="pg">${b}</article>`;
 
 const CSS = `:root{--navy:#0E2F56;--deep:#081B33;--grn:#22B38F;--ink:#0f1b2a;--mute:#4a5868;--line:#dfe5ec;--soft:#f3f6f9}*{box-sizing:border-box}body{margin:0;font:17px/1.65 Inter,system-ui,sans-serif;color:var(--ink);background:#fff}a{color:var(--navy)}header{background:var(--deep);color:#fff;padding:12px max(5vw,16px)}header .w{display:flex;gap:18px;align-items:center;flex-wrap:wrap;max-width:1100px;margin:auto}header a{color:#fff;text-decoration:none;font-size:15px}header b{font:800 19px Archivo,Inter,sans-serif;margin-right:auto}main{max-width:820px;margin:auto;padding:36px 20px 60px}h1{font:800 clamp(28px,4vw,40px)/1.15 Archivo,Inter,sans-serif;margin:0 0 14px;color:var(--deep)}h2{font:700 24px Archivo,Inter,sans-serif;margin:34px 0 10px}.meta{color:var(--mute);font-size:14px;margin-bottom:20px}.tag{display:inline-block;background:var(--grn);color:#fff;font-size:12px;font-weight:700;padding:2px 8px;border-radius:4px;margin-right:8px}.lesson{border-left:4px solid var(--grn);background:var(--soft);padding:12px 16px;border-radius:0 8px 8px 0;margin:18px 0}.btn{display:inline-block;background:var(--grn);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:8px;margin:6px 8px 6px 0}.btn.n{background:var(--navy)}.cta{background:var(--deep);color:#fff;border-radius:14px;padding:24px;margin-top:40px}.cta p{margin:0 0 10px}ul.l{padding-left:20px}ul.l li{margin:6px 0}.v{position:relative;aspect-ratio:16/9;margin:18px 0;border-radius:12px;overflow:hidden;background:#000}.v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.langs a{margin-left:10px;font-size:14px}footer{text-align:center;color:var(--mute);font-size:14px;padding:30px 20px;border-top:1px solid var(--line)}`;
@@ -73,6 +73,48 @@ const DP = {
   ru: { tag: n => `Word + Excel · ${n} шаблонов`, btnKits: "Смотреть комплекты", btnLib: "Открыть библиотеку", kitsH: "Комплекты шаблонов", libH: "Библиотека документов", all: "Все", search: "Поиск шаблонов: наряд-допуск, реестр, KPI, ITP…", pages: "стр.", det: "Подробнее", facts: ["Бесплатные превью с водяным знаком", "Редактируемые файлы Word и Excel", "Подготовлено ведущим аудитором ISO 9001 и ISO 45001"], found: "шаблонов показано" },
   az: { tag: n => `Word + Excel · ${n} şablon`, btnKits: "Şablon dəstlərinə bax", btnLib: "Kitabxananı aç", kitsH: "Şablon dəstləri", libH: "Sənəd kitabxanası", all: "Hamısı", search: "Şablon axtar: iş icazəsi, reyestr, KPI, ITP…", pages: "səh.", det: "Ətraflı", facts: ["Su nişanlı pulsuz önbaxış", "Redaktə olunan Word və Excel faylları", "ISO 9001 və ISO 45001 Baş Auditoru tərəfindən hazırlanıb"], found: "şablon göstərilir" }
 };
+
+// Per-document extras (EN pages): topical sentence, at-a-glance table, related guides and kit link.
+const DOC_WHY = [
+  [/forklift|crane|lifting|sling|hoist|vehicle|truck/, "It supports safe use and inspection of lifting equipment and vehicles, a frequent topic in audits and client site inspections."],
+  [/permit|isolation|loto|hot work|confined|work at height|excavat/, "It controls high-risk work before it starts, with checks, sign-offs and a defined closure."],
+  [/emergency|evacuation|fire|first aid|spill/, "It prepares the site for emergencies. Auditors check that it is current, known to the workforce and tested in drills."],
+  [/management review/, "It records the top management review required by clause 9.3 of ISO 9001 and ISO 45001."],
+  [/internal audit|audit programme|audit plan|auditor/, "It supports the internal audit cycle required by clause 9.2 of ISO 9001 and ISO 45001."],
+  [/nonconform|corrective|ncr|scrap/, "It records problems, their causes and the actions taken, which auditors usually sample first."],
+  [/risk|hazard/, "It records hazards and controls so that risk decisions can be shown to auditors and clients."],
+  [/training|competence|induction/, "It shows that people are competent for the work they do, evidence required by clause 7.2 of ISO 9001 and ISO 45001."],
+  [/supplier|purchas|procure|vendor/, "It controls suppliers and purchased goods, as required by clause 8.4 of ISO 9001."],
+  [/calibrat|measuring|monitoring equipment/, "It controls measuring equipment, as required by clause 7.1.5 of ISO 9001."],
+  [/customer|complaint|satisfaction/, "It tracks customer feedback and complaints, linked to clause 9.1.2 of ISO 9001."],
+  [/design|development/, "It controls design and development, as required by clause 8.3 of ISO 9001."],
+  [/document|record/, "It controls documents and records, as required by clause 7.5 of ISO 9001 and ISO 45001."],
+  [/policy/, "It states top management's commitments. Clause 5.2 of ISO 9001 and ISO 45001 requires a documented policy."],
+  [/job description|responsibilit/, "It defines roles, responsibilities and authorities, as required by clause 5.3 of ISO 9001 and ISO 45001."],
+  [/weld|ndt|nde|coating|dimensional|bolt|steel|fabricat/, "It supports fabrication quality control for EN 1090 execution and customer inspection."]
+];
+const DOC_GUIDE = [
+  [/permit|isolation|loto|hot work|confined|work at height|excavat/, "Permit to work: what a safe system of work must include"],
+  [/risk|hazard/, "How to write a workplace risk assessment: step by step"],
+  [/management review/, "ISO 9001 management review: agenda and minutes that auditors accept"],
+  [/internal audit|audit programme|audit plan|auditor/, "ISO 45001 internal audit: how to plan, run and report it"],
+  [/nonconform|corrective|ncr|scrap/, "Corrective action: how to find the root cause with the 5 Whys"],
+  [/itp|inspection and test|hold point/, "How to write an Inspection and Test Plan (ITP): structure and hold points"],
+  [/emergency|evacuation|fire|spill/, "Emergency response plan for a factory: eight sections"],
+  [/policy/, "How to write an HSE policy: a practical outline and sample structure"],
+  [/quality manual/, "ISO 9001 quality manual: what to include and what you can skip"],
+  [/training|competence|induction/, "HSE training matrix: how to build one that passes an audit"],
+  [/weld|production control|en 1090/, "EN 1090 factory production control: documents a fabricator needs"],
+  [/iec 61439|panel|assembl/, "IEC 61439 assemblies: design verification vs routine verification"],
+  [/integrated|ims/, "Integrated management system ISO 9001, 14001, 45001: one set of documents"],
+  [/maintenance|asset|calibrat|pre-use|lifting/, "Asset integrity management: what it covers and how to start"]
+];
+
+const docHay = d => (d.title + " " + tr(d.d, "en")).toLowerCase();
+const firstSentence = (x, n = 170) => { const m = String(x || "").match(/^[^.!?]*[.!?]/); const t0 = (m ? m[0] : String(x || "")).trim(); return t0.length > n ? t0.slice(0, n).replace(/\s+\S*$/, "") + "…" : t0; };
+const words = x => new Set(String(x).toLowerCase().replace(/[^a-z0-9 ]+/g, " ").split(" ").filter(w => w.length > 3 && !["template", "procedure", "checklist", "form", "register", "policy", "plan", "work", "instruction"].includes(w)));
+const siblings = d => { const wd = words(d.title); return DOCS.filter(x => x !== d && x.cat === d.cat && x.lang === d.lang).map(x => { let sc = x.type === d.type ? 1 : 0; for (const w of words(x.title)) if (wd.has(w)) sc += 2; return [sc, x]; }).filter(r => r[0] > 0).sort((a, b) => b[0] - a[0] || a[1].code.localeCompare(b[1].code)).slice(0, 3).map(r => r[1]); };
+const docsForGuide = gt => { const e = DOC_GUIDE.find(g => g[1] === gt); if (!e) return []; return DOCS.filter(d => e[0].test(docHay(d))).sort((a, b) => b.pages - a.pages).slice(0, 5); };
 // clean generated dirs
 for (const l of LANGS) for (const d of ["documents", "news", "guides", "kits", "jobs", "tenders"]) fs.rmSync(path.join(ROOT, (PFX[l] + "/" + d).replace(/^\//, "")), { recursive: true, force: true });
 for (const lang of LANGS) {
@@ -92,13 +134,28 @@ for (const lang of LANGS) {
     const inside = list.length >= 3 ? `<h2>${gh.inside}</h2><ul class="l">${list.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p class="meta">${gh.more}</p>` : "";
     const cat = G.CAT[d.cat], typ = G.TYPE[d.type];
     const guide = (cat ? `<h2>${gh.who}</h2><p>${esc(cat[lang] || cat.en)}</p>` : "") + (typ ? `<h2>${gh.how}</h2><p>${esc(typ[lang] || typ.en)}</p>` : "");
+    let glance = "", why = "", relg = "", kitl = "", diff = "";
+    if (lang === "en") {
+      const hay = (d.title + " " + tr(d.d, "en")).toLowerCase();
+      const w = DOC_WHY.find(([re]) => re.test(hay));
+      glance = `<h2>At a glance</h2><table class="gl"><tr><td>Document code</td><td>${esc(d.code)}</td></tr><tr><td>Type</td><td>${esc(d.type)}</td></tr><tr><td>Area</td><td>${esc(d.cat)}</td></tr><tr><td>Standard</td><td>${esc(d.std)}</td></tr><tr><td>Format</td><td>${esc(d.fmt)}, editable</td></tr><tr><td>Length</td><td>${d.pages} pages (${d.shown} in the free preview)</td></tr></table>`;
+      why = w ? `<h2>Why you need it</h2><p>${esc(w[1])}</p>` : "";
+      const gl = []; for (const [re, gt] of DOC_GUIDE) if (re.test(hay) && gl.length < 2 && !gl.includes(gt)) gl.push(gt);
+      if (!gl.length) gl.push(d.cat === "QMS" ? "ISO 9001 certification audit: what happens in Stage 1 and Stage 2" : d.cat === "HSE" ? "Five documents auditors ask for first in an ISO 45001 audit" : "How to write an Inspection and Test Plan (ITP): structure and hold points");
+      const gl2 = gl.filter(gt => ARTICLES.some(a => a.t.en === gt));
+      relg = gl2.length ? `<h2>Related guides</h2><ul class="l">${gl2.map(gt => `<li><a href="/guides/${slug(gt)}/">${esc(gt)}</a></li>`).join("")}</ul>` : "";
+      const kk = KITS.find(k => d.cat === "QMS" ? /^ISO 9001/.test(k.name) : d.cat === "HSE" ? /^ISO 45001/.test(k.name) : /QAQC/.test(k.name));
+      const sib = siblings(d);
+      diff = sib.length ? `<h2>How it differs from related documents</h2><p>This ${esc(d.type.toLowerCase())} covers: ${esc(firstSentence(tr(d.d, "en")).replace(/\.$/, ""))}. Related ${esc(d.cat)} templates and what each one is for:</p><ul class="l">${sib.map(x => `<li><a href="/documents/${slug(x.code)}/">${esc(x.title)}</a> (${esc(x.type)}, ${esc(x.code)}): ${esc(firstSentence(tr(x.d, "en")))}</li>`).join("")}</ul>` : "";
+      kitl = kk ? `<h2>Get the full set</h2><p>This template is part of the <a href="/kits/${slug(kk.name)}/">${esc(kk.name)} template kit</a>, a complete set of editable documents from a real implementation (from $200).</p>` : "";
+    }
     const sameCat = DOCS.filter(x => x.cat === d.cat), ci = sameCat.indexOf(d);
     const rel2 = [1, 2, 3, 4, 5].map(k => sameCat[(ci + k) % sameCat.length]).filter(x => x !== d).map(x => `<li><a href="${p}/documents/${slug(x.code)}/">${esc(x.title)}</a></li>`).join("");
     // AZ/RU document pages keep English titles and boilerplate text -> near-duplicates of the EN page.
     // Keep them for visitors but out of the index and sitemap so Google judges the site on the EN pages.
     page({ lang, rel, title, desc: `${desc} ${d.pages} ${t.pages}.`, crumbs: [home, [t.docs, "/documents/"], [d.code, rel]], noindex: lang !== "en", hl: false,
       ld: [{ "@context": "https://schema.org", "@type": "DigitalDocument", name: d.title + " template", description: desc, genre: d.cat, publisher: { "@type": "Organization", name: "QHSE Expert", url: SITE + "/" } }],
-      body: `<h1>${esc(title)}</h1><p class="meta"><span class="tag">${esc(d.cat)}</span>${esc(d.code)} · ${esc(d.std)} · ${d.pages} ${t.pages}</p><p>${esc(desc)}</p><p><a class="btn" href="/${esc(d.file)}">${t.sample}</a>${PL[d.code] ? `<a class="btn" href="${PL[d.code]}" target="_blank" rel="noopener">${BUY5[lang]}</a>` : ""}${d.soon ? `<span class="btn n" aria-disabled="true" style="opacity:.65;cursor:default">${SOON[lang]}</span>` : `<a class="btn n" href="${WA}?text=${encodeURIComponent("QHSE Expert: " + d.code + " " + d.title)}">${t.order}</a>`}</p>${PL[d.code] ? `<p class="meta">Instant download of the editable Word/Excel file after payment.</p>` : ""}${inside}${guide}<h2>${t.more}</h2><ul class="l">${rel2}</ul>` });
+      body: `<h1>${esc(title)}</h1><p class="meta"><span class="tag">${esc(d.cat)}</span>${esc(d.code)} · ${esc(d.std)} · ${d.pages} ${t.pages}</p><p>${esc(desc)}</p><p><a class="btn" href="/${esc(d.file)}">${t.sample}</a>${PL[d.code] ? `<a class="btn" href="${PL[d.code]}" target="_blank" rel="noopener">${BUY5[lang]}</a>` : ""}${d.soon ? `<span class="btn n" aria-disabled="true" style="opacity:.65;cursor:default">${SOON[lang]}</span>` : `<a class="btn n" href="${WA}?text=${encodeURIComponent("QHSE Expert: " + d.code + " " + d.title)}">${t.order}</a>`}</p>${PL[d.code] ? `<p class="meta">Instant download of the editable Word/Excel file after payment.</p>` : ""}${glance}${why}${inside}${diff}${guide}${relg}${kitl}<h2>${t.more}</h2><ul class="l">${rel2}</ul>` });
   }
   // news
   const items = UPDATES.slice().sort((a, b) => (b.date || "").localeCompare(a.date || ""));
@@ -121,7 +178,7 @@ for (const lang of LANGS) {
     const rel = `/guides/${slug(a.t.en)}/`, title = tr(a.t, lang), paras = (a.body[lang] || a.body.en);
     page({ lang, rel, title, desc: paras.join(" "), hl: Object.keys(a.body), crumbs: [home, [t.guides, "/guides/"], [clip(title, 40), rel]],
       ld: [{ "@context": "https://schema.org", "@type": "Article", headline: title.slice(0, 110), datePublished: a.date, author: { "@type": "Person", name: "Vugar Hasanov", jobTitle: "ISO 9001 and ISO 45001 Lead Auditor" }, publisher: { "@type": "Organization", name: "QHSE Expert" }, image: SITE + "/thumb.png" }],
-      body: `<h1>${esc(title)}</h1><p class="meta">${esc(a.date)} · ${a.min} ${t.min} · ${t.by}</p>${paras.map(x => `<p>${esc(x)}</p>`).join("")}<h2>${t.useful}</h2><ul class="l"><li><b><a href="${p}/free-hse-courses/">${t.allCrs}</a></b></li>${KITS.map(k => `<li><a href="${p}/kits/${slug(k.name)}/">${esc(t.kitT(k))}</a></li>`).join("")}<li><a href="${p}/documents/">${t.docsT}</a></li><li><a href="${p}/news/">${t.newsT}</a></li></ul><p><a href="${p}/guides/">${t.allGuides} →</a></p>` });
+      body: `<h1>${esc(title)}</h1><p class="meta">${esc(a.date)} · ${a.min} ${t.min} · ${t.by}</p>${paras.map(x => `<p>${esc(x)}</p>`).join("")}${(() => { const rd = docsForGuide(a.t.en); return rd.length ? `<h2>${{ en: "Related templates", ru: "Связанные шаблоны", az: "Əlaqəli şablonlar" }[lang]}</h2><ul class="l">${rd.map(d => `<li><a href="/documents/${slug(d.code)}/">${esc(d.code)} · ${esc(d.title)}</a></li>`).join("")}</ul>` : ""; })()}<h2>${t.useful}</h2><ul class="l"><li><b><a href="${p}/free-hse-courses/">${t.allCrs}</a></b></li>${KITS.map(k => `<li><a href="${p}/kits/${slug(k.name)}/">${esc(t.kitT(k))}</a></li>`).join("")}<li><a href="${p}/documents/">${t.docsT}</a></li><li><a href="${p}/news/">${t.newsT}</a></li></ul><p><a href="${p}/guides/">${t.allGuides} →</a></p>` });
   }
   // jobs (owned by the jobs agent): listing page only, links to original postings, no JobPosting markup
   if (JOBS.length) {
@@ -148,10 +205,11 @@ for (const lang of LANGS) {
   }
   // kits
   for (const k of KITS) {
+    const dpx0 = DP[lang];
     const rel = `/kits/${slug(k.name)}/`, title = t.kitT(k), li = (k.items[lang] || k.items.en), kp = typeof k.price === "string" ? k.price : (k.price[lang] || k.price.en), num = kp.replace(/[^0-9.]/g, "");
     page({ lang, rel, title, desc: li.join("; "), crumbs: [home, [t.kits, "/#kits"], [k.name, rel]],
       ld: [{ "@context": "https://schema.org", "@type": "Service", name: title, description: li.join("; "), provider: { "@type": "ProfessionalService", name: "QHSE Expert", url: SITE + "/" }, ...(num ? { offers: { "@type": "Offer", price: num, priceCurrency: "USD", availability: "https://schema.org/InStock", url: SITE + p + rel } } : {}) }, ...(num ? [{ "@context": "https://schema.org", "@type": "Product", name: title, description: li.join("; ").slice(0, 300), brand: { "@type": "Brand", name: "QHSE Expert" }, offers: { "@type": "Offer", price: num, priceCurrency: "USD", availability: "https://schema.org/InStock", url: SITE + p + rel } }] : [])],
-      body: `<div class="dp"><style>${DCSS}</style><section class="dp-hero"><span class="dp-pill">${esc(kp)}</span><h1>${esc(title)}</h1><p>${t.by}</p><div class="dp-act">${kitBuy(k) ? `<a class="dp-b" href="${kitBuy(k)}" rel="noopener">${KITBUYT[lang]}</a>` : ""}<a class="dp-b dk" href="${WA}?text=${encodeURIComponent("QHSE Expert: " + k.name + " kit")}">${t.order}</a><a class="dp-b lt" href="mailto:info@qhseexpert.com?subject=${encodeURIComponent("QHSE Expert: " + k.name + " kit")}">${KITMAIL[lang]}</a></div></section><ul class="dp-checks">${li.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p><a class="dp-b dk" href="${p}/documents/">${t.docs}</a></p></div>` });
+      body: `<div class="dp"><style>${DCSS}</style><section class="dp-hero"><span class="dp-pill">${esc(kp)}</span><h1>${esc(title)}</h1><p>${t.by}</p><div class="dp-act">${kitBuy(k) ? `<a class="dp-b" href="${kitBuy(k)}" rel="noopener">${KITBUYT[lang]}</a>` : ""}<a class="dp-b dk" href="${WA}?text=${encodeURIComponent("QHSE Expert: " + k.name + " kit")}">${t.order}</a><a class="dp-b lt" href="mailto:info@qhseexpert.com?subject=${encodeURIComponent("QHSE Expert: " + k.name + " kit")}">${KITMAIL[lang]}</a></div></section><ul class="dp-checks">${li.map(x => `<li>${esc(x)}</li>`).join("")}</ul>${(() => { const cats = /^ISO 9001/.test(k.name) ? ["QMS"] : /^ISO 45001/.test(k.name) ? ["HSE"] : /QAQC/.test(k.name) ? ["QAQC"] : ["QMS", "HSE", "QAQC"]; const per = cats.length > 1 ? 3 : 9; const ds = cats.flatMap(c => DOCS.filter(d => d.cat === c).sort((a, b) => b.pages - a.pages).slice(0, per)); return ds.length ? `<h2 class="dp-h">${{ en: "Sample documents from this kit", ru: "Примеры документов из комплекта", az: "Dəstdən nümunə sənədlər" }[lang]}</h2><div class="dp-docs">${ds.map(d => `<a class="dp-doc" href="/documents/${slug(d.code)}/"><span class="dp-code">${esc(d.code)}</span><b>${esc(d.title)}</b><span class="dp-m">${esc(d.std)} \u00b7 ${d.pages} ${dpx0.pages}</span></a>`).join("")}</div>` : ""; })()}<p><a class="dp-b dk" href="${p}/documents/">${t.docs}</a></p></div>` });
   }
 }
 // sitemap
