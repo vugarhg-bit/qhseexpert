@@ -1,0 +1,1502 @@
+{
+ "slug": "en-1090-execution-classes-fpc",
+ "code": "QE-FPC-01",
+ "title": "EN 1090: icra sinifləri və FPC",
+ "subtitle": "CE işarəsi, icra sinifləri və zavod istehsal nəzarəti",
+ "summary": "EN 1090-ın quruluşu, CE işarəsi və DoP, icra sinifləri, zavod istehsal nəzarətinin elementləri, materiallara və qaynağa nəzarət, yoxlama və qeydlər, sertifikatlaşdırma və auditlər.",
+ "duration": "2 saat 00 dəq",
+ "status": "New",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 3,
+  "4": 4,
+  "5": 4,
+  "6": 3
+ },
+ "certSoon": true,
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "EN 1090: icra sinifləri və FPC",
+   "sub": "EN 1090 polad konstruksiya istehsalçısından nə tələb edir: CE işarəsi, icra sinifləri və zavod istehsal nəzarəti",
+   "meta": "QHSE Expert · Kurs QE-FPC-01",
+   "notes": "Qrupu salamlayın. EN 1090 sertifikatı olan və ya almağa çalışan istehsalçı ilə işləyənləri soruşun."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə edə biləcəksiniz",
+   "items": [
+    "EN 1090-1 və EN 1090-2-nin birlikdə necə işlədiyini izah etmək",
+    "CE işarəsini və performans bəyannaməsini təsvir etmək",
+    "EXC1–EXC4 icra siniflərini izah etmək",
+    "Zavod istehsal nəzarətinin əsas elementlərini sadalamaq",
+    "Sertifikatlaşdırma və auditlərə hazırlaşmaq"
+   ],
+   "notes": "Məqsədləri ucadan oxuyun və qrupun nələri artıq bildiyini soruşun."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun xəritəsi",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "EN 1090 və CE işarəsi",
+     "15 dəq"
+    ],
+    [
+     "2",
+     "İcra sinifləri",
+     "15 dəq"
+    ],
+    [
+     "3",
+     "Zavod istehsal nəzarəti",
+     "25 dəq"
+    ],
+    [
+     "4",
+     "Materiallar, qaynaq və yoxlama",
+     "25 dəq"
+    ],
+    [
+     "5",
+     "Qeydlər və izlənilmə",
+     "15 dəq"
+    ],
+    [
+     "6",
+     "Sertifikatlaşdırma və auditlər",
+     "15 dəq"
+    ],
+    [
+     "İmtahan",
+     "20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Strukturu izah edin: altı hissə, hər biri biliyin yoxlanması ilə bitir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — EN 1090 və CE işarəsi",
+   "num": "01",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "m1",
+   "layout": "statement",
+   "title": "EN 1090 yaxşı sex təcrübəsini sənədləşdirilmiş, sertifikatlı sistemə çevirir",
+   "sub": "Avropa İttifaqı bazarına konstruksiya polad çıxaran istehsalçı layihə giriş məlumatlarına, materiallara, qaynağa, yoxlamaya və qeydlərə nəzarəti göstərməlidir.",
+   "notes": "KİS ilə əlaqə: EN 1090 FPC-si adi keyfiyyət sisteminin üzərində qurulur."
+  },
+  {
+   "id": "c2",
+   "layout": "cards",
+   "title": "EN 1090-ın hissələri",
+   "cards": [
+    [
+     "EN 1090-1",
+     "Konstruktiv komponentlərin uyğunluğunun qiymətləndirilməsi tələbləri"
+    ],
+    [
+     "EN 1090-2",
+     "Polad konstruksiyalar üçün texniki tələblər"
+    ],
+    [
+     "EN 1090-3",
+     "Alüminium konstruksiyalar üçün texniki tələblər"
+    ],
+    [
+     "EN 1090-4 və 5",
+     "Soyuq əyilmiş polad elementlər və alüminium dam konstruksiyaları"
+    ]
+   ],
+   "notes": "Bu kurs polada yönəlib: 1 və 2-ci hissələr."
+  },
+  {
+   "id": "b3",
+   "layout": "bullets",
+   "title": "EN 1090-1 nəyi əhatə edir",
+   "items": [
+    "Konstruktiv polad və alüminium komponentlərin uyğunluğunun qiymətləndirilməsi",
+    "İstehsalçının zavod istehsal nəzarəti",
+    "İlkin tip sınaqları və performansın hesablanması",
+    "Notifikasiya olunmuş orqanın rolu",
+    "Performans bəyannaməsi və CE işarəsi"
+   ],
+   "notes": "EN 1090-1 Tikinti Məhsulları Reqlamenti çərçivəsində uyğunlaşdırılmış standartdır."
+  },
+  {
+   "id": "b4",
+   "layout": "bullets",
+   "title": "EN 1090-2 nəyi əhatə edir",
+   "items": [
+    "Polad konstruksiyaların icrası üçün texniki tələblər",
+    "Spesifikasiya, materiallar, hazırlıq və yığım",
+    "Qaynaq, mexaniki bərkitmə və səthin işlənməsi",
+    "Həndəsi tolerantlıqlar, yoxlama və sınaq",
+    "İcra siniflərinə bağlı tələblər"
+   ],
+   "notes": "EN 1090-2 işin necə görülməli olduğunu, EN 1090-1 isə uyğunluğun necə qiymətləndirildiyini deyir."
+  },
+  {
+   "id": "s5",
+   "layout": "steps",
+   "title": "Sifarişdən CE işarəsinə",
+   "steps": [
+    [
+     "Spesifikasiya",
+     "Müştəri icra sinfini və tələbləri göstərir"
+    ],
+    [
+     "İstehsal",
+     "Sertifikatlı FPC altında aparılır"
+    ],
+    [
+     "Bəyannamə",
+     "İstehsalçı DoP verir"
+    ],
+    [
+     "CE işarəsi",
+     "İşarə və sənədlər məhsulu müşayiət edir"
+    ]
+   ],
+   "notes": "CE işarəsi məhsulun notifikasiya olunmuş orqan tərəfindən təsdiq edildiyini bildirmir; məsuliyyəti istehsalçı daşıyır."
+  },
+  {
+   "id": "c6",
+   "layout": "cards",
+   "title": "Performans bəyannaməsi (DoP)",
+   "cards": [
+    [
+     "Nə",
+     "İstehsalçının məhsulun performansı barədə bəyanatı"
+    ],
+    [
+     "Məzmun",
+     "Məhsulun identifikasiyası, təyinatı, əsas xüsusiyyətlər"
+    ],
+    [
+     "Kim imzalayır",
+     "İstehsalçı"
+    ],
+    [
+     "Saxlamaq",
+     "Sənədləri reqlamentin tələb etdiyi müddətdə"
+    ]
+   ],
+   "notes": "DoP surətlərini Tikinti Məhsulları Reqlamentinin tələb etdiyi müddətdə, adətən 10 il kimi göstərilən, saxlayın."
+  },
+  {
+   "id": "b7",
+   "layout": "bullets",
+   "title": "Əsas xüsusiyyətlər (nümunələr)",
+   "items": [
+    "Ölçü və formaya tolerantlıqlar",
+    "Materialların qaynaqlana bilməsi",
+    "Sınma möhkəmliyi və daşıma qabiliyyəti",
+    "Lazım olduqda yorulma möhkəmliyi",
+    "Odla reaksiya və davamlılıq"
+   ],
+   "notes": "Bəyan edilən xüsusiyyətlər məhsuldan və onun istifadəsindən asılıdır."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 1",
+   "q": "EN 1090-ın hansı hissəsi uyğunluğun qiymətləndirilməsi və CE işarəsi ilə məşğul olur?",
+   "a": "EN 1090-1. EN 1090-2 icranın texniki tələblərini verir.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — İcra sinifləri",
+   "num": "02",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c8",
+   "layout": "cards",
+   "title": "İcra sinfi nədir",
+   "cards": [
+    [
+     "Məqsəd",
+     "İcra üçün tələblər səviyyəsini müəyyən edir"
+    ],
+    [
+     "Siniflər",
+     "EXC1–EXC4"
+    ],
+    [
+     "Artan tələb",
+     "Yüksək sinif daha sərt tələblər deməkdir"
+    ],
+    [
+     "Kim həll edir",
+     "Konstruksiya və ya onun hissələri üçün müəyyən edilir"
+    ]
+   ],
+   "notes": "EN 1090-2 hər sinif üçün tələbləri verir. Sinif spesifikasiyanın bir hissəsidir."
+  },
+  {
+   "id": "t9",
+   "layout": "table",
+   "title": "Ümumilikdə icra sinifləri",
+   "head": [
+    "Sinif",
+    "Ümumi səviyyə"
+   ],
+   "rows": [
+    [
+     "EXC1",
+     "Ən aşağı tələblər; sadə konstruksiyalar"
+    ],
+    [
+     "EXC2",
+     "Bir çox bina və körpü üçün adi səviyyə"
+    ],
+    [
+     "EXC3",
+     "Daha yüksək tələblər, daha məsul konstruksiyalar"
+    ],
+    [
+     "EXC4",
+     "Xüsusi konstruksiyalar üçün ən yüksək tələblər"
+    ]
+   ],
+   "notes": "Mənbə: EN 1090-2. Layihəçi sinfi nəticə sinfi, xidmət kateqoriyası və istehsal kateqoriyasına görə seçir."
+  },
+  {
+   "id": "b10",
+   "layout": "bullets",
+   "title": "Sinfə təsir edən amillər",
+   "items": [
+    "Nəticə sinfi: nasazlığın insanlara təsiri",
+    "Xidmət kateqoriyası: statik və ya yorulma yükü",
+    "İstehsal kateqoriyası: istehsal prosesinin növü",
+    "Material və konstruksiya növü",
+    "Sinif konstruksiyanın hissələri arasında fərqli ola bilər"
+   ],
+   "notes": "Qərarı layihəçi və ya sifarişçi verir, istehsalçı yox. İstehsalçı tələb olunan sinif üçün sertifikatlı olmalıdır."
+  },
+  {
+   "id": "c11",
+   "layout": "cards",
+   "title": "Siniflər tələbləri necə dəyişir",
+   "cards": [
+    [
+     "Qaynaq koordinasiyası",
+     "Heyət və məsuliyyətlər müəyyən edilib"
+    ],
+    [
+     "Qaynaqçı ixtisası",
+     "Prosedurlar və qaynaqçılar attestasiya olunub"
+    ],
+    [
+     "DOS həcmi",
+     "Yüksək siniflərdə daha çox yoxlama"
+    ],
+    [
+     "Sənədləşdirmə",
+     "Daha çox qeyd və izlənilmə"
+    ]
+   ],
+   "notes": "Dəqiq tələblər üçün EN 1090-2-yə baxın. Fərziyyə etməyin."
+  },
+  {
+   "id": "b12",
+   "layout": "bullets",
+   "title": "Qaynaqla bağlı tələblər və siniflər",
+   "items": [
+    "Qaynaq keyfiyyət tələbləri ISO 3834 hissələrinə uyğun",
+    "İxtisaslı qaynaq prosedurları və qaynaqçılar",
+    "Səriştəli heyətlə qaynaq koordinasiyası",
+    "Yoxlama və sınaq həcmi sinifdə artır",
+    "ISO 5817 üzrə qaynaq qəbul səviyyələri"
+   ],
+   "notes": "EN 1090-2-də sinif üçün ISO 3834-ün hansı hissəsinin tələb olunduğunu yoxlayın."
+  },
+  {
+   "id": "b13",
+   "layout": "bullets",
+   "title": "İzlənilmə və siniflər",
+   "items": [
+    "Yüksək siniflər materialların daha sərt izlənilməsini tələb edir",
+    "Tələb olunan yoxlama sənədləri sinif və materialdan asılıdır",
+    "Qaynaqlar qaynaqçı və prosedurlara bağlana bilər",
+    "Qeydlər işin bərpasına imkan verməlidir",
+    "Detalları spesifikasiya və ITP müəyyən edir"
+   ],
+   "notes": "Materialların izlənilməsi kursuna əlaqə."
+  },
+  {
+   "id": "s14",
+   "layout": "steps",
+   "title": "İşdə sinfin yoxlanması",
+   "steps": [
+    [
+     "Oxumaq",
+     "Müqavilə və rəsmlərdə göstərilən sinif"
+    ],
+    [
+     "Müqayisə",
+     "Sertifikatın əhatəsini sinif və materialla"
+    ],
+    [
+     "Planlamaq",
+     "Sinfə uyğun ITP"
+    ],
+    [
+     "Yoxlamaq",
+     "Qeydlər tələblərin yerinə yetirildiyini göstərir"
+    ]
+   ],
+   "notes": "EXC2 sertifikatı EXC3 işlərini əhatə etmir."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 2",
+   "q": "Konstruksiyanın icra sinfini adətən kim müəyyən edir?",
+   "a": "Nəticə sinfi, xidmət kateqoriyası və istehsal kateqoriyasına əsasən layihəçi və ya sifarişçi, istehsalçı yox.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Zavod istehsal nəzarəti",
+   "num": "03",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "m15",
+   "layout": "statement",
+   "title": "FPC istehsalçının məhsulun uyğunluğunu təmin edən sənədləşdirilmiş sistemidir",
+   "sub": "O, insanları, avadanlığı, materialları, prosesləri, yoxlamanı və qeydləri əhatə edir və notifikasiya olunmuş orqan tərəfindən audit olunur.",
+   "notes": "FPC-ni ISO 9001 keyfiyyət sistemi ilə müqayisə edin."
+  },
+  {
+   "id": "c16",
+   "layout": "cards",
+   "title": "FPC-nin əsas elementləri",
+   "cards": [
+    [
+     "Rəhbərlik",
+     "Məsuliyyətlər və resurslar müəyyən edilib"
+    ],
+    [
+     "Prosedurlar",
+     "Hər proses üçün sənədləşdirilmiş üsullar"
+    ],
+    [
+     "Nəzarət",
+     "Materiallar, avadanlıq və proseslərə nəzarət"
+    ],
+    [
+     "Qeydlər",
+     "Uyğunluq sübutları saxlanılır"
+    ]
+   ],
+   "notes": "FPC təlimatı zavodun bu elementləri necə idarə etdiyini təsvir edir."
+  },
+  {
+   "id": "b17",
+   "layout": "bullets",
+   "title": "Rəhbərliyin məsuliyyətləri",
+   "items": [
+    "Keyfiyyət siyasəti və məqsədləri",
+    "FPC üçün məsul şəxsin təyin edilməsi",
+    "Lazımi səriştəsi olan qaynaq koordinatoru",
+    "Resurslar: insanlar, avadanlıq və imkanlar",
+    "Sistemin rəhbərlik təhlili"
+   ],
+   "notes": "Məsuliyyətlərin aydın, yazılı və məlum olduğunu göstərin."
+  },
+  {
+   "id": "b18",
+   "layout": "bullets",
+   "title": "Tələblərin təhlili",
+   "items": [
+    "Başlamazdan əvvəl müqaviləni, rəsmləri və icra sinfini təhlil edin",
+    "Zavodun tələbləri yerinə yetirə biləcəyini yoxlayın",
+    "Təhlili və kənarlaşmaları qeyd edin",
+    "Sifarişdən sonra dəyişikliklərə nəzarət",
+    "Lazım olanlara çatdırın"
+   ],
+   "notes": "Müqavilə təhlili tez-tez audit nöqtəsidir."
+  },
+  {
+   "id": "c19",
+   "layout": "cards",
+   "title": "Avadanlığa nəzarət",
+   "cards": [
+    [
+     "İstehsal avadanlığı",
+     "Qulluq edilir və təyinata uyğundur"
+    ],
+    [
+     "Qaynaq avadanlığı",
+     "Qulluq edilir, tələb olunan yoxlamalarla"
+    ],
+    [
+     "Ölçü avadanlığı",
+     "Kalibrlənib, qeydlər var"
+    ],
+    [
+     "Qaldırma və daşıma",
+     "Təhlükəsiz və yoxlanılıb"
+    ]
+   ],
+   "notes": "Qulluq və kalibrləmə qrafikləri ilə avadanlıq reyestri aparın."
+  },
+  {
+   "id": "b20",
+   "layout": "bullets",
+   "title": "Heyət və səriştə",
+   "items": [
+    "Müəyyən edilmiş rollar və səriştə tələbləri",
+    "Təlim və ixtisas qeydləri",
+    "Qaynaqçı və operator attestasiyaları qüvvə müddətləri ilə",
+    "DOS heyəti tələb olunduğu kimi sertifikatlaşdırılıb",
+    "Bütün işçilərin prosedurlardan xəbərdarlığı"
+   ],
+   "notes": "Səriştə matrisləri və yenilənmə tarixlərini aparın."
+  },
+  {
+   "id": "b21",
+   "layout": "bullets",
+   "title": "Subpodrat və kənara verilmiş proseslər",
+   "items": [
+    "Subpodratçıları seçin və qiymətləndirin",
+    "Kənara verilmiş işə görə məsuliyyəti saxlayın",
+    "İcra sinfi daxil olmaqla tələbləri ötürün",
+    "Subpodratçının sənəd və qeydlərini yoxlayın",
+    "Örtük, DOS və sinklənmə subpodratçılarına nəzarət edin"
+   ],
+   "notes": "Təchizatçıların qiymətləndirilməsi kursuna əlaqə."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 3",
+   "q": "Sinklənmə kimi proses subpodrata verildikdə məsuliyyəti kim saxlayır?",
+   "a": "İstehsalçı. O, tələbləri ötürməli və subpodratçının işini yoxlamalıdır.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Materiallar, qaynaq və yoxlama",
+   "num": "04",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c22",
+   "layout": "cards",
+   "title": "FPC çərçivəsində materiallar",
+   "cards": [
+    [
+     "Spesifikasiya",
+     "Layihəyə görə marka və xassələr"
+    ],
+    [
+     "Yoxlama sənədləri",
+     "Tələb olunan EN 10204 növləri"
+    ],
+    [
+     "İdentifikasiya",
+     "Ərinti və sertifikata qədər izlənilən"
+    ],
+    [
+     "Saxlanma",
+     "Qorunan və ayrılmış"
+    ]
+   ],
+   "notes": "Yoxlamaların təfərrüatı üçün materialların qəbulu kursuna baxın."
+  },
+  {
+   "id": "b23",
+   "layout": "bullets",
+   "title": "FPC çərçivəsində qaynaq",
+   "items": [
+    "Qaynaq prosedurları spesifikasiyaları və attestasiya qeydləri",
+    "Qaynaqçı attestasiya sertifikatları, qüvvədə və əhatə daxilində",
+    "Qaynaq sərfiyyat materiallarına nəzarət və düzgün saxlanma",
+    "Rəsmə bağlı qaynaq planı və ya qaynaq xəritəsi",
+    "Qaynaq koordinatoru nəzarət edir"
+   ],
+   "notes": "ISO 15614-1 və ISO 9606-1 prosedur və qaynaqçı ixtisası üçün tipik istinadlardır."
+  },
+  {
+   "id": "c24",
+   "layout": "cards",
+   "title": "Qaynaq koordinasiyası",
+   "cards": [
+    [
+     "Rol",
+     "Qaynaq prosesinə məsul şəxs"
+    ],
+    [
+     "Əsas",
+     "ISO 14731 vəzifə və məsuliyyətləri təsvir edir"
+    ],
+    [
+     "Səriştə",
+     "Sinif və materiala uyğun səviyyə"
+    ],
+    [
+     "Vəzifələr",
+     "Təhlil, planlama, avadanlıq, heyət, yoxlama"
+    ]
+   ],
+   "notes": "Qaynaq koordinatoru FPC sənədlərində adı ilə göstərilməlidir."
+  },
+  {
+   "id": "s25",
+   "layout": "steps",
+   "title": "İstehsalda yoxlama mərhələləri",
+   "steps": [
+    [
+     "Giriş",
+     "Material və sənədlər"
+    ],
+    [
+     "Proses",
+     "Yığım, qaynaq parametrləri, tələb olunduqda öncədən qızdırma"
+    ],
+    [
+     "Yekun",
+     "Spesifikasiyaya görə vizual, ölçü və DOS"
+    ],
+    [
+     "Buraxılış",
+     "Sənədlər tamdır və məhsul markalanıb"
+    ]
+   ],
+   "notes": "Dayanma nöqtələri və qəbul meyarları ITP-də müəyyən edilir."
+  },
+  {
+   "id": "b26",
+   "layout": "bullets",
+   "title": "Dağıdıcı olmayan sınaq",
+   "items": [
+    "Həcmi icra sinfi və spesifikasiya müəyyən edir",
+    "Üsullara vizual, kapilyar, maqnit-toz, UT, RT daxil ola bilər",
+    "Heyət ISO 9712 və ya ekvivalenti üzrə ixtisaslıdır",
+    "Prosedur və hesabatlar saxlanılır",
+    "Qəbul səviyyələri spesifikasiyaya görə, məsələn ISO 5817 və DOS standartlarına əsasən"
+   ],
+   "notes": "DOS üsulları kursuna baxın."
+  },
+  {
+   "id": "c27",
+   "layout": "cards",
+   "title": "Boltlama və bərkidicilər",
+   "cards": [
+    [
+     "Öncədən gərginləşdirilməyən",
+     "Müəyyən sıxma ilə standart konstruksiya boltları"
+    ],
+    [
+     "Öncədən gərginləşdirilən",
+     "İdarə olunan sıxma üsulu"
+    ],
+    [
+     "Komponentlər",
+     "Uyğunlaşdırılmış bolt, qayka və şayba yığımları"
+    ],
+    [
+     "Qeydlər",
+     "Sıxma və yoxlama qeydləri"
+    ]
+   ],
+   "notes": "Boltlu birləşmələr kursuna baxın."
+  },
+  {
+   "id": "b28",
+   "layout": "bullets",
+   "title": "Səthin işlənməsi və həndəsə",
+   "items": [
+    "Spesifikasiyaya görə səth hazırlığı və örtük",
+    "Korroziyadan qorunma qeydləri və qalınlıq yoxlamaları",
+    "Həndəsi tolerantlıqlar EN 1090-2 hədləri ilə yoxlanılır",
+    "Yoxlamalar üçün kalibrlənmiş ölçü alətləri",
+    "Nəticə və kənarlaşmaların qeydləri"
+   ],
+   "notes": "Örtük nəzarəti kursuna əlaqə."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 4",
+   "q": "Qaynaq koordinasiyasının vəzifə və məsuliyyətlərini hansı standart təsvir edir?",
+   "a": "ISO 14731.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Qeydlər və izlənilmə",
+   "num": "05",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c29",
+   "layout": "cards",
+   "title": "İstehsalçının saxladığı qeydlər",
+   "cards": [
+    [
+     "Müqavilə və təhlil",
+     "Sinif, spesifikasiya və dəyişikliklər"
+    ],
+    [
+     "Materiallar",
+     "Sertifikatlar və izlənilmə"
+    ],
+    [
+     "Qaynaq",
+     "WPS, qaynaqçı attestasiyaları, qaynaq xəritələri"
+    ],
+    [
+     "Yoxlama",
+     "Ölçü, DOS, örtük və yekun qeydlər"
+    ]
+   ],
+   "notes": "Qeydlər uyğunluğu sübut edir və DoP-u dəstəkləyir."
+  },
+  {
+   "id": "b30",
+   "layout": "bullets",
+   "title": "Sənədlərə nəzarət",
+   "items": [
+    "Prosedurlar və formalar verilib və təsdiqlənib",
+    "Redaksiyaya nəzarət və aktual versiyaların əlçatanlığı",
+    "Köhnəlmiş surətlər çıxarılıb",
+    "Standartlar kimi xarici sənədlər idarə olunur",
+    "Qeydlər identifikasiya olunur, saxlanılır və tapıla bilir"
+   ],
+   "notes": "ISO 9001 sənədlərə nəzarəti ilə eyni prinsiplər."
+  },
+  {
+   "id": "t31",
+   "layout": "table",
+   "title": "İzlənilmə matrisi nümunəsi (çıxarış)",
+   "head": [
+    "Element",
+    "Ərinti №",
+    "Sertifikat",
+    "Qaynaq nömrələri"
+   ],
+   "rows": [
+    [
+     "Tir B1",
+     "",
+     "3.1",
+     ""
+    ],
+    [
+     "Vərəq P3",
+     "",
+     "3.1",
+     ""
+    ],
+    [
+     "Sütun C2",
+     "",
+     "3.1",
+     ""
+    ]
+   ],
+   "notes": "Real məlumatlarla doldurun. Elementləri ərinti, sertifikat, qaynaq nömrələri və qaynaqçılarla əlaqələndirin."
+  },
+  {
+   "id": "b32",
+   "layout": "bullets",
+   "title": "Məhsulun markalanması və sənədlər",
+   "items": [
+    "CE işarəsi reqlamentin tələb etdiyi kimi vurulur",
+    "Etiket və ya müşayiət sənədləri tələb olunan məlumatı göstərir",
+    "İcra sinfi və standart göstərilir",
+    "DoP məhsulla verilir və ya icazə verildiyi kimi əlçatandır",
+    "İzlənilən məhsul identifikasiyası"
+   ],
+   "notes": "Markalama tələblərini EN 1090-1 və reqlamentdə yoxlayın."
+  },
+  {
+   "id": "s33",
+   "layout": "steps",
+   "title": "Uyğunsuzluqlarla iş",
+   "steps": [
+    [
+     "Aşkarlama",
+     "Yoxlama, audit və ya müştəri şikayəti"
+    ],
+    [
+     "Nəzarət",
+     "Identifikasiya edin və ayırın"
+    ],
+    [
+     "Düzəliş",
+     "Təsdiqlə təmir, təkrar iş və ya rədd"
+    ],
+    [
+     "Qarşısını almaq",
+     "Kök səbəb və düzəldici tədbir"
+    ]
+   ],
+   "notes": "Uyğunsuzluqları və qərarları qeyd edin. Təkrarlanan problem düzəldici tədbirə aparmalıdır."
+  },
+  {
+   "id": "c34",
+   "layout": "cards",
+   "title": "Daxili auditlər",
+   "cards": [
+    [
+     "Plan",
+     "Bir dövr ərzində FPC-nin bütün elementlərini əhatə edin"
+    ],
+    [
+     "Audit",
+     "Müstəqil, təlim keçmiş auditorlar"
+    ],
+    [
+     "Hesabat",
+     "Sübutlu tapıntılar"
+    ],
+    [
+     "İzləmə",
+     "Düzəldici tədbir yoxlanılıb"
+    ]
+   ],
+   "notes": "Notifikasiya olunmuş orqanın auditləri daxili auditləri və rəhbərlik təhlilini yoxlayacaq."
+  },
+  {
+   "id": "b35",
+   "layout": "bullets",
+   "title": "Rəhbərlik təhlili",
+   "items": [
+    "FPC sisteminin planlı təhlili",
+    "Girişlər: auditlər, şikayətlər, performans, dəyişikliklər",
+    "Çıxışlar: təkmilləşdirmə və resurslar barədə qərarlar",
+    "Qeydə alınmış protokollar",
+    "Tədbirlərin izlənməsi"
+   ],
+   "notes": "Rəhbərlik təhlili kursuna əlaqə."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 5",
+   "q": "İzlənilmə matrisi niyə saxlanılır?",
+   "a": "O, detalları ərinti nömrələri, sertifikatlar və qaynaqlarla bağlayır ki, uyğunluğu sübut etmək və problemlərin mənbəyini tapmaq mümkün olsun.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Sertifikatlaşdırma və auditlər",
+   "num": "06",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c36",
+   "layout": "cards",
+   "title": "Notifikasiya olunmuş orqanın rolu",
+   "cards": [
+    [
+     "İlkin yoxlama",
+     "Zavodu və FPC-ni qiymətləndirir"
+    ],
+    [
+     "Sertifikat",
+     "Tələblər yerinə yetirildikdə FPC sertifikatı verir"
+    ],
+    [
+     "Nəzarət",
+     "Sertifikatlaşdırmadan sonra dövri auditlər"
+    ],
+    [
+     "Əhatə",
+     "Sertifikatda siniflər və məhsul növləri göstərilir"
+    ]
+   ],
+   "notes": "Əhatə və haqlar üçün notifikasiya olunmuş orqanın təlimatından istifadə edin."
+  },
+  {
+   "id": "s37",
+   "layout": "steps",
+   "title": "Sertifikatlaşdırmaya gedən yol",
+   "steps": [
+    [
+     "Hazırlıq",
+     "FPC təlimatı, prosedurlar və qeydlər hazırlayın"
+    ],
+    [
+     "Müraciət",
+     "Notifikasiya olunmuş orqan seçin və əhatəni razılaşdırın"
+    ],
+    [
+     "Audit",
+     "İlkin yoxlama və sənədlərin təhlili"
+    ],
+    [
+     "Sertifikat",
+     "Uyğunsuzluqları bağlayın və sertifikat alın"
+    ]
+   ],
+   "notes": "Hazırlıq və audit tapıntılarının bağlanması üçün kifayət qədər vaxt ayırın."
+  },
+  {
+   "id": "b38",
+   "layout": "bullets",
+   "title": "Tipik audit tapıntıları",
+   "items": [
+    "Qaynaq koordinatoru aydın təyin edilməyib və ya ixtisaslı deyil",
+    "Müddəti bitmiş qaynaqçı attestasiyaları və ya çatışmayan qeydlər",
+    "Ölçü alətləri üçün kalibrləmə qeydləri yoxdur",
+    "Material və detal arasında izlənilmə qırılmaları",
+    "Müqavilə təhlili qeydə alınmayıb"
+   ],
+   "notes": "Auditdən əvvəl bunlardan özünüyoxlama siyahısı kimi istifadə edin."
+  },
+  {
+   "id": "b39",
+   "layout": "bullets",
+   "title": "Audit hazırlığı",
+   "items": [
+    "EN 1090-1 və -2 tələblərinə görə daxili audit aparın",
+    "Qeydlərin əlçatan və tam olduğunu yoxlayın",
+    "Sifarişdən göndərməyə qədər nümunə iş qovluğu hazırlayın",
+    "İşçilərə proses və qeydləri barədə məlumat verin",
+    "Əhatəni nəzərdən keçirin: siniflər, materiallar və proseslər"
+   ],
+   "notes": "Tam nümunə iş qovluğu sistemin işlədiyini göstərir."
+  },
+  {
+   "id": "c40",
+   "layout": "cards",
+   "title": "Sertifikatın saxlanması",
+   "cards": [
+    [
+     "Nəzarət auditləri",
+     "Notifikasiya olunmuş orqanın dövri ziyarətləri"
+    ],
+    [
+     "Dəyişikliklər",
+     "Əhəmiyyətli dəyişiklikləri notifikasiya olunmuş orqana bildirin"
+    ],
+    [
+     "Səriştə",
+     "Attestasiya və ixtisasları saxlayın"
+    ],
+    [
+     "Davamlı təkmilləşdirmə",
+     "Auditlər və şikayətlərdən təkmilləşmək üçün istifadə edin"
+    ]
+   ],
+   "notes": "Tələblər saxlanılmasa, sertifikatlar dayandırıla və ya ləğv edilə bilər."
+  },
+  {
+   "id": "b41",
+   "layout": "bullets",
+   "title": "Tipik yanlış təsəvvürlər",
+   "items": [
+    "CE işarəsi keyfiyyət mükafatı deyil",
+    "EN 1090 sertifikatı zavoda aiddir, hər layihəyə yox",
+    "Sinif üzrə sertifikat daha yüksək sinifləri əhatə etmir",
+    "DoP qaydalara görə hər məhsul və ya partiya üçün lazımdır",
+    "Sənədlər həqiqətən görülən işi əks etdirməlidir"
+   ],
+   "notes": "Qrupdan soruşun: hansı yanlış təsəvvürləri görüblər."
+  },
+  {
+   "id": "m42",
+   "layout": "statement",
+   "title": "Sertifikatlaşdırma sistem zavodun real təcrübəsinə uyğun gələndə işləyir",
+   "sub": "Etdiyinizi sənədləşdirin, sənədləşdirdiyinizi edin və bunu sübut edən qeydləri saxlayın.",
+   "notes": "Kursu yekunlaşdırın."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 6",
+   "q": "İstehsalçı FPC sertifikatı aldıqdan sonra nə baş verir?",
+   "a": "Notifikasiya olunmuş orqan dövri nəzarət auditləri aparır, istehsalçı isə sistemi və attestasiyalarını aktual saxlamalıdır.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Yadda saxlamalı on qayda",
+   "items": [
+    "EN 1090-1 uyğunluğu və CE işarəsini əhatə edir",
+    "EN 1090-2 icranın texniki tələblərini verir",
+    "İcra sinfini layihəçi seçir",
+    "FPC sənədləşdirilir və audit olunur",
+    "Səriştəli qaynaq koordinatoru təyin edin",
+    "Materiallara, avadanlığa və subpodratçılara nəzarət edin",
+    "İzlənilməni ərintidən qaynağa qədər saxlayın",
+    "Yoxlama və uyğunsuzluqları qeyd edin",
+    "Daxili audit və rəhbərlik təhlili aparın",
+    "Auditdən əvvəl nümunə iş qovluğu hazırlayın"
+   ],
+   "notes": "Qaydaları birlikdə oxuyun."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Yaxşı FPC CE işarəsini etibarlı edir",
+   "sub": "Sənədləşdirin, tətbiq edin, qeyd edin və təkmilləşdirin. Auditorlar bunu görmək istəyir.",
+   "notes": "Kursu yekunlaşdırın və qrupa imtahanı xatırladın."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik",
+   "sub": "«İmtahan» bölməsini açın və 20 suallıq testi verin. Keçmək üçün 80% lazımdır.",
+   "notes": "Qrupa imtahanı və tamamlama sertifikatını xatırladın."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "EN 1090-ın hansı hissəsi uyğunluğun qiymətləndirilməsi və CE işarəsini əhatə edir?",
+   "o": [
+    "EN 1090-1",
+    "EN 1090-2",
+    "EN 1090-3",
+    "EN 1090-5"
+   ],
+   "a": 0,
+   "why": "EN 1090-1 uyğunluğun qiymətləndirilməsi ilə məşğul olur."
+  },
+  {
+   "part": 1,
+   "q": "Hansı hissə polad konstruksiyalar üçün texniki tələbləri verir?",
+   "o": [
+    "EN 1090-1",
+    "EN 1090-2",
+    "EN 1090-3",
+    "EN 1090-5"
+   ],
+   "a": 1,
+   "why": "EN 1090-2 polad icrasını əhatə edir."
+  },
+  {
+   "part": 1,
+   "q": "Performans bəyannaməsini kim verir?",
+   "o": [
+    "Müştəri",
+    "Kuryer",
+    "İstehsalçı",
+    "Yalnız inspektor"
+   ],
+   "a": 2,
+   "why": "Məsuliyyəti istehsalçı daşıyır."
+  },
+  {
+   "part": 1,
+   "q": "Konstruktiv komponentdə CE işarəsi nə deməkdir?",
+   "o": [
+    "Bu keyfiyyət mükafatıdır",
+    "Yalnız bəzəkdir",
+    "İxtiyari boyadır",
+    "İstehsalçı qaydalara uyğunluğu bəyan edir"
+   ],
+   "a": 3,
+   "why": "CE işarəsi istehsalçının bəyannaməsidir."
+  },
+  {
+   "part": 1,
+   "q": "EN 1090-1 nədir?",
+   "o": [
+    "Tikinti Məhsulları Reqlamenti çərçivəsində uyğunlaşdırılmış standart",
+    "Qaynaq prosedurudur",
+    "Boya standartıdır",
+    "Təhlükəsizlik plakatıdır"
+   ],
+   "a": 0,
+   "why": "O, CE işarəsini dəstəkləyir."
+  },
+  {
+   "part": 1,
+   "q": "EN 1090-3 nəyi əhatə edir?",
+   "o": [
+    "Yalnız polad körpüləri",
+    "Alüminium konstruksiyaları",
+    "Boyanı",
+    "Yalnız qaynağı"
+   ],
+   "a": 1,
+   "why": "3-cü hissə alüminium üçündür."
+  },
+  {
+   "part": 1,
+   "q": "DoP surətləri nə qədər saxlanmalıdır?",
+   "o": [
+    "Yalnız bir həftə",
+    "Heç vaxt",
+    "Reqlamentin tələb etdiyi müddət",
+    "Müştəri istəyənə qədər"
+   ],
+   "a": 2,
+   "why": "Saxlanma müddəti tənzimlənir."
+  },
+  {
+   "part": 2,
+   "q": "Hansı icra sinfinin tələbləri ən aşağıdır?",
+   "o": [
+    "EXC2",
+    "EXC3",
+    "EXC4",
+    "EXC1"
+   ],
+   "a": 3,
+   "why": "EXC1 ən aşağıdır."
+  },
+  {
+   "part": 2,
+   "q": "Hansının tələbləri ən yüksəkdir?",
+   "o": [
+    "EXC4",
+    "EXC1",
+    "EXC2",
+    "EXC3"
+   ],
+   "a": 0,
+   "why": "EXC4 ən yüksəkdir."
+  },
+  {
+   "part": 2,
+   "q": "İcra sinfini adətən kim seçir?",
+   "o": [
+    "Boyaçı",
+    "Layihəçi və ya sifarişçi",
+    "Kuryer",
+    "Sürücü"
+   ],
+   "a": 1,
+   "why": "Qərarı layihə tərəfi verir."
+  },
+  {
+   "part": 2,
+   "q": "Sinif üçün amillərə nə daxildir?",
+   "o": [
+    "Yalnız rəng və qiymət",
+    "Yalnız hava",
+    "Nəticə sinfi, xidmət kateqoriyası və istehsal kateqoriyası",
+    "Müştərinin adı"
+   ],
+   "a": 2,
+   "why": "Sinif risk və istifadədən asılıdır."
+  },
+  {
+   "part": 2,
+   "q": "EXC2 sertifikatı EXC3 işlərini əhatə edirmi?",
+   "o": [
+    "Həmişə",
+    "Bəzən yoxlamasız razılaşma ilə",
+    "Yalnız qışda",
+    "Xeyr, sinif sertifikatın əhatəsində olmalıdır"
+   ],
+   "a": 3,
+   "why": "Əhatə siniflərı məhdudlaşdırır."
+  },
+  {
+   "part": 2,
+   "q": "Yüksək icra sinfi adətən nə deməkdir?",
+   "o": [
+    "Daha çox yoxlama və sənədləşdirmə",
+    "Daha az yoxlama",
+    "Qaynaq yoxdur",
+    "Qeyd yoxdur"
+   ],
+   "a": 0,
+   "why": "Tələblər siniflə artır."
+  },
+  {
+   "part": 2,
+   "q": "Qaynaq qəbul səviyyələrini adətən hansı standart verir?",
+   "o": [
+    "ISO 9001",
+    "ISO 5817",
+    "ISO 14001",
+    "ISO 45001"
+   ],
+   "a": 1,
+   "why": "ISO 5817 qüsur səviyyələrini verir."
+  },
+  {
+   "part": 3,
+   "q": "FPC nə deməkdir?",
+   "o": [
+    "Yekun boya yoxlaması",
+    "Sürətli məhsul dövrü",
+    "Zavod istehsal nəzarəti",
+    "İstehsal icazəsi sertifikatı"
+   ],
+   "a": 2,
+   "why": "FPC istehsalçının nəzarət sistemidir."
+  },
+  {
+   "part": 3,
+   "q": "FPC-ni kim audit edir?",
+   "o": [
+    "Kuryer",
+    "Müştərinin sürücüsü",
+    "Rəqib",
+    "Notifikasiya olunmuş orqan"
+   ],
+   "a": 3,
+   "why": "Notifikasiya olunmuş orqanlar FPC-ni sertifikatlaşdırır."
+  },
+  {
+   "part": 3,
+   "q": "Subpodrata verilmiş proseslərə görə məsuliyyəti kim saxlayır?",
+   "o": [
+    "İstehsalçı",
+    "Yalnız subpodratçı",
+    "Kuryer",
+    "Heç kim"
+   ],
+   "a": 0,
+   "why": "İstehsalçı məsuliyyətli qalır."
+  },
+  {
+   "part": 3,
+   "q": "FPC çərçivəsində ölçü avadanlığı necə olmalıdır?",
+   "o": [
+    "Borc götürülmüş",
+    "Qeydlərlə kalibrlənmiş",
+    "Yoxlanmamış",
+    "Boyanmış"
+   ],
+   "a": 1,
+   "why": "Kalibrləmə düzgün ölçməni dəstəkləyir."
+  },
+  {
+   "part": 3,
+   "q": "Müqavilə təhlili nə üçün lazımdır?",
+   "o": [
+    "Qiyməti artırmaq üçün",
+    "Sifarişi gecikdirmək üçün",
+    "Başlamazdan əvvəl tələbləri və imkanları təsdiqləmək üçün",
+    "Kənarlaşmaları gizlətmək üçün"
+   ],
+   "a": 2,
+   "why": "Təhlil səhvlərin qarşısını alır."
+  },
+  {
+   "part": 3,
+   "q": "Səriştə matrisləri nəyi göstərir?",
+   "o": [
+    "Sevimli rənglər",
+    "Məzuniyyət tarixləri",
+    "Maaşlar",
+    "Təlim, ixtisas və qüvvə müddətləri"
+   ],
+   "a": 3,
+   "why": "Onlar səriştəyə nəzarət edir."
+  },
+  {
+   "part": 3,
+   "q": "FPC təlimatı nəyi təsvir edir?",
+   "o": [
+    "Zavodun proseslərini necə idarə etdiyini",
+    "Direktorun tərcümeyi-halını",
+    "Yalnız boya rənglərini",
+    "Müştərinin ünvanını"
+   ],
+   "a": 0,
+   "why": "O, sistemi sənədləşdirir."
+  },
+  {
+   "part": 4,
+   "q": "Qaynaq koordinasiyasının vəzifələrini hansı standart təsvir edir?",
+   "o": [
+    "ISO 9712",
+    "ISO 14731",
+    "ISO 2409",
+    "ISO 8501"
+   ],
+   "a": 1,
+   "why": "ISO 14731 qaynaq koordinasiyasını əhatə edir."
+  },
+  {
+   "part": 4,
+   "q": "Qaynaqçı ixtisası adətən hansı standartla aparılır?",
+   "o": [
+    "ISO 14001",
+    "ISO 45001",
+    "ISO 9606-1",
+    "ISO 8502"
+   ],
+   "a": 2,
+   "why": "ISO 9606-1 qaynaqçıları əhatə edir."
+  },
+  {
+   "part": 4,
+   "q": "Qaynaq prosedurunun ixtisası adətən hansı standartla aparılır?",
+   "o": [
+    "ISO 2808",
+    "ISO 1461",
+    "ISO 9001",
+    "ISO 15614-1"
+   ],
+   "a": 3,
+   "why": "ISO 15614 prosedurları əhatə edir."
+  },
+  {
+   "part": 4,
+   "q": "DOS heyəti adətən hansı standartla sertifikatlaşdırılır?",
+   "o": [
+    "ISO 9712",
+    "ISO 5817",
+    "ISO 12944",
+    "ISO 3834"
+   ],
+   "a": 0,
+   "why": "ISO 9712 DOS heyətini əhatə edir."
+  },
+  {
+   "part": 4,
+   "q": "DOS-un həcmi nədən asılıdır?",
+   "o": [
+    "Əhval-ruhiyyədən",
+    "İcra sinfi və spesifikasiyadan",
+    "Boyanın rəngindən",
+    "Qablaşdırmadan"
+   ],
+   "a": 1,
+   "why": "Onu sinif və spesifikasiya müəyyən edir."
+  },
+  {
+   "part": 4,
+   "q": "Qaynaq sərfiyyat materialları necə olmalıdır?",
+   "o": [
+    "Yerdə qoyulmuş",
+    "Qarışdırılmış",
+    "Nəzarət altında və düzgün saxlanmış",
+    "Nəzarətsiz"
+   ],
+   "a": 2,
+   "why": "Sərfiyyat materialları qaynağın keyfiyyətinə təsir edir."
+  },
+  {
+   "part": 4,
+   "q": "İstehsalda yoxlama mərhələlərinə nə daxildir?",
+   "o": [
+    "Yalnız yekun",
+    "Heç biri",
+    "Yalnız marketinq",
+    "Giriş, proses və yekun"
+   ],
+   "a": 3,
+   "why": "Bir neçə mərhələdə nəzarət."
+  },
+  {
+   "part": 4,
+   "q": "Korroziyadan qorunma qeydlərinə nə daxil olmalıdır?",
+   "o": [
+    "Səth hazırlığı və qalınlıq yoxlamaları",
+    "Yalnız rəng",
+    "Yalnız qiymət",
+    "Heç nə"
+   ],
+   "a": 0,
+   "why": "Qeydlər qorunmanı sübut edir."
+  },
+  {
+   "part": 5,
+   "q": "İzlənilmə matrisi nəyi bağlayır?",
+   "o": [
+    "Adları və ad günlərini",
+    "Detalları, ərintiləri, sertifikatları və qaynaqları",
+    "Rəngləri",
+    "Qiymətləri"
+   ],
+   "a": 1,
+   "why": "O, uyğunluğu sübut edir."
+  },
+  {
+   "part": 5,
+   "q": "Sənədlərə nəzarət nəyi təmin edir?",
+   "o": [
+    "Daha çox kağız",
+    "Sənəd olmamasını",
+    "Aktual versiyaların əlçatanlığını və köhnələrin çıxarılmasını",
+    "Köhnə versiyaların istifadəsini"
+   ],
+   "a": 2,
+   "why": "Nəzarət səhvlərin qarşısını alır."
+  },
+  {
+   "part": 5,
+   "q": "CE işarəsi tələbləri harada var?",
+   "o": [
+    "Broşürdə",
+    "Plakatda",
+    "Sosial şəbəkədə",
+    "EN 1090-1 və reqlamentdə"
+   ],
+   "a": 3,
+   "why": "Standartlar və reqlament onu müəyyən edir."
+  },
+  {
+   "part": 5,
+   "q": "Uyğunsuzluq necə olmalıdır?",
+   "o": [
+    "Identifikasiya, nəzarət və düzəldilmiş",
+    "Nəzərə alınmayan",
+    "Gizlədilmiş",
+    "Üstündən boyanmış"
+   ],
+   "a": 0,
+   "why": "Nəzarət yanlış istifadənin qarşısını alır."
+  },
+  {
+   "part": 5,
+   "q": "Daxili auditləri kim aparmalıdır?",
+   "o": [
+    "İşi görən şəxs",
+    "Təlim keçmiş və müstəqil auditorlar",
+    "Təlimsiz hər kəs",
+    "Heç kim"
+   ],
+   "a": 1,
+   "why": "Müstəqillik obyektivliyi dəstəkləyir."
+  },
+  {
+   "part": 5,
+   "q": "Rəhbərlik təhlili nəyə baxır?",
+   "o": [
+    "Yalnız satışa",
+    "Yalnız havaya",
+    "Auditlərə, şikayətlərə, performansa və dəyişikliklərə",
+    "Yalnız fakturalara"
+   ],
+   "a": 2,
+   "why": "O, sistemi nəzərdən keçirir."
+  },
+  {
+   "part": 5,
+   "q": "Qeydlər necə olmalıdır?",
+   "o": [
+    "İtirilmiş",
+    "Sonradan yenidən yazılmış",
+    "İmzasız",
+    "Identifikasiya olunan, saxlanılan və tapıla bilən"
+   ],
+   "a": 3,
+   "why": "Qeydlər nəzarət tələb edir."
+  },
+  {
+   "part": 5,
+   "q": "İcra sinfi harada göstərilməlidir?",
+   "o": [
+    "Tələb olunduğu kimi məhsul sənədlərində",
+    "Heç yerdə",
+    "Yalnız e-məktublarda",
+    "Yalnız şifahi"
+   ],
+   "a": 0,
+   "why": "Sənədlər sinfi göstərir."
+  },
+  {
+   "part": 6,
+   "q": "Notifikasiya olunmuş orqan nə edir?",
+   "o": [
+    "Məhsulu qaynaq edir",
+    "FPC-ni audit edir və sertifikat verir",
+    "Polad satır",
+    "Konstruksiyaları boyayır"
+   ],
+   "a": 1,
+   "why": "O, zavodu qiymətləndirir."
+  },
+  {
+   "part": 6,
+   "q": "Sertifikatlaşdırmadan sonra notifikasiya olunmuş orqan nə aparır?",
+   "o": [
+    "Heç nə",
+    "Yalnız birdəfəlik yoxlama",
+    "Dövri nəzarət auditləri",
+    "Satış"
+   ],
+   "a": 2,
+   "why": "Nəzarət davam edir."
+  },
+  {
+   "part": 6,
+   "q": "Tipik audit tapıntısı hansıdır?",
+   "o": [
+    "Mükəmməl qeydlər",
+    "Aydın iş qovluqları",
+    "Kalibrlənmiş alətlər",
+    "Müddəti bitmiş qaynaqçı attestasiyaları"
+   ],
+   "a": 3,
+   "why": "Müddəti bitmiş attestasiyalar tez-tez olur."
+  },
+  {
+   "part": 6,
+   "q": "Nümunə iş qovluğunun hazırlanması nəyə kömək edir?",
+   "o": [
+    "Sifarişdən göndərməyə qədər sistemin işlədiyini göstərməyə",
+    "Qeydləri gizlətməyə",
+    "Auditi gecikdirməyə",
+    "Xərci artırmağa"
+   ],
+   "a": 0,
+   "why": "O, prosesi nümayiş etdirir."
+  },
+  {
+   "part": 6,
+   "q": "CE işarəsi nədir?",
+   "o": [
+    "Kubok",
+    "Keyfiyyət mükafatı deyil",
+    "Hər şey üçün ixtiyari",
+    "Kuryer tərəfindən verilir"
+   ],
+   "a": 1,
+   "why": "Bu, uyğunluq bəyannaməsidir."
+  },
+  {
+   "part": 6,
+   "q": "Zavod üçün sertifikat nəyə tətbiq olunur?",
+   "o": [
+    "Bütün zavodlara",
+    "İstənilən sinfə",
+    "Zavoda və onun əhatəsinə, hər layihəyə yox",
+    "Heç nəyə"
+   ],
+   "a": 2,
+   "why": "Əhatə örtüyü müəyyən edir."
+  },
+  {
+   "part": 6,
+   "q": "Zavoddakı əhəmiyyətli dəyişikliklər necə olmalıdır?",
+   "o": [
+    "Gizlədilməli",
+    "Nəzərə alınmamalı",
+    "Yalnız sosial şəbəkədə elan olunmalı",
+    "Tələb olunduqda notifikasiya olunmuş orqana bildirilməli"
+   ],
+   "a": 3,
+   "why": "Dəyişikliklər sertifikata təsir edə bilər."
+  }
+ ]
+}
