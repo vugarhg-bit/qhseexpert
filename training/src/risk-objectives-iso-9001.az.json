@@ -1,0 +1,1639 @@
+{
+ "slug": "risk-objectives-iso-9001",
+ "code": "QE-RBT-01",
+ "title": "Risklər və keyfiyyət məqsədləri",
+ "subtitle": "ISO 9001:2015 üzrə risk və imkanları necə müəyyən etmək və ölçülə bilən məqsədlər qoymaq olar",
+ "summary": "Riskə əsaslanan düşüncə, kontekst və maraqlı tərəflər, risklərin müəyyən edilməsi və qiymətləndirilməsi, işlənmə və inteqrasiya, imkanlar, keyfiyyət məqsədləri, KPİ, nailiyyətin planlaşdırılması və təhlil.",
+ "duration": "2 saat 00 dəq",
+ "status": "New",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 3,
+  "4": 4,
+  "5": 4,
+  "6": 3
+ },
+ "certSoon": true,
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Risklər və keyfiyyət məqsədləri",
+   "sub": "ISO 9001:2015 üzrə risk və imkanları necə müəyyən etmək və ölçülə bilən məqsədlər qoymaq olar",
+   "meta": "QHSE Expert · Kurs QE-RBT-01",
+   "notes": "Qrupu salamlayın. Gündəlik işdə «risk» sözünün onlar üçün nə demək olduğunu soruşun."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə edə biləcəksiniz",
+   "items": [
+    "Riskə əsaslanan düşüncəni və onun ISO 9001:2015-də harada olduğunu izah etmək",
+    "Kontekst və proseslərlə bağlı risk və imkanları müəyyən etmək",
+    "Riskləri qiymətləndirmək və mütənasib tədbirlər seçmək",
+    "Siyasətə uyğun, ölçülə bilən keyfiyyət məqsədləri yazmaq",
+    "Tədbirləri və məqsədləri planlaşdırmaq, izləmək və təhlil etmək"
+   ],
+   "notes": "Məqsədləri ucadan oxuyun və qrupun nələri artıq bildiyini soruşun."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun xəritəsi",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "ISO 9001-də riskə əsaslanan düşüncə",
+     "15 dəq"
+    ],
+    [
+     "2",
+     "Kontekst və maraqlı tərəflər",
+     "20 dəq"
+    ],
+    [
+     "3",
+     "Risklərin müəyyən edilməsi və qiymətləndirilməsi",
+     "20 dəq"
+    ],
+    [
+     "4",
+     "Risklərin işlənməsi və imkanlardan istifadə",
+     "20 dəq"
+    ],
+    [
+     "5",
+     "Keyfiyyət məqsədləri və KPİ",
+     "20 dəq"
+    ],
+    [
+     "6",
+     "Monitorinq, təhlil və tez-tez rast gəlinən problemlər",
+     "15 dəq"
+    ],
+    [
+     "İmtahan",
+     "20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Strukturu izah edin: altı hissə, hər biri biliyin yoxlanması ilə bitir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — ISO 9001-də riskə əsaslanan düşüncə",
+   "num": "01",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "m1",
+   "layout": "statement",
+   "title": "Risk qeyri-müəyyənliyin istənilən nəticələrə təsiridir",
+   "sub": "ISO 9000-də risk qeyri-müəyyənliyin təsiri deməkdir. O, mənfi və ya müsbət ola bilər; müsbət təsir imkanlar yaradır.",
+   "notes": "Tərif ISO 9000:2015-ə əsaslanır. Çoxları riski yalnız təhlükə kimi qəbul edir, bu isə çox dardır."
+  },
+  {
+   "id": "c2",
+   "layout": "cards",
+   "title": "Risk ISO 9001:2015-də harada görünür",
+   "cards": [
+    [
+     "Bölmə 4",
+     "Kontekst və proseslərlə bağlı risklər"
+    ],
+    [
+     "Bölmə 5",
+     "Rəhbərlik riskə əsaslanan düşüncəni təşviq edir"
+    ],
+    [
+     "Bənd 6.1",
+     "Risk və imkanlara qarşı tədbirlər"
+    ],
+    [
+     "Bölmələr 8–10",
+     "Əməliyyat nəzarəti, qiymətləndirmə və təkmilləşdirmə"
+    ]
+   ],
+   "notes": "2015-ci il nəşri ayrıca qabaqlayıcı tədbir tələbini bütün sistemdə riskə əsaslanan düşüncə ilə əvəz etdi."
+  },
+  {
+   "id": "b3",
+   "layout": "bullets",
+   "title": "Standart nəyi tələb edir, nəyi etmir",
+   "items": [
+    "Risk və imkanlara qarşı tədbirlərin planlaşdırılmasını tələb edir",
+    "Rəsmi risk idarəetmə prosesini tələb etmir",
+    "Sənədləşdirilmiş risk reyestrini tələb etmir",
+    "Tədbirlər uyğunluğa təsirə mütənasib olmalıdır",
+    "Metodu təşkilat özü seçir"
+   ],
+   "notes": "6.1 bəndinin qeydi: variantlar riskdən yayınmaq, imkan üçün risk götürmək, mənbəni aradan qaldırmaq, ehtimal və ya nəticəni dəyişmək, riski bölüşmək və ya saxlamaqdır."
+  },
+  {
+   "id": "c4",
+   "layout": "cards",
+   "title": "Bunu niyə etməli",
+   "cards": [
+    [
+     "Problemlərin qarşısını almaq",
+     "İş səhv getməzdən əvvəl düşünmək"
+    ],
+    [
+     "Müştəri ehtiyaclarını ödəmək",
+     "Çatdırılmanı, keyfiyyəti və etibarı qorumaq"
+    ],
+    [
+     "İmkanlardan istifadə",
+     "Təkmilləşdirməni və yenilikləri məqsədyönlü etmək"
+    ],
+    [
+     "Daha yaxşı qərarlar",
+     "Resurslar riskin yüksək olduğu yerə yönəlir"
+    ]
+   ],
+   "notes": "Riskə əsaslanan düşüncə gündəlik idarəetmənin hissəsidir, ayrıca kağız məşqi deyil."
+  },
+  {
+   "id": "t5",
+   "layout": "table",
+   "title": "Riskə əsaslanan düşüncə və risk idarəetməsi",
+   "head": [
+    "Mövzu",
+    "ISO 9001",
+    "ISO 31000"
+   ],
+   "rows": [
+    [
+     "Məqsəd",
+     "KİS nəticələrinə inam",
+     "Risk idarəetməsi üzrə ümumi təlimat"
+    ],
+    [
+     "Rəsmilik",
+     "Təşkilat qərar verir",
+     "Struktur və proses"
+    ],
+    [
+     "Sənədlər",
+     "Məcburi deyil",
+     "Qeydlər tövsiyə olunur"
+    ],
+    [
+     "İstifadə",
+     "KİS üçün tələb",
+     "Təlimat, sertifikatlaşdırılmır"
+    ]
+   ],
+   "notes": "Təşkilat daha rəsmi yanaşma istəyirsə, ISO 31000 faydalı təlimatdır."
+  },
+  {
+   "id": "b6",
+   "layout": "bullets",
+   "title": "Risk dili",
+   "items": [
+    "Təhlükə və ya səbəb: hadisəni nə başlada bilər",
+    "Hadisə: nə baş verə bilər",
+    "Nəticə: məqsədlərə təsir",
+    "Ehtimal: nə dərəcədə mümkündür",
+    "Nəzarət: riski artıq nə azaldır"
+   ],
+   "notes": "Sadə formatdan istifadə edin: səbəbdən hadisə baş verir, bu isə nəticəyə gətirir."
+  },
+  {
+   "id": "c7",
+   "layout": "cards",
+   "title": "Hamı riskləri düşünür",
+   "cards": [
+    [
+     "Operatorlar",
+     "Qeyri-adi vəziyyətləri görür və bildirir"
+    ],
+    [
+     "Növbə rəhbərləri",
+     "İşi bilinən zəif nöqtələrdən qaçaraq planlaşdırır"
+    ],
+    [
+     "Menecerlər",
+     "Prioritetləri riskləri nəzərə alaraq seçir"
+    ],
+    [
+     "Yüksək rəhbərlik",
+     "İstiqaməti müəyyən edir və resurs verir"
+    ]
+   ],
+   "notes": "Hər iştirakçıdan öz işində bir riskin adını çəkməsini xahiş edin."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 1",
+   "q": "ISO 9001:2015 sənədləşdirilmiş risk reyestri tələb edirmi?",
+   "a": "Xeyr. Risk və imkanlara qarşı tədbirlər tələb olunur, lakin metod və sənədləşdirmə təşkilatın ixtiyarındadır.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Kontekst və maraqlı tərəflər",
+   "num": "02",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c8",
+   "layout": "cards",
+   "title": "Təşkilatın konteksti (4.1)",
+   "cards": [
+    [
+     "Xarici amillər",
+     "Bazar, rəqabət, qanun, iqtisadiyyat, texnologiya, iqlim"
+    ],
+    [
+     "Daxili amillər",
+     "Mədəniyyət, insanlar, bilik, avadanlıq, nəticələr"
+    ],
+    [
+     "Nəzərdə tutulan nəticələr",
+     "KİS nəyə nail olmalıdır"
+    ],
+    [
+     "Baxış",
+     "Bu amillərdəki dəyişiklikləri izləmək"
+    ]
+   ],
+   "notes": "Kontekst strateji risk və imkanların əsas mənbəyidir."
+  },
+  {
+   "id": "b9",
+   "layout": "bullets",
+   "title": "Konteksti anlamaq üsulları",
+   "items": [
+    "SWOT: güclü, zəif tərəflər, imkanlar, təhdidlər",
+    "PESTLE: siyasi, iqtisadi, sosial, texnoloji, hüquqi, ekoloji",
+    "Müştəri rəyi və bazar məlumatları",
+    "Audit, nəticə və insident məlumatları",
+    "Rəhbərlər və proses sahibləri ilə seminarlar"
+   ],
+   "notes": "Rəhbərlərin həqiqətən istifadə edəcəyi bir üsul seçin. Nəticəni bir səhifədə saxlayın."
+  },
+  {
+   "id": "t10",
+   "layout": "table",
+   "title": "Nümunə: metal konstruksiya şirkəti üçün SWOT (çıxarış)",
+   "head": [
+    "Sahə",
+    "Nümunə"
+   ],
+   "rows": [
+    [
+     "Güclü tərəf",
+     "Təcrübəli qaynaqçılar və daxili NMT"
+    ],
+    [
+     "Zəif tərəf",
+     "Bir əsas təchizatçıdan asılılıq"
+    ],
+    [
+     "İmkan",
+     "Sertifikatlı konstruksiyalara tələbat"
+    ],
+    [
+     "Təhdid",
+     "İdxaldan qiymət təzyiqi"
+    ]
+   ],
+   "notes": "Yalnız illüstrasiya. Real SWOT şirkətin öz vəziyyətindən gəlməlidir."
+  },
+  {
+   "id": "c11",
+   "layout": "cards",
+   "title": "Maraqlı tərəflər (4.2)",
+   "cards": [
+    [
+     "Müştərilər",
+     "Keyfiyyət, çatdırılma, qiymət, xidmət"
+    ],
+    [
+     "İşçilər",
+     "Təhlükəsiz əmək, səriştə, ədalət"
+    ],
+    [
+     "Təchizatçılar",
+     "Aydın tələblər, ədalətli ödəniş"
+    ],
+    [
+     "Tənzimləyicilər",
+     "Qanun və icazələrə riayət"
+    ]
+   ],
+   "notes": "Əhəmiyyətli tərəflər uyğun məhsul təqdim etmək qabiliyyətinə təsir edə bilənlərdir."
+  },
+  {
+   "id": "b12",
+   "layout": "bullets",
+   "title": "Ehtiyaclardan risklərə",
+   "items": [
+    "Əhəmiyyətli maraqlı tərəfləri sadalayın",
+    "Onların ehtiyac və gözləntilərini qeyd edin",
+    "Soruşun: onları ödəməyimizə nə mane ola bilər?",
+    "Nəticəni sadə cədvəldə qeyd edin",
+    "Ən azı rəhbərliyin təhlilində yenidən baxın"
+   ],
+   "notes": "Kontekst, tərəflər və risklərin əlaqəsi 6.1-ci bəndin mahiyyətidir."
+  },
+  {
+   "id": "c13",
+   "layout": "cards",
+   "title": "Riskə proses baxışı (4.4)",
+   "cards": [
+    [
+     "Girişlər",
+     "Gecikmiş və ya qüsurlu girişlər risk yaradır"
+    ],
+    [
+     "Fəaliyyətlər",
+     "Zəif addımlar, bacarıq çatışmazlığı, avadanlıq nasazlığı"
+    ],
+    [
+     "Çıxışlar",
+     "Uyğunsuz nəticə müştəriyə çatır"
+    ],
+    [
+     "Qovşaqlar",
+     "Şöbələr və ya təchizatçılar arasında ötürmə"
+    ]
+   ],
+   "notes": "Proses xəritəsini gəzin və hara uğursuz ola biləcəyini soruşun."
+  },
+  {
+   "id": "s14",
+   "layout": "steps",
+   "title": "Hissələrin əlaqələndirilməsi",
+   "steps": [
+    [
+     "Kontekst",
+     "Amilləri və tərəfləri anlamaq"
+    ],
+    [
+     "Risklər",
+     "Nəticələrə nəyin təsir edə biləcəyini müəyyən etmək"
+    ],
+    [
+     "Tədbirlər",
+     "Cavabları proseslərdə planlaşdırmaq"
+    ],
+    [
+     "Təhlil",
+     "Nəticələri yoxlamaq və yeniləmək"
+    ]
+   ],
+   "notes": "Bu ardıcıllıq 4 və 6-cı bölmələrin arxasındakı praktik axındır."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 2",
+   "q": "Maraqlı tərəflər risk üçün niyə əhəmiyyətlidir?",
+   "a": "Onların ehtiyac və gözləntiləri ödənilmədikdə uyğunluğa və müştəri məmnunluğuna risk yarada bilər.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Risklərin müəyyən edilməsi və qiymətləndirilməsi",
+   "num": "03",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "b15",
+   "layout": "bullets",
+   "title": "Riskləri harada tapmalı",
+   "items": [
+    "Keçmiş uyğunsuzluqlar, şikayətlər və audit tapıntıları",
+    "Proses xəritələri və blok-sxemlər",
+    "İşi görənlərlə beyin həmləsi",
+    "Təchizatçı performansı və çatdırılma məlumatları",
+    "Dəyişikliklər: yeni məhsul, avadanlıq, insanlar, qanun"
+   ],
+   "notes": "Real məlumat təxəyyüldən yaxşıdır. Artıq səhv getmiş şeylərdən başlayın."
+  },
+  {
+   "id": "s16",
+   "layout": "steps",
+   "title": "Sadə risklərin müəyyənləşdirilməsi seminarı",
+   "steps": [
+    [
+     "Hazırlıq",
+     "Proses seçin və məlumat gətirin"
+    ],
+    [
+     "Beyin həmləsi",
+     "Nə səhv gedə və ya yaxşılaşa bilər, sadalayın"
+    ],
+    [
+     "Qruplaşdırma",
+     "Təkrarları birləşdirin və ifadələri dəqiqləşdirin"
+    ],
+    [
+     "Seçim",
+     "Əhəmiyyətliləri qiymətləndirmək üçün saxlayın"
+    ]
+   ],
+   "notes": "Seminarı qısa saxlayın və müxtəlif rolların nümayəndələrini cəlb edin."
+  },
+  {
+   "id": "c17",
+   "layout": "cards",
+   "title": "Riskin qiymətləndirilməsi",
+   "cards": [
+    [
+     "Ehtimal",
+     "Nə qədər ehtimaldır? Nadirdən demək olar ki, qaçılmaza qədər"
+    ],
+    [
+     "Nəticə",
+     "Məhsul, müştəri, xərc, təhlükəsizlik üçün nə qədər ciddidir?"
+    ],
+    [
+     "Mövcud nəzarətlər",
+     "Artıq nə var və nə qədər etibarlıdır?"
+    ],
+    [
+     "Prioritet",
+     "Ehtimal və nəticə birlikdə qiymət verir"
+    ]
+   ],
+   "notes": "Əksər şirkətlər üçün sadə 3 × 3 və ya 5 × 5 şkalası kifayətdir."
+  },
+  {
+   "id": "t18",
+   "layout": "table",
+   "title": "Nümunə 3 × 3 risk matrisi",
+   "head": [
+    "Ehtimal \\ Nəticə",
+    "Aşağı",
+    "Orta",
+    "Yüksək"
+   ],
+   "rows": [
+    [
+     "Yüksək",
+     "Orta",
+     "Yüksək",
+     "Yüksək"
+    ],
+    [
+     "Orta",
+     "Aşağı",
+     "Orta",
+     "Yüksək"
+    ],
+    [
+     "Aşağı",
+     "Aşağı",
+     "Aşağı",
+     "Orta"
+    ]
+   ],
+   "notes": "Şkala və qiymətlər nümunədir. Təşkilat özününkünü müəyyən edir və hər səviyyənin nə demək olduğunu yazır."
+  },
+  {
+   "id": "b19",
+   "layout": "bullets",
+   "title": "Şkalalarınızı aydın müəyyən edin",
+   "items": [
+    "Ehtimalı tezliklə təsvir edin, məsələn «ildə bir dəfə»",
+    "Nəticəni təsirlə təsvir edin: təkrar iş, gecikmə, müştəri itkisi, xəsarət",
+    "Hansı qiymətin tədbir tələb etdiyini razılaşdırın",
+    "Şkalanı bütün proseslərdə eyni saxlayın",
+    "Şkala qərarlara kömək etmirsə, yenidən baxın"
+   ],
+   "notes": "İnsanlar şkalanı başa düşmürsə, qiymətlər özbaşına olacaq."
+  },
+  {
+   "id": "t20",
+   "layout": "table",
+   "title": "Nümunə: risk qeydi",
+   "head": [
+    "Sahə",
+    "Məzmun"
+   ],
+   "rows": [
+    [
+     "Proses",
+     "Giriş nəzarəti"
+    ],
+    [
+     "Risk",
+     "Sertifikat yoxlanmadığı üçün yanlış material markası qəbul edilib"
+    ],
+    [
+     "Ehtimal / nəticə",
+     "Orta / Yüksək"
+    ],
+    [
+     "Qiymət",
+     "Yüksək"
+    ],
+    [
+     "Mövcud nəzarət",
+     "Yoxlama vərəqi; həmişə doldurulmur"
+    ],
+    [
+     "Tədbir",
+     "Sertifikat yoxlamasını nəzarət nöqtəsinə çevirmək"
+    ]
+   ],
+   "notes": "Bu, sadə dillə yazılmış illüstrativ qeyddir."
+  },
+  {
+   "id": "c21",
+   "layout": "cards",
+   "title": "Qısaca FMEA",
+   "cards": [
+    [
+     "Nasazlıq rejimi",
+     "Bu addım necə uğursuz ola bilər?"
+    ],
+    [
+     "Təsir",
+     "Müştəriyə təsiri nə olar?"
+    ],
+    [
+     "Səbəb",
+     "Niyə uğursuz olar?"
+    ],
+    [
+     "Nəzarətlər",
+     "Onu necə qarşısını alırıq və ya aşkarlayırıq?"
+    ]
+   ],
+   "notes": "FMEA məhsullar və kritik proseslər üçün ətraflı üsuldur. ISO 9001 üzrə məcburi deyil."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 3",
+   "q": "Hər ehtimal və nəticə səviyyəsinin aydın tərifi niyə lazımdır?",
+   "a": "İnsanlar riskləri eyni cür qiymətləndirsin və nəticələr qərarlara dəstək olsun deyə.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Risklərin işlənməsi və imkanlardan istifadə",
+   "num": "04",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c22",
+   "layout": "cards",
+   "title": "Riskin işlənməsi variantları",
+   "cards": [
+    [
+     "Yayınmaq",
+     "Riski yaradan fəaliyyəti etməmək"
+    ],
+    [
+     "Azaltmaq",
+     "Ehtimalı və ya nəticəni aşağı salmaq"
+    ],
+    [
+     "Bölüşmək",
+     "Hissəsini ötürmək, məsələn sığorta və ya müqavilə şərtləri ilə"
+    ],
+    [
+     "Qəbul etmək",
+     "Riski monitorinqlə şüurlu şəkildə saxlamaq"
+    ]
+   ],
+   "notes": "ISO 9001-in 6.1.1 bəndinin qeydi oxşar variantları sadalayır. Riskə uyğun olanı seçin."
+  },
+  {
+   "id": "b23",
+   "layout": "bullets",
+   "title": "Qarşısını alan nəzarətlərə üstünlük verin",
+   "items": [
+    "Mümkün olduqda səbəbi aradan qaldırın",
+    "Səhvlərin bahalı olduğu yerdə yoxlama və ya nəzarət nöqtəsi əlavə edin",
+    "Təlimi və səriştəni yaxşılaşdırın",
+    "Avadanlığı, alətləri və yerləşməni yaxşılaşdırın",
+    "Xəbərdarlıq və xatırlatmalardan yalnız daha yaxşı seçim olmadıqda istifadə edin"
+   ],
+   "notes": "Qabaqlayıcı və mühəndis nəzarətləri xatırlatmalardan etibarlıdır."
+  },
+  {
+   "id": "s24",
+   "layout": "steps",
+   "title": "Risqdən tədbirə",
+   "steps": [
+    [
+     "Qərar",
+     "Hər prioritet risk üçün işləmə seçin"
+    ],
+    [
+     "Planlaşdırma",
+     "Kim, nə, nə vaxta qədər, hansı resurslarla"
+    ],
+    [
+     "İcra",
+     "Adi proseslərin tərkibində tətbiq edin"
+    ],
+    [
+     "Yoxlama",
+     "Tədbirin işləyib-işləmədiyini qiymətləndirin"
+    ]
+   ],
+   "notes": "6.1.2-ci bənd tədbirlərin inteqrasiyasını və tətbiqini, onların səmərəliliyinin qiymətləndirilməsini planlaşdırmağı tələb edir."
+  },
+  {
+   "id": "t25",
+   "layout": "table",
+   "title": "Risk tədbirlərinə nümunələr",
+   "head": [
+    "Risk",
+    "Tədbir",
+    "Məsul"
+   ],
+   "rows": [
+    [
+     "Təchizatçının gecikməsi",
+     "İkinci təchizatçı təsdiq edilir",
+     "Satınalma"
+    ],
+    [
+     "Səriştəsiz qaynaqçı təyin edilib",
+     "İş buraxılışında qaynaqçı matrisi yoxlanılır",
+     "Qaynaq koordinatoru"
+    ],
+    [
+     "Yanlış rəsm redaksiyası işlədilib",
+     "İşin əvvəlində redaksiya yoxlanılır",
+     "İstehsal"
+    ],
+    [
+     "Əsas mühəndis ayrılır",
+     "Biliyi sənədləşdirmək; əvəzedici öyrətmək",
+     "Texniki menecer"
+    ]
+   ],
+   "notes": "Yalnız nümunələr. Hər tədbirin məsulu və tarixi olmalıdır."
+  },
+  {
+   "id": "c26",
+   "layout": "cards",
+   "title": "İmkanlar",
+   "cards": [
+    [
+     "Yeni bazar",
+     "Tələbat olan sektora və ya ölkəyə çıxmaq"
+    ],
+    [
+     "Texnologiya",
+     "Yeni avadanlıq və ya proqramdan istifadə"
+    ],
+    [
+     "Proses",
+     "Dövrü və itkiləri azaltmaq"
+    ],
+    [
+     "Müştərilər",
+     "Xidmətlər əlavə etmək və loyallığı artırmaq"
+    ]
+   ],
+   "notes": "6.1-ci bənd yalnız riskləri deyil, imkanları da nəzərdən keçirməyi tələb edir."
+  },
+  {
+   "id": "b27",
+   "layout": "bullets",
+   "title": "İmkanın qiymətləndirilməsi",
+   "items": [
+    "Müştərilər və ya KİS üçün fayda nədir?",
+    "Hansı resurslar lazımdır?",
+    "O, hansı yeni risklər gətirir?",
+    "Kim məsuldur və nə vaxta qədər?",
+    "İşlədiyini necə biləcəyik?"
+   ],
+   "notes": "İmkanlara risklər kimi yanaşın: məlumatla qiymətləndirin və qərar verin."
+  },
+  {
+   "id": "c28",
+   "layout": "cards",
+   "title": "KİS-ə inteqrasiya",
+   "cards": [
+    [
+     "Proseslər",
+     "Nəzarətləri prosedurlara əlavə edin"
+    ],
+    [
+     "Məqsədlər",
+     "Keyfiyyət məqsədləri ilə əlaqələndirin"
+    ],
+    [
+     "Təlim",
+     "Dəyişikliklər barədə işçiləri məlumatlandırın"
+    ],
+    [
+     "Təhlil",
+     "Rəhbərliyin təhlilində hesabat verin"
+    ]
+   ],
+   "notes": "Heç kimin açmadığı ayrıca risk qovluğu inteqrasiya deyil."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 4",
+   "q": "Hansı risk işləmə daha etibarlıdır: xəbərdarlıq işarəsi, yoxsa səbəbi aradan qaldırmaq?",
+   "a": "Səbəbi aradan qaldırmaq. Problemin qarşısını alan nəzarətlər xatırlatmalardan daha etibarlıdır.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Keyfiyyət məqsədləri və KPİ",
+   "num": "05",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c29",
+   "layout": "cards",
+   "title": "Məqsədlərə tələblər (6.2.1)",
+   "cards": [
+    [
+     "Uyğun",
+     "Keyfiyyət siyasətinə"
+    ],
+    [
+     "Ölçülə bilən",
+     "Say və ya aydın meyar"
+    ],
+    [
+     "Əhəmiyyətli",
+     "Uyğunluq və müştəri məmnunluğu üçün"
+    ],
+    [
+     "İzlənilən və yenilənən",
+     "Maraqlı insanlara çatdırılır"
+    ]
+   ],
+   "notes": "Məqsədlər müvafiq funksiya, səviyyə və proseslərdə müəyyən edilir."
+  },
+  {
+   "id": "b30",
+   "layout": "bullets",
+   "title": "Yaxşı məqsədlər SMART-dır",
+   "items": [
+    "Konkret: nəyə nail olmaq lazım olduğu aydındır",
+    "Ölçülə bilən: say, nisbət və ya meyar",
+    "Əldə edilə bilən: resurslarla real",
+    "Əhəmiyyətli: müştərilərə və strategiyaya bağlı",
+    "Vaxtla məhdud: tarix və ya dövrlə"
+   ],
+   "notes": "SMART faydalı üsuldur, standartın tələbi deyil."
+  },
+  {
+   "id": "t31",
+   "layout": "table",
+   "title": "Məqsəd nümunələri",
+   "head": [
+    "Zəif",
+    "Daha yaxşı"
+   ],
+   "rows": [
+    [
+     "Keyfiyyəti yaxşılaşdırmaq",
+     "Rübdə müştəri şikayətlərini göstərilən sayadək azaltmaq"
+    ],
+    [
+     "Vaxtında çatdırmaq",
+     "Çatdırmanın vaxtındalığı hər ay hədəf %-dən az olmasın"
+    ],
+    [
+     "Az qüsur",
+     "Bu il təkrar iş saatlarını göstərilən % azaltmaq"
+    ],
+    [
+     "İşçiləri öyrətmək",
+     "Bütün qaynaqçılarda iş buraxılışından əvvəl etibarlı attestasiya var"
+    ]
+   ],
+   "notes": "Rəhbərliklə razılaşdırılmış real hədəflərdən istifadə edin. Cədvəl yalnız üslubu göstərir."
+  },
+  {
+   "id": "s32",
+   "layout": "steps",
+   "title": "Məqsədin qoyulması",
+   "steps": [
+    [
+     "Siyasətdən",
+     "O, hansı öhdəliyi dəstəkləyir?"
+    ],
+    [
+     "Göstərici seçin",
+     "Nisbət, say, vaxt və ya faiz"
+    ],
+    [
+     "Hədəf təyin edin",
+     "Tarixə və müştəri ehtiyaclarına əsasən"
+    ],
+    [
+     "Məsul təyin edin",
+     "Nəticəyə təsir edə bilən adlı şəxs"
+    ]
+   ],
+   "notes": "Ölçmək üçün məlumatın ağır zəhmət olmadan toplanabildiyini yoxlayın."
+  },
+  {
+   "id": "c33",
+   "layout": "cards",
+   "title": "KPİ və məqsədlər",
+   "cards": [
+    [
+     "Məqsəd",
+     "Nəyə nail olmaq istəyirsiniz"
+    ],
+    [
+     "KPİ",
+     "Tərəqqinin göstəricisi"
+    ],
+    [
+     "Hədəf",
+     "Çatılmalı dəyər"
+    ],
+    [
+     "Məlumat",
+     "Haradan və nə qədər tez-tez toplanır"
+    ]
+   ],
+   "notes": "Hər KPİ məqsəd deyil. Məqsədlər rəhbərliyin üzərində işlədiyi az sayda mühüm nəticədir."
+  },
+  {
+   "id": "b34",
+   "layout": "bullets",
+   "title": "Məqsədlərə nail olmağın planlaşdırılması (6.2.2)",
+   "items": [
+    "Nə ediləcək",
+    "Hansı resurslar tələb olunacaq",
+    "Kim məsul olacaq",
+    "Nə vaxt tamamlanacaq",
+    "Nəticələr necə qiymətləndiriləcək"
+   ],
+   "notes": "Standart bu beş bəndi sadalayır. Sadə tədbir planı cədvəli kifayətdir."
+  },
+  {
+   "id": "t35",
+   "layout": "table",
+   "title": "Məqsəd üzrə tədbir planı (format nümunəsi)",
+   "head": [
+    "Bənd",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Məqsəd",
+     "Çatdırmanın vaxtındalığı razılaşdırılmış hədəfdən yüksək"
+    ],
+    [
+     "Tədbir",
+     "Həftəlik planlaşdırma; təchizatçıların izlənməsi"
+    ],
+    [
+     "Resurslar",
+     "Planlaşdırıcının vaxtı; hesabat aləti"
+    ],
+    [
+     "Məsul",
+     "Əməliyyat meneceri"
+    ],
+    [
+     "Tarix",
+     "Rüblük təhlil"
+    ],
+    [
+     "Qiymətləndirmə",
+     "Aylıq vaxtındalıq hesabatı"
+    ]
+   ],
+   "notes": "Yalnız format illüstrasiyası."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 5",
+   "q": "ISO 9001-in 6.2.1 bəndində keyfiyyət məqsədlərinə üç tələbi sadalayın.",
+   "a": "Məsələn: keyfiyyət siyasətinə uyğun, ölçülə bilən, izlənilən, çatdırılan və lazım olduqda yenilənən.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Monitorinq, təhlil və tez-tez rast gəlinən problemlər",
+   "num": "06",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c36",
+   "layout": "cards",
+   "title": "Monitorinq və təhlil",
+   "cards": [
+    [
+     "Tezlik",
+     "Göstəriciləri planlı intervallarla yoxlayın"
+    ],
+    [
+     "Meyllər",
+     "Tək rəqəmə yox, istiqamətə baxın"
+    ],
+    [
+     "Səbəblər",
+     "Hədəfdən kənarlaşma varsa, niyə olduğunu soruşun"
+    ],
+    [
+     "Yeniləmə",
+     "Tədbirləri, hədəfləri və riskləri tənzimləyin"
+    ]
+   ],
+   "notes": "Riskləri və məqsədləri rəhbərliyin təhlilində (bənd 9.3) nəzərdən keçirin."
+  },
+  {
+   "id": "b37",
+   "layout": "bullets",
+   "title": "Rəhbərliyin təhlilinin riskə aid girişləri",
+   "items": [
+    "Əvvəlki təhlillərdən tədbirlərin statusu",
+    "Kontekst və maraqlı tərəflərdə dəyişikliklər",
+    "KİS-in performansı və səmərəliliyi",
+    "Risk və imkanlara qarşı görülən tədbirlərin səmərəliliyi",
+    "Təkmilləşdirmə imkanları"
+   ],
+   "notes": "9.3.2-ci bənd risk və imkanlara qarşı tədbirlərin səmərəliliyini əhatə edir."
+  },
+  {
+   "id": "s38",
+   "layout": "steps",
+   "title": "Risk reyestrinə baxış",
+   "steps": [
+    [
+     "Yoxlamaq",
+     "Risklər hələ də aktualdırmı?"
+    ],
+    [
+     "Yenidən qiymətləndirmək",
+     "Yeni məlumat və nəzarətlərlə yeniləmək"
+    ],
+    [
+     "Bağlamaq",
+     "Artıq tətbiq olunmayan riskləri silmək"
+    ],
+    [
+     "Əlavə etmək",
+     "Dəyişikliklərdən, hadisələrdən və auditlərdən yeni risklər"
+    ]
+   ],
+   "notes": "Reyestr canlı alətdir. Hər baxışı tarixləyin."
+  },
+  {
+   "id": "b39",
+   "layout": "bullets",
+   "title": "Riskə əsaslanan düşüncədə tez-tez rast gəlinən problemlər",
+   "items": [
+    "Reyestr auditə görə bir dəfə yazılıb və istifadə olunmur",
+    "Yalnız mənfi risklər var, imkanlar yoxdur",
+    "Məsulu və tarixi olmayan tədbirlər",
+    "Heç kimin başa düşmədiyi qiymətləndirmə şkalaları",
+    "Proseslərə, məqsədlərə və rəhbərliyin təhlilinə bağlılıq yoxdur"
+   ],
+   "notes": "Şirkətinizdə hansı problemlərin olduğunu soruşun və əvvəlcə birini düzəltmək üçün seçin."
+  },
+  {
+   "id": "b40",
+   "layout": "bullets",
+   "title": "Məqsədlərdə tez-tez rast gəlinən problemlər",
+   "items": [
+    "Məqsədlər ölçülə bilmir və ya ölçülmür",
+    "Çox məqsəd var, heç birinə diqqət yetirilmir",
+    "Hədəflər məlumat və resurs olmadan qoyulub",
+    "Məqsədlər onlara təsir edənlərə çatdırılmayıb",
+    "Hədəfə çatıldıqda və ya o qeyri-real olduqda yenidən baxış yoxdur"
+   ],
+   "notes": "Beş-on mənalı məqsəd otuzdan yaxşıdır."
+  },
+  {
+   "id": "t41",
+   "layout": "table",
+   "title": "Auditdə sizə verilə biləcək suallar",
+   "head": [
+    "Sual",
+    "Sübut"
+   ],
+   "rows": [
+    [
+     "Risk və imkanları necə müəyyən edirsiniz?",
+     "Metod və qeydlər"
+    ],
+    [
+     "Risklər kontekstlə necə əlaqələndirilib?",
+     "Kontekst və tərəflərin təhlili"
+    ],
+    [
+     "Keyfiyyət məqsədləriniz nədir?",
+     "Məqsədlər və planlar"
+    ],
+    [
+     "Onları necə izləyirsiniz?",
+     "KPİ hesabatları və təhlillər"
+    ],
+    [
+     "Təhlildən sonra nə dəyişdi?",
+     "Rəhbərliyin təhlili protokolları"
+    ]
+   ],
+   "notes": "İşçiləri real nümunələrlə öz sözləri ilə cavab verməyə hazırlayın."
+  },
+  {
+   "id": "m42",
+   "layout": "statement",
+   "title": "Riskə əsaslanan düşüncə KİS-i reaksiya sistemindən planlı sistemə çevirir",
+   "sub": "Kontekstinizi bilin, vacib olanı qiymətləndirin, mütənasib hərəkət edin, ölçülə bilən məqsədlər qoyun və təhlili davam etdirin.",
+   "notes": "Kursu yekunlaşdırın."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 6",
+   "q": "Risk və imkanlara qarşı tədbirlərin səmərəliliyi harada təhlil edilməlidir?",
+   "a": "Rəhbərliyin təhlilində 9.3.2-ci bəndin girişi kimi və proseslərin mütəmadi monitorinqində.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Yadda saxlamalı on qayda",
+   "items": [
+    "İşə başlamazdan əvvəl riski düşünün",
+    "Riskləri kontekst və maraqlı tərəflərlə əlaqələndirin",
+    "Ehtimal və nəticə üçün aydın şkalalardan istifadə edin",
+    "Səbəbi aradan qaldıran tədbirlərə üstünlük verin",
+    "Hər tədbirə məsul və tarix verin",
+    "Yalnız riskləri yox, imkanları da axtarın",
+    "Məqsədləri ölçülə bilən və siyasətə uyğun edin",
+    "Planlaşdırın: nə, kim, nə vaxt, resurslar və qiymətləndirmə",
+    "Mütəmadi izləyin, təhlil edin və yeniləyin",
+    "Risk gördükdə danışın"
+   ],
+   "notes": "Qaydaları birlikdə oxuyun."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Nə səhv gedə biləcəyini və nə yaxşılaşa biləcəyini planlaşdırın",
+   "sub": "Mütənasib tədbirlər və ölçülə bilən məqsədlər KİS-i səmərəli saxlayır.",
+   "notes": "Kursu yekunlaşdırın və qrupa imtahanı xatırladın."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik",
+   "sub": "«İmtahan» bölməsini açın və 20 suallıq testi verin. Keçmək üçün 80% lazımdır.",
+   "notes": "Qrupa imtahanı və tamamlama sertifikatını xatırladın."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "ISO 9000-də risk necə təyin olunur?",
+   "o": [
+    "Qeyri-müəyyənliyin təsiri",
+    "Zəmanətli itki",
+    "Yalnız insanlar üçün təhlükə",
+    "Audit tapıntısı"
+   ],
+   "a": 0,
+   "why": "Risk qeyri-müəyyənliyin təsiridir, müsbət və ya mənfi ola bilər."
+  },
+  {
+   "part": 1,
+   "q": "ISO 9001:2015-in hansı bəndi risk və imkanlara qarşı tədbirləri tələb edir?",
+   "o": [
+    "7.5",
+    "6.1",
+    "9.2",
+    "10.3"
+   ],
+   "a": 1,
+   "why": "6.1-ci bənd risk və imkanlara qarşı tədbirləri əhatə edir."
+  },
+  {
+   "part": 1,
+   "q": "ISO 9001 rəsmi risk idarəetmə prosesi tələb edirmi?",
+   "o": [
+    "Bəli, ISO 31000 məcburidir",
+    "Bəli, reyestr məcburidir",
+    "Xeyr, metodu təşkilat özü seçir",
+    "Bəli, dövlət orqanı tərəfindən sertifikatlaşdırılır"
+   ],
+   "a": 2,
+   "why": "Standart rəsmi proses tələb etmir."
+  },
+  {
+   "part": 1,
+   "q": "ISO 9001:2015-də qabaqlayıcı tədbiri nə əvəz etdi?",
+   "o": [
+    "Yalnız düzəldici tədbir",
+    "Keyfiyyət təlimat kitabçası",
+    "Xarici audit",
+    "Riskə əsaslanan düşüncə"
+   ],
+   "a": 3,
+   "why": "Qabaqlayıcı tədbir riskə əsaslanan düşüncə vasitəsilə daxil edilib."
+  },
+  {
+   "part": 1,
+   "q": "Qeyri-müəyyənliyin müsbət təsirləri necə adlanır?",
+   "o": [
+    "İmkanlar",
+    "Təhlükələr",
+    "Nasazlıqlar",
+    "Auditlər"
+   ],
+   "a": 0,
+   "why": "Risk imkanlar yarada bilər."
+  },
+  {
+   "part": 1,
+   "q": "Risklərə qarşı tədbirlər necə olmalıdır?",
+   "o": [
+    "Mümkün qədər geniş",
+    "Uyğunluğa potensial təsirə mütənasib",
+    "Həmişə prosedurda yazılmış",
+    "Auditora buraxılmış"
+   ],
+   "a": 1,
+   "why": "6.1-ci bənd mütənasib tədbirləri tələb edir."
+  },
+  {
+   "part": 1,
+   "q": "Kim risk baxımından düşünməlidir?",
+   "o": [
+    "Yalnız keyfiyyət meneceri",
+    "Yalnız auditorlar",
+    "Təşkilatda hamı",
+    "Yalnız müştərilər"
+   ],
+   "a": 2,
+   "why": "Riskə əsaslanan düşüncə gündəlik işin hissəsidir."
+  },
+  {
+   "part": 2,
+   "q": "Təşkilatın konteksti nəyi əhatə edir?",
+   "o": [
+    "Yalnız hüquqi məsələləri",
+    "Yalnız rəqiblərin adlarını",
+    "Yalnız büdcələri",
+    "Xarici və daxili amilləri"
+   ],
+   "a": 3,
+   "why": "4.1-ci bənd xarici və daxili amilləri əhatə edir."
+  },
+  {
+   "part": 2,
+   "q": "Hansı xarici amildir?",
+   "o": [
+    "Bazarda yeni normativ",
+    "Sexdəki köhnə dəzgah",
+    "İşçilərin səriştəsi",
+    "Daxili mədəniyyət"
+   ],
+   "a": 0,
+   "why": "Qanun, bazar və texnologiya xarici amillərdir."
+  },
+  {
+   "part": 2,
+   "q": "SWOT nəyin abbreviaturasıdır?",
+   "o": [
+    "Təhlükəsizlik, iş, məqsədlər, hədəflər",
+    "Güclü tərəflər, zəif tərəflər, imkanlar, təhdidlər",
+    "Standartlar, qaynaq, sifarişlər, sınaqlar",
+    "Təchizatçılar, işçilər, sahiblər, tapşırıqlar"
+   ],
+   "a": 1,
+   "why": "SWOT kontekst təhlili üsuludur."
+  },
+  {
+   "part": 2,
+   "q": "Əhəmiyyətli maraqlı tərəflərə kimlər daxil ola bilər?",
+   "o": [
+    "Yalnız sahiblər",
+    "Yalnız auditorlar",
+    "Müştərilər, işçilər, təchizatçılar və tənzimləyicilər",
+    "Yalnız keyfiyyət komandası"
+   ],
+   "a": 2,
+   "why": "Uyğunluğa təsir edən istənilən tərəf əhəmiyyətlidir."
+  },
+  {
+   "part": 2,
+   "q": "Maraqlı tərəflərin ehtiyaclarından nə çıxarmaq olar?",
+   "o": [
+    "Yalnız qiymətlər",
+    "Yalnız məzuniyyətlər",
+    "Audit tarixləri",
+    "Risk və imkanlar"
+   ],
+   "a": 3,
+   "why": "Ödənilməmiş ehtiyaclar risk yaradır."
+  },
+  {
+   "part": 2,
+   "q": "Riskə proses baxışı nəyi soruşur?",
+   "o": [
+    "Hər addım və ya ötürmə harada uğursuz ola bilər?",
+    "Ən yaxşı işçi kimdir?",
+    "Formaların rəngi nədir?",
+    "Təlimat kitabçasında neçə səhifə var?"
+   ],
+   "a": 0,
+   "why": "Proses xəritəsi uğursuzluqların hara ola biləcəyini göstərir."
+  },
+  {
+   "part": 2,
+   "q": "Kontekstə və risklərə nə vaxt baxılmalıdır?",
+   "o": [
+    "Heç vaxt",
+    "Mütəmadi, çünki dəyişirlər",
+    "Yalnız sertifikatlaşdırmada",
+    "Yalnız müştərilər tərəfindən"
+   ],
+   "a": 1,
+   "why": "4.1-ci bənd amillərin monitorinqini və təhlilini tələb edir."
+  },
+  {
+   "part": 3,
+   "q": "Riskləri müəyyən etmək üçün yaxşı mənbə hansıdır?",
+   "o": [
+    "Sırf təxmin",
+    "Yalnız internet",
+    "Keçmiş şikayətlər, uyğunsuzluqlar və audit tapıntıları",
+    "Hava"
+   ],
+   "a": 2,
+   "why": "Real məlumat işlərin harada səhv getdiyini göstərir."
+  },
+  {
+   "part": 3,
+   "q": "Risk qiymətləndirməsi adətən nəyi birləşdirir?",
+   "o": [
+    "Xərc və rəng",
+    "Ad və tarix",
+    "Audit və siyasət",
+    "Ehtimal və nəticə"
+   ],
+   "a": 3,
+   "why": "Matris ehtimal və nəticədən istifadə edir."
+  },
+  {
+   "part": 3,
+   "q": "Ehtimal şkalası niyə müəyyən edilir?",
+   "o": [
+    "İnsanlar eyni cür qiymətləndirsin deyə",
+    "Auditorlara təsir etmək üçün",
+    "Lazım deyil",
+    "Kağız işini artırmaq üçün"
+   ],
+   "a": 0,
+   "why": "Müəyyən edilmiş şkala ardıcıl qiymətlər verir."
+  },
+  {
+   "part": 3,
+   "q": "3 × 3 matrisində yüksək ehtimallı və yüksək nəticəli risk necə qiymətləndirilir?",
+   "o": [
+    "Aşağı",
+    "Yüksək",
+    "Qiymətləndirilmir",
+    "Yalnız orta"
+   ],
+   "a": 1,
+   "why": "Kombinasiya ən yüksək qiyməti verir."
+  },
+  {
+   "part": 3,
+   "q": "FMEA nədir?",
+   "o": [
+    "ISO 9001-in məcburi tələbi",
+    "Müştəri sorğusu",
+    "Nasazlıq rejimləri və təsirlərini təhlil etmək üçün könüllü üsul",
+    "Təchizatçı sertifikatı"
+   ],
+   "a": 2,
+   "why": "FMEA lazım gəldikdə istifadə olunan ətraflı texnikadır."
+  },
+  {
+   "part": 3,
+   "q": "Risk siyahısındakı qeyddə nə olmalıdır?",
+   "o": [
+    "Yalnız tarix",
+    "Yalnız məsulun adı",
+    "Yalnız nömrə",
+    "Risk, qiymət, mövcud nəzarətlər və tədbir"
+   ],
+   "a": 3,
+   "why": "Bu elementlər qeydi faydalı edir."
+  },
+  {
+   "part": 3,
+   "q": "Risklərin müəyyən edilməsində kim iştirak etməlidir?",
+   "o": [
+    "İşi görən insanlar",
+    "Yalnız yüksək rəhbərlər",
+    "Yalnız kənar tərəflər",
+    "Heç kim"
+   ],
+   "a": 0,
+   "why": "Operatorlar real zəif nöqtələri bilir."
+  },
+  {
+   "part": 4,
+   "q": "Hansı risk işləmə variantıdır?",
+   "o": [
+    "Monitorinq olmadan nəzərə almamaq",
+    "Ehtimalı və ya nəticəni azaltmaq",
+    "Riski gizlətmək",
+    "Auditi təxirə salmaq"
+   ],
+   "a": 1,
+   "why": "Azaltmaq variantlardan biridir."
+  },
+  {
+   "part": 4,
+   "q": "Hansı nəzarət ümumiyyətlə ən etibarlıdır?",
+   "o": [
+    "Xatırlatma qeydi",
+    "Xəbərdarlıq işarəsi",
+    "Səbəbi aradan qaldırmaq",
+    "Şifahi təlimat"
+   ],
+   "a": 2,
+   "why": "Qabaqlayıcı nəzarətlər daha etibarlıdır."
+  },
+  {
+   "part": 4,
+   "q": "Risk planındakı hər tədbirdə nə olmalıdır?",
+   "o": [
+    "Loqo",
+    "Haqq",
+    "Auditorun imzası",
+    "Məsul və tarix"
+   ],
+   "a": 3,
+   "why": "Məsul və tarix olmadan tədbirlər görülmür."
+  },
+  {
+   "part": 4,
+   "q": "6.1-ci bənd nəyə yanaşmağı tələb edir?",
+   "o": [
+    "Risklərə və imkanlara",
+    "Yalnız risklərə",
+    "Yalnız imkanlara",
+    "Heç birinə"
+   ],
+   "a": 0,
+   "why": "Hər ikisi əhatə olunub."
+  },
+  {
+   "part": 4,
+   "q": "Hansı imkandır?",
+   "o": [
+    "Təchizatçının gecikməsi",
+    "Sertifikatlı məhsullara artan tələbat",
+    "Qəza",
+    "Şikayət"
+   ],
+   "a": 1,
+   "why": "Tələbatın artımı fayda yarada bilər."
+  },
+  {
+   "part": 4,
+   "q": "Tədbirlərin KİS-ə inteqrasiyası nə deməkdir?",
+   "o": [
+    "Ayrıca qovluq saxlamaq",
+    "Yalnız menecerə bildirmək",
+    "Onları proseslərə, məqsədlərə və təlimə daxil etmək",
+    "Yeni loqo əlavə etmək"
+   ],
+   "a": 2,
+   "why": "Tədbirlər adi işin hissəsi olmalıdır."
+  },
+  {
+   "part": 4,
+   "q": "Riski qəbul etmək nə deməkdir?",
+   "o": [
+    "Onun olmadığını iddia etmək",
+    "Müştəriyə xəbərsiz ötürmək",
+    "Bütün nəzarətləri götürmək",
+    "Monitorinqlə şüurlu şəkildə saxlamaq"
+   ],
+   "a": 3,
+   "why": "Məlumatlı qəbul qanuni variantdır."
+  },
+  {
+   "part": 4,
+   "q": "Risk tədbirlərinə kim cavabdehdir?",
+   "o": [
+    "Səlahiyyəti olan adlı məsul",
+    "Heç kim konkret",
+    "Xarici auditor",
+    "Yalnız mühasib"
+   ],
+   "a": 0,
+   "why": "Sonadək çatdırmaq üçün sahiblik lazımdır."
+  },
+  {
+   "part": 5,
+   "q": "Keyfiyyət məqsədləri necə olmalıdır?",
+   "o": [
+    "Məxfi",
+    "Ölçülə bilən və keyfiyyət siyasətinə uyğun",
+    "Müştərilərə aidiyyatı olmayan",
+    "Hər gün dəyişən"
+   ],
+   "a": 1,
+   "why": "6.2.1-ci bənd bu tələbləri qoyur."
+  },
+  {
+   "part": 5,
+   "q": "SMART-da «M» nəyi bildirir?",
+   "o": [
+    "İdarəetmə (Management)",
+    "Material (Material)",
+    "Ölçülə bilən (Measurable)",
+    "Aylıq (Monthly)"
+   ],
+   "a": 2,
+   "why": "Məqsədlər ölçülə bilən olmalıdır."
+  },
+  {
+   "part": 5,
+   "q": "Hansı məqsəd daha yaxşıdır?",
+   "o": [
+    "Keyfiyyəti yaxşılaşdırmaq",
+    "Daha yaxşı olmaq",
+    "Daha çox işləmək",
+    "Bu il təkrar iş saatlarını göstərilən faiz qədər azaltmaq"
+   ],
+   "a": 3,
+   "why": "Birincisi konkret və ölçülə biləndir."
+  },
+  {
+   "part": 5,
+   "q": "Məqsədlərə nail olmağın planlaşdırılması nəyi əhatə edir?",
+   "o": [
+    "Nə, resurslar, kim, nə vaxt və necə qiymətləndirilir",
+    "Yalnız büdcə",
+    "Yalnız kim",
+    "Yalnız nə vaxt"
+   ],
+   "a": 0,
+   "why": "Bu beş bənd 6.2.2-dədir."
+  },
+  {
+   "part": 5,
+   "q": "KPİ nədir?",
+   "o": [
+    "Audit növü",
+    "Hədəfə doğru tərəqqinin göstəricisi",
+    "Müştəri",
+    "Siyasət"
+   ],
+   "a": 1,
+   "why": "KPİ-lər performansı göstərir."
+  },
+  {
+   "part": 5,
+   "q": "Niyə çox məqsəd qoymaq olmaz?",
+   "o": [
+    "Auditorlar rəqəmləri sevmir",
+    "Bu qadağandır",
+    "Diqqət və resurslar həddən artıq paylanır",
+    "Bu heç nəyə başa gəlmir"
+   ],
+   "a": 2,
+   "why": "Az sayda mənalı məqsədə nail olmaq asandır."
+  },
+  {
+   "part": 5,
+   "q": "Məqsədlər kimə çatdırılmalıdır?",
+   "o": [
+    "Heç kimə",
+    "Yalnız auditora",
+    "Yalnız təchizatçılara",
+    "Onlara təsir edə bilən insanlara"
+   ],
+   "a": 3,
+   "why": "İnsanlar hədəfləri bilməlidir."
+  },
+  {
+   "part": 5,
+   "q": "Məqsədə həmişə nail olunursa, təşkilat nə etməlidir?",
+   "o": [
+    "Ona yenidən baxıb yeniləmək",
+    "Heç vaxt dəyişməmək",
+    "Siyasəti silmək",
+    "Hər şeyi ölçməyi dayandırmaq"
+   ],
+   "a": 0,
+   "why": "Məqsədlər lazım olduqca yenilənməlidir."
+  },
+  {
+   "part": 6,
+   "q": "Risklərə qarşı tədbirlərin səmərəliliyinə harada baxılır?",
+   "o": [
+    "Dayanacaqda",
+    "Rəhbərliyin təhlilində",
+    "Yalnız müştərilər tərəfindən",
+    "Yalnız satınalmada"
+   ],
+   "a": 1,
+   "why": "9.3.2-ci bənd bunu giriş kimi əhatə edir."
+  },
+  {
+   "part": 6,
+   "q": "Risk reyestri necə olmalıdır?",
+   "o": [
+    "Bir dəfə yazılıb arxivə qoyulmalı",
+    "İşçilərdən gizlədilməli",
+    "Mütəmadi nəzərdən keçirilməli və yenilənməli",
+    "Şüarla əvəz edilməli"
+   ],
+   "a": 2,
+   "why": "Risklər zamanla dəyişir."
+  },
+  {
+   "part": 6,
+   "q": "Hansı tez-tez rast gəlinən problemdir?",
+   "o": [
+    "Məsullu tədbirlər",
+    "Ölçülən məqsədlər",
+    "Mütəmadi təhlillər",
+    "Audit üçün yazılıb istifadə olunmayan reyestr"
+   ],
+   "a": 3,
+   "why": "Kağız məşqinin dəyəri azdır."
+  },
+  {
+   "part": 6,
+   "q": "Auditor nə soruşa bilər?",
+   "o": [
+    "Risk və imkanları necə müəyyən edirsiniz?",
+    "Sevimli rəngiz nədir?",
+    "Neçə avtomobiliniz var?",
+    "Harada yaşayırsınız?"
+   ],
+   "a": 0,
+   "why": "Auditorlar metod və sübut barədə soruşur."
+  },
+  {
+   "part": 6,
+   "q": "Hansı ifadə düzgündür?",
+   "o": [
+    "Risk yalnız mənfidir",
+    "Riskə əsaslanan düşüncə yalnız reaksiya vermək əvəzinə planlaşdırmağa kömək edir",
+    "Məqsədləri ölçmək lazım deyil",
+    "Rəhbərliyin təhlili könüllüdür"
+   ],
+   "a": 1,
+   "why": "O, planlı, proaktiv idarəetməni dəstəkləyir."
+  },
+  {
+   "part": 6,
+   "q": "Tədbir işləməyibsə, nə etməli?",
+   "o": [
+    "Nəzərə almamaq",
+    "Görülmüş kimi bağlamaq",
+    "Səbəbə baxıb tədbiri dəyişmək",
+    "Operatoru günahlandırmaq"
+   ],
+   "a": 2,
+   "why": "Səmərəlilik yoxlanılmalı, tədbirlər tənzimlənməlidir."
+  },
+  {
+   "part": 6,
+   "q": "Güclü KİS nəyi birləşdirir?",
+   "o": [
+    "Yalnız sənədlər",
+    "Yalnız auditlər",
+    "Yalnız sertifikatlar",
+    "Kontekst, risk, məqsədlər, təhlil"
+   ],
+   "a": 3,
+   "why": "Bu elementlər planlaşdırma və təhlil dövrünü təşkil edir."
+  }
+ ]
+}
