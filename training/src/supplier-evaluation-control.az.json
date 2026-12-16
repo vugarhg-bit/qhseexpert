@@ -1,0 +1,1604 @@
+{
+ "slug": "supplier-evaluation-control",
+ "code": "QE-SUP-01",
+ "title": "Təchizatçıların qiymətləndirilməsi və nəzarəti",
+ "subtitle": "ISO 9001-in 8.4-cü bəndi üzrə xarici provayderləri necə seçmək, təsdiq etmək, izləmək və inkişaf etdirmək olar",
+ "summary": "Xarici provayderlər və 8.4-cü bənd, seçim və qiymətləndirmə meyarları, təsdiq olunmuş təchizatçılar siyahısı, satınalma məlumatı, verifikasiya və giriş nəzarəti, performansın monitorinqi, təchizatçı uyğunsuzluqları və auditə hazırlıq.",
+ "duration": "2 saat 00 dəq",
+ "status": "New",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 3,
+  "4": 4,
+  "5": 4,
+  "6": 3
+ },
+ "certSoon": true,
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Təchizatçıların qiymətləndirilməsi və nəzarəti",
+   "sub": "ISO 9001-in 8.4-cü bəndi üzrə xarici provayderləri necə seçmək, təsdiq etmək, izləmək və inkişaf etdirmək olar",
+   "meta": "QHSE Expert · Kurs QE-SUP-01",
+   "notes": "Qrupu salamlayın. Təchizatçı problemi işi dayandırdığı və ya gecikdirdiyi bir hadisəni danışmalarını xahiş edin."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə edə biləcəksiniz",
+   "items": [
+    "Xarici provayderlərə dair ISO 9001-in 8.4-cü bəndinin tələblərini izah etmək",
+    "Meyarlar müəyyən etmək, təchizatçıları və podratçıları qiymətləndirmək",
+    "Aydın satınalma məlumatı yazmaq və daxil olanı yoxlamaq",
+    "Təchizatçı performansını izləmək və zəif nəticələrə reaksiya vermək",
+    "Qeydlər aparmaq və auditə hazırlaşmaq"
+   ],
+   "notes": "Məqsədləri ucadan oxuyun və qrupun nələri artıq bildiyini soruşun."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun xəritəsi",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Xarici provayderlərə niyə nəzarət lazımdır",
+     "15 dəq"
+    ],
+    [
+     "2",
+     "Təchizatçıların seçilməsi və qiymətləndirilməsi",
+     "20 dəq"
+    ],
+    [
+     "3",
+     "Satınalma məlumatı və razılaşma",
+     "20 dəq"
+    ],
+    [
+     "4",
+     "Verifikasiya və giriş nəzarəti",
+     "20 dəq"
+    ],
+    [
+     "5",
+     "Monitorinq, qiymətləndirmə kartları və uyğunsuzluqlar",
+     "20 dəq"
+    ],
+    [
+     "6",
+     "Xüsusi proseslər, qeydlər və audit",
+     "15 dəq"
+    ],
+    [
+     "İmtahan",
+     "20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Strukturu izah edin: altı hissə, hər biri biliyin yoxlanması ilə bitir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Xarici provayderlərə niyə nəzarət lazımdır",
+   "num": "01",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "m1",
+   "layout": "statement",
+   "title": "Təchizatçınızın səhvi müştərinizin problemi olur",
+   "sub": "ISO 9001-in 8.4-cü bəndi kənardan təmin edilən proses, məhsul və xidmətlərin tələblərə uyğun olmasını tələb edir.",
+   "notes": "Müştəri sizin səhvlərinizlə təchizatçınızın səhvləri arasında fərq qoymur."
+  },
+  {
+   "id": "c2",
+   "layout": "cards",
+   "title": "Xarici provayder növləri",
+   "cards": [
+    [
+     "Təchizatçılar",
+     "Materiallar, komponentlər, avadanlıq"
+    ],
+    [
+     "Podratçılar",
+     "İşin bir hissəsi: qaynaq, boyama, montaj"
+    ],
+    [
+     "Kənara verilmiş proseslər",
+     "KİS funksiyasının başqaları tərəfindən yerinə yetirilməsi"
+    ],
+    [
+     "Xidmət provayderləri",
+     "Kalibrləmə, laboratoriyalar, nəqliyyat, təlim"
+    ]
+   ],
+   "notes": "8.4.1-ci bənd üç formanın hamısını əhatə edir: başqaları tərəfindən təmin edilən məhsul, xidmət və proseslər."
+  },
+  {
+   "id": "b3",
+   "layout": "bullets",
+   "title": "8.4-cü bənd nə vaxt tətbiq olunur",
+   "items": [
+    "Məhsul və xidmətlər sizin öz məhsulunuza daxil edildikdə",
+    "Məhsul və xidmətlər sizin adınızdan birbaşa müştərilərə təqdim olunduqda",
+    "Proses və ya onun bir hissəsi kənara verildikdə",
+    "Qərar sizin və ya müştərinin ola bilər, lakin məsuliyyət sizdə qalır",
+    "Təchizatçını müştəri göstərsə belə tətbiq olunur"
+   ],
+   "notes": "Müştərinin göstərdiyi təchizatçılara da müvafiq nəzarət lazımdır."
+  },
+  {
+   "id": "c4",
+   "layout": "cards",
+   "title": "Məsuliyyətlər",
+   "cards": [
+    [
+     "Satınalma",
+     "Seçir, sifariş verir, təsdiq olunmuş siyahını aparır"
+    ],
+    [
+     "Keyfiyyət",
+     "Meyarlar müəyyən edir, audit keçirir, uyğunsuzluqlarla məşğul olur"
+    ],
+    [
+     "Texniki şöbə",
+     "Tələbləri və spesifikasiyaları müəyyən edir"
+    ],
+    [
+     "Qəbul və istifadəçilər",
+     "Daxil olanı yoxlayır və problemləri bildirir"
+    ]
+   ],
+   "notes": "Təchizatçı nəzarəti yalnız satınalma, keyfiyyət və texniki komandalar birgə işlədikdə fəaliyyət göstərir."
+  },
+  {
+   "id": "b5",
+   "layout": "bullets",
+   "title": "Nəzarət riskdən asılıdır",
+   "items": [
+    "Element təhlükəsizlik və uyğunluq üçün nə qədər kritikdir?",
+    "Təchizatçının tarixçəsi və imkanları necədir?",
+    "Element standartdır, yoxsa sifarişlidir?",
+    "Nasazlığın müştəriyə təsiri nədir?",
+    "Risk yüksəkdirsə, nəzarət daha güclü olur"
+   ],
+   "notes": "Mütənasib nəzarət ISO 9001-in prinsipidir. Hamını eyni cür yoxlamayın."
+  },
+  {
+   "id": "t6",
+   "layout": "table",
+   "title": "8.4-cü bənd qısaca",
+   "head": [
+    "Alt-bənd",
+    "Mövzu"
+   ],
+   "rows": [
+    [
+     "8.4.1",
+     "Ümumi: nəzarətləri müəyyən etmək"
+    ],
+    [
+     "8.4.2",
+     "Nəzarətin növü və həcmi"
+    ],
+    [
+     "8.4.3",
+     "Xarici provayderlər üçün məlumat"
+    ],
+    [
+     "4.1 / 6.1",
+     "Kontekst və təchizat riski"
+    ],
+    [
+     "9.1.3",
+     "Provayder performansının təhlili"
+    ],
+    [
+     "10.2",
+     "Düzəldici tədbir"
+    ]
+   ],
+   "notes": "Mənbə: ISO 9001:2015."
+  },
+  {
+   "id": "b7",
+   "layout": "bullets",
+   "title": "Nə səhv gedə bilər",
+   "items": [
+    "Yanlış marka və ya ölçüdə material çatdırılıb",
+    "Sertifikatlar yoxdur və ya izlənilmə yoxdur",
+    "Gecikmiş çatdırılma istehsalı dayandırır",
+    "Təsdiq olunmuş prosedurlar olmadan podratçı işi",
+    "Performansa heç vaxt baxılmadığı üçün keyfiyyət aşağı düşür"
+   ],
+   "notes": "Bu nümunələrə uyğun gələn son hadisələri bölüşməyi xahiş edin."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 1",
+   "q": "Təchizatçıdan alınan məhsulun uyğunluğuna kim cavabdehdir?",
+   "a": "Onu alan və çatdıran təşkilat. Müştəri qarşısında məsuliyyət qalır, ona görə təchizatçıya nəzarət lazımdır.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Təchizatçıların seçilməsi və qiymətləndirilməsi",
+   "num": "02",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "s8",
+   "layout": "steps",
+   "title": "Təchizatçının təsdiqi prosesi",
+   "steps": [
+    [
+     "Ehtiyacı müəyyən etmək",
+     "Nə alınır və tələblər nədir"
+    ],
+    [
+     "Məlumat toplamaq",
+     "Anket, sertifikatlar, tövsiyələr, nümunələr"
+    ],
+    [
+     "Qiymətləndirmək",
+     "Meyarlar üzrə bal vermək"
+    ],
+    [
+     "Təsdiq etmək",
+     "Əhatə dairəsi və şərtlərlə siyahıya daxil etmək"
+    ]
+   ],
+   "notes": "8.4.1-ci bənd qiymətləndirmə, seçim, monitorinq və yenidən qiymətləndirmə meyarlarını tələb edir."
+  },
+  {
+   "id": "c9",
+   "layout": "cards",
+   "title": "Tipik seçim meyarları",
+   "cards": [
+    [
+     "Keyfiyyət",
+     "İdarəetmə sistemi, məhsul uyğunluğu, sertifikatlar"
+    ],
+    [
+     "İmkanlar",
+     "Avadanlıq, işçilər, güc, təcrübə"
+    ],
+    [
+     "Çatdırılma",
+     "Müddət, etibarlılıq, çeviklik"
+    ],
+    [
+     "Kommersiya",
+     "Qiymət, şərtlər, maliyyə dayanıqlığı, dəstək"
+    ]
+   ],
+   "notes": "Çəkilər elementdən asılıdır. Kritik material üçün keyfiyyətin çəkisi daha böyükdür."
+  },
+  {
+   "id": "b10",
+   "layout": "bullets",
+   "title": "Hansı sübutları istəməli",
+   "items": [
+    "Müvafiq olduqda ISO 9001 kimi sertifikatlar",
+    "Məhsul sertifikatları və sınaq hesabatları",
+    "Xüsusi proseslər üçün attestasiya olunmuş prosedurlar və işçilər",
+    "Tövsiyələr və əvvəlki çatdırılmalar",
+    "Nümunələr, sınaq sifarişi və ya sahəyə səfər"
+   ],
+   "notes": "Sertifikat faydalı sübutdur, lakin real məhsulun yoxlanmasını əvəz etmir."
+  },
+  {
+   "id": "t11",
+   "layout": "table",
+   "title": "Təchizatçının qiymətləndirmə vərəqəsi nümunəsi",
+   "head": [
+    "Meyar",
+    "Çəki",
+    "Bal 1–5"
+   ],
+   "rows": [
+    [
+     "Keyfiyyət sistemi",
+     "30%",
+     ""
+    ],
+    [
+     "Məhsul uyğunluğu",
+     "30%",
+     ""
+    ],
+    [
+     "Çatdırılma",
+     "20%",
+     ""
+    ],
+    [
+     "Qiymət və şərtlər",
+     "10%",
+     ""
+    ],
+    [
+     "Kommunikasiya",
+     "10%",
+     ""
+    ]
+   ],
+   "notes": "Çəkilər illüstrasiyadır. Özünüzünkünü müəyyən edin və nəticəni qeyd edin."
+  },
+  {
+   "id": "c12",
+   "layout": "cards",
+   "title": "Təsdiq qərarları",
+   "cards": [
+    [
+     "Təsdiq edilib",
+     "Göstərilən əhatə dairəsi üçün meyarlara cavab verir"
+    ],
+    [
+     "Şərti",
+     "Məhdudiyyətlərlə, əlavə yoxlama və ya təkmilləşdirmə planı ilə təsdiq"
+    ],
+    [
+     "Təsdiq edilməyib",
+     "Meyarlara cavab vermir"
+    ],
+    [
+     "Yenidən qiymətləndirmə",
+     "Dövri olaraq və problemlərdən sonra"
+    ]
+   ],
+   "notes": "Təsdiqdə əhatə dairəsini, məsələn hansı məhsul və ya proseslər üçün olduğunu göstərin."
+  },
+  {
+   "id": "b13",
+   "layout": "bullets",
+   "title": "Təsdiq olunmuş təchizatçılar siyahısı",
+   "items": [
+    "Ad, ünvan və əlaqə",
+    "Təsdiqin əhatə dairəsi: məhsul və ya xidmətlər",
+    "Status və təsdiq tarixi",
+    "Son və növbəti qiymətləndirmə tarixi",
+    "Aktual saxlanılır və satınalmaya əlçatandır"
+   ],
+   "notes": "Satınalma yalnız təsdiq olunmuş provayderlərdən sifariş verməli və ya müəyyən edilmiş istisna yoluna əməl etməlidir."
+  },
+  {
+   "id": "s14",
+   "layout": "steps",
+   "title": "Yeni və mövcud təchizatçıların qiymətləndirilməsi",
+   "steps": [
+    [
+     "Yeni",
+     "İlk kritik sifarişdən əvvəl tam qiymətləndirmə"
+    ],
+    [
+     "Mövcud",
+     "Performans məlumatlarına və təhlilə əsasən"
+    ],
+    [
+     "Müştərinin göstərdiyi",
+     "İmkanları yoxlayın və müştərinin seçimini qeyd edin"
+    ],
+    [
+     "Birdəfəlik",
+     "Riskə mütənasib məhdud yoxlama"
+    ]
+   ],
+   "notes": "Aşağı riskli, birdəfəlik alışlar üçün sadə yol bürokratiyadan qaçmağa imkan verir."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 2",
+   "q": "Təchizatçı qiymətləndirmə meyarları seçimdən əvvəl niyə müəyyən edilməlidir?",
+   "a": "Seçim obyektiv, ardıcıl olsun və auditorlara, müştərilərə göstərilə bilsin deyə.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Satınalma məlumatı və razılaşma",
+   "num": "03",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c15",
+   "layout": "cards",
+   "title": "Provayder üçün məlumat (8.4.3)",
+   "cards": [
+    [
+     "Nə",
+     "Təmin edilməli proseslər, məhsullar və xidmətlər"
+    ],
+    [
+     "Təsdiq",
+     "Məhsulların, üsulların, proseslərin, avadanlığın, buraxılışın"
+    ],
+    [
+     "Səriştə",
+     "Tələb olunan insanlar və ixtisas"
+    ],
+    [
+     "Qarşılıqlı əlaqə",
+     "Provayderin təşkilatla qarşılıqlı əlaqəsi"
+    ]
+   ],
+   "notes": "Təşkilat tələbləri provayderə çatdırmazdan əvvəl onların adekvatlığına əmin olmalıdır."
+  },
+  {
+   "id": "b16",
+   "layout": "bullets",
+   "title": "Yaxşı satınalma sifarişi",
+   "items": [
+    "Marka, ölçü, standart və miqdarla aydın təsvir",
+    "Tələb olunan sertifikatlar və yoxlama sənədləri",
+    "Çatdırılma tarixi və yeri",
+    "Qablaşdırma, markalama və izlənilmə tələbləri",
+    "Texniki spesifikasiyaya və rəsm redaksiyasına istinad"
+   ],
+   "notes": "Qeyri-müəyyən sifariş qeyri-müəyyən çatdırılma verir. Göndərməzdən əvvəl yoxlayın."
+  },
+  {
+   "id": "t17",
+   "layout": "table",
+   "title": "Nümunə: material sifarişi tələbləri",
+   "head": [
+    "Element",
+    "Tələb"
+   ],
+   "rows": [
+    [
+     "Material",
+     "Marka və standart göstərilib"
+    ],
+    [
+     "Sənədlər",
+     "Tələb olunan yoxlama sənədi növü"
+    ],
+    [
+     "Markalama",
+     "Məhsulda ərinti və ya partiya nömrələri"
+    ],
+    [
+     "Qablaşdırma",
+     "Korroziya və zədələnmədən qorunma"
+    ],
+    [
+     "Çatdırılma",
+     "Tarix, yer və bildiriş"
+    ]
+   ],
+   "notes": "EN 10204 sertifikat növləri üçün materialın yoxlanması və izlənilməsi kursuna baxın."
+  },
+  {
+   "id": "c18",
+   "layout": "cards",
+   "title": "Nəzarət və monitorinq",
+   "cards": [
+    [
+     "Tətbiq olunan nəzarət",
+     "Riskə əsasən təşkilat müəyyən edir"
+    ],
+    [
+     "Monitorinq",
+     "Performansa necə baxılacaq"
+    ],
+    [
+     "Verifikasiya",
+     "Provayderdə və ya qəbul zamanı yoxlamalar"
+    ],
+    [
+     "Qeydlər",
+     "Qəbul edilmiş qərarların və görülmüş işlərin sübutu"
+    ]
+   ],
+   "notes": "8.4.3 f) və g) bəndləri nəzarət və monitorinqə, provayderin ərazisində verifikasiyaya aiddir."
+  },
+  {
+   "id": "b19",
+   "layout": "bullets",
+   "title": "Satınalma sifarişinin təhlili",
+   "items": [
+    "Spesifikasiya tam və aktualdırmı?",
+    "Sertifikatlar kimi xüsusi tələblər daxil edilibmi?",
+    "Təchizatçı bu əhatə dairəsi üçün təsdiq olunubmu?",
+    "Çatdırılma tarixi realdırmı?",
+    "Malı kim yoxlayıb buraxacaq?"
+   ],
+   "notes": "Satınalma sifarişlərini təsdiq edən şəxs üçün qısa yoxlama vərəqindən istifadə edin."
+  },
+  {
+   "id": "s20",
+   "layout": "steps",
+   "title": "Təchizatçıda verifikasiya",
+   "steps": [
+    [
+     "Razılaşdırmaq",
+     "Sifarişdə yoxlama hüququnu qeyd edin"
+    ],
+    [
+     "Planlaşdırmaq",
+     "Dayandırma və ya müşahidə nöqtələrini müəyyən edin"
+    ],
+    [
+     "İştirak etmək",
+     "Plana görə yoxlayın, sınayın və ya müşahidə edin"
+    ],
+    [
+     "Buraxmaq",
+     "Göndərişi təsdiq etməzdən əvvəl nəticələri qeyd edin"
+    ]
+   ],
+   "notes": "Təchizatçının ərazisində yoxlama uyğunsuz malların göndərilməsi riskini azaldır."
+  },
+  {
+   "id": "c21",
+   "layout": "cards",
+   "title": "Kənara verilmiş proseslər",
+   "cards": [
+    [
+     "Məsuliyyət qalır",
+     "Təşkilat kənara verilmiş proseslərə nəzarəti saxlayır"
+    ],
+    [
+     "Nəzarəti müəyyən etmək",
+     "Növ və həcm risk və imkanlardan asılıdır"
+    ],
+    [
+     "KİS-ə daxil etmək",
+     "Proses xəritəsində göstərin"
+    ],
+    [
+     "Çatdırmaq",
+     "Prosedurlar, meyarlar, qeydlər"
+    ]
+   ],
+   "notes": "8.1-ci bəndin qeydi: prosesin kənara verilməsi uyğunluğa görə məsuliyyəti götürmür."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 3",
+   "q": "Satınalma məlumatı təchizatçıya göndərilməzdən əvvəl niyə yoxlanmalıdır?",
+   "a": "Çünki qeyri-müəyyən və ya yanlış tələblər uyğunsuz məhsula gətirib çıxarır. Təşkilat tələblərin adekvatlığına əmin olmalıdır.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Verifikasiya və giriş nəzarəti",
+   "num": "04",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "m22",
+   "layout": "statement",
+   "title": "Güvən, amma daxil olanı yoxla",
+   "sub": "8.4.2-ci bənd kənardan təmin edilən məhsul və xidmətlərin tələblərə cavab verməsini təmin etmək üçün verifikasiya fəaliyyətlərini tələb edir.",
+   "notes": "Verifikasiyanın həcmi risk və təchizatçının tarixçəsindən asılıdır."
+  },
+  {
+   "id": "s23",
+   "layout": "steps",
+   "title": "Giriş nəzarəti addımları",
+   "steps": [
+    [
+     "Sənədləri yoxlamaq",
+     "Qaimə, sifariş, sertifikatlar"
+    ],
+    [
+     "Eyniliyi yoxlamaq",
+     "Miqdar, markalama, ərinti nömrələri, vəziyyət"
+    ],
+    [
+     "Yoxlamaq",
+     "Plana görə vizual, ölçü və sınaqlar"
+    ],
+    [
+     "Qərar vermək",
+     "Qəbul, rədd və ya saxlama; nəticəni qeyd etmək"
+    ]
+   ],
+   "notes": "Yoxlama tamamlanmadan materialları istehsala buraxmayın."
+  },
+  {
+   "id": "c24",
+   "layout": "cards",
+   "title": "Yoxlama səviyyələri",
+   "cards": [
+    [
+     "Tam",
+     "Kritik və ya yeni təchizatçılar üçün hər vahid"
+    ],
+    [
+     "Seçmə",
+     "Sübut olunmuş təchizatçılar üçün müəyyən nümunə"
+    ],
+    [
+     "Yalnız sənədlər",
+     "Etibarlı tarixçəli aşağı riskli mallar"
+    ],
+    [
+     "Azaldılmış və ya artırılmış",
+     "Performansa görə tənzimlənir"
+    ]
+   ],
+   "notes": "Qaydanı yoxlama planında müəyyən edin. Təsadüfə buraxmayın."
+  },
+  {
+   "id": "b25",
+   "layout": "bullets",
+   "title": "İdentifikasiya və ayırma",
+   "items": [
+    "Qəbul olunmuş materialı buraxılmış kimi işarələyin",
+    "Yoxlanmamış və ya rədd edilmiş materialı ayrıca işarələnmiş sahədə saxlayın",
+    "Ərintiyə və ya partiyaya izlənilməni qoruyun",
+    "Materialı zədələnmədən və qarışmadan qoruyun",
+    "Buraxılmamış materialı heç vaxt istehsala verməyin"
+   ],
+   "notes": "Rəngli etiketlər və ya zonalar qarışıqlığın qarşısını almağa kömək edir."
+  },
+  {
+   "id": "t26",
+   "layout": "table",
+   "title": "Daxil olan mallar üçün yoxlama planı nümunəsi",
+   "head": [
+    "Element",
+    "Yoxlamalar",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Polad vərəq",
+     "Sertifikat, marka işarələri, ölçülər, səth",
+     "Qəbul hesabatı"
+    ],
+    [
+     "Qaynaq materialları",
+     "Növ, partiya, qablaşdırma, istifadə müddəti",
+     "Material jurnalı"
+    ],
+    [
+     "Boltlar",
+     "Sinif işarəsi, istehsalçı, sertifikat",
+     "Qəbul hesabatı"
+    ],
+    [
+     "Boya",
+     "Növ, partiya, saxlanma müddəti",
+     "Boya jurnalı"
+    ]
+   ],
+   "notes": "Format nümunəsi. Elementləri və yoxlamaları öz məhsullarınıza görə müəyyən edin."
+  },
+  {
+   "id": "c27",
+   "layout": "cards",
+   "title": "Mallar uyğun gəlmədikdə",
+   "cards": [
+    [
+     "Müəyyən etmək",
+     "Malı işarələyin və ayırın"
+    ],
+    [
+     "Bildirmək",
+     "Satınalmaya və təchizatçıya xəbər verin"
+    ],
+    [
+     "Qərar vermək",
+     "Qaytarmaq, düzəltmək, razılıqla olduğu kimi istifadə etmək, silmək"
+    ],
+    [
+     "Qeyd etmək",
+     "Uyğunsuzluq açın və sonadək aparın"
+    ]
+   ],
+   "notes": "«Olduğu kimi istifadə» qərarları icazə, müqavilə tələb edirsə, müştərinin razılığını tələb edir."
+  },
+  {
+   "id": "b28",
+   "layout": "bullets",
+   "title": "Müştəri mülkiyyəti və sifarişçi materialı",
+   "items": [
+    "Müştərinin verdiyi material identifikasiya olunmalı və qorunmalıdır",
+    "Qəbul zamanı yoxlayın və zədələri qeyd edin",
+    "İtki və ya zədə barədə müştəriyə bildirin",
+    "Öz ehtiyatlarınızdan ayrı saxlayın",
+    "Razılaşdırıldığı kimi qaytarın və ya istifadə edin"
+   ],
+   "notes": "8.5.3-cü bənd müştərilərə və ya xarici provayderlərə aid mülkiyyəti əhatə edir."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 4",
+   "q": "Material tələb olunan sertifikat olmadan gəlir. Nə baş verməlidir?",
+   "a": "Sertifikat alınıb yoxlanana və ya uyğunsuzluq prosesi ilə qərar verilənə qədər material saxlanılır və istehsala buraxılmır.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Monitorinq, qiymətləndirmə kartları və uyğunsuzluqlar",
+   "num": "05",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c29",
+   "layout": "cards",
+   "title": "Niyə monitorinq",
+   "cards": [
+    [
+     "Qərarlar",
+     "Təchizatçını saxlamaq, inkişaf etdirmək və ya əvəz etmək"
+    ],
+    [
+     "Qabaqlama",
+     "Nasazlıqdan əvvəl meylləri görmək"
+    ],
+    [
+     "Sübut",
+     "Auditorlara qiymətləndirmənin davam etdiyini göstərmək"
+    ],
+    [
+     "Təkmilləşdirmə",
+     "Birgə təkmilləşmək üçün nəticələri bölüşmək"
+    ]
+   ],
+   "notes": "9.1.3-cü bənd xarici provayderlərin performansının təhlilini tələb edir."
+  },
+  {
+   "id": "t30",
+   "layout": "table",
+   "title": "Tipik təchizatçı performans göstəriciləri",
+   "head": [
+    "Göstərici",
+    "Necə hesablanır"
+   ],
+   "rows": [
+    [
+     "Vaxtında çatdırılma",
+     "Vaxtında sifarişlər / bütün sifarişlər"
+    ],
+    [
+     "Keyfiyyət",
+     "Qəbul edilən partiyalar / bütün partiyalar; qüsurlar"
+    ],
+    [
+     "Sənədləşdirmə",
+     "Tam sənədli sifarişlər"
+    ],
+    [
+     "Operativlik",
+     "Problemlərə cavab sürəti"
+    ],
+    [
+     "Xərc",
+     "Qiymət sabitliyi və ümumi xərc"
+    ]
+   ],
+   "notes": "Həqiqətən toplaya biləcəyiniz bir neçə sadə göstərici seçin."
+  },
+  {
+   "id": "b31",
+   "layout": "bullets",
+   "title": "Təchizatçı qiymətləndirmə kartı",
+   "items": [
+    "Oxşar təchizatçılar üçün eyni göstəricilərdən istifadə edir",
+    "Planlı intervallarla, məsələn rübdə bir dəfə nəzərdən keçirilir",
+    "Təchizatçı ilə bölüşülür",
+    "Nəticələr razılaşdırılmış səviyyədən aşağı düşdükdə tədbir başladır",
+    "Yenidən qiymətləndirməyə və təsdiq olunmuş siyahıya qidalandırır"
+   ],
+   "notes": "Qiymətləndirmə kartı söhbət aləti kimidir, sadəcə bal deyil."
+  },
+  {
+   "id": "s32",
+   "layout": "steps",
+   "title": "Təchizatçı uyğunsuzluqları ilə iş",
+   "steps": [
+    [
+     "Bildirmək",
+     "Düzəldici tədbir sorğusu göndərin"
+    ],
+    [
+     "Lokallaşdırmaq",
+     "Ayırın və öz istehsalınızı qoruyun"
+    ],
+    [
+     "Səbəb",
+     "Təchizatçıdan kök səbəb və tədbir tələb edin"
+    ],
+    [
+     "Yoxlamaq",
+     "Sonrakı çatdırılmalarda tədbirin işlədiyini yoxlayın"
+    ]
+   ],
+   "notes": "Səmərəlilik təsdiqlənməyənə qədər sorğunu bağlamayın."
+  },
+  {
+   "id": "c33",
+   "layout": "cards",
+   "title": "Təchizatçının düzəldici tədbir sorğusu",
+   "cards": [
+    [
+     "Təsvir",
+     "Nə, harada, nə vaxt və sübutlar"
+    ],
+    [
+     "Tələb",
+     "Hansı tələb yerinə yetirilməyib"
+    ],
+    [
+     "Cavab",
+     "Lokallaşdırma, səbəb və düzəldici tədbir"
+    ],
+    [
+     "Bağlanma",
+     "Verifikasiya və imza"
+    ]
+   ],
+   "notes": "Sorğunu qısa və faktlara əsaslanan saxlayın."
+  },
+  {
+   "id": "b34",
+   "layout": "bullets",
+   "title": "Zəif performansda eskalasiya addımları",
+   "items": [
+    "Qeyri-rəsmi müzakirə və təkmilləşdirmə planı",
+    "Rəsmi düzəldici tədbir sorğusu",
+    "Yoxlamanı artırmaq və ya əhatə dairəsini məhdudlaşdırmaq",
+    "Təkrar audit və ya sahəyə səfər",
+    "Təsdiq olunmuş siyahıdan dayandırmaq və ya çıxarmaq"
+   ],
+   "notes": "Hər addımı sənədləşdirin. Ədalət və ardıcıllıq münasibəti və şirkəti qoruyur."
+  },
+  {
+   "id": "c35",
+   "layout": "cards",
+   "title": "Təchizatçıların inkişafı",
+   "cards": [
+    [
+     "Gözləntiləri çatdırmaq",
+     "Tələbləri və performansın necə qiymətləndirildiyini izah etmək"
+    ],
+    [
+     "Dəstək",
+     "Təlim, rəsmlər, daha aydın spesifikasiyalar"
+    ],
+    [
+     "Birgə təkmilləşdirmə",
+     "Təkrarlanan problemlər üzərində birgə işləmək"
+    ],
+    [
+     "Qiymətləndirmə",
+     "Yaxşı performansa görə rəy vermək"
+    ]
+   ],
+   "notes": "Uzunmüddətli münasibətlər keyfiyyət idarəetməsinin yeddinci prinsipidir."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 5",
+   "q": "Təchizatçının düzəldici tədbir sorğusu nə vaxt bağlana bilər?",
+   "a": "Təchizatçının səbəb təhlili və tədbiri qəbul edildikdə və sonrakı çatdırılmalar tədbirin səmərəli olduğunu təsdiqlədikdə.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Xüsusi proseslər, qeydlər və audit",
+   "num": "06",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c36",
+   "layout": "cards",
+   "title": "Podratçılarda xüsusi proseslər",
+   "cards": [
+    [
+     "Qaynaq",
+     "Attestasiya olunmuş prosedurlar və qaynaqçılar"
+    ],
+    [
+     "NMT",
+     "Attestasiya olunmuş işçi və prosedurlar"
+    ],
+    [
+     "Termik emal",
+     "Kalibrlənmiş avadanlıq və qeydlər"
+    ],
+    [
+     "Örtük",
+     "Təsdiq olunmuş sistem və yoxlama qeydləri"
+    ]
+   ],
+   "notes": "Nəticələri sonrakı yoxlama ilə tam təsdiq etmək olmur, ona görə prosesə nəzarət vacibdir."
+  },
+  {
+   "id": "b37",
+   "layout": "bullets",
+   "title": "Qaynaq podratçısına nəzarət",
+   "items": [
+    "Təsdiq olunmuş WPS və qaynaqçıların ixtisasını yoxlayın",
+    "Qaynaq koordinasiyası tədbirlərinə baxın",
+    "Dayandırma nöqtələri ilə yoxlama və sınaq planını razılaşdırın",
+    "NMT nəticələrini müşahidə edin və ya təhlil edin",
+    "Tam sənədlər paketini alın"
+   ],
+   "notes": "Öz şirkətinizin qaynaq koordinasiya planı ilə əlaqələndirin."
+  },
+  {
+   "id": "c38",
+   "layout": "cards",
+   "title": "Hansı qeydləri saxlamalı",
+   "cards": [
+    [
+     "Qiymətləndirmə",
+     "Meyarlar, nəticələr, təsdiq qərarları"
+    ],
+    [
+     "Sifarişlər",
+     "Satınalma sənədləri və razılaşmalar"
+    ],
+    [
+     "Verifikasiya",
+     "Giriş nəzarəti və sınaq hesabatları"
+    ],
+    [
+     "Performans",
+     "Qiymətləndirmə kartları, uyğunsuzluqlar, tədbirlər"
+    ]
+   ],
+   "notes": "8.4.1-ci bənd qiymətləndirmələr, monitorinq və yaranan tədbirlər barədə sənədləşdirilmiş məlumat tələb edir."
+  },
+  {
+   "id": "b39",
+   "layout": "bullets",
+   "title": "Tipik audit tapıntıları",
+   "items": [
+    "Təchizatçıların qiymətləndirildiyinə dair sübut yoxdur",
+    "Təsdiq olunmuş siyahı yenilənməyib və ya istifadə olunmur",
+    "Tələb olunan spesifikasiyalar olmadan sifarişlər",
+    "Performans monitorinqi aparılmır",
+    "Düzəldici tədbirsiz uyğunsuz çatdırılmalar"
+   ],
+   "notes": "Öz sisteminizi bunlarla tutuşdurun."
+  },
+  {
+   "id": "t40",
+   "layout": "table",
+   "title": "Auditdə sizə verilə biləcək suallar",
+   "head": [
+    "Sual",
+    "Sübut"
+   ],
+   "rows": [
+    [
+     "Təchizatçıları necə seçirsiniz?",
+     "Meyarlar və qiymətləndirmələr"
+    ],
+    [
+     "Təsdiq olunmuş təchizatçılar siyahısını göstərin",
+     "Tarixlərlə cari siyahı"
+    ],
+    [
+     "Performansı necə izləyirsiniz?",
+     "Qiymətləndirmə kartları və təhlillər"
+    ],
+    [
+     "Çatdırılmaları necə yoxlayırsınız?",
+     "Qəbul qeydləri"
+    ],
+    [
+     "Təchizatçı uyğunsuzluğunu göstərin",
+     "Sorğu, səbəb, tədbir və bağlanma"
+    ]
+   ],
+   "notes": "Nümunələri əvvəlcədən hazırlayın."
+  },
+  {
+   "id": "b41",
+   "layout": "bullets",
+   "title": "Təchizat zəncirindəki risklər",
+   "items": [
+    "Kritik mallar üçün tək mənbə",
+    "Uzun çatdırılma müddətləri və logistika pozuntuları",
+    "Saxta və ya fırıldaqçılıq sertifikatları",
+    "Podratçının gücü və maliyyə dayanıqlığı",
+    "Təchizatçının prosesində və ya yerində dəyişikliklər"
+   ],
+   "notes": "Dəyişikliklər barədə xəbərdarlıq tələb edin və kritik mallar üçün plan saxlayın."
+  },
+  {
+   "id": "m42",
+   "layout": "statement",
+   "title": "Yaxşı idarə olunan təchizat zənciri sizin öz keyfiyyətinizin hissəsidir",
+   "sub": "Aydın tələblər, ədalətli qiymətləndirmə, diqqətli qəbul, dürüst monitorinq və birgə təkmilləşmə müştərini və biznesinizi qoruyur.",
+   "notes": "Kursu yekunlaşdırın."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 6",
+   "q": "Podratçılarda xüsusi proseslərə nəzarət niyə xüsusilə vacibdir?",
+   "a": "Çünki onların keyfiyyətini hazır məhsulda tam yoxlamaq olmur, ona görə proses, insanlar və prosedurlar idarə olunmalıdır.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Yadda saxlamalı on qayda",
+   "items": [
+    "Sifarişdən əvvəl tələbləri aydın müəyyən edin",
+    "Təchizatçıları göstərilən meyarlarla qiymətləndirin və təsdiq edin",
+    "Təsdiq olunmuş siyahını aktual saxlayın və ondan istifadə edin",
+    "Sifarişlərə bütün lazımi məlumatı daxil edin",
+    "İstifadədən əvvəl daxil olanı yoxlayın",
+    "Uyğunsuz malları ayırın və qeyd edin",
+    "Təchizatçı performansını mütəmadi izləyin",
+    "Düzəldici tədbir sorğularından istifadə edin və nəticəni yoxlayın",
+    "Podratçılarda xüsusi proseslərə nəzarət edin",
+    "Qiymətləndirmə, verifikasiya və tədbirlərin qeydlərini aparın"
+   ],
+   "notes": "Qaydaları birlikdə oxuyun."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Təchizatçı nəzarəti müştəriləri qoruyur və təkrar işi azaldır",
+   "sub": "Yaxşı seçin, aydın tələb qoyun, qəbulda yoxlayın, nəticələri izləyin və təchizatçıların təkmilləşməsinə kömək edin.",
+   "notes": "Kursu yekunlaşdırın və qrupa imtahanı xatırladın."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik",
+   "sub": "«İmtahan» bölməsini açın və 20 suallıq testi verin. Keçmək üçün 80% lazımdır.",
+   "notes": "Qrupa imtahanı və tamamlama sertifikatını xatırladın."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "ISO 9001:2015-in hansı bəndi kənardan təmin edilən proses, məhsul və xidmətləri əhatə edir?",
+   "o": [
+    "8.4",
+    "6.1",
+    "9.3",
+    "10.3"
+   ],
+   "a": 0,
+   "why": "8.4-cü bənd xarici provayderlərə nəzarəti əhatə edir."
+  },
+  {
+   "part": 1,
+   "q": "Təchizatçının materialından hazırlanmış məhsula görə müştəri qarşısında kim məsuliyyət daşıyır?",
+   "o": [
+    "Yalnız təchizatçı",
+    "Məhsulu çatdıran təşkilat",
+    "Sertifikatlaşdırma orqanı",
+    "Heç kim"
+   ],
+   "a": 1,
+   "why": "Müştəri qarşısında məsuliyyət təşkilatda qalır."
+  },
+  {
+   "part": 1,
+   "q": "Hansı xarici provayderdir?",
+   "o": [
+    "Daxili keyfiyyət komandası",
+    "Şirkətin direktoru",
+    "Qaynağı icra edən podratçı",
+    "Yeni işçi"
+   ],
+   "a": 2,
+   "why": "Podratçılar xarici provayderlərdir."
+  },
+  {
+   "part": 1,
+   "q": "Təchizatçıya nəzarətin növü və həcmi nədən asılı olmalıdır?",
+   "o": [
+    "Təchizatçının loqosunun ölçüsündən",
+    "Auditorun üstünlüyündən",
+    "Yalnız təchizatçının yerindən",
+    "Risk və uyğunluğa təsirdən"
+   ],
+   "a": 3,
+   "why": "8.4.2-ci bənd uyğunluğa təsirə əsaslanan nəzarəti tələb edir."
+  },
+  {
+   "part": 1,
+   "q": "Müştəri təchizatçını göstərərsə, təşkilat:",
+   "o": [
+    "Yenə də müvafiq nəzarət tətbiq etməlidir",
+    "Heç bir məsuliyyət daşımır",
+    "Sifarişləri dayandırmalıdır",
+    "Keyfiyyətə məhəl qoymaya bilər"
+   ],
+   "a": 0,
+   "why": "Göstərilmiş təchizatçılar üçün də məsuliyyət qalır."
+  },
+  {
+   "part": 1,
+   "q": "Prosesin kənara verilməsi nə deməkdir?",
+   "o": [
+    "Məsuliyyət ötürülür",
+    "Təşkilat yenə də onun uyğunluğuna nəzarət etməlidir",
+    "KİS artıq tətbiq olunmur",
+    "Qeydlər lazım deyil"
+   ],
+   "a": 1,
+   "why": "Kənara verilmiş proseslər KİS daxilində qalır."
+  },
+  {
+   "part": 1,
+   "q": "Təchizatçıya zəif nəzarət hansı problemə yol aça bilər?",
+   "o": [
+    "Bütün hallarda daha yaxşı çatdırılma",
+    "Daha az qeyd",
+    "Yanlış material çatdırılır və istifadə olunur",
+    "Daha aşağı risk"
+   ],
+   "a": 2,
+   "why": "Zəif nəzarət qüsurların müştəriyə çatmasına imkan verir."
+  },
+  {
+   "part": 2,
+   "q": "8.4.1-ci bənd nə üçün meyarlar tələb edir?",
+   "o": [
+    "Yalnız qiymət müqayisəsi",
+    "Yalnız ödəniş",
+    "Yalnız nəqliyyat",
+    "Provayderlərin qiymətləndirilməsi, seçilməsi, monitorinqi və yenidən qiymətləndirilməsi"
+   ],
+   "a": 3,
+   "why": "Bu dörd fəaliyyət tələb olunur."
+  },
+  {
+   "part": 2,
+   "q": "ISO 9001 kimi təchizatçı sertifikatı:",
+   "o": [
+    "Faydalı sübutdur, lakin məhsulun yoxlanmasını əvəz etmir",
+    "Hər çatdırılmanın zəmanətidir",
+    "Heç vaxt aktual deyil",
+    "Gömrük üçün hüquqi sənəddir"
+   ],
+   "a": 0,
+   "why": "Sertifikat sistemin mövcudluğunu göstərir, hər çatdırılmanı sübut etmir."
+  },
+  {
+   "part": 2,
+   "q": "Şərti təsdiq nə deməkdir?",
+   "o": [
+    "Rədd",
+    "Məhdudiyyətlər və ya əlavə nəzarətlə təsdiq",
+    "Məhdudiyyətsiz təsdiq",
+    "Ödənişin gözlənilməsi"
+   ],
+   "a": 1,
+   "why": "Şərtlər təchizatçı təkmilləşənə qədər riski azaldır."
+  },
+  {
+   "part": 2,
+   "q": "Təsdiq olunmuş təchizatçılar siyahısında nə göstərilməlidir?",
+   "o": [
+    "Yalnız adlar",
+    "Yalnız qiymətlər",
+    "Əhatə dairəsi, status və qiymətləndirmə tarixi",
+    "Yalnız loqolar"
+   ],
+   "a": 2,
+   "why": "Bu məlumatlar siyahını faydalı edir."
+  },
+  {
+   "part": 2,
+   "q": "Qiymətləndirmə meyarlarının çəkiləri necə olmalıdır?",
+   "o": [
+    "Bütün elementlər üçün eyni olmalıdır",
+    "Məxfi olmalıdır",
+    "Təchizatçı tərəfindən təyin olunmalıdır",
+    "Alınan element üçün əhəmiyyəti əks etdirməlidir"
+   ],
+   "a": 3,
+   "why": "Kritik elementlərdə keyfiyyətin çəkisi daha böyükdür."
+  },
+  {
+   "part": 2,
+   "q": "Təchizatçını kim qiymətləndirməlidir?",
+   "o": [
+    "Keyfiyyət və texniki dəstəklə satınalma",
+    "Yalnız mühasib",
+    "Yalnız sürücü",
+    "Yalnız müştəri"
+   ],
+   "a": 0,
+   "why": "Çox funksiyalı iştirak daha yaxşı nəticə verir."
+  },
+  {
+   "part": 2,
+   "q": "Təchizatçı nə vaxt yenidən qiymətləndirilməlidir?",
+   "o": [
+    "Heç vaxt",
+    "Dövri olaraq və əhəmiyyətli problemlərdən sonra",
+    "Yalnız qiymət qalxanda",
+    "Yalnız sertifikatlaşdırmada"
+   ],
+   "a": 1,
+   "why": "Yenidən qiymətləndirmə 8.4.1-ci bəndlə tələb olunur."
+  },
+  {
+   "part": 3,
+   "q": "Satınalma məlumatı nə vaxt adekvat olmalıdır?",
+   "o": [
+    "Çatdırılmadan sonra",
+    "Yalnız təchizatçı soruşsa",
+    "Provayderə çatdırılmazdan əvvəl",
+    "Heç vaxt"
+   ],
+   "a": 2,
+   "why": "8.4.3-cü bənd adekvatlığın təmin edilməsini tələb edir."
+  },
+  {
+   "part": 3,
+   "q": "Satınalma sifarişinə nə daxil edilməlidir?",
+   "o": [
+    "Yalnız qiymət",
+    "Yalnız telefon nömrəsi",
+    "Salamlama",
+    "Spesifikasiya, miqdar, sertifikatlar və çatdırılma tarixi"
+   ],
+   "a": 3,
+   "why": "Tam sifariş anlaşılmazlıqların qarşısını alır."
+  },
+  {
+   "part": 3,
+   "q": "Təchizatçının ərazisində verifikasiya:",
+   "o": [
+    "Sifarişdə razılaşdırılıbsa mümkündür",
+    "İcazə verilmir",
+    "Hər element üçün məcburidir",
+    "Yalnız müştərilər tərəfindən aparılır"
+   ],
+   "a": 0,
+   "why": "8.4.3-cü bənd provayderdə verifikasiyaya imkan verir."
+  },
+  {
+   "part": 3,
+   "q": "Təchizatçıda dayandırma nöqtəsi nə deməkdir?",
+   "o": [
+    "Kofe fasiləsi",
+    "Yoxlama buraxılana qədər iş və ya göndəriş dayanır",
+    "Sifariş ləğv edilir",
+    "Qiymət endirimi"
+   ],
+   "a": 1,
+   "why": "Dayandırma nöqtələri kritik addımları qoruyur."
+  },
+  {
+   "part": 3,
+   "q": "Kənara verilmiş proses necə olmalıdır?",
+   "o": [
+    "Unudulmuş",
+    "Auditdən çıxarılmış",
+    "KİS-də müəyyən edilmiş və idarə olunan",
+    "Yalnız təchizatçıya buraxılmış"
+   ],
+   "a": 2,
+   "why": "Təşkilat hələ də məsuliyyət daşıyır."
+  },
+  {
+   "part": 3,
+   "q": "Satınalma sifarişinin təhlili nəyi yoxlamalıdır?",
+   "o": [
+    "Yalnız şrifti",
+    "Yalnız səhifə sayını",
+    "Heç nəyi",
+    "Spesifikasiyanı, təchizatçının təsdiq statusunu və çatdırılma tarixini"
+   ],
+   "a": 3,
+   "why": "Təhlil sifarişdən əvvəl səhvlərin qarşısını alır."
+  },
+  {
+   "part": 3,
+   "q": "Təchizatçı işçilərindən tələb olunan səriştə necə olmalıdır?",
+   "o": [
+    "Müvafiq olduqda satınalma məlumatında göstərilməlidir",
+    "Heç vaxt qeyd olunmamalıdır",
+    "Təsadüfə buraxılmalıdır",
+    "Yalnız müştərilər üçün"
+   ],
+   "a": 0,
+   "why": "8.4.3-cü bənd səriştə və ixtisasa istinad edir."
+  },
+  {
+   "part": 4,
+   "q": "Mallar gələndə ilk addım nədir?",
+   "o": [
+    "İstehsala vermək",
+    "Sənədləri və eyniliyi sifarişlə yoxlamaq",
+    "Etiketli qablaşdırmanı atmaq",
+    "Dərhal ödəmək"
+   ],
+   "a": 1,
+   "why": "Sənədlər və markalama nəyin çatdırıldığını təsdiqləyir."
+  },
+  {
+   "part": 4,
+   "q": "Uyğunsuz malları niyə ayırmaq lazımdır?",
+   "o": [
+    "Yerə qənaət üçün",
+    "Gizlətmək üçün",
+    "Qəsdən olmayan istifadənin qarşısını almaq üçün",
+    "Ehtiyatı artırmaq üçün"
+   ],
+   "a": 2,
+   "why": "8.7-ci bənd uyğunsuz çıxışlara nəzarəti tələb edir."
+  },
+  {
+   "part": 4,
+   "q": "Seçmə yoxlama nə üçün istifadə oluna bilər?",
+   "o": [
+    "Hər yeni kritik təchizatçı üçün",
+    "Heç vaxt",
+    "Yalnız müştərilər üçün",
+    "Müəyyən planla sübut olunmuş təchizatçılar üçün"
+   ],
+   "a": 3,
+   "why": "Yoxlama səviyyəsi performansa görə azaldıla bilər."
+  },
+  {
+   "part": 4,
+   "q": "Uyğunsuz mallar üzrə «olduğu kimi istifadə» qərarı nə tələb edir?",
+   "o": [
+    "İcazə və lazım olduqda müştərinin razılığı",
+    "Heç nə",
+    "Şifahi şərh",
+    "Yalnız sürücünün qərarı"
+   ],
+   "a": 0,
+   "why": "Güzəştlər icazə ilə verilməlidir."
+  },
+  {
+   "part": 4,
+   "q": "Müştərinin verdiyi material necə olmalıdır?",
+   "o": [
+    "Yoxlanmadan istifadə olunmalıdır",
+    "İdentifikasiya olunmalı, qorunmalı və zədələnərsə qeyd edilməlidir",
+    "Öz ehtiyatlarla qarışdırılmalıdır",
+    "Satılmalıdır"
+   ],
+   "a": 1,
+   "why": "8.5.3-cü bənd müştəri mülkiyyətini əhatə edir."
+  },
+  {
+   "part": 4,
+   "q": "Material tələb olunan sertifikat olmadan çatdırılıb. Nə etməlisiniz?",
+   "o": [
+    "Yenə də istifadə etməli",
+    "Boyamalı",
+    "Sertifikat alınıb yoxlanana qədər saxlamalı",
+    "Dərhal məhv etməli"
+   ],
+   "a": 2,
+   "why": "Sertifikatlar uyğunluğun zəruri sübutudur."
+  },
+  {
+   "part": 4,
+   "q": "Giriş yoxlama qeydi necə olmalıdır?",
+   "o": [
+    "Atılmalı",
+    "Sonradan yazılmalı",
+    "Lazım deyil",
+    "Verifikasiya sübutu kimi saxlanmalı"
+   ],
+   "a": 3,
+   "why": "Qeydlər izlənilməni və auditləri dəstəkləyir."
+  },
+  {
+   "part": 4,
+   "q": "Qəbulda izlənilmə adətən nə deməkdir?",
+   "o": [
+    "Materialı ərinti və ya partiya nömrələri və sertifikatlarla əlaqələndirmək",
+    "Yalnız qiymətləri sadalamaq",
+    "Qutuları saymaq",
+    "Yük maşınlarını çəkmək"
+   ],
+   "a": 0,
+   "why": "Ərinti və ya partiya nömrələri materialı sertifikatlara bağlayır."
+  },
+  {
+   "part": 5,
+   "q": "Hansı bənd xarici provayder performansının təhlilini tələb edir?",
+   "o": [
+    "7.5",
+    "9.1.3",
+    "5.2",
+    "6.3"
+   ],
+   "a": 1,
+   "why": "9.1.3-cü bənd təhlil və qiymətləndirməni əhatə edir."
+  },
+  {
+   "part": 5,
+   "q": "Təchizatçı qiymətləndirmə kartına adətən nələr daxildir?",
+   "o": [
+    "Yalnız hava",
+    "Yalnız direktorun rəyi",
+    "Çatdırılma, keyfiyyət və sənədləşdirmə performansı",
+    "Yalnız qablaşdırmanın rəngi"
+   ],
+   "a": 2,
+   "why": "Bunlar praktik göstəricilərdir."
+  },
+  {
+   "part": 5,
+   "q": "Təchizatçının düzəldici tədbir sorğusu nə vaxt bağlanır?",
+   "o": [
+    "Göndərildiyi anda",
+    "Hesab ödəndikdə",
+    "Heç vaxt",
+    "Səmərəlilik yoxlandıqdan sonra"
+   ],
+   "a": 3,
+   "why": "Bağlanma tədbirin işlədiyinə dair sübut tələb edir."
+  },
+  {
+   "part": 5,
+   "q": "Təchizatçının performansı zəifdirsə, yaxşı ilk addım nədir?",
+   "o": [
+    "Müzakirə edib təkmilləşdirmə planı razılaşdırmaq",
+    "Nəzərə almamaq",
+    "Məlumatları gizlətmək",
+    "İki qat sifariş vermək"
+   ],
+   "a": 0,
+   "why": "Erkən dialoq problemi həll edə bilər."
+  },
+  {
+   "part": 5,
+   "q": "Təkrarlanan zəif performansda eskalasiya nə ilə bitə bilər?",
+   "o": [
+    "Mükafat",
+    "Təsdiq olunmuş siyahıdan dayandırma və ya çıxarma",
+    "Daha böyük sifariş",
+    "Heç nə"
+   ],
+   "a": 1,
+   "why": "Ardıcıl eskalasiya addımları şirkəti qoruyur."
+  },
+  {
+   "part": 5,
+   "q": "Təchizatçıların inkişafı hansı prinsiplə bağlıdır?",
+   "o": [
+    "Yalnız liderlik",
+    "Yalnız müştəri yönümlülük",
+    "Münasibətlərin idarə edilməsi",
+    "Heç biri"
+   ],
+   "a": 2,
+   "why": "Təchizatçılarla münasibətləri idarə etmək dayanıqlı uğuru dəstəkləyir."
+  },
+  {
+   "part": 5,
+   "q": "Vaxtında çatdırılma göstəricisi necə hesablanır?",
+   "o": [
+    "Qiymətin çəkiyə bölünməsi",
+    "Zənglərin sayı",
+    "Həftənin günləri",
+    "Vaxtında çatdırılan sifarişlərin ümumi sifarişlərə bölünməsi"
+   ],
+   "a": 3,
+   "why": "O, çatdırılmanın etibarlılığını göstərir."
+  },
+  {
+   "part": 5,
+   "q": "Qiymətləndirmə kartlarını niyə təchizatçılarla bölüşmək lazımdır?",
+   "o": [
+    "Təkmilləşməni razılaşdırmaq və gözləntiləri müəyyən etmək üçün",
+    "Onları utandırmaq üçün",
+    "Auditlərdən qaçmaq üçün",
+    "Keyfiyyəti azaltmaq üçün"
+   ],
+   "a": 0,
+   "why": "Ortaq məlumat təkmilləşməni dəstəkləyir."
+  },
+  {
+   "part": 6,
+   "q": "Podratçılarda xüsusi proseslər niyə kritikdir?",
+   "o": [
+    "Onlar ucuzdur",
+    "Onların nəticələrini sonradan tam yoxlamaq olmur",
+    "Onlar könüllüdür",
+    "Onların qeydləri yoxdur"
+   ],
+   "a": 1,
+   "why": "Yoxlama məhdud olduqda prosesə nəzarət lazımdır."
+  },
+  {
+   "part": 6,
+   "q": "Qaynaq podratçısında nə yoxlanılmalıdır?",
+   "o": [
+    "Dəbilqələrin rəngi",
+    "Yük maşınlarının sayı",
+    "Təsdiq olunmuş prosedurlar və qaynaqçıların ixtisası",
+    "Sosial şəbəkələr"
+   ],
+   "a": 2,
+   "why": "Attestasiya olunmuş prosedurlar və qaynaqçılar vacibdir."
+  },
+  {
+   "part": 6,
+   "q": "Təchizatçının qiymətləndirilməsi üçün hansı qeydlər lazımdır?",
+   "o": [
+    "Heç biri",
+    "Yalnız hesab-fakturalar",
+    "Yalnız e-məktublar",
+    "Meyarlar, nəticələr və təsdiq qərarları"
+   ],
+   "a": 3,
+   "why": "8.4.1-ci bənd qiymətləndirmələr barədə sənədləşdirilmiş məlumat tələb edir."
+  },
+  {
+   "part": 6,
+   "q": "Hansı tipik audit tapıntısıdır?",
+   "o": [
+    "Təchizatçıların qiymətləndirildiyinə dair sübut yoxdur",
+    "Cari təsdiq olunmuş siyahı",
+    "Qeydlərin aparılması",
+    "Performansın təhlili"
+   ],
+   "a": 0,
+   "why": "Qiymətləndirmə sübutunun olmaması tez-tez rast gəlinir."
+  },
+  {
+   "part": 6,
+   "q": "Təchizat zəncirinin riski hansıdır?",
+   "o": [
+    "Alternativlərin tam siyahısı",
+    "Kritik mal üçün tək mənbə",
+    "Mütəmadi təhlillər",
+    "Aydın tələblər"
+   ],
+   "a": 1,
+   "why": "Tək mənbədən asılılıq fasiləsizliyə risk yaradır."
+  },
+  {
+   "part": 6,
+   "q": "Auditor təchizatçı uyğunsuzluğunu göstərməyi xahiş edir. Siz nəyi göstərirsiniz?",
+   "o": [
+    "Boş qovluğu",
+    "Qiymət siyahısını",
+    "Sorğunu, səbəbi, tədbiri və bağlanmanı",
+    "Təchizatçının şəklini"
+   ],
+   "a": 2,
+   "why": "Bütün dövrün olması gözlənilir."
+  },
+  {
+   "part": 6,
+   "q": "Təchizatçı nəzarətinin məqsədi nədir?",
+   "o": [
+    "Kağız işini artırmaq",
+    "Keyfiyyəti azaltmaq",
+    "Müştərilərdən qaçmaq",
+    "Kənardan təmin edilənin tələblərə cavab verməsini təmin etmək"
+   ],
+   "a": 3,
+   "why": "8.4-cü bənd kənardan təmin edilənlərin uyğunluğuna yönəlib."
+  }
+ ]
+}
