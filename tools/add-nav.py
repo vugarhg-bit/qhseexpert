@@ -4,9 +4,9 @@ into the header of every inner page. Idempotent. Run after any build: python3 to
 import re, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
 L = {
- "en": dict(home="Home", services="Services", training="Online Training & Certification", docs="ISO Document Packages", tenders="Tenders", plat="QHSE Platform", jobs="HSE Jobs", contact="Contact", news="HSE news", guides="Guides", about="About", kits="Template kits", toon="SafeToon", portal="Client portal", menu="Menu"),
- "ru": dict(home="Главная", services="Услуги", training="Онлайн-обучение и сертификация", docs="Пакеты документов ISO", tenders="Тендеры", plat="QHSE-платформа", jobs="Вакансии HSE", contact="Контакты", news="Новости", guides="Статьи", about="Обо мне", kits="Комплекты шаблонов", toon="SafeToon", portal="Кабинет клиента", menu="Меню"),
- "az": dict(home="Ana səhifə", services="Xidmətlər", training="Onlayn təlim və sertifikasiya", docs="ISO sənəd paketləri", tenders="Tenderlər", plat="QHSE Platforma", jobs="SƏTƏM vakansiyaları", contact="Əlaqə", news="Xəbərlər", guides="Bələdçilər", about="Haqqımda", kits="Şablon dəstləri", toon="SafeToon", portal="Müştəri kabineti", menu="Menyu"),
+ "en": dict(home="Home", services="Services", training="Online Training & Certification", docs="ISO Document Packages", tenders="Tenders", plat="QHSE Platform", jobs="HSE & Quality Jobs", contact="Contact", news="HSE news", guides="Guides", about="About", kits="Template kits", toon="SafeToon", portal="Client portal", menu="Menu"),
+ "ru": dict(home="Главная", services="Услуги", training="Онлайн-обучение и сертификация", docs="Пакеты документов ISO", tenders="Тендеры", plat="QHSE-платформа", jobs="Вакансии HSE и качества", contact="Контакты", news="Новости", guides="Статьи", about="Обо мне", kits="Комплекты шаблонов", toon="SafeToon", portal="Кабинет клиента", menu="Меню"),
+ "az": dict(home="Ana səhifə", services="Xidmətlər", training="Onlayn təlim və sertifikasiya", docs="ISO sənəd paketləri", tenders="Tenderlər", plat="QHSE Platforma", jobs="SƏTƏM və keyfiyyət vakansiyaları", contact="Əlaqə", news="Xəbərlər", guides="Bələdçilər", about="Haqqımda", kits="Şablon dəstləri", toon="SafeToon", portal="Müştəri kabineti", menu="Menyu"),
 }
 CSS = """<style id="qnav-css">
 header .w{position:relative}
@@ -20,13 +20,13 @@ header .qm .qd{position:absolute;right:0;top:52px;z-index:80;min-width:240px;pad
 header .qm .qd a{display:block;padding:13px 14px;min-height:44px;border-radius:10px;font-size:16px;font-weight:600;color:#e6ecf7!important}
 header .qm .qd a:hover{background:rgba(255,255,255,.09)}
 header .qm .qd a.mo{display:none}
-@media(max-width:900px){header .w{gap:8px}header .qn{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;order:5;flex-basis:100%;width:100%}header .qn>a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:4px 6px!important;border-radius:14px;font-size:13px!important;font-weight:700;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);white-space:normal;text-align:center;line-height:1.15}header .qm{order:4;margin-left:auto}header .qm .qd{right:0;left:auto;max-width:92vw}}
+@media(max-width:900px){header .w{gap:8px}header .qn{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;order:5;flex-basis:100%;width:100%}header .qn>a:first-child{display:none}header .qn>a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:4px 6px!important;border-radius:14px;font-size:13px!important;font-weight:700;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);white-space:normal;text-align:center;line-height:1.15}header .qm{order:4;margin-left:auto}header .qm .qd{right:0;left:auto;max-width:92vw}}
 </style>"""
 OLD = re.compile(r'<a href="(?:/(?:ru/|az/)?|/(?:ru/|az/)?#contact|/(?:ru/|az/)?(?:documents|news|guides)/)">[^<]*</a>')
 def block(lang):
     t = L[lang]; p = "" if lang == "en" else "/" + lang
-    main = [(p + "/", t["home"]), (p + "/#services", t["services"]), (p + "/tenders/", t["tenders"]), (p + "/documents/", t["docs"]), (p + "/#training", t["training"]), ("https://app.qhseexpert.com", t["plat"])]
-    more = [(p + "/#jobs", t["jobs"]), (p + "/#contact", t["contact"]), (p + "/news/", t["news"]), (p + "/guides/", t["guides"]), (p + "/#kits", t["kits"]), (p + "/#safetoon", t["toon"]), (p + "/portal/" if lang == "en" else "/portal/", t["portal"]), (p + "/#about", t["about"])]
+    main = [(p + "/", t["home"]), (p + "/#services", t["services"]), (p + "/tenders/", t["tenders"]), (p + "/documents/", t["docs"]), (p + "/#training", t["training"]), (p + "/jobs/", t["jobs"]), ("https://app.qhseexpert.com", t["plat"])]
+    more = [(p + "/", t["home"]), (p + "/#contact", t["contact"]), (p + "/news/", t["news"]), (p + "/guides/", t["guides"]), (p + "/#kits", t["kits"]), (p + "/#safetoon", t["toon"]), (p + "/portal/" if lang == "en" else "/portal/", t["portal"]), (p + "/#about", t["about"])]
     a = "".join(f'<a href="{h}">{x}</a>' for h, x in main)
     d = "".join(f'<a href="{h}">{x}</a>' for h, x in more)
     return f'<span class="qn">{a}</span><details class="qm"><summary aria-label="{t["menu"]}"><i></i><i></i><i></i></summary><div class="qd">{d}</div></details>'
