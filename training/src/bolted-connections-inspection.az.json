@@ -1,0 +1,1501 @@
+{
+ "slug": "bolted-connections-inspection",
+ "code": "QE-BOL-01",
+ "title": "Boltlu birləşmələrin yoxlanması",
+ "subtitle": "Komponentlər, yığım, öncədən gərginləşdirmə üsulları və qeydlər",
+ "summary": "Boltlu birləşmələrin növləri, bolt komponentləri və markalama, saxlanma və daşınma, yığım və uyğunlaşdırma, öncədən gərginləşdirmə üsulları, sıxmanın yoxlanması, qüsurlar və qeydlər.",
+ "duration": "2 saat 00 dəq",
+ "status": "New",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 3,
+  "4": 4,
+  "5": 4,
+  "6": 3
+ },
+ "certSoon": true,
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Boltlu birləşmələrin yoxlanması",
+   "sub": "Konstruksiya boltlamasını necə yoxlamaq olar: komponentlər, saxlanma, yığım, öncədən gərginləşdirmə üsulları və qeydlər",
+   "meta": "QHSE Expert · Kurs QE-BOL-01",
+   "notes": "Qrupu salamlayın. Boltu yalnız hissə ilə sıxılmış görənləri soruşun."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə edə biləcəksiniz",
+   "items": [
+    "Öncədən gərginləşdirilməyən və gərginləşdirilən birləşmələri fərqləndirmək",
+    "Bolt, qayka və şayba komponentlərini və onların markalamasını yoxlamaq",
+    "Saxlanma, daşınma və yığıma nəzarət etmək",
+    "EN 1090-2-nin öncədən gərginləşdirmə üsullarını təsvir etmək",
+    "Sıxmanı yoxlamaq və qeydlər aparmaq"
+   ],
+   "notes": "Məqsədləri ucadan oxuyun və qrupun nələri artıq bildiyini soruşun."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun xəritəsi",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Polad konstruksiyalarda boltlu birləşmələr",
+     "15 dəq"
+    ],
+    [
+     "2",
+     "Komponentlər və markalama",
+     "20 dəq"
+    ],
+    [
+     "3",
+     "Saxlanma və daşınma",
+     "15 dəq"
+    ],
+    [
+     "4",
+     "Yığım və uyğunlaşdırma",
+     "20 dəq"
+    ],
+    [
+     "5",
+     "Öncədən gərginləşdirmə və sıxma üsulları",
+     "25 dəq"
+    ],
+    [
+     "6",
+     "Yoxlama, qüsurlar və qeydlər",
+     "15 dəq"
+    ],
+    [
+     "İmtahan",
+     "20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Strukturu izah edin: altı hissə, hər biri biliyin yoxlanması ilə bitir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Polad konstruksiyalarda boltlu birləşmələr",
+   "num": "01",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "m1",
+   "layout": "statement",
+   "title": "Boltlu birləşmə ən zəif komponenti və son sıxma addımı qədər etibarlıdır",
+   "sub": "Boltlar, qaykalar və şaybalar düzgün sistemdən olmalı, yaxşı saxlanmalı, düzgün yığılmalı və təsdiq olunmuş üsulla sıxılmalıdır.",
+   "notes": "Bunu əsas mövzu kimi istifadə edin."
+  },
+  {
+   "id": "c2",
+   "layout": "cards",
+   "title": "Boltlar niyə istifadə olunur",
+   "cards": [
+    [
+     "Meydançada yığım",
+     "Meydançada qaynaqsız sürətli birləşdirmə"
+    ],
+    [
+     "Keyfiyyət",
+     "Nəzarət olunan sex və meydança şəraiti"
+    ],
+    [
+     "Yoxlama",
+     "Görünən və yoxlanıla bilən"
+    ],
+    [
+     "Təmir",
+     "Dəyişdirilə və ya sökülə bilər"
+    ]
+   ],
+   "notes": "Qaynaq və boltlama çox vaxt bir konstruksiyada birləşdirilir."
+  },
+  {
+   "id": "c3",
+   "layout": "cards",
+   "title": "Birləşmə növləri",
+   "cards": [
+    [
+     "Öncədən gərginləşdirilməyən",
+     "Adi sıxma ilə dayaq növü"
+    ],
+    [
+     "Öncədən gərginləşdirilən",
+     "Boltda nəzarət olunan dartılma"
+    ],
+    [
+     "Sürüşməyə davamlı",
+     "Səthlər arasındakı sürtünmə yükü daşıyır"
+    ],
+    [
+     "Dartılan",
+     "Boltlar dartılma ilə yüklənir"
+    ]
+   ],
+   "notes": "Layihə hər birləşmə üçün hansı növün istifadə olunduğunu göstərir."
+  },
+  {
+   "id": "b4",
+   "layout": "bullets",
+   "title": "Öncədən gərginləşdirmə niyə istifadə olunur",
+   "items": [
+    "Sürüşməyə davamlı birləşmələrdə yük altında sürüşmənin qarşısını alır",
+    "Dartılan birləşmələrdə yorulma müqavimətini artırır",
+    "Vibrasiya altında boşalmanı azaldır",
+    "Nəzarət olunan sıxma və yoxlamalar tələb edir",
+    "Layihədə göstərilən yerdə tələb olunur"
+   ],
+   "notes": "Öncədən gərginləşdirilmiş birləşmələr əlavə yoxlama səyi tələb edir."
+  },
+  {
+   "id": "t5",
+   "layout": "table",
+   "title": "Müvafiq standartlar (nümunələr)",
+   "head": [
+    "Standart",
+    "Mövzu"
+   ],
+   "rows": [
+    [
+     "EN 1090-2",
+     "Boltlama daxil icra tələbləri"
+    ],
+    [
+     "EN 14399 seriyası",
+     "Öncədən gərginləşdirmə üçün yüksək möhkəmlikli konstruksiya bolt yığımları"
+    ],
+    [
+     "EN 15048 seriyası",
+     "Öncədən gərginləşdirilməyən konstruksiya bolt yığımları"
+    ],
+    [
+     "ISO 898-1",
+     "Bərkidicilərin, boltların mexaniki xassələri"
+    ],
+    [
+     "EN 1993-1-8",
+     "Birləşmələrin layihələndirilməsi (Eurocode 3)"
+    ]
+   ],
+   "notes": "Layihə spesifikasiyasında göstərilən nəşrlərdən istifadə edin."
+  },
+  {
+   "id": "b6",
+   "layout": "bullets",
+   "title": "Məsuliyyətlər",
+   "items": [
+    "Layihəçi: növ, sinif, gərginləşdirmə və səth tələbləri",
+    "İstehsalçı: yığım, sıxma və yoxlama",
+    "İnspektor: komponentləri, üsulu və qeydləri yoxlayır",
+    "Təchizatçı: sertifikatlı düzgün məhsullar",
+    "Meydança qrupu: prosedurlara əməl edir və komponentləri qoruyur"
+   ],
+   "notes": "Aydın məsuliyyət boşluqların qarşısını alır."
+  },
+  {
+   "id": "b7",
+   "layout": "bullets",
+   "title": "Boltlamanın yoxlanması üçün sənədlər",
+   "items": [
+    "Rəsmlər və birləşmə detalları",
+    "Layihə spesifikasiyası və icra sinfi",
+    "Boltlama prosedurası və sıxma üsulunun təsviri",
+    "Komponent sertifikatları və partiya siyahıları",
+    "Alətlərin kalibrləmə qeydləri"
+   ],
+   "notes": "Başlamazdan əvvəl onları yoxlayın."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 1",
+   "q": "Bəzi birləşmələr niyə öncədən gərginləşdirilir?",
+   "a": "Layihənin tələb etdiyi kimi sürüşmənin qarşısını almaq, yorulma müqavimətini artırmaq və boşalmaya qarşı durmaq üçün.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Komponentlər və markalama",
+   "num": "02",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c8",
+   "layout": "cards",
+   "title": "Bolt yığımının hissələri",
+   "cards": [
+    [
+     "Bolt",
+     "Başlıq və yivli gövdə"
+    ],
+    [
+     "Qayka",
+     "Uyğun möhkəmlik sinfi"
+    ],
+    [
+     "Şaybalar",
+     "Sistemin tələb etdiyi kimi istifadə olunur"
+    ],
+    [
+     "Sistem",
+     "Komponentlər sınaqdan keçib və gərginləşdirmə üçün komplekt kimi verilir"
+    ]
+   ],
+   "notes": "Öncədən gərginləşdirmə üçün eyni yığım sistemi və partiyadan komponentlər istifadə edin."
+  },
+  {
+   "id": "b9",
+   "layout": "bullets",
+   "title": "Möhkəmlik sinifləri",
+   "items": [
+    "8.8 və 10.9 siniflər geniş yayılmış konstruksiya bolt siniflərdir",
+    "Birinci rəqəm dartılma möhkəmliyi, ikincisi axma nisbəti ilə bağlıdır",
+    "10.9 sinfi öncədən gərginləşdirilən birləşmələr üçün adi seçimdir",
+    "Qaykaların uyğun sinfi var, məsələn 8 və ya 10",
+    "Standart icazə verməyincə siniflərin qarışdırılması olmaz"
+   ],
+   "notes": "Mənbə: möhkəmlik sinfi markalamasının mənası üçün ISO 898-1."
+  },
+  {
+   "id": "c10",
+   "layout": "cards",
+   "title": "Komponentlərdə markalama",
+   "cards": [
+    [
+     "Bolt başlığı",
+     "İstehsalçının işarəsi və möhkəmlik sinfi"
+    ],
+    [
+     "Qayka",
+     "İstehsalçının işarəsi və sinif"
+    ],
+    [
+     "Gərginləşdirmə yığımları",
+     "Sistem identifikasiyası ilə markalanır, məsələn HR və ya HV"
+    ],
+    [
+     "Qablaşdırma",
+     "Partiya və sistemlə etiket"
+    ]
+   ],
+   "notes": "İşarələri yalnız qutuda yox, real məmulatlarda yoxlayın."
+  },
+  {
+   "id": "b11",
+   "layout": "bullets",
+   "title": "Öncədən gərginləşdirmə sistemi növləri",
+   "items": [
+    "HR sistemi: yüksək möhkəmlikli, 8.8 və ya 10.9 sinifli boltlar (EN 14399-3)",
+    "HV sistemi: bərk şayba, 10.9 sinfi (EN 14399-4)",
+    "HRC sistemi: burulma momenti ilə kəsilmə nəzarəti (EN 14399-10)",
+    "HRD: birbaşa dartılma göstəricisi sistemi (EN 14399-9)",
+    "Hər sistem üçün EN 14399-un müvafiq hissəsini yoxlayın"
+   ],
+   "notes": "Sistemləri qarışdırmayın. Təchizatçıya və prosedura əməl edin."
+  },
+  {
+   "id": "c12",
+   "layout": "cards",
+   "title": "Yığımların sertifikatlaşdırılması",
+   "cards": [
+    [
+     "İstehsalçı",
+     "Standarta uyğunluğu bəyan edir"
+    ],
+    [
+     "Partiya",
+     "Partiya nömrəsi ilə izlənilir"
+    ],
+    [
+     "Sınaq məlumatları",
+     "Gərginləşdirmə yığımları üçün k-sinfi daxildir"
+    ],
+    [
+     "Sənədlər",
+     "Sertifikat və ya uyğunluq bəyannaməsi"
+    ]
+   ],
+   "notes": "Sənədləri işdə istifadə olunan partiya ilə birlikdə saxlayın."
+  },
+  {
+   "id": "b13",
+   "layout": "bullets",
+   "title": "K-sinfi qısaca",
+   "items": [
+    "k-sinfi yığımın sürtünmə davranışını təsvir edir",
+    "K0, K1 və K2 sinifləri EN 14399-da müəyyən edilib",
+    "Təchizatçı sinfi və qiymətləri bəyan edir",
+    "Sıxma momenti bəyan edilmiş qiymətlərə əsaslanır",
+    "Sinif olmadan moment ilə sıxmanı əsaslandırmaq olmaz"
+   ],
+   "notes": "k-sinfi moment və kombinə üsullar üçün vacibdir."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 2",
+   "q": "Öncədən gərginləşdirmə komponentləri niyə eyni yığım sistemindən və partiyadan olmalıdır?",
+   "a": "Çünki onlar komplekt kimi sınaqdan keçir və bəyan edilir, onların sürtünmə davranışı isə sıxma üsulunun əsasıdır.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Saxlanma və daşınma",
+   "num": "03",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "m14",
+   "layout": "statement",
+   "title": "Pas, kir və itirilmiş yağlama boltun necə sıxıldığını dəyişir",
+   "sub": "Gərginləşdirmə yığımları istifadəyə qədər qablaşdırmada qalmalı və hava şəraiti və çirklənmədən qorunmalıdır.",
+   "notes": "Giriş nəzarəti kursuna əlaqə."
+  },
+  {
+   "id": "b15",
+   "layout": "bullets",
+   "title": "Saxlanma qaydaları",
+   "items": [
+    "Lazım olana qədər orijinal qablaşdırmada saxlayın",
+    "Quru, yerdən yuxarı və havadan qorunmuş saxlayın",
+    "Partiya və sistemləri aydın ayırın",
+    "Müxtəlif partiyaların komponentlərini qarışdırmayın",
+    "Sənədləri partiya ilə birlikdə saxlayın"
+   ],
+   "notes": "Təchizatçının təlimatına əməl edin."
+  },
+  {
+   "id": "c16",
+   "layout": "cards",
+   "title": "Komponentlərin vəziyyəti",
+   "cards": [
+    [
+     "Səth",
+     "Güclü pas və zədə yoxdur"
+    ],
+    [
+     "Yivlər",
+     "Təmiz və zədəsiz"
+    ],
+    [
+     "Yağlama",
+     "Verildiyi kimi; yumayın və əlavə etməyin"
+    ],
+    [
+     "Çirklənmə",
+     "Kir, boya və qaynaq sıçrayışı yoxdur"
+    ]
+   ],
+   "notes": "Zədələnmiş və ya çirklənmiş komponentlər gərginləşdirmə üçün istifadə olunmamalıdır."
+  },
+  {
+   "id": "b17",
+   "layout": "bullets",
+   "title": "Meydançada daşınma",
+   "items": [
+    "Növbə üçün yalnız lazım olanı götürün",
+    "Yağış və kirdən qoruyan qablardan istifadə edin",
+    "İstifadə olunmayanları düzgün qablaşdırmada anbara qaytarın",
+    "Qaydalar icazə vermirsə, gərginləşdirilmiş boltları təkrar istifadə etməyin",
+    "İstifadə olunan partiyanın qeydini aparın"
+   ],
+   "notes": "Meydançada qarışıqlıq adidir. Qabları etiketləyin."
+  },
+  {
+   "id": "b18",
+   "layout": "bullets",
+   "title": "Boltların təkrar istifadəsi",
+   "items": [
+    "Tam gərginləşdirilmiş boltlar adətən təkrar istifadə olunmur",
+    "Gərginləşdirilməyənlər qaydalar icazə verirsə təkrar istifadə oluna bilər",
+    "EN 1090-2 və layihə spesifikasiyasını yoxlayın",
+    "Zədələnmiş və ya deformasiya olunmuş komponentlər dəyişdirilir",
+    "Hər hansı kənarlaşmanı qeyd edin"
+   ],
+   "notes": "Şübhə varsa, dəyişdirin."
+  },
+  {
+   "id": "c19",
+   "layout": "cards",
+   "title": "Yığımdan əvvəl",
+   "cards": [
+    [
+     "Sənədlər",
+     "Partiya sertifikatı və k-sinfi əlçatandır"
+    ],
+    [
+     "Komponentlər",
+     "Düzgün sistem, sinif və ölçü"
+    ],
+    [
+     "Alətlər",
+     "Kalibrlənmiş sıxma alətləri"
+    ],
+    [
+     "Səth",
+     "Təmas səthləri spesifikasiyaya görə"
+    ]
+   ],
+   "notes": "Bunları iş başlamazdan əvvəl yoxlayın."
+  },
+  {
+   "id": "b20",
+   "layout": "bullets",
+   "title": "Saxlanma və daşınmada tipik xətalar",
+   "items": [
+    "Komponentlər açıq qutularda çöldə qalıb",
+    "Bolt partiyaları eyni qabda qarışdırılıb",
+    "Təsdiqsiz təmizləmə və ya yenidən yağlama",
+    "Birləşmədə partiya qeydi yoxdur",
+    "Paslı və ya çirklənmiş boltlardan istifadə"
+   ],
+   "notes": "Təcrübədən nümunə paylaşın."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 3",
+   "q": "Gərginləşdirmə komponentləri istifadədən əvvəl yuyulub yenidən yağlanmalıdırmı?",
+   "a": "Xeyr, təsdiqsiz yox. Yağlama vəziyyəti sınaqdan keçmiş sistemin bir hissəsidir.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Yığım və uyğunlaşdırma",
+   "num": "04",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "s21",
+   "layout": "steps",
+   "title": "Tipik yığım ardıcıllığı",
+   "steps": [
+    [
+     "Hazırlıq",
+     "Uyğunlaşmanı, səthləri və dəlikləri yoxlayın"
+    ],
+    [
+     "Yerləşdirmə",
+     "Bolt, şayba və qaykaları düzgün qoyun"
+    ],
+    [
+     "Sıx təmas",
+     "Qatları ilkin sıxma ilə təmasa gətirin"
+    ],
+    [
+     "Sıxma",
+     "Göstərilən üsulla yekun sıxma"
+    ]
+   ],
+   "notes": "Üsul təsvirinə əməl edin. Gərginləşdirilən birləşmələr üçün sıx təmas mərhələsini buraxmayın."
+  },
+  {
+   "id": "c22",
+   "layout": "cards",
+   "title": "Dəliklər və uyğunlaşdırma",
+   "cards": [
+    [
+     "Dəlik ölçüsü",
+     "Spesifikasiyaya görə nominal boşluqlu dəliklər"
+    ],
+    [
+     "Düzülmə",
+     "Dəliklər zorlamadan düzülüb"
+    ],
+    [
+     "Çapaq",
+     "Qatlar sıx otursun deyə çıxarılıb"
+    ],
+    [
+     "Boşluqlar",
+     "İcazə verilən hədlər daxilində"
+    ]
+   ],
+   "notes": "Təsdiqsiz dəlikləri genişləndirməyin və ya zorla düzməyin."
+  },
+  {
+   "id": "b23",
+   "layout": "bullets",
+   "title": "Şaybalar və istiqamət",
+   "items": [
+    "Sistemin tələb etdiyi yerdə şaybalardan istifadə edin",
+    "Şaybaları fırladılan hissənin altına qoyun",
+    "Standartda göstərildiyi kimi faska və ya tərəf istiqaməti",
+    "Qaykadan sonra yivlərin düzgün sayı görünür",
+    "Rəsm və prosedurla yoxlayın"
+   ],
+   "notes": "Detallar sistemə görə fərqlənir; standarta əməl edin."
+  },
+  {
+   "id": "b24",
+   "layout": "bullets",
+   "title": "Sürüşməyə davamlı birləşmələr üçün təmas səthləri",
+   "items": [
+    "Layihədəki sürüşmə əmsalına uyğun səth işlənməsi",
+    "Yağ, kir və boş pasdan təmiz",
+    "Örtük istifadə olunursa, sınaqdan keçmiş növ olmalıdır",
+    "Göstərilməyibsə təmas sahəsini boyamayın",
+    "Səth işlənməsini qeyd edin"
+   ],
+   "notes": "Sürüşməyə davamlı birləşmələr səthin vəziyyətindən asılıdır."
+  },
+  {
+   "id": "b25",
+   "layout": "bullets",
+   "title": "Sıxma ardıcıllığı",
+   "items": [
+    "Birləşmənin ən sərt hissəsindən başlayın",
+    "Sərbəst kənarlara doğru işləyin",
+    "Üsulun dediyi kimi mərhələlərlə sıxın",
+    "Yekun qiymətə çatmaq üçün ardıcıllığı təkrarlayın",
+    "Buraxmamaq və təkrarlamamaq üçün bitmiş boltları markalayın"
+   ],
+   "notes": "Üsulun təsvirində ardıcıllıq göstərilir."
+  },
+  {
+   "id": "c26",
+   "layout": "cards",
+   "title": "Sıxma alətləri",
+   "cards": [
+    [
+     "Moment açarı",
+     "Kalibrlənmiş əl və ya mexaniki"
+    ],
+    [
+     "Zərbəli alətlər",
+     "Yalnız icazə verilən yerdə sıx təmas üçün"
+    ],
+    [
+     "Xüsusi alətlər",
+     "HRC üçün kəsmə açarı, DTI üçün kalibrlənmiş ölçənlər"
+    ],
+    [
+     "Kalibrləmə",
+     "Tələb olunan fasilələrlə yoxlanılır"
+    ]
+   ],
+   "notes": "Kalibrlənmiş alətlərdən istifadə edin və kalibrləməni qeyd edin."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 4",
+   "q": "Yekun sıxmadan əvvəl sıx təmas mərhələsi niyə istifadə olunur?",
+   "a": "Qatları sıx təmasa gətirmək ki, yekun sıxma nəzərdə tutulan gərginliyi versin.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Öncədən gərginləşdirmə və sıxma üsulları",
+   "num": "05",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "t27",
+   "layout": "table",
+   "title": "EN 1090-2-də üsullar",
+   "head": [
+    "Üsul",
+    "Prinsip"
+   ],
+   "rows": [
+    [
+     "Moment üsulu",
+     "k-sinfinə əsaslanan hesablanmış momentə qədər sıxmaq"
+    ],
+    [
+     "Kombinə üsul",
+     "Birinci qiymətə qədər moment, sonra əlavə dönmə bucağı"
+    ],
+    [
+     "HRC üsulu",
+     "Momentdə kəsilən yivli xüsusi bolt"
+    ],
+    [
+     "DTI üsulu",
+     "Birbaşa dartılma göstəricisi şaybası gərginliyi göstərir"
+    ]
+   ],
+   "notes": "Mənbə: EN 1090-2-nin öncədən gərginləşdirilmiş boltlama bölməsi. Həmişə layihə spesifikasiyasındakı üsula əməl edin."
+  },
+  {
+   "id": "c28",
+   "layout": "cards",
+   "title": "Moment üsulu",
+   "cards": [
+    [
+     "Prinsip",
+     "Moment sürtünmə vasitəsilə gərginliklə bağlıdır"
+    ],
+    [
+     "Lazımdır",
+     "k-sinfi və kalibrlənmiş moment açarı"
+    ],
+    [
+     "Zəiflik",
+     "Sürtünmənin səpələnməsi gərginliyə təsir edir"
+    ],
+    [
+     "Nəzarət",
+     "Kalibrləmə və göstərilmiş sıxma prosedurası"
+    ]
+   ],
+   "notes": "Yalnız moment üsulu üçün bəyan edilmiş yığımlarla istifadə edin."
+  },
+  {
+   "id": "c29",
+   "layout": "cards",
+   "title": "Kombinə üsul",
+   "cards": [
+    [
+     "Mərhələ 1",
+     "Qatları oturtmaq üçün birinci momentə qədər sıxın"
+    ],
+    [
+     "Mərhələ 2",
+     "Müəyyən edilmiş dönmə bucağını əlavə edin"
+    ],
+    [
+     "Nəticə",
+     "Gərginlik sürtünmədən daha az təsirlənir"
+    ],
+    [
+     "Nəzarət",
+     "Mövqeyi işarələyin və bucağı yoxlayın"
+    ]
+   ],
+   "notes": "Qiymətlər standartdan və birləşmə üçün üsul təsvirindən götürülür."
+  },
+  {
+   "id": "c30",
+   "layout": "cards",
+   "title": "HRC üsulu",
+   "cards": [
+    [
+     "Bolt",
+     "Müəyyən momentdə kəsilən yivli ucluq"
+    ],
+    [
+     "Alət",
+     "Xüsusi kəsmə açarı"
+    ],
+    [
+     "Yoxlama",
+     "Hər boltda yivli ucluq kəsilib"
+    ],
+    [
+     "Qeydlər",
+     "Partiya və alətə nəzarət"
+    ]
+   ],
+   "notes": "HRC boltları EN 14399-10-a aiddir və sistem kimi istifadə olunmalıdır."
+  },
+  {
+   "id": "c31",
+   "layout": "cards",
+   "title": "DTI üsulu",
+   "cards": [
+    [
+     "Şayba",
+     "Çıxıntıları olan birbaşa dartılma göstəricisi"
+    ],
+    [
+     "Prinsip",
+     "Bolt dartılması artdıqca çıxıntılar yastılaşır"
+    ],
+    [
+     "Yoxlama",
+     "Yoxlayıcı lent ilə boşluq ölçməsi"
+    ],
+    [
+     "Nəzarət",
+     "Ölçəndən və standartın verdiyi qəbul qaydasından istifadə edin"
+    ]
+   ],
+   "notes": "Təchizatçının təlimatına və standarta əməl edin."
+  },
+  {
+   "id": "b32",
+   "layout": "bullets",
+   "title": "Üsulun seçilməsi və idarə olunması",
+   "items": [
+    "Layihə icazə verilən üsulları göstərir",
+    "Üsul verilmiş komponentlərə uyğun olmalıdır",
+    "Üsul təsviri qiymətləri və ardıcıllığı göstərir",
+    "Tələb olunduqda pilot sınaq və ya sınaq birləşməsi",
+    "Üsulu təlim keçmiş heyət tətbiq edir"
+   ],
+   "notes": "Komponentlərə uyğun olmayan üsul tez-tez rast gəlinən xətadır."
+  },
+  {
+   "id": "b33",
+   "layout": "bullets",
+   "title": "Nə etməməli",
+   "items": [
+    "Yalnız hissə və ya təcrübə ilə sıxmaq",
+    "İcazə verilmədikcə yekun sıxma üçün zərbəli açarlardan istifadə etmək",
+    "Təsdiqsiz eyni birləşmədə üsulları qarışdırmaq",
+    "Artıq tam gərginləşdirilmiş boltları yenidən sıxmaq",
+    "Kalibrlənməmiş alətlərdən istifadə etmək"
+   ],
+   "notes": "Çox nasazlıqlar doğaçlama sıxmadan başlayır."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 5",
+   "q": "EN 1090-2-də dörd öncədən gərginləşdirmə üsulunu adlandırın.",
+   "a": "Moment, kombinə, HRC və DTI üsulları.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Yoxlama, qüsurlar və qeydlər",
+   "num": "06",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "s34",
+   "layout": "steps",
+   "title": "Boltlu birləşmələrin yoxlanması",
+   "steps": [
+    [
+     "Əvvəl",
+     "Komponentləri, sənədləri və alətləri yoxlayın"
+    ],
+    [
+     "Zamanı",
+     "Üsula və ardıcıllığa nəzarət edin"
+    ],
+    [
+     "Sonra",
+     "İşarələri, boşluqları və ya kəsilmiş yivli ucluqları yoxlayın"
+    ],
+    [
+     "Qeyd",
+     "Nəticə və kənarlaşmaları sənədləşdirin"
+    ]
+   ],
+   "notes": "Spesifikasiyanın tələb etdiyi kimi nümunəni və ya bütün birləşmələri yoxlayın."
+  },
+  {
+   "id": "b35",
+   "layout": "bullets",
+   "title": "Vizual yoxlama",
+   "items": [
+    "Bütün boltlar yerindədir, düzgün ölçü və sinifdə",
+    "Şayba və qaykalar düzgün və istiqamətlidir",
+    "Yiv çıxıntısı kifayətdir",
+    "İşarələr boltların sıxıldığını göstərir",
+    "Zədələnmiş və ya deformasiya olunmuş komponent və ya qat yoxdur"
+   ],
+   "notes": "Vizual yoxlama hər birləşmədə ilk yoxlamadır."
+  },
+  {
+   "id": "b36",
+   "layout": "bullets",
+   "title": "Moment və bucağın yoxlanması",
+   "items": [
+    "Moment yoxlamaları üsul təsvirinə əməl edir",
+    "Göstərilən prosedurla kalibrlənmiş açardan istifadə edin",
+    "Göstərilməyibsə, yoxlama zamanı boltları yenidən sıxmayın",
+    "Kombinə üsul: dönmə bucağı işarələrini yoxlayın",
+    "Göstəriciləri və qəbulu qeyd edin"
+   ],
+   "notes": "Standart gərginləşdirilmiş birləşmələrin yoxlanmasını göstərir."
+  },
+  {
+   "id": "c37",
+   "layout": "cards",
+   "title": "Boltlu birləşmələrdə aşkarlanan qüsurlar",
+   "cards": [
+    [
+     "Çatışmayan hissələr",
+     "Şayba yoxdur və ya yanlışdır"
+    ],
+    [
+     "Yanlış komponent",
+     "Yanlış sinif və ya sistem"
+    ],
+    [
+     "Az sıxma",
+     "Gərginləşdirmənin sübutu yoxdur"
+    ],
+    [
+     "Zədə",
+     "Pas, çapaq, deformasiya olunmuş qatlar"
+    ]
+   ],
+   "notes": "Uyğunsuzluq hesabatı verin və təmiri razılaşdırın."
+  },
+  {
+   "id": "b38",
+   "layout": "bullets",
+   "title": "Düzəldici tədbirlər",
+   "items": [
+    "Zədələnmiş və ya yanlış komponentləri dəyişdirin",
+    "İcazə verilən yerdə üsulla yenidən sıxın",
+    "Düzəlişdən sonra yenidən yoxlayın",
+    "Səbəbi araşdırın: təlim, alətlər və ya prosedur",
+    "Düzəlişin qeydini saxlayın"
+   ],
+   "notes": "Qüsurları gizlətməyin. Qeyd edin və düzəldin."
+  },
+  {
+   "id": "t39",
+   "layout": "table",
+   "title": "Boltlamanın yoxlama qeydi (nümunə)",
+   "head": [
+    "Element",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Birləşmə nömrəsi",
+     ""
+    ],
+    [
+     "Komponent sistemi və partiya",
+     ""
+    ],
+    [
+     "Üsul",
+     ""
+    ],
+    [
+     "Alət ID və kalibrləmə",
+     ""
+    ],
+    [
+     "İnspektor və tarix",
+     ""
+    ],
+    [
+     "Nəticə",
+     ""
+    ]
+   ],
+   "notes": "ITP-nin tələb etdiyi kimi hər birləşmə və ya qrup üçün doldurun."
+  },
+  {
+   "id": "c40",
+   "layout": "cards",
+   "title": "Saxlanılacaq qeydlər",
+   "cards": [
+    [
+     "Komponent sənədləri",
+     "Partiya, sertifikat, k-sinfi"
+    ],
+    [
+     "Üsul təsviri",
+     "Təsdiq olunmuş prosedur"
+    ],
+    [
+     "Alət qeydləri",
+     "Kalibrləmə və qulluq"
+    ],
+    [
+     "Yoxlama hesabatları",
+     "Birləşmə nəticələri və NCR"
+    ]
+   ],
+   "notes": "Onları konstruksiyanın yekun dosyesinə daxil edin."
+  },
+  {
+   "id": "m41",
+   "layout": "statement",
+   "title": "Etibarlı boltlu birləşmə inamla yox, sənədlər, işarələr və ölçülmüş nəticələrlə sübut olunur",
+   "sub": "Sistemi yoxlayın, üsula nəzarət edin, hər birləşməni yoxlayın və qeydlər aparın.",
+   "notes": "Kursu yekunlaşdırın."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 6",
+   "q": "Boltlarda heç bir sıxma sübutu olmadıqda nə etməlisiniz?",
+   "a": "Uyğunsuzluq verin, göstərilən üsulla sıxdırın və ya dəyişdirin, sonra yenidən yoxlayın və qeyd edin.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Yadda saxlamalı on qayda",
+   "items": [
+    "Layihənin tələb etdiyi sistem və sinifdən istifadə edin",
+    "Çatdırılmada işarələri və sertifikatları yoxlayın",
+    "Qablaşdırmada, quru və partiya üzrə ayrılmış saxlayın",
+    "Yağlamanı verildiyi kimi saxlayın",
+    "Yığımdan əvvəl dəlik, səth və şaybaları yoxlayın",
+    "Əvvəlcə sıx təmas, sonra göstərilən üsul",
+    "Yalnız kalibrlənmiş alətlərdən istifadə edin",
+    "Heç vaxt hissə ilə sıxmayın",
+    "Hər birləşməni yoxlayın və nəticəni işarələyin",
+    "Partiya, alət və nəticələri qeyd edin"
+   ],
+   "notes": "Qaydaları birlikdə oxuyun."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Yaxşı boltlama nəzarət olunan boltlamadır",
+   "sub": "Düzgün komponentlər, düzgün üsul, kalibrlənmiş alətlər və tam qeydlər.",
+   "notes": "Kursu yekunlaşdırın və qrupa imtahanı xatırladın."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik",
+   "sub": "«İmtahan» bölməsini açın və 20 suallıq testi verin. Keçmək üçün 80% lazımdır.",
+   "notes": "Qrupa imtahanı və tamamlama sertifikatını xatırladın."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "Öncədən gərginləşdirilmiş birləşmələr nə üçün istifadə olunur?",
+   "o": [
+    "Sürüşmənin qarşısını almaq, boşalma və ya yorulmaya qarşı durmaq üçün",
+    "Daha gözəl görünmək üçün",
+    "Yalnız polada qənaət üçün",
+    "Yoxlamadan qaçmaq üçün"
+   ],
+   "a": 0,
+   "why": "Gərginləşdirmə nəzarət olunan sıxılma verir."
+  },
+  {
+   "part": 1,
+   "q": "Boltlu birləşmənin növünü kim müəyyən edir?",
+   "o": [
+    "Kuryer",
+    "Layihəçi",
+    "Təchizatçının sürücüsü",
+    "Ziyarətçi"
+   ],
+   "a": 1,
+   "why": "Layihə birləşmə növünü müəyyən edir."
+  },
+  {
+   "part": 1,
+   "q": "EN 14399 nəyə aiddir?",
+   "o": [
+    "Boyaya",
+    "Qaynaq prosedurasına",
+    "Öncədən gərginləşdirmə üçün yüksək möhkəmlikli konstruksiya bolt yığımlarına",
+    "DOS-a"
+   ],
+   "a": 2,
+   "why": "O, gərginləşdirmə yığımlarını əhatə edir."
+  },
+  {
+   "part": 1,
+   "q": "EN 1090-2 nəyi əhatə edir?",
+   "o": [
+    "Yalnız boyanı",
+    "Yalnız alüminiumu",
+    "Yalnız layihələndirməni",
+    "Boltlama daxil polad konstruksiyaların icrasını"
+   ],
+   "a": 3,
+   "why": "O, icra tələblərini müəyyən edir."
+  },
+  {
+   "part": 1,
+   "q": "Sürüşməyə davamlı birləşmələr nədən asılıdır?",
+   "o": [
+    "Hazırlanmış səthlər arasındakı sürtünmədən",
+    "Yalnız boyanın rəngindən",
+    "Şaybanın rəngindən",
+    "Şansdan"
+   ],
+   "a": 0,
+   "why": "Yükü sürtünmə daşıyır."
+  },
+  {
+   "part": 1,
+   "q": "Sıxma üsulunu hansı sənəd göstərir?",
+   "o": [
+    "Faktura",
+    "Üsulun təsviri",
+    "Broşür",
+    "Qaimə"
+   ],
+   "a": 1,
+   "why": "Prosedur üsulu müəyyən edir."
+  },
+  {
+   "part": 1,
+   "q": "Boltların mexaniki xassələrini hansı standart əhatə edir?",
+   "o": [
+    "ISO 9001",
+    "ISO 3834",
+    "ISO 898-1",
+    "ISO 8501"
+   ],
+   "a": 2,
+   "why": "ISO 898-1 möhkəmlik siniflərini müəyyən edir."
+  },
+  {
+   "part": 2,
+   "q": "Geniş yayılmış konstruksiya bolt möhkəmlik sinifləri hansılardır?",
+   "o": [
+    "1.1 və 2.2",
+    "Yalnız 99.9",
+    "0.5",
+    "8.8 və 10.9"
+   ],
+   "a": 3,
+   "why": "Bunlar tipik konstruksiya siniflərdir."
+  },
+  {
+   "part": 2,
+   "q": "Öncədən gərginləşdirilən birləşmələr üçün adi sinif hansıdır?",
+   "o": [
+    "10.9 (və ya sistemin icazə verdiyi yerdə 8.8)",
+    "Yalnız 4.6",
+    "İstənilən",
+    "Sinifsiz"
+   ],
+   "a": 0,
+   "why": "Yüksək möhkəmlikli siniflər istifadə olunur."
+  },
+  {
+   "part": 2,
+   "q": "Bolt başlıqlarındakı markalama nəyi göstərir?",
+   "o": [
+    "Qiymət",
+    "İstehsalçı və möhkəmlik sinfi",
+    "Çatdırılma tarixi",
+    "Boyanın rəngi"
+   ],
+   "a": 1,
+   "why": "İşarələr mənbəni və sinfi müəyyən edir."
+  },
+  {
+   "part": 2,
+   "q": "k-sinfi nəyi təsvir edir?",
+   "o": [
+    "Rəngi",
+    "Uzunluğu",
+    "Yığımın sürtünmə davranışını",
+    "Xərci"
+   ],
+   "a": 2,
+   "why": "O, moment ilə sıxma üçün vacibdir."
+  },
+  {
+   "part": 2,
+   "q": "HRC boltları nə qədər sıxılır?",
+   "o": [
+    "Cırıldayana qədər",
+    "Qızarana qədər",
+    "İsti olana qədər",
+    "Yivli ucluq kəsilənə qədər"
+   ],
+   "a": 3,
+   "why": "Yivli ucluq momentə çatıldığını göstərir."
+  },
+  {
+   "part": 2,
+   "q": "Müxtəlif sistemlərin bolt və qaykalarını qarışdırmaq:",
+   "o": [
+    "Gərginləşdirmə yığımları üçün yolverilməzdir",
+    "Həmişə normaldır",
+    "Tövsiyə olunur",
+    "Tələb olunur"
+   ],
+   "a": 0,
+   "why": "Sistemlər komplekt kimi sınaqdan keçir."
+  },
+  {
+   "part": 2,
+   "q": "Gərginləşdirmə yığımlarının partiya sertifikatlarına nə daxil olmalıdır?",
+   "o": [
+    "Yalnız qiymət",
+    "Sistem və k-sinfi məlumatları",
+    "Yalnız rəng",
+    "Heç nə"
+   ],
+   "a": 1,
+   "why": "Məlumatlar üsulu dəstəkləyir."
+  },
+  {
+   "part": 3,
+   "q": "Gərginləşdirmə komponentləri necə saxlanmalıdır?",
+   "o": [
+    "Yağışda çöldə",
+    "Yerdə səpələnmiş",
+    "Orijinal qablaşdırmada, quru və qorunmuş",
+    "Digər partiyalarla qarışıq"
+   ],
+   "a": 2,
+   "why": "Vəziyyət sıxmaya təsir edir."
+  },
+  {
+   "part": 3,
+   "q": "İstifadədən əvvəl yağlamanı yumaq lazımdırmı?",
+   "o": [
+    "Bəli, həmişə",
+    "Bəli, benzinlə",
+    "Fərqi yoxdur",
+    "Xeyr, təsdiqsiz yox"
+   ],
+   "a": 3,
+   "why": "Yağlama sınaqdan keçmiş sistemin bir hissəsidir."
+  },
+  {
+   "part": 3,
+   "q": "Güclü paslı boltlar:",
+   "o": [
+    "Gərginləşdirmə üçün istifadə olunmamalıdır",
+    "Yenə də istifadə olunur",
+    "Boyanır",
+    "Qarışdırılır"
+   ],
+   "a": 0,
+   "why": "Korroziya sürtünməni dəyişir."
+  },
+  {
+   "part": 3,
+   "q": "Meydançada nə götürmək lazımdır?",
+   "o": [
+    "Bütün paleti",
+    "Növbə üçün yalnız lazım olanı",
+    "Təsadüfi ovuc",
+    "Heç nə"
+   ],
+   "a": 1,
+   "why": "Bu, hava təsirini məhdudlaşdırır."
+  },
+  {
+   "part": 3,
+   "q": "Tam gərginləşdirilmiş boltlar adətən:",
+   "o": [
+    "Həmişə təkrar istifadə olunur",
+    "On dəfə təkrar istifadə olunur",
+    "Təkrar istifadə olunmur",
+    "Boyanıb təkrar istifadə olunur"
+   ],
+   "a": 2,
+   "why": "Gərginləşdirilmiş boltların təkrar istifadəsinə adətən icazə verilmir."
+  },
+  {
+   "part": 3,
+   "q": "Növbədən sonra istifadə olunmamış komponentlər necə olmalıdır?",
+   "o": [
+    "Tirdə qalmalı",
+    "Atılmalı",
+    "Digərləri ilə qarışdırılmalı",
+    "Düzgün saxlanmaya qaytarılmalı"
+   ],
+   "a": 3,
+   "why": "Onları qoruyun və qeyd edin."
+  },
+  {
+   "part": 3,
+   "q": "Bir qabda qarışıq partiyalar nəyə səbəb olur?",
+   "o": [
+    "İzlənilmənin itməsinə və yanlış istifadə riskinə",
+    "Heç bir problemə",
+    "Daha yaxşı nəticələrə",
+    "Daha ucuz işə"
+   ],
+   "a": 0,
+   "why": "Partiyaları ayrı saxlayın."
+  },
+  {
+   "part": 4,
+   "q": "Sıx təmas mərhələsi:",
+   "o": [
+    "Yekun sıxmadır",
+    "Yekun sıxmadan əvvəl qatları sıx təmasa gətirir",
+    "Buraxılır",
+    "Boyama üçündür"
+   ],
+   "a": 1,
+   "why": "O, birləşməni hazırlayır."
+  },
+  {
+   "part": 4,
+   "q": "Dəliklər necə olmalıdır?",
+   "o": [
+    "Sərbəst genişləndirilmiş",
+    "Çəkiclə uyğunlaşdırılmış",
+    "Zorlamadan düzülmüş",
+    "Nəzərə alınmayan"
+   ],
+   "a": 2,
+   "why": "Dəlikləri zorlamayın və genişləndirməyin."
+  },
+  {
+   "part": 4,
+   "q": "Dəliklər ətrafındakı çapaq necə olmalıdır?",
+   "o": [
+    "Yerində qalmalı",
+    "Boyanmalı",
+    "Qaynaq edilməli",
+    "Qatlar sıx otursun deyə çıxarılmalı"
+   ],
+   "a": 3,
+   "why": "Çapaq təmasa mane olur."
+  },
+  {
+   "part": 4,
+   "q": "Sürüşməyə davamlı birləşmələrin təmas səthləri necə olmalıdır?",
+   "o": [
+    "Sürüşmə əmsalı üçün göstərildiyi kimi",
+    "Yağlı",
+    "Kirlə örtülü",
+    "Təsadüfi boyanmış"
+   ],
+   "a": 0,
+   "why": "Səthin vəziyyəti sürüşməni müəyyən edir."
+  },
+  {
+   "part": 4,
+   "q": "Sıxma haradan başlamalıdır?",
+   "o": [
+    "Sərbəst kənardan",
+    "Birləşmənin ən sərt hissəsindən",
+    "Xarici küncdən",
+    "İstənilən yerdən"
+   ],
+   "a": 1,
+   "why": "Sərbəst kənarlara doğru işləyin."
+  },
+  {
+   "part": 4,
+   "q": "Sıxma alətləri necə olmalıdır?",
+   "o": [
+    "Borc götürülmüş",
+    "Nəzarətsiz",
+    "Kalibrlənmiş",
+    "Boyanmış"
+   ],
+   "a": 2,
+   "why": "Kalibrləmə tələb olunur."
+  },
+  {
+   "part": 4,
+   "q": "Yekun sıxma üçün zərbəli açarlar:",
+   "o": [
+    "Həmişə ən yaxşıdır",
+    "Tövsiyə olunur",
+    "Tələb olunur",
+    "Yalnız spesifikasiya icazə verərsə"
+   ],
+   "a": 3,
+   "why": "Spesifikasiyanı yoxlayın."
+  },
+  {
+   "part": 4,
+   "q": "Bitmiş boltların markalanması nəyə kömək edir?",
+   "o": [
+    "Hansıların sıxıldığını göstərməyə, buraxmamağa və təkrarlamamağa",
+    "Bəzəməyə",
+    "Reklama",
+    "Soyutmağa"
+   ],
+   "a": 0,
+   "why": "İşarələr nəzarətə kömək edir."
+  },
+  {
+   "part": 5,
+   "q": "Moment üsulu nədən istifadə edir?",
+   "o": [
+    "Güman etməkdən",
+    "k-sinfinə əsaslanan hesablanmış momentdən",
+    "Yalnız əl hissindən",
+    "Qaynaqdan"
+   ],
+   "a": 1,
+   "why": "Moment sürtünmə vasitəsilə gərginliklə bağlıdır."
+  },
+  {
+   "part": 5,
+   "q": "Kombinə üsul nədən istifadə edir?",
+   "o": [
+    "Yalnız boyadan",
+    "Yalnız istilikdən",
+    "Moment, sonra dönmə bucağından",
+    "Yalnız çəkidən"
+   ],
+   "a": 2,
+   "why": "O, moment və dönməni birləşdirir."
+  },
+  {
+   "part": 5,
+   "q": "DTI üsulu nədən istifadə edir?",
+   "o": [
+    "Boya göstəricisindən",
+    "Zəngdən",
+    "Termometrdən",
+    "Dartılma artdıqca yastılaşan çıxıntıları olan şaybadan"
+   ],
+   "a": 3,
+   "why": "Boşluq gərginliyi göstərir."
+  },
+  {
+   "part": 5,
+   "q": "Hissə ilə sıxma:",
+   "o": [
+    "Üsul kimi məqbul deyil",
+    "Bütün birləşmələr üçün yaxşıdır",
+    "Ən yaxşı üsuldur",
+    "Tələb olunur"
+   ],
+   "a": 0,
+   "why": "Göstərilən üsullardan istifadə edin."
+  },
+  {
+   "part": 5,
+   "q": "Birləşmədə üsulu dəyişmək:",
+   "o": [
+    "Sərbəstdir",
+    "Təsdiq tələb edir",
+    "Tövsiyə olunur",
+    "Əhəmiyyətsizdir"
+   ],
+   "a": 1,
+   "why": "Üsulların qarışdırılması birləşməni etibarsız edə bilər."
+  },
+  {
+   "part": 5,
+   "q": "Artıq tam gərginləşdirilmiş boltları yenidən sıxmaq:",
+   "o": [
+    "Gündəlik tələb olunur",
+    "Həmişə faydalıdır",
+    "Prosedursuz tövsiyə olunmur",
+    "Ucuzdur"
+   ],
+   "a": 2,
+   "why": "Bu, boltu həddindən artıq yükləyə bilər."
+  },
+  {
+   "part": 5,
+   "q": "Hansı üsul kəsmə açarından istifadə edir?",
+   "o": [
+    "Moment",
+    "Kombinə",
+    "Vizual",
+    "HRC"
+   ],
+   "a": 3,
+   "why": "HRC yivli ucluğu xüsusi açarla kəsilir."
+  },
+  {
+   "part": 5,
+   "q": "Sıxma qiymətləri haradan götürülür?",
+   "o": [
+    "Standart və üsul təsvirindən",
+    "Təxminlərdən",
+    "Sosial şəbəkədən",
+    "Şayiələrdən"
+   ],
+   "a": 0,
+   "why": "Səlahiyyətli sənədlərdən."
+  },
+  {
+   "part": 6,
+   "q": "Birləşmənin vizual yoxlaması nəyi yoxlayır?",
+   "o": [
+    "Havanı",
+    "Hissələrin mövcudluğunu, düzgün ölçü və sinfi, yiv çıxıntısını",
+    "Qiyməti",
+    "Dəbilqənin rəngini"
+   ],
+   "a": 1,
+   "why": "Bunlar əsas yoxlamalardır."
+  },
+  {
+   "part": 6,
+   "q": "Çatışmayan şayba nədir?",
+   "o": [
+    "Normadır",
+    "Nəzərə alınmır",
+    "Düzəldilməli uyğunsuzluq",
+    "Bəzəkdir"
+   ],
+   "a": 2,
+   "why": "O, düzəldilməli və qeyd edilməlidir."
+  },
+  {
+   "part": 6,
+   "q": "Birləşmə qeydinə nə daxil olmalıdır?",
+   "o": [
+    "Yalnız tarix",
+    "Yalnız hava",
+    "Heç nə",
+    "Komponent partiyası, üsul, alət ID və nəticə"
+   ],
+   "a": 3,
+   "why": "Qeydlər nəzarəti sübut edir."
+  },
+  {
+   "part": 6,
+   "q": "Boltlarda sıxma sübutu olmadıqda:",
+   "o": [
+    "NCR verin, düzəldin və yenidən yoxlayın",
+    "Nəzərə almayın",
+    "Üstündən boyayın",
+    "Gizlədin"
+   ],
+   "a": 0,
+   "why": "Düzəldin və qeyd edin."
+  },
+  {
+   "part": 6,
+   "q": "Moment yoxlamaları nəyə əməl etməlidir?",
+   "o": [
+    "Rəyə",
+    "Üsul təsvirinə",
+    "Təsadüfi qiymətlərə",
+    "Təxmin etməyə"
+   ],
+   "a": 1,
+   "why": "Prosedurlar yoxlamaları müəyyən edir."
+  },
+  {
+   "part": 6,
+   "q": "Boltlama qeydləri hara aiddir?",
+   "o": [
+    "Zibilliyə",
+    "Heç yerə",
+    "Konstruksiyanın yekun dosyesinə",
+    "Yalnız e-məktuba"
+   ],
+   "a": 2,
+   "why": "Onlar uyğunluğu sübut edir."
+  },
+  {
+   "part": 6,
+   "q": "Kalibrlənmiş alətlərdən istifadənin təmin edilməsinə kim cavabdehdir?",
+   "o": [
+    "Heç kim",
+    "Kuryer",
+    "Ziyarətçi",
+    "İstehsalçı, inspektor isə bunu yoxlayır"
+   ],
+   "a": 3,
+   "why": "Kalibrləməyə istehsalçı nəzarət edir."
+  }
+ ]
+}
