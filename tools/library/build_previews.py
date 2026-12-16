@@ -64,9 +64,9 @@ def main(masters_dir, names):
         pw,ph=float(r.pages[0].mediabox.width),float(r.pages[0].mediabox.height)
         w.add_page(endpage(pw,ph,d['title'],code,k if n>1 else 'part of 1',n,d.get('fmt','Word'),d.get('soon',False)))
         w.add_metadata({'/Title':f"{code} {d['title']} (preview)",'/Author':'QHSE Expert'})
-        w.write(os.path.join(ROOT,d['file']))
-        subprocess.run(['pdftoppm','-png','-r','28','-f','1','-l','1','-singlefile',os.path.join(ROOT,d['file']),'/tmp/libthumb'],check=True)
-        im=Image.open('/tmp/libthumb.png').convert('RGB'); im.thumbnail((240,340)); im.save(os.path.join(ROOT,d['thumb']),quality=72)
+        w.write(os.path.join(ROOT,d['file'].lstrip('/')))
+        subprocess.run(['pdftoppm','-png','-r','28','-f','1','-l','1','-singlefile',os.path.join(ROOT,d['file'].lstrip('/')),'/tmp/libthumb'],check=True)
+        im=Image.open('/tmp/libthumb.png').convert('RGB'); im.thumbnail((240,340)); im.save(os.path.join(ROOT,d['thumb'].lstrip('/')),quality=72)
         d['pages']=n; d['shown']=k if n>1 else 0
         print(code,n,k)
     s=s[:i]+json.dumps(D,ensure_ascii=False,separators=(',',':'))+s[j:]
