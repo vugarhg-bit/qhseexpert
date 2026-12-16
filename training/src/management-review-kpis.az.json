@@ -1,0 +1,1597 @@
+{
+ "slug": "management-review-kpis",
+ "code": "QE-MRV-01",
+ "title": "Rəhbərlik təhlili və KPI",
+ "subtitle": "ISO 9001-in 9.1 və 9.3-cü bəndləri üzrə nəticələri necə ölçmək və səmərəli rəhbərlik təhlili aparmaq olar",
+ "summary": "Monitorinq və ölçmə, KPI-ların işlənməsi, məlumatlar və qrafiklər, təhlil, rəhbərlik təhlilinin girişləri və çıxışları, iclasın hazırlanması və keçirilməsi, protokol və izləmə, tipik problemlər.",
+ "duration": "2 saat 00 dəq",
+ "status": "New",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 3,
+  "4": 4,
+  "5": 4,
+  "6": 3
+ },
+ "certSoon": true,
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Rəhbərlik təhlili və KPI",
+   "sub": "ISO 9001-in 9.1 və 9.3-cü bəndləri üzrə nəticələri necə ölçmək və səmərəli rəhbərlik təhlili aparmaq olar",
+   "meta": "QHSE Expert · Kurs QE-MRV-01",
+   "notes": "Qrupu salamlayın. Bu gün şirkətdə keyfiyyət barədə qərarların necə qəbul edildiyini soruşun."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə edə biləcəksiniz",
+   "items": [
+    "ISO 9001:2015-in 9.1 və 9.3-cü bəndlərinin nə tələb etdiyini izah etmək",
+    "Proseslər və məqsədlər üçün faydalı KPI-lar seçmək və müəyyən etmək",
+    "Məlumat toplayıb sadə qrafiklərlə təqdim etmək",
+    "Rəhbərlik təhlili iclası üçün girişləri hazırlamaq və iclası keçirmək",
+    "Qərarları qeyd etmək və tədbirləri izləmək"
+   ],
+   "notes": "Məqsədləri ucadan oxuyun və qrupun nələri artıq bildiyini soruşun."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun xəritəsi",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Monitorinq və ölçmə",
+     "15 dəq"
+    ],
+    [
+     "2",
+     "KPI-ların işlənməsi",
+     "20 dəq"
+    ],
+    [
+     "3",
+     "Məlumatlar, qrafiklər və təhlil",
+     "20 dəq"
+    ],
+    [
+     "4",
+     "Rəhbərlik təhlili: girişlər və çıxışlar",
+     "20 dəq"
+    ],
+    [
+     "5",
+     "Təhlilin hazırlanması və keçirilməsi",
+     "20 dəq"
+    ],
+    [
+     "6",
+     "İzləmə, problemlər və audit",
+     "15 dəq"
+    ],
+    [
+     "İmtahan",
+     "20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Strukturu izah edin: altı hissə, hər biri biliyin yoxlanması ilə bitir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Monitorinq və ölçmə",
+   "num": "01",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "m1",
+   "layout": "statement",
+   "title": "Ölçülməyəni idarə etmək və təkmilləşdirmək çətindir",
+   "sub": "9.1-ci bənd təşkilatdan nəyi izləmək və ölçmək, necə, nə vaxt, nəticələri necə təhlil və qiymətləndirmək lazım olduğunu müəyyən etməyi tələb edir.",
+   "notes": "Mənbə: ISO 9001:2015, bənd 9.1.1."
+  },
+  {
+   "id": "c2",
+   "layout": "cards",
+   "title": "9.1.1-ci bənd dörd sual verir",
+   "cards": [
+    [
+     "Nə",
+     "Hansı obyektləri izləmək və ölçmək lazımdır"
+    ],
+    [
+     "Necə",
+     "Etibarlı nəticə verən üsullar"
+    ],
+    [
+     "Nə vaxt",
+     "Monitorinq və ölçmə nə zaman aparılır"
+    ],
+    [
+     "Qiymətləndirmə",
+     "Nəticələr nə zaman təhlil və qiymətləndirilir"
+    ]
+   ],
+   "notes": "Təşkilat həm də performansı və KİS-in səmərəliliyini qiymətləndirməli və sənədləşdirilmiş sübut saxlamalıdır."
+  },
+  {
+   "id": "b3",
+   "layout": "bullets",
+   "title": "Nəyi ölçməyə nümunələr",
+   "items": [
+    "Məhsul və xidmətin uyğunluğu: brak, təkrar iş, ilk dəfə keçmə",
+    "Proses performansı: dövr müddəti, vaxtında çatdırılma",
+    "Müştəri məmnuniyyəti və şikayətlər",
+    "Təchizatçı performansı",
+    "Audit nəticələri və düzəldici tədbirlərin statusu"
+   ],
+   "notes": "Məqsədlərə və risklərə bağlı göstəricilər seçin."
+  },
+  {
+   "id": "c4",
+   "layout": "cards",
+   "title": "Qabaqlayıcı və gecikən göstəricilər",
+   "cards": [
+    [
+     "Gecikən",
+     "Artıq baş vermiş nəticəni göstərir, məsələn şikayətlər"
+    ],
+    [
+     "Qabaqlayıcı",
+     "Nəticəni öncədən göstərir, məsələn gecikmiş yoxlamalar"
+    ],
+    [
+     "Birləşmə",
+     "İdarəetmə və öyrənmə üçün hər ikisindən istifadə edin"
+    ],
+    [
+     "Məsul",
+     "Hər göstəricinin hərəkət edə bilən sahibi var"
+    ]
+   ],
+   "notes": "Gecikən göstəricilər hesabı deyir. Qabaqlayıcılar onu dəyişməyə kömək edir."
+  },
+  {
+   "id": "t5",
+   "layout": "table",
+   "title": "Bənd 9-un quruluşu",
+   "head": [
+    "Bənd",
+    "Mövzu"
+   ],
+   "rows": [
+    [
+     "9.1.1",
+     "Monitorinq, ölçmə, təhlil, qiymətləndirmə"
+    ],
+    [
+     "9.1.2",
+     "Müştəri məmnuniyyəti"
+    ],
+    [
+     "9.1.3",
+     "Təhlil və qiymətləndirmə"
+    ],
+    [
+     "9.2",
+     "Daxili audit"
+    ],
+    [
+     "9.3",
+     "Rəhbərlik təhlili"
+    ]
+   ],
+   "notes": "Rəhbərlik təhlili performansın qiymətləndirilməsinin ən yüksək səviyyəsidir."
+  },
+  {
+   "id": "b6",
+   "layout": "bullets",
+   "title": "Yaxşı ölçmənin prinsipləri",
+   "items": [
+    "Asan olanı yox, vacib olanı ölçün",
+    "Aydın təriflər: hamı eyni cür hesablayır",
+    "Məlumatı yarandığı yerə yaxın toplayın",
+    "Göstəricilərin sayını idarə olunan saxlayın",
+    "Nəticələrdən yalnız hesabat üçün yox, tədbir üçün istifadə edin"
+   ],
+   "notes": "Çox KPI vacib olanları gizlədir."
+  },
+  {
+   "id": "c7",
+   "layout": "cards",
+   "title": "Ölçmə avadanlığı və məlumat keyfiyyəti",
+   "cards": [
+    [
+     "Dəqiqlik",
+     "Cihazlar uyğundur və kalibrlənib"
+    ],
+    [
+     "Mənbə",
+     "Məlumatlar etibarlı qeydlərdən götürülür"
+    ],
+    [
+     "Vaxtındalıq",
+     "Məlumat tədbir görmək üçün vaxtında əlçatandır"
+    ],
+    [
+     "Bütövlük",
+     "İz qalmadan əl ilə dəyişiklik yoxdur"
+    ]
+   ],
+   "notes": "7.1.5-ci bəndə, monitorinq və ölçmə resurslarına istinad."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 1",
+   "q": "Qabaqlayıcı göstərici ilə gecikən göstərici arasında fərq nədir?",
+   "a": "Gecikən göstərici nəticəni hadisədən sonra bildirir; qabaqlayıcı göstərici problemin qarşısını almağa kömək edən erkən siqnal verir.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — KPI-ların işlənməsi",
+   "num": "02",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "s8",
+   "layout": "steps",
+   "title": "Məqsəddən KPI-a",
+   "steps": [
+    [
+     "Məqsəd",
+     "Nəyə nail olmaq istəyirik?"
+    ],
+    [
+     "Sual",
+     "Düzgün yolda olduğumuzu necə biləcəyik?"
+    ],
+    [
+     "Göstərici",
+     "Göstərici və onun tərifini seçin"
+    ],
+    [
+     "Hədəf",
+     "Səviyyə və baxış tezliyi təyin edin"
+    ]
+   ],
+   "notes": "KPI-lar məqsəd və risklərdən çıxmalıdır, əlimizdə təsadüfən olan məlumatlardan yox."
+  },
+  {
+   "id": "c9",
+   "layout": "cards",
+   "title": "KPI tərif kartı",
+   "cards": [
+    [
+     "Ad və məqsəd",
+     "Nəyi göstərir və niyə vacibdir"
+    ],
+    [
+     "Düstur",
+     "Dəqiq necə hesablanır"
+    ],
+    [
+     "Məlumat mənbəyi",
+     "Məlumat haradandır və kim verir"
+    ],
+    [
+     "Məsul, tezlik, hədəf",
+     "Kim hərəkət edir, nə qədər tez-tez və məqsəd nədir"
+    ]
+   ],
+   "notes": "Tərifsiz KPI müxtəlif cür hesablanacaq."
+  },
+  {
+   "id": "t10",
+   "layout": "table",
+   "title": "Proseslər üzrə KPI nümunələri",
+   "head": [
+    "Proses",
+    "KPI nümunəsi"
+   ],
+   "rows": [
+    [
+     "Satış",
+     "Təklif sorğusuna cavab müddəti"
+    ],
+    [
+     "İstehsal",
+     "İlk dəfə qəbul faizi"
+    ],
+    [
+     "KN",
+     "NCR-in razılaşdırılmış müddətdə bağlanması"
+    ],
+    [
+     "Satınalma",
+     "Təchizatçının vaxtında çatdırılması"
+    ],
+    [
+     "Kadrlar",
+     "Təlim planının icrası"
+    ],
+    [
+     "Müştəri xidməti",
+     "Dövr üzrə şikayətlər"
+    ]
+   ],
+   "notes": "Yalnız nümunələrdir. Proseslərinizə uyğun KPI-lar seçin."
+  },
+  {
+   "id": "b11",
+   "layout": "bullets",
+   "title": "Balanslı KPI dəsti",
+   "items": [
+    "Müştəri: məmnuniyyət, şikayətlər, çatdırılma",
+    "Proses: səmərəlilik, təkrar iş, dövr müddəti",
+    "İnsanlar: səriştə, təlim",
+    "Təchizatçı: performans",
+    "Təkmilləşdirmə: bağlanmış tədbirlər, tətbiq olunmuş ideyalar"
+   ],
+   "notes": "Balanslı dəst bir sahəni digərinin hesabına yaxşılaşdırmağın qarşısını alır."
+  },
+  {
+   "id": "c12",
+   "layout": "cards",
+   "title": "Hədəflər",
+   "cards": [
+    [
+     "Məlumata əsaslı",
+     "Tarixdən və müştəri ehtiyaclarından istifadə edin"
+    ],
+    [
+     "Real",
+     "Çətin, lakin əlçatan"
+    ],
+    [
+     "Yenidən baxılan",
+     "Şərtlər dəyişəndə dəyişdirilir"
+    ],
+    [
+     "Anlaşılan",
+     "İnsanlar hədəfin nə demək olduğunu bilir"
+    ]
+   ],
+   "notes": "Hədəfləri yoxlamadan başqa şirkətlərdən köçürməyin."
+  },
+  {
+   "id": "b13",
+   "layout": "bullets",
+   "title": "Pis KPI-lardan qaçının",
+   "items": [
+    "Heç kimin təsir edə bilmədiyi göstəricilər",
+    "Problemləri gizlətməyə təşviq edən göstəricilər",
+    "Prosesə görə çox göstərici",
+    "Əsas rəqəmsiz faizlər",
+    "Toplanan, lakin heç vaxt müzakirə olunmayan göstəricilər"
+   ],
+   "notes": "KPI heç bir qərara təsir etmirsə, onu silin."
+  },
+  {
+   "id": "t14",
+   "layout": "table",
+   "title": "KPI tərifi nümunəsi",
+   "head": [
+    "Sahə",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Ad",
+     "Vaxtında çatdırılma"
+    ],
+    [
+     "Düstur",
+     "Vəd edilən tarixə çatdırılan sifarişlər / çatdırılan bütün sifarişlər"
+    ],
+    [
+     "Mənbə",
+     "ERP-də çatdırılma qeydləri"
+    ],
+    [
+     "Məsul / tezlik",
+     "Əməliyyat meneceri / aylıq"
+    ],
+    [
+     "Hədəf",
+     "Rəhbərlik təyin edir"
+    ]
+   ],
+   "notes": "Yalnız illüstrasiya."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 2",
+   "q": "Hər KPI-ın yazılı tərifi niyə olmalıdır?",
+   "a": "Hamı onu eyni cür hesablasın və başa düşsün, nəticələr zamanla müqayisə oluna bilsin deyə.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Məlumatlar, qrafiklər və təhlil",
+   "num": "03",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "s15",
+   "layout": "steps",
+   "title": "Məlumatdan qərara",
+   "steps": [
+    [
+     "Toplamaq",
+     "Məlumatı plana görə yığın"
+    ],
+    [
+     "Yoxlamaq",
+     "Tamlığı və dəqiqliyi təsdiqləyin"
+    ],
+    [
+     "Təhlil etmək",
+     "Meylləri, səbəbləri və müqayisələri nəzərdən keçirin"
+    ],
+    [
+     "Qərar vermək",
+     "Tədbirləri və məsulları razılaşdırın"
+    ]
+   ],
+   "notes": "9.1.3-cü bənd müvafiq məlumat və informasiyanın təhlili və qiymətləndirilməsini tələb edir."
+  },
+  {
+   "id": "c16",
+   "layout": "cards",
+   "title": "İşləyən sadə qrafiklər",
+   "cards": [
+    [
+     "Trend xətti",
+     "Zamanla dəyişikliyi göstərir"
+    ],
+    [
+     "Sütunlu diaqram",
+     "Kateqoriya və ya dövrləri müqayisə edir"
+    ],
+    [
+     "Pareto",
+     "Əvvəlcə ən böyük səbəbləri göstərir"
+    ],
+    [
+     "Rəngli cədvəl",
+     "Hədəfə görə sürətli status"
+    ]
+   ],
+   "notes": "Hər qrafiki sadə saxlayın: başlıq, hədəf və vahidlərlə."
+  },
+  {
+   "id": "b17",
+   "layout": "bullets",
+   "title": "Trendi necə oxumalı",
+   "items": [
+    "Hədəflə və əvvəlki dövrlə müqayisə edin",
+    "Bir nöqtəyə yox, bir neçə dövrə baxın",
+    "Kəskin sıçrayışları qeyd edin və nəyin dəyişdiyini soruşun",
+    "Normal dəyişkənliyi real dəyişiklikdən ayırın",
+    "İzahı qrafikin yanında qeyd edin"
+   ],
+   "notes": "Bir pis ay səs-küy ola bilər. Sabit azalma isə siqnaldır."
+  },
+  {
+   "id": "c18",
+   "layout": "cards",
+   "title": "Pareto prinsipi",
+   "cards": [
+    [
+     "İdeya",
+     "Bir neçə səbəb tez-tez problemlərin çoxunu izah edir"
+    ],
+    [
+     "Üsul",
+     "Səbəblər üzrə sayın, böyükdən kiçiyə düzün"
+    ],
+    [
+     "İstifadə",
+     "Təkmilləşdirməni ən böyük səbəblərə yönəldin"
+    ],
+    [
+     "Məhdudiyyət",
+     "Yaxşı kateqoriyalar və kifayət qədər məlumat lazımdır"
+    ]
+   ],
+   "notes": "Çox vaxt 80/20 qaydası adlanır. Bu qanunauyğunluqdur, qanun deyil."
+  },
+  {
+   "id": "b19",
+   "layout": "bullets",
+   "title": "9.1.3-cü bəndə görə təhlil",
+   "items": [
+    "Məhsul və xidmətlərin uyğunluğu",
+    "Müştəri məmnuniyyətinin dərəcəsi",
+    "KİS-in performansı və səmərəliliyi",
+    "Planlaşdırmanın səmərəli icra olunub-olunmaması",
+    "Risk və imkanlara yönəlik tədbirlərin səmərəliliyi və xarici provayderlərin performansı"
+   ],
+   "notes": "Bunlar təhlilin nəticə verməli olduğu sahələrdir; sonuncu bənd KİS-də təkmilləşdirmə ehtiyacını da əhatə edir."
+  },
+  {
+   "id": "t20",
+   "layout": "table",
+   "title": "Aylıq KPI cədvəli nümunəsi",
+   "head": [
+    "KPI",
+    "Hədəf",
+    "Ay",
+    "Status"
+   ],
+   "rows": [
+    [
+     "Vaxtında çatdırılma",
+     "Razılaşdırılıb",
+     "Faktiki dəyər",
+     "Yaşıl / sarı / qırmızı"
+    ],
+    [
+     "İlk dəfə qəbul",
+     "Razılaşdırılıb",
+     "Faktiki dəyər",
+     "Yaşıl / sarı / qırmızı"
+    ],
+    [
+     "Şikayətlər",
+     "Razılaşdırılıb",
+     "Say",
+     "Yaşıl / sarı / qırmızı"
+    ],
+    [
+     "NCR bağlanma müddəti",
+     "Razılaşdırılıb",
+     "Gün",
+     "Yaşıl / sarı / qırmızı"
+    ]
+   ],
+   "notes": "Rəngləri qeydlə istifadə edin. Yalnız rənglər səbəbləri izah etmir."
+  },
+  {
+   "id": "b21",
+   "layout": "bullets",
+   "title": "Məlumatlarla dürüst olun",
+   "items": [
+    "Yaxşı görünsün deyə rəqəmləri düzəltməyin",
+    "İstisnaları və üsul dəyişikliklərini izah edin",
+    "Faizlərin arxasındakı məlumatı göstərin",
+    "Məlumat çatışmayanda etiraf edin",
+    "Zamanla eyni üsuldan istifadə edin"
+   ],
+   "notes": "Dürüst məlumat inam yaradır və real təkmilləşməyə aparır."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 3",
+   "q": "Pareto diaqramı hansı qərarda kömək edir?",
+   "a": "Hansı səbəb və ya kateqoriyaların ən böyük olduğunu müəyyən etməyə ki, təkmilləşdirmə səyləri onlara yönəlsin.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Rəhbərlik təhlili: girişlər və çıxışlar",
+   "num": "04",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "m22",
+   "layout": "statement",
+   "title": "Rəhbərlik təhlili ali rəhbərliyin KİS-in gələcəyini həll etdiyi yerdir",
+   "sub": "ISO 9001-in 9.3-cü bəndi ali rəhbərliyin KİS-ə planlaşdırılmış fasilələrlə baxmasını, onun davamlı uyğunluğunu, adekvatlığını, səmərəliliyini və strategiya ilə uzlaşmasını təmin etməsini tələb edir.",
+   "notes": "Mənbə: ISO 9001:2015, bənd 9.3.1."
+  },
+  {
+   "id": "c23",
+   "layout": "cards",
+   "title": "Rəhbərlik təhlili niyə vacibdir",
+   "cards": [
+    [
+     "İstiqamət",
+     "KİS-i strategiya ilə bağlayır"
+    ],
+    [
+     "Resurslar",
+     "Nəyin lazım olduğunu həll edir"
+    ],
+    [
+     "Hesabatlılıq",
+     "Nəticələrə ali rəhbərlik cavabdehdir"
+    ],
+    [
+     "Sübut",
+     "Sistemin fəal idarə olunduğunu göstərir"
+    ]
+   ],
+   "notes": "Auditorlar tez-tez rəhbərlik təhlilindən başlayır, çünki bu, liderlərin KİS-ə nə qədər ciddi yanaşdığını göstərir."
+  },
+  {
+   "id": "b24",
+   "layout": "bullets",
+   "title": "Girişlər (9.3.2), hissə 1",
+   "items": [
+    "a) əvvəlki rəhbərlik təhlillərindən tədbirlərin statusu",
+    "b) KİS-ə aid xarici və daxili məsələlərdə dəyişikliklər",
+    "c) müştəri məmnuniyyəti və rəy daxil olmaqla performans və səmərəlilik haqqında məlumat",
+    "c) keyfiyyət məqsədlərinə nail olma dərəcəsi",
+    "c) proses performansı və məhsul və xidmətlərin uyğunluğu"
+   ],
+   "notes": "Girişlər 9.3.2-ci bənddə sadalanıb. Hazırlıq zamanı standartın tam mətnini yoxlayın."
+  },
+  {
+   "id": "b25",
+   "layout": "bullets",
+   "title": "Girişlər (9.3.2), hissə 2",
+   "items": [
+    "c) uyğunsuzluqlar və düzəldici tədbirlər",
+    "c) monitorinq və ölçmə nəticələri və audit nəticələri",
+    "c) xarici provayderlərin performansı",
+    "d) resursların kifayətliyi",
+    "e) risk və imkanlara yönəlik tədbirlərin səmərəliliyi və f) təkmilləşdirmə imkanları"
+   ],
+   "notes": "Bütün girişlər nəzərə alınmalıdır. Bildirməyə az şey varsa, bəziləri qısa olacaq."
+  },
+  {
+   "id": "c26",
+   "layout": "cards",
+   "title": "Çıxışlar (9.3.3)",
+   "cards": [
+    [
+     "Təkmilləşdirmə",
+     "Təkmilləşdirmə imkanlarına dair qərarlar"
+    ],
+    [
+     "KİS dəyişiklikləri",
+     "Sistemdə dəyişikliyə hər hansı ehtiyac"
+    ],
+    [
+     "Resurslar",
+     "Resurs ehtiyaclarına dair qərarlar"
+    ],
+    [
+     "Qeydlər",
+     "Nəticələrin sənədləşdirilmiş sübutu"
+    ]
+   ],
+   "notes": "Çıxışlar yalnız müzakirəni yox, qərarları göstərir."
+  },
+  {
+   "id": "t27",
+   "layout": "table",
+   "title": "İclas üçün giriş siyahısı",
+   "head": [
+    "Giriş",
+    "Mənbə"
+   ],
+   "rows": [
+    [
+     "Tədbirlərin statusu",
+     "Əvvəlki protokollar"
+    ],
+    [
+     "Kontekst dəyişiklikləri",
+     "Rəhbərlik və proses sahibləri"
+    ],
+    [
+     "Müştəri məmnuniyyəti",
+     "Sorğular, şikayətlər"
+    ],
+    [
+     "Məqsəd və KPI",
+     "KPI hesabatı"
+    ],
+    [
+     "NCR və CAPA",
+     "NCR reyestri"
+    ],
+    [
+     "Auditlər və təchizatçılar",
+     "Audit hesabatları və qiymətləndirmə kartları"
+    ]
+   ],
+   "notes": "Bu başlıqlarla vahid şablon hazırlığı asanlaşdırır."
+  },
+  {
+   "id": "b28",
+   "layout": "bullets",
+   "title": "Tezlik və iştirakçılar",
+   "items": [
+    "Standart planlaşdırılmış fasilələrdən danışır; təşkilat özü həll edir",
+    "Bir çox şirkət təhlili ildə ən azı bir dəfə, aralıq təhlillərlə keçirir",
+    "Ali rəhbərlik iştirak etməlidir",
+    "Proses sahiblərini öz mövzuları üçün dəvət edin",
+    "İclas qərarlar üçün olsun deyə əvvəlcədən hazırlaşın"
+   ],
+   "notes": "Real tədbir görməyə imkan verən tezlik seçin. Yalnız illik təhlil çox vaxt gec olur."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 4",
+   "q": "Rəhbərlik təhlilinin üç çıxışını adlandırın.",
+   "a": "Təkmilləşdirmə imkanları, KİS-də dəyişikliyə hər hansı ehtiyac və resurs ehtiyacları.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Təhlilin hazırlanması və keçirilməsi",
+   "num": "05",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "s29",
+   "layout": "steps",
+   "title": "Hazırlıq qrafiki",
+   "steps": [
+    [
+     "Planlaşdırmaq",
+     "Tarix, iştirakçılar və gündəlik təyin edin"
+    ],
+    [
+     "Toplamaq",
+     "Proses sahiblərindən girişləri alın"
+    ],
+    [
+     "Yekunlaşdırmaq",
+     "Qrafiklərlə qısa hesabat hazırlayın"
+    ],
+    [
+     "Göndərmək",
+     "İclasdan əvvəl yayın"
+    ]
+   ],
+   "notes": "Bir neçə səhifəlik qısa ilkin oxu material səsləndirilən uzun slaydlardan yaxşıdır."
+  },
+  {
+   "id": "b30",
+   "layout": "bullets",
+   "title": "Praktik gündəlik",
+   "items": [
+    "Əvvəlki iclasdan tədbirlərə baxış",
+    "Kontekst dəyişiklikləri və risklər",
+    "Müştəri rəyi, məqsəd və KPI",
+    "Auditlər, uyğunsuzluqlar və təchizatçılar",
+    "Resurslar, təkmilləşdirmələr və qərarlar"
+   ],
+   "notes": "Vaxtı yalnız təqdimatlara yox, qərarlara da ayırın."
+  },
+  {
+   "id": "c31",
+   "layout": "cards",
+   "title": "İclasda rollar",
+   "cards": [
+    [
+     "Sədr",
+     "Ali rəhbərlik aparır və qərar verir"
+    ],
+    [
+     "Keyfiyyət meneceri",
+     "Sistemin performansını təqdim edir"
+    ],
+    [
+     "Proses sahibləri",
+     "Nəticə və risklər barədə məlumat verir"
+    ],
+    [
+     "Katib",
+     "Qərar və tədbirləri qeyd edir"
+    ]
+   ],
+   "notes": "Sədr yalnız dinləməməli, suallar verməli və şübhə etməlidir."
+  },
+  {
+   "id": "b32",
+   "layout": "bullets",
+   "title": "Ali rəhbərlik üçün yaxşı suallar",
+   "items": [
+    "Məqsədlərimizə nail oluruq? Əgər yox, niyə?",
+    "Müştəri bizə nə deyir?",
+    "Hansı risklər artır?",
+    "Çatdırmaq üçün resurslarımız varmı?",
+    "Nəyi dəyişmək və ya təkmilləşdirmək lazımdır?"
+   ],
+   "notes": "Hər sualın məsul və tarixə aparmasını təmin edin."
+  },
+  {
+   "id": "t33",
+   "layout": "table",
+   "title": "Protokol: nəyi qeyd etməli",
+   "head": [
+    "Element",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Tarix və iştirakçılar",
+     "Kim iştirak edib"
+    ],
+    [
+     "Baxılan girişlər",
+     "Sənədlərə istinad"
+    ],
+    [
+     "Qərarlar",
+     "Aydın ifadələr"
+    ],
+    [
+     "Tədbirlər",
+     "Nə, məsul, müddət"
+    ],
+    [
+     "Resurslar",
+     "Təsdiq və ya rədd"
+    ],
+    [
+     "Növbəti təhlil",
+     "Tarix"
+    ]
+   ],
+   "notes": "Protokol 9.3.3-cü bəndin tələb etdiyi sənədləşdirilmiş sübutdur."
+  },
+  {
+   "id": "c34",
+   "layout": "cards",
+   "title": "Yaxşı tədbirlər necə yazılır",
+   "cards": [
+    [
+     "Konkret",
+     "Aydın nəticə, qeyri-müəyyən arzu yox"
+    ],
+    [
+     "Məsul",
+     "Bir adlı şəxs"
+    ],
+    [
+     "Müddət",
+     "Real son tarix"
+    ],
+    [
+     "Yoxlama",
+     "İcra necə təsdiqlənəcək"
+    ]
+   ],
+   "notes": "Məsulu və müddəti olmayan tədbirlər icra olunmur."
+  },
+  {
+   "id": "b35",
+   "layout": "bullets",
+   "title": "Onlayn və qarışıq iclaslar",
+   "items": [
+    "Oxu materialını əvvəlcədən paylaşın",
+    "Qərarları həmin gün protokola yazın",
+    "Bütün iştirakçıların məlumatı gördüyünə əmin olun",
+    "İclası qrafik səbəbindən buraxmayın",
+    "Diqqəti qərarlara yönəldin"
+   ],
+   "notes": "Uzaqdan iclaslar ali rəhbərlik həqiqətən iştirak edirsə məqbuldur."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 5",
+   "q": "İlkin oxu materialı rəhbərlik təhlili üçün niyə faydalıdır?",
+   "a": "İştirakçılar hazır gəlir, vaxt təqdimata yox, müzakirə və qərarlara sərf olunur.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — İzləmə, problemlər və audit",
+   "num": "06",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "s36",
+   "layout": "steps",
+   "title": "Tədbirlərin izlənməsi",
+   "steps": [
+    [
+     "Qeydiyyat",
+     "Tədbirləri jurnala daxil edin"
+    ],
+    [
+     "Xatırlatma",
+     "İrəliləyişi müəyyən fasilələrlə yoxlayın"
+    ],
+    [
+     "Hesabat",
+     "Növbəti təhlildə statusu göstərin"
+    ],
+    [
+     "Bağlama",
+     "Səmərəliliyi yoxlayın və qeyd edin"
+    ]
+   ],
+   "notes": "9.3.2 a) bəndi əvvəlki tədbirlərin statusunu birinci giriş edir."
+  },
+  {
+   "id": "c37",
+   "layout": "cards",
+   "title": "Təhlilin KİS-in qalan hissəsi ilə əlaqəsi",
+   "cards": [
+    [
+     "Məqsədlər",
+     "Hədəf və ya planları tənzimləyin"
+    ],
+    [
+     "Risklər",
+     "Risk qiymətləndirməsini yeniləyin"
+    ],
+    [
+     "Resurslar",
+     "Büdcə, insan, avadanlıq ayırın"
+    ],
+    [
+     "Siyasət",
+     "Hələ də strategiyaya uyğun olduğunu yoxlayın"
+    ]
+   ],
+   "notes": "Rəhbərlik təhlili təşkilatda nəyisə dəyişməlidir, sadəcə hesabat kimi arxivlənməməlidir."
+  },
+  {
+   "id": "b38",
+   "layout": "bullets",
+   "title": "Tipik problemlər",
+   "items": [
+    "Təhlil yalnız auditdən əvvəl keçirilir",
+    "Ali rəhbərlik iştirak etmir",
+    "Yalnız keyfiyyət meneceri danışır",
+    "Girişlər natamam və ya çox gec",
+    "Protokolda qərar və məsul yoxdur"
+   ],
+   "notes": "Qrupdan soruşun: bunlardan hansı onların şirkətində var."
+  },
+  {
+   "id": "b39",
+   "layout": "bullets",
+   "title": "Auditorlar nəyə baxır",
+   "items": [
+    "Bütün tələb olunan girişlərə baxıldığına dair sübut",
+    "Ali rəhbərliyin iştirakına dair sübut",
+    "Təkmilləşdirmə, dəyişikliklər və resurslara dair qərarlar",
+    "Əvvəlki tədbirlərin izlənməsi",
+    "Məqsəd, risk və strategiya ilə əlaqə"
+   ],
+   "notes": "Onlar ali rəhbərlikdən nəticələri öz sözləri ilə izah etməyi xahiş edə bilərlər."
+  },
+  {
+   "id": "t40",
+   "layout": "table",
+   "title": "Auditdə sizə verilə biləcək suallar",
+   "head": [
+    "Sual",
+    "Sübut"
+   ],
+   "rows": [
+    [
+     "Son təhlil nə vaxt olub?",
+     "Protokol və tarix"
+    ],
+    [
+     "Kim iştirak edib?",
+     "İştirakçı siyahısı"
+    ],
+    [
+     "Nə qərar verdiniz?",
+     "Çıxışlar və tədbirlər"
+    ],
+    [
+     "Keçən ilin tədbirlərinə nə oldu?",
+     "Tədbirlər jurnalı"
+    ],
+    [
+     "KPI-lara necə baxılır?",
+     "KPI hesabatları"
+    ]
+   ],
+   "notes": "Nümunələri əvvəlcədən hazırlayın."
+  },
+  {
+   "id": "b41",
+   "layout": "bullets",
+   "title": "Təhlilin özünü yaxşılaşdırmaq",
+   "items": [
+    "İştirakçılardan faydalı olub-olmadığını soruşun",
+    "Hesabatları qısaldın; uzun mətn əvəzinə qrafiklərdən istifadə edin",
+    "Daha qısa təhlilləri daha tez-tez keçirin",
+    "Tədbirlərin bağlanma nisbətini izləyin",
+    "İmkan daxilində şirkətin biznes baxışı ilə uzlaşdırın"
+   ],
+   "notes": "Bütün girişlər əhatə olunursa və qeydlər aparılırsa, KİS təhlilini biznes iclasları ilə birləşdirin."
+  },
+  {
+   "id": "m42",
+   "layout": "statement",
+   "title": "Rəhbərlik təhlili məlumatı qərara çevirir",
+   "sub": "Lazım olanı ölçün, aydın təqdim edin, qərar verin, tədbirləri təyin edin və sonadək aparın.",
+   "notes": "Kursu yekunlaşdırın."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 6",
+   "q": "Növbəti rəhbərlik təhlilində ilk baxılan məsələ nə olmalıdır?",
+   "a": "Əvvəlki rəhbərlik təhlillərində qərara alınmış tədbirlərin statusu.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Yadda saxlamalı on qayda",
+   "items": [
+    "Müştərilər və proseslər üçün vacib olanı ölçün",
+    "Hər KPI-ı aydın müəyyən edin",
+    "Hər KPI-a məsul və hədəf verin",
+    "Məlumatı dürüst, trend və səbəblərlə göstərin",
+    "Təhlildən əvvəl girişləri hazırlayın",
+    "Ali rəhbərliyi şəxsən cəlb edin",
+    "Qərarları, resursları və tədbirləri qeyd edin",
+    "Hər tədbirə məsul və müddət verin",
+    "Tədbirləri növbəti təhlildə izləyin",
+    "Təhlil nəticələrindən KİS-i yaxşılaşdırmaq üçün istifadə edin"
+   ],
+   "notes": "Qaydaları birlikdə oxuyun."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Yaxşı KPI və yaxşı təhlil KİS-i nəticəyə yönəldir",
+   "sub": "Dürüst məlumat, aydın qərarlar və ardıcıl izləmə sistemi hər dövrdə yaxşılaşdırır.",
+   "notes": "Kursu yekunlaşdırın və qrupa imtahanı xatırladın."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik",
+   "sub": "«İmtahan» bölməsini açın və 20 suallıq testi verin. Keçmək üçün 80% lazımdır.",
+   "notes": "Qrupa imtahanı və tamamlama sertifikatını xatırladın."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "9.1.1-ci bənd təşkilatdan nəyi müəyyən etməyi tələb edir?",
+   "o": [
+    "Nəyi, necə və nə vaxt izləmək, ölçmək, təhlil və qiymətləndirmək",
+    "Yalnız qiyməti",
+    "Yalnız auditorun kim olduğunu",
+    "Yalnız işçilərin sayını"
+   ],
+   "a": 0,
+   "why": "Bunlar 9.1.1-ci bəndin müddəalarıdır."
+  },
+  {
+   "part": 1,
+   "q": "Gecikən göstərici:",
+   "o": [
+    "Gələcəyi proqnozlaşdırır",
+    "Nəticəni baş verdikdən sonra bildirir",
+    "Yalnız təchizatçıları ölçür",
+    "Auditi əvəz edir"
+   ],
+   "a": 1,
+   "why": "Gecikən göstəricilər artıq əldə edilmiş nəticəni ölçür."
+  },
+  {
+   "part": 1,
+   "q": "Qabaqlayıcı göstərici:",
+   "o": [
+    "Həmişə müştəri şikayətidir",
+    "Heç vaxt faydalı deyil",
+    "Problemlərin qarşısını almağa kömək edən erkən siqnal verir",
+    "Siyasətdir"
+   ],
+   "a": 2,
+   "why": "Qabaqlayıcı göstəricilər nəticə pisləşməmiş tədbir görməyə kömək edir."
+  },
+  {
+   "part": 1,
+   "q": "Ölçmə məlumatları necə olmalıdır?",
+   "o": [
+    "Sərbəst təxmin edilmiş",
+    "Yaxşı görünsün deyə dəyişdirilmiş",
+    "On ildə bir dəfə toplanmış",
+    "Etibarlı və vaxtında"
+   ],
+   "a": 3,
+   "why": "Məlumat keyfiyyəti qərarları dəstəkləyir."
+  },
+  {
+   "part": 1,
+   "q": "Rəhbərlik təhlilini hansı bənd əhatə edir?",
+   "o": [
+    "9.3",
+    "7.5",
+    "8.4",
+    "10.3"
+   ],
+   "a": 0,
+   "why": "9.3-cü bənd rəhbərlik təhlilini əhatə edir."
+  },
+  {
+   "part": 1,
+   "q": "Çox KPI:",
+   "o": [
+    "Həmişə kömək edir",
+    "Vacib olanları gizlədir",
+    "Məlumatı azaldır",
+    "ISO tərəfindən tələb olunur"
+   ],
+   "a": 1,
+   "why": "İdarə olunan dəstə diqqət yetirin."
+  },
+  {
+   "part": 1,
+   "q": "Göstəricilər üçün istifadə olunan monitorinq avadanlığı necə olmalıdır?",
+   "o": [
+    "Həmişə yeni",
+    "Nəzarətsiz",
+    "Uyğun və kalibrlənmiş və ya verifikasiya olunmuş",
+    "Müştərilərə məxsus"
+   ],
+   "a": 2,
+   "why": "7.1.5-ci bənd monitorinq və ölçmə resurslarını əhatə edir."
+  },
+  {
+   "part": 2,
+   "q": "KPI-lar nədən çıxarılmalıdır?",
+   "o": [
+    "Ən asan məlumatlardan",
+    "Yalnız rəqiblərdən",
+    "Auditorun seçimindən",
+    "Məqsəd, risk və proses ehtiyaclarından"
+   ],
+   "a": 3,
+   "why": "KPI-ları təşkilatın nail olmaq istədiyi ilə bağlayın."
+  },
+  {
+   "part": 2,
+   "q": "KPI tərifinə nə daxil olmalıdır?",
+   "o": [
+    "Düstur, məlumat mənbəyi, məsul, tezlik və hədəf",
+    "Yalnız ad",
+    "Yalnız rəng",
+    "Yalnız loqo"
+   ],
+   "a": 0,
+   "why": "Tərif eyni hesablamanı təmin edir."
+  },
+  {
+   "part": 2,
+   "q": "Hansı proses KPI-na nümunədir?",
+   "o": [
+    "Stulların sayı",
+    "İlk dəfə qəbul faizi",
+    "Direktorun adı",
+    "Binanın rəngi"
+   ],
+   "a": 1,
+   "why": "O, proses səmərəliliyini ölçür."
+  },
+  {
+   "part": 2,
+   "q": "Balanslı KPI dəsti nələri əhatə edir?",
+   "o": [
+    "Yalnız xərclər",
+    "Yalnız şikayətlər",
+    "Müştərilər, proseslər, insanlar, təchizatçılar və təkmilləşdirmə",
+    "Yalnız auditlər"
+   ],
+   "a": 2,
+   "why": "Balans bir sahəni digərinin hesabına optimallaşdırmağın qarşısını alır."
+  },
+  {
+   "part": 2,
+   "q": "Hədəf necə olmalıdır?",
+   "o": [
+    "Təsadüfi",
+    "Bir dəfə təyin edilib heç vaxt baxılmayan",
+    "Rəqibinki ilə eyni",
+    "Məlumata əsaslı və real"
+   ],
+   "a": 3,
+   "why": "Hədəflər əsas və yenidən baxış tələb edir."
+  },
+  {
+   "part": 2,
+   "q": "Pis KPI hansıdır?",
+   "o": [
+    "Heç kimin təsir edə bilmədiyi və ya qərar üçün istifadə etmədiyi",
+    "Sadə və aydın olan",
+    "Məsulu olan",
+    "Aylıq nəzərdən keçirilən"
+   ],
+   "a": 0,
+   "why": "Faydasız göstəricilər səyləri havaya sovurur."
+  },
+  {
+   "part": 2,
+   "q": "KPI-a kim cavabdeh olmalıdır?",
+   "o": [
+    "Səlahiyyəti olmayan şəxs",
+    "Nəticəyə təsir edə bilən şəxs",
+    "Xarici məsləhətçi",
+    "Müştəri"
+   ],
+   "a": 1,
+   "why": "Məsuliyyət tədbirə təşviq edir."
+  },
+  {
+   "part": 3,
+   "q": "Hansı bənd məlumatın təhlili və qiymətləndirilməsini tələb edir?",
+   "o": [
+    "4.3",
+    "5.2",
+    "9.1.3",
+    "6.3"
+   ],
+   "a": 2,
+   "why": "9.1.3-cü bənd təhlil və qiymətləndirməni əhatə edir."
+  },
+  {
+   "part": 3,
+   "q": "Pareto diaqramı nəyi göstərir?",
+   "o": [
+    "Saat qurşaqlarını",
+    "Maaş səviyyələrini",
+    "Təchizatçı ünvanlarını",
+    "Əvvəlcə ən böyük səbəbləri"
+   ],
+   "a": 3,
+   "why": "Pareto prioritetləşdirməyə kömək edir."
+  },
+  {
+   "part": 3,
+   "q": "Trendi qiymətləndirərkən nəyə baxmaq lazımdır?",
+   "o": [
+    "Bir nöqtəyə yox, bir neçə dövrə",
+    "Yalnız bir günə",
+    "Yalnız ən yaxşı aya",
+    "Yalnız ən pis aya"
+   ],
+   "a": 0,
+   "why": "Trend üçün bir nöqtədən çox lazımdır."
+  },
+  {
+   "part": 3,
+   "q": "Qrafikdə nə olmalıdır?",
+   "o": [
+    "Yalnız rənglər",
+    "Başlıq, vahidlər və hədəf",
+    "Heç nə",
+    "Lətifə"
+   ],
+   "a": 1,
+   "why": "Aydın işarələmə şərhə kömək edir."
+  },
+  {
+   "part": 3,
+   "q": "Hansı təcrübə məlumata inamı sarsıdır?",
+   "o": [
+    "Əsas rəqəmləri göstərmək",
+    "Zamanla eyni üsuldan istifadə",
+    "Yaxşı görünsün deyə rəqəmləri düzəltmək",
+    "Məlumat çatışmazlığını etiraf etmək"
+   ],
+   "a": 2,
+   "why": "Dürüst məlumat vacibdir."
+  },
+  {
+   "part": 3,
+   "q": "9.1.3-cü bəndə görə təhlilə nə daxildir?",
+   "o": [
+    "Yalnız hava",
+    "Yalnız məzuniyyət planları",
+    "Heç nə",
+    "Müştəri məmnuniyyəti və xarici provayderlərin performansı"
+   ],
+   "a": 3,
+   "why": "Bunlar təhlilin sadalanan sahələridir."
+  },
+  {
+   "part": 3,
+   "q": "Rəng statusu (yaşıl, sarı, qırmızı) nə ilə müşayiət olunmalıdır?",
+   "o": [
+    "Səbəblərin və tədbirlərin izahı ilə",
+    "Heç nə ilə",
+    "Gizli kodla",
+    "Qiymətlə"
+   ],
+   "a": 0,
+   "why": "Yalnız rənglər izah etmir."
+  },
+  {
+   "part": 4,
+   "q": "Rəhbərlik təhlili necə aparılmalıdır?",
+   "o": [
+    "Auditor tərəfindən",
+    "Ali rəhbərlik tərəfindən planlaşdırılmış fasilələrlə",
+    "Yalnız keyfiyyət meneceri tək",
+    "Heç vaxt"
+   ],
+   "a": 1,
+   "why": "9.3.1-ci bənd təhlili ali rəhbərliyə həvalə edir."
+  },
+  {
+   "part": 4,
+   "q": "9.3.2-də birinci giriş hansıdır?",
+   "o": [
+    "İşçilərin ad günləri",
+    "Qiymət siyahısı",
+    "Əvvəlki təhlillərdən tədbirlərin statusu",
+    "Hava"
+   ],
+   "a": 2,
+   "why": "Əvvəlki tədbirlər birinci gəlir."
+  },
+  {
+   "part": 4,
+   "q": "Rəhbərlik təhlilinin çıxışı hansıdır?",
+   "o": [
+    "Loqonun yeni rəngi",
+    "Auditorun adı",
+    "Məzuniyyət təqvimi",
+    "Resurs ehtiyaclarına dair qərarlar"
+   ],
+   "a": 3,
+   "why": "Çıxışlara təkmilləşdirmə, KİS dəyişiklikləri və resurslar daxildir."
+  },
+  {
+   "part": 4,
+   "q": "Rəhbərlik təhlili nəyi nəzərə almalıdır?",
+   "o": [
+    "Xarici və daxili məsələlərdəki dəyişiklikləri",
+    "Yalnız daxili dedi-qodunu",
+    "Yalnız qiymətləri",
+    "Heç bir xarici şeyi"
+   ],
+   "a": 0,
+   "why": "Kontekst dəyişiklikləri giriş məlumatıdır."
+  },
+  {
+   "part": 4,
+   "q": "Rəhbərlik təhlilinin sübutu necə olmalıdır?",
+   "o": [
+    "Məhv edilməli",
+    "Sənədləşdirilmiş məlumat kimi saxlanmalı",
+    "Heç vaxt qeyd edilməməli",
+    "Yalnız şifahi olmalı"
+   ],
+   "a": 1,
+   "why": "9.3.3-cü bənd sənədləşdirilmiş sübut tələb edir."
+  },
+  {
+   "part": 4,
+   "q": "Təchizatçılara aid giriş hansıdır?",
+   "o": [
+    "Təchizatçıların ad günləri",
+    "Təchizatçı loqoları",
+    "Xarici provayderlərin performansı",
+    "Yalnız təchizatçı adları"
+   ],
+   "a": 2,
+   "why": "Provayder performansı 9.3.2-də göstərilib."
+  },
+  {
+   "part": 4,
+   "q": "Daha hansı giriş sayılır?",
+   "o": [
+    "Sevimli nahar",
+    "İstirahət günləri",
+    "Yalnız yanacaq qiymətləri",
+    "Resursların kifayətliyi"
+   ],
+   "a": 3,
+   "why": "Resursların kifayətliyi girişdir."
+  },
+  {
+   "part": 4,
+   "q": "Rəhbərlik təhlili nə qədər tez-tez aparılmalıdır?",
+   "o": [
+    "Təşkilatın təyin etdiyi planlaşdırılmış fasilələrlə",
+    "Qanunla hər gün",
+    "Heç vaxt",
+    "Yalnız şikayətlərdən sonra"
+   ],
+   "a": 0,
+   "why": "Standart planlaşdırılmış fasilələrdən danışır."
+  },
+  {
+   "part": 5,
+   "q": "İlkin oxu materialı necə kömək edir?",
+   "o": [
+    "İclası əvəz edir",
+    "İştirakçıları müzakirə və qərarlara hazırlayır",
+    "Məlumatı gizlədir",
+    "Protokolu silir"
+   ],
+   "a": 1,
+   "why": "Hazırlıq müzakirənin keyfiyyətini artırır."
+  },
+  {
+   "part": 5,
+   "q": "Təhlilə kim sədrlik etməlidir?",
+   "o": [
+    "Ən yeni işçi",
+    "Xarici müştəri",
+    "Ali rəhbərlik",
+    "Təmizlikçi"
+   ],
+   "a": 2,
+   "why": "Təhlili ali rəhbərlik aparır."
+  },
+  {
+   "part": 5,
+   "q": "Protokoldakı yaxşı tədbirdə nə var?",
+   "o": [
+    "Yalnız mövzu",
+    "Müddət yoxdur",
+    "Yalnız şöbə",
+    "Konkret nəticə, məsul və müddət"
+   ],
+   "a": 3,
+   "why": "Bunlar izləməni mümkün edir."
+  },
+  {
+   "part": 5,
+   "q": "Protokolda nə qeyd olunmalıdır?",
+   "o": [
+    "Qərarlar, tədbirlər və resurslar",
+    "Yalnız nahar menyusu",
+    "Heç nə",
+    "Yalnız adlar"
+   ],
+   "a": 0,
+   "why": "Bunlar əsas çıxışlardır."
+  },
+  {
+   "part": 5,
+   "q": "İştirakçı şəxsən gələ bilmirsə:",
+   "o": [
+    "Təhlil birdəfəlik ləğv edilir",
+    "Ali rəhbərlik həqiqətən iştirak edirsə, uzaqdan qoşula bilər",
+    "Protokol buraxılır",
+    "Heç kimə deyilmir"
+   ],
+   "a": 1,
+   "why": "Uzaqdan iştirak məqbuldur."
+  },
+  {
+   "part": 5,
+   "q": "Ali rəhbərlik üçün yaxşı sual hansıdır?",
+   "o": [
+    "Kim kofe istəyir?",
+    "Maşın haradadır?",
+    "Məqsədlərimizə nail oluruq, yoxsa niyə yox?",
+    "Hava necədir?"
+   ],
+   "a": 2,
+   "why": "Suallar qərarlara aparmalıdır."
+  },
+  {
+   "part": 5,
+   "q": "Hansı gündəlik maddəsi təhlilə aiddir?",
+   "o": [
+    "Lotereya",
+    "Ziyafət planı",
+    "Lətifə raundu",
+    "Müştəri rəyi və məqsədlər"
+   ],
+   "a": 3,
+   "why": "Müştəri və məqsəd nəticələri əsasdır."
+  },
+  {
+   "part": 5,
+   "q": "Uzun təqdimatlardan niyə qaçmaq lazımdır?",
+   "o": [
+    "Vaxt qərarlar üçün lazımdır",
+    "Onlar qanunsuzdur",
+    "Onlar heç nəyə başa gəlmir",
+    "Onlar məcburidir"
+   ],
+   "a": 0,
+   "why": "Müzakirə və qərarlar üstünlük təşkil etməlidir."
+  },
+  {
+   "part": 6,
+   "q": "Tədbirlərin izlənməsi nə ilə aparılır?",
+   "o": [
+    "Yalnız yaddaşla",
+    "Məsul və müddətləri olan tədbirlər jurnalı ilə",
+    "Nəzərə almamaqla",
+    "Növbəti auditi gözləməklə"
+   ],
+   "a": 1,
+   "why": "Jurnal şəffaflıq verir."
+  },
+  {
+   "part": 6,
+   "q": "Tipik problem hansıdır?",
+   "o": [
+    "Müntəzəm təhlillər",
+    "Cəlb olunmuş ali rəhbərlik",
+    "Yalnız auditdən əvvəl keçirilən təhlil",
+    "Aydın qərarlar"
+   ],
+   "a": 2,
+   "why": "Auditə görə gecikmiş təhlillər zəifdir."
+  },
+  {
+   "part": 6,
+   "q": "Auditorlar rəhbərlik təhlilini niyə yoxlayır?",
+   "o": [
+    "Slaydların rəngi üçün",
+    "Səhifə sayı üçün",
+    "Yemək üçün",
+    "Ali rəhbərliyin iştirakını və qərarları görmək üçün"
+   ],
+   "a": 3,
+   "why": "Liderlik KİS-in mərkəzidir."
+  },
+  {
+   "part": 6,
+   "q": "Rəhbərlik təhlili nə vaxt nəyisə dəyişməlidir?",
+   "o": [
+    "Nəticələr və ya kontekst ehtiyac göstərəndə",
+    "Heç vaxt",
+    "Yalnız yanvarda",
+    "Yalnız auditdə"
+   ],
+   "a": 0,
+   "why": "Təhlil sistemi yaxşılaşdırmaq üçündür."
+  },
+  {
+   "part": 6,
+   "q": "Təhlili yaxşılaşdırmağın yaxşı yolu hansıdır?",
+   "o": [
+    "Daha uzun etmək",
+    "İştirakçılardan rəy istəmək və hesabatları qısaltmaq",
+    "Qərarları silmək",
+    "Onu buraxmaq"
+   ],
+   "a": 1,
+   "why": "Davamlı təkmilləşdirmə təhlilin özünə də aiddir."
+  },
+  {
+   "part": 6,
+   "q": "KİS təhlilini biznes iclası ilə birləşdirmək olarmı?",
+   "o": [
+    "Xeyr, heç vaxt",
+    "Yalnız cümə günləri",
+    "Bəli, bütün tələb olunan girişlər əhatə olunur və qeydlər aparılırsa",
+    "Yalnız auditorlarla"
+   ],
+   "a": 2,
+   "why": "Tələblər yerinə yetirilirsə, birləşdirmə məqbuldur."
+  },
+  {
+   "part": 6,
+   "q": "Rəhbərlik təhlilinin məqsədi nədir?",
+   "o": [
+    "İşçiləri günahlandırmaq",
+    "Auditlərdən qaçmaq",
+    "Təlimi azaltmaq",
+    "KİS-in uyğun, adekvat, səmərəli və strategiya ilə uzlaşan qalmasını təmin etmək"
+   ],
+   "a": 3,
+   "why": "Bu, 9.3.1-ci bəndin göstərdiyi məqsəddir."
+  }
+ ]
+}
