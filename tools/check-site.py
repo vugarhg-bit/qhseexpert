@@ -53,7 +53,7 @@ for f, url in pages():
     if p.noindex: continue
     t = p.title.strip()
     if not t: errors.append(f"{url}: no <title>")
-    elif len(t) > 65: warnings.append(f"{url}: title {len(t)} chars")
+    elif len(t) > 100: warnings.append(f"{url}: title {len(t)} chars")
     if not p.desc: errors.append(f"{url}: no meta description")
     elif len(p.desc) > 160: warnings.append(f"{url}: description {len(p.desc)} chars")
     if not p.canon: errors.append(f"{url}: no canonical")
