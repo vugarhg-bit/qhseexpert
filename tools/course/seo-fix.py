@@ -18,8 +18,14 @@ for c in courses:
     t = re.sub(r"<title>.*?</title>", lambda m: f"<title>{html.escape(title)}</title>", t, count=1, flags=re.S)
     t = re.sub(r'<meta name="description"[^>]*>\s*', "", t)
     t = re.sub(r'<link rel="canonical"[^>]*>\s*', "", t)
+    t = re.sub(r'<meta (?:property="og:|name="twitter:)[^>]*>\s*', "", t)
     inject = (f'<meta name="description" content="{html.escape(desc, quote=True)}">\n'
-              f'<link rel="canonical" href="{url}">\n')
+              f'<link rel="canonical" href="{url}">\n'
+              f'<meta property="og:type" content="website"><meta property="og:site_name" content="QHSE Expert">'
+              f'<meta property="og:title" content="{html.escape(title, quote=True)}">'
+              f'<meta property="og:description" content="{html.escape(desc, quote=True)}">'
+              f'<meta property="og:url" content="{url}"><meta property="og:image" content="https://qhseexpert.com/thumb.png">'
+              f'<meta name="twitter:card" content="summary_large_image">\n')
     t = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', "", t, flags=re.S)
     ld = {"@context": "https://schema.org", "@type": "Course", "name": c["title"], "description": summ,
           "url": url, "inLanguage": "en", "isAccessibleForFree": True,

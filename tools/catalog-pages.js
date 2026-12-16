@@ -165,7 +165,7 @@ ${groups.map(g => `<h3 style="margin-top:28px">${esc(t.groups[g.id])} (${g.list.
     const html = `<!DOCTYPE html>
 <html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(t.title(n))}</title><meta name="description" content="${esc(t.desc(n))}"><link rel="canonical" href="${url}">${hre}
-<meta property="og:type" content="website"><meta property="og:title" content="${esc(t.title(n))}"><meta property="og:description" content="${esc(t.desc(n))}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}/thumb.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:title" content="${esc(t.title(n))}"><meta property="og:description" content="${esc(t.desc(n))}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}/thumb.png"><meta property="og:site_name" content="QHSE Expert"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/portal.css?v=5">${STYLE}<script data-goatcounter="https://qhseexpert.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script src="/assets/visits.js"></script><script type="application/ld+json">${JSON.stringify(ld)}</script></head>
 <body>
