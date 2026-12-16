@@ -278,6 +278,7 @@ def main():
     subprocess.run([sys.executable, str(ROOT / 'tools' / 'apply-theme.py')], check=True, stdout=subprocess.DEVNULL)
     subprocess.run([sys.executable, str(ROOT / 'tools' / 'course' / 'seo-fix.py')], check=True)
     print(len(cat), 'courses in catalogue;', bad, 'skipped')
+    __import__('subprocess').run([sys.executable, str(ROOT / 'tools' / 'add-nav.py')])
     return 1 if bad else 0
 
 if __name__ == '__main__':

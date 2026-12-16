@@ -127,3 +127,4 @@ const all = [...seo, ...catalog, { loc: SITE + "/inspection/" }].concat((() => {
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` + all.map(u => `<url><loc>${u.loc}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ""}</url>`).join("\n") + `\n</urlset>\n`);
 fs.writeFileSync(path.join(ROOT, "urls.txt"), all.map(u => u.loc).join("\n") + "\n");
 console.log("pages:", urls.length);
+try { require("child_process").execSync("python3 " + path.join(ROOT, "tools", "add-nav.py"), {stdio: "inherit"}); } catch (e) { console.error("add-nav failed", e.message); }

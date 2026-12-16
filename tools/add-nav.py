@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""Put the same main navigation (Home, Services, Training, Documents, QHSE Platform, Jobs, Contact + menu)
+into the header of every inner page. Idempotent. Run after any build: python3 tools/add-nav.py"""
+import re, pathlib
+root = pathlib.Path(__file__).resolve().parent.parent
+L = {
+ "en": dict(home="Home", services="Services", training="Training", docs="Documents", plat="QHSE Platform", jobs="HSE Jobs", contact="Contact", news="HSE news", guides="Guides", about="About", kits="Template kits", toon="SafeToon", portal="Client portal", menu="Menu"),
+ "ru": dict(home="Главная", services="Услуги", training="Обучение", docs="Документы", plat="QHSE-платформа", jobs="Вакансии HSE", contact="Контакты", news="Новости", guides="Статьи", about="Обо мне", kits="Комплекты шаблонов", toon="SafeToon", portal="Кабинет клиента", menu="Меню"),
+ "az": dict(home="Ana səhifə", services="Xidmətlər", training="Təlimlər", docs="Sənədlər", plat="QHSE Platforma", jobs="SƏTƏM vakansiyaları", contact="Əlaqə", news="Xəbərlər", guides="Bələdçilər", about="Haqqımda", kits="Şablon dəstləri", toon="SafeToon", portal="Müştəri kabineti", menu="Menyu"),
+}
+CSS = """<style id="qnav-css">
+header .w{position:relative}
+header .qn{display:contents}
+header .qn>a{white-space:nowrap}
+header .qm{position:relative;order:9}
+header .qm summary{list-style:none;cursor:pointer;display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;padding:0 11px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.07)}
+header .qm summary::-webkit-details-marker{display:none}
+header .qm summary i{display:block;height:2.5px;border-radius:2px;background:#fff}
+header .qm .qd{position:absolute;right:0;top:52px;z-index:80;min-width:240px;padding:10px;border-radius:16px;background:#0e121e;border:1px solid rgba(255,255,255,.14);box-shadow:0 24px 60px rgba(0,0,0,.5)}
+header .qm .qd a{display:block;padding:13px 14px;min-height:44px;border-radius:10px;font-size:16px;font-weight:600;color:#e6ecf7!important}
+header .qm .qd a:hover{background:rgba(255,255,255,.09)}
+header .qm .qd a.mo{display:none}
+@media(max-width:900px){header .qn>a{display:none}header .qm .qd a.mo{display:block}header .qm .qd{left:0;right:auto;max-width:92vw}}
+</style>"""
+OLD = re.compile(r'<a href="(?:/(?:ru/|az/)?|/(?:ru/|az/)?#contact|/(?:ru/|az/)?(?:documents|news|guides)/)">[^<]*</a>')
+def block(lang):
+    t = L[lang]; p = "" if lang == "en" else "/" + lang
+    main = [(p + "/", t["home"]), (p + "/#services", t["services"]), (p + "/#training", t["training"]), (p + "/documents/", t["docs"]), ("https://app.qhseexpert.com", t["plat"]), (p + "/#jobs", t["jobs"]), (p + "/#contact", t["contact"])]
+    more = [(p + "/news/", t["news"]), (p + "/guides/", t["guides"]), (p + "/#kits", t["kits"]), (p + "/#safetoon", t["toon"]), (p + "/portal/" if lang == "en" else "/portal/", t["portal"]), (p + "/#about", t["about"])]
+    a = "".join(f'<a href="{h}">{x}</a>' for h, x in main)
+    d = "".join(f'<a class="mo" href="{h}">{x}</a>' for h, x in main[1:]) + "".join(f'<a href="{h}">{x}</a>' for h, x in more)
+    return f'<span class="qn">{a}<details class="qm"><summary aria-label="{t["menu"]}"><i></i><i></i><i></i></summary><div class="qd">{d}</div></details></span>'
+n = 0
+for f in root.rglob("*.html"):
+    rel = f.relative_to(root).as_posix()
+    if rel.startswith(("node_modules", "private", "preview", ".git", "tools/", "samples/")) or rel in ("index.html", "ru/index.html", "az/index.html"): continue
+    s = f.read_text(encoding="utf-8")
+    m = re.search(r"<header(?: class=\"top\")?>(.*?)</header>", s, re.S)
+    if not m or 'class="w"' not in m.group(0) and "<header>" not in m.group(0): continue
+    if "qn" in m.group(0) and 'class="qn"' in m.group(0): continue
+    lang = "ru" if (rel.startswith("ru/") or "/ru/" in "/" + rel) else "az" if (rel.startswith("az/") or "/az/" in "/" + rel) else "en"
+    inner = m.group(1)
+    new = OLD.sub("", inner)
+    # insert block after the brand <b>…</b>
+    if "</b>" in new: new = new.replace("</b>", "</b>" + block(lang), 1)
+    else: new = block(lang) + new
+    s2 = s.replace(inner, new, 1)
+    if "qnav-css" not in s2: s2 = s2.replace("</head>", CSS + "</head>", 1)
+    f.write_text(s2, encoding="utf-8"); n += 1
+print("nav added to", n, "pages")
