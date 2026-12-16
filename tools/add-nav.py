@@ -4,9 +4,9 @@ into the header of every inner page. Idempotent. Run after any build: python3 to
 import re, pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
 L = {
- "en": dict(home="Home", services="Services", training="Training", docs="Documents", plat="QHSE Platform", jobs="HSE Jobs", contact="Contact", news="HSE news", guides="Guides", about="About", kits="Template kits", toon="SafeToon", portal="Client portal", menu="Menu"),
- "ru": dict(home="Главная", services="Услуги", training="Обучение", docs="Документы", plat="QHSE-платформа", jobs="Вакансии HSE", contact="Контакты", news="Новости", guides="Статьи", about="Обо мне", kits="Комплекты шаблонов", toon="SafeToon", portal="Кабинет клиента", menu="Меню"),
- "az": dict(home="Ana səhifə", services="Xidmətlər", training="Təlimlər", docs="Sənədlər", plat="QHSE Platforma", jobs="SƏTƏM vakansiyaları", contact="Əlaqə", news="Xəbərlər", guides="Bələdçilər", about="Haqqımda", kits="Şablon dəstləri", toon="SafeToon", portal="Müştəri kabineti", menu="Menyu"),
+ "en": dict(home="Home", services="Services", training="Online Training & Certification", docs="ISO Document Packages", tenders="Tenders", plat="QHSE Platform", jobs="HSE Jobs", contact="Contact", news="HSE news", guides="Guides", about="About", kits="Template kits", toon="SafeToon", portal="Client portal", menu="Menu"),
+ "ru": dict(home="Главная", services="Услуги", training="Онлайн-обучение и сертификация", docs="Пакеты документов ISO", tenders="Тендеры", plat="QHSE-платформа", jobs="Вакансии HSE", contact="Контакты", news="Новости", guides="Статьи", about="Обо мне", kits="Комплекты шаблонов", toon="SafeToon", portal="Кабинет клиента", menu="Меню"),
+ "az": dict(home="Ana səhifə", services="Xidmətlər", training="Onlayn təlim və sertifikasiya", docs="ISO sənəd paketləri", tenders="Tenderlər", plat="QHSE Platforma", jobs="SƏTƏM vakansiyaları", contact="Əlaqə", news="Xəbərlər", guides="Bələdçilər", about="Haqqımda", kits="Şablon dəstləri", toon="SafeToon", portal="Müştəri kabineti", menu="Menyu"),
 }
 CSS = """<style id="qnav-css">
 header .w{position:relative}
@@ -20,15 +20,15 @@ header .qm .qd{position:absolute;right:0;top:52px;z-index:80;min-width:240px;pad
 header .qm .qd a{display:block;padding:13px 14px;min-height:44px;border-radius:10px;font-size:16px;font-weight:600;color:#e6ecf7!important}
 header .qm .qd a:hover{background:rgba(255,255,255,.09)}
 header .qm .qd a.mo{display:none}
-@media(max-width:900px){header .qn>a{display:none}header .qm .qd a.mo{display:block}header .qm .qd{left:0;right:auto;max-width:92vw}}
+@media(max-width:900px){header .w{gap:8px}header .qn>a{order:5;display:inline-flex;align-items:center;min-height:42px;padding:0 14px!important;border-radius:999px;font-size:14px!important;font-weight:700;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);white-space:normal;text-align:center;line-height:1.15}header .qm{order:4;margin-left:auto}header .qm .qd{right:0;left:auto;max-width:92vw}}
 </style>"""
 OLD = re.compile(r'<a href="(?:/(?:ru/|az/)?|/(?:ru/|az/)?#contact|/(?:ru/|az/)?(?:documents|news|guides)/)">[^<]*</a>')
 def block(lang):
     t = L[lang]; p = "" if lang == "en" else "/" + lang
-    main = [(p + "/", t["home"]), (p + "/#services", t["services"]), (p + "/#training", t["training"]), (p + "/documents/", t["docs"]), ("https://app.qhseexpert.com", t["plat"]), (p + "/#jobs", t["jobs"]), (p + "/#contact", t["contact"])]
-    more = [(p + "/news/", t["news"]), (p + "/guides/", t["guides"]), (p + "/#kits", t["kits"]), (p + "/#safetoon", t["toon"]), (p + "/portal/" if lang == "en" else "/portal/", t["portal"]), (p + "/#about", t["about"])]
+    main = [(p + "/", t["home"]), (p + "/#services", t["services"]), (p + "/tenders/", t["tenders"]), (p + "/documents/", t["docs"]), (p + "/#training", t["training"]), ("https://app.qhseexpert.com", t["plat"])]
+    more = [(p + "/#jobs", t["jobs"]), (p + "/#contact", t["contact"]), (p + "/news/", t["news"]), (p + "/guides/", t["guides"]), (p + "/#kits", t["kits"]), (p + "/#safetoon", t["toon"]), (p + "/portal/" if lang == "en" else "/portal/", t["portal"]), (p + "/#about", t["about"])]
     a = "".join(f'<a href="{h}">{x}</a>' for h, x in main)
-    d = "".join(f'<a class="mo" href="{h}">{x}</a>' for h, x in main[1:]) + "".join(f'<a href="{h}">{x}</a>' for h, x in more)
+    d = "".join(f'<a href="{h}">{x}</a>' for h, x in more)
     return f'<span class="qn">{a}<details class="qm"><summary aria-label="{t["menu"]}"><i></i><i></i><i></i></summary><div class="qd">{d}</div></details></span>'
 n = 0
 for f in root.rglob("*.html"):
@@ -37,7 +37,10 @@ for f in root.rglob("*.html"):
     s = f.read_text(encoding="utf-8")
     m = re.search(r"<header(?: class=\"top\")?>(.*?)</header>", s, re.S)
     if not m or 'class="w"' not in m.group(0) and "<header>" not in m.group(0): continue
-    if "qn" in m.group(0) and 'class="qn"' in m.group(0): continue
+    if 'class="qn"' in m.group(0):
+        s = re.sub(r'<span class="qn">.*?</details></span>', "", s, count=1, flags=re.S)
+        s = re.sub(r'<style id="qnav-css">.*?</style>', "", s, count=1, flags=re.S)
+        m = re.search(r"<header(?: class=\"top\")?>(.*?)</header>", s, re.S)
     lang = "ru" if (rel.startswith("ru/") or "/ru/" in "/" + rel) else "az" if (rel.startswith("az/") or "/az/" in "/" + rel) else "en"
     inner = m.group(1)
     new = OLD.sub("", inner)
