@@ -1,0 +1,1589 @@
+{
+ "slug": "material-receiving-traceability",
+ "code": "QE-MRI-01",
+ "title": "Materialların qəbulu və izlənilmə",
+ "subtitle": "Materialları və sertifikatları qəbul zamanı yoxlamaq və izlənilməni qorumaq",
+ "summary": "Qəbul prosesi, EN 10204 sertifikatları, sertifikat və materialların yoxlanması, identifikasiya və markalama, saxlanma və buraxılış, istehsalda izlənilmə, uyğunsuz material, qeydlər və yekun sənəd dosyesi.",
+ "duration": "2 saat 00 dəq",
+ "status": "New",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 3,
+  "4": 4,
+  "5": 4,
+  "6": 3
+ },
+ "certSoon": true,
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Materialların qəbulu və izlənilmə",
+   "sub": "Materialları və sertifikatları qəbul zamanı necə yoxlamaq, düzgün saxlamaq və istehsal boyu izlənilməni qorumaq olar",
+   "meta": "QHSE Expert · Kurs QE-MRI-01",
+   "notes": "Qrupu salamlayın. Yanlış markalı vərəq kəsmə masasına çatanda meydançada nə baş verdiyini soruşun."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə edə biləcəksiniz",
+   "items": [
+    "Giriş nəzarətini addım-addım aparmaq",
+    "EN 10204 yoxlama sənədini oxumaq və təsdiqləmək",
+    "Materialı elə identifikasiya etmək, markalamaq və saxlamaq ki, marka və ərinti izlənilən qalsın",
+    "Kəsmə və istehsal zamanı markalamanı köçürmək və izlənilməni qorumaq",
+    "Uyğunsuz materialla işləmək və izlənilən dosye hazırlamaq"
+   ],
+   "notes": "Məqsədləri ucadan oxuyun və qrupun nələri artıq bildiyini soruşun."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun xəritəsi",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Giriş nəzarəti niyə vacibdir",
+     "15 dəq"
+    ],
+    [
+     "2",
+     "Sənədlər və EN 10204 sertifikatları",
+     "20 dəq"
+    ],
+    [
+     "3",
+     "Materialın yoxlanması",
+     "20 dəq"
+    ],
+    [
+     "4",
+     "İdentifikasiya, markalama və saxlanma",
+     "20 dəq"
+    ],
+    [
+     "5",
+     "İstehsalda izlənilmə",
+     "20 dəq"
+    ],
+    [
+     "6",
+     "Uyğunsuz material və qeydlər",
+     "15 dəq"
+    ],
+    [
+     "İmtahan",
+     "20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Strukturu izah edin: altı hissə, hər biri biliyin yoxlanması ilə bitir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Giriş nəzarəti niyə vacibdir",
+   "num": "01",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "m1",
+   "layout": "statement",
+   "title": "Qaynaqdan sonra aşkarlanan yanlış material qəbuldakından dəfələrlə baha başa gəlir",
+   "sub": "Giriş nəzarəti ilk nəzarət nöqtəsidir: o, uyğunsuz materialı dəyər əlavə olunmamış dayandırır.",
+   "notes": "İstehsaldan sonra təkrar iş, brak və müştəri iddiaları qapıda yoxlamadan qat-qat bahadır."
+  },
+  {
+   "id": "c2",
+   "layout": "cards",
+   "title": "Giriş nəzarətinin məqsədləri",
+   "cards": [
+    [
+     "Uyğunluq",
+     "Material sifarişə və spesifikasiyaya uyğundur"
+    ],
+    [
+     "Sübut",
+     "Sertifikatlar və sənədlər tam və düzgündür"
+    ],
+    [
+     "Eyniyyət",
+     "Hər vahid öz sertifikatına bağlanır"
+    ],
+    [
+     "Vəziyyət",
+     "Zədə, korroziya və çirklənmə yoxdur"
+    ]
+   ],
+   "notes": "ISO 9001-in 8.4.2 (xarici təminatın verifikasiyası) və 8.5.2 (identifikasiya və izlənilmə) bəndlərinə əlaqə."
+  },
+  {
+   "id": "s3",
+   "layout": "steps",
+   "title": "Qəbul prosesi",
+   "steps": [
+    [
+     "Hazırlıq",
+     "Satınalma sifarişindən nə gözləndiyini bilmək"
+    ],
+    [
+     "Yoxlama",
+     "Sənədlər, miqdar, identifikasiya, vəziyyət"
+    ],
+    [
+     "Qərar",
+     "Qəbul, saxlama və ya rədd; qeyd etmək"
+    ],
+    [
+     "Buraxılış",
+     "Qəbul olunmuş materialı markalayıb anbara aparmaq"
+    ]
+   ],
+   "notes": "Material buraxılmayana qədər istehsala verməyin."
+  },
+  {
+   "id": "b4",
+   "layout": "bullets",
+   "title": "Kim nə edir",
+   "items": [
+    "Satınalma: tam tələblərlə sifariş verir",
+    "Anbar: qəbul edir, boşaldır, qoruyur və qeydlər aparır",
+    "QC: yoxlayır və sertifikatları təhlil edir",
+    "İstehsal: yalnız buraxılmış materialdan istifadə edir",
+    "Texniki şöbə: kənarlaşma və güzəştlər barədə qərar verir"
+   ],
+   "notes": "Buraxılış səlahiyyəti olanı və güzəşti təsdiq edə bilənləri müəyyən edin."
+  },
+  {
+   "id": "b5",
+   "layout": "bullets",
+   "title": "Qəbulda tipik nasazlıqlar",
+   "items": [
+    "Marka və ya qalınlıq sifarişə uyğun deyil",
+    "Sertifikat yoxdur, yanlışdır və ya başqa ərinti üçündür",
+    "Ərinti və ya partiya markalaması olmayan material",
+    "Zədələnmiş, korroziyalı və ya nəm material",
+    "Markaları fərqləndirmək mümkün olmayan qarışıq anbar"
+   ],
+   "notes": "İş yerindən nümunə paylaşın."
+  },
+  {
+   "id": "c6",
+   "layout": "cards",
+   "title": "Material tələbləri haradan gəlir",
+   "cards": [
+    [
+     "Müqavilə",
+     "Müştəri və layihə spesifikasiyaları"
+    ],
+    [
+     "Standartlar",
+     "Polad, bolt, sərfiyyat materialları standartları"
+    ],
+    [
+     "Rəsmlər",
+     "Marka, qalınlıq və xüsusi tələblər"
+    ],
+    [
+     "Satınalma sifarişi",
+     "Sənədlər, markalama, sınaq və çatdırılma"
+    ]
+   ],
+   "notes": "Sifarişdə tələblər yoxdursa, təchizatçı sizə lazım olandan fərqli şey çatdıra bilər."
+  },
+  {
+   "id": "t7",
+   "layout": "table",
+   "title": "Polad vərəq üçün sifariş məlumatı (nümunə)",
+   "head": [
+    "Element",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Marka və standart",
+     "Rəsmdəki kimi"
+    ],
+    [
+     "Ölçülər və tolerantlıq",
+     "Göstərildiyi kimi"
+    ],
+    [
+     "Miqdar",
+     "Say və ya kütlə"
+    ],
+    [
+     "Yoxlama sənədi",
+     "Tələb olunan növ, məsələn 3.1"
+    ],
+    [
+     "Markalama",
+     "Hər vərəqdə ərinti nömrəsi və marka"
+    ],
+    [
+     "Çatdırılma",
+     "Tarix, yer, qablaşdırma"
+    ]
+   ],
+   "notes": "Sifarişə daxil ediləcək başlıqların illüstrasiyası."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 1",
+   "q": "Giriş nəzarəti uyğunsuz materialı dayandırmaq üçün niyə ən ucuz nöqtədir?",
+   "a": "Çünki hələ dəyər əlavə olunmayıb. Kəsmə və qaynaqdan sonra brak və təkrar iş qat-qat bahadır.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Sənədlər və EN 10204 sertifikatları",
+   "num": "02",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c8",
+   "layout": "cards",
+   "title": "Material ilə gələn sənədlər",
+   "cards": [
+    [
+     "Qaimə",
+     "Mövqelər, miqdar, sifariş istinadı"
+    ],
+    [
+     "Qablaşdırma vərəqi",
+     "Bağlamalar, ərinti nömrələri, kütlə"
+    ],
+    [
+     "Yoxlama sənədi",
+     "Sınaq nəticələri sertifikatı"
+    ],
+    [
+     "Digər",
+     "Bəyannamələr, təhlükəsizlik pasportları, uyğunluq sənədləri"
+    ]
+   ],
+   "notes": "Sənədlərin sifarişə və çatdırılan mövqelərə aid olduğunu yoxlayın."
+  },
+  {
+   "id": "t9",
+   "layout": "table",
+   "title": "EN 10204 yoxlama sənədləri",
+   "head": [
+    "Növ",
+    "Ad",
+    "Əsas"
+   ],
+   "rows": [
+    [
+     "2.1",
+     "Sifarişə uyğunluq bəyannaməsi",
+     "İstehsalçı bəyan edir; sınaq nəticələri yoxdur"
+    ],
+    [
+     "2.2",
+     "Sınaq protokolu",
+     "İstehsalçının qeyri-spesifik yoxlaması"
+    ],
+    [
+     "3.1",
+     "3.1 yoxlama sertifikatı",
+     "Spesifik yoxlama; istehsalçının inspektoru istehsaldan asılı deyil"
+    ],
+    [
+     "3.2",
+     "3.2 yoxlama sertifikatı",
+     "3.1 məzmunu üstəgəl sifarişçinin və ya müstəqil inspektorun təsdiqi"
+    ]
+   ],
+   "notes": "Mənbə: EN 10204:2004 Metal məmulatlar — Yoxlama sənədlərinin növləri. Sifarişçi lazımi növü sifarişdə göstərməlidir."
+  },
+  {
+   "id": "b10",
+   "layout": "bullets",
+   "title": "Spesifik və qeyri-spesifik yoxlama",
+   "items": [
+    "Qeyri-spesifik: çatdırılmayan məmulatlar üzərində sınaqlar",
+    "Spesifik: çatdırılan məmulatlar və ya partiya üzərində sınaqlar",
+    "2.2 növü qeyri-spesifik yoxlamadan gəlir",
+    "3.1 və 3.2 növləri spesifik yoxlamadan gəlir",
+    "Növü risk və tələbə görə seçin"
+   ],
+   "notes": "Konstruksiya polad üçün çox vaxt 3.1 istifadə olunur, lakin spesifikasiya həll edir."
+  },
+  {
+   "id": "c11",
+   "layout": "cards",
+   "title": "3.1 sertifikatı adətən nəyi göstərir",
+   "cards": [
+    [
+     "İdentifikasiya",
+     "İstehsalçı, ərinti nömrəsi, məmulat"
+    ],
+    [
+     "Kimyəvi analiz",
+     "Ərintinin tərkibi"
+    ],
+    [
+     "Mexaniki sınaqlar",
+     "Axma həddi, möhkəmlik, uzanma, lazım olduqda zərbə"
+    ],
+    [
+     "Bəyanat və imza",
+     "Sifarişə uyğunluq, səlahiyyətli şəxsin imzası"
+    ]
+   ],
+   "notes": "Məmulat standartı və sifarişin hansı qiymətləri tələb etdiyini yoxlayın."
+  },
+  {
+   "id": "b12",
+   "layout": "bullets",
+   "title": "Sertifikatın yoxlama siyahısı",
+   "items": [
+    "Standart və marka sifarişə uyğundur",
+    "Ərinti və ya partiya nömrəsi materialdakı markalama ilə üst-üstə düşür",
+    "Kimyəvi və mexaniki qiymətlər standart hədləri daxilindədir",
+    "Çatdırılma vəziyyəti və ölçülər uyğundur",
+    "İstehsalçının səlahiyyətli şəxsinin imzası və möhürü"
+   ],
+   "notes": "Markalamaya uyğun gəlməyən sertifikat həmin material üçün etibarlı deyil."
+  },
+  {
+   "id": "c13",
+   "layout": "cards",
+   "title": "Sertifikatlarda xəbərdarlıq əlamətləri",
+   "cards": [
+    [
+     "Dəyişdirilmiş",
+     "Düzəlişlər, müxtəlif şriftlər, qəribə tərtibat"
+    ],
+    [
+     "Uyğunsuzluq",
+     "Ərinti nömrələri və ya tarixlər üst-üstə düşmür"
+    ],
+    [
+     "Surət",
+     "İzlənilən mənbəsi olmayan surətin surəti"
+    ],
+    [
+     "Çatışmayan məlumat",
+     "Standartın tələb etdiyi qiymətlər yoxdur"
+    ]
+   ],
+   "notes": "Sertifikata şübhə var? Təchizatçıdan zavoddan təsdiq istəyin və müstəqil sınağı nəzərə alın."
+  },
+  {
+   "id": "b14",
+   "layout": "bullets",
+   "title": "Rəqəmsal və üçüncü tərəf sertifikatları",
+   "items": [
+    "Elektron sertifikatlar izlənilən və təhlükəsiz olmalıdır",
+    "İmkan olduqda mənbəni və həqiqiliyi yoxlayın",
+    "3.2 üçün üçüncü tərəf yoxlama hesabatları tələb oluna bilər",
+    "Elektron surətləri idarə olunan qeyd kimi saxlayın",
+    "Sertifikatın fiziki partiyaya uyğunluğunu yoxlayın"
+   ],
+   "notes": "Saxta sertifikatlar mövcuddur. Yoxlama riski azaldır."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 2",
+   "q": "EN 10204-ün 3.1 və 3.2 növləri arasında fərq nədir?",
+   "a": "Hər ikisi spesifik yoxlamaya əsaslanır. 3.2 növü əlavə olaraq sifarişçinin nümayəndəsi və ya müstəqil inspektor tərəfindən təsdiqlənir.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Materialın yoxlanması",
+   "num": "03",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "s15",
+   "layout": "steps",
+   "title": "Qəbulda fiziki yoxlama",
+   "steps": [
+    [
+     "Müqayisə",
+     "Çatdırılmanı sifariş və qablaşdırma vərəqi ilə"
+    ],
+    [
+     "Identifikasiya",
+     "Markalamanı oxuyun və ərinti nömrələrini uyğunlaşdırın"
+    ],
+    [
+     "Ölçmə",
+     "Tələb olunan ölçülər və qalınlıq"
+    ],
+    [
+     "Baxış",
+     "Səth və vəziyyət"
+    ]
+   ],
+   "notes": "Hər addımı qəbul hesabatında qeyd edin."
+  },
+  {
+   "id": "c16",
+   "layout": "cards",
+   "title": "Vərəq və profillərdə nəyi yoxlamalı",
+   "cards": [
+    [
+     "Ölçülər",
+     "Qalınlıq, en, uzunluq, müstəvilik spesifikasiyaya görə"
+    ],
+    [
+     "Səth",
+     "Laminasiya, dərin cızıq, güclü pas, çuxur yoxdur"
+    ],
+    [
+     "Markalama",
+     "Marka, ərinti nömrəsi, istehsalçının işarəsi"
+    ],
+    [
+     "Miqdar",
+     "Parça sayı və ya kütlə"
+    ]
+   ],
+   "notes": "Kalibrlənmiş ölçü alətlərindən istifadə edin və qiymətləri qeyd edin."
+  },
+  {
+   "id": "b17",
+   "layout": "bullets",
+   "title": "Qəbulda istifadə olunan alətlər",
+   "items": [
+    "Uzunluq və en üçün ruletka və ya xətkeş",
+    "Qalınlıq üçün ştangenpərgar və ya ultrasəs qalınlıq ölçən",
+    "Müstəvilik üçün xətkeş",
+    "Səth yoxlaması üçün fənər və lupa",
+    "Göstərildikdə sərtlik ölçən və ya PMI cihazı"
+   ],
+   "notes": "Ölçü alətləri kalibrləmə müddətində olmalıdır."
+  },
+  {
+   "id": "c18",
+   "layout": "cards",
+   "title": "PMI: materialın müsbət identifikasiyası",
+   "cards": [
+    [
+     "Məqsəd",
+     "Materialın ərinti tərkibini təsdiqləmək"
+    ],
+    [
+     "Nə vaxt",
+     "Paslanmayan, legirli poladlar, kritik istismar"
+    ],
+    [
+     "Necə",
+     "Səthdə portativ analizator"
+    ],
+    [
+     "Qeydlər",
+     "Göstərici, cihaz və operator"
+    ]
+   ],
+   "notes": "PMI bütün karbonlu polad üçün lazım deyil. Spesifikasiya tələb etdikdə tələb olunur."
+  },
+  {
+   "id": "b19",
+   "layout": "bullets",
+   "title": "Bolt, qayka və bərkidicilərin yoxlanması",
+   "items": [
+    "Bolt və qaykalarda möhkəmlik sinfi markalaması",
+    "İstehsalçının işarəsi",
+    "Sertifikat və partiya nömrəsi",
+    "Uyğun yığımlar: bolt, qayka və şayba eyni sistemdən",
+    "Vəziyyət: pas, zədə və ya yanlış örtük yoxdur"
+   ],
+   "notes": "Konstruksiya boltlamaları üçün boltlu birləşmələr kursuna baxın."
+  },
+  {
+   "id": "c20",
+   "layout": "cards",
+   "title": "Qəbulda qaynaq sərfiyyat materialları",
+   "cards": [
+    [
+     "Növ",
+     "Sifariş edildiyi kimi elektrod, tel, flüs, qaz"
+    ],
+    [
+     "Partiya",
+     "Partiya nömrələri və sertifikatlar"
+    ],
+    [
+     "Qablaşdırma",
+     "Möhürlü və zədəsiz"
+    ],
+    [
+     "Saxlanma müddəti",
+     "Tətbiq olunduqda müddət daxilində"
+    ]
+   ],
+   "notes": "Qəbuldan sonra sərfiyyat materiallarını istehsalçının təlimatına görə saxlayın."
+  },
+  {
+   "id": "b21",
+   "layout": "bullets",
+   "title": "Örtüklər və kimyəvi maddələr",
+   "items": [
+    "Məhsulun adını, partiyanı və son istifadə tarixini yoxlayın",
+    "Qablaşdırmada zədə və ya sızıntı olub-olmadığına baxın",
+    "Texniki və təhlükəsizlik pasportlarını əldə edin",
+    "İstehsalçının göstərdiyi temperaturda saxlayın",
+    "Hər işdə istifadə olunan partiyanı qeyd edin"
+   ],
+   "notes": "Boyanın partiya izlənilməsi çox vaxt örtük spesifikasiyaları ilə tələb olunur."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 3",
+   "q": "PMI adətən nə vaxt tələb olunur?",
+   "a": "Spesifikasiya tələb etdikdə, məsələn paslanmayan və legirli poladlar və kritik istismar üçün tərkibi təsdiqləmək məqsədilə.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — İdentifikasiya, markalama və saxlanma",
+   "num": "04",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c22",
+   "layout": "cards",
+   "title": "İdentifikasiya üsulları",
+   "cards": [
+    [
+     "Boya ilə markalama",
+     "Səthə yazılmış ərinti nömrəsi və marka"
+    ],
+    [
+     "Damğa",
+     "İcazə verilən yerlərdə aşağı gərginlikli damğalar"
+    ],
+    [
+     "Etiket və yarlıqlar",
+     "Bağlama və ya parçalara bərkidilir"
+    ],
+    [
+     "Rəng kodları",
+     "Marka rəng sistemi ilə müəyyən edilir"
+    ]
+   ],
+   "notes": "İcazə verilən üsullar üçün spesifikasiyanı yoxlayın. Bəzi materiallara sərt damğa vurmaq olmaz."
+  },
+  {
+   "id": "b23",
+   "layout": "bullets",
+   "title": "İdentifikasiya prinsipləri",
+   "items": [
+    "Hər parça unikal işarə və ya öz ərintisinə əlaqə daşıyır",
+    "İşarələr daşınma və saxlanmaya davam gətirməlidir",
+    "İşarələr kəsmədən əvvəl köçürülür",
+    "Qalıqlar identifikasiyasını saxlayır",
+    "Səlahiyyətsiz materialı heç vaxt markalamayın"
+   ],
+   "notes": "İdentifikasiyası olmayan parça istehsala girməməlidir."
+  },
+  {
+   "id": "s24",
+   "layout": "steps",
+   "title": "Kəsmə zamanı markalamanın köçürülməsi",
+   "steps": [
+    [
+     "Oxumaq",
+     "İlkin markalamanı və ərinti nömrəsini yoxlayın"
+    ],
+    [
+     "Qeyd",
+     "Ərinti nömrəsini kəsim siyahısına yazın"
+    ],
+    [
+     "Köçürmək",
+     "İlkin işarə kəsilməzdən əvvəl hər kəsilmiş parçanı markalayın"
+    ],
+    [
+     "Yoxlamaq",
+     "İkinci şəxs köçürməni yoxlayır"
+    ]
+   ],
+   "notes": "Köçürmə xətaları izlənilmənin itməsinin əsas səbəbidir."
+  },
+  {
+   "id": "c25",
+   "layout": "cards",
+   "title": "Saxlanma qaydaları",
+   "cards": [
+    [
+     "Ayırma",
+     "Markaları ayırın, paslanmayan poladı karbonlu poladdan uzaq saxlayın"
+    ],
+    [
+     "Yerdən yuxarı",
+     "Rütubət və çirklənmədən qorumaq üçün dayaqlardan istifadə edin"
+    ],
+    [
+     "Qoruma",
+     "Yağış, duz və tozdan örtün"
+    ],
+    [
+     "Giriş",
+     "Tərtibat ehtiyatı tapmağa və təhlükəsiz daşımağa imkan verir"
+    ]
+   ],
+   "notes": "Pis saxlanma yaxşı materialı uyğunsuz materiala çevirir."
+  },
+  {
+   "id": "b26",
+   "layout": "bullets",
+   "title": "Sərfiyyat materiallarının saxlanması",
+   "items": [
+    "Temperatur və rütubət üçün istehsalçının təlimatına əməl edin",
+    "Elektrodları istifadəyə qədər möhürlü qablaşdırmada saxlayın",
+    "Aşağı hidrogenli növlər üçün təlimata görə qızdırılan tutacaq və ya sobalardan istifadə edin",
+    "İstifadə olunmamışı anbara qaytarın və qeyd edin",
+    "Boya və kimyəvi maddələri uyğun, etiketli yerlərdə saxlayın"
+   ],
+   "notes": "Qurutma və saxlanma rəqəmlərini yaddan verməyin. Texniki pasportdan istifadə edin."
+  },
+  {
+   "id": "c27",
+   "layout": "cards",
+   "title": "Buraxılış statusu",
+   "cards": [
+    [
+     "Karantin",
+     "Yoxlama və ya qərar gözləyir"
+    ],
+    [
+     "Buraxılıb",
+     "İstifadəyə qəbul olunub; markalanıb"
+    ],
+    [
+     "Saxlanılır",
+     "Sənəd və ya qərar gözləyir"
+    ],
+    [
+     "Rədd edilib",
+     "Ayrılıb və etiketlənib"
+    ]
+   ],
+   "notes": "Aydın yarlıqlar və ya zonalar və anbar reyestrindən istifadə edin."
+  },
+  {
+   "id": "b28",
+   "layout": "bullets",
+   "title": "Ehtiyatların idarə edilməsi",
+   "items": [
+    "Saxlanma müddəti olanlar üçün ilk gələn ilk çıxır",
+    "Ehtiyatı reyestrlə mütəmadi yoxlayın",
+    "Verilmə qeydləri aparın: kim nəyi hansı iş üçün götürüb",
+    "Artığı markalama pozulmadan qaytarın",
+    "Zədə və itkini dərhal bildirin"
+   ],
+   "notes": "Yaxşı ehtiyat uçotu izlənilməni və xərc nəzarətini dəstəkləyir."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 4",
+   "q": "Vərəqi kəsməzdən əvvəl işarələr niyə köçürülməlidir?",
+   "a": "Çünki ilkin işarə kəsilib ata bilər. Köçürmə olmadan parçaların ərintisini və markasını artıq sübut etmək olmaz.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — İstehsalda izlənilmə",
+   "num": "05",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "c29",
+   "layout": "cards",
+   "title": "İzlənilmə nə deməkdir",
+   "cards": [
+    [
+     "İdentifikasiya",
+     "Məmulat və ya partiyaların unikal identifikasiyası"
+    ],
+    [
+     "Bağlamaq",
+     "Hər vahidi sertifikat və qeydlərə bağlamaq"
+    ],
+    [
+     "İzləmək",
+     "Qəbuldan istehsal vasitəsilə çatdırılmaya qədər"
+    ],
+    [
+     "Tapmaq",
+     "İstənilən vahidin mənşəyini və istifadəsini tapmaq"
+    ]
+   ],
+   "notes": "ISO 9001-in 8.5.2-ci bəndi izlənilmə tələb olunduqda onu şərt qoyur."
+  },
+  {
+   "id": "b30",
+   "layout": "bullets",
+   "title": "İzlənilmə niyə vacibdir",
+   "items": [
+    "Müştərilər və normalar bunu konstruksiya və kritik elementlər üçün tələb edir",
+    "Qüsurlu partiyanın təsirini məhdudlaşdırır",
+    "Düzəldici tədbirləri və geri çağırışı dəstəkləyir",
+    "CE işarəsi və keyfiyyət dosyeləri üçün vacibdir",
+    "Müştəri inamını gücləndirir"
+   ],
+   "notes": "Konstruksiya polad işlərində EN 1090 icra sinfinə uyğun material izlənilməsi tələb edir."
+  },
+  {
+   "id": "t31",
+   "layout": "table",
+   "title": "İzlənilmə səviyyələri",
+   "head": [
+    "Səviyyə",
+    "Nə izlənilir"
+   ],
+   "rows": [
+    [
+     "Partiya",
+     "Elementlər qrupunun partiyası və ya ərintisi"
+    ],
+    [
+     "Parça",
+     "Hər komponent ərintiyə bağlıdır"
+    ],
+    [
+     "Qaynaq",
+     "Hər qaynaq qaynaqçıya, WPS-ə və sərfiyyata bağlıdır"
+    ],
+    [
+     "Yığım",
+     "Komponentlər icra qeydinə bağlıdır"
+    ]
+   ],
+   "notes": "Tələb olunan səviyyəni spesifikasiya, məsələn icra sinfi göstərir."
+  },
+  {
+   "id": "s32",
+   "layout": "steps",
+   "title": "İstehsalçıda tipik axın",
+   "steps": [
+    [
+     "Qəbul",
+     "Material və sertifikatlar ərinti üzrə qeydə alınır"
+    ],
+    [
+     "Kəsmə",
+     "Ərinti nömrələri ilə kəsim siyahısı; markalama köçürülür"
+    ],
+    [
+     "Yığım və qaynaq",
+     "Detal işarələri, qaynaq nömrələri, qaynaqçı identifikatorları"
+    ],
+    [
+     "Göndərmə",
+     "İcra qeydləri və dosye"
+    ]
+   ],
+   "notes": "Zəncir tam olsun deyə hər addımda qeyd əlavə edin."
+  },
+  {
+   "id": "c33",
+   "layout": "cards",
+   "title": "İzlənilmə qeydləri",
+   "cards": [
+    [
+     "Material reyestri",
+     "Ərinti, sertifikat, yer, status"
+    ],
+    [
+     "Kəsim siyahısı",
+     "Parça, ərinti, rəsm istinadı"
+    ],
+    [
+     "Qaynaq xəritəsi və jurnalı",
+     "Qaynaq nömrəsi, qaynaqçı, WPS, sərfiyyat partiyası"
+    ],
+    [
+     "Yoxlama qeydləri",
+     "Detal və qaynaq nömrələrinə bağlı hesabatlar"
+    ]
+   ],
+   "notes": "Sərfiyyat partiya nömrələrini ehtiva edən qaynaq jurnalı tam izlənilməni dəstəkləyir."
+  },
+  {
+   "id": "b34",
+   "layout": "bullets",
+   "title": "İzlənilmənin tipik qırılmaları",
+   "items": [
+    "Ərinti nömrəsi qalıqlara və kəsilmiş parçalara köçürülməyib",
+    "Material ərinti qeyd edilmədən verilib",
+    "Material markasının icazəsiz əvəzlənməsi",
+    "Sertifikatlar çatdırılma ilə bağlı deyil",
+    "Qeydlər işdən sonra doldurulub"
+   ],
+   "notes": "Aydın qaydalar, təlim və dövri yoxlamalarla qarşısını alın."
+  },
+  {
+   "id": "b35",
+   "layout": "bullets",
+   "title": "İzlənilmənin yoxlanması: seçmə yoxlama",
+   "items": [
+    "Emalatxanada bir detal seçin və markalamasını oxuyun",
+    "Ərinti nömrəsini kəsim siyahısında tapın",
+    "Sertifikatı qovluqda tapın",
+    "Marka və qiymətlərin rəsmə uyğunluğunu yoxlayın",
+    "Həmin detal üçün qaynaq qeydlərini tapın"
+   ],
+   "notes": "Bunu daxili auditlərdə və müştəri yoxlamalarından əvvəl edin."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 5",
+   "q": "İstehsal olunmuş detalda ərinti nömrəsi markalaması yoxdur. Bu, izlənilməyə nə edir?",
+   "a": "Sertifikatla əlaqə itir, ona görə materialın uyğunluğunu sübut etmək olmaz. Material təsdiq olunmuş üsulla yenidən identifikasiya edilənə qədər saxlanılmalıdır.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Uyğunsuz material və qeydlər",
+   "num": "06",
+   "notes": "Hissəni təqdim edin."
+  },
+  {
+   "id": "s36",
+   "layout": "steps",
+   "title": "Material uyğun gəlmədikdə",
+   "steps": [
+    [
+     "Identifikasiya",
+     "Markalayın və ayırın"
+    ],
+    [
+     "Qeyd",
+     "Uyğunsuzluq hesabatı açın"
+    ],
+    [
+     "Qərar",
+     "Qaytarmaq, təmir, sınaq, səlahiyyətlə olduğu kimi istifadə və ya silmək"
+    ],
+    [
+     "Bağlama",
+     "Tədbiri yoxlayın və qeyd edin"
+    ]
+   ],
+   "notes": "ISO 9001-in 8.7-ci bəndi uyğunsuz çıxışlara nəzarət tələb edir."
+  },
+  {
+   "id": "c37",
+   "layout": "cards",
+   "title": "Uyğunsuz material üzrə qərarlar",
+   "cards": [
+    [
+     "Təchizatçıya qaytarmaq",
+     "Yanlış marka və ya sertifikatsızlıq üçün adi hal"
+    ],
+    [
+     "Əlavə sınaqlar",
+     "Materialın tələbə cavab verdiyini sübut edən sınaqlar"
+    ],
+    [
+     "Güzəşt",
+     "Kənarlaşma ilə istifadəyə texniki təsdiq"
+    ],
+    [
+     "Silmək",
+     "İstifadə oluna bilməyən material"
+    ]
+   ],
+   "notes": "Güzəşt müvafiq şəxslərin və tələb olunduqda müştərinin icazəsini tələb edir."
+  },
+  {
+   "id": "b38",
+   "layout": "bullets",
+   "title": "Material baxış şurası",
+   "items": [
+    "Texniki şöbə, QA/QC və istehsal nümayəndələri",
+    "Uyğunsuz materiallara baxır və aqibəti barədə qərar verir",
+    "Təhlükəsizliyi, norma və müştəri tələblərini nəzərə alır",
+    "Qərarları və səbəbləri qeyd edir",
+    "Müqavilə tələb etdikdə müştərini məlumatlandırır"
+   ],
+   "notes": "Bəzi şirkətlər ona MRB deyir. Qərar qeydini layihə qovluğunda saxlayın."
+  },
+  {
+   "id": "c39",
+   "layout": "cards",
+   "title": "Saxlanılacaq qeydlər",
+   "cards": [
+    [
+     "Qəbul hesabatı",
+     "Nə gəldi, aparılan yoxlamalar və qərar"
+    ],
+    [
+     "Sertifikatlar",
+     "Ərinti və yerlərə bağlıdır"
+    ],
+    [
+     "NCR-lər",
+     "Rədd və ya kənarlaşan material üçün"
+    ],
+    [
+     "Anbar və verilmə",
+     "Nə harada istifadə olunub"
+    ]
+   ],
+   "notes": "Müqavilə və qanuna uyğun saxlayın."
+  },
+  {
+   "id": "t40",
+   "layout": "table",
+   "title": "Müştəri üçün material dosyesi",
+   "head": [
+    "Element",
+    "Məzmun"
+   ],
+   "rows": [
+    [
+     "Mündəricat",
+     "Sənədlərin siyahısı"
+    ],
+    [
+     "Sertifikatlar",
+     "Ərinti və detal üzrə"
+    ],
+    [
+     "İzlənilmə matrisi",
+     "Detal, ərinti, sertifikat, qaynaq nömrələri"
+    ],
+    [
+     "Sınaq hesabatları",
+     "Lazım olduqda DOS, sərtlik, PMI"
+    ],
+    [
+     "NCR və güzəştlər",
+     "Təsdiqlərlə"
+    ],
+    [
+     "Yekun bəyannamə",
+     "Tələb olunduqda uyğunluq bəyanatı"
+    ]
+   ],
+   "notes": "Dosyeni sonda yox, iş zamanı hazırlayın."
+  },
+  {
+   "id": "b41",
+   "layout": "bullets",
+   "title": "Material nəzarətində audit tapıntıları",
+   "items": [
+    "Sertifikatlar əlçatan deyil və ya materiala uyğunlaşdırılmayıb",
+    "Anbarda və ya sexdə identifikasiya olunmamış material",
+    "Buraxılışsız verilmiş material",
+    "Rədd olunmuş materialın ayrılmaması",
+    "Materialları zədələyən və ya qarışdıran saxlanma"
+   ],
+   "notes": "Bunlardan özünüyoxlama siyahısı kimi istifadə edin."
+  },
+  {
+   "id": "m42",
+   "layout": "statement",
+   "title": "Yaxşı material nəzarəti işləyəndə görünməzdir, uğursuz olanda çox bahadır",
+   "sub": "Qəbulda yoxlayın, identifikasiya edin, saxlayın, markalamanı köçürün və qeydlər aparın ki, hər detal öz hekayəsini danışsın.",
+   "notes": "Kursu yekunlaşdırın."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 6",
+   "q": "Uyğunsuz materialın olduğu kimi istifadəsini kim təsdiq edə bilər?",
+   "a": "Yalnız müəyyən edilmiş səlahiyyəti olan şəxslər, müqavilə tələb etdikdə müştərinin təsdiqi ilə və qərar qeyd edilməlidir.",
+   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Yadda saxlamalı on qayda",
+   "items": [
+    "Çatdırılma gəlməzdən əvvəl nəyin sifariş edildiyini bilin",
+    "Qəbulda sənəd və markalamanı yoxlayın",
+    "Hər sertifikatı materiala uyğunlaşdırın",
+    "Buraxılana qədər materialı saxlayın",
+    "Identifikasiya olunmamış materialdan heç vaxt istifadə etməyin",
+    "İşarələri kəsmədən əvvəl köçürün",
+    "Markaları ayrı saxlayın və zədədən qoruyun",
+    "Qeydləri ərinti və qaynaq nömrəsi ilə bağlı aparın",
+    "Uyğunsuz materialı ayırın və qeyd edin",
+    "Dosyeni işlədikcə hazırlayın"
+   ],
+   "notes": "Qaydaları birlikdə oxuyun."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Material nəzarəti təhlükəsizliyi və nüfuzu qoruyur",
+   "sub": "Düzgün material, düzgün sertifikat, düzgün identifikasiya — həmişə.",
+   "notes": "Kursu yekunlaşdırın və qrupa imtahanı xatırladın."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik",
+   "sub": "«İmtahan» bölməsini açın və 20 suallıq testi verin. Keçmək üçün 80% lazımdır.",
+   "notes": "Qrupa imtahanı və tamamlama sertifikatını xatırladın."
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "ISO 9001-in hansı bəndi kənardan təmin edilən məhsulun verifikasiyasını əhatə edir?",
+   "o": [
+    "8.4.2",
+    "5.2",
+    "6.3",
+    "10.3"
+   ],
+   "a": 0,
+   "why": "8.4.2-ci bənd verifikasiya daxil olmaqla nəzarətin növünü və həcmini əhatə edir."
+  },
+  {
+   "part": 1,
+   "q": "Giriş nəzarəti niyə dəyərlidir?",
+   "o": [
+    "Yalnız çatdırılmanı yavaşladır",
+    "Uyğunsuz materialı dəyər əlavə olunmamış dayandırır",
+    "Kuryerlər tərəfindən tələb olunur",
+    "Sənəd işindən qaçır"
+   ],
+   "a": 1,
+   "why": "Erkən aşkarlama bahalı təkrar işin qarşısını alır."
+  },
+  {
+   "part": 1,
+   "q": "Material istehsala nə vaxt verilə bilər?",
+   "o": [
+    "Gələndə",
+    "Yük maşını gedəndə",
+    "Yoxlanıb və buraxılıb",
+    "Qiymət razılaşdırılanda"
+   ],
+   "a": 2,
+   "why": "Yalnız buraxılmış materialdan istifadə olunur."
+  },
+  {
+   "part": 1,
+   "q": "Qəbulda tipik nasazlıq hansıdır?",
+   "o": [
+    "Mükəmməl sənədlər",
+    "Düzgün markalama",
+    "Aydın identifikasiya",
+    "Sertifikat ərinti nömrəsinə uyğun deyil"
+   ],
+   "a": 3,
+   "why": "Uyğunsuzluq sertifikatın material üçün etibarsız olduğunu bildirir."
+  },
+  {
+   "part": 1,
+   "q": "Material tələbləri haradan gəlir?",
+   "o": [
+    "Müqavilə, standartlar, rəsmlər və satınalma sifarişindən",
+    "Sürücüdən",
+    "Şayiələrdən",
+    "Əlaqəsiz saytlardan"
+   ],
+   "a": 0,
+   "why": "Bu sənədlər ehtiyacı müəyyən edir."
+  },
+  {
+   "part": 1,
+   "q": "Tələb olunan yoxlama sənədi növünü kim göstərməlidir?",
+   "o": [
+    "Sürücü",
+    "Sifarişdə sifarişçi",
+    "Auditor",
+    "Heç kim"
+   ],
+   "a": 1,
+   "why": "EN 10204 növü sifarişçinin göstərməsini gözləyir."
+  },
+  {
+   "part": 1,
+   "q": "Materialı anbara kim buraxa bilər?",
+   "o": [
+    "Qapıdakı hər kəs",
+    "Sürücü",
+    "Yoxlamadan sonra müəyyən edilmiş səlahiyyəti olan şəxs",
+    "Ziyarətçi"
+   ],
+   "a": 2,
+   "why": "Buraxılış idarə olunan qərardır."
+  },
+  {
+   "part": 2,
+   "q": "EN 10204 2.1 növü:",
+   "o": [
+    "Sınaq nəticələri olan sertifikat",
+    "Üçüncü tərəf sertifikatı",
+    "Qablaşdırma vərəqi",
+    "Sifarişə uyğunluq bəyannaməsi"
+   ],
+   "a": 3,
+   "why": "2.1 növü sınaq nəticələri vermir."
+  },
+  {
+   "part": 2,
+   "q": "EN 10204 3.1 növü nəyə əsaslanır?",
+   "o": [
+    "Spesifik yoxlamaya",
+    "Yalnız qeyri-spesifik yoxlamaya",
+    "Yoxlama olmamasına",
+    "Alıcının vizual yoxlamasına"
+   ],
+   "a": 0,
+   "why": "3.1 spesifik yoxlamadan yoxlama sertifikatıdır."
+  },
+  {
+   "part": 2,
+   "q": "EN 10204 3.2 növü kim tərəfindən təsdiqlənir?",
+   "o": [
+    "Yalnız kuryer",
+    "Sifarişçinin və ya müstəqil inspektor, həmçinin istehsalçının nümayəndəsi",
+    "Yalnız kargüzar",
+    "Heç kim"
+   ],
+   "a": 1,
+   "why": "3.2 başqa tərəfin təsdiqini daxil edir."
+  },
+  {
+   "part": 2,
+   "q": "Spesifik yoxlama nə deməkdir?",
+   "o": [
+    "Çatdırılmayan ola bilən məmulatlar üzərində sınaqlar",
+    "Sınaq yoxdur",
+    "Çatdırılan məmulat və ya partiya üzərində sınaqlar",
+    "Yalnız vizual yoxlama"
+   ],
+   "a": 2,
+   "why": "Spesifik yoxlama real çatdırılmaya aiddir."
+  },
+  {
+   "part": 2,
+   "q": "Sertifikat nəyə uyğun olmalıdır?",
+   "o": [
+    "Yük maşınının rənginə",
+    "Havaya",
+    "Sürücünün adına",
+    "Materialdakı ərinti və ya partiya nömrəsinə"
+   ],
+   "a": 3,
+   "why": "Ərinti nömrəsi materialı və sertifikatı bağlayır."
+  },
+  {
+   "part": 2,
+   "q": "Şübhəli sertifikat necə olmalıdır?",
+   "o": [
+    "Təchizatçı və ya zavodla yoxlanmalı və lazım olduqda sınanmalı",
+    "Dərhal qəbul olunmalı",
+    "Nəzərə alınmamalı",
+    "Gizlədilməli"
+   ],
+   "a": 0,
+   "why": "Şübhə yoxlama tələb edir."
+  },
+  {
+   "part": 2,
+   "q": "Hansı xəbərdarlıq əlamətidir?",
+   "o": [
+    "Aydın tərtibat",
+    "Dəyişdirilmiş mətn və ya uyğun gəlməyən ərinti nömrələri",
+    "Səlahiyyətli imza",
+    "Tam məlumat"
+   ],
+   "a": 1,
+   "why": "Dəyişikliklər və uyğunsuzluqlar riski göstərir."
+  },
+  {
+   "part": 2,
+   "q": "Elektron sertifikat necə olmalıdır?",
+   "o": [
+    "Çap edilib yandırılmalı",
+    "Yoxlanmamış",
+    "Yoxlanmış mənbədən olmalı və idarə olunan qeyd kimi saxlanmalı",
+    "Sərbəst redaktə olunan"
+   ],
+   "a": 2,
+   "why": "Həqiqilik vacibdir."
+  },
+  {
+   "part": 3,
+   "q": "Qəbulda fiziki yoxlama hansıdır?",
+   "o": [
+    "Müştəri məmnuniyyəti sorğusu",
+    "İşçi qiymətləndirməsi",
+    "Təchizatçı naharı",
+    "Ölçülər və səthin vəziyyəti"
+   ],
+   "a": 3,
+   "why": "Vəziyyət və ölçülər yoxlanılır."
+  },
+  {
+   "part": 3,
+   "q": "PMI nə üçün istifadə olunur?",
+   "o": [
+    "Materialın ərinti tərkibini təsdiqləmək üçün",
+    "Boya qalınlığını ölçmək üçün",
+    "Havanı yoxlamaq üçün",
+    "Parçaları saymaq üçün"
+   ],
+   "a": 0,
+   "why": "PMI ərintini müəyyən edir."
+  },
+  {
+   "part": 3,
+   "q": "Bolt və qaykalarda nə yoxlanılmalıdır?",
+   "o": [
+    "Qutunun rəngi",
+    "Möhkəmlik sinfi markalaması və sertifikat",
+    "Kartonun çəkisi",
+    "Çatdırılma sürücüsü"
+   ],
+   "a": 1,
+   "why": "Markalama və sertifikat sinfi və partiyanı göstərir."
+  },
+  {
+   "part": 3,
+   "q": "Qəbulda istifadə olunan ölçü alətləri necə olmalıdır?",
+   "o": [
+    "İstənilən kəsdən götürülmüş",
+    "Həmişə yeni",
+    "Kalibrləmə müddətində",
+    "Nəzarətsiz"
+   ],
+   "a": 2,
+   "why": "Kalibrləmə düzgün ölçməni təmin edir."
+  },
+  {
+   "part": 3,
+   "q": "Qaynaq sərfiyyat materialları nəyə görə yoxlanılır?",
+   "o": [
+    "Yalnız qiymət",
+    "Yalnız qoxu",
+    "Yalnız rəng",
+    "Növ, partiya, qablaşdırma və saxlanma müddəti"
+   ],
+   "a": 3,
+   "why": "Partiya və qablaşdırma keyfiyyətə təsir edir."
+  },
+  {
+   "part": 3,
+   "q": "Boya üçün qəbulda nə qeyd edilməlidir?",
+   "o": [
+    "Partiya nömrəsi və son istifadə tarixi",
+    "Yalnız rəngin adı",
+    "Yalnız qiymət",
+    "Heç nə"
+   ],
+   "a": 0,
+   "why": "Partiya izlənilməsi çox vaxt tələb olunur."
+  },
+  {
+   "part": 3,
+   "q": "Vərəqdə güclü korroziya və laminasiya:",
+   "o": [
+    "Həmişə məqbuldur",
+    "Saxlamaq və ya rədd etmək üçün səbəbdir",
+    "Dekorativdir",
+    "Əhəmiyyətsizdir"
+   ],
+   "a": 1,
+   "why": "Vəziyyət yararlığa təsir edir."
+  },
+  {
+   "part": 4,
+   "q": "Ərinti nömrələri kəsmədən əvvəl niyə köçürülür?",
+   "o": [
+    "Vaxta qənaət üçün",
+    "Auditoru razı salmaq üçün",
+    "İlkin markalama kəsiklə götürülə bilər",
+    "Markaları dəyişmək üçün"
+   ],
+   "a": 2,
+   "why": "İşarələr hər parçanı izləməlidir."
+  },
+  {
+   "part": 4,
+   "q": "Paslanmayan polad necə saxlanmalıdır?",
+   "o": [
+    "Karbonlu polad ilə qarışıq",
+    "Yağışda",
+    "Yerdə",
+    "Karbonlu poladdan ayrı"
+   ],
+   "a": 3,
+   "why": "Ayırma çirklənmənin qarşısını alır."
+  },
+  {
+   "part": 4,
+   "q": "İdentifikasiyası olmayan parça:",
+   "o": [
+    "İdentifikasiya olunana qədər istehsala girməməlidir",
+    "Əvvəlcə qaynaq edilməlidir",
+    "Boyanmalıdır",
+    "Satılmalıdır"
+   ],
+   "a": 0,
+   "why": "İdentifikasiya olunmamış material izlənilmir."
+  },
+  {
+   "part": 4,
+   "q": "Yoxlama gözləyən material harada olmalıdır?",
+   "o": [
+    "İstehsalda",
+    "Karantində, aydın markalanmış",
+    "İstənilən yerdə",
+    "Müştəri zonasında"
+   ],
+   "a": 1,
+   "why": "Status aydın olmalıdır."
+  },
+  {
+   "part": 4,
+   "q": "Elektrodların saxlanması nəyə əməl etməlidir?",
+   "o": [
+    "Şəxsi vərdişə",
+    "Təsadüfi seçimə",
+    "İstehsalçının təlimatına",
+    "Çöldə saxlamağa"
+   ],
+   "a": 2,
+   "why": "İstehsalçılar saxlanma şərtlərini göstərir."
+  },
+  {
+   "part": 4,
+   "q": "Buraxılış yarlığı nəyi göstərir?",
+   "o": [
+    "Qiyməti",
+    "Yalnız çəkini",
+    "Sürücünün adını",
+    "Materialın yoxlanıb qəbul edildiyini"
+   ],
+   "a": 3,
+   "why": "Status işarələməsi yanlış istifadənin qarşısını alır."
+  },
+  {
+   "part": 4,
+   "q": "FIFO nə deməkdir?",
+   "o": [
+    "İlk daxil olan ilk çıxır",
+    "Tez daxil, tez çıxış",
+    "İstehsal daxil, istehsal çıxış",
+    "Əvvəlcə yekun yoxlama"
+   ],
+   "a": 0,
+   "why": "FIFO saxlanma müddəti məhdud materiallar üçün tətbiq olunur."
+  },
+  {
+   "part": 4,
+   "q": "Material necə saxlanmalıdır?",
+   "o": [
+    "Gölməçələrdə",
+    "Yerdən yuxarı və nəmdən qorunmuş",
+    "Torpaqla birbaşa təmasda",
+    "Sızan dam altında"
+   ],
+   "a": 1,
+   "why": "Qoruma korroziyanın qarşısını alır."
+  },
+  {
+   "part": 5,
+   "q": "İzlənilmə nə deməkdir?",
+   "o": [
+    "Yalnız vahidləri saymaq",
+    "Yalnız vahidləri boyamaq",
+    "Vahidi mənşəyinə və istifadəsinə qədər izləyə bilmək",
+    "Yalnız faktura yazmaq"
+   ],
+   "a": 2,
+   "why": "O, vahidləri qeydlərə bağlayır."
+  },
+  {
+   "part": 5,
+   "q": "ISO 9001-in hansı bəndi identifikasiya və izlənilməyə aiddir?",
+   "o": [
+    "4.1",
+    "7.1.6",
+    "9.3",
+    "8.5.2"
+   ],
+   "a": 3,
+   "why": "8.5.2-ci bənd identifikasiya və izlənilməni əhatə edir."
+  },
+  {
+   "part": 5,
+   "q": "Sərfiyyat partiya nömrələri olan qaynaq jurnalı nəyi dəstəkləyir?",
+   "o": [
+    "Tam izlənilməni",
+    "Marketinqi",
+    "Əmək haqqını",
+    "Məzuniyyət planlamasını"
+   ],
+   "a": 0,
+   "why": "O, qaynaqları materiallara bağlayır."
+  },
+  {
+   "part": 5,
+   "q": "Hansı qırılma izlənilməni məhv edir?",
+   "o": [
+    "İşarələr köçürülüb",
+    "Ərinti nömrəsi kəsilmiş parçalara köçürülməyib",
+    "Qeydlər aparılır",
+    "Sertifikatlar qovluqdadır"
+   ],
+   "a": 1,
+   "why": "Köçürmənin olmaması əlaqəni itirir."
+  },
+  {
+   "part": 5,
+   "q": "İzlənilmənin seçmə yoxlaması nədən başlayır?",
+   "o": [
+    "Mühasibdən",
+    "Müştərinin fakturasından",
+    "Emalatxanada markalanmış detaldan",
+    "Loqodan"
+   ],
+   "a": 2,
+   "why": "Detaldan başlayıb geri gedin."
+  },
+  {
+   "part": 5,
+   "q": "Material markasının icazəsiz əvəzlənməsi:",
+   "o": [
+    "Normaldır",
+    "Qanuni qənaət edir",
+    "Təşviq olunur",
+    "İzlənilməni pozur və spesifikasiyanı pozə bilər"
+   ],
+   "a": 3,
+   "why": "Markalar rəsmə və təsdiqlərə uyğun olmalıdır."
+  },
+  {
+   "part": 5,
+   "q": "Kəsilmiş parçaları və onların ərintilərini hansı qeyd göstərir?",
+   "o": [
+    "Kəsim siyahısı",
+    "Əmək haqqı cədvəli",
+    "Hava proqnozu",
+    "Faktura"
+   ],
+   "a": 0,
+   "why": "Orada parça və ərinti qeyd olunur."
+  },
+  {
+   "part": 5,
+   "q": "Müştərilər izlənilməni niyə tələb edir?",
+   "o": [
+    "Dekorativdir",
+    "Təhlükəsizliyi, araşdırmanı və inamı dəstəkləyir",
+    "Daha ucuzdur",
+    "Riski artırır"
+   ],
+   "a": 1,
+   "why": "İzlənilmə konstruksiya və müştəriləri qoruyur."
+  },
+  {
+   "part": 6,
+   "q": "Uyğunsuz material necə olmalıdır?",
+   "o": [
+    "Yaxşı ilə qarışdırılmalı",
+    "Gizli istifadə olunmalı",
+    "Identifikasiya, ayrılma və qeyd olunmalı",
+    "Boyanmalı"
+   ],
+   "a": 2,
+   "why": "8.7-ci bənd nəzarət tələb edir."
+  },
+  {
+   "part": 6,
+   "q": "Uyğunsuz materialın olduğu kimi istifadəsi nə tələb edir?",
+   "o": [
+    "Yalnız şifahi razılıq",
+    "Qeydsiz",
+    "Yalnız təchizatçının rəyi",
+    "Səlahiyyətli təsdiq və qeyd"
+   ],
+   "a": 3,
+   "why": "Güzəştlər rəsmi şəkildə təsdiqlənməlidir."
+  },
+  {
+   "part": 6,
+   "q": "Material baxış şurası nədir?",
+   "o": [
+    "Uyğunsuz material barədə qərar verən qrup",
+    "Rəf",
+    "Yük maşını",
+    "Ziyarətçi siyahısı"
+   ],
+   "a": 0,
+   "why": "MRB baxır və qərar verir."
+  },
+  {
+   "part": 6,
+   "q": "Material dosyesinə adətən nə daxildir?",
+   "o": [
+    "Yalnız fakturalar",
+    "Sertifikatlar, izlənilmə matrisi və sınaq hesabatları",
+    "Yalnız meydançanın fotoları",
+    "Heç nə"
+   ],
+   "a": 1,
+   "why": "Bu sənədlər uyğunluğu göstərir."
+  },
+  {
+   "part": 6,
+   "q": "Tipik audit tapıntısı hansıdır?",
+   "o": [
+    "Düzgün yarlıqlar",
+    "Ayrılmış brak",
+    "Anbarda identifikasiya olunmamış material",
+    "Tam sertifikatlar"
+   ],
+   "a": 2,
+   "why": "Zəif identifikasiya tez-tez rast gəlinən tapıntıdır."
+  },
+  {
+   "part": 6,
+   "q": "Dosye nə vaxt hazırlanmalıdır?",
+   "o": [
+    "Yalnız sonda yaddaşdan",
+    "Heç vaxt",
+    "Müştəri şikayətindən sonra",
+    "İş zamanı, qeydlər yarandıqca"
+   ],
+   "a": 3,
+   "why": "Fasiləsiz hazırlıq dəqiq və səmərəlidir."
+  },
+  {
+   "part": 6,
+   "q": "Yanlış markalı materialın təchizatçıya qaytarılması:",
+   "o": [
+    "Uyğunsuz material üzrə mümkün qərardır",
+    "Qanunsuzdur",
+    "Heç vaxt edilmir",
+    "Yalnız müştəri qərarıdır"
+   ],
+   "a": 0,
+   "why": "Qaytarma adi qərardır."
+  }
+ ]
+}
