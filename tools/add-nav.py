@@ -26,7 +26,7 @@ header .qm .qd a.mo{display:none}
 OLD = re.compile(r'<a href="(?:/(?:ru/|az/)?|/(?:ru/|az/)?#contact|/(?:ru/|az/)?(?:documents|news|guides)/)">[^<]*</a>')
 def block(lang):
     t = L[lang]; p = "" if lang == "en" else "/" + lang
-    main = [(p + "/#services", t["services"]), (p + "/tenders/", t["tenders"]), (p + "/documents/", t["docs"]), (p + "/#training", t["training"]), (p + "/jobs/", t["jobs"]), ("https://app.qhseexpert.com", t["plat"])]
+    main = [(p + "/#services", t["services"]), (p + "/tenders/", t["tenders"]), (p + "/documents/", t["docs"]), (p + "/#training", t["training"]), (p + "/#jobs", t["jobs"]), ("https://app.qhseexpert.com", t["plat"])]
     more = [(p + "/#contact", t["contact"]), (p + "/news/", t["news"]), (p + "/guides/", t["guides"]), (p + "/#kits", t["kits"]), (p + "/#safetoon", t["toon"]), (p + "/portal/" if lang == "en" else "/portal/", t["portal"]), (p + "/#about", t["about"])]
     a = "".join(f'<a href="{h}">{x}</a>' for h, x in main)
     d = "".join(f'<a href="{h}">{x}</a>' for h, x in more)
