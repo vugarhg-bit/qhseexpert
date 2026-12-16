@@ -9,10 +9,10 @@ L = {
  "az": dict(home="Ana səhifə", services="Xidmətlər", training="Onlayn təlim və sertifikasiya", docs="ISO sənəd paketləri", tenders="Tenderlər", plat="QHSE Platforma", jobs="SƏTƏM və keyfiyyət vakansiyaları", contact="Əlaqə", news="Xəbərlər", guides="Bələdçilər", about="Haqqımda", kits="Şablon dəstləri", toon="SafeToon", portal="Müştəri kabineti", menu="Menyu"),
 }
 CSS = """<style id="qnav-css">
-header .w{position:relative}
+header .w{position:relative;max-width:1500px!important;gap:12px!important}header .qn>a{font-size:13.5px!important;padding:8px 4px!important}header .langs a{padding:10px 5px!important}
 header .qn{display:contents}
 header .qn>a{white-space:nowrap}
-header .qm{position:relative;order:9}
+header .qm{position:relative;order:9;margin-left:auto}
 header .qm summary{list-style:none;cursor:pointer;display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;padding:0 11px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.07)}
 header .qm summary::-webkit-details-marker{display:none}
 header .qm summary i{display:block;height:2.5px;border-radius:2px;background:#fff}
@@ -20,6 +20,7 @@ header .qm .qd{position:absolute;right:0;top:52px;z-index:80;min-width:240px;pad
 header .qm .qd a{display:block;padding:13px 14px;min-height:44px;border-radius:10px;font-size:16px;font-weight:600;color:#e6ecf7!important}
 header .qm .qd a:hover{background:rgba(255,255,255,.09)}
 header .qm .qd a.mo{display:none}
+@media(min-width:901px) and (max-width:1500px){header .qn{display:flex;order:5;flex-basis:100%;gap:18px;flex-wrap:wrap}header .qm{order:4;margin-left:0}}
 @media(max-width:900px){header .w{gap:8px}header .qn{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;order:5;flex-basis:100%;width:100%}header .qn>a:first-child{display:none}header .qn>a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:4px 6px!important;border-radius:14px;font-size:13px!important;font-weight:700;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);white-space:normal;text-align:center;line-height:1.15}header .qm{order:4;margin-left:auto}header .qm .qd{right:0;left:auto;max-width:92vw}}
 </style>"""
 OLD = re.compile(r'<a href="(?:/(?:ru/|az/)?|/(?:ru/|az/)?#contact|/(?:ru/|az/)?(?:documents|news|guides)/)">[^<]*</a>')
