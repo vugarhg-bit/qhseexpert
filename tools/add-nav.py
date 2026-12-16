@@ -12,7 +12,7 @@ CSS = """<style id="qnav-css">
 header .w{position:relative;max-width:1500px!important;gap:12px!important}header .qn>a{font-size:13.5px!important;padding:8px 4px!important}header .langs a{padding:10px 5px!important}
 header .qn{display:contents}
 header .qn>a{white-space:nowrap}
-header .qm{position:relative;order:9;margin-left:auto}
+header .qm{position:relative;order:9;margin-left:auto}header .qhome{display:inline-flex;align-items:center;gap:8px;margin-right:auto;padding:7px 12px 7px 12px;border-radius:14px;background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.2);box-shadow:0 3px 0 rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.18);color:#fff!important;transition:transform .08s,box-shadow .08s,border-color .15s}header .qhome:hover{border-color:#FF5B1F;transform:translateY(-1px)}header .qhome:active{transform:translateY(3px);box-shadow:none}header .qhome b{margin:0!important;font-size:17px}header .qhome svg{width:28px;height:28px;padding:5px;border-radius:9px;background:#FF5B1F;color:#fff;flex:none}
 header .qm summary{list-style:none;cursor:pointer;display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;padding:0 11px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.07)}
 header .qm summary::-webkit-details-marker{display:none}
 header .qm summary i{display:block;height:2.5px;border-radius:2px;background:#fff}
@@ -21,13 +21,13 @@ header .qm .qd a{display:block;padding:13px 14px;min-height:44px;border-radius:1
 header .qm .qd a:hover{background:rgba(255,255,255,.09)}
 header .qm .qd a.mo{display:none}
 @media(min-width:901px) and (max-width:1500px){header .qn{display:flex;order:5;flex-basis:100%;gap:18px;flex-wrap:wrap}header .qm{order:4;margin-left:0}}
-@media(max-width:900px){header .w{gap:8px}header .qn{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;order:5;flex-basis:100%;width:100%}header .qn>a:first-child{display:none}header .qn>a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:4px 6px!important;border-radius:14px;font-size:13px!important;font-weight:700;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);white-space:normal;text-align:center;line-height:1.15}header .qm{order:4;margin-left:auto}header .qm .qd{right:0;left:auto;max-width:92vw}}
+@media(max-width:900px){header .w{gap:8px}header .qn{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;order:5;flex-basis:100%;width:100%}header .qn>a{display:flex;align-items:center;justify-content:center;min-height:48px;padding:4px 6px!important;border-radius:14px;font-size:13px!important;font-weight:700;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);white-space:normal;text-align:center;line-height:1.15}header .qm{order:4;margin-left:auto}header .qm .qd{right:0;left:auto;max-width:92vw}}
 </style>"""
 OLD = re.compile(r'<a href="(?:/(?:ru/|az/)?|/(?:ru/|az/)?#contact|/(?:ru/|az/)?(?:documents|news|guides)/)">[^<]*</a>')
 def block(lang):
     t = L[lang]; p = "" if lang == "en" else "/" + lang
-    main = [(p + "/", t["home"]), (p + "/#services", t["services"]), (p + "/tenders/", t["tenders"]), (p + "/documents/", t["docs"]), (p + "/#training", t["training"]), (p + "/jobs/", t["jobs"]), ("https://app.qhseexpert.com", t["plat"])]
-    more = [(p + "/", t["home"]), (p + "/#contact", t["contact"]), (p + "/news/", t["news"]), (p + "/guides/", t["guides"]), (p + "/#kits", t["kits"]), (p + "/#safetoon", t["toon"]), (p + "/portal/" if lang == "en" else "/portal/", t["portal"]), (p + "/#about", t["about"])]
+    main = [(p + "/#services", t["services"]), (p + "/tenders/", t["tenders"]), (p + "/documents/", t["docs"]), (p + "/#training", t["training"]), (p + "/jobs/", t["jobs"]), ("https://app.qhseexpert.com", t["plat"])]
+    more = [(p + "/#contact", t["contact"]), (p + "/news/", t["news"]), (p + "/guides/", t["guides"]), (p + "/#kits", t["kits"]), (p + "/#safetoon", t["toon"]), (p + "/portal/" if lang == "en" else "/portal/", t["portal"]), (p + "/#about", t["about"])]
     a = "".join(f'<a href="{h}">{x}</a>' for h, x in main)
     d = "".join(f'<a href="{h}">{x}</a>' for h, x in more)
     return f'<span class="qn">{a}</span><details class="qm"><summary aria-label="{t["menu"]}"><i></i><i></i><i></i></summary><div class="qd">{d}</div></details>'
@@ -47,7 +47,12 @@ for f in root.rglob("*.html"):
     inner = m.group(1)
     new = OLD.sub("", inner)
     # insert block after the brand <b>…</b>
-    if "</b>" in new: new = new.replace("</b>", "</b>" + block(lang), 1)
+    HOUSE = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg>'
+    pre = "" if lang == "en" else "/" + lang
+    new = re.sub(r'<a class="qhome".*?</a>', lambda mm: re.search(r'<b>.*?</b>', mm.group(0)).group(0), new, count=1, flags=re.S)
+    new = re.sub(r'(<b>.*?</b>)', lambda mm: f'<a class="qhome" href="{pre}/" title="{L[lang]["home"]}" aria-label="{L[lang]["home"]}">{mm.group(1)}{HOUSE}</a>', new, count=1, flags=re.S)
+    if "</a><span class=\"qn\">" in new: pass
+    if "</b>" in new: new = new.replace("</svg></a>", "</svg></a>" + block(lang), 1)
     else: new = block(lang) + new
     s2 = s.replace(inner, new, 1)
     if "qnav-css" not in s2: s2 = s2.replace("</head>", CSS + "</head>", 1)
