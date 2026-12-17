@@ -33,6 +33,7 @@ function homes() {
       .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(HOME_META[lang].d)}">`)
       .replace(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${esc(HOME_META[lang].t)}">`)
       .replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${esc(HOME_META[lang].d)}">`)
+      .replace(/<meta property="og:locale" content="[^"]*">/, `<meta property="og:locale" content="${lang === "az" ? "az_AZ" : "ru_RU"}">`)
       .replace('<meta property="og:url" content="https://qhseexpert.com/">', `<meta property="og:url" content="${SITE}/${lang}/">`)
       .replace('<link rel="canonical" href="https://qhseexpert.com/">', `<link rel="canonical" href="${SITE}/${lang}/">`);
     // prerender translated static texts so they are in the HTML source

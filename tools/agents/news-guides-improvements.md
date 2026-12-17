@@ -26,3 +26,5 @@ Each item in `const UPDATES = [` is one object: {date:"YYYY-MM-DD", kind:"incide
 6. Run `python3 -I tools/check-site.py` and `node tools/build-pages.js`, commit and push (rebase first).
 7. For each new URL (max 10, prefer news pages) WebFetch https://www.bing.com/indexnow?url=<URL>&key=55268e9ff4fb49d9d5805a692b893da0 and https://yandex.com/indexnow?url=<URL>&key=55268e9ff4fb49d9d5805a692b893da0.
 8. Update brain/memory (db_write merge with ifVersion): topicsUsed (last 60), guidesWritten, sources, ideasBacklog, lessons (max 40).
+
+SEO rule: news items with year >= current year and an external src are built as noindex (kept for visitors, out of the sitemap). Publish fewer, original items; prefer evergreen case studies and guides.
