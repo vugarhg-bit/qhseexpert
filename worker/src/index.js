@@ -15,10 +15,17 @@ async function verifySignature(env, req, body) {
   const id = req.headers.get("webhook-id"), ts = req.headers.get("webhook-timestamp"), sig = req.headers.get("webhook-signature");
   if (!id || !ts || !sig) return false;
   if (Math.abs(Date.now() / 1000 - Number(ts)) > 300) return false;
-  const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(String(env.POLAR_WEBHOOK_SECRET).trim()), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
-  const mac = new Uint8Array(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(`${id}.${ts}.${body}`)));
-  const expected = btoa(String.fromCharCode(...mac));
-  return sig.split(" ").some(p => p.startsWith("v1,") && p.slice(3) === expected);
+  // Polar secrets may be used as raw text or as standard-webhooks base64 ("whsec_" + base64); accept both.
+  const secret = String(env.POLAR_WEBHOOK_SECRET).trim();
+  const keys = [new TextEncoder().encode(secret)];
+  try { keys.push(Uint8Array.from(atob(secret.replace(/^whsec_/, "")), c => c.charCodeAt(0))); } catch {}
+  const sigs = sig.split(" ").filter(p => p.startsWith("v1,")).map(p => p.slice(3));
+  for (const raw of keys) {
+    const key = await crypto.subtle.importKey("raw", raw, { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
+    const mac = new Uint8Array(await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(`${id}.${ts}.${body}`)));
+    if (sigs.includes(btoa(String.fromCharCode(...mac)))) return true;
+  }
+  return false;
 }
 
 // Paid professional courses use their own Polar product (certificate plus course materials).
