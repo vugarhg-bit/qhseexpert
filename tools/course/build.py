@@ -228,11 +228,7 @@ def icon_for(c):
         if w in k: return path
     return SHIELD
 
-CARD = ('<article class="trcard course"><a class="trlink" href="/training/{slug}/" aria-label="{title}"></a>'
-        '<div class="trhead"><i class="tric"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">{icon}</svg></i>'
-        '<div><span class="trcode">{code}</span><h3>{title}</h3></div></div>'
-        '<p>{summary}</p>'
-        '<div class="trmeta"><span>{slides} slides</span><span>{duration}</span><span>20-question exam</span><span class="trgo">Start →</span></div></article>')
+CARD = '<a class="trcard course trbtn" href="/training/{slug}/">{title}</a>'
 
 def cards(cat):
     out = []
