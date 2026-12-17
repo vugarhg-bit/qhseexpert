@@ -91,7 +91,7 @@ def slide(s, i):
     if (s.get('img') or s.get('svg')) and L != 'cover':
         return split(s, t, f, notes)
     if L == 'cover':
-        body = f'{art_for(s) if (s.get("img") or s.get("svg")) else ""}<p class="kicker">{T.SLIDE_UI[LANG[0]]["kicker"]} {e(CUR["code"])}</p><h1 style="width:1000px">{t}</h1><div class="bar"></div><p class="sub" style="width:980px">{e(s["sub"])}</p><p class="meta" style="width:980px">{e(s["meta"])}</p>'
+        body = f'{art_for(s) if (s.get("img") or s.get("svg")) else ""}<p class="kicker">{T.SLIDE_UI[LANG[0]]["kicker"]} {e(CUR["code"])}</p><h1 style="width:1000px{';font-size:100px' if len(s['title'])>34 else ''}">{t}</h1><div class="bar"></div><p class="sub" style="width:980px">{e(s["sub"])}</p><p class="meta" style="width:980px">{e(s["meta"])}</p>'
         return f'<section id="{s["id"]}" class="dark cover" style="justify-content:center;">{body}{notes}</section>'
     if L == 'divider':
         return f'<section id="{s["id"]}" class="dark divider"><p class="num">{e(s["num"])}</p><h2>{t}</h2>{f}{notes}</section>'

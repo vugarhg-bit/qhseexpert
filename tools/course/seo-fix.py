@@ -34,3 +34,21 @@ for c in courses:
     inject += '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script>\n'
     t = t.replace("</title>", "</title>\n" + inject, 1)
     f.write_text(t, encoding="utf-8")
+
+# ru/az translations: canonical + meta description (translated summary), idempotent
+for c in courses:
+    for lg in ("ru", "az"):
+        f = ROOT / "training" / c["slug"] / lg / "index.html"
+        src = ROOT / "training" / "src" / f'{c["slug"]}.{lg}.json'
+        if not f.exists() or not src.exists(): continue
+        tr = json.loads(src.read_text(encoding="utf-8"))
+        t = f.read_text(encoding="utf-8")
+        summ = (tr.get("summary") or c["summary"]).strip()
+        desc = summ if len(summ) <= 155 else summ[:152].rsplit(" ", 1)[0].rstrip(",;:") + "..."
+        url = f'https://qhseexpert.com/training/{c["slug"]}/{lg}/'
+        t = re.sub(r'<meta name="description"[^>]*>\s*', "", t)
+        t = re.sub(r'<link rel="canonical"[^>]*>\s*', "", t)
+        inject = (f'<meta name="description" content="{html.escape(desc, quote=True)}">\n'
+                  f'<link rel="canonical" href="{url}">\n')
+        t = t.replace("</title>", "</title>\n" + inject, 1)
+        f.write_text(t, encoding="utf-8")
