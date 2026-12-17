@@ -1078,7 +1078,7 @@ html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-be
     <p class="lead" data-i="cP">Напишите, что нужно. Отвечаю в тот же день вопросами или предложением.</p>
     <p>WhatsApp / tel: <a href="https://wa.me/994506287731">+994 50 628 77 31</a></p>
     <p>E-mail: <a href="mailto:info@qhseexpert.com">info@qhseexpert.com</a></p>
-    <p class="rvw"><a href="https://g.page/r/Cd93jQO4P0jpEBM/review" target="_blank" rel="noopener"><span aria-hidden="true">★★★★★</span> <span data-i="rvw">Работали с нами? Оставьте отзыв в Google</span></a></p>
+    <p class="rvw"><a href="https://g.page/r/Cd93jQO4P0jpEBI/review" target="_blank" rel="noopener"><span aria-hidden="true">★★★★★</span> <span data-i="rvw">Работали с нами? Оставьте отзыв в Google</span></a></p>
     <p><a href="https://www.youtube.com/@safetycartoon">youtube.com/@safetycartoon</a></p>
     <p><a href="https://www.linkedin.com/company/qhseexpert/" target="_blank" rel="noopener">linkedin.com/company/qhseexpert</a></p>
   </div>
@@ -1379,7 +1379,6 @@ function render() {
   document.getElementById("topics").innerHTML = TOPICS[lang].map(t => `<li>${esc(t)}</li>`).join("");
   document.getElementById("cv").innerHTML = CV[lang].map(t => `<li>${esc(t)}</li>`).join("");
   document.getElementById("steps").innerHTML = STEPS.map(s => `<li><b>${esc(s.t[lang])}</b>${esc(s.d[lang])}</li>`).join("");
-  renderNews();
   document.getElementById("eps").innerHTML = EPISODES.map(e => `<li><a href="${/^https:\/\//.test(e.url) ? esc(e.url) : "#"}" data-yt="${e.yt || ""}"><b>${esc(e.no)} · ${esc(e.len)}</b><span>${esc(e.t[lang])}</span></a></li>`).join("");
   document.getElementById("lib").innerHTML = ARTICLES.filter(a => a.t[lang] && a.body[lang]).slice(0, 12).map((a, i) => `<details${i === 0 ? " open" : ""}><summary>${esc(a.t[lang])}</summary><div class="meta">${esc(fmt(a.date))} · ${esc(a.min)} min</div><div class="body">${a.body[lang].map(x => `<p>${esc(x)}</p>`).join("")}</div></details>`).join("");
   renderDocStats(); renderDocs();
@@ -1391,68 +1390,6 @@ function render() {
 document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => { try { localStorage.setItem("vh-lang", b.dataset.l); } catch (e) {} location.href = ({en:"/",az:"/az/",ru:"/ru/"})[b.dataset.l] + (location.hash || ""); }));
 
 
-/* NEWS v2 rendering */
-let newsFilter = "all";
-const NICON = {
- incident:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><path d="M12 3 2 20h20L12 3z"/><path d="M12 10v4M12 17h.01"/></svg>',
- history:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
- standard:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><path d="M6 2h9l4 4v16H6z"/><path d="M9 13l2 2 4-4"/></svg>',
- tip:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.8.8 1 1.5 1 2.5h6c0-1 .2-1.7 1-2.5A6 6 0 0 0 12 3z"/></svg>',
- promo:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>',
- news:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h10M7 13h6"/></svg>',
- episode:'<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z"/></svg>'
-};
-const NKINDS = ["incident","history","standard","tip","news","promo","episode"];
-function newsKind(p) { return NKINDS.includes(p.kind) ? p.kind : "tip"; }
-function newsMedia(p, u) {
-  const k = newsKind(p);
-  if (p.yt && /^[\w-]{11}$/.test(p.yt)) return `<div class="media" data-yt="${p.yt}"><img loading="lazy" src="https://i.ytimg.com/vi/${p.yt}/hqdefault.jpg" alt="${esc((p.t&&(p.t.en||""))||"HSE video")}" onerror="this.remove()"><button class="play" aria-label="${esc(u.watch)}"></button><span class="vlabel">${esc(u.watch)}${p.vsrc ? " · " + esc(p.vsrc) : ""}</span></div>`;
-  if (p.img && /^https:\/\//.test(p.img)) return `<div class="media"><img loading="lazy" src="${esc(p.img)}" alt="${esc((p.t&&(p.t.en||""))||"HSE news")}">${p.credit ? `<span class="vlabel">${esc(p.credit)}</span>` : ""}</div>`;
-  const big = p.year || (k === "standard" && p.std) || "";
-  return `<div class="media"><div class="cv ${k}">${NICON[k]}${big ? `<b>${esc(big)}</b>` : ""}<span>${esc(p.place ? (p.place[lang] || p.place.en || p.place) : u["kind_" + k])}</span></div></div>`;
-}
-function newsCard(p, u, cls) {
-  const k = newsKind(p);
-  const sl = String(p.t.en).toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/ı/g, "i").replace(/ə/g, "e").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 70);
-  const src = `<a class="src" href="${lang === "en" ? "" : "/" + lang}/news/${sl}/">${esc(u.watch === "Video" && lang === "en" ? "Read" : (lang === "az" ? "Oxu" : lang === "ru" ? "Читать" : "Read"))} →</a>` + (p.src && /^https:\/\//.test(p.src) ? ` <a class="src" href="${esc(p.src)}" target="_blank" rel="noopener">${esc(u.source)} →</a>` : "");
-  const les = p.lesson ? `<div class="lesson"><b>${esc(u.lessonL)}</b>${esc(p.lesson[lang])}</div>` : "";
-  const crs = p.course && /^[a-z0-9-]+$/.test(p.course) ? `<a class="src crs" href="/training/` + p.course + `/">${lang === "az" ? "Pulsuz onlayn kurs" : lang === "ru" ? "Бесплатный онлайн-курс" : "Free online course"} →</a> ` : "";
-  return `<article class="ncard ${cls || ""}">${newsMedia(p, u)}<div class="nb"><div class="meta"><span class="tag ${k}">${esc(u["kind_" + k])}</span><time datetime="${esc(p.date)}">${esc(fmt(p.date))}</time></div><h3>${esc(p.t[lang])}</h3><p>${esc(p.d[lang])}</p>${les}${crs}${src}</div></article>`;
-}
-function renderNews() {
-  if (!document.getElementById("nfilt")) return;
-  const u = UI[lang];
-  const all = UPDATES.slice().sort((a, b) => (b.date || "").localeCompare(a.date || ""));
-  const feat = all.find(p => p.yt) || all[0];
-  const kinds = NKINDS.filter(k => all.some(p => newsKind(p) === k));
-  document.getElementById("nfilt").innerHTML = ["all"].concat(kinds).map(k => `<button data-k="${k}" aria-pressed="${k === newsFilter}">${esc(k === "all" ? u.nfAll : u["kind_" + k])}</button>`).join("");
-  document.querySelectorAll("#nfilt button").forEach(b => b.addEventListener("click", () => { newsFilter = b.dataset.k; renderNews(); }));
-  document.getElementById("nfeat").innerHTML = newsFilter === "all" && feat ? newsCard(feat, u, "nfeat") : "";
-  const list = all.filter(p => (newsFilter === "all" ? p !== feat : newsKind(p) === newsFilter)).slice(0, 30);
-  document.getElementById("feed").innerHTML = list.map(p => newsCard(p, u)).join("");
-  const home = all.filter(p => ["incident","history","standard"].includes(newsKind(p))).slice(0, 3);
-  const hf = document.getElementById("hfeed"); if (hf) hf.innerHTML = (home.length ? home : all.slice(0, 3)).map(p => newsCard(p, u)).join("");
-}
-document.addEventListener("click", e => {
-  const b = e.target.closest(".media[data-yt] .play"); if (!b) return;
-  const m = b.parentElement, id = m.dataset.yt;
-  m.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0" title="Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
-});
-
-document.getElementById("eps").addEventListener("click", e => {
-  const a = e.target.closest("a[data-yt]"); if (!a || !/^[\w-]{11}$/.test(a.dataset.yt)) return;
-  e.preventDefault();
-  document.querySelectorAll("#eps a").forEach(x => x.classList.toggle("on", x === a));
-  const m = document.getElementById("tplayer"); m.dataset.yt = a.dataset.yt;
-  m.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${a.dataset.yt}?autoplay=1&rel=0" title="SafeToon" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
-  m.scrollIntoView({behavior:"smooth", block:"center"});
-});
-let docFilter = "all", docType = "", docQ = "", docN = 24;
-const DTYPES = ["Manual","Procedure","Policy","Work instruction","Permit","Checklist","Form","Register","Plan","Job description"];
-const DTYPE_L = {az:{"Manual":"Təlimat","Procedure":"Prosedur","Policy":"Siyasət","Work instruction":"İş təlimatı","Permit":"İş icazəsi","Checklist":"Yoxlama siyahısı","Form":"Forma","Register":"Reyestr (Excel)","Plan":"Plan / ITP","Job description":"Vəzifə təlimatı"},
- ru:{"Manual":"Руководство","Procedure":"Процедура","Policy":"Политика","Work instruction":"Рабочая инструкция","Permit":"Наряд-допуск","Checklist":"Чек-лист","Form":"Форма","Register":"Реестр (Excel)","Plan":"План / ITP","Job description":"Должностная инструкция"},
- en:{"Register":"Register (Excel)","Plan":"Plan / ITP"}};
-const dtl = t => (DTYPE_L[lang] && DTYPE_L[lang][t]) || t;
 function renderDocStats() {
   const u = UI[lang], el = document.getElementById("dstat"); if (!el) return;
   const cnt = k => DOCS.reduce((m, d) => (m[d[k]] = (m[d[k]] || 0) + 1, m), {});
