@@ -196,10 +196,7 @@ def build(c, lang='en', avail=('en',)):
         t = t.replace('https://buy.polar.sh/polar_cl_46Za8Eol7ecvgJxLEeXof999wjyDd2Zb5kFiA0l0bol', 'https://buy.polar.sh/polar_cl_xWsfbCeTwJFZjIPSrpa5PNnqyUV6QwcD0u3RG1pJCn0')
         t = t.replace('pay the registration fee by card (Visa, Mastercard).', 'pay USD 88 by card (Visa, Mastercard). The price includes the course manual and presentation, which you can download after payment.')
         t = t.replace('a QHSE Expert awareness course. It is not an accredited qualification.', 'the QHSE Expert Internal Auditor professional course. It is not a Lead Auditor qualification.')
-        t = t.replace(' onclick="return qePay(this,event)"', '')  # direct Polar checkout, no worker
         t = t.replace('customer_email=${encodeURIComponent(mail)}"', 'customer_email=${encodeURIComponent(mail)}&customer_name=${encodeURIComponent(name)}"')
-        t = t.replace('<li>You return to this site automatically, and your certificate number is entered in the official register within a minute.</li>', '<li>After payment, e-mail your certificate number (shown below your preview) and the payment receipt to <b>info@qhseexpert.com</b>. We enter the number in the official register and confirm by e-mail.</li>')
-        t = t.replace('<li>Then you can print or save the official certificate as a PDF without the watermark.</li>', '<li>Once it is registered, open it at qhseexpert.com/verify and print or save it as a PDF without the watermark.</li>')
     if lang != 'en': t = T.apply_ui(t, lang, soon=bool(c.get('certSoon')))
     for k, v in rep.items(): t = t.replace(k, v)
     if c['status'] == 'Approved': t = t.replace('<meta name="robots" content="noindex,nofollow">', '')
