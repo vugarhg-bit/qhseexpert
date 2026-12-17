@@ -1,3 +1,4 @@
+// Deployed by Cloudflare Workers Builds from GitHub (root: worker).
 // QHSE Expert: automatic certificate registration after payment.
 //  POST /checkout  {cert}  -> creates a Polar checkout ($20) that carries the certificate data, returns {url}
 //  POST /webhook           -> Polar "order.paid": registers the certificate in KV
