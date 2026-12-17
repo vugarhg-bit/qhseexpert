@@ -3,6 +3,13 @@
 import json, html, re, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 courses = json.loads((ROOT / "training" / "courses.json").read_text(encoding="utf-8"))
+def alts(c):
+    ls = c.get("langs") or ["en"]
+    if len(ls) < 2: return ""
+    base = f'https://qhseexpert.com/training/{c["slug"]}/'
+    out = "".join(f'<link rel="alternate" hreflang="{l}" href="{base}{"" if l == "en" else l + "/"}">' for l in ls)
+    return out + f'<link rel="alternate" hreflang="x-default" href="{base}">\n'
+
 for c in courses:
     f = ROOT / "training" / c["slug"] / "index.html"
     if not f.exists(): continue
@@ -29,7 +36,7 @@ for c in courses:
               f'<meta property="og:title" content="{html.escape(title, quote=True)}">'
               f'<meta property="og:description" content="{html.escape(desc, quote=True)}">'
               f'<meta property="og:url" content="{url}"><meta property="og:image" content="https://qhseexpert.com/thumb.png">'
-              f'<meta name="twitter:card" content="summary_large_image">\n')
+              f'<meta name="twitter:card" content="summary_large_image">\n' + alts(c))
     t = re.sub(r'<script type="application/ld\+json">.*?</script>\s*', "", t, flags=re.S)
     ld = {"@context": "https://schema.org", "@type": "Course", "name": c["title"], "description": summ,
           "url": url, "inLanguage": "en", "isAccessibleForFree": True,
@@ -53,7 +60,7 @@ for c in courses:
         t = re.sub(r'<meta name="description"[^>]*>\s*', "", t)
         t = re.sub(r'<link rel="canonical"[^>]*>\s*', "", t)
         inject = (f'<meta name="description" content="{html.escape(desc, quote=True)}">\n'
-                  f'<link rel="canonical" href="{url}">\n')
+                  f'<link rel="canonical" href="{url}">\n' + alts(c))
         mt = re.search(r"<title>(.*?)</title>", t, flags=re.S)
         if mt and len(mt.group(1)) > 65:
             short = re.sub(r" — (онлайн-курс и экзамен|onlayn kurs və imtahan)(?= \| QHSE)", "", mt.group(1))
