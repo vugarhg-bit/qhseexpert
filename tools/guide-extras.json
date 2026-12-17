@@ -1209,5 +1209,878 @@
         "a": "Similar. Auditors usually begin with the policy, the scope and the planning documents, then move to operations and finish with audit, review and improvement. The five records above carry across with the environmental or quality equivalents."
       }
     ]
+  },
+  "hse-training-matrix-how-to-build-one-that-passes-an-audit": {
+    "updated": "2026-12-17",
+    "sections": [
+      {
+        "h": "Sample matrix layout",
+        "blocks": [
+          {
+            "p": "The table below is illustrative. It shows the shape of a matrix by role, using M for mandatory and R for refresher. Your list of courses comes from your risk assessment, the law and your clients."
+          },
+          {
+            "table": {
+              "head": [
+                "Role",
+                "Site induction",
+                "First aid",
+                "Work at height",
+                "Confined space",
+                "Permit to work",
+                "Lifting and rigging",
+                "Emergency response"
+              ],
+              "rows": [
+                [
+                  "HSE manager",
+                  "M",
+                  "M",
+                  "M",
+                  "M",
+                  "M",
+                  "R",
+                  "M"
+                ],
+                [
+                  "Supervisor",
+                  "M",
+                  "M",
+                  "M",
+                  "R",
+                  "M",
+                  "R",
+                  "M"
+                ],
+                [
+                  "Welder",
+                  "M",
+                  "",
+                  "M",
+                  "R",
+                  "M",
+                  "",
+                  ""
+                ],
+                [
+                  "Rigger",
+                  "M",
+                  "",
+                  "M",
+                  "",
+                  "M",
+                  "M",
+                  ""
+                ],
+                [
+                  "Scaffolder",
+                  "M",
+                  "",
+                  "M",
+                  "",
+                  "M",
+                  "",
+                  ""
+                ],
+                [
+                  "Visitor",
+                  "M",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ]
+            }
+          },
+          {
+            "p": "Add a second sheet with one row per person: name, role, each course, completion date, provider, certificate number and expiry date. The matrix of requirements tells you what is needed, and the person sheet shows who has it."
+          }
+        ]
+      },
+      {
+        "h": "Traffic-light rules",
+        "blocks": [
+          {
+            "table": {
+              "head": [
+                "Colour",
+                "Meaning",
+                "Action"
+              ],
+              "rows": [
+                [
+                  "Green",
+                  "Valid, more than the warning period before expiry (for example 90 days)",
+                  "None"
+                ],
+                [
+                  "Amber",
+                  "Expires within the warning period",
+                  "Book the refresher now, and record the booking date"
+                ],
+                [
+                  "Red",
+                  "Expired or missing",
+                  "No work in the affected activity until the training is done, or a documented exception approved by management"
+                ]
+              ]
+            }
+          },
+          {
+            "p": "A formula that colours the expiry column automatically takes a few minutes to build in a spreadsheet and removes most of the manual checking."
+          }
+        ]
+      },
+      {
+        "h": "Where the requirement comes from",
+        "blocks": [
+          {
+            "p": "ISO 45001, ISO 9001 and ISO 14001 all have a competence clause (7.2) that asks you to determine the necessary competence, make sure people are competent on the basis of education, training or experience, take action where needed and keep documented information as evidence. Clause 7.3 adds awareness of the policy and of each person's contribution. A training matrix is the simplest document that shows all of that in one place."
+          }
+        ]
+      },
+      {
+        "h": "Questions auditors and clients ask",
+        "blocks": [
+          {
+            "ul": [
+              "Show me the training for this person doing this job today, and the certificate.",
+              "How do you decide which training a role needs?",
+              "What happens when a certificate expires?",
+              "How do you check contractors' training before they start?",
+              "Where is the evidence that training was effective, not just attended?"
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is a training matrix?",
+        "a": "A table that shows which training each role needs, who has completed it, when, and when it expires. It lets a manager see gaps at a glance."
+      },
+      {
+        "q": "How long are training certificates valid?",
+        "a": "It depends on the course, the provider and local rules. Some, for example first aid, have a fixed validity set by the provider or by law, and others have none. Record the expiry shown on each certificate, and set your own refresher interval when there is no expiry."
+      },
+      {
+        "q": "Do contractors need to be on our matrix?",
+        "a": "You need evidence that contractor workers are competent for the work they do on your site. Either ask for their own matrix and certificates before mobilisation, or add them to yours."
+      },
+      {
+        "q": "Is Excel good enough for a training matrix?",
+        "a": "Yes for most small and medium companies, if one person owns it and it is updated when people join, change roles or complete training. Larger organisations often use a learning management system."
+      },
+      {
+        "q": "How do I show training was effective?",
+        "a": "Use a simple check after training, for example a test, a supervised task or an observation on site, and record the result next to the attendance record."
+      }
+    ]
+  },
+  "integrated-management-system-iso-9001-14001-45001-one-set-of-documents": {
+    "updated": "2026-12-17",
+    "sections": [
+      {
+        "h": "What is shared and what stays separate",
+        "blocks": [
+          {
+            "p": "ISO 9001, ISO 14001 and ISO 45001 follow the same high-level structure (Annex SL), so the clause numbers from 4 to 10 line up. Use that to decide which documents can be common and which must stay separate."
+          },
+          {
+            "table": {
+              "head": [
+                "Clause",
+                "Common to all three",
+                "Specific to each standard"
+              ],
+              "rows": [
+                [
+                  "4 Context",
+                  "Context, interested parties, scope",
+                  "Quality: processes. Environment: environmental context. OH&S: workers as interested parties"
+                ],
+                [
+                  "5 Leadership",
+                  "Policy, roles, leadership",
+                  "Worker consultation and participation (ISO 45001 5.4)"
+                ],
+                [
+                  "6 Planning",
+                  "Risks and opportunities, objectives",
+                  "Environmental aspects (14001), hazard identification and risk assessment (45001), legal register for 14001 and 45001"
+                ],
+                [
+                  "7 Support",
+                  "Competence, awareness, communication, document control",
+                  "Specific training needs by topic"
+                ],
+                [
+                  "8 Operation",
+                  "Planning and control of operations",
+                  "Design and supplier control (9001), operational controls and emergency response (14001, 45001), contractor control (45001)"
+                ],
+                [
+                  "9 Performance",
+                  "Internal audit, management review",
+                  "Product monitoring and customer satisfaction (9001), environmental monitoring (14001), OH&S monitoring and compliance evaluation (45001)"
+                ],
+                [
+                  "10 Improvement",
+                  "Nonconformity and corrective action",
+                  "Incident investigation (45001)"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "h": "A sample document set for a small company",
+        "blocks": [
+          {
+            "ul": [
+              "Level 1: one integrated manual or system overview and one integrated policy.",
+              "Level 2, shared procedures: document and record control, internal audit, management review, corrective action, competence and training, communication.",
+              "Level 2, specific procedures: contract review and supplier control, environmental aspects and impacts, hazard identification and risk assessment, legal requirements, operational control, emergency preparedness, incident investigation.",
+              "Level 3: forms and registers, such as the combined risk register, legal register, objectives tracker, audit programme and training matrix."
+            ]
+          },
+          {
+            "p": "A company of 30 to 100 people can often run on roughly a dozen procedures if each is short and covers all three standards where the requirement is the same."
+          }
+        ]
+      },
+      {
+        "h": "Running one integrated audit",
+        "blocks": [
+          {
+            "ul": [
+              "Plan the audit by process or area, for example warehouse, production and maintenance, and not by standard.",
+              "In each area ask the questions for all three standards, so the people are interviewed once.",
+              "Use auditors with competence in each standard they audit, which may be two or three people.",
+              "Write one report with the findings marked by standard and clause, and one corrective action log."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do I need all three standards to have an integrated system?",
+        "a": "No. You can integrate any two or all three. Start with the standards your customers or tenders require and add others later, using the shared parts you have already built."
+      },
+      {
+        "q": "Will certification be cheaper with an integrated system?",
+        "a": "A certification body can audit several standards together, and this usually saves audit time compared with separate audits. Ask your certification body how it calculates the audit time for combined audits."
+      },
+      {
+        "q": "Can one person be responsible for the whole system?",
+        "a": "Yes in a small company, as long as top management stays responsible and the person has the competence and authority. Larger companies split the roles between quality, environment and safety."
+      },
+      {
+        "q": "Do we need separate internal auditors for each standard?",
+        "a": "Not necessarily. Auditors need to be competent in each standard they audit against. One person trained in all three can audit all three."
+      },
+      {
+        "q": "Should the manual be one document or three?",
+        "a": "One short document is easier to keep current. The standards do not require a quality manual, so a system overview that points to the procedures is enough."
+      }
+    ]
+  },
+  "en-1090-factory-production-control-documents-a-fabricator-needs": {
+    "updated": "2026-12-17",
+    "sections": [
+      {
+        "h": "How the execution class is decided",
+        "blocks": [
+          {
+            "p": "EN 1090-2 assigns an execution class from EXC1 (least demanding) to EXC4 (most demanding). The class is derived from three inputs: the consequence class of the structure (CC1 to CC3, from the Eurocode basis of design), the service category (for example whether the structure is subject to fatigue or seismic loading) and the production category (for example whether welded components are made from higher-strength steel or are safety-critical). The designer or client states the class in the execution specification, and your documents must meet that class."
+          },
+          {
+            "p": "A higher class means more demanding requirements for traceability, welding quality, inspection and its extent, and the competence of welding coordination."
+          }
+        ]
+      },
+      {
+        "h": "Typical FPC document set",
+        "blocks": [
+          {
+            "table": {
+              "head": [
+                "Area",
+                "Typical documents and records"
+              ],
+              "rows": [
+                [
+                  "Management and organisation",
+                  "Organisation chart, responsibilities, appointment of the welding coordinator, quality policy"
+                ],
+                [
+                  "Contract and design review",
+                  "Contract review form, execution specification review, drawing control"
+                ],
+                [
+                  "Procurement and materials",
+                  "Approved supplier list, purchase specifications, inspection documents for material and consumables, goods-in inspection records, identification and traceability records"
+                ],
+                [
+                  "Welding",
+                  "Welding procedure specifications and their qualification records, welder qualification records, consumable handling and storage procedure, welding plan, welding logs"
+                ],
+                [
+                  "Production and inspection",
+                  "Production plan, ITP, dimensional and visual inspection reports, NDT reports by qualified personnel, surface treatment records"
+                ],
+                [
+                  "Equipment",
+                  "Equipment list, maintenance and calibration records"
+                ],
+                [
+                  "Nonconformity",
+                  "Nonconformity reports, corrective actions, concession records"
+                ],
+                [
+                  "Audit and review",
+                  "Internal audit programme and reports, management review"
+                ],
+                [
+                  "Conformity",
+                  "Declaration of performance, CE marking records, product documentation per delivery"
+                ]
+              ]
+            }
+          },
+          {
+            "p": "The standards connected to these records include EN ISO 14731 for welding coordination, EN ISO 15614-1 for welding procedure qualification, EN ISO 9606-1 for welder qualification, EN ISO 3834 for welding quality requirements and EN ISO 9712 for qualification of NDT personnel. Check the current edition of each and the part that your execution class requires."
+          }
+        ]
+      },
+      {
+        "h": "What the notified body does",
+        "blocks": [
+          {
+            "p": "A notified body carries out an initial inspection of the factory and of the FPC system, issues the FPC certificate if the requirements are met, and then carries out periodic surveillance. Surveillance checks that the system still works, so records must be kept continuously and not assembled in the weeks before the visit."
+          }
+        ]
+      },
+      {
+        "h": "Typical gaps found",
+        "blocks": [
+          {
+            "ul": [
+              "The welding coordinator is named but has no evidence of the competence required for the execution class.",
+              "Welder qualifications have lapsed, or they do not cover the joints that are actually welded.",
+              "Traceability stops at goods-in and is not maintained through cutting and fabrication.",
+              "Welding procedure specifications are not at the work station, or are not linked to the drawing.",
+              "The ITP lists inspections but the records do not show who did them and when.",
+              "The declaration of performance does not match the certified scope."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Who needs EN 1090 certification?",
+        "a": "Manufacturers who place structural steel or aluminium components on the market in the EU or in markets that require CE marking under the Construction Products Regulation. Outside those markets, clients often ask for EN 1090 certification as proof that a fabricator can control welding and quality."
+      },
+      {
+        "q": "What is the difference between EN 1090-1 and EN 1090-2?",
+        "a": "EN 1090-1 covers the assessment and verification of constancy of performance, which includes factory production control and CE marking. EN 1090-2 gives the technical requirements for the execution of steel structures. Part 3 does the same for aluminium."
+      },
+      {
+        "q": "Is ISO 9001 enough to meet EN 1090?",
+        "a": "No. ISO 9001 is a general quality system. EN 1090 adds specific requirements for welding, traceability, inspection and the declaration of performance, and it is assessed by a notified body."
+      },
+      {
+        "q": "Do small workshops have to follow the same requirements?",
+        "a": "Every certified fabricator has to meet the requirements of the execution class in scope, but a small workshop can do it with a short, well-kept system, and many certify at EXC2."
+      },
+      {
+        "q": "How long does it take to prepare?",
+        "a": "It depends on your starting point. Allow time to write the documents, qualify welding procedures and welders, and run the system long enough to have real records before the initial inspection."
+      }
+    ]
+  },
+  "iec-61439-assemblies-design-verification-vs-routine-verification": {
+    "updated": "2026-12-17",
+    "sections": [
+      {
+        "h": "Three ways to do a design verification",
+        "blocks": [
+          {
+            "p": "IEC 61439-1 allows each design characteristic to be verified in one of three ways, where the standard permits that method for the characteristic:"
+          },
+          {
+            "ul": [
+              "Verification by testing, for example a temperature-rise or short-circuit withstand test on the assembly or a representative one.",
+              "Verification by comparison with a reference design that has already been verified, using the rules in the standard.",
+              "Verification by assessment, which includes calculation and the application of design rules."
+            ]
+          },
+          {
+            "p": "Not every method can be used for every characteristic, so check the table in the current edition. Keep the evidence file for each verified design under document control."
+          }
+        ]
+      },
+      {
+        "h": "Design and routine verification side by side",
+        "blocks": [
+          {
+            "table": {
+              "head": [
+                "Characteristic",
+                "Design verification (once per design)",
+                "Routine verification (every assembly)"
+              ],
+              "rows": [
+                [
+                  "Strength of materials and parts",
+                  "Yes",
+                  "No"
+                ],
+                [
+                  "Degree of protection of the enclosure",
+                  "Yes",
+                  "Yes"
+                ],
+                [
+                  "Clearances and creepage distances",
+                  "Yes",
+                  "Yes"
+                ],
+                [
+                  "Protection against electric shock and integrity of protective circuits",
+                  "Yes",
+                  "Yes"
+                ],
+                [
+                  "Incorporation of built-in components",
+                  "Yes",
+                  "Yes"
+                ],
+                [
+                  "Internal electrical circuits and connections",
+                  "Yes",
+                  "Yes"
+                ],
+                [
+                  "Terminals for external conductors",
+                  "Yes",
+                  "Yes"
+                ],
+                [
+                  "Dielectric properties",
+                  "Yes",
+                  "Yes"
+                ],
+                [
+                  "Temperature-rise limits",
+                  "Yes",
+                  "No"
+                ],
+                [
+                  "Short-circuit withstand strength",
+                  "Yes",
+                  "No"
+                ],
+                [
+                  "Electromagnetic compatibility",
+                  "Yes",
+                  "No"
+                ],
+                [
+                  "Mechanical operation",
+                  "Yes",
+                  "Yes"
+                ],
+                [
+                  "Wiring, operational performance and function",
+                  "No",
+                  "Yes"
+                ]
+              ]
+            }
+          },
+          {
+            "p": "The table summarises the structure of the standard. Confirm the exact list and the requirements for each item against the current edition."
+          }
+        ]
+      },
+      {
+        "h": "What a routine verification record should show",
+        "blocks": [
+          {
+            "ul": [
+              "Assembly identification: project, panel and serial number, drawing revision",
+              "The date, the person who performed the checks and the test equipment used with its calibration status",
+              "Each verification item with the result: visual and mechanical checks, protective circuit continuity, dielectric verification, wiring and function check",
+              "Corrections made and a repeat check after any rework",
+              "Signature of the person releasing the assembly"
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Common nonconformities in panel shops",
+        "blocks": [
+          {
+            "ul": [
+              "The shop uses a manufacturer's verified system but changes components, busbars or layout without checking that the design verification still applies.",
+              "Routine test records exist for some panels but not for every unit.",
+              "Test equipment has no calibration record.",
+              "Component data and ratings in the file are not the ones installed.",
+              "The declaration of conformity is issued without a design verification file behind it."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does every panel need a short-circuit or temperature-rise test?",
+        "a": "No. Design verification is done once for a design, by test, by comparison with a verified reference design or by assessment. Routine verification, which is lighter, is done on every unit."
+      },
+      {
+        "q": "Who is the original manufacturer and who is the assembly manufacturer?",
+        "a": "The original manufacturer carried out the design and the original verification. The assembly manufacturer builds the finished assembly, either following the original manufacturer's instructions or under its own design verification, and carries out routine verification and puts its name on the assembly."
+      },
+      {
+        "q": "Can we use a verified system from a component manufacturer?",
+        "a": "Yes, if you build the assembly exactly according to the manufacturer's instructions and the verification covers the configuration. If you deviate, you must make sure the design verification still covers it or verify the change yourself."
+      },
+      {
+        "q": "What replaced the old TTA and PTTA terms?",
+        "a": "IEC 61439 replaced IEC 60439. It no longer uses the type-tested and partially type-tested terms, and uses design verification and routine verification instead."
+      },
+      {
+        "q": "Which part of IEC 61439 applies to my panels?",
+        "a": "IEC 61439-1 gives the general rules, and a product part adds requirements for the type of assembly: for example part 2 for power switchgear and controlgear assemblies and part 3 for distribution boards operated by ordinary persons. Check the parts and editions that your customer and local rules reference."
+      }
+    ]
+  },
+  "process-safety-what-it-is-and-how-it-differs-from-workplace-safety": {
+    "updated": "2026-12-17",
+    "sections": [
+      {
+        "h": "Leading and lagging indicators",
+        "blocks": [
+          {
+            "p": "Lost-time injury rates measure personal safety. They say little about whether a plant is close to a major accident, so process safety adds its own indicators. API RP 754 and the UK HSE guidance on process safety indicators (HSG254) are common references."
+          },
+          {
+            "table": {
+              "head": [
+                "Type",
+                "Examples"
+              ],
+              "rows": [
+                [
+                  "Lagging",
+                  "Loss of primary containment events, fires and explosions, releases above a threshold, demands on safety systems"
+                ],
+                [
+                  "Leading",
+                  "Overdue inspections of safety-critical equipment, overdue safety-critical maintenance, open actions from hazard studies, safety-critical alarms in alarm floods, bypassed or inhibited safety devices, completion of emergency drills"
+                ]
+              ]
+            }
+          },
+          {
+            "p": "A loss of primary containment (LOPC) is an unplanned release of material from its primary container, such as a pipe, vessel or tank. Counting and learning from small releases is one of the best predictors of a larger one."
+          }
+        ]
+      },
+      {
+        "h": "Barriers and the learning from major accidents",
+        "blocks": [
+          {
+            "p": "A barrier can be a physical device, such as a relief valve or a bund, or a system, such as a procedure or an operator response to an alarm. Process safety asks which barriers stand between a hazard and a major event, whether they are independent, and how you know they will work when needed."
+          },
+          {
+            "ul": [
+              "Bhopal (1984): a release of toxic gas from a chemical plant in India killed and harmed very large numbers of people in the surrounding area, and it remains a central reference for emergency planning and the siting of hazardous plants.",
+              "Texas City (2005): an explosion at a refinery in the United States killed 15 people. Investigations pointed to failures in operating procedures, equipment design and management oversight, which shows why organisational factors matter.",
+              "Buncefield (2005): the overfilling of a petrol storage tank in the United Kingdom produced a vapour cloud that exploded. Nobody died, but the site was heavily damaged, and the case led to changes in tank level control and safety systems."
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Regulations and standards to know",
+        "blocks": [
+          {
+            "ul": [
+              "OSHA Process Safety Management standard (29 CFR 1910.119) in the United States, with 14 elements for listed highly hazardous chemicals.",
+              "EU Seveso III Directive on the control of major accident hazards involving dangerous substances.",
+              "CCPS Risk Based Process Safety, a widely used framework of 20 elements.",
+              "IEC 61511 for safety instrumented systems in the process industry."
+            ]
+          },
+          {
+            "p": "Which rules apply depends on the country, the substances and the quantities on site. Check the local requirement before designing a system."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between process safety and occupational safety?",
+        "a": "Occupational safety protects individuals from injuries such as slips, falls and machinery. Process safety prevents major accidents such as fires, explosions and toxic releases in sites that handle hazardous materials and energy."
+      },
+      {
+        "q": "What is a HAZOP?",
+        "a": "A hazard and operability study. A team systematically applies guide words such as no, more and less to each part of a process to find deviations, their causes, consequences and existing safeguards, and records the actions needed."
+      },
+      {
+        "q": "How often should a process hazard analysis be reviewed?",
+        "a": "It depends on the rules that apply. The OSHA PSM standard requires a revalidation at least every five years. Other frameworks require review when there is a significant change, after an incident or at a set interval."
+      },
+      {
+        "q": "Does a low injury rate mean process safety is under control?",
+        "a": "No. Several major accidents happened at sites with good personal safety statistics. Process safety needs its own indicators and audits."
+      },
+      {
+        "q": "Where should a small plant start?",
+        "a": "List your hazardous materials and the worst credible release, identify the barriers that prevent it, check that those barriers are inspected and tested, and make sure changes to the plant are reviewed before they are made."
+      }
+    ]
+  },
+  "asset-integrity-management-what-it-covers-and-how-to-start": {
+    "updated": "2026-12-17",
+    "sections": [
+      {
+        "h": "Safety-critical elements and performance standards: examples",
+        "blocks": [
+          {
+            "table": {
+              "head": [
+                "Safety-critical element",
+                "What it must do",
+                "How you assure it"
+              ],
+              "rows": [
+                [
+                  "Pressure relief valve",
+                  "Open at the set pressure and protect the vessel from overpressure",
+                  "Scheduled bench test and inspection, record of set pressure and result"
+                ],
+                [
+                  "Gas and fire detection",
+                  "Detect a release or fire and trigger alarms and shutdown actions",
+                  "Functional test, calibration, and records of faults and inhibits"
+                ],
+                [
+                  "Emergency shutdown valve",
+                  "Close on demand within the time given in its performance standard",
+                  "Partial and full stroke tests with timing"
+                ],
+                [
+                  "Fire water pump",
+                  "Start on demand and deliver the required flow and pressure",
+                  "Periodic start and flow test, maintenance records"
+                ],
+                [
+                  "Pressure vessel or pipework",
+                  "Contain the fluid within its design limits",
+                  "Thickness measurement, inspection by competent person, corrosion monitoring"
+                ]
+              ]
+            }
+          },
+          {
+            "p": "A performance standard states function, reliability and survivability in measurable terms. Without it, an inspection record shows that something was done, but not whether the equipment met what it needed to."
+          }
+        ]
+      },
+      {
+        "h": "Indicators management should see every month",
+        "blocks": [
+          {
+            "ul": [
+              "Percentage of safety-critical inspections and tests completed on time",
+              "Backlog of overdue safety-critical maintenance",
+              "Number of safety devices bypassed or inhibited, with the age of each",
+              "Deferred repairs with the risk assessment and approval for each",
+              "Corrosion rates and remaining life of the most critical equipment",
+              "Open actions from integrity audits and hazard studies"
+            ]
+          }
+        ]
+      },
+      {
+        "h": "Codes and guidance that are commonly used",
+        "blocks": [
+          {
+            "ul": [
+              "API 510, API 570 and API 653 for in-service inspection of pressure vessels, piping and storage tanks.",
+              "API 580 and API 581 for risk-based inspection.",
+              "ISO 55001 for asset management systems in general, which complements but does not replace the technical integrity of safety-critical equipment."
+            ]
+          },
+          {
+            "p": "Use the codes that match your equipment and jurisdiction, and confirm the edition in force before writing procedures."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is asset integrity management?",
+        "a": "The activities that keep equipment, structures and systems fit for their required function safely through their life, from design to decommissioning."
+      },
+      {
+        "q": "What is a safety-critical element?",
+        "a": "Equipment or a system whose failure could cause or contribute to a major accident, or whose purpose is to prevent or limit one, such as relief valves, shutdown systems and gas detection."
+      },
+      {
+        "q": "What is risk-based inspection?",
+        "a": "A method that sets inspection type and frequency from the likelihood and consequence of failure, so that effort goes to the equipment where failure is most likely and most serious."
+      },
+      {
+        "q": "How is asset integrity different from normal maintenance?",
+        "a": "Maintenance keeps equipment running. Integrity management is concerned with whether safety-critical equipment will work when needed, and has its own performance standards, assurance and management oversight."
+      },
+      {
+        "q": "Where should a small operator start?",
+        "a": "Make a register of equipment, mark the safety-critical items, check what inspection and testing each has had, and close the highest-risk gaps first."
+      }
+    ]
+  },
+  "hse-documents-for-an-oil-and-gas-tender-what-clients-ask-contractors-f": {
+    "updated": "2026-12-17",
+    "sections": [
+      {
+        "h": "How to calculate and present your HSE statistics",
+        "blocks": [
+          {
+            "p": "Clients expect figures for the last three years, with the hours worked behind them. A common way to calculate the total recordable incident rate is the number of recordable cases multiplied by 200,000 and divided by the hours worked. Rates per million hours are also used, so state the basis you use."
+          },
+          {
+            "quote": "Example (illustrative): 3 recordable cases in 1,200,000 hours worked gives a total recordable incident rate of 3 x 200,000 / 1,200,000 = 0.5 per 200,000 hours."
+          },
+          {
+            "table": {
+              "head": [
+                "Year",
+                "Hours worked",
+                "Fatalities",
+                "Lost-time injuries",
+                "Recordable cases",
+                "Rate",
+                "Notes on incidents and actions"
+              ],
+              "rows": [
+                [
+                  "Year 1",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "Year 2",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ],
+                [
+                  "Year 3",
+                  "",
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              ]
+            }
+          },
+          {
+            "p": "Fill the table with your own figures. Add a sentence on each serious incident and what changed after it. Statistics without hours, or with no explanation of an incident, lead to questions."
+          }
+        ]
+      },
+      {
+        "h": "Make a compliance matrix",
+        "blocks": [
+          {
+            "p": "Read the tender line by line and build a table with each requirement, your answer, the document that proves it and the page or section. It makes the evaluator's job easy, and it shows you immediately what is missing before the deadline."
+          },
+          {
+            "table": {
+              "head": [
+                "Tender requirement",
+                "Our response",
+                "Evidence and reference"
+              ],
+              "rows": [
+                [
+                  "Valid ISO 45001 certificate covering the scope",
+                  "Certificate in force",
+                  "Certificate copy with scope and expiry date"
+                ],
+                [
+                  "Project HSE plan",
+                  "Submitted with the bid",
+                  "Document reference and revision"
+                ],
+                [
+                  "Competence of key HSE personnel",
+                  "CVs and certificates enclosed",
+                  "Appendix with the list of certificates"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "h": "Final check before you submit",
+        "blocks": [
+          {
+            "ul": [
+              "Every certificate is valid, and its scope covers the work in the tender.",
+              "The project HSE plan names the project, its hazards, the people and the location, and is not a generic plan.",
+              "Risk assessments cover the real activities in the scope.",
+              "Key personnel named in the bid are available and their certificates are valid.",
+              "The statistics include hours and explanations.",
+              "Subcontractors are covered by the same checks.",
+              "All documents have a revision number and a date, and the file names match the references in your matrix."
+            ]
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is a PQQ?",
+        "a": "A pre-qualification questionnaire. It is the first screening step in which a client collects information on company details, certifications, health, safety and quality performance and finances to decide who may bid."
+      },
+      {
+        "q": "Is ISO 45001 certification required to bid?",
+        "a": "Many clients ask for ISO 9001, ISO 14001 and ISO 45001 or an equivalent system, and some make them mandatory. Check each tender's requirement, and if you do not hold a certificate, show how your system meets the standard and what you plan to do."
+      },
+      {
+        "q": "What is a project HSE plan?",
+        "a": "A document that describes how HSE will be managed on this particular job: organisation, hazards, controls, inspections, audits, reporting and emergency arrangements."
+      },
+      {
+        "q": "What if my company is new and has few statistics?",
+        "a": "Provide what you have, say what period it covers, and add the experience and statistics of key personnel from previous roles where the client accepts it. Do not leave the table blank."
+      },
+      {
+        "q": "What reasons most often get a bid rejected?",
+        "a": "Expired certificates, statistics with no hours, generic plans that never mention the project, and missing documents. A compliance matrix helps you find these before submission."
+      }
+    ]
   }
 }
