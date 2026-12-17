@@ -24,7 +24,7 @@
 .qc .course{margin:.5cqw 0;font:700 2.9cqw/1.15 'Cormorant Garamond',Georgia,serif;color:var(--ink)}
 .qc .meta{margin-top:auto;width:100%;display:grid;grid-template-columns:1fr auto 1fr;align-items:end;gap:2cqw}
 .qc .sig{text-align:center}
-.qc .sig .hand{font:400 3.4cqw/1 'Great Vibes',cursive;color:#1b2a4a;margin-bottom:.2cqw}
+.qc .sig .hand{height:6.6cqw;margin-bottom:.2cqw;display:flex;justify-content:center;align-items:flex-end}.qc .sig .hand img{height:100%;width:auto;display:block}
 .qc .sig .ln{border-top:1px solid var(--ink);padding-top:.6cqw;font:700 1.2cqw/1.35 Manrope,sans-serif}
 .qc .sig .ln span{display:block;font-weight:500;color:#6b6d73;font-size:1.05cqw}
 .qc .seal{width:11cqw;height:11cqw;position:relative}
@@ -109,7 +109,7 @@
         '<div class="s" style="margin-top:1.2cqw">' + (X ? X.done : "has successfully completed the online training course") + '</div>' +
         '<div class="course">' + esc(o.course) + "</div>" +
         '<div class="s">' + (X ? X.passed : "and passed the final examination") + (o.pct ? " " + (X ? X.score : "with a score of") + " <b>" + esc(o.pct) + "</b>" : "") + ".</div>" +
-        '<div class="meta"><div class="sig"><div class="hand">Vugar Hasanov</div><div class="ln">Vugar Hasanov<span>ISO 9001 &amp; ISO 45001 Lead Auditor · QHSE Expert</span></div></div>' +
+        '<div class="meta"><div class="sig"><div class="hand"><img src="/assets/signature.png" alt="Signature of Vugar Hasanov"></div><div class="ln">Vugar Hasanov<span>ISO 9001 &amp; ISO 45001 Lead Auditor · QHSE Expert</span></div></div>' +
         seal(o.registered) +
         '<div class="det"><dl><dt>' + (X ? X.course : "Course") + '</dt><dd>' + esc(o.code || "") + "</dd><dt>" + (X ? X.date : "Date") + "</dt><dd>" + esc(o.date) + "</dd><dt>" + (X ? X.no : "Certificate No.") + "</dt><dd>" + esc(o.id) + "</dd><dt>" + (X ? X.status : "Status") + "</dt><dd>" +
         (o.registered ? '<span class="qcok">' + (X ? X.reg : "✓ Registered") + '</span>' : '<span style="color:#d64545">' + (X ? X.unreg : "Not registered") + '</span>') + "</dd></dl>" +
