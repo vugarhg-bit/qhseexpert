@@ -9,7 +9,11 @@ for c in courses:
     t = f.read_text(encoding="utf-8")
     title = f'{c["title"]} online course | QHSE Expert'
     if len(title) > 60: title = f'{c["title"]} course | QHSE Expert'
-    if len(title) > 60: title = f'{c["title"][:38].rstrip()} | QHSE Expert'
+    if len(title) > 60:
+        m = re.match(r"Internal Auditor: Professional Level \((.*)\)$", c["title"])
+        short = f'Internal Auditor {m.group(1)}' if m else re.sub(r"\s*\([^)]*$", "", c["title"][:38].rstrip()).rstrip(" ,:-")
+        title = f'{short} online course | QHSE Expert'
+        if len(title) > 62: title = f'{short} | QHSE Expert'
     summ = c["summary"].strip()
     desc = f'Free online HSE/QHSE course: {summ} Slides, exam and certificate. {c["duration"]}.'
     if len(desc) > 155: desc = f'Online course: {summ}'
@@ -50,5 +54,9 @@ for c in courses:
         t = re.sub(r'<link rel="canonical"[^>]*>\s*', "", t)
         inject = (f'<meta name="description" content="{html.escape(desc, quote=True)}">\n'
                   f'<link rel="canonical" href="{url}">\n')
+        mt = re.search(r"<title>(.*?)</title>", t, flags=re.S)
+        if mt and len(mt.group(1)) > 65:
+            short = re.sub(r" — (онлайн-курс и экзамен|onlayn kurs və imtahan)(?= \| QHSE)", "", mt.group(1))
+            t = t.replace(mt.group(0), f"<title>{short}</title>", 1)
         t = t.replace("</title>", "</title>\n" + inject, 1)
         f.write_text(t, encoding="utf-8")
