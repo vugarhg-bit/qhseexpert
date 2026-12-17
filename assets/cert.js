@@ -28,6 +28,11 @@
 .qc .sig .ln{border-top:1px solid var(--ink);padding-top:.6cqw;font:700 1.2cqw/1.35 Manrope,sans-serif}
 .qc .sig .ln span{display:block;font-weight:500;color:#6b6d73;font-size:1.05cqw}
 .qc .seal{width:11cqw;height:11cqw;position:relative}
+.qc .meta{position:relative}
+.qc .stamp{position:absolute;left:28%;bottom:1.6cqw;width:12.5cqw;height:12.5cqw;transform:rotate(-14deg);opacity:.88;mix-blend-mode:multiply;pointer-events:none}
+.qc .bar{width:100%;margin-top:.7cqw}.qc .bar svg{display:block;width:100%;height:3.4cqw}
+.qc .bar small{display:block;text-align:center;font:600 .8cqw/1.2 Manrope,sans-serif;letter-spacing:.18em;color:#55575d;margin-top:.2cqw}
+.qc .detc{display:flex;flex-direction:column;align-items:flex-end}.qc .detr{display:flex;align-items:flex-end;justify-content:flex-end;gap:1.4cqw}
 .qc .det{display:flex;align-items:flex-end;justify-content:flex-end;gap:1.4cqw;text-align:left}
 .qc .det dl{margin:0;display:grid;grid-template-columns:auto auto;gap:.25cqw 1cqw;font-size:1.08cqw;line-height:1.3}
 .qc .det dt{color:#8a8c92;font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:.9cqw;align-self:center}
@@ -83,6 +88,38 @@
       '<path d="M100 70 l26 9v18c0 17-11 27-26 31-15-4-26-14-26-31V79z" fill="#FF5B1F"/><path d="M89 99 l8 8 15-16" fill="none" stroke="#0B0C0E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   }
 
+  function stamp() {
+    var t = "QHSE EXPERT · TRAINING & CERTIFICATION · BAKU · AZERBAIJAN · ";
+    var stars = "";
+    [[34, 100], [166, 100]].forEach(function (p) { stars += '<path transform="translate(' + p[0] + " " + p[1] + ')" d="M0 -7 L2 -2 L7 -2 L3 1.5 L4.5 6.5 L0 3.5 L-4.5 6.5 L-3 1.5 L-7 -2 L-2 -2Z"/>'; });
+    return '<svg class="stamp" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="qcst" d="M100 100 m-71 0 a71 71 0 1 1 142 0 a71 71 0 1 1 -142 0"/>' +
+      '<filter id="qcink" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.2"/></filter></defs>' +
+      '<g filter="url(#qcink)" fill="#1B3A9E" stroke="#1B3A9E">' +
+      '<circle cx="100" cy="100" r="95" fill="none" stroke-width="4"/><circle cx="100" cy="100" r="88" fill="none" stroke-width="1.2"/>' +
+      '<circle cx="100" cy="100" r="54" fill="none" stroke-width="1.6"/>' +
+      '<text font-family="Manrope,Arial,sans-serif" font-weight="800" font-size="13.2" letter-spacing="1.6" stroke="none"><textPath href="#qcst">' + t + "</textPath></text>" +
+      '<g stroke="none">' + stars + "</g>" +
+      '<text x="100" y="97" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-weight="800" font-size="25" letter-spacing="1.5" stroke="none">QHSE</text>' +
+      '<text x="100" y="121" text-anchor="middle" font-family="Manrope,Arial,sans-serif" font-weight="800" font-size="19" letter-spacing="4" stroke="none">EXPERT</text>' +
+      '<path d="M72 104 H128" fill="none" stroke-width="1.4"/><path d="M68 70 Q100 56 132 70" fill="none" stroke-width="0"/>' +
+      "</g></svg>";
+  }
+
+  // Code 128 (set B) barcode of the certificate number, drawn as SVG
+  var C128 = "212222 222122 222221 121223 121322 131222 122213 122312 132212 221213 221312 231212 112232 122132 122231 113222 123122 123221 223211 221132 221231 213212 223112 312131 311222 321122 321221 312212 322112 322211 212123 212321 232121 111323 131123 131321 112313 132113 132311 211313 231113 231311 112133 112331 132131 113123 113321 133121 313121 211331 231131 213113 213311 213131 311123 311321 331121 312113 312311 332111 314111 221411 431111 111224 111422 121124 121421 141122 141221 112214 112412 122114 122411 142112 142211 241211 221114 413111 241112 134111 111242 121142 121241 114212 124112 124211 411212 421112 421211 212141 214121 412121 111143 111341 131141 114113 114311 411113 411311 113141 114131 311141 411131 211412 211214 211232 2331112".split(" ");
+  function barcode(text) {
+    var vals = [104], sum = 104, i, c;
+    for (i = 0; i < text.length; i++) { c = text.charCodeAt(i) - 32; if (c < 0 || c > 94) c = 0; vals.push(c); sum += c * (i + 1); }
+    vals.push(sum % 103); vals.push(106);
+    var x = 10, bars = "", w;
+    vals.forEach(function (v) {
+      var p = C128[v];
+      for (var k = 0; k < p.length; k++) { w = +p[k]; if (k % 2 === 0) bars += '<rect x="' + x + '" y="0" width="' + w + '" height="60"/>'; x += w; }
+    });
+    var W = x + 10;
+    return '<svg viewBox="0 0 ' + W + ' 60" preserveAspectRatio="none" fill="#0B0C0E" aria-label="Barcode ' + esc(text) + '"><rect x="0" y="0" width="' + W + '" height="60" fill="#fff"/>' + bars + "</svg>";
+  }
+
   function qr(url) {
     if (window.qrcode) { try { var q = window.qrcode(0, "M"); q.addData(url); q.make(); return q.createSvgTag({ cellSize: 4, margin: 0, scalable: true }); } catch (e) {} }
     return "";
@@ -110,10 +147,10 @@
         '<div class="course">' + esc(o.course) + "</div>" +
         '<div class="s">' + (X ? X.passed : "and passed the final examination") + (o.pct ? " " + (X ? X.score : "with a score of") + " <b>" + esc(o.pct) + "</b>" : "") + ".</div>" +
         '<div class="meta"><div class="sig"><div class="hand"><img src="/assets/signature.png" alt="Signature of Vugar Hasanov"></div><div class="ln">Vugar Hasanov<span>ISO 9001 &amp; ISO 45001 Lead Auditor · QHSE Expert</span></div></div>' +
-        seal(o.registered) +
-        '<div class="det"><dl><dt>' + (X ? X.course : "Course") + '</dt><dd>' + esc(o.code || "") + "</dd><dt>" + (X ? X.date : "Date") + "</dt><dd>" + esc(o.date) + "</dd><dt>" + (X ? X.no : "Certificate No.") + "</dt><dd>" + esc(o.id) + "</dd><dt>" + (X ? X.status : "Status") + "</dt><dd>" +
+        seal(o.registered) + (o.registered ? stamp() : "") +
+        '<div class="det detc"><div class="detr"><dl><dt>' + (X ? X.course : "Course") + '</dt><dd>' + esc(o.code || "") + "</dd><dt>" + (X ? X.date : "Date") + "</dt><dd>" + esc(o.date) + "</dd><dt>" + (X ? X.no : "Certificate No.") + "</dt><dd>" + esc(o.id) + "</dd><dt>" + (X ? X.status : "Status") + "</dt><dd>" +
         (o.registered ? '<span class="qcok">' + (X ? X.reg : "✓ Registered") + '</span>' : '<span style="color:#d64545">' + (X ? X.unreg : "Not registered") + '</span>') + "</dd></dl>" +
-        (q ? '<div class="qr">' + q + "</div>" : "") + "</div></div></div>" +
+        (q ? '<div class="qr">' + q + "</div>" : "") + '</div><div class="bar">' + barcode(o.id) + "<small>" + esc(o.id) + "</small></div></div></div></div>" +
         '<div class="foot">' + (X ? X.foot : "Verify this certificate at qhseexpert.com/verify · Certificate of Completion of a QHSE Expert awareness course, not an accredited qualification") + '</div>' +
         wm + "</div>";
     }
