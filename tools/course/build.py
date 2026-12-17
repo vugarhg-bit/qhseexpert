@@ -190,6 +190,8 @@ def build(c, lang='en', avail=('en',)):
     if c.get('certSoon'):  # certificate purchase not open yet: show a disabled button
         t = re.sub(r'<p><a class="btn" id="payCert".*?</a></p>', '<p><span class="btn" id="payCert" aria-disabled="true" style="opacity:.65;cursor:default">Coming soon</span></p>', t, flags=re.S)
         t = t.replace('<li>Press <b>Pay $20 and get my certificate</b> and pay the registration fee by card (Visa, Mastercard).</li>', '<li>Official certificate registration for this course will open soon.</li>')
+    if c.get('pro'):  # pro course: no fixed $20 wording
+        t = t.replace('course and exam free · numbered certificate after registration ($20), verifiable online.', 'course and exam online · numbered, verifiable certificate with training partner QCS LLC (registration opens soon).')  # pro_intro
     if lang != 'en': t = T.apply_ui(t, lang, soon=bool(c.get('certSoon')))
     for k, v in rep.items(): t = t.replace(k, v)
     if c['status'] == 'Approved': t = t.replace('<meta name="robots" content="noindex,nofollow">', '')
@@ -268,12 +270,12 @@ def main():
         avail = ('en',) + tuple(sorted(trs))
         build(c, 'en', avail)
         for lg, tc in trs.items(): build(tc, lg, avail); print('built', c['slug'], lg)
-        cat.append({k: c[k] for k in ('slug','code','title','summary','duration','status','date')} | {'slides': len(c['slides']), 'questions': len(c['questions']), 'langs': list(avail)})
+        cat.append({k: c[k] for k in ('slug','code','title','summary','duration','status','date')} | ({'pro': True} if c.get('pro') else {}) | {'slides': len(c['slides']), 'questions': len(c['questions']), 'langs': list(avail)})
         print('built', c['slug'], len(c['slides']), 'slides,', len(c['questions']), 'questions', '| languages:', ','.join(avail))
     cat.sort(key=lambda x: (x['date'], x['code']), reverse=True)
     (ROOT / 'training' / 'courses.json').write_text(json.dumps(cat, indent=1, ensure_ascii=False), encoding='utf-8')
     idx = ROOT / 'index.html'; h = idx.read_text(encoding='utf-8')
-    h2 = re.sub(r'<!--COURSES-->.*?<!--/COURSES-->', lambda m: '<!--COURSES-->\n' + cards(cat) + '\n<!--/COURSES-->', h, flags=re.S)
+    h2 = re.sub(r'<!--COURSES-->.*?<!--/COURSES-->', lambda m: '<!--COURSES-->\n' + cards([x for x in cat if not x.get('pro')]) + '\n<!--/COURSES-->', h, flags=re.S)
     if h2 != h: idx.write_text(h2, encoding='utf-8')
     subprocess.run([sys.executable, str(ROOT / 'tools' / 'apply-theme.py')], check=True, stdout=subprocess.DEVNULL)
     subprocess.run([sys.executable, str(ROOT / 'tools' / 'course' / 'seo-fix.py')], check=True)

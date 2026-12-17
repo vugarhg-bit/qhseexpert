@@ -131,7 +131,7 @@ const STYLE = `<style>main{max-width:960px}.cg{display:grid;grid-template-column
 
 module.exports = function build(DOCS) {
   let courses = [];
-  try { courses = JSON.parse(fs.readFileSync(path.join(ROOT, "training", "courses.json"), "utf8")).filter(c => c.status === "Approved"); } catch (e) { return []; }
+  try { courses = JSON.parse(fs.readFileSync(path.join(ROOT, "training", "courses.json"), "utf8")).filter(c => c.status === "Approved" && !c.pro); } catch (e) { return []; }
   if (!courses.length) return [];
   const by = Object.fromEntries(courses.map(c => [c.slug, c]));
   const docs = Object.fromEntries((DOCS || []).map(d => [d.code, d]));
