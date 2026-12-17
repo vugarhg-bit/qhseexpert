@@ -62,7 +62,7 @@ const L = {
     coBtn: "Ask about team training", kitsBtn: "See template kits", docsBtn: "Browse the document library",
     faqH: "Frequently asked questions",
     faq: [["Are the courses really free?", "Yes. Studying, the exam and the result are free with no registration. You pay only if you want the registered PDF certificate ($20)."], ["Is the certificate accredited?", "No. It is a numbered QHSE Expert certificate of completion that employers can verify online. It is not a NEBOSH, IOSH or other awarding-body qualification."], ["What language are the courses in?", "English. The website is also available in Azerbaijani and Russian."], ["How many attempts do I have?", "Two attempts per course. The pass mark is 80%."], ["How does an employer check my certificate?", "They enter the certificate number on the verification page at qhseexpert.com/verify/."]],
-    verify: "Verify a certificate", rel: [["/hse-training-baku/", "HSE training in Baku"], ["/iso-45001-documents/", "ISO 45001 and ISO 14001 HSE documents"], ["/guides/", "Practical HSE guides"], ["/news/", "HSE news and lessons learned"]],
+    verify: "Verify a certificate", rel: [["/hse-training-baku/", "HSE training in Baku"], ["/iso-45001-documents/", "ISO 45001 and ISO 14001 HSE documents"], ["/guides/", "Practical HSE guides"]],
     home: "Home", contact: "Contact us",
   },
   az: {
@@ -92,7 +92,7 @@ const L = {
     coBtn: "Komanda təlimi haqqında soruşun", kitsBtn: "Şablon dəstlərinə baxın", docsBtn: "Sənəd kitabxanası",
     faqH: "Tez-tez verilən suallar",
     faq: [["Kurslar həqiqətən pulsuzdur?", "Bəli. Öyrənmə, imtahan və nəticə pulsuzdur, qeydiyyat tələb olunmur. Yalnız qeydiyyatlı PDF sertifikat istəsəniz ödəyirsiniz (20 $)."], ["Sertifikat akkreditə olunub?", "Xeyr. Bu, işəgötürənlərin onlayn yoxlaya biləcəyi nömrəli QHSE Expert kurs bitirmə sertifikatıdır. NEBOSH, IOSH və ya digər təşkilatın ixtisası deyil."], ["Kurslar hansı dildədir?", "İngilis dilində. Sayt həmçinin Azərbaycan və rus dillərindədir."], ["Neçə cəhd var?", "Hər kurs üçün iki cəhd. Keçid balı 80%."], ["İşəgötürən sertifikatı necə yoxlayır?", "Sertifikat nömrəsini qhseexpert.com/verify/ yoxlama səhifəsinə daxil edir."]],
-    verify: "Sertifikatı yoxlayın", rel: [["/az/hse-training-baku/", "Bakıda SƏTƏM təlimləri"], ["/az/iso-45001-documents/", "ISO 45001 və ISO 14001 SƏTƏM sənədləri"], ["/az/guides/", "SƏTƏM bələdçiləri"], ["/az/news/", "SƏTƏM xəbərləri"]],
+    verify: "Sertifikatı yoxlayın", rel: [["/az/hse-training-baku/", "Bakıda SƏTƏM təlimləri"], ["/az/iso-45001-documents/", "ISO 45001 və ISO 14001 SƏTƏM sənədləri"], ["/az/guides/", "SƏTƏM bələdçiləri"]],
     home: "Ana səhifə", contact: "Əlaqə",
   },
   ru: {
@@ -122,7 +122,7 @@ const L = {
     coBtn: "Спросить об обучении команды", kitsBtn: "Комплекты шаблонов", docsBtn: "Библиотека документов",
     faqH: "Частые вопросы",
     faq: [["Курсы действительно бесплатные?", "Да. Обучение, экзамен и результат бесплатны и без регистрации. Платить нужно, только если вам нужен зарегистрированный PDF-сертификат (20 $)."], ["Сертификат аккредитован?", "Нет. Это номерной сертификат QHSE Expert о прохождении курса, который работодатель может проверить онлайн. Это не квалификация NEBOSH, IOSH или другой организации."], ["На каком языке курсы?", "На английском. Сайт также доступен на азербайджанском и русском."], ["Сколько попыток?", "Две попытки на курс. Проходной балл 80%."], ["Как работодатель проверит сертификат?", "Введёт номер сертификата на странице проверки qhseexpert.com/verify/."]],
-    verify: "Проверить сертификат", rel: [["/ru/hse-training-baku/", "Обучение по охране труда в Баку"], ["/ru/iso-45001-documents/", "Документы по охране труда ISO 45001"], ["/ru/guides/", "Руководства по HSE"], ["/ru/news/", "Новости HSE"]],
+    verify: "Проверить сертификат", rel: [["/ru/hse-training-baku/", "Обучение по охране труда в Баку"], ["/ru/iso-45001-documents/", "Документы по охране труда ISO 45001"], ["/ru/guides/", "Руководства по HSE"]],
     home: "Главная", contact: "Связаться",
   },
 };

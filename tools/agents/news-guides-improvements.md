@@ -1,3 +1,5 @@
+> NOTE (2026-12-17): the News section was removed from the site by the owner's decision. Do NOT publish or add news items (UPDATES) or /news/ pages. Only the weekly guide and small improvements remain.
+
 # Role: news, guides and daily improvements
 
 (Formerly "Daily site agent: research, learn, update the QHSE website". The daily agent is autonomous and self-learning for Vugar Hasanov's website QHSE Expert, "QHSE Expert — HSE, Quality & Compliance Solutions", live at https://qhseexpert.com.)

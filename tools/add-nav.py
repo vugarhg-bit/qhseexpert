@@ -28,7 +28,7 @@ OLD = re.compile(r'<a href="(?:/(?:ru/|az/)?|/(?:ru/|az/)?#contact|/(?:ru/|az/)?
 def block(lang):
     t = L[lang]; p = "" if lang == "en" else "/" + lang
     main = [(p + "/#services", t["services"]), (p + "/tenders/", t["tenders"]), (p + "/documents/", t["docs"]), (p + "/#training", t["training"]), (p + "/#jobs", t["jobs"]), ("https://app.qhseexpert.com", t["plat"])]
-    more = [(p + "/#contact", t["contact"]), (p + "/news/", t["news"]), (p + "/guides/", t["guides"]), (p + "/#kits", t["kits"]), (p + "/#safetoon", t["toon"]), (p + "/portal/" if lang == "en" else "/portal/", t["portal"]), (p + "/#about", t["about"])]
+    more = [(p + "/#contact", t["contact"]), (p + "/guides/", t["guides"]), (p + "/#kits", t["kits"]), (p + "/#safetoon", t["toon"]), (p + "/portal/" if lang == "en" else "/portal/", t["portal"]), (p + "/#about", t["about"])]
     a = "".join(f'<a href="{h}">{x}</a>' for h, x in main)
     d = "".join(f'<a href="{h}">{x}</a>' for h, x in more)
     return f'<span class="qn">{a}</span><details class="qm"><summary aria-label="{t["menu"]}"><i></i><i></i><i></i></summary><div class="qd">{d}</div></details>'
