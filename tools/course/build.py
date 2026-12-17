@@ -190,8 +190,16 @@ def build(c, lang='en', avail=('en',)):
     if c.get('certSoon'):  # certificate purchase not open yet: show a disabled button
         t = re.sub(r'<p><a class="btn" id="payCert".*?</a></p>', '<p><span class="btn" id="payCert" aria-disabled="true" style="opacity:.65;cursor:default">Coming soon</span></p>', t, flags=re.S)
         t = t.replace('<li>Press <b>Pay $20 and get my certificate</b> and pay the registration fee by card (Visa, Mastercard).</li>', '<li>Official certificate registration for this course will open soon.</li>')
-    if c.get('pro'):  # pro course: no fixed $20 wording
-        t = t.replace('course and exam free · numbered certificate after registration ($20), verifiable online.', 'course and exam online · numbered, verifiable certificate with training partner QCS LLC (registration opens soon).')  # pro_intro
+    if c.get('pro'):  # pro course: paid certificate with materials (own Polar product)
+        t = t.replace('course and exam free · numbered certificate after registration ($20), verifiable online.', 'course and exam free · numbered, verifiable certificate with training partner QCS LLC after registration (USD 88, includes the manual and presentation).')  # pro_intro
+        t = t.replace('Pay $20 and get my certificate', 'Pay $88: certificate, manual and presentation')
+        t = t.replace('https://buy.polar.sh/polar_cl_46Za8Eol7ecvgJxLEeXof999wjyDd2Zb5kFiA0l0bol', 'https://buy.polar.sh/polar_cl_xWsfbCeTwJFZjIPSrpa5PNnqyUV6QwcD0u3RG1pJCn0')
+        t = t.replace('pay the registration fee by card (Visa, Mastercard).', 'pay USD 88 by card (Visa, Mastercard). The price includes the course manual and presentation, which you can download after payment.')
+        t = t.replace('a QHSE Expert awareness course. It is not an accredited qualification.', 'the QHSE Expert Internal Auditor professional course. It is not a Lead Auditor qualification.')
+        t = t.replace(' onclick="return qePay(this,event)"', '')  # direct Polar checkout, no worker
+        t = t.replace('customer_email=${encodeURIComponent(mail)}"', 'customer_email=${encodeURIComponent(mail)}&customer_name=${encodeURIComponent(name)}"')
+        t = t.replace('<li>You return to this site automatically, and your certificate number is entered in the official register within a minute.</li>', '<li>After payment, e-mail your certificate number (shown below your preview) and the payment receipt to <b>info@qhseexpert.com</b>. We enter the number in the official register and confirm by e-mail.</li>')
+        t = t.replace('<li>Then you can print or save the official certificate as a PDF without the watermark.</li>', '<li>Once it is registered, open it at qhseexpert.com/verify and print or save it as a PDF without the watermark.</li>')
     if lang != 'en': t = T.apply_ui(t, lang, soon=bool(c.get('certSoon')))
     for k, v in rep.items(): t = t.replace(k, v)
     if c['status'] == 'Approved': t = t.replace('<meta name="robots" content="noindex,nofollow">', '')

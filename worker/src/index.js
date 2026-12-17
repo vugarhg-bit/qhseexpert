@@ -21,6 +21,9 @@ async function verifySignature(env, req, body) {
   return sig.split(" ").some(p => p.startsWith("v1,") && p.slice(3) === expected);
 }
 
+// Paid professional courses use their own Polar product (certificate plus course materials).
+const COURSE_PRODUCTS = { "QE-IAP-01": "529f1456-6762-461a-9478-e26bc0cfa8f6" };
+
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
@@ -35,7 +38,7 @@ export default {
       if (await env.CERTS.get("cert:" + cert.id)) return json(env, req, { registered: true, verify: `${env.SITE}/verify/?id=${cert.id}` });
       const r = await fetch(env.POLAR_API + "/v1/checkouts/", { method: "POST",
         headers: { "Authorization": "Bearer " + String(env.POLAR_TOKEN).trim(), "Content-Type": "application/json", "User-Agent": "qhse-certs-worker/1.0" },
-        body: JSON.stringify({ products: [env.CERT_PRODUCT_ID], customer_email: cert.email, customer_name: cert.name,
+        body: JSON.stringify({ products: [COURSE_PRODUCTS[cert.code] || env.CERT_PRODUCT_ID], customer_email: cert.email, customer_name: cert.name,
           success_url: `${env.SITE}/verify/?id=${cert.id}&paid=1`, allow_discount_codes: false,
           metadata: Object.fromEntries(Object.entries({ cert_id: cert.id, name: cert.name, company: cert.company, course: cert.course, code: cert.code, date: cert.date, score: cert.score }).filter(([, v]) => v)) }) });
       if (!r.ok) { console.log("polar checkout", r.status, (await r.text()).slice(0, 300)); return json(env, req, { error: "checkout failed", status: r.status }, 502); }
