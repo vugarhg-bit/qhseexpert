@@ -3,7 +3,6 @@
 // Called from tools/build-pages.js after build-seo.js; returns sitemap URLs. Does not touch training/.
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), SITE = "https://qhseexpert.com", SLUG = "free-hse-courses";
-const WA = "https://wa.me/994506287731?text=";
 const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const LP = { en: "/", az: "/az/", ru: "/ru/" }, PX = { en: "", az: "/az", ru: "/ru" };
 const docSlug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -151,17 +150,17 @@ module.exports = function build(DOCS) {
     const card = c => { const ds = (DOCMAP[c.slug] || []).filter(k => docs[k]); return `<div class="card"><small>${esc(t.meta(c))}</small><h3><a href="/training/${c.slug}/">${esc(c.title)}</a></h3><p>${esc(c.summary)}</p><p><a href="/training/${c.slug}/"><b>${t.open}</b></a></p>${ds.length ? `<p><small>${t.tpl} ${ds.map(k => `<a href="${p}/documents/${docSlug(k)}/">${esc(docs[k].title)}</a>`).join(" · ")}</small></p>` : ""}</div>`; };
     const share = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url + "?utm_source=linkedin&utm_medium=share&utm_campaign=free-courses")}`;
     const body = `<p class="meta" style="font-size:14px"><a href="${LP[lang]}">${esc(t.home)}</a> › ${esc(t.h1)}</p><span class="kick">${esc(t.kick)}</span><h1>${esc(t.h1)}</h1><p class="lead">${esc(t.lead(n))}</p><p class="meta">${esc(t.by)}</p>
-<p><a class="btn dark" href="#catalogue">${esc(t.start)}</a><a class="btn" href="${share}" target="_blank" rel="noopener">${esc(t.share)}</a><a class="btn" href="${WA}${encodeURIComponent("QHSE Expert: " + t.team)}">${esc(t.team)}</a></p>
+<p><a class="btn dark" href="#catalogue">${esc(t.start)}</a><a class="btn" href="${share}" target="_blank" rel="noopener">${esc(t.share)}</a><a class="btn" href="mailto:info@qhseexpert.com?subject=${encodeURIComponent("QHSE Expert: " + t.team)}">${esc(t.team)}</a></p>
 <h2>${esc(t.howH)}</h2><ol class="hc">${t.steps.map(([h, d]) => `<li><b>${esc(h)}.</b> ${esc(d)}</li>`).join("")}</ol><p><a href="/verify/">${esc(t.verify)} →</a></p>
 <h2 id="catalogue">${esc(t.catH)}</h2><p>${esc(t.catP)}</p>
 ${groups.map(g => `<h3 style="margin-top:28px">${esc(t.groups[g.id])} (${g.list.length})</h3><div class="cg">${g.list.map(card).join("")}</div>`).join("\n")}
 <h2>${esc(t.roleH)}</h2><p>${esc(t.roleP)}</p><div class="tw"><table class="rt"><thead><tr><th>${esc(t.roleTh[0])}</th><th>${esc(t.roleTh[1])}</th></tr></thead><tbody>${ROLES.map(([r, ss]) => { const ok = ss.filter(s => by[s]); return ok.length ? `<tr><td>${esc(t.roles[r])}</td><td>${ok.map(s => `<a href="/training/${s}/">${esc(by[s].title)}</a>`).join(" → ")}</td></tr>` : ""; }).join("")}</tbody></table></div>
 <h2>${esc(t.isH)}</h2><ul class="ck">${t.is.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
 <h2>${esc(t.tipsH)}</h2><ol class="hc">${t.tips.map(x => `<li>${esc(x)}</li>`).join("")}</ol>
-<h2>${esc(t.coH)}</h2><p>${esc(t.co)}</p><p><a class="btn dark" href="${WA}${encodeURIComponent("QHSE Expert: " + t.coBtn)}">${esc(t.coBtn)}</a><a class="btn" href="${LP[lang]}#kits">${esc(t.kitsBtn)}</a><a class="btn" href="${p}/documents/">${esc(t.docsBtn)}</a></p>
+<h2>${esc(t.coH)}</h2><p>${esc(t.co)}</p><p><a class="btn dark" href="mailto:info@qhseexpert.com?subject=${encodeURIComponent("QHSE Expert: " + t.coBtn)}">${esc(t.coBtn)}</a><a class="btn" href="${LP[lang]}#kits">${esc(t.kitsBtn)}</a><a class="btn" href="${p}/documents/">${esc(t.docsBtn)}</a></p>
 <h2>${esc(t.faqH)}</h2>${t.faq.map(([q, a]) => `<div class="card" style="margin:10px 0"><h3>${esc(q)}</h3><p>${esc(a)}</p></div>`).join("")}
 <ul>${t.rel.map(([h, x]) => `<li><a href="${h}">${esc(x)}</a></li>`).join("")}</ul>
-<div class="cta"><p>QHSE Expert · info@qhseexpert.com · WhatsApp +994 50 628 77 31</p><a class="btn" href="${LP[lang]}#contact">${esc(t.contact)}</a></div>`;
+<div class="cta"><p>QHSE Expert · info@qhseexpert.com</p><a class="btn" href="${LP[lang]}#contact">${esc(t.contact)}</a></div>`;
     const html = `<!DOCTYPE html>
 <html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(t.title(n))}</title><meta name="description" content="${esc(t.desc(n))}"><link rel="canonical" href="${url}">${hre}
@@ -171,7 +170,7 @@ ${groups.map(g => `<h3 style="margin-top:28px">${esc(t.groups[g.id])} (${g.list.
 <body>
 <div class="top"><div class="w"><b>QHSE Expert</b><a href="${LP[lang]}">${esc(t.home)}</a><a href="${LP[lang]}#training">Training</a><a href="${LP[lang]}#kits">ISO kits</a><a href="${LP[lang]}#contact">${esc(t.contact)}</a><span style="margin-left:auto">${["en", "az", "ru"].map(l => `<a href="${PX[l]}${rel}"${l === lang ? ' style="font-weight:800;color:#fff"' : ""}>${l.toUpperCase()}</a>`).join(" ")}</span></div></div>
 <main>${body}</main>
-<footer>© QHSE Expert · <a href="${LP[lang]}">qhseexpert.com</a> · info@qhseexpert.com · WhatsApp +994 50 628 77 31</footer>
+<footer>© QHSE Expert · <a href="${LP[lang]}">qhseexpert.com</a> · info@qhseexpert.com</footer>
 </body></html>
 `;
     const dir = path.join(ROOT, ...(lang === "en" ? [] : [lang]), SLUG);
