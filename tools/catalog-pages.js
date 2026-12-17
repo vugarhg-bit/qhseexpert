@@ -37,9 +37,9 @@ const ROLES = [
 const L = {
   en: {
     title: n => `Free HSE Courses with Certificate | QHSE Expert`,
-    desc: n => `${n} free online HSE and QA/QC courses: permit to work, confined space, H2S, LOTO, risk assessment, NCR/CAPA. Free exam, verifiable certificate.`,
+    desc: n => `${n} free online HSE and QA/QC courses: permit to work, confined space, H2S, LOTO, risk assessment, NCR/CAPA. Free exam; verifiable certificate for $20.`,
     kick: "Online training · free courses and exams", h1: "Free HSE courses with certificate",
-    lead: n => `${n} self-study courses on high-risk work, health hazards, risk assessment and quality control. Every course and its exam are free and need no registration. If you pass, you can register a numbered certificate that an employer can check online.`,
+    lead: n => `${n} self-study courses on high-risk work, health hazards, risk assessment and quality control. Every course and its exam are free and need no registration. If you pass, you can register a numbered certificate ($20) that an employer can check online.`,
     by: "Prepared by Vugar Hasanov — 25+ years in Quality and HSE, ISO 9001 and ISO 45001 Lead Auditor.",
     start: "Start a course", share: "Share on LinkedIn", team: "Train your team",
     howH: "How the free course and certificate work",
@@ -67,9 +67,9 @@ const L = {
   },
   az: {
     title: n => `Sertifikatlı pulsuz SƏTƏM kursları | QHSE Expert`,
-    desc: n => `${n} pulsuz SƏTƏM və QA/QC kursu: iş icazəsi, qapalı məkan, H2S, LOTO, risklərin qiymətləndirilməsi, NCR/CAPA. Pulsuz imtahan, yoxlanılan sertifikat.`,
+    desc: n => `${n} pulsuz SƏTƏM və QA/QC kursu: iş icazəsi, qapalı məkan, H2S, LOTO, risklərin qiymətləndirilməsi, NCR/CAPA. Pulsuz imtahan; yoxlanılan sertifikat 20 $.`,
     kick: "Onlayn təlim · pulsuz kurslar və imtahanlar", h1: "Sertifikatlı pulsuz SƏTƏM kursları",
-    lead: n => `Yüksək riskli işlər, sağlamlıq təhlükələri, risklərin qiymətləndirilməsi və keyfiyyətə nəzarət üzrə ${n} müstəqil öyrənmə kursu. Hər kurs və imtahan pulsuzdur, qeydiyyat tələb olunmur. İmtahandan keçsəniz, işəgötürənin onlayn yoxlaya biləcəyi nömrəli sertifikatı qeydiyyatdan keçirə bilərsiniz.`,
+    lead: n => `Yüksək riskli işlər, sağlamlıq təhlükələri, risklərin qiymətləndirilməsi və keyfiyyətə nəzarət üzrə ${n} müstəqil öyrənmə kursu. Hər kurs və imtahan pulsuzdur, qeydiyyat tələb olunmur. İmtahandan keçsəniz, işəgötürənin onlayn yoxlaya biləcəyi nömrəli sertifikatı (20 $) qeydiyyatdan keçirə bilərsiniz.`,
     by: "Hazırlayan: Vüqar Həsənov — keyfiyyət və SƏTƏM sahəsində 25+ il, ISO 9001 və ISO 45001 Baş Auditoru.",
     start: "Kursa başlayın", share: "LinkedIn-də paylaşın", team: "Komandanızı öyrədin",
     howH: "Pulsuz kurs və sertifikat necə işləyir",
@@ -97,9 +97,9 @@ const L = {
   },
   ru: {
     title: n => `Бесплатные курсы HSE с сертификатом | QHSE Expert`,
-    desc: n => `${n} бесплатных онлайн-курсов HSE и QA/QC: наряд-допуск, замкнутые пространства, H2S, LOTO, оценка рисков, NCR/CAPA. Бесплатный экзамен.`,
+    desc: n => `${n} бесплатных онлайн-курсов HSE и QA/QC: наряд-допуск, замкнутые пространства, H2S, LOTO, оценка рисков, NCR/CAPA. Экзамен бесплатно, сертификат 20 $.`,
     kick: "Онлайн-обучение · бесплатные курсы и экзамены", h1: "Бесплатные курсы HSE с сертификатом",
-    lead: n => `${n} курсов для самостоятельного изучения: работы повышенной опасности, вредные факторы, оценка рисков и контроль качества. Каждый курс и экзамен бесплатны и не требуют регистрации. Если вы сдали экзамен, можно зарегистрировать номерной сертификат, который работодатель проверит онлайн.`,
+    lead: n => `${n} курсов для самостоятельного изучения: работы повышенной опасности, вредные факторы, оценка рисков и контроль качества. Каждый курс и экзамен бесплатны и не требуют регистрации. Если вы сдали экзамен, можно зарегистрировать номерной сертификат (20 $), который работодатель проверит онлайн.`,
     by: "Автор: Вугар Гасанов — 25+ лет в качестве и HSE, ведущий аудитор ISO 9001 и ISO 45001.",
     start: "Начать курс", share: "Поделиться в LinkedIn", team: "Обучить команду",
     howH: "Как работают бесплатный курс и сертификат",
