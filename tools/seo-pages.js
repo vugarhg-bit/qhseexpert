@@ -1,5 +1,5 @@
 // Keyword landing pages (EN / AZ / RU). Built by tools/build-seo.js into /<slug>/, /az/<slug>/, /ru/<slug>/.
-const WA = "https://wa.me/994506287731?text=";
+const WA = "mailto:info@qhseexpert.com?subject=";
 const BUY = {
   k9001: "https://buy.polar.sh/polar_cl_RFKkN4Ou24O24gVZ2zkuI1kFlFuhFxJqsF9c84eI4G2",
   k45001: "https://buy.polar.sh/polar_cl_uogIyRUtvSMKujXs0iPJvLvQjxYmqZ7j1GjNu1pBWjx",
@@ -22,7 +22,7 @@ module.exports = { WA, BUY, PAGES: [
     ],
     faq: [["Which file formats are included?", "Microsoft Word (.docx) and Excel (.xlsx), fully editable."], ["Is it suitable for small companies?", "Yes. Remove the processes you do not have (for example design) and keep the rest."], ["Can you help with implementation?", "Yes — gap analysis, training, internal audit and support until certification are available as a service."]],
     rel: [["/iso-45001-documents/", "ISO 45001 and ISO 14001 HSE documentation templates"], ["/hse-consultancy-baku/", "ISO consultancy in Baku"], ["/documents/", "Document library with free previews"]],
-    home: "Home", wa: "Ask on WhatsApp",
+    home: "Home", wa: "Ask by email",
   },
   az: {
     title: "ISO 9001 sənədləri və şablonları | QHSE Expert",
@@ -37,7 +37,7 @@ module.exports = { WA, BUY, PAGES: [
     ],
     faq: [["Hansı fayl formatları var?", "Microsoft Word (.docx) və Excel (.xlsx), tam redaktə edilə bilən."], ["Kiçik şirkət üçün uyğundurmu?", "Bəli. Olmayan prosesləri (məsələn, layihələndirmə) çıxarın, qalanını saxlayın."], ["Tətbiqdə kömək edirsinizmi?", "Bəli — boşluq təhlili, təlim, daxili audit və sertifikasiyaya qədər dəstək xidmət kimi mövcuddur."]],
     rel: [["/az/iso-45001-documents/", "ISO 45001 və ISO 14001 SƏTƏM sənədləri"], ["/az/hse-consultancy-baku/", "Bakıda SƏTƏM və ISO məsləhət xidməti"], ["/az/documents/", "Pulsuz nümunələrlə sənəd kitabxanası"]],
-    home: "Ana səhifə", wa: "WhatsApp-da soruşun",
+    home: "Ana səhifə", wa: "E-poçtla soruşun",
   },
   ru: {
     title: "Документы ISO 9001: шаблоны и формы | QHSE Expert",
@@ -52,7 +52,7 @@ module.exports = { WA, BUY, PAGES: [
     ],
     faq: [["В каком формате файлы?", "Microsoft Word (.docx) и Excel (.xlsx), полностью редактируемые."], ["Подойдёт ли небольшой компании?", "Да. Уберите процессы, которых у вас нет (например, проектирование), остальное оставьте."], ["Поможете с внедрением?", "Да — аудит соответствия, обучение, внутренний аудит и сопровождение до сертификации."]],
     rel: [["/ru/iso-45001-documents/", "Документы ISO 45001 и ISO 14001 по охране труда"], ["/ru/hse-consultancy-baku/", "Консалтинг по ISO и охране труда в Баку"], ["/ru/documents/", "Библиотека документов с бесплатными образцами"]],
-    home: "Главная", wa: "Написать в WhatsApp",
+    home: "Главная", wa: "Написать на email",
   },
 },
 {
@@ -70,7 +70,7 @@ module.exports = { WA, BUY, PAGES: [
     ],
     faq: [["Does it cover ISO 14001 too?", "Yes — environmental aspects, waste, hazardous substances and legal compliance are integrated with ISO 45001."], ["Are Azerbaijani versions included?", "Key policies, permits and forms are included in Azerbaijani as well as English."], ["Can I use it for tenders?", "Yes — the HSE plan, risk assessment, permits and emergency plan are what operators ask contractors for in pre-qualification."]],
     rel: [["/iso-9001-documents/", "ISO 9001 documentation templates"], ["/hse-consultancy-baku/", "HSE consultancy in Baku"], ["/hse-training-baku/", "HSE training in Baku"]],
-    home: "Home", wa: "Ask on WhatsApp",
+    home: "Home", wa: "Ask by email",
   },
   az: {
     title: "ISO 45001 və 14001 SƏTƏM sənədləri | QHSE Expert",
@@ -85,7 +85,7 @@ module.exports = { WA, BUY, PAGES: [
     ],
     faq: [["ISO 14001-i də əhatə edirmi?", "Bəli — ekoloji aspektlər, tullantılar və hüquqi uyğunluq ISO 45001 ilə inteqrasiya olunub."], ["Azərbaycan dilində versiyalar varmı?", "Əsas siyasətlər, iş icazələri və formalar həm Azərbaycan, həm ingilis dilindədir."], ["Tenderlər üçün istifadə etmək olarmı?", "Bəli — SƏTƏM planı, risklərin qiymətləndirilməsi, iş icazələri və fövqəladə hallar planı podratçılardan tələb olunan sənədlərdir."]],
     rel: [["/az/iso-9001-documents/", "ISO 9001 sənədləri və şablonları"], ["/az/hse-consultancy-baku/", "Bakıda SƏTƏM məsləhət xidməti"], ["/az/documents/", "Sənəd kitabxanası"]],
-    home: "Ana səhifə", wa: "WhatsApp-da soruşun",
+    home: "Ana səhifə", wa: "E-poçtla soruşun",
   },
   ru: {
     title: "Документы ISO 45001 и 14001 по охране труда | QHSE Expert",
@@ -100,7 +100,7 @@ module.exports = { WA, BUY, PAGES: [
     ],
     faq: [["Охватывает ли комплект ISO 14001?", "Да — экологические аспекты, отходы и соответствие законодательству интегрированы с ISO 45001."], ["Есть ли версии на азербайджанском?", "Да, ключевые политики, наряды-допуски и формы — на азербайджанском и английском."], ["Подойдёт для тендеров?", "Да — план HSE, оценка рисков, наряды-допуски и аварийный план — то, что заказчики требуют от подрядчиков."]],
     rel: [["/ru/iso-9001-documents/", "Документы и шаблоны ISO 9001"], ["/ru/hse-consultancy-baku/", "Консалтинг по охране труда в Баку"], ["/ru/documents/", "Библиотека документов"]],
-    home: "Главная", wa: "Написать в WhatsApp",
+    home: "Главная", wa: "Написать на email",
   },
 },
 {
@@ -118,7 +118,7 @@ module.exports = { WA, BUY, PAGES: [
     ],
     faq: [["Məsləhətçi kimdir?", "Vüqar Həsənov — neft-qaz, EPC, enerji və tikinti layihələrində 25+ il keyfiyyət və SƏTƏM təcrübəsi olan ISO 9001 və ISO 45001 Baş Auditoru."], ["İlk görüş pulsuzdurmu?", "Bəli, ilk 30 dəqiqəlik konsultasiya pulsuzdur."], ["Hansı dillərdə işləyirsiniz?", "Azərbaycan, rus və ingilis dillərində."]],
     rel: [["/az/iso-45001-documents/", "ISO 45001 SƏTƏM sənədləri"], ["/az/iso-9001-documents/", "ISO 9001 sənədləri"], ["/az/", "QHSE Expert ana səhifə"]],
-    home: "Ana səhifə", wa: "WhatsApp-da soruşun",
+    home: "Ana səhifə", wa: "E-poçtla soruşun",
   },
   ru: {
     title: "Консультант по охране труда и ISO в Баку | QHSE Expert",
@@ -133,7 +133,7 @@ module.exports = { WA, BUY, PAGES: [
     ],
     faq: [["Кто консультант?", "Вугар Гасанов — ведущий аудитор ISO 9001 и ISO 45001, более 25 лет в качестве и HSE на проектах нефтегаза, EPC, энергетики и строительства."], ["Первая консультация бесплатна?", "Да, первые 30 минут — бесплатно."], ["На каких языках вы работаете?", "На русском, азербайджанском и английском."]],
     rel: [["/ru/iso-45001-documents/", "Документы по охране труда ISO 45001"], ["/ru/iso-9001-documents/", "Документы ISO 9001"], ["/ru/", "Главная QHSE Expert"]],
-    home: "Главная", wa: "Написать в WhatsApp",
+    home: "Главная", wa: "Написать на email",
   },
 },
 ] };

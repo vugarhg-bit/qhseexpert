@@ -3,14 +3,14 @@
 
 UI = {
   "en": {"home": "Home", "insp": "On-site inspection", "portal": "Client portal", "contact": "Contact", "kick": "Baku · Azerbaijan",
-         "wa": "Ask on WhatsApp", "prop": "Request a proposal", "faq": "Frequently asked questions", "rel": "Related services in Azerbaijan",
-         "cta": "QHSE Expert · Baku, Azerbaijan · info@qhseexpert.com · WhatsApp +994 50 628 77 31", "contactBtn": "Contact us"},
+         "wa": "Ask by email", "prop": "Request a proposal", "faq": "Frequently asked questions", "rel": "Related services in Azerbaijan",
+         "cta": "QHSE Expert · Baku, Azerbaijan · info@qhseexpert.com", "contactBtn": "Contact us"},
   "az": {"home": "Ana səhifə", "insp": "Obyektdə yoxlama", "portal": "Müştəri kabineti", "contact": "Əlaqə", "kick": "Bakı · Azərbaycan",
-         "wa": "WhatsApp-da yazın", "prop": "Təklif istəyin", "faq": "Tez-tez verilən suallar", "rel": "Azərbaycanda digər xidmətlər",
-         "cta": "QHSE Expert · Bakı, Azərbaycan · info@qhseexpert.com · WhatsApp +994 50 628 77 31", "contactBtn": "Bizimlə əlaqə"},
+         "wa": "E-poçtla yazın", "prop": "Təklif istəyin", "faq": "Tez-tez verilən suallar", "rel": "Azərbaycanda digər xidmətlər",
+         "cta": "QHSE Expert · Bakı, Azərbaycan · info@qhseexpert.com", "contactBtn": "Bizimlə əlaqə"},
   "ru": {"home": "Главная", "insp": "Инспекция объекта", "portal": "Кабинет клиента", "contact": "Контакты", "kick": "Баку · Азербайджан",
-         "wa": "Написать в WhatsApp", "prop": "Запросить предложение", "faq": "Частые вопросы", "rel": "Другие услуги в Азербайджане",
-         "cta": "QHSE Expert · Баку, Азербайджан · info@qhseexpert.com · WhatsApp +994 50 628 77 31", "contactBtn": "Связаться"},
+         "wa": "Написать на email", "prop": "Запросить предложение", "faq": "Частые вопросы", "rel": "Другие услуги в Азербайджане",
+         "cta": "QHSE Expert · Баку, Азербайджан · info@qhseexpert.com", "contactBtn": "Связаться"},
 }
 
 PAGES = [

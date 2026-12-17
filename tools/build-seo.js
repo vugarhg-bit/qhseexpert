@@ -68,8 +68,8 @@ ${c.secs.map(([h, t]) => `<h2>${esc(h)}</h2><p>${esc(t)}</p>`).join("\n")}
 ${pg.buy ? `<p><a class="btn dark" href="${pg.buy}" target="_blank" rel="noopener">${esc(c.buy)}</a></p>` : ""}
 <h2>FAQ</h2>${c.faq.map(([q, a]) => `<div class="card" style="margin:10px 0"><h3>${esc(q)}</h3><p>${esc(a)}</p></div>`).join("")}
 <ul>${c.rel.map(([h, t]) => `<li><a href="${h}">${esc(t)}</a></li>`).join("")}</ul>
-<div class="cta"><p>QHSE Expert · Baku, Azerbaijan · info@qhseexpert.com · WhatsApp +994 50 628 77 31</p><a class="btn" href="${LP[lang]}#contact">${({ en: "Contact us", az: "Əlaqə", ru: "Связаться" })[lang]}</a></div></main>
-<footer>© QHSE Expert · <a href="${LP[lang]}">qhseexpert.com</a> · info@qhseexpert.com · WhatsApp +994 50 628 77 31</footer>
+<div class="cta"><p>QHSE Expert · Baku, Azerbaijan · info@qhseexpert.com</p><a class="btn" href="${LP[lang]}#contact">${({ en: "Contact us", az: "Əlaqə", ru: "Связаться" })[lang]}</a></div></main>
+<footer>© QHSE Expert · <a href="${LP[lang]}">qhseexpert.com</a> · info@qhseexpert.com</footer>
 </body></html>
 `;
       const dir = path.join(ROOT, ...(lang === "en" ? [] : [lang]), pg.slug);
