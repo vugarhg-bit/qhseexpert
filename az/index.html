@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>QHSE Expert: SƏTƏM, ISO və tender sənədləri, Bakı</title>
-<link rel="artifact-thumbnail" href="thumb.png">
+<link rel="artifact-thumbnail" href="/thumb.png">
 <meta name="description" content="ISO 9001, 14001, 45001 sistemləri və şablonları, tender sənədləri, audit və təlim. SƏTƏM və keyfiyyət məsləhətçisi Vüqar Həsənov, Bakı.">
 <link rel="canonical" href="https://qhseexpert.com/az/"><link rel="alternate" hreflang="en" href="https://qhseexpert.com/"><link rel="alternate" hreflang="az" href="https://qhseexpert.com/az/"><link rel="alternate" hreflang="ru" href="https://qhseexpert.com/ru/"><link rel="alternate" hreflang="x-default" href="https://qhseexpert.com/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="QHSE Expert"><meta property="og:locale" content="en_US">
@@ -1612,16 +1612,14 @@ route();
     var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
     document.querySelectorAll('.st b[data-k]').forEach(function(b){
       var k=b.dataset.k; if(!(k in C)) return; var to=C[k], t0=null;
-      if(reduce){b.textContent=to;return}
-      function f(t){ if(!t0)t0=t; var p=Math.min(1,(t-t0)/1400); b.textContent=Math.round(to*(1-Math.pow(1-p,3))); if(p<1)requestAnimationFrame(f); }
-      requestAnimationFrame(f);
+      b.textContent=to; // show the final figure at once: no count-up, so a screenshot never catches a half-way number
     });
   }
   var started=false, el=document.getElementById('stats');
   function go(){ if(started) return; started=true; run(); }
   (window.QEVisits||Promise.resolve(0)).then(function(n){if(n>0){C.visits=n;document.getElementById('stVis').hidden=false;if(started)document.querySelector('[data-k=visits]').textContent=n;}});
   addEventListener('hashchange',function(){ if(window.goatcounter&&window.goatcounter.count) window.goatcounter.count({path:location.pathname+location.hash}); });
-  fetch('/training/courses.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(c){C.courses=c.length;C.questions=c.reduce(function(s,x){return s+(x.questions||0)},0)}).catch(function(){}).then(function(){
+  fetch('/training/courses.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(c){c=c.filter(function(x){return !x.pro});C.courses=c.length;C.questions=c.reduce(function(s,x){return s+(x.questions||0)},0)}).catch(function(){}).then(function(){
     if('IntersectionObserver' in window){ new IntersectionObserver(function(es,o){ if(es[0].isIntersecting){ go(); o.disconnect(); } },{threshold:.3}).observe(el); } else go();
   });
 })();
