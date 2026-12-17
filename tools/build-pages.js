@@ -44,9 +44,9 @@ function clip(s, n) {
 function fitTitle(t) {
   const full = t + " | QHSE Expert";
   if (full.length <= 62) return full;
-  if (t.length <= 100) return t;
+  if (t.length <= 70) return t;
   // too long: cut at a word boundary, drop dangling connecting words, no ellipsis
-  let c = t.slice(0, 100), sp = c.lastIndexOf(" ");
+  let c = t.slice(0, 70), sp = c.lastIndexOf(" ");
   if (sp > 40) c = c.slice(0, sp);
   const STOP = /^(for|of|the|a|an|to|and|or|in|on|at|by|with|from|that|how|why|what|did|was|were|is|\u0438|\u0432|\u043d\u0430|\u043f\u043e|\u0434\u043b\u044f|\u043a\u0430\u043a|\u0447\u0442\u043e|\u0441|\u0438\u0437|\u043f\u0440\u0438|\u043e|\u043a|\u043d\u0435|v\u0259|\u00fc\u00e7\u00fcn|il\u0259|bir|n\u0259|nec\u0259)$/i;
   let w = c.replace(/[\s,;:\u2013\u2014-]+$/, "").split(" ");
@@ -194,7 +194,7 @@ for (const lang of LANGS) {
     const rel2 = [1, 2, 3, 4, 5].map(k => sameCat[(ci + k) % sameCat.length]).filter(x => x !== d).map(x => `<li><a href="${p}/documents/${slug(x.code)}/">${esc(x.title)}</a></li>`).join("");
     // AZ/RU document pages keep English titles and boilerplate text -> near-duplicates of the EN page.
     // Keep them for visitors but out of the index and sitemap so Google judges the site on the EN pages.
-    page({ lang, rel, title, desc: `${desc} ${d.pages} ${t.pages}.`, crumbs: [home, [t.docs, "/documents/"], [d.code, rel]], noindex: lang !== "en", hl: false,
+    page({ lang, rel, title, desc: `${/-az$/i.test(String(d.code)) ? ({ en: "Azerbaijani version. ", ru: "Версия на азербайджанском. ", az: "Azərbaycan dilində. " })[lang] : ""}${desc} ${d.pages} ${t.pages}.`, crumbs: [home, [t.docs, "/documents/"], [d.code, rel]], noindex: lang !== "en", hl: false,
       ld: [{ "@context": "https://schema.org", "@type": "DigitalDocument", name: d.title + " template", description: desc, genre: d.cat, publisher: { "@type": "Organization", name: "QHSE Expert", url: SITE + "/" } }],
       body: `<h1>${esc(title)}</h1><p class="meta"><span class="tag">${esc(d.cat)}</span>${esc(d.code)} · ${esc(d.std)} · ${d.pages} ${t.pages}</p><p>${esc(desc)}</p><p><a class="btn" href="/${esc(d.file)}">${t.sample}</a>${PL[d.code] ? `<a class="btn" href="${PL[d.code]}" target="_blank" rel="noopener">${BUY5[lang]}</a>` : ""}${d.soon ? `<span class="btn n" aria-disabled="true" style="opacity:.65;cursor:default">${SOON[lang]}</span>` : `<a class="btn n" href="${WA}?subject=${encodeURIComponent("QHSE Expert: " + d.code + " " + d.title)}">${t.order}</a>`}</p>${PL[d.code] ? `<p class="meta">Instant download of the editable Word/Excel file after payment.</p>` : ""}${overview}${glance}${why}${inside}${diff}${guide}${relg}${kitl}<h2>${t.more}</h2><ul class="l">${rel2}</ul>` });
   }
