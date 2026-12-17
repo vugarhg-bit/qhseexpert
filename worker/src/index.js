@@ -30,7 +30,7 @@ async function verifySignature(env, req, body) {
 }
 
 // Paid professional courses use their own Polar product (certificate plus course materials).
-const COURSE_PRODUCTS = { "QE-IAP-01": "529f1456-6762-461a-9478-e26bc0cfa8f6" };
+const COURSE_PRODUCTS = { "QE-IAP-01": "529f1456-6762-461a-9478-e26bc0cfa8f6", "QE-IAE-01": "9076d7df-bedd-41c9-9772-71cdf250a6a3", "QE-IAS-01": "8edc9641-97e6-49d8-89ef-9402b879b570" };
 
 export default {
   async fetch(req, env) {

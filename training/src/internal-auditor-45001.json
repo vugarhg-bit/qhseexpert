@@ -1,0 +1,1659 @@
+{
+ "slug": "internal-auditor-45001",
+ "code": "QE-IAS-01",
+ "title": "Internal Auditor: Professional Level (ISO 45001)",
+ "subtitle": "Plan, conduct and report an internal audit of an OH&S management system with ISO 45001:2018 and ISO 19011:2026",
+ "summary": "Audit principles, ISO 45001:2018 clauses 4–10, audit programme, preparation, evidence, findings, reports and corrective action.",
+ "duration": "2 h 30 min",
+ "status": "Approved",
+ "date": "2026-12-17",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 4,
+  "4": 4,
+  "5": 4,
+  "6": 2
+ },
+ "pro": true,
+ "slides": [
+  {
+   "layout": "cover",
+   "title": "Internal Auditor: Professional Level",
+   "sub": "ISO 45001:2018 and ISO 19011:2026",
+   "meta": "QHSE Expert · Course QE-IAS-01",
+   "id": "cover",
+   "notes": ""
+  },
+  {
+   "layout": "bullets",
+   "title": "What you will be able to do",
+   "items": [
+    "Plan a risk-based internal audit programme for an OH&S system",
+    "Prepare an audit plan and working checklists",
+    "Collect evidence on site: observation, interviews, records",
+    "Write nonconformities with criterion, fact and scale",
+    "Produce a report and follow through to corrective action",
+    "Prepare for the revised ISO 45001:2027 (draft)"
+   ],
+   "notes": "",
+   "id": "objectives"
+  },
+  {
+   "layout": "table",
+   "title": "Course map",
+   "head": [
+    "Part",
+    "Topic",
+    "Self-study"
+   ],
+   "rows": [
+    [
+     "1",
+     "Audit and the role of the internal auditor",
+     "16 min"
+    ],
+    [
+     "2",
+     "ISO 45001 through the auditor's eyes: clauses 4–7",
+     "16 min"
+    ],
+    [
+     "3",
+     "Clauses 8–10: operation, evaluation, improvement",
+     "22 min"
+    ],
+    [
+     "4",
+     "The audit programme and preparation",
+     "18 min"
+    ],
+    [
+     "5",
+     "Conducting the audit, findings and report",
+     "20 min"
+    ],
+    [
+     "6",
+     "Corrective action, ethics and special cases",
+     "18 min"
+    ],
+    [
+     "Exam",
+     "20 questions, pass mark 80%",
+     "30 min"
+    ]
+   ],
+   "notes": "Total self-study time is about 2 hours 20 minutes. The exam opens after every slide has been studied.",
+   "id": "course-map"
+  },
+  {
+   "layout": "bullets",
+   "title": "Standards used in this course",
+   "items": [
+    "ISO 45001:2018: the criteria, what to audit (in force)",
+    "ISO 19011:2026: the method, how to audit (published May 2026)",
+    "ISO 45002 and ISO 45003: guidance, psychosocial risk",
+    "ISO 45001:2027 is a draft (DIS, June 2026): not an audit criterion",
+    "The ◇ mark in the manual shows items proposed in the draft"
+   ],
+   "notes": "Sources: ISO, DNV, BSI.",
+   "id": "standards"
+  },
+  {
+   "layout": "divider",
+   "num": "01",
+   "title": "Audit and the role of the internal auditor",
+   "id": "part-01",
+   "notes": ""
+  },
+  {
+   "layout": "bullets",
+   "title": "Why an organization needs internal audit",
+   "items": [
+    "Management confidence based on facts",
+    "Preparation for external audit",
+    "A source of safer working conditions",
+    "Required by ISO 45001 (clause 9.2)",
+    "The aim is to find weak points in the system, not to find who is to blame"
+   ],
+   "notes": "",
+   "id": "p01-s5"
+  },
+  {
+   "layout": "table",
+   "title": "Key terms",
+   "head": [
+    "Term",
+    "Meaning"
+   ],
+   "rows": [
+    [
+     "Audit criteria",
+     "What you compare against: standard, procedures, contract"
+    ],
+    [
+     "Audit evidence",
+     "Verifiable records, facts, observations"
+    ],
+    [
+     "Audit findings",
+     "Result of comparing evidence with criteria"
+    ],
+    [
+     "Audit conclusion",
+     "Outcome against the audit objectives"
+    ],
+    [
+     "Audit programme",
+     "What, when and by whom over a period"
+    ],
+    [
+     "Audit plan",
+     "Arrangements for one specific audit"
+    ]
+   ],
+   "notes": "",
+   "id": "p01-s6"
+  },
+  {
+   "layout": "bullets",
+   "title": "Types of audit",
+   "items": [
+    "First party: internal",
+    "Second party: a client audits a contractor",
+    "Third party: certification or regulator",
+    "By object: system, process, site, topic",
+    "Combined: several systems in one audit"
+   ],
+   "notes": "",
+   "id": "p01-s7"
+  },
+  {
+   "layout": "table",
+   "title": "The seven principles of ISO 19011",
+   "head": [
+    "Principle",
+    "Essence"
+   ],
+   "rows": [
+    [
+     "Integrity",
+     "The foundation of professionalism"
+    ],
+    [
+     "Fair presentation",
+     "Truthful and accurate reporting"
+    ],
+    [
+     "Due professional care",
+     "Diligence and judgement"
+    ],
+    [
+     "Confidentiality",
+     "Protection of information"
+    ],
+    [
+     "Independence",
+     "Basis for impartiality"
+    ],
+    [
+     "Evidence-based approach",
+     "Conclusions only from verifiable facts"
+    ],
+    [
+     "Risk-based approach",
+     "Attention to what matters most"
+    ]
+   ],
+   "notes": "",
+   "id": "p01-s8"
+  },
+  {
+   "layout": "bullets",
+   "title": "Independence in practice",
+   "items": [
+    "Does the auditor have an interest in the result?",
+    "Are they auditing their own decision?",
+    "Can they say \"no\" to management?",
+    "Small organizations: exchange auditors between departments",
+    "Use an external specialist for part of the audits"
+   ],
+   "notes": "",
+   "id": "p01-s9"
+  },
+  {
+   "layout": "bullets",
+   "title": "Roles in an audit",
+   "items": [
+    "Audit programme manager",
+    "Audit team leader and auditor",
+    "Technical expert: advises, does not judge the system",
+    "Auditee guide",
+    "Observer: attends, does not interfere"
+   ],
+   "notes": "",
+   "id": "p01-s10"
+  },
+  {
+   "layout": "quiz",
+   "title": "Knowledge check",
+   "q": "Give an example of a breach of independence in a small organization and a way to remove it.",
+   "a": "For example: the author of a procedure audits it. Remedy: an employee from another department or an external specialist audits it.",
+   "id": "p01-quiz",
+   "notes": ""
+  },
+  {
+   "layout": "divider",
+   "num": "02",
+   "title": "ISO 45001 through the auditor's eyes: clauses 4–7",
+   "id": "part-02",
+   "notes": ""
+  },
+  {
+   "layout": "bullets",
+   "title": "How an auditor reads ISO 45001",
+   "items": [
+    "The system exists to prevent injury and ill health",
+    "Check the system and whether people are really protected",
+    "\"Worker\" is wider than \"employee\"",
+    "Go to the workplace and watch the work",
+    "Stay safe: follow the site rules and wear PPE"
+   ],
+   "notes": "",
+   "id": "p02-s14"
+  },
+  {
+   "layout": "bullets",
+   "title": "Clause 4. Context of the organization",
+   "items": [
+    "4.1 Issues that can harm workers; climate ◇",
+    "4.2 Workers and interested parties, including contractors",
+    "4.3 Scope covers all sites and work-related activities",
+    "4.4 The OH&S system and its processes",
+    "Check the link from context to hazards"
+   ],
+   "notes": "",
+   "id": "p02-s15"
+  },
+  {
+   "layout": "bullets",
+   "title": "Clause 5. Leadership and participation",
+   "items": [
+    "5.1 Accountability of top management; no reprisals",
+    "5.2 Policy includes consultation of workers",
+    "5.3 Roles and the authority to stop work",
+    "5.4 Consultation and participation of workers",
+    "Ask a worker: when were you last asked about a risk?"
+   ],
+   "notes": "",
+   "id": "p02-s16"
+  },
+  {
+   "layout": "bullets",
+   "title": "Clause 6. Planning",
+   "items": [
+    "6.1.2 Hazards, routine and non-routine tasks, risk method",
+    "6.1.3 Legal requirements kept current",
+    "6.1.4 Planning action, hierarchy of controls",
+    "6.2 Objectives tied to the highest risks",
+    "6.3 Planning of changes ◇ (draft)"
+   ],
+   "notes": "",
+   "id": "p02-s17"
+  },
+  {
+   "layout": "bullets",
+   "title": "Clause 7. Support",
+   "items": [
+    "7.2 Competence: including the ability to identify hazards",
+    "7.3 Awareness: the right to remove oneself from danger",
+    "7.4 Communication adapted to language and literacy",
+    "7.5 Documents current at the workplace",
+    "7.1 Resources: are safety requests approved?"
+   ],
+   "notes": "",
+   "id": "p02-s18"
+  },
+  {
+   "layout": "table",
+   "title": "Method: open question, show me, sample",
+   "head": [
+    "Step",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Open question",
+     "How do you decide what training an operator needs?"
+    ],
+    [
+     "Request to show",
+     "Show me the competence matrix"
+    ],
+    [
+     "Sample check",
+     "Let us look at three records from six months"
+    ]
+   ],
+   "notes": "",
+   "id": "p02-s19"
+  },
+  {
+   "layout": "quiz",
+   "title": "Knowledge check",
+   "q": "A risk assessment lists only \"harness and training\" for work at a roof edge. Which two questions do you ask next?",
+   "a": "Which higher levels of the hierarchy (eliminate, substitute, engineering controls) were considered, and did workers take part in the assessment? Then compare the controls with the site.",
+   "id": "p02-quiz",
+   "notes": ""
+  },
+  {
+   "layout": "divider",
+   "num": "03",
+   "title": "Clauses 8–10: operation, evaluation, improvement",
+   "id": "part-03",
+   "notes": ""
+  },
+  {
+   "layout": "bullets",
+   "title": "Principle for auditing clause 8: follow the hazard",
+   "items": [
+    "Choose one high risk from the register",
+    "Follow it: assessment, permit, competence, equipment",
+    "Watch the work being done",
+    "Ask the worker: can you stop the job?"
+   ],
+   "notes": "",
+   "id": "p03-s22"
+  },
+  {
+   "layout": "bullets",
+   "title": "8.1.1 and 8.1.2 Operational control",
+   "items": [
+    "Criteria for processes; adapt work to workers",
+    "Coordinate with other organizations on site",
+    "Hierarchy of controls: eliminate, substitute, engineer, administer, PPE",
+    "Look for evidence that higher levels were considered",
+    "Only PPE and training is a warning sign"
+   ],
+   "notes": "",
+   "id": "p03-s23"
+  },
+  {
+   "layout": "bullets",
+   "title": "8.1.3 Management of change",
+   "items": [
+    "Planned and unplanned changes affecting OH&S",
+    "Assessment before the change, not after",
+    "New machines, chemicals, shift patterns, crew size",
+    "Update risk assessments and train people",
+    "Draft 2027: planning of changes in 6.3 ◇"
+   ],
+   "notes": "",
+   "id": "p03-s24"
+  },
+  {
+   "layout": "bullets",
+   "title": "8.1.4 Contractors and outsourcing",
+   "items": [
+    "Coordinate procurement with contractors",
+    "Hazards from contractors to you, from you to them, to others",
+    "Induction before the first day",
+    "Supervision and permits on site",
+    "Draft 2027: externally provided processes ◇"
+   ],
+   "notes": "",
+   "id": "p03-s25"
+  },
+  {
+   "layout": "bullets",
+   "title": "8.2 Emergency preparedness",
+   "items": [
+    "Scenarios from the hazard identification",
+    "First aid, trained responders on every shift",
+    "Rescue methods that work in the time needed",
+    "Periodic exercises, with records and improvements",
+    "Information to contractors and visitors"
+   ],
+   "notes": "",
+   "id": "p03-s26"
+  },
+  {
+   "layout": "bullets",
+   "title": "9.1 Monitoring and compliance evaluation",
+   "items": [
+    "Leading and lagging indicators",
+    "Exposure monitoring and health surveillance where needed",
+    "Calibrated detectors and meters",
+    "Compliance evaluated by requirement, with evidence",
+    "Only injury numbers is a weak measure"
+   ],
+   "notes": "",
+   "id": "p03-s29"
+  },
+  {
+   "layout": "bullets",
+   "title": "9.2 Internal audit as an audited process",
+   "items": [
+    "Programme consulted with workers (5.4)",
+    "Objective and impartial auditors",
+    "Results reported to managers and to workers",
+    "Actions without undue delay",
+    "Documented evidence of the programme and results"
+   ],
+   "notes": "",
+   "id": "p03-s30"
+  },
+  {
+   "layout": "bullets",
+   "title": "9.3 Management review",
+   "items": [
+    "Inputs include worker consultation and participation",
+    "Incidents, nonconformities, monitoring and compliance results",
+    "Outputs: decisions on resources and improvement",
+    "Results communicated to workers",
+    "Topics without decisions are not a review"
+   ],
+   "notes": "",
+   "id": "p03-s31"
+  },
+  {
+   "layout": "bullets",
+   "title": "10.2 Incidents and corrective action",
+   "items": [
+    "Reported without reprisal, recorded, first aid given",
+    "Investigation with worker participation",
+    "Root causes, not \"worker was careless\"",
+    "Corrective action follows the hierarchy of controls",
+    "Effectiveness reviewed, risk assessment updated"
+   ],
+   "notes": "",
+   "id": "p03-s32"
+  },
+  {
+   "layout": "quiz",
+   "title": "Knowledge check",
+   "q": "An injury report concludes \"worker was careless\" and the action is \"toolbox talk held\". What do you record?",
+   "a": "Nonconformity to 10.2: root cause not determined, workers not involved, action is weak in the hierarchy, risk assessment not reviewed, and no effectiveness check.",
+   "id": "p03-quiz",
+   "notes": ""
+  },
+  {
+   "layout": "divider",
+   "num": "04",
+   "title": "The audit programme and preparation",
+   "id": "part-04",
+   "notes": ""
+  },
+  {
+   "layout": "bullets",
+   "title": "Programme and plan: the difference",
+   "items": [
+    "Programme: what, when, by whom, why: over a period",
+    "Plan: how one specific audit will run",
+    "PDCA: objectives, implementation, monitoring, improvement"
+   ],
+   "notes": "",
+   "id": "p04-s35"
+  },
+  {
+   "layout": "table",
+   "title": "Audit programme risks ▲",
+   "head": [
+    "Risk",
+    "Control"
+   ],
+   "rows": [
+    [
+     "Wrong choice of method",
+     "Decide when designing the programme"
+    ],
+    [
+     "Loss of key auditors",
+     "Backup and training"
+    ],
+    [
+     "Lack of competence",
+     "Technical expert"
+    ],
+    [
+     "Conflict of interest",
+     "Assignment rules"
+    ],
+    [
+     "Auditee ICT limitations",
+     "Prior technology check"
+    ]
+   ],
+   "notes": "",
+   "id": "p04-s36"
+  },
+  {
+   "layout": "bullets",
+   "title": "Scope and frequency",
+   "items": [
+    "Critical processes and recent changes: more often",
+    "Poor results and earlier findings: deeper",
+    "Stable processes: less often but within the cycle",
+    "Programme objectives are measurable"
+   ],
+   "notes": "",
+   "id": "p04-s37"
+  },
+  {
+   "layout": "bullets",
+   "title": "Stages of preparation",
+   "items": [
+    "Initiating: objectives, scope, criteria, method, team",
+    "Contact with the auditee",
+    "Document review",
+    "Audit plan (flexible ▲)",
+    "Working documents and sampling"
+   ],
+   "notes": "",
+   "id": "p04-s40"
+  },
+  {
+   "layout": "table",
+   "title": "The audit plan",
+   "head": [
+    "Element",
+    "Example"
+   ],
+   "rows": [
+    [
+     "Objectives",
+     "Determine whether work at height is controlled and contractors are managed"
+    ],
+    [
+     "Criteria",
+     "ISO 45001 clauses 8.1.2 and 8.1.4; procedure P-14; legal requirements"
+    ],
+    [
+     "Scope",
+     "Erection crews and one client site; last 6 months"
+    ],
+    [
+     "Method",
+     "On-site visit with remote review of records ▲"
+    ],
+    [
+     "Team and roles",
+     "Leader, auditor, technical expert"
+    ],
+    [
+     "Report",
+     "Verbal at closing; written within 5 days"
+    ]
+   ],
+   "notes": "",
+   "id": "p04-s41"
+  },
+  {
+   "layout": "bullets",
+   "title": "A good checklist",
+   "items": [
+    "Based on criteria and objectives",
+    "Open questions, not clauses rewritten",
+    "Method of obtaining evidence stated",
+    "Space for record number and date",
+    "Priorities set"
+   ],
+   "notes": "",
+   "id": "p04-s42"
+  },
+  {
+   "layout": "bullets",
+   "title": "Sampling",
+   "items": [
+    "Judgement-based: risk, incidents, new contractors",
+    "Representative: different shifts, crews and people",
+    "Conclusions limited to the sample: \"3 of 5\", not \"all\"",
+    "If you find something, widen the sample"
+   ],
+   "notes": "",
+   "id": "p04-s43"
+  },
+  {
+   "layout": "quiz",
+   "title": "Knowledge check",
+   "q": "Why is the question \"Does the organization comply with clause 7.1.5?\" poor?",
+   "a": "It is closed and obtains no evidence.",
+   "id": "p04-quiz",
+   "notes": ""
+  },
+  {
+   "layout": "divider",
+   "num": "05",
+   "title": "Conducting the audit, findings and report",
+   "id": "part-05",
+   "notes": ""
+  },
+  {
+   "layout": "bullets",
+   "title": "Opening meeting",
+   "items": [
+    "Introduce participants and roles",
+    "Confirm objectives, scope, criteria, plan",
+    "Explain methods and limits of sampling",
+    "Safety and confidentiality rules",
+    "Remote: platform, recording, access ▲"
+   ],
+   "notes": "",
+   "id": "p05-s46"
+  },
+  {
+   "layout": "table",
+   "title": "Three sources of evidence",
+   "head": [
+    "Method",
+    "Limitation"
+   ],
+   "rows": [
+    [
+     "Interview",
+     "People may be mistaken or silent"
+    ],
+    [
+     "Observation",
+     "Behaviour changes when watched"
+    ],
+    [
+     "Records",
+     "May reflect form, not reality"
+    ]
+   ],
+   "notes": "",
+   "id": "p05-s47"
+  },
+  {
+   "layout": "bullets",
+   "title": "Interview technique",
+   "items": [
+    "Open questions: \"Tell me how...\"",
+    "Request to show: \"Show me the last record\"",
+    "Avoid leading questions",
+    "Listen more than you talk",
+    "Use the worker's language"
+   ],
+   "notes": "",
+   "id": "p05-s48"
+  },
+  {
+   "layout": "bullets",
+   "title": "What counts as evidence",
+   "items": [
+    "A record with number, date, signature",
+    "Something seen: date, place, what exactly",
+    "Confirmation by independent sources (triangulation)",
+    "Not acceptable: hearsay, opinion, \"I think\""
+   ],
+   "notes": "",
+   "id": "p05-s49"
+  },
+  {
+   "layout": "bullets",
+   "title": "A nonconformity statement: 4 elements",
+   "items": [
+    "Criterion: clause and requirement",
+    "Found: the fact",
+    "Evidence: where, when, record number",
+    "Scale: checked x, nonconforming y"
+   ],
+   "notes": "",
+   "id": "p05-s53"
+  },
+  {
+   "layout": "table",
+   "title": "Poor and good",
+   "head": [
+    "Poor",
+    "Good"
+   ],
+   "rows": [
+    [
+     "Work at height is unsafe",
+     "On 12 Nov three erectors worked at a roof edge without a permit; two harnesses were clipped to a rope tied to a purlin (not a rated anchor)"
+    ],
+    [
+     "Training is not current",
+     "6 of 24 erectors have working-at-height certificates older than three years"
+    ]
+   ],
+   "notes": "",
+   "id": "p05-s54"
+  },
+  {
+   "layout": "bullets",
+   "title": "Closing meeting",
+   "items": [
+    "Strengths",
+    "Findings with wording",
+    "Conclusion against objectives",
+    "What happens next and when",
+    "Disagreements recorded in the report"
+   ],
+   "notes": "",
+   "id": "p05-s55"
+  },
+  {
+   "layout": "bullets",
+   "title": "The audit report",
+   "items": [
+    "Objectives, scope, criteria, method ▲",
+    "Team, dates and places",
+    "Findings and conclusion",
+    "Audit limitations",
+    "Follow-up plan and distribution"
+   ],
+   "notes": "",
+   "id": "p05-s56"
+  },
+  {
+   "layout": "quiz",
+   "title": "Knowledge check",
+   "q": "How does an opportunity for improvement differ from a nonconformity?",
+   "a": "The requirement is met but could be done better; failing to meet a requirement is a nonconformity.",
+   "id": "p05-quiz",
+   "notes": ""
+  },
+  {
+   "layout": "divider",
+   "num": "06",
+   "title": "Corrective action, ethics and special cases",
+   "id": "part-06",
+   "notes": ""
+  },
+  {
+   "layout": "table",
+   "title": "Three levels of response",
+   "head": [
+    "Level",
+    "Question"
+   ],
+   "rows": [
+    [
+     "Correction",
+     "How do we fix what was found now?"
+    ],
+    [
+     "Corrective action",
+     "How do we remove the cause?"
+    ],
+    [
+     "Prevention",
+     "Where else could this happen?"
+    ]
+   ],
+   "notes": "",
+   "id": "p06-s59"
+  },
+  {
+   "layout": "bullets",
+   "title": "Root cause: 5 Whys",
+   "items": [
+    "The worker is not the cause but the link",
+    "Keep asking why until you reach the system",
+    "Involve the people who do the work",
+    "Check for repeats in other processes"
+   ],
+   "notes": "",
+   "id": "p06-s60"
+  },
+  {
+   "layout": "bullets",
+   "title": "A corrective action plan",
+   "items": [
+    "Cause confirmed by facts",
+    "Owner and deadline",
+    "Effectiveness criterion",
+    "Date for effectiveness check"
+   ],
+   "notes": "",
+   "id": "p06-s61"
+  },
+  {
+   "layout": "bullets",
+   "title": "Closing a nonconformity",
+   "items": [
+    "Correction completed",
+    "Action completed",
+    "Effectiveness confirmed",
+    "Records kept",
+    "Never close \"by deadline\" or \"by promise\""
+   ],
+   "notes": "",
+   "id": "p06-s62"
+  },
+  {
+   "layout": "bullets",
+   "title": "Personal attributes of an auditor",
+   "items": [
+    "Ethical, open-minded, diplomatic",
+    "Observant, versatile, tenacious",
+    "Decisive and self-reliant",
+    "Resilient under pressure",
+    "Culturally sensitive"
+   ],
+   "notes": "",
+   "id": "p06-s64"
+  },
+  {
+   "layout": "bullets",
+   "title": "Remote and hybrid audit ▲",
+   "items": [
+    "Method chosen when designing the programme",
+    "What needs a site visit: equipment, marking, conditions",
+    "Preparation: platform, access, recording, confidentiality",
+    "Judgement on reliability of remote evidence",
+    "Method stated in the report"
+   ],
+   "notes": "",
+   "id": "p06-s68"
+  },
+  {
+   "layout": "bullets",
+   "title": "Safety and well-being in remote audits ▲",
+   "items": [
+    "Remote methods do not replace the walk on site",
+    "Observe real work before concluding on controls",
+    "Interview workers privately and in their language",
+    "Conclusions only from evidence"
+   ],
+   "notes": "",
+   "id": "p06-s70"
+  },
+  {
+   "layout": "quiz",
+   "title": "Knowledge check",
+   "q": "A repeated nonconformity appears after a corrective action was closed. What two questions does the auditor ask first?",
+   "a": "Was the root cause really found, and was the effectiveness of the action reviewed? Then check whether the same cause affects other processes.",
+   "id": "p06-quiz",
+   "notes": ""
+  },
+  {
+   "layout": "statement",
+   "title": "Evidence, not opinion",
+   "sub": "A good internal audit compares verified evidence with clear criteria and helps the organization improve before problems reach customers.",
+   "id": "evidence-not-opinion",
+   "notes": ""
+  },
+  {
+   "layout": "end",
+   "title": "Course complete",
+   "sub": "Open the Exam tab to take the final exam. Pass mark 80%.",
+   "notes": "",
+   "id": "end"
+  }
+ ],
+ "questions": [
+  {
+   "part": 1,
+   "q": "What are audit criteria?",
+   "o": [
+    "The set of requirements against which evidence is compared",
+    "Records collected by the auditor",
+    "The audit team's final conclusion",
+    "The annual audit schedule"
+   ],
+   "a": 0,
+   "why": "Criteria are the requirements against which audit evidence is evaluated."
+  },
+  {
+   "part": 1,
+   "q": "How does audit evidence differ from audit findings?",
+   "o": [
+    "They are the same thing",
+    "Evidence is verifiable fact; findings are the result of comparing it with the criteria",
+    "Findings are collected before the audit, evidence after",
+    "Evidence is the auditor's opinion"
+   ],
+   "a": 1,
+   "why": "A finding results from comparing evidence with criteria."
+  },
+  {
+   "part": 1,
+   "q": "Which principle requires that an auditor does not audit their own work?",
+   "o": [
+    "Confidentiality",
+    "Due professional care",
+    "Independence",
+    "Risk-based approach"
+   ],
+   "a": 2,
+   "why": "Independence is the basis for impartiality and objectivity."
+  },
+  {
+   "part": 1,
+   "q": "How many principles of auditing does ISO 19011 (2026 edition) contain?",
+   "o": [
+    "Five",
+    "Nine",
+    "Three",
+    "Seven"
+   ],
+   "a": 3,
+   "why": "The seven principles are retained in the 2018 and 2026 editions."
+  },
+  {
+   "part": 1,
+   "q": "An audit of a supplier carried out by its customer is called a:",
+   "o": [
+    "Second-party audit",
+    "First-party audit",
+    "Third-party audit",
+    "Combined audit"
+   ],
+   "a": 0,
+   "why": "The customer audits its supplier: second party."
+  },
+  {
+   "part": 1,
+   "q": "Which is NOT a task of an internal auditor?",
+   "o": [
+    "Collecting evidence",
+    "Designing and implementing solutions in place of the auditee",
+    "Reporting results",
+    "Maintaining confidentiality"
+   ],
+   "a": 1,
+   "why": "The auditor explains the requirement but does not dictate the solution."
+  },
+  {
+   "part": 1,
+   "q": "Which statement is acceptable in an audit report?",
+   "o": [
+    "The workshop is a mess",
+    "Employees are irresponsible",
+    "Three of five checked receiving records have no QC signature",
+    "All records are completed incorrectly"
+   ],
+   "a": 2,
+   "why": "A finding must rest on a fact, evidence and scale."
+  },
+  {
+   "part": 1,
+   "q": "A technical expert in an audit team:",
+   "o": [
+    "Signs the audit report",
+    "Sets the audit objectives",
+    "Replaces the team leader",
+    "Advises on the subject but does not form conclusions about the system"
+   ],
+   "a": 3,
+   "why": "The expert provides specialist knowledge."
+  },
+  {
+   "part": 1,
+   "q": "What is an audit programme?",
+   "o": [
+    "A set of audits planned for a period and directed at one purpose",
+    "The plan for one specific audit",
+    "An interview checklist",
+    "The year-end report"
+   ],
+   "a": 0,
+   "why": "The plan covers one audit; the programme covers many."
+  },
+  {
+   "part": 1,
+   "q": "Why is independence harder to ensure in a small organization?",
+   "o": [
+    "The standard forbids internal audit",
+    "One person often holds several roles",
+    "There are no documents",
+    "There are no customers"
+   ],
+   "a": 1,
+   "why": "Remedies: auditor exchange between departments, an external specialist."
+  },
+  {
+   "part": 2,
+   "q": "What is the main purpose of ISO 45001?",
+   "o": [
+    "To set the price of insurance",
+    "To prevent work-related injury and ill health and to provide safe and healthy workplaces",
+    "To certify products",
+    "To replace national law"
+   ],
+   "a": 1,
+   "why": "This is the intent of the standard."
+  },
+  {
+   "part": 2,
+   "q": "Who is a \"worker\" in ISO 45001?",
+   "o": [
+    "Only permanent employees",
+    "Only production staff",
+    "Any person performing work under the control of the organization, including contractors' workers and top management",
+    "Only people with a signed contract"
+   ],
+   "a": 2,
+   "why": "The term is wider than \"employee\"."
+  },
+  {
+   "part": 2,
+   "q": "Which clause requires consultation and participation of workers?",
+   "o": [
+    "4.3",
+    "6.3",
+    "9.3",
+    "5.4"
+   ],
+   "a": 3,
+   "why": "Clause 5.4 sets out consultation and participation."
+  },
+  {
+   "part": 2,
+   "q": "What is the difference between consultation and participation?",
+   "o": [
+    "Consultation seeks views before a decision; participation involves workers in making decisions",
+    "They are the same",
+    "Consultation is only for managers",
+    "Participation is only for contractors"
+   ],
+   "a": 0,
+   "why": "The standard defines both separately."
+  },
+  {
+   "part": 2,
+   "q": "An organization's risk assessments contain only routine tasks. Which clause is affected?",
+   "o": [
+    "7.5 documented information",
+    "6.1.2.1 hazard identification",
+    "9.2 internal audit",
+    "4.4 the OH&S system"
+   ],
+   "a": 1,
+   "why": "Hazard identification must cover routine and non-routine activities."
+  },
+  {
+   "part": 2,
+   "q": "What must a worker be aware of under clause 7.3 regarding danger?",
+   "o": [
+    "Only the fire exits",
+    "Only the name of the safety manager",
+    "The ability to remove themselves from situations of imminent and serious danger, without undue consequences",
+    "The price of PPE"
+   ],
+   "a": 2,
+   "why": "This is an explicit awareness requirement."
+  },
+  {
+   "part": 2,
+   "q": "What does the draft ISO 45001:2027 propose regarding well-being?",
+   "o": [
+    "Removing hazard identification",
+    "Removing worker participation",
+    "Replacing legal requirements",
+    "Adding work-related well-being, not only the prevention of harm"
+   ],
+   "a": 3,
+   "why": "DNV and BSI report a stronger focus on well-being and psychosocial risk."
+  },
+  {
+   "part": 2,
+   "q": "How should an auditor treat changes from the draft ISO 45001:2027 in a 2026 audit?",
+   "o": [
+    "As preparation, not as audit criteria",
+    "As mandatory criteria",
+    "As a reason to fail the organization",
+    "As irrelevant"
+   ],
+   "a": 0,
+   "why": "A draft is not in force."
+  },
+  {
+   "part": 2,
+   "q": "Why is it important to interview workers without the supervisor present?",
+   "o": [
+    "It is faster",
+    "Workers are more likely to describe real practice, consultation and reprisal concerns",
+    "The supervisor is not allowed on site",
+    "Because workers know the standard better"
+   ],
+   "a": 1,
+   "why": "Privacy improves the quality of evidence."
+  },
+  {
+   "part": 3,
+   "q": "What is the first and most effective level in the hierarchy of controls?",
+   "o": [
+    "Provide PPE",
+    "Train the worker",
+    "Eliminate the hazard",
+    "Post a warning sign"
+   ],
+   "a": 2,
+   "why": "Higher levels give more reliable protection."
+  },
+  {
+   "part": 3,
+   "q": "A risk assessment lists only \"PPE and training\" for a high risk. What does the auditor ask?",
+   "o": [
+    "Which PPE brand was bought",
+    "Who is the HSE manager",
+    "How many training hours were held",
+    "Which higher levels were considered and why they were not used"
+   ],
+   "a": 3,
+   "why": "The hierarchy should be applied in order."
+  },
+  {
+   "part": 3,
+   "q": "Which clause deals with management of change in ISO 45001:2018?",
+   "o": [
+    "8.1.3",
+    "6.2",
+    "7.4",
+    "10.3"
+   ],
+   "a": 0,
+   "why": "Clause 8.1.3 covers management of change."
+  },
+  {
+   "part": 3,
+   "q": "A new machine was installed in January and its risk assessment is dated April. What do you record?",
+   "o": [
+    "A strength",
+    "A nonconformity: the change was not assessed before it was made",
+    "An opportunity for improvement only",
+    "Nothing, it was assessed later"
+   ],
+   "a": 1,
+   "why": "Assessment must come before the change."
+  },
+  {
+   "part": 3,
+   "q": "Which statement about contractors is correct under 8.1.4.2?",
+   "o": [
+    "Contractors are responsible only for themselves",
+    "Only the contractor's own rules apply",
+    "The organization coordinates procurement with contractors to identify hazards and control risks in both directions",
+    "Contractors are outside the OH&S system"
+   ],
+   "a": 2,
+   "why": "Risks for contractors' workers and from them to others must be controlled."
+  },
+  {
+   "part": 3,
+   "q": "Which question tests the rescue arrangements for work at height?",
+   "o": [
+    "Do you have a harness?",
+    "Who signed the permit?",
+    "How tall is the building?",
+    "If someone is hanging in a harness now, how long to bring them down, with which equipment and who?"
+   ],
+   "a": 3,
+   "why": "Rescue must work in the time required."
+  },
+  {
+   "part": 3,
+   "q": "A permit procedure requires a permit above 2 m, but a crew works at 9 m without one. What is the best response?",
+   "o": [
+    "Report the danger at once to the responsible person, then record the finding",
+    "Wait for the closing meeting",
+    "Take over the supervision",
+    "Ignore it because it is not in the audit plan"
+   ],
+   "a": 0,
+   "why": "Imminent danger is reported immediately."
+  },
+  {
+   "part": 3,
+   "q": "What does 8.2 require regarding emergency plans?",
+   "o": [
+    "A single test at the start",
+    "Periodic testing, evaluation and revision, including after emergencies",
+    "Plans only for fire",
+    "Plans only for the office"
+   ],
+   "a": 1,
+   "why": "The response must be tested and improved."
+  },
+  {
+   "part": 3,
+   "q": "What is the best indicator that work is \"adapted to workers\" (8.1.1)?",
+   "o": [
+    "A poster about safety",
+    "A signed policy",
+    "Examples of tools, workstations or schedules changed after worker feedback",
+    "A purchase order for PPE"
+   ],
+   "a": 2,
+   "why": "Adaptation is shown by real changes."
+  },
+  {
+   "part": 3,
+   "q": "Which pair of indicators is the best balance in 9.1.1?",
+   "o": [
+    "Only injury numbers",
+    "Only audit scores",
+    "Only PPE purchased",
+    "Leading indicators (inspections, near misses, actions closed) and lagging indicators (injuries)"
+   ],
+   "a": 3,
+   "why": "A balanced set shows both effort and results."
+  },
+  {
+   "part": 3,
+   "q": "What does 9.1.2 require?",
+   "o": [
+    "Evaluating fulfilment of legal and other requirements and retaining evidence of the results",
+    "An annual legal opinion",
+    "Legal training for all workers",
+    "A list of laws only"
+   ],
+   "a": 0,
+   "why": "Evaluation and evidence are required."
+  },
+  {
+   "part": 3,
+   "q": "Whom must internal audit results be reported to under clause 9.2?",
+   "o": [
+    "Only the auditor",
+    "Relevant managers, and relevant workers and their representatives",
+    "Only the regulator",
+    "Only top management"
+   ],
+   "a": 1,
+   "why": "Workers must be informed of audit results."
+  },
+  {
+   "part": 3,
+   "q": "What must the management review of an OH&S system include among its inputs?",
+   "o": [
+    "Only financial results",
+    "Only supplier prices",
+    "Results of consultation and participation of workers",
+    "Only customer complaints"
+   ],
+   "a": 2,
+   "why": "Clause 9.3 lists worker consultation and participation as an input."
+  },
+  {
+   "part": 3,
+   "q": "An incident report states \"worker was careless\". What is missing for 10.2?",
+   "o": [
+    "A longer description",
+    "A signature of the worker",
+    "A photograph",
+    "Root cause analysis with worker participation and action by the hierarchy of controls"
+   ],
+   "a": 3,
+   "why": "Investigation must find causes in the system."
+  },
+  {
+   "part": 3,
+   "q": "How do you check that workers can report near misses without fear of reprisal?",
+   "o": [
+    "Interview workers privately and check the reports and what followed",
+    "Count the posters",
+    "Ask the manager only",
+    "Check the policy date"
+   ],
+   "a": 0,
+   "why": "Culture is tested with workers."
+  },
+  {
+   "part": 3,
+   "q": "What shows that a corrective action for an injury was effective?",
+   "o": [
+    "A toolbox talk was held",
+    "A later review confirms the hazard is controlled and the risk assessment updated",
+    "The report was closed on time",
+    "The worker was reminded"
+   ],
+   "a": 1,
+   "why": "Effectiveness must be verified."
+  },
+  {
+   "part": 4,
+   "q": "What determines how often a process is audited in the programme?",
+   "o": [
+    "Alphabetical order",
+    "The wish of the department head",
+    "Number of employees",
+    "Risk, changes, process results and earlier audits"
+   ],
+   "a": 3,
+   "why": "The approach is risk-based."
+  },
+  {
+   "part": 4,
+   "q": "Which is a risk to the audit programme?",
+   "o": [
+    "Loss of key auditors",
+    "A machine breakdown",
+    "Rising material prices",
+    "Delayed delivery"
+   ],
+   "a": 0,
+   "why": "This is a resource risk of the programme itself."
+  },
+  {
+   "part": 4,
+   "q": "When is the audit method (on-site, remote, hybrid) decided?",
+   "o": [
+    "Only on audit day",
+    "When designing the programme, and confirmed when preparing each audit",
+    "After the report",
+    "It is not decided"
+   ],
+   "a": 1,
+   "why": "In ISO 19011:2026 the method is a programme-level decision."
+  },
+  {
+   "part": 4,
+   "q": "Which indicator measures programme effectiveness?",
+   "o": [
+    "Number of checklists",
+    "Pages in the report",
+    "Share of findings closed on time",
+    "Number of meetings"
+   ],
+   "a": 2,
+   "why": "It shows how results are followed up."
+  },
+  {
+   "part": 4,
+   "q": "What do audit programme records include?",
+   "o": [
+    "Only reports",
+    "Only plans",
+    "Only signatures",
+    "The programme, plans, reports, competence records and review results"
+   ],
+   "a": 3,
+   "why": "Evidence of programme implementation is needed."
+  },
+  {
+   "part": 4,
+   "q": "Which definition fits an audit plan?",
+   "o": [
+    "A description of the activities and arrangements for a specific audit",
+    "A list of all audits for the year",
+    "The final report",
+    "A list of nonconformities"
+   ],
+   "a": 0,
+   "why": "The audit plan relates to one audit."
+  },
+  {
+   "part": 4,
+   "q": "What should a good checklist contain?",
+   "o": [
+    "Only clauses of the standard",
+    "Open questions, the method of getting evidence and space for the evidence",
+    "Only closed questions",
+    "Only signatures"
+   ],
+   "a": 1,
+   "why": "A checklist is a support, not a substitute for thinking."
+  },
+  {
+   "part": 4,
+   "q": "How should a conclusion based on a sample be worded?",
+   "o": [
+    "Claim that all records are wrong",
+    "Give no numbers",
+    "State how many records were checked and how many did not conform",
+    "Cite the auditor's opinion"
+   ],
+   "a": 2,
+   "why": "A conclusion is limited to the sample."
+  },
+  {
+   "part": 4,
+   "q": "What should be done if document review shows serious nonconformity with the criteria?",
+   "o": [
+    "Continue without telling anyone",
+    "Cancel the audit for good",
+    "Hide the result",
+    "Discuss postponement or changing the scope with the audit client"
+   ],
+   "a": 3,
+   "why": "Audit feasibility is confirmed in advance."
+  },
+  {
+   "part": 4,
+   "q": "How does ISO 19011:2026 treat audit plan flexibility?",
+   "o": [
+    "The plan may change as new information emerges",
+    "The plan cannot change",
+    "It can change only after the report",
+    "It can change without notice"
+   ],
+   "a": 0,
+   "why": "Changes are agreed with the auditee."
+  },
+  {
+   "part": 4,
+   "q": "What should be agreed with the auditee before a remote audit?",
+   "o": [
+    "Only the date",
+    "The platform, access, recording and confidentiality rules",
+    "Only names",
+    "Nothing"
+   ],
+   "a": 1,
+   "why": "This reduces remote audit risks."
+  },
+  {
+   "part": 5,
+   "q": "Which is an open question?",
+   "o": [
+    "Do you check the certificate?",
+    "You always check everything, don't you?",
+    "How do you receive a batch of material?",
+    "Is everything in order?"
+   ],
+   "a": 2,
+   "why": "An open question invites a description of the process."
+  },
+  {
+   "part": 5,
+   "q": "What is triangulation of evidence?",
+   "o": [
+    "Checking three documents in a row",
+    "Three meetings",
+    "Three auditors",
+    "Confirming an important conclusion with several independent sources"
+   ],
+   "a": 3,
+   "why": "For example an interview, a record and an observation."
+  },
+  {
+   "part": 5,
+   "q": "How should an observation be recorded?",
+   "o": [
+    "As facts without evaluation: what, where, when",
+    "As a general impression",
+    "Using evaluative words",
+    "As colleagues' opinions"
+   ],
+   "a": 0,
+   "why": "Evaluative words are hard to prove."
+  },
+  {
+   "part": 5,
+   "q": "What should an auditor do on finding an immediate danger to people?",
+   "o": [
+    "Wait for the closing meeting",
+    "Report immediately to the team leader and audit client",
+    "Ignore it",
+    "Fix it personally"
+   ],
+   "a": 1,
+   "why": "Safety cannot wait for the audit to finish."
+  },
+  {
+   "part": 5,
+   "q": "What should be done when records appear to have been altered?",
+   "o": [
+    "Accuse the employee",
+    "Exclude the record",
+    "Describe the observed fact and report to the team leader",
+    "Change the record"
+   ],
+   "a": 2,
+   "why": "The audit client decides what to do next."
+  },
+  {
+   "part": 5,
+   "q": "Which evidence is weakest?",
+   "o": [
+    "A record with number and date",
+    "Something personally seen",
+    "System data",
+    "\"People say it is usually untidy here\""
+   ],
+   "a": 3,
+   "why": "Hearsay is not evidence."
+  },
+  {
+   "part": 5,
+   "q": "Which four elements form a good nonconformity statement?",
+   "o": [
+    "Criterion, fact, evidence, scale",
+    "Culprit, deadline, fine, signature",
+    "Date, price, supplier, colour",
+    "Opinion, rating, advice, conclusion"
+   ],
+   "a": 0,
+   "why": "This makes the finding clear and verifiable."
+  },
+  {
+   "part": 5,
+   "q": "What is an opportunity for improvement?",
+   "o": [
+    "A failure to meet a requirement",
+    "The requirement is met, but results could be better",
+    "A price recommendation",
+    "A remark about a person"
+   ],
+   "a": 1,
+   "why": "It is not a nonconformity."
+  },
+  {
+   "part": 5,
+   "q": "What if the auditee disagrees with a finding?",
+   "o": [
+    "Withdraw the finding under pressure",
+    "Ignore it",
+    "Review the evidence together and, if disagreement remains, record it in the report",
+    "Hide it from management"
+   ],
+   "a": 2,
+   "why": "A finding changes only on new evidence."
+  },
+  {
+   "part": 5,
+   "q": "What is new in the report under ISO 19011:2026?",
+   "o": [
+    "Mandatory photographs",
+    "Ranking of staff",
+    "The audit price",
+    "Stating which audit methods were used: on-site, remote or hybrid"
+   ],
+   "a": 3,
+   "why": "The report shows how the evidence was obtained."
+  },
+  {
+   "part": 6,
+   "q": "How does correction differ from corrective action?",
+   "o": [
+    "Correction removes what was found; corrective action removes the cause",
+    "They are the same",
+    "Correction always costs more",
+    "The auditor carries out corrective action"
+   ],
+   "a": 0,
+   "why": "Correction without cause analysis leaves the problem."
+  },
+  {
+   "part": 6,
+   "q": "Which action is stronger?",
+   "o": [
+    "Hold a talk with the employee",
+    "Change the receiving form by adding a mandatory field",
+    "Remind everyone",
+    "Tighten control without rules"
+   ],
+   "a": 1,
+   "why": "Systemic changes are more reliable than reminders."
+  },
+  {
+   "part": 6,
+   "q": "When is a nonconformity closed?",
+   "o": [
+    "When the deadline passes",
+    "On a manager's promise",
+    "When correction and actions are done and effectiveness is confirmed",
+    "When the auditor has left"
+   ],
+   "a": 2,
+   "why": "Closing \"by deadline\" is not acceptable."
+  },
+  {
+   "part": 6,
+   "q": "How should an auditor react to a gift from the auditee?",
+   "o": [
+    "Accept if small",
+    "Accept and say nothing",
+    "Accept and record it",
+    "Politely decline and, if needed, tell the team leader"
+   ],
+   "a": 3,
+   "why": "Integrity is the basis of professionalism."
+  },
+  {
+   "part": 6,
+   "q": "Which wording is more neutral?",
+   "o": [
+    "How is the decision to check a certificate made?",
+    "Why did you not check the certificate?",
+    "You broke the procedure",
+    "Your fault is obvious"
+   ],
+   "a": 0,
+   "why": "It must not sound like an accusation."
+  },
+  {
+   "part": 6,
+   "q": "What is new about auditor competence in ISO 19011:2026?",
+   "o": [
+    "Mandatory accreditation",
+    "An explicit ICT competence criterion",
+    "A ban on remote audits",
+    "No more auditor evaluation"
+   ],
+   "a": 1,
+   "why": "The auditor judges the reliability of remote evidence."
+  },
+  {
+   "part": 6,
+   "q": "What cannot be reliably verified by remote means alone?",
+   "o": [
+    "Electronic records",
+    "An interview with a manager",
+    "Actual workplace conditions, marking and storage of materials",
+    "Performance data"
+   ],
+   "a": 2,
+   "why": "A site visit or hybrid method is needed."
+  },
+  {
+   "part": 6,
+   "q": "How should an auditor approach climate issues in the context of an OH&S audit?",
+   "o": [
+    "Judge whether the climate conclusion is right",
+    "Ignore climate because it is outside OH&S",
+    "Require net-zero targets",
+    "Check that the organization considered climate as a possible relevant issue and recorded the conclusion"
+   ],
+   "a": 3,
+   "why": "Climate issues are consistent across management system standards; the auditor checks consideration."
+  }
+ ]
+}

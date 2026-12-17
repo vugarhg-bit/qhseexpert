@@ -193,7 +193,7 @@ def build(c, lang='en', avail=('en',)):
     if c.get('pro'):  # pro course: paid certificate with materials (own Polar product)
         t = t.replace('course and exam free · numbered certificate after registration ($20), verifiable online.', 'course and exam free · numbered, verifiable certificate with training partner QCS LLC after registration (USD 88, includes the manual and presentation).')  # pro_intro
         t = t.replace('Pay $20 and get my certificate', 'Pay $88: certificate, manual and presentation')
-        t = t.replace('https://buy.polar.sh/polar_cl_46Za8Eol7ecvgJxLEeXof999wjyDd2Zb5kFiA0l0bol', 'https://buy.polar.sh/polar_cl_xWsfbCeTwJFZjIPSrpa5PNnqyUV6QwcD0u3RG1pJCn0')
+        t = t.replace('https://buy.polar.sh/polar_cl_46Za8Eol7ecvgJxLEeXof999wjyDd2Zb5kFiA0l0bol', json.loads((ROOT / 'tools' / 'polar-links.json').read_text()).get('COURSE-' + c['code'], 'https://buy.polar.sh/polar_cl_xWsfbCeTwJFZjIPSrpa5PNnqyUV6QwcD0u3RG1pJCn0'))
         t = t.replace('pay the registration fee by card (Visa, Mastercard).', 'pay USD 88 by card (Visa, Mastercard). The price includes the course manual and presentation, which you can download after payment.')
         t = t.replace('a QHSE Expert awareness course. It is not an accredited qualification.', 'the QHSE Expert Internal Auditor professional course. It is not a Lead Auditor qualification.')
         t = t.replace('customer_email=${encodeURIComponent(mail)}"', 'customer_email=${encodeURIComponent(mail)}&customer_name=${encodeURIComponent(name)}"')
