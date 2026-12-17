@@ -88,6 +88,8 @@ ROWS = [
   '<li>İşəgötürənlər onu qhseexpert.com/verify ünvanında yoxlaya bilər.</li>'),
  ('Proud of your result? ', 'Гордитесь результатом? ', 'Nəticənizlə fəxr edirsiniz? '),
  ('>Share on LinkedIn</a>', '>Поделиться в LinkedIn</a>', '>LinkedIn-də paylaş</a>'),
+ ('Optional: if the course was useful, you can leave an honest review of QHSE Expert on Google. ', 'По желанию: если курс был полезен, вы можете оставить честный отзыв о QHSE Expert в Google. ', 'İstəyə görə: kurs faydalı olubsa, Google-da QHSE Expert haqqında dürüst rəy yaza bilərsiniz. '),
+ ('>Leave a Google review</a>', '>Оставить отзыв в Google</a>', '>Google-da rəy yazın</a>'),
  ('>Pay $20 and get my certificate</a>', '>Оплатить $20 и получить сертификат</a>', '>$20 ödə və sertifikatımı al</a>'),
  ('This certificate confirms completion of a QHSE Expert awareness course. It is not an accredited qualification. It is valid only after paid registration; registered numbers can be checked at qhseexpert.com/verify.',
   'Этот сертификат подтверждает прохождение ознакомительного курса QHSE Expert. Он не является аккредитованной квалификацией. Он действителен только после оплаченной регистрации; зарегистрированные номера можно проверить на qhseexpert.com/verify.',
