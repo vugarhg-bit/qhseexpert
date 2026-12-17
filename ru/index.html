@@ -1419,7 +1419,7 @@ function newsCard(p, u, cls) {
   const sl = String(p.t.en).toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/ı/g, "i").replace(/ə/g, "e").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 70);
   const src = `<a class="src" href="${lang === "en" ? "" : "/" + lang}/news/${sl}/">${esc(u.watch === "Video" && lang === "en" ? "Read" : (lang === "az" ? "Oxu" : lang === "ru" ? "Читать" : "Read"))} →</a>` + (p.src && /^https:\/\//.test(p.src) ? ` <a class="src" href="${esc(p.src)}" target="_blank" rel="noopener">${esc(u.source)} →</a>` : "");
   const les = p.lesson ? `<div class="lesson"><b>${esc(u.lessonL)}</b>${esc(p.lesson[lang])}</div>` : "";
-  const crs = p.course && /^[a-z0-9-]+$/.test(p.course) ? `<a class="src crs" href="/training/${p.course}/">${lang === "az" ? "Pulsuz onlayn kurs" : lang === "ru" ? "Бесплатный онлайн-курс" : "Free online course"} →</a> ` : "";
+  const crs = p.course && /^[a-z0-9-]+$/.test(p.course) ? `<a class="src crs" href="/training/` + p.course + `/">${lang === "az" ? "Pulsuz onlayn kurs" : lang === "ru" ? "Бесплатный онлайн-курс" : "Free online course"} →</a> ` : "";
   return `<article class="ncard ${cls || ""}">${newsMedia(p, u)}<div class="nb"><div class="meta"><span class="tag ${k}">${esc(u["kind_" + k])}</span><time datetime="${esc(p.date)}">${esc(fmt(p.date))}</time></div><h3>${esc(p.t[lang])}</h3><p>${esc(p.d[lang])}</p>${les}${crs}${src}</div></article>`;
 }
 function renderNews() {
