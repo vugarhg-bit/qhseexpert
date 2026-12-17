@@ -62,6 +62,8 @@ for f, url in pages():
         try: json.loads(blob)
         except Exception as e: errors.append(f"{url}: invalid JSON-LD ({e})")
     for h in p.links:
+        if h.startswith("//") and "." not in h[2:].split("/")[0]:
+            errors.append(f"{url}: protocol-relative link to a host without a dot: {h}"); continue
         if re.match(r"^(https?:|mailto:|tel:|#|javascript:|data:|//)", h): continue
         h = h.split("#")[0].split("?")[0]
         if not h: continue
