@@ -1,0 +1,15 @@
+name = "qhseexpert-leadgen"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[[kv_namespaces]]
+binding = "LEADS"
+id = "REPLACE_WITH_NEW_KV_NAMESPACE_ID"
+
+[vars]
+SITE = "https://qhseexpert.com"
+
+# Set these as Worker secrets; NEVER commit real values:
+# wrangler secret put ADMIN_TOKEN
+# wrangler secret put BRAVE_SEARCH_API_KEY
+# wrangler secret put HUNTER_API_KEY
