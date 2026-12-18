@@ -6,6 +6,9 @@ compatibility_date = "2026-12-01"
 binding = "LEADS"
 id = "0a1a3fb6ac924643b1f56eec4136ac6d"
 
+[triggers]
+crons = ["0 5 * * 1-5"] # Weekdays at 09:00 Baku time (UTC+4)
+
 [vars]
 SITE = "https://qhseexpert.com"
 
