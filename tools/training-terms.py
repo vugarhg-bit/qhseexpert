@@ -226,7 +226,7 @@ def main():
     # keep the head/style/header of /terms/, replace title, description, canonical, articles
     head = src[src.find("<html"):src.find('<main>')]
     head = re.sub(r"<title>.*?</title>", "<title>Training Terms: online courses, exams and certificates | QHSE Expert</title>", head, count=1, flags=re.S)
-    head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Training Terms for qhseexpert.com: online courses, exams and Certificates of Completion. Not an accredited qualification; does not replace training, licences or permits required by law.">', head, count=1)
+    head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Training Terms: online courses, exams and Certificates of Completion. Not an accredited qualification; does not replace training required by law.">', head, count=1)
     head = head.replace('href="https://qhseexpert.com/terms/"', 'href="https://qhseexpert.com/terms/training/"')
     head = head.replace("article{display:none}", ".sum{background:#fff;border-left:5px solid #0E2F56;border-radius:8px;padding:12px 18px;margin:14px 0}.sum ul{margin:6px 0 0;padding-left:20px}.sum li{margin:4px 0}ul{padding-left:22px}article{display:none}")
     tail = src[src.rfind("</main>"):]

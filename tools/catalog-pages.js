@@ -37,7 +37,7 @@ const ROLES = [
 const L = {
   en: {
     title: n => `Free Online HSE Courses with Certificate (${n} Courses) | QHSE Expert`,
-    desc: n => `${n} free online HSE and QA/QC courses, no registration: permit to work, confined space, H2S, LOTO, work at height, risk assessment, NCR/CAPA. Free exam; verifiable certificate for $20.`,
+    desc: n => `${n} free online HSE and QA/QC courses: permit to work, confined space, H2S, LOTO, risk assessment, NCR/CAPA. Free exam; verifiable certificate for $20.`,
     kick: "Online training · free courses and exams", h1: "Free HSE courses with certificate",
     lead: n => `${n} self-study courses on high-risk work, health hazards, risk assessment and quality control. Every course and its exam are free and need no registration. If you pass, you can register a numbered certificate ($20) that an employer can check online.`,
     by: "Prepared by Vugar Hasanov — 25+ years in Quality and HSE, ISO 9001 and ISO 45001 Lead Auditor.",
