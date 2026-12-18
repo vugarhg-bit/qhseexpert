@@ -14,7 +14,7 @@ const corsHeaders = (env, origin) => {
 const json = (env, req, data, status = 200) => new Response(JSON.stringify(data), {
   status, headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store", ...corsHeaders(env, req.headers.get("Origin") || "") }
 });
-const clean = (v, n = 120) => String(v ?? "").trim().replace(/[\\u0000-\\u001f]/g, " ").slice(0, n);
+const clean = (v, n = 120) => String(v ?? "").trim().replace(/[\u0000-\u001f]/g, " ").slice(0, n);
 const blockedHosts = new Set([
   "linkedin.com","facebook.com","instagram.com","youtube.com","x.com","twitter.com","wikipedia.org",
   "crunchbase.com","zoominfo.com","opencorporates.com","bloomberg.com","glassdoor.com","indeed.com",
@@ -24,16 +24,16 @@ const domainOf = raw => {
   try {
     const u = new URL(raw);
     if (!/^https?:$/.test(u.protocol)) return null;
-    const h = u.hostname.toLowerCase().replace(/^www\\./, "");
+    const h = u.hostname.toLowerCase().replace(/^www\./, "");
     if (!h || [...blockedHosts].some(x => h === x || h.endsWith("." + x)) || h.includes("..") ||
-        h === "localhost" || /^\\d{1,3}(\\.\\d{1,3}){3}$/.test(h) || h.endsWith(".local")) return null;
-    if (/\\.(pdf|docx?|xlsx?|pptx?|jpg|jpeg|png|zip)$/i.test(u.pathname)) return null;
+        h === "localhost" || /^\d{1,3}(\.\d{1,3}){3}$/.test(h) || h.endsWith(".local")) return null;
+    if (/\.(pdf|docx?|xlsx?|pptx?|jpg|jpeg|png|zip)$/i.test(u.pathname)) return null;
     return h;
   } catch { return null; }
 };
 async function authorized(req, env) {
   const expected = String(env.ADMIN_TOKEN || "");
-  const supplied = (req.headers.get("Authorization") || "").replace(/^Bearer\\s+/i, "");
+  const supplied = (req.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");
   if (!expected || !supplied) return false;
   const enc = new TextEncoder();
   const [aHash,bHash] = await Promise.all([expected,supplied].map(v=>crypto.subtle.digest("SHA-256",enc.encode(v))));
@@ -80,7 +80,7 @@ function buyingSignals(text) {
 }
 function scoreLead(item,signals,emails,contacts) {
   let score=25;
-  if(item.url && /\\/(?:contact|about|company|services)(?:[/?#]|$)/i.test(new URL(item.url).pathname)) score+=3;
+  if(item.url && /\/(?:contact|about|company|services)(?:[/?#]|$)/i.test(new URL(item.url).pathname)) score+=3;
   score+=Math.min(signals.length*10,40);
   if(emails.length) score+=10;
   if(contacts.length) score+=Math.min(contacts.length*4,12);
@@ -101,7 +101,11 @@ async function runSearch(req,env) {
     seen.add(domain); domains.push({domain,...item});
     if(domains.length>=limit) break;
   }
-  const leads=await Promise.all(domains.map(async item=>{
+  const leads=[];
+  // Keep provider calls bounded to reduce rate-limit spikes.
+  for(let i=0;i<domains.length;i+=3){
+    const batch=domains.slice(i,i+3);
+    const batchLeads=await Promise.all(batch.map(async item=>{
     const found=await hunterDomainSearch(env,item.domain);
     const relevant=found.emails.filter(e=>/qhse|hse|safety|quality|procurement|project|operations|engineering|management/i.test([e.position,e.department].join(" ")));
     const signals=buyingSignals(item.title+" "+item.description);
@@ -119,7 +123,9 @@ async function runSearch(req,env) {
     };
     await env.LEADS.put("lead:"+item.domain,JSON.stringify(record));
     return record;
-  }));
+    }));
+    leads.push(...batchLeads);
+  }
   return {query,country,industry,scannedDomains:domains.length,leads};
 }
 export default {
@@ -144,7 +150,7 @@ export default {
         return json(env,req,{leads,cursor:page.list_complete?null:page.cursor,complete:page.list_complete!==false});
       }
       if(url.pathname==="/api/leads"&&req.method==="DELETE"){
-        const domain=clean(url.searchParams.get("domain"),253).toLowerCase().replace(/^www\\./,"");
+        const domain=clean(url.searchParams.get("domain"),253).toLowerCase().replace(/^www\./,"");
         if(!domain) return json(env,req,{error:"domain is required"},400);
         await env.LEADS.delete("lead:"+domain);
         return json(env,req,{deleted:domain});
