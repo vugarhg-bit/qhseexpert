@@ -2572,7 +2572,197 @@
     "q": "Who should own the register?",
     "a": "One coordinator keeps the document up to date, but each line needs an owner who is responsible for that requirement in practice, such as the site manager, maintenance lead or HR."
    }
-  ]
+  ],
+  "ru": {
+   "sections": [
+    {
+     "h": "Что требуют стандарты",
+     "blocks": [
+      {
+       "p": "ISO 45001, п. 6.1.3: организация должна определять и иметь доступ к актуальным правовым и иным требованиям, относящимся к её опасностям, рискам и системе управления, определять, как они применяются и что нужно довести до персонала, и учитывать их при поддержании и улучшении системы. ISO 14001 использует ту же логику для обязательств по соблюдению экологических требований."
+      },
+      {
+       "p": "П. 9.1.2 требует оценивать соответствие: установить периодичность, оценить соответствие, принять меры при несоответствии, знать текущий статус и сохранять документированную информацию о результатах. Соответствие правовым и иным требованиям также входит в данные для анализа со стороны руководства (п. 9.3)."
+      },
+      {
+       "p": "Иные требования — это обязательства, которые вы приняли на себя: условия контрактов с заказчиками, отраслевые кодексы, политики компании и правила органа по сертификации. Их ведут в том же реестре, что и законы."
+      }
+     ]
+    },
+    {
+     "h": "Что включить в реестр",
+     "blocks": [
+      {
+       "p": "Одна строка — одно требование, простыми словами, а не копия текста закона. Типовые колонки:"
+      },
+      {
+       "ul": [
+        "Номер и источник (закон, правило, разрешение, пункт контракта, стандарт)",
+        "Издавший орган, статья или раздел",
+        "Требование в одном-двух простых предложениях",
+        "Где применяется: площадка, процесс, вид работ или оборудование",
+        "Ответственный: конкретный человек, отвечающий за соблюдение",
+        "Подтверждение: запись, проверка, сертификат или разрешение, доказывающие соответствие",
+        "Статус на дату последней оценки и дата следующего пересмотра",
+        "Примечания об изменениях требования"
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Составьте за пять шагов",
+     "blocks": [
+      {
+       "ol": [
+        "Определите область: площадки, виды деятельности, процессы, а также опасности и аспекты из оценки рисков. Требования привязываются к ним, а не к компании в целом.",
+        "Перечислите источники: трудовое законодательство и охрана труда, пожарная безопасность, экологические нормы и отходы, разрешения и лицензии, правила местных органов, отраслевые кодексы и требования заказчиков. В Азербайджане актуальные тексты проверяйте на официальном правовом портале e-qanun.az, а не по старым копиям.",
+        "Запишите каждое требование простыми словами и свяжите с видом деятельности, на который оно влияет.",
+        "Назначьте ответственного за каждую строку и укажите подтверждение соответствия.",
+        "Оценивайте соответствие не реже раза в год и после любых значимых изменений, записывайте результат и открывайте корректирующее действие по каждому отклонению."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Поддерживайте актуальность",
+     "blocks": [
+      {
+       "p": "Реестр, который был верным два года назад, не пройдёт аудит. Назначьте одного человека, который по графику, например раз в месяц, проверяет изменения, и задайте триггеры пересмотра: новая деятельность или площадка, новый контракт, новая норма, инцидент или замечание аудита."
+      },
+      {
+       "p": "Информируйте тех, кого это касается. П. 6.1.3 требует определить, что нужно доводить до персонала, поэтому записывайте, кого уведомили о каждом существенном изменении."
+      }
+     ]
+    },
+    {
+     "h": "Ошибки, которые аудиторы находят чаще всего",
+     "blocks": [
+      {
+       "ul": [
+        "Вставка законов целиком вместо применимых требований",
+        "Нет ответственного, поэтому строку никто не проверяет",
+        "Статус «соответствует» без подтверждающих записей",
+        "Нет даты пересмотра или она устарела",
+        "Нет требований заказчиков и контрактов",
+        "Требования по качеству, охране труда и экологии ведутся в разных списках с разными датами"
+       ]
+      },
+      {
+       "p": "Готовый реестр правовых требований входит в комплект шаблонов QHSE Expert по ISO 45001, его можно адаптировать под ваши площадки."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Обязателен ли реестр правовых требований?",
+     "a": "ISO 45001 и ISO 14001 не называют реестр, но п. 6.1.3 требует определить требования, а п. 9.1.2 — оценить соответствие и сохранять записи результатов. Реестр — обычный способ показать это аудитору."
+    },
+    {
+     "q": "Как часто его пересматривать?",
+     "a": "Не реже раза в год, на анализе со стороны руководства и после любых изменений в деятельности, площадках, контрактах или нормах. Многие компании также проверяют изменения в законодательстве ежемесячно."
+    },
+    {
+     "q": "Кто должен вести реестр?",
+     "a": "Один координатор поддерживает документ, но у каждой строки должен быть ответственный, который отвечает за требование на практике: руководитель участка, начальник обслуживания или кадровая служба."
+    }
+   ]
+  },
+  "az": {
+   "sections": [
+    {
+     "h": "Standartlar nə tələb edir",
+     "blocks": [
+      {
+       "p": "ISO 45001, bənd 6.1.3: təşkilat təhlükələrinə, risklərinə və idarəetmə sisteminə aid aktual hüquqi və digər tələbləri müəyyən etməli və onlara çıxışı olmalı, onların necə tətbiq olunduğunu və nələrin çatdırılmalı olduğunu müəyyən etməli, sistemi saxlayarkən və təkmilləşdirərkən nəzərə almalıdır. ISO 14001 ekoloji öhdəliklər üçün eyni məntiqdən istifadə edir."
+      },
+      {
+       "p": "Bənd 9.1.2 uyğunluğun qiymətləndirilməsini tələb edir: tezliyi müəyyən etmək, uyğunluğu qiymətləndirmək, lazım gəldikdə tədbir görmək, cari vəziyyəti bilmək və nəticələr barədə sənədləşdirilmiş məlumat saxlamaq. Hüquqi və digər tələblərə uyğunluq həm də rəhbərliyin təhlilinin girişidir (bənd 9.3)."
+      },
+      {
+       "p": "Digər tələblər üzərinizə götürdüyünüz öhdəliklərdir: müştəri müqavilə bəndləri, sahə kodeksləri, şirkət siyasətləri və sertifikatlaşdırma orqanının qaydaları. Onlar qanunlarla eyni reyestrdə aparılır."
+      }
+     ]
+    },
+    {
+     "h": "Reyestrə nələr yazılır",
+     "blocks": [
+      {
+       "p": "Hər sətir bir tələbdir, sadə dillə, qanun mətninin surəti kimi yox. Tipik sütunlar:"
+      },
+      {
+       "ul": [
+        "Nömrə və mənbə (qanun, qayda, icazə, müştəri bəndi, standart)",
+        "Qəbul edən orqan, maddə və ya bölmə",
+        "Tələb bir-iki sadə cümlə ilə",
+        "Harada tətbiq olunur: obyekt, proses, fəaliyyət və ya avadanlıq",
+        "Məsul şəxs: uyğunluğa konkret cavabdeh olan adam",
+        "Sübut: uyğunluğu göstərən qeyd, yoxlama, sertifikat və ya icazə",
+        "Son qiymətləndirmə tarixində vəziyyət və növbəti yenidən baxış tarixi",
+        "Tələbdəki dəyişikliklər barədə qeydlər"
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Beş addımda qurun",
+     "blocks": [
+      {
+       "ol": [
+        "Əhatə dairəsini müəyyən edin: obyektləriniz, fəaliyyətləriniz, proseslər, həmçinin risk qiymətləndirməsindən təhlükə və aspektlər. Tələblər şirkətə yox, bunlara bağlanır.",
+        "Mənbələri sadalayın: əmək və əməyin mühafizəsi qanunvericiliyi, yanğın təhlükəsizliyi, ekoloji və tullantı qaydaları, icazə və lisenziyalar, yerli orqanların qaydaları, sahə kodeksləri və müştəri tələbləri. Azərbaycanda aktual mətnləri köhnə surətlərdən yox, rəsmi hüquqi portal e-qanun.az-dan yoxlayın.",
+        "Hər tələbi sadə dillə yazın və təsir etdiyi fəaliyyətlə əlaqələndirin.",
+        "Hər sətir üçün məsul şəxs təyin edin və uyğunluğu göstərən sübutu qeyd edin.",
+        "Uyğunluğu ildə ən azı bir dəfə və hər əhəmiyyətli dəyişiklikdən sonra qiymətləndirin, nəticəni qeyd edin və hər uyğunsuzluq üçün düzəldici tədbir açın."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Aktual saxlayın",
+     "blocks": [
+      {
+       "p": "İki il əvvəl düzgün olan reyestr auditdən keçmir. Dəyişiklikləri qrafik üzrə, məsələn ayda bir dəfə yoxlayan bir adam təyin edin və yenidən baxış səbəblərini müəyyən edin: yeni fəaliyyət və ya obyekt, yeni müqavilə, yeni norma, insident və ya audit qeydi."
+      },
+      {
+       "p": "Təsirlənən adamları məlumatlandırın. Bənd 6.1.3 nələrin çatdırılmalı olduğunu müəyyən etməyi tələb edir, ona görə hər mühüm dəyişiklik barədə kimin xəbərdar edildiyini qeyd edin."
+      }
+     ]
+    },
+    {
+     "h": "Auditorların ən çox tapdığı səhvlər",
+     "blocks": [
+      {
+       "ul": [
+        "Tətbiq olunan tələblər əvəzinə qanunların tam köçürülməsi",
+        "Məsul şəxs yoxdur, ona görə sətri heç kim yoxlamır",
+        "Arxasında sübut olmayan «uyğundur» statusu",
+        "Yenidən baxış tarixi yoxdur və ya köhnədir",
+        "Müştəri və müqavilə tələbləri yoxdur",
+        "Keyfiyyət, əməyin mühafizəsi və ekologiya tələbləri müxtəlif tarixli ayrı siyahılarda aparılır"
+       ]
+      },
+      {
+       "p": "Hazır hüquqi uyğunluq reyestri QHSE Expert-in ISO 45001 şablon dəstinə daxildir və obyektlərinizə uyğunlaşdırıla bilər."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Hüquqi tələblər reyestri məcburidir?",
+     "a": "ISO 45001 və ISO 14001 reyestri adlandırmır, lakin bənd 6.1.3 tələbləri müəyyən etməyi, bənd 9.1.2 isə uyğunluğu qiymətləndirməyi və nəticə qeydlərini saxlamağı tələb edir. Reyestr bunu auditora göstərmək üçün adi yoldur."
+    },
+    {
+     "q": "Nə qədər tez-tez yenidən baxmaq lazımdır?",
+     "a": "Ən azı ildə bir dəfə, rəhbərliyin təhlili zamanı və fəaliyyət, obyekt, müqavilə və ya normalarda hər dəyişiklikdən sonra. Bir çox şirkət qanunvericilik dəyişikliklərini ayda bir də yoxlayır."
+    },
+    {
+     "q": "Reyestrə kim cavabdeh olmalıdır?",
+     "a": "Sənədi bir koordinator aktual saxlayır, lakin hər sətrin praktikada tələbə cavabdeh olan məsul şəxsi olmalıdır: sahə rəhbəri, texniki xidmət rəhbəri və ya kadrlar şöbəsi."
+    }
+   ]
+  }
  },
  "ltifr-and-trir-formulas-worked-examples-and-how-to-use-them": {
   "updated": "2026-12-18",
@@ -2652,7 +2842,165 @@
     "q": "Do near misses count in TRIR?",
     "a": "No. A near miss is not an injury. Track near misses separately as a leading indicator."
    }
-  ]
+  ],
+  "ru": {
+   "sections": [
+    {
+     "h": "Формулы",
+     "blocks": [
+      {
+       "ul": [
+        "LTIFR = травмы с потерей рабочего времени x 1 000 000 / отработанные часы",
+        "TRIR = регистрируемые случаи x 200 000 / отработанные часы (смертельные, с потерей времени, с ограничением работы и с медицинским лечением)",
+        "Коэффициент тяжести = потерянные дни x 1 000 000 / отработанные часы"
+       ]
+      },
+      {
+       "p": "Некоторые заказчики используют базу 1 000 000 часов для TRIR, а некоторые 200 000 для LTIFR. Всегда пишите базу рядом с числом и используйте ту, которую просит заказчик."
+      }
+     ]
+    },
+    {
+     "h": "Примеры расчёта",
+     "blocks": [
+      {
+       "p": "LTIFR: подрядчик за год фиксирует 3 травмы с потерей рабочего времени при 1 200 000 отработанных часах. 3 x 1 000 000 / 1 200 000 = 2,5."
+      },
+      {
+       "p": "TRIR: на площадке 7 регистрируемых случаев при 600 000 отработанных часах. 7 x 200 000 / 600 000 = 2,33."
+      }
+     ]
+    },
+    {
+     "h": "Правильно считайте часы",
+     "blocks": [
+      {
+       "ul": [
+        "Берите фактически отработанные часы, а не оплаченные или договорные, и применяйте один метод каждый месяц",
+        "Включайте своих сотрудников и субподрядчиков, работающих под вашим управлением",
+        "Для всех показателей одного отчёта используйте одни и те же часы",
+        "Если часы оценены по численности, укажите это и принятое допущение"
+       ]
+      },
+      {
+       "p": "Травма с потерей рабочего времени — обычно связанная с работой травма, после которой человек не может выйти на работу в следующий плановый день или смену. Определения различаются у заказчиков и в странах, поэтому записывайте, какое определение вы применили."
+      }
+     ]
+    },
+    {
+     "h": "Какой показатель считается хорошим",
+     "blocks": [
+      {
+       "p": "Единого хорошего числа нет. Сравнивайте показатель только с тем же определением и базой, лучше всего с целью заказчика или данными вашей отрасли. Ноль при очень малом числе часов мало что значит, поэтому смотрите на тренд за год и на часы за ним."
+      }
+     ]
+    },
+    {
+     "h": "Добавьте опережающие показатели",
+     "blocks": [
+      {
+       "p": "Показатели травматизма смотрят назад. Добавьте те, что меняются раньше: сообщения о происшествиях без последствий, выполнение инспекций по плану, прохождение обучения и вовремя закрытые корректирующие действия. Рост числа сообщений о происшествиях без последствий при снижении травм обычно хороший признак."
+      },
+      {
+       "p": "Бесплатный калькулятор HSE KPI от QHSE Expert на qhseexpert.com/hse-kpi/ считает LTIFR, TRIR, коэффициент тяжести, выполнение обучения и инспекций по вашим месячным данным."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "В чём разница между LTIFR и TRIR?",
+     "a": "LTIFR учитывает только травмы с потерей рабочего времени. TRIR учитывает все регистрируемые случаи, включая ограничение работы и медицинское лечение сверх первой помощи. Поэтому TRIR за тот же период всегда не меньше LTIFR."
+    },
+    {
+     "q": "Почему 200 000 часов?",
+     "a": "Это 100 работников на полной ставке за год при 40 часах в неделю и 50 неделях. Эта база используется в американских показателях OSHA. Многие международные заказчики используют 1 000 000 часов."
+    },
+    {
+     "q": "Учитываются ли происшествия без последствий в TRIR?",
+     "a": "Нет. Это не травма. Ведите их отдельно как опережающий показатель."
+    }
+   ]
+  },
+  "az": {
+   "sections": [
+    {
+     "h": "Düsturlar",
+     "blocks": [
+      {
+       "ul": [
+        "LTIFR = itirilmiş iş vaxtı ilə xəsarətlər x 1 000 000 / işlənmiş saat",
+        "TRIR = qeydə alınan hadisələr x 200 000 / işlənmiş saat (ölümlü, iş vaxtı itkili, işin məhdudlaşdırıldığı və tibbi müalicə halları)",
+        "Ağırlıq əmsalı = itirilmiş günlər x 1 000 000 / işlənmiş saat"
+       ]
+      },
+      {
+       "p": "Bəzi müştərilər TRIR üçün 1 000 000 saat, bəziləri isə LTIFR üçün 200 000 saat bazasından istifadə edir. Bazanı həmişə rəqəmin yanında yazın və müştərinin istədiyini tətbiq edin."
+      }
+     ]
+    },
+    {
+     "h": "Hesablama nümunələri",
+     "blocks": [
+      {
+       "p": "LTIFR: podratçı il ərzində 1 200 000 işlənmiş saatda iş vaxtı itkili 3 xəsarət qeydə alır. 3 x 1 000 000 / 1 200 000 = 2,5."
+      },
+      {
+       "p": "TRIR: obyektdə 600 000 işlənmiş saatda 7 qeydə alınan hadisə var. 7 x 200 000 / 600 000 = 2,33."
+      }
+     ]
+    },
+    {
+     "h": "Saatları düzgün sayın",
+     "blocks": [
+      {
+       "ul": [
+        "Ödənilmiş və ya müqavilə saatlarını yox, faktiki işlənmiş saatları götürün və hər ay eyni metoddan istifadə edin",
+        "Öz işçilərinizi və nəzarətiniz altında işləyən alt podratçıları daxil edin",
+        "Bir hesabatdakı bütün göstəricilər üçün eyni saatlardan istifadə edin",
+        "Saatlar işçi sayından təxmin edilibsə, bunu və fərziyyəni qeyd edin"
+       ]
+      },
+      {
+       "p": "İş vaxtı itkili xəsarət adətən işlə bağlı xəsarətdir və ondan sonra adam növbəti planlı gün və ya növbədə işə çıxa bilmir. Anlayışlar müştərilər və ölkələr arasında fərqlənir, ona görə tətbiq etdiyiniz anlayışı yazın."
+      }
+     ]
+    },
+    {
+     "h": "Yaxşı göstərici necədir",
+     "blocks": [
+      {
+       "p": "Vahid yaxşı rəqəm yoxdur. Göstəricinizi yalnız eyni anlayış və baza ilə müqayisə edin, ən yaxşısı müştərinin hədəfi və ya öz sahənizin məlumatı ilə. Çox az saatda sıfır az şey ifadə edir, ona görə bir illik trendə və onun arxasındakı saatlara baxın."
+      }
+     ]
+    },
+    {
+     "h": "Öncədən xəbər verən göstəricilər əlavə edin",
+     "blocks": [
+      {
+       "p": "Xəsarət göstəriciləri geriyə baxır. Daha əvvəl dəyişənləri əlavə edin: nəticəsiz hadisə bildirişləri, plan üzrə yerinə yetirilən yoxlamalar, təlimin tamamlanması və vaxtında bağlanan düzəldici tədbirlər. Xəsarətlər azalarkən nəticəsiz hadisə bildirişlərinin artması adətən sağlam əlamətdir."
+      },
+      {
+       "p": "QHSE Expert-in qhseexpert.com/hse-kpi/ ünvanındakı pulsuz HSE KPI kalkulyatoru aylıq məlumatlarınızdan LTIFR, TRIR, ağırlıq əmsalı, təlim və yoxlamaların tamamlanmasını hesablayır."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "LTIFR ilə TRIR arasında fərq nədir?",
+     "a": "LTIFR yalnız iş vaxtı itkisinə səbəb olan xəsarətləri sayır. TRIR bütün qeydə alınan halları, o cümlədən işin məhdudlaşdırılmasını və ilk yardımdan artıq tibbi müalicəni sayır. Ona görə eyni dövr üçün TRIR həmişə LTIFR-dən az olmur."
+    },
+    {
+     "q": "Niyə 200 000 saat?",
+     "a": "Bu, həftədə 40 saat və ildə 50 həftə işləyən 100 tam ştatlı işçinin illik saatıdır. ABŞ OSHA göstəricilərində bu baza işlənir. Bir çox beynəlxalq müştəri 1 000 000 saatdan istifadə edir."
+    },
+    {
+     "q": "Nəticəsiz hadisələr TRIR-ə daxildirmi?",
+     "a": "Xeyr. Bu xəsarət deyil. Onları öncədən xəbər verən göstərici kimi ayrıca aparın."
+    }
+   ]
+  }
  },
  "contractor-hse-pre-qualification-what-to-put-in-your-bid-package": {
   "updated": "2026-12-18",
@@ -2722,7 +3070,145 @@
     "q": "Should we include near miss data?",
     "a": "Yes, if you have it. It shows that you report and learn, and many questionnaires score it."
    }
-  ]
+  ],
+  "ru": {
+   "sections": [
+    {
+     "h": "Что обычно запрашивают",
+     "blocks": [
+      {
+       "ul": [
+        "Политика в области HSE, подписанная высшим руководством",
+        "Сертификат системы менеджмента (ISO 45001, ISO 9001, ISO 14001) или описание эквивалентной системы",
+        "Статистика травматизма за три года: отработанные часы, травмы с потерей времени, регистрируемые случаи, смертельные случаи, с LTIFR и TRIR",
+        "Структура службы HSE и резюме с сертификатами специалистов, предлагаемых на проект",
+        "Примеры оценок рисков и методик производства работ для похожих работ",
+        "Матрица обучения и записи о компетентности по ключевым ролям и опасным работам",
+        "Процедура расследования инцидентов и пример отчёта с корректирующими действиями",
+        "Процедура выбора и контроля субподрядчиков",
+        "Меры реагирования на чрезвычайные ситуации",
+        "Разрешения, лицензии, страховка и сертификаты проверки оборудования"
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Как отвечать хорошо",
+     "blocks": [
+      {
+       "ol": [
+        "Отвечайте точно на заданный вопрос и в заданном порядке, нумеруйте приложения в соответствии с вопросами.",
+        "К каждому утверждению прикладывайте доказательство: сертификат, запись, подписанную процедуру.",
+        "Следите за согласованностью цифр. Часы и число травм должны совпадать в анкете, таблице статистики и годовом отчёте.",
+        "Покажите мышление под проект: назовите основные опасности объёма работ и как вы будете их контролировать.",
+        "Держите пакет в постоянной папке и пересматривайте раз в квартал, чтобы каждая новая заявка начиналась с актуальных документов."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Почему пакеты отклоняют",
+     "blocks": [
+      {
+       "ul": [
+        "Нет или неполная статистика травматизма",
+        "Просроченные сертификаты",
+        "Типовые процедуры с названием другой компании",
+        "Нет оценки рисков под конкретную площадку",
+        "Специалисты HSE без нужного опыта или сертификатов",
+        "Ответы, которые не соответствуют вопросам"
+       ]
+      },
+      {
+       "p": "QHSE Expert готовит пакеты HSE и качества для тендеров, включая планы HSE, методики производства работ, оценки рисков и планы инспекций и испытаний (ITP), на основе международного проектного опыта."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Что делать, если нет сертификата ISO 45001?",
+     "a": "Многие заказчики принимают документированную и внедрённую систему без сертификата, но проверят доказательства. Подготовьте политику, оценки рисков, записи об обучении и результаты аудитов и прямо укажите, что система не сертифицирована."
+    },
+    {
+     "q": "Статистика за сколько лет нужна?",
+     "a": "Обычно просят три года. Если компания моложе, дайте данные за имеющиеся годы и объясните."
+    },
+    {
+     "q": "Нужно ли включать данные о происшествиях без последствий?",
+     "a": "Да, если они у вас есть. Это показывает, что вы сообщаете о событиях и делаете выводы, и многие анкеты оценивают это баллами."
+    }
+   ]
+  },
+  "az": {
+   "sections": [
+    {
+     "h": "Adətən nələr istənilir",
+     "blocks": [
+      {
+       "ul": [
+        "Yüksək rəhbərlik tərəfindən imzalanmış SƏTƏM siyasəti",
+        "İdarəetmə sistemi sertifikatı (ISO 45001, ISO 9001, ISO 14001) və ya ekvivalent sistemin təsviri",
+        "Son üç ilin xəsarət statistikası: işlənmiş saatlar, iş vaxtı itkili xəsarətlər, qeydə alınan hadisələr, ölümlü hallar, LTIFR və TRIR ilə",
+        "SƏTƏM strukturu və layihə üçün təklif olunan mütəxəssislərin sertifikatlı CV-ləri",
+        "Oxşar işlər üçün risk qiymətləndirməsi və iş icrası metodikası nümunələri",
+        "Əsas rollar və yüksək riskli işlər üzrə təlim matrisi və səriştə qeydləri",
+        "İnsidentlərin araşdırılması prosedurası və düzəldici tədbirləri olan hesabat nümunəsi",
+        "Alt podratçıların seçilməsi və nəzarət prosedurası",
+        "Fövqəladə hallara reaksiya tədbirləri",
+        "İcazələr, lisenziyalar, sığorta və avadanlıq yoxlama sertifikatları"
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Necə yaxşı cavab vermək olar",
+     "blocks": [
+      {
+       "ol": [
+        "Verilən suala dəqiq və verilən ardıcıllıqla cavab verin, əlavələri suallara uyğun nömrələyin.",
+        "Hər iddiaya sübut əlavə edin: sertifikat, qeyd, imzalanmış prosedur.",
+        "Rəqəmləri uyğun saxlayın. Saatlar və xəsarət sayı anketdə, statistika cədvəlində və illik hesabatda üst-üstə düşməlidir.",
+        "Layihəyə xas düşüncə göstərin: iş həcminin əsas təhlükələrini və onları necə idarə edəcəyinizi yazın.",
+        "Paketi daimi qovluqda saxlayın və rüblük yenidən baxın ki, hər yeni müraciət aktual sənədlərlə başlasın."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Paketlər niyə rədd edilir",
+     "blocks": [
+      {
+       "ul": [
+        "Xəsarət statistikası yoxdur və ya natamamdır",
+        "Vaxtı keçmiş sertifikatlar",
+        "Başqa şirkətin adı qalmış ümumi prosedurlar",
+        "Konkret obyekt üzrə risk qiymətləndirməsi yoxdur",
+        "Müvafiq təcrübəsi və ya sertifikatı olmayan SƏTƏM işçiləri",
+        "Suallara uyğun olmayan cavablar"
+       ]
+      },
+      {
+       "p": "QHSE Expert beynəlxalq layihə təcrübəsinə əsaslanaraq tenderlər üçün SƏTƏM və keyfiyyət paketləri, o cümlədən SƏTƏM planları, iş icrası metodikaları, risk qiymətləndirmələri və yoxlama və sınaq planları (ITP) hazırlayır."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "ISO 45001 sertifikatımız yoxdursa nə etməli?",
+     "a": "Bir çox müştəri sertifikatsız, sənədləşdirilmiş və tətbiq olunan sistemi qəbul edir, lakin sübutları yoxlayacaq. Siyasəti, risk qiymətləndirmələrini, təlim qeydlərini və audit nəticələrini hazırlayın və sistemin sertifikatsız olduğunu açıq yazın."
+    },
+    {
+     "q": "Neçə illik statistika lazımdır?",
+     "a": "Adətən üç il istənilir. Şirkət daha yenidirsə, olan illəri verin və izah edin."
+    },
+    {
+     "q": "Nəticəsiz hadisə məlumatlarını daxil etmək lazımdırmı?",
+     "a": "Bəli, varsa. Bu, hadisələri bildirdiyinizi və nəticə çıxardığınızı göstərir və bir çox anket bunu bal ilə qiymətləndirir."
+    }
+   ]
+  }
  },
  "management-of-change-moc-a-simple-procedure-and-form": {
   "updated": "2026-12-18",
@@ -2794,7 +3280,149 @@
     "q": "How long can a temporary change last?",
     "a": "Set a fixed end date at approval, for example 30 or 90 days. At the end date the change is either removed or re-approved as permanent."
    }
-  ]
+  ],
+  "ru": {
+   "sections": [
+    {
+     "h": "Что говорят стандарты",
+     "blocks": [
+      {
+       "p": "ISO 45001, п. 8.1.3, охватывает новые продукты, услуги и процессы, изменения правовых требований, изменения знаний и технологий, а также изменения рабочих процессов, процедур, оборудования, организационной структуры и штата. ISO 9001, п. 6.3, требует планировать изменения в системе менеджмента, а ISO 14001, п. 8.1, — управлять запланированными изменениями и анализировать последствия непреднамеренных."
+      }
+     ]
+    },
+    {
+     "h": "Процедура из шести шагов",
+     "blocks": [
+      {
+       "ol": [
+        "Запрос: любой сотрудник может подать запрос на изменение с описанием, что меняется, где и когда.",
+        "Классификация: постоянное или временное (с датой окончания), низкий, средний или высокий риск.",
+        "Оценка: обновите или составьте оценку рисков, проверьте правовые требования и потребность в компетенциях.",
+        "Утверждение: подписывают владелец процесса и представитель HSE, изменения с высоким риском идут к руководителю.",
+        "Внедрение: обновите документы, проинструктируйте и обучите затронутых людей, обеспечьте оборудование, СИЗ и разрешения.",
+        "Проверка и закрытие: перед запуском проверьте на месте, что меры управления на месте, затем закройте запрос и обновите записи."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Что должно быть в форме",
+     "blocks": [
+      {
+       "ul": [
+        "Номер изменения, дата и инициатор",
+        "Описание, место и причина",
+        "Постоянное или временное, с датой окончания",
+        "Опасности и риски с мерами управления",
+        "Документы, обучение и оборудование для обновления",
+        "Утверждения с именами и датами",
+        "Результат проверки перед запуском и дата закрытия"
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Ошибки, которые находят аудиторы",
+     "blocks": [
+      {
+       "ul": [
+        "Временные изменения, которые никогда не заканчиваются",
+        "Изменения сначала сделаны, потом оформлены",
+        "Нет связи с реестром рисков",
+        "Затронутых людей не информировали",
+        "Форма без проверки перед запуском"
+       ]
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Нужен ли полный MOC для каждого изменения?",
+     "a": "Нет. Задайте порог. Замена «один в один» может быть исключена, а новое оборудование, новые материалы, новые подрядчики и изменения аварийных мер всегда должны проходить процесс."
+    },
+    {
+     "q": "Кто утверждает изменение?",
+     "a": "Владелец затронутого процесса вместе с представителем HSE. Изменения с высоким риском утверждает руководитель с полномочиями по этому риску."
+    },
+    {
+     "q": "Как долго может действовать временное изменение?",
+     "a": "Установите фиксированную дату окончания при утверждении, например 30 или 90 дней. К этой дате изменение либо отменяют, либо повторно утверждают как постоянное."
+    }
+   ]
+  },
+  "az": {
+   "sections": [
+    {
+     "h": "Standartlar nə deyir",
+     "blocks": [
+      {
+       "p": "ISO 45001, bənd 8.1.3, yeni məhsul, xidmət və prosesləri, hüquqi tələblərdəki dəyişiklikləri, bilik və texnologiyadakı dəyişiklikləri, həmçinin iş proseslərində, prosedurlarda, avadanlıqda, təşkilati strukturda və ştatda dəyişiklikləri əhatə edir. ISO 9001, bənd 6.3, idarəetmə sistemindəki dəyişikliklərin planlaşdırılmasını, ISO 14001, bənd 8.1, isə planlı dəyişikliklərə nəzarəti və nəzərdə tutulmamış dəyişikliklərin nəticələrinin təhlilini tələb edir."
+      }
+     ]
+    },
+    {
+     "h": "Altı addımlı prosedur",
+     "blocks": [
+      {
+       "ol": [
+        "Sorğu: hər kəs nəyin, harada və nə vaxt dəyişdiyini təsvir edən dəyişiklik sorğusu verə bilər.",
+        "Təsnifat: daimi və ya müvəqqəti (bitmə tarixi ilə), aşağı, orta və ya yüksək risk.",
+        "Qiymətləndirmə: risk qiymətləndirməsini yeniləyin və ya yazın, hüquqi tələbləri və səriştə ehtiyacını yoxlayın.",
+        "Təsdiq: proses sahibi və SƏTƏM nümayəndəsi imzalayır, yüksək riskli dəyişikliklər rəhbərə gedir.",
+        "Tətbiq: sənədləri yeniləyin, təsirlənən adamları məlumatlandırın və öyrədin, avadanlıq, fərdi mühafizə vasitələri və icazələri təmin edin.",
+        "Yoxlama və bağlama: işə başlamazdan əvvəl nəzarət tədbirlərinin yerində olduğunu yoxlayın, sonra sorğunu bağlayın və qeydləri yeniləyin."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Formada nələr olmalıdır",
+     "blocks": [
+      {
+       "ul": [
+        "Dəyişiklik nömrəsi, tarix və sorğu verən",
+        "Təsvir, yer və səbəb",
+        "Daimi və ya müvəqqəti, bitmə tarixi ilə",
+        "Təhlükələr və risklər, nəzarət tədbirləri ilə",
+        "Yenilənməli sənədlər, təlim və avadanlıq",
+        "Adlar və tarixlərlə təsdiqlər",
+        "İşə başlamazdan əvvəl yoxlama nəticəsi və bağlanma tarixi"
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Auditorların tapdığı səhvlər",
+     "blocks": [
+      {
+       "ul": [
+        "Heç vaxt bitməyən müvəqqəti dəyişikliklər",
+        "Dəyişiklik əvvəl edilir, sonra rəsmiləşdirilir",
+        "Risk reyestri ilə əlaqə yoxdur",
+        "Təsirlənən adamlar məlumatlandırılmayıb",
+        "İşə başlamazdan əvvəl yoxlaması olmayan forma"
+       ]
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Hər dəyişiklik üçün tam MOC lazımdırmı?",
+     "a": "Xeyr. Hədd müəyyən edin. Eynisi ilə əvəzetmə istisna ola bilər, yeni avadanlıq, yeni materiallar, yeni podratçılar və təcili tədbirlərdəki dəyişikliklər isə həmişə prosesdən keçməlidir."
+    },
+    {
+     "q": "Dəyişikliyi kim təsdiq edir?",
+     "a": "Təsirlənən prosesin sahibi SƏTƏM nümayəndəsi ilə birlikdə. Yüksək riskli dəyişiklikləri bu risk üzərində səlahiyyəti olan rəhbər təsdiq edir."
+    },
+    {
+     "q": "Müvəqqəti dəyişiklik nə qədər davam edə bilər?",
+     "a": "Təsdiq zamanı sabit bitmə tarixi qoyun, məsələn 30 və ya 90 gün. Həmin tarixdə dəyişiklik ya ləğv edilir, ya da daimi kimi yenidən təsdiq olunur."
+    }
+   ]
+  }
  },
  "iso-14001-environmental-aspects-and-impacts-register-how-to-build-one": {
   "updated": "2026-12-18",
@@ -2869,6 +3497,154 @@
     "q": "Do I need to consider suppliers?",
     "a": "Yes, where you can influence them. ISO 14001 asks you to take a life cycle perspective, including purchased goods and outsourced processes."
    }
-  ]
+  ],
+  "ru": {
+   "sections": [
+    {
+     "h": "Что требует п. 6.1.2",
+     "blocks": [
+      {
+       "p": "Вы определяете экологические аспекты деятельности, продукции и услуг, которые можете контролировать и на которые можете влиять, с позиции жизненного цикла, и их воздействия. Вы учитываете изменения, ненормальные условия и обоснованно предсказуемые аварийные ситуации. Вы задаёте критерии, по ним определяете значимые аспекты и доводите их до сведения внутри организации."
+      }
+     ]
+    },
+    {
+     "h": "Какие колонки использовать",
+     "blocks": [
+      {
+       "ul": [
+        "Деятельность или процесс и место",
+        "Аспект (например, расход дизельного топлива, отработанное масло, пыль, шум, сточные воды)",
+        "Воздействие (например, истощение ресурсов, загрязнение почвы, загрязнение воздуха)",
+        "Условие: нормальное, ненормальное или аварийное",
+        "Тяжесть и вероятность или частота, каждая с баллом",
+        "Итоговый балл значимости и чёткое «значим: да или нет»",
+        "Существующие меры управления и дальнейшие действия",
+        "Связанное правовое требование"
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Пять шагов",
+     "blocks": [
+      {
+       "ol": [
+        "Перечислите виды деятельности по процессам: приёмка, производство, сварка, покраска, обслуживание, офисы, транспорт и склад.",
+        "Для каждого вида деятельности запишите аспекты в каждом условии, включая пуск, остановку и аварии.",
+        "Свяжите каждый аспект с его воздействием простыми словами.",
+        "Оценивайте по фиксированным критериям, чтобы два человека оценили один аспект одинаково, и задайте порог значимости.",
+        "Пересматривайте не реже раза в год и при изменении процессов, материалов или норм."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Ошибки, которые находят аудиторы",
+     "blocks": [
+      {
+       "ul": [
+        "Перечислены только нормальные условия, без ненормальных и аварийных",
+        "Аспекты и воздействия смешаны в одной колонке",
+        "Нет критериев или критериями никто не пользуется",
+        "У значимых аспектов нет мер управления и целей",
+        "Реестр не обновлён после изменения процесса"
+       ]
+      },
+      {
+       "p": "Комплект шаблонов QHSE Expert по ISO 45001 включает экологические элементы ISO 14001, их можно адаптировать."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "В чём разница между аспектом и воздействием?",
+     "a": "Аспект — элемент вашей деятельности, взаимодействующий с окружающей средой, например отработанное масло. Воздействие — результирующее изменение, например загрязнение почвы."
+    },
+    {
+     "q": "Сколько должно быть значимых аспектов?",
+     "a": "Фиксированного числа нет. Если значимо всё, система не может сфокусироваться, а если ничего, критерии, вероятно, слишком слабые."
+    },
+    {
+     "q": "Нужно ли учитывать поставщиков?",
+     "a": "Да, там, где вы можете на них влиять. ISO 14001 требует рассматривать жизненный цикл, включая закупаемые товары и переданные на аутсорсинг процессы."
+    }
+   ]
+  },
+  "az": {
+   "sections": [
+    {
+     "h": "Bənd 6.1.2 nə tələb edir",
+     "blocks": [
+      {
+       "p": "Fəaliyyətlərinizin, məhsul və xidmətlərinizin nəzarət edə biləcəyiniz və təsir göstərə biləcəyiniz ekoloji aspektlərini, həyat dövrü baxımından, onların təsirləri ilə birlikdə müəyyən edirsiniz. Dəyişikliyi, qeyri-normal şəraiti və əsaslı şəkildə gözlənilən fövqəladə halları nəzərə alırsınız. Meyarlar müəyyən edir, onlarla əhəmiyyətli aspektləri seçir və onları təşkilat daxilində çatdırırsınız."
+      }
+     ]
+    },
+    {
+     "h": "Hansı sütunlardan istifadə etməli",
+     "blocks": [
+      {
+       "ul": [
+        "Fəaliyyət və ya proses və yer",
+        "Aspekt (məsələn, dizel yanacaq sərfi, işlənmiş yağ, toz, səs-küy, çirkab su)",
+        "Təsir (məsələn, resursların tükənməsi, torpağın çirklənməsi, havanın çirklənməsi)",
+        "Şərait: normal, qeyri-normal və ya fövqəladə",
+        "Ağırlıq və ehtimal və ya tezlik, hər biri balla",
+        "Əhəmiyyətlilik balı və aydın «əhəmiyyətlidir: bəli və ya xeyr»",
+        "Mövcud nəzarət tədbirləri və əlavə fəaliyyətlər",
+        "Əlaqəli hüquqi tələb"
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Beş addım",
+     "blocks": [
+      {
+       "ol": [
+        "Fəaliyyətləri proseslər üzrə sadalayın: qəbul, istehsal, qaynaq, boyama, texniki xidmət, ofislər, nəqliyyat və anbar.",
+        "Hər fəaliyyət üçün hər şəraitdə aspektləri, o cümlədən işə salma, dayandırma və qəzaları yazın.",
+        "Hər aspekti təsiri ilə sadə dillə əlaqələndirin.",
+        "Sabit meyarlarla qiymətləndirin ki, iki nəfər eyni aspekti eyni cür qiymətləndirsin və əhəmiyyətlilik həddini müəyyən edin.",
+        "Ən azı ildə bir dəfə və proses, material və ya normalar dəyişdikdə yenidən baxın."
+       ]
+      }
+     ]
+    },
+    {
+     "h": "Auditorların tapdığı səhvlər",
+     "blocks": [
+      {
+       "ul": [
+        "Yalnız normal şərait sadalanıb, qeyri-normal və fövqəladə yoxdur",
+        "Aspekt və təsirlər bir sütunda qarışdırılıb",
+        "Meyarlar yoxdur və ya onlardan heç kim istifadə etmir",
+        "Əhəmiyyətli aspektlərin nəzarət tədbirləri və məqsədləri yoxdur",
+        "Proses dəyişikliyindən sonra reyestr yenilənməyib"
+       ]
+      },
+      {
+       "p": "QHSE Expert-in ISO 45001 şablon dəstinə ISO 14001 ekoloji elementləri daxildir və uyğunlaşdırıla bilər."
+      }
+     ]
+    }
+   ],
+   "faq": [
+    {
+     "q": "Aspekt ilə təsir arasında fərq nədir?",
+     "a": "Aspekt fəaliyyətinizin ətraf mühitlə qarşılıqlı əlaqədə olan elementidir, məsələn işlənmiş yağ. Təsir onun nəticəsində yaranan dəyişiklikdir, məsələn torpağın çirklənməsi."
+    },
+    {
+     "q": "Neçə əhəmiyyətli aspekt olmalıdır?",
+     "a": "Sabit say yoxdur. Hər şey əhəmiyyətlidirsə, sistem fokuslana bilmir, heç nə yoxdursa meyarlar çox güman ki, zəifdir."
+    },
+    {
+     "q": "Təchizatçıları nəzərə almaq lazımdırmı?",
+     "a": "Bəli, onlara təsir göstərə bildiyiniz yerdə. ISO 14001 həyat dövrü baxımını, o cümlədən alınan mallar və kənara verilmiş prosesləri nəzərə almağı tələb edir."
+    }
+   ]
+  }
  }
 }
