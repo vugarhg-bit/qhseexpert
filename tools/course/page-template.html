@@ -54,6 +54,8 @@ main.app{max-width:1200px;margin:auto;padding:28px 16px 60px}
 .cert .row{display:flex;justify-content:space-between;gap:20px;font-size:clamp(11px,1.4vw,15px);color:var(--mute);flex-wrap:wrap}
 .cert .sig{border-top:1px solid var(--ink);padding-top:6px;min-width:40%}
 .muted{color:var(--mute);font-size:14px}
+.fine{color:var(--mute);font-size:11.5px;line-height:1.45;margin:8px 0 0}.fine a{color:inherit;text-decoration:underline}
+.consent{margin:14px 0 4px}.consent label{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.45;color:var(--ink);cursor:pointer}.consent input{width:20px;height:20px;flex:none;margin:1px 0 0}.consent a{color:var(--navy);text-decoration:underline}
 .warn{background:#FFF6E5;border-left:5px solid var(--amb);padding:12px 16px;border-radius:8px;font-size:15px}
 @media print{body.app *{visibility:hidden}#certwrap,#certwrap *{visibility:visible}#certwrap{position:absolute;left:0;top:0;width:100%}.cert{margin:0;max-width:none;border-width:10px}@page{size:A4 landscape;margin:8mm}}
 /* deck styles, scoped */
@@ -72,12 +74,13 @@ __DECKCSS__
 <script src="/assets/qrcode.js"></script><script src="/assets/cert.js"></script><script src="/assets/exam-log.js"></script>
 </head>
 <body class="app">
-<header class="top"><div class="w"><b>QHSE Expert · Training</b><a href="/">Website</a><a href="/verify/">Verify a certificate</a>__LANGS__</div></header>
+<header class="top"><div class="w"><b>QHSE Expert · Training</b><a href="/">Website</a><a href="/verify/">Verify a certificate</a><a href="/terms/training/">Training Terms</a>__LANGS__</div></header>
 <main class="app">
 <div class="intro">
 <span class="pill">Online course</span><span class="pill a">__STATUS__</span>
 <h1>__TITLE__</h1>
 <p>Course __CODE__ · __NS__ slides in __NP__ parts · final exam of 20 questions, pass mark 80% · course and exam free · numbered certificate after registration ($20), verifiable online.</p>
+<p class="fine">Certificate of Completion issued by QHSE Expert. It is not an accredited, regulatory or government-recognised qualification, and it does not replace training, licences, permits or competence checks required by local law, a regulator or your client. See the <a href="/terms/training/">Training Terms</a>.</p>
 </div>
 <p class="rule"><b>RULE:</b> the exam opens only after you have studied every slide for its minimum time (about <span id="ruleMin"></span> min in total). “Next” stays locked until the time on the slide has passed; time counts only while this page is open on your screen. You cannot skip to the exam.</p>
 <p class="muted" id="examLock" style="font-weight:600"></p>
@@ -101,9 +104,10 @@ __DECKCSS__
 <div class="field"><label for="fname">Full name</label><input id="fname" autocomplete="name"></div>
 <div class="field"><label for="fcomp">Company (optional)</label><input id="fcomp" autocomplete="organization"></div>
 <div class="field"><label for="fmail">E-mail</label><input id="fmail" type="email" autocomplete="email"></div>
+<div class="consent"><label for="fterms"><input type="checkbox" id="fterms"><span>I have read and accept the <a href="/terms/training/" target="_blank" rel="noopener">Training Terms</a>. I understand that the certificate is a Certificate of Completion issued by QHSE Expert, not an accredited qualification, and that it does not replace training, licences or permits required by law or by my employer or client.</span></label></div>
 <button class="btn" id="begin">Start the exam</button>
 <p class="muted" id="startMsg"></p>
-<p class="muted" style="font-size:12.5px">Your name, company, e-mail and exam result are saved by QHSE Expert only to issue and verify certificates. They are never published or shared.</p>
+<p class="muted" style="font-size:12.5px">Your name, company, e-mail, exam result and your acceptance of the Training Terms (with date and time) are saved by QHSE Expert only to issue and verify certificates and to keep a record of this acceptance. They are not sold. Card payment is handled by the payment provider Polar. Certificate details (name, course, date, result) are shown to anyone who enters your certificate number on the verification page.</p>
 </div>
 <div id="examRun" hidden>
 <div class="timer"><span id="tleft">30:00</span><span id="answered">0 / 20 answered</span></div>
@@ -117,7 +121,7 @@ __DECKCSS__
 <script>
 const DATA = __COURSE__;
 const QB = JSON.parse(decodeURIComponent(escape(atob("__QB__"))));
-const PASS = 80, NQ = 20, MINUTES = 30;
+const PASS = 80, NQ = 20, MINUTES = 30, TERMS_VER = "TT-2026-12-18";
 const PLAN = __PLAN__;
 const store = {get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -175,10 +179,12 @@ document.getElementById("begin").onclick = () => {
   if (!allDone()) { document.getElementById("startMsg").textContent = "Please study every slide for the minimum time first."; return; }
   const name = document.getElementById("fname").value.trim(), mail = document.getElementById("fmail").value.trim();
   const msg = document.getElementById("startMsg");
+  if (!document.getElementById("fterms").checked) { msg.textContent = "Please tick the box to accept the Training Terms."; return; }
   if (name.length < 3 || !/^\S+@\S+\.\S+$/.test(mail)) { msg.textContent = "Please enter your full name and a valid e-mail."; return; }
   if (attempts() >= 2) { msg.textContent = "You have used both attempts. Contact QHSE Expert to arrange a new attempt."; return; }
   store.set("__SLUG__-attempts", attempts() + 1);
-  window.QELog && QELog("start", {code:"__CODE__", course:"__TITLE__", name, company:document.getElementById("fcomp").value.trim(), email:mail, attempt:attempts()});
+  store.set("__SLUG__-terms", {version: TERMS_VER, at: new Date().toISOString()});
+  window.QELog && QELog("start", {code:"__CODE__", course:"__TITLE__", name, company:document.getElementById("fcomp").value.trim(), email:mail, attempt:attempts(), terms:"accepted " + TERMS_VER});
   paper = [];
   for (const p in PLAN) paper.push(...shuffle(QB.filter(q => q.part == p)).slice(0, PLAN[p]));
   paper = shuffle(paper).map(q => { const idx = shuffle(q.o.map((_, i) => i)); return { q: q.q, o: idx.map(i => q.o[i]), a: idx.indexOf(q.a), why: q.why }; });
@@ -219,7 +225,7 @@ function finish(){
 <p class="muted">Optional: if the course was useful, you can leave an honest review of QHSE Expert on Google. <a class="btn n" target="_blank" rel="noopener" href="https://g.page/r/Cd93jQO4P0jpEBI/review">Leave a Google review</a></p>
 <p><a class="btn" id="payCert" href="https://buy.polar.sh/polar_cl_46Za8Eol7ecvgJxLEeXof999wjyDd2Zb5kFiA0l0bol?customer_email=${encodeURIComponent(mail)}" target="_blank" rel="noopener" data-cert="${esc(JSON.stringify({id,name,company:comp,email:mail,course:'__TITLE__',code:'__CODE__',date,score:pct+'%'}))}" onclick="return qePay(this,event)">Pay $20 and get my certificate</a></p>
 <div id="certwrap" class="unreg" oncontextmenu="return false">${QECert.html({course:"__TITLE__",code:"__CODE__",name,company:comp,pct:pct+"%",date,id,registered:false,lang:"__LANG__"})}</div>
-<p class="muted">This certificate confirms completion of a QHSE Expert awareness course. It is not an accredited qualification. It is valid only after paid registration; registered numbers can be checked at qhseexpert.com/verify.</p>`;
+<p class="muted">This certificate confirms completion of a QHSE Expert awareness course. It is not an accredited qualification. It is valid only after paid registration; registered numbers can be checked at qhseexpert.com/verify. It does not replace training, licences or permits required by law. The fee is paid under the <a href="/terms/training/">Training Terms</a> you accepted before the exam.</p>`;
   } else {
     done.innerHTML = `<p class="result" style="color:#d64545">Not passed — ${score} of ${NQ} (${pct}%)</p><p>The pass mark is ${PASS}%. Review the course and your answers below. ${attempts() < 2 ? "You have one more attempt." : "You have used both attempts; contact QHSE Expert to arrange a new attempt."}</p><p><button class="btn n" onclick="location.reload()">Back to the course</button></p>`;
   }

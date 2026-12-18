@@ -39,7 +39,7 @@
 .qc .det dd{margin:0;font-weight:800}
 .qc .qr{width:7.6cqw;height:7.6cqw;background:#fff;padding:.4cqw;border:1px solid #e6dcc4}
 .qc .qr svg,.qc .qr img{width:100%;height:100%;display:block}
-.qc .foot{position:absolute;left:0;right:0;bottom:8.2%;text-align:center;font:500 .95cqw Manrope,sans-serif;color:#8a8c92;letter-spacing:.04em}
+.qc .foot{position:absolute;left:0;right:0;bottom:8.2%;padding:0 9cqw;text-align:center;font:500 .85cqw/1.35 Manrope,sans-serif;color:#8a8c92;letter-spacing:.02em}
 .qc .qcok{color:#178a6b}
 .qc.unreg .wm{position:absolute;inset:-20%;z-index:5;pointer-events:none;display:flex;flex-wrap:wrap;align-content:center;justify-content:center;gap:3cqw 5cqw;transform:rotate(-24deg)}
 .qc.unreg .wm span{font:800 2.3cqw Manrope,sans-serif;letter-spacing:.14em;color:rgba(214,69,69,.3);white-space:nowrap}
@@ -126,8 +126,8 @@
   }
 
   var TX = {
-    ru: { cert: "Сертификат", of: "о прохождении курса", certify: "Настоящим подтверждается, что", done: "успешно прошёл(-ла) онлайн-курс", passed: "и сдал(-а) итоговый экзамен", score: "с результатом", course: "Курс", date: "Дата", no: "Сертификат №", status: "Статус", reg: "✓ Зарегистрирован", unreg: "Не зарегистрирован", wm: "НЕ ЗАРЕГИСТРИРОВАН · ПРОБНЫЙ ВАРИАНТ", foot: "Проверьте сертификат на qhseexpert.com/verify · Сертификат о прохождении ознакомительного курса QHSE Expert, не является аккредитованной квалификацией" },
-    az: { cert: "Sertifikat", of: "kursun başa çatdırılması haqqında", certify: "Bu sənəd təsdiq edir ki,", done: "onlayn təlim kursunu uğurla başa vurub", passed: "və yekun imtahanı keçib", score: "nəticə ilə", course: "Kurs", date: "Tarix", no: "Sertifikat №", status: "Status", reg: "✓ Qeydiyyatdan keçib", unreg: "Qeydiyyatdan keçməyib", wm: "QEYDİYYATSIZ · İLKİN GÖRÜNÜŞ", foot: "Sertifikatı qhseexpert.com/verify ünvanında yoxlayın · QHSE Expert maarifləndirmə kursunun tamamlanması sertifikatı, akkreditasiya olunmuş ixtisas deyil" }
+    ru: { cert: "Сертификат", of: "о прохождении курса", certify: "Настоящим подтверждается, что", done: "успешно прошёл(-ла) онлайн-курс", passed: "и сдал(-а) итоговый экзамен", score: "с результатом", course: "Курс", date: "Дата", no: "Сертификат №", status: "Статус", reg: "✓ Зарегистрирован", unreg: "Не зарегистрирован", wm: "НЕ ЗАРЕГИСТРИРОВАН · ПРОБНЫЙ ВАРИАНТ", foot: "Проверьте сертификат на qhseexpert.com/verify · Certificate of Completion, выдан QHSE Expert · не является аккредитованной, регуляторной или государственно признанной квалификацией" },
+    az: { cert: "Sertifikat", of: "kursun başa çatdırılması haqqında", certify: "Bu sənəd təsdiq edir ki,", done: "onlayn təlim kursunu uğurla başa vurub", passed: "və yekun imtahanı keçib", score: "nəticə ilə", course: "Kurs", date: "Tarix", no: "Sertifikat №", status: "Status", reg: "✓ Qeydiyyatdan keçib", unreg: "Qeydiyyatdan keçməyib", wm: "QEYDİYYATSIZ · İLKİN GÖRÜNÜŞ", foot: "Sertifikatı qhseexpert.com/verify ünvanında yoxlayın · Certificate of Completion, QHSE Expert tərəfindən verilib · akkreditasiya olunmuş, tənzimləyici və ya dövlət tərəfindən tanınan ixtisas deyil" }
   };
   window.QECert = {
     html: function (o) {
@@ -151,7 +151,7 @@
         '<div class="det detc"><div class="detr"><dl><dt>' + (X ? X.course : "Course") + '</dt><dd>' + esc(o.code || "") + "</dd><dt>" + (X ? X.date : "Date") + "</dt><dd>" + esc(o.date) + "</dd><dt>" + (X ? X.no : "Certificate No.") + "</dt><dd>" + esc(o.id) + "</dd><dt>" + (X ? X.status : "Status") + "</dt><dd>" +
         (o.registered ? '<span class="qcok">' + (X ? X.reg : "✓ Registered") + '</span>' : '<span style="color:#d64545">' + (X ? X.unreg : "Not registered") + '</span>') + "</dd></dl>" +
         (q ? '<div class="qr">' + q + "</div>" : "") + '</div><div class="bar">' + barcode(o.id) + "<small>" + esc(o.id) + "</small></div></div></div></div>" +
-        '<div class="foot">' + (X ? X.foot : "Verify this certificate at qhseexpert.com/verify · Certificate of Completion of a QHSE Expert awareness course, not an accredited qualification") + '</div>' +
+        '<div class="foot">' + (X ? X.foot : "Verify this certificate at qhseexpert.com/verify · Certificate of Completion issued by QHSE Expert · not an accredited, regulatory or government-recognised qualification") + '</div>' +
         wm + "</div>";
     }
   };
