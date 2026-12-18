@@ -169,15 +169,45 @@ export default {
       const existing = await env.LEADS.get(lockKey);
       if (existing) return;
       await env.LEADS.put(lockKey, new Date().toISOString(), { expirationTtl: 60 * 60 * 3 });
-      const regions = [
-        { country: "Saudi Arabia", query: "EPC oil gas engineering construction contractors companies Saudi Arabia official website projects" },
-        { country: "Qatar", query: "EPC oil gas industrial services engineering construction contractors Qatar official website" },
-        { country: "United Arab Emirates", query: "EPC oil gas offshore engineering construction contractors UAE official website projects" },
-        { country: "Oman", query: "EPC oil gas engineering construction industrial contractors Oman official website" }
+      // Work through geographic phases in order: countries around Azerbaijan,
+      // then the wider Middle East, then Europe. Three markets per weekday run.
+      const phases = [
+        { name: "near_azerbaijan", countries: [
+          "Georgia", "Armenia", "Turkey", "Russia", "Iran",
+          "Kazakhstan", "Turkmenistan", "Uzbekistan"
+        ]},
+        { name: "middle_east", countries: [
+          "Saudi Arabia", "United Arab Emirates", "Qatar", "Oman",
+          "Bahrain", "Kuwait", "Iraq", "Jordan", "Lebanon", "Israel",
+          "Egypt", "Yemen"
+        ]},
+        { name: "europe", countries: [
+          "United Kingdom", "Ireland", "Germany", "France", "Netherlands",
+          "Belgium", "Luxembourg", "Switzerland", "Austria", "Italy",
+          "Spain", "Portugal", "Greece", "Cyprus", "Malta", "Poland",
+          "Czechia", "Slovakia", "Hungary", "Romania", "Bulgaria",
+          "Croatia", "Slovenia", "Serbia", "Bosnia and Herzegovina",
+          "Montenegro", "Albania", "North Macedonia", "Kosovo",
+          "Moldova", "Ukraine", "Belarus", "Lithuania", "Latvia",
+          "Estonia", "Denmark", "Sweden", "Norway", "Finland",
+          "Iceland", "Luxembourg", "Monaco", "Andorra", "San Marino"
+        ]}
       ];
+      const cursorKey = "automation:geo-cursor";
+      const savedCursor = await env.LEADS.get(cursorKey, "json") || { phase: 0, index: 0 };
+      let phaseIndex = Math.max(0, Math.min(phases.length - 1, Number(savedCursor.phase) || 0));
+      let countryIndex = Math.max(0, Number(savedCursor.index) || 0);
+      const batch = [];
+      while (batch.length < 3 && phaseIndex < phases.length) {
+        const phase = phases[phaseIndex];
+        if (countryIndex >= phase.countries.length) { phaseIndex++; countryIndex = 0; continue; }
+        batch.push({ phase: phase.name, country: phase.countries[countryIndex++] });
+      }
+      const report = { startedAt: new Date().toISOString(), phase: batch[0]?.phase || "completed", countries: [], totalSaved: 0, errors: [] };
       const report = { startedAt: new Date().toISOString(), countries: [], totalSaved: 0, errors: [] };
-      for (const region of regions) {
+      for (const region of batch) {
         try {
+          const query = "EPC oil gas engineering construction industrial services companies " + region.country + " official website projects contracts";
           const req = new Request("https://internal/api/search", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
@@ -185,16 +215,19 @@ export default {
               industry: "EPC, Oil & Gas, engineering and industrial services",
               country: region.country,
               limit: 5,
-              query: region.query
+              query
             })
           });
           const result = await runSearch(req, env);
-          report.countries.push({ country: region.country, scanned: result.scannedDomains, saved: result.leads.length });
+          report.countries.push({ phase: region.phase, country: region.country, scanned: result.scannedDomains, saved: result.leads.length });
           report.totalSaved += result.leads.length;
         } catch (err) {
           report.errors.push({ country: region.country, error: clean(err?.message || "Search failed", 240) });
         }
       }
+      await env.LEADS.put(cursorKey, JSON.stringify({ phase: phaseIndex, index: countryIndex }));
+      report.nextPhase = phases[phaseIndex]?.name || "completed";
+      report.nextCountryIndex = countryIndex;
       report.completedAt = new Date().toISOString();
       await env.LEADS.put("automation:last-run", JSON.stringify(report));
       await env.LEADS.delete(lockKey);
