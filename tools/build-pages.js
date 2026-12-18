@@ -276,6 +276,7 @@ for (const lang of LANGS) {
     alt: LANGS.map(l => ({ lang: l, href: SITE + PFX[l] + "/experience/" })),
     body: `<h1>${esc(x.h1)}</h1><p>${esc(x.lead)}</p><h2>${x.sec[0]}</h2><p>${esc(x.intro[0])}</p>${ul(x.clients)}<p>${esc(x.before)}</p><h2>${x.sec[1]}</h2><p>${esc(x.intro[2])}</p><h2>${x.sec[2]}</h2>${ul(x.intl)}<p><a class="btn" href="${p}/#contact">${esc(x.cta)}</a></p>` });
 }
+for (const r of ["/terms/", "/terms/training/", "/privacy/"]) urls.push({ loc: SITE + r });
 // pages created after the sitemap list was assembled (tenders, experience)
 for (const u of urls) if (!all.some(a => a.loc === u.loc)) all.push(u);
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` + all.map(u => `<url><loc>${u.loc}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ""}</url>`).join("\n") + `\n</urlset>\n`);
