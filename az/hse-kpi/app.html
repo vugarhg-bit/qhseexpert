@@ -12,7 +12,22 @@
 body{margin:0;background:radial-gradient(1200px 500px at 10% -10%,rgba(37,125,224,.18),transparent),var(--bg);color:var(--tx);font:15px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-</head>
+<style id="qnav-css">
+header .w{position:relative;max-width:1500px!important;gap:12px!important}header .qn>a{font-size:13.5px!important;padding:8px 4px!important}header .langs a{padding:10px 5px!important}
+header .qn{display:contents}
+header .qn>a{white-space:nowrap}
+header .qm{position:relative;order:9;margin-left:auto}header .qhome{display:inline-flex;align-items:center;gap:8px;margin-right:auto;padding:7px 12px 7px 12px;border-radius:14px;background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.05));border:1px solid rgba(255,255,255,.2);box-shadow:0 3px 0 rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.18);color:#fff!important;transition:transform .08s,box-shadow .08s,border-color .15s}header .qhome:hover{border-color:#FF5B1F;transform:translateY(-1px)}header .qhome:active{transform:translateY(3px);box-shadow:none}header .qhome b{margin:0!important;font-size:17px}header .qhome svg{width:28px;height:28px;padding:5px;border-radius:9px;background:#FF5B1F;color:#fff;flex:none}
+header .qm summary{list-style:none;cursor:pointer;display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;padding:0 11px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.07)}
+header .qm summary::-webkit-details-marker{display:none}
+header .qhome b::before{display:none!important}header .qhome{max-width:100%}
+header .qm summary i{display:block;height:2.5px;border-radius:2px;background:#fff}
+header .qm .qd{position:absolute;right:0;top:52px;z-index:80;min-width:240px;padding:10px;border-radius:16px;background:#0e121e;border:1px solid rgba(255,255,255,.14);box-shadow:0 24px 60px rgba(0,0,0,.5)}
+header .qm .qd a{display:block;padding:13px 14px;min-height:44px;border-radius:10px;font-size:16px;font-weight:600;color:#e6ecf7!important}
+header .qm .qd a:hover{background:rgba(255,255,255,.09)}
+header .qm .qd a.mo{display:none}
+@media(min-width:901px) and (max-width:1500px){header .qn{display:flex;order:5;flex-basis:100%;gap:18px;flex-wrap:wrap}header .qm{order:4;margin-left:0}}
+@media(max-width:900px){header .w{gap:8px}header .qn{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;order:5;flex-basis:100%;width:100%;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:24px}header .qn::-webkit-scrollbar{display:none}header .qn>a{flex:none;display:flex;align-items:center;justify-content:center;min-height:44px;padding:4px 16px!important;border-radius:14px;font-size:13.5px!important;font-weight:700;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);white-space:nowrap}header .qm{order:4;margin-left:auto}header .qm .qd{right:0;left:auto;max-width:92vw}}
+</style></head>
 <body>
 <style>
 .wrap{max-width:1240px;margin:0 auto;padding:16px 14px 60px}
@@ -70,7 +85,7 @@ th{font-size:12px;color:var(--tx2);font-weight:700}
 </style>
 
 <div class="wrap">
-<header>
+<header><span class="qn"><a href="/az/#services">Xidmətlər</a><a href="/az/tenders/">Tenderlər</a><a href="/az/documents/">ISO sənəd paketləri</a><a href="/az/#training">Onlayn təlim və sertifikasiya</a><a href="/az/#jobs">SƏTƏM və keyfiyyət vakansiyaları</a><a href="https://app.qhseexpert.com">QHSE Platforma</a></span><details class="qm"><summary aria-label="Menyu"><i></i><i></i><i></i></summary><div class="qd"><a href="/az/#contact">Əlaqə</a><a href="/az/guides/">Bələdçilər</a><a href="/az/#kits">Şablon dəstləri</a><a href="/az/#safetoon">SafeToon</a><a href="/portal/">Müştəri kabineti</a><a href="/az/#about">Haqqımda</a></div></details>
   <h1>HSE KPI Dashboard<small>Əməyin mühafizəsi · Təhlükəsizlik · Ekologiya — göstəricilərin avtomatik hesablanması</small></h1>
   <div class="row">
     <span class="badge hide" id="demoBadge">Demo məlumatlar</span>

@@ -101,6 +101,7 @@ const DOC_GUIDE = [
   [/nonconform|corrective|ncr|scrap/, "Corrective action: how to find the root cause with the 5 Whys"],
   [/itp|inspection and test|hold point/, "How to write an Inspection and Test Plan (ITP): structure and hold points"],
   [/emergency|evacuation|fire|spill/, "Emergency response plan for a factory: eight sections"],
+  [/legal|regulat|compliance register/, "HSE legal requirements register: how to build and maintain one"],
   [/policy/, "How to write an HSE policy: a practical outline and sample structure"],
   [/quality manual/, "ISO 9001 quality manual: what to include and what you can skip"],
   [/training|competence|induction/, "HSE training matrix: how to build one that passes an audit"],
