@@ -93,7 +93,7 @@ async function runSearch(req,env) {
   const country=clean(body.country||"International",80);
   const limit=Math.max(1,Math.min(15,Number(body.limit)||10));
   const query=clean(body.query||(industry+" companies "+country+" official website projects contracts"),300);
-  const results=await braveSearch(env,query,Math.min(30,limit*3));
+  const results=await braveSearch(env,query,Math.min(20,limit*2));
   const domains=[],seen=new Set();
   for(const item of results){
     const domain=domainOf(item.url);
