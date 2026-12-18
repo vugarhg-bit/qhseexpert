@@ -276,16 +276,18 @@ for (const lang of LANGS) {
     alt: LANGS.map(l => ({ lang: l, href: SITE + PFX[l] + "/experience/" })),
     body: `<h1>${esc(x.h1)}</h1><p>${esc(x.lead)}</p><h2>${x.sec[0]}</h2><p>${esc(x.intro[0])}</p>${ul(x.clients)}<p>${esc(x.before)}</p><h2>${x.sec[1]}</h2><p>${esc(x.intro[2])}</p><h2>${x.sec[2]}</h2>${ul(x.intl)}<p><a class="btn" href="${p}/#contact">${esc(x.cta)}</a></p>` });
 }
-// manual additions that build-seo.js does not know about: RU home KPI block and its sitemap entry
+// manual additions that build-seo.js does not know about: home KPI blocks (EN/RU/AZ) and their sitemap entries
 {
-  const f = path.join(ROOT, "ru", "index.html"), snip = path.join(ROOT, "tools", "snippets", "ru-kpi-block.html");
-  if (fs.existsSync(f) && fs.existsSync(snip)) {
+  for (const [rel, name] of [["index.html", "en"], ["ru/index.html", "ru"], ["az/index.html", "az"]]) {
+    const f = path.join(ROOT, rel), sn = path.join(ROOT, "tools", "snippets", name + "-kpi-block.html");
+    if (!fs.existsSync(f) || !fs.existsSync(sn)) continue;
     let h = fs.readFileSync(f, "utf8");
-    if (!h.includes('id="kpi"')) {
-      const at = h.indexOf('<section class="band" id="how"');
-      if (at > 0) { h = h.slice(0, at) + fs.readFileSync(snip, "utf8") + h.slice(at); fs.writeFileSync(f, h); }
-    }
+    const a = h.indexOf('<section class="band" id="kpi"');
+    if (a >= 0) { const e = h.indexOf("</section>", a) + "</section>".length; h = h.slice(0, a) + h.slice(e).replace(/^\s*/, ""); }
+    const at = h.indexOf('<section class="band" id="how"');
+    if (at > 0) { h = h.slice(0, at) + fs.readFileSync(sn, "utf8") + h.slice(at); fs.writeFileSync(f, h); }
   }
+  if (fs.existsSync(path.join(ROOT, "hse-kpi", "index.html"))) urls.push({ loc: SITE + "/hse-kpi/" });
   if (fs.existsSync(path.join(ROOT, "ru", "hse-kpi", "index.html"))) urls.push({ loc: SITE + "/ru/hse-kpi/" });
 }
 for (const r of ["/terms/", "/terms/training/", "/privacy/"]) urls.push({ loc: SITE + r });

@@ -173,7 +173,7 @@
   };
   var EN = T.en;
   function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { return null; } }
-  var lang = (function () { var q = (location.search.match(/[?&]lang=(en|az|ru)/) || [])[1]; var s = q || store("vh-lang") || (navigator.language || "en").slice(0, 2); return T[s] ? s : "en"; })();
+  var lang = (function () { var q = (location.search.match(/[?&]lang=(en|az|ru)/) || [])[1]; var s = q || store("vh-lang") || "en"; return T[s] ? s : "en"; })();
   function t(k) { return (T[lang][k] !== undefined ? T[lang][k] : EN[k]); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
   function $(s, r) { return (r || document).querySelector(s); }
