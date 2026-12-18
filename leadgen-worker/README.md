@@ -30,6 +30,23 @@ A separate Cloudflare Worker and private dashboard for researching potential cor
 6. Test GET /api/health, then POST /api/search with an Authorization bearer token.
 7. Open https://qhseexpert.com/leadgen/ and enter the Worker URL and admin token. The dashboard keeps the token in page memory only; it is not persisted after reload.
 
+
+### GitHub Actions deployment (recommended)
+
+A manual deployment workflow is available at `.github/workflows/deploy-leadgen-worker.yml`. After this pull request is merged into the repository's default branch:
+
+1. In GitHub, open **Settings → Secrets and variables → Actions → New repository secret**.
+2. Add these five repository secrets:
+   - `CLOUDFLARE_API_TOKEN` — Cloudflare API token with permission to edit/deploy Workers for this account.
+   - `CLOUDFLARE_ACCOUNT_ID` — Cloudflare account ID.
+   - `ADMIN_TOKEN` — a long, randomly generated dashboard/API token.
+   - `BRAVE_SEARCH_API_KEY` — Brave Search API key.
+   - `HUNTER_API_KEY` — Hunter.io API key.
+3. In GitHub, open **Actions → Deploy QHSE Expert Lead Generation Worker → Run workflow**.
+4. Run it manually. The workflow publishes only this Worker using this directory's Wrangler configuration and provisions the three application secrets on the Worker.
+
+The workflow is manual-only; ordinary pushes do not deploy. Never paste secret values into issues, pull requests, source files or chat. Use a narrowly scoped Cloudflare API token rather than a Global API Key.
+
 ## API
 - GET /api/health — public configuration status; never returns secrets.
 - POST /api/search — authenticated JSON body: {"industry":"EPC contractors","country":"Oman","limit":10}.
