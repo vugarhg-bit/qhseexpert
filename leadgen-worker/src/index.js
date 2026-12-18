@@ -141,6 +141,11 @@ export default {
         if(!env.BRAVE_SEARCH_API_KEY||!env.HUNTER_API_KEY) return json(env,req,{error:"Configure BRAVE_SEARCH_API_KEY and HUNTER_API_KEY Worker secrets first."},503);
         return json(env,req,await runSearch(req,env));
       }
+      if(url.pathname==="/api/automation/status"&&req.method==="GET"){
+        const raw=await env.LEADS.get("automation:last-run");
+        const error=await env.LEADS.get("automation:last-error");
+        return json(env,req,{scheduled:true,schedule:"Weekdays 09:00 Asia/Baku",lastRun:raw?JSON.parse(raw):null,lastError:error?JSON.parse(error):null});
+      }
       if(url.pathname==="/api/leads"&&req.method==="GET"){
         const limit=Math.max(1,Math.min(100,Number(url.searchParams.get("limit"))||100));
         const cursor=url.searchParams.get("cursor")||undefined;
