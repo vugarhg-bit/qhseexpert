@@ -203,7 +203,6 @@ export default {
         if (countryIndex >= phase.countries.length) { phaseIndex++; countryIndex = 0; continue; }
         batch.push({ phase: phase.name, country: phase.countries[countryIndex++] });
       }
-      const report = { startedAt: new Date().toISOString(), phase: batch[0]?.phase || "completed", countries: [], totalSaved: 0, errors: [] };
       const report = { startedAt: new Date().toISOString(), countries: [], totalSaved: 0, errors: [] };
       for (const region of batch) {
         try {
@@ -225,9 +224,10 @@ export default {
           report.errors.push({ country: region.country, error: clean(err?.message || "Search failed", 240) });
         }
       }
-      await env.LEADS.put(cursorKey, JSON.stringify({ phase: phaseIndex, index: countryIndex }));
-      report.nextPhase = phases[phaseIndex]?.name || "completed";
-      report.nextCountryIndex = countryIndex;
+      const cycleComplete = phaseIndex >= phases.length;
+      await env.LEADS.put(cursorKey, JSON.stringify(cycleComplete ? { phase: 0, index: 0 } : { phase: phaseIndex, index: countryIndex }));
+      report.nextPhase = cycleComplete ? "cycle_complete" : phases[phaseIndex]?.name || "completed";
+      report.nextCountryIndex = cycleComplete ? 0 : countryIndex;
       report.completedAt = new Date().toISOString();
       await env.LEADS.put("automation:last-run", JSON.stringify(report));
       await env.LEADS.delete(lockKey);
