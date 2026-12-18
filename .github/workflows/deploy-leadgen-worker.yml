@@ -2,6 +2,10 @@ name: Deploy QHSE Expert Lead Generation Worker
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'leadgen-worker/**'
+      - '.github/workflows/deploy-leadgen-worker.yml'
 
 permissions:
   contents: read
