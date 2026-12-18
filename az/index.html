@@ -1400,6 +1400,21 @@ function render() {
 document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => { try { localStorage.setItem("vh-lang", b.dataset.l); } catch (e) {} location.href = ({en:"/",az:"/az/",ru:"/ru/"})[b.dataset.l] + (location.hash || ""); }));
 
 
+document.getElementById("eps").addEventListener("click", e => {
+  const a = e.target.closest("a[data-yt]"); if (!a || !/^[\w-]{11}$/.test(a.dataset.yt)) return;
+  e.preventDefault();
+  document.querySelectorAll("#eps a").forEach(x => x.classList.toggle("on", x === a));
+  const m = document.getElementById("tplayer"); m.dataset.yt = a.dataset.yt;
+  m.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${a.dataset.yt}?autoplay=1&rel=0" title="SafeToon" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+  m.scrollIntoView({behavior:"smooth", block:"center"});
+});
+let docFilter = "all", docType = "", docQ = "", docN = 24;
+const DTYPES = ["Manual","Procedure","Policy","Work instruction","Permit","Checklist","Form","Register","Plan","Job description"];
+const DTYPE_L = {az:{"Manual":"Təlimat","Procedure":"Prosedur","Policy":"Siyasət","Work instruction":"İş təlimatı","Permit":"İş icazəsi","Checklist":"Yoxlama siyahısı","Form":"Forma","Register":"Reyestr (Excel)","Plan":"Plan / ITP","Job description":"Vəzifə təlimatı"},
+ ru:{"Manual":"Руководство","Procedure":"Процедура","Policy":"Политика","Work instruction":"Рабочая инструкция","Permit":"Наряд-допуск","Checklist":"Чек-лист","Form":"Форма","Register":"Реестр (Excel)","Plan":"План / ITP","Job description":"Должностная инструкция"},
+ en:{"Register":"Register (Excel)","Plan":"Plan / ITP"}};
+const dtl = t => (DTYPE_L[lang] && DTYPE_L[lang][t]) || t;
+
 function renderDocStats() {
   const u = UI[lang], el = document.getElementById("dstat"); if (!el) return;
   const cnt = k => DOCS.reduce((m, d) => (m[d[k]] = (m[d[k]] || 0) + 1, m), {});
