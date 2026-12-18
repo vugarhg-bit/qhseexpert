@@ -289,6 +289,7 @@ for (const lang of LANGS) {
   }
   if (fs.existsSync(path.join(ROOT, "hse-kpi", "index.html"))) urls.push({ loc: SITE + "/hse-kpi/" });
   if (fs.existsSync(path.join(ROOT, "ru", "hse-kpi", "index.html"))) urls.push({ loc: SITE + "/ru/hse-kpi/" });
+  if (fs.existsSync(path.join(ROOT, "az", "hse-kpi", "index.html"))) urls.push({ loc: SITE + "/az/hse-kpi/" });
 }
 for (const r of ["/terms/", "/terms/training/", "/privacy/"]) urls.push({ loc: SITE + r });
 // pages created after the sitemap list was assembled (tenders, experience)
