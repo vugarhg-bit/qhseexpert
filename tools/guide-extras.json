@@ -2573,5 +2573,302 @@
     "a": "One coordinator keeps the document up to date, but each line needs an owner who is responsible for that requirement in practice, such as the site manager, maintenance lead or HR."
    }
   ]
+ },
+ "ltifr-and-trir-formulas-worked-examples-and-how-to-use-them": {
+  "updated": "2026-12-18",
+  "sections": [
+   {
+    "h": "The formulas",
+    "blocks": [
+     {
+      "ul": [
+       "LTIFR = lost time injuries x 1,000,000 / hours worked",
+       "TRIR = recordable injuries x 200,000 / hours worked (fatalities, lost time, restricted work and medical treatment cases)",
+       "Severity rate = days lost x 1,000,000 / hours worked"
+      ]
+     },
+     {
+      "p": "Some clients use 1,000,000 hours as the base for TRIR, and some use 200,000 for LTIFR. Always write the base next to the number, and use the one your client asks for."
+     }
+    ]
+   },
+   {
+    "h": "Worked examples",
+    "blocks": [
+     {
+      "p": "LTIFR: a contractor records 3 lost time injuries in a year with 1,200,000 hours worked. 3 x 1,000,000 / 1,200,000 = 2.5."
+     },
+     {
+      "p": "TRIR: a site records 7 recordable injuries with 600,000 hours worked. 7 x 200,000 / 600,000 = 2.33."
+     }
+    ]
+   },
+   {
+    "h": "Count the hours correctly",
+    "blocks": [
+     {
+      "ul": [
+       "Use hours actually worked, not paid or contracted hours, and keep the method the same every month",
+       "Include your own staff and your subcontractors working under your control",
+       "Use the same hours for all rates in one report",
+       "If hours are estimated from headcount, say so and state the assumption"
+      ]
+     },
+     {
+      "p": "A lost time injury is normally a work-related injury after which the person cannot work on the next scheduled day or shift. Definitions differ between clients and countries, so write down the definition you used."
+     }
+    ]
+   },
+   {
+    "h": "What a good rate looks like",
+    "blocks": [
+     {
+      "p": "There is no single good number. Compare your rate only with the same definition and base, ideally with your client's target or data from your own industry. A rate of zero on very few hours means little, so look at the trend over a year and at the hours behind it."
+     }
+    ]
+   },
+   {
+    "h": "Add leading indicators",
+    "blocks": [
+     {
+      "p": "Injury rates look backwards. Add indicators that move earlier: near miss reports, inspections completed against plan, training completion, and corrective actions closed on time. A rising near miss count with a falling injury rate is usually a healthy sign."
+     },
+     {
+      "p": "The free QHSE Expert HSE KPI calculator at qhseexpert.com/hse-kpi/ calculates LTIFR, TRIR, severity rate, training and inspection completion from your monthly data."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between LTIFR and TRIR?",
+    "a": "LTIFR counts only injuries that caused lost time. TRIR counts all recordable cases, which also include restricted work and medical treatment beyond first aid. TRIR is therefore always equal to or higher than LTIFR for the same period."
+   },
+   {
+    "q": "Why 200,000 hours?",
+    "a": "It represents 100 full time workers for a year, at 40 hours a week for 50 weeks. It is the base used in US OSHA rates. Many international clients use 1,000,000 hours instead."
+   },
+   {
+    "q": "Do near misses count in TRIR?",
+    "a": "No. A near miss is not an injury. Track near misses separately as a leading indicator."
+   }
+  ]
+ },
+ "contractor-hse-pre-qualification-what-to-put-in-your-bid-package": {
+  "updated": "2026-12-18",
+  "sections": [
+   {
+    "h": "What clients normally ask for",
+    "blocks": [
+     {
+      "ul": [
+       "HSE policy signed by top management",
+       "Management system certificate (ISO 45001, ISO 9001, ISO 14001) or a description of an equivalent system",
+       "Injury statistics for the last three years: hours worked, lost time injuries, recordable injuries, fatalities, with LTIFR and TRIR",
+       "HSE organisation and CVs with certificates of the HSE staff proposed for the project",
+       "Sample risk assessments and method statements for similar work",
+       "Training matrix and competence records for key roles and high risk tasks",
+       "Incident investigation procedure and a sample report with corrective actions",
+       "Subcontractor selection and control procedure",
+       "Emergency response arrangements",
+       "Permits, licences, insurance and equipment inspection certificates"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "How to answer well",
+    "blocks": [
+     {
+      "ol": [
+       "Answer the exact question asked, in the order asked, and number your attachments to match.",
+       "Attach evidence for each statement: a certificate, a record, a signed procedure.",
+       "Keep numbers consistent. The hours and injury counts must match across the questionnaire, the statistics table and any annual report.",
+       "Show project specific thinking: name the main hazards of the scope and how you will control them.",
+       "Keep the package in a standing folder, reviewed every quarter, so each new bid starts from current documents."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Why packages are rejected",
+    "blocks": [
+     {
+      "ul": [
+       "Missing or incomplete injury statistics",
+       "Expired certificates",
+       "Generic procedures with another company's name still in them",
+       "No site specific risk assessment",
+       "HSE staff without relevant experience or certificates",
+       "Answers that do not match the questions"
+      ]
+     },
+     {
+      "p": "QHSE Expert prepares HSE and quality bid packages for tenders, including HSE plans, method statements, risk assessments and ITPs, based on international project experience."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What if we have no ISO 45001 certificate?",
+    "a": "Many clients accept a documented and implemented system without a certificate, but they will check the evidence. Prepare the policy, risk assessments, training records and audit results, and say plainly that the system is not certified."
+   },
+   {
+    "q": "How many years of statistics are needed?",
+    "a": "Three years is the usual request. If your company is newer, give the years you have and explain."
+   },
+   {
+    "q": "Should we include near miss data?",
+    "a": "Yes, if you have it. It shows that you report and learn, and many questionnaires score it."
+   }
+  ]
+ },
+ "management-of-change-moc-a-simple-procedure-and-form": {
+  "updated": "2026-12-18",
+  "sections": [
+   {
+    "h": "What the standards say",
+    "blocks": [
+     {
+      "p": "ISO 45001 clause 8.1.3 covers new products, services and processes, changes to legal requirements, changes in knowledge and technology, and changes to work processes, procedures, equipment, organisational structure or staffing. ISO 9001 clause 6.3 asks that changes to the management system are planned, and ISO 14001 clause 8.1 asks you to control planned changes and review the consequences of unintended ones."
+     }
+    ]
+   },
+   {
+    "h": "A six step procedure",
+    "blocks": [
+     {
+      "ol": [
+       "Request: anyone can raise a change request describing what changes, where and when.",
+       "Classify: permanent or temporary (with an end date), and low, medium or high risk.",
+       "Assess: update or write the risk assessment, and check legal requirements and competence needs.",
+       "Approve: the process owner and the HSE representative sign, and higher risk changes go to a manager.",
+       "Implement: update documents, brief and train the people affected, and arrange equipment, PPE and permits.",
+       "Verify and close: check on site before start up that the controls are in place, then close the request and update records."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "What the form needs",
+    "blocks": [
+     {
+      "ul": [
+       "Change number, date and requester",
+       "Description, location and reason",
+       "Permanent or temporary, with the end date",
+       "Hazards and risks, with the controls",
+       "Documents, training and equipment to update",
+       "Approvals with names and dates",
+       "Pre start check result and closure date"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Mistakes auditors find",
+    "blocks": [
+     {
+      "ul": [
+       "Temporary changes that never end",
+       "Changes made first and recorded afterwards",
+       "No link to the risk register",
+       "People affected not told",
+       "A form with no pre start check"
+      ]
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "Does every change need a full MOC?",
+    "a": "No. Set a threshold. Like for like replacement can be exempt, while new equipment, new materials, new contractors and changes to emergency arrangements should always go through the process."
+   },
+   {
+    "q": "Who approves a change?",
+    "a": "The owner of the process affected, together with the HSE representative. High risk changes need a manager with authority over the risk."
+   },
+   {
+    "q": "How long can a temporary change last?",
+    "a": "Set a fixed end date at approval, for example 30 or 90 days. At the end date the change is either removed or re-approved as permanent."
+   }
+  ]
+ },
+ "iso-14001-environmental-aspects-and-impacts-register-how-to-build-one": {
+  "updated": "2026-12-18",
+  "sections": [
+   {
+    "h": "What clause 6.1.2 asks for",
+    "blocks": [
+     {
+      "p": "You determine the environmental aspects of your activities, products and services that you can control and those you can influence, taking a life cycle perspective, together with their impacts. You consider change, abnormal conditions and reasonably foreseeable emergencies. You set criteria and use them to decide which aspects are significant, and you communicate the significant aspects within the organisation."
+     }
+    ]
+   },
+   {
+    "h": "Columns to use",
+    "blocks": [
+     {
+      "ul": [
+       "Activity or process and location",
+       "Aspect (for example diesel use, waste oil, dust, noise, wastewater)",
+       "Impact (for example resource depletion, soil contamination, air pollution)",
+       "Condition: normal, abnormal or emergency",
+       "Severity and likelihood or frequency, each with a score",
+       "Significance score and a clear significant yes or no",
+       "Existing controls and further actions",
+       "Linked legal requirement"
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Five steps",
+    "blocks": [
+     {
+      "ol": [
+       "List your activities by process: receiving, production, welding, painting, maintenance, offices, transport and storage.",
+       "For each activity, write the aspects in each condition, including start up, shutdown and emergencies.",
+       "Link every aspect to its impact in plain words.",
+       "Score with fixed criteria, so two people score the same aspect the same way, and set the significance threshold.",
+       "Review at least yearly and when processes, materials or regulations change."
+      ]
+     }
+    ]
+   },
+   {
+    "h": "Mistakes auditors find",
+    "blocks": [
+     {
+      "ul": [
+       "Only normal conditions listed, with no abnormal or emergency",
+       "Aspects and impacts mixed up in one column",
+       "No criteria, or criteria that nobody uses",
+       "Significant aspects with no controls or objectives",
+       "The register never updated after a process change"
+      ]
+     },
+     {
+      "p": "The QHSE Expert ISO 45001 template kit includes ISO 14001 environmental elements, ready to adapt."
+     }
+    ]
+   }
+  ],
+  "faq": [
+   {
+    "q": "What is the difference between an aspect and an impact?",
+    "a": "An aspect is the element of your activity that interacts with the environment, such as waste oil. An impact is the resulting change, such as soil contamination."
+   },
+   {
+    "q": "How many significant aspects should there be?",
+    "a": "There is no fixed number. If everything is significant the system cannot focus, and if nothing is, the criteria are probably too weak."
+   },
+   {
+    "q": "Do I need to consider suppliers?",
+    "a": "Yes, where you can influence them. ISO 14001 asks you to take a life cycle perspective, including purchased goods and outsourced processes."
+   }
+  ]
  }
 }
