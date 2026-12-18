@@ -198,6 +198,7 @@ header .qm .qd a.mo{display:none}
 <div class="field"><label for="fcomp">Company (optional)</label><input id="fcomp" autocomplete="organization"></div>
 <div class="field"><label for="fmail">E-mail</label><input id="fmail" type="email" autocomplete="email"></div>
 <div class="consent"><label for="fterms"><input type="checkbox" id="fterms"><span>I have read and accept the <a href="/terms/training/" target="_blank" rel="noopener">Training Terms</a>. I understand that the certificate is a Certificate of Completion issued by QHSE Expert, not an accredited qualification, and that it does not replace training, licences or permits required by law or by my employer or client.</span></label></div>
+<div class="consent"><label for="fmkt"><input type="checkbox" id="fmkt"><span>Optional: I would like to receive occasional news and offers from QHSE Expert by e-mail. I can unsubscribe at any time.</span></label></div>
 <button class="btn" id="begin">Start the exam</button>
 <p class="muted" id="startMsg"></p>
 <p class="muted" style="font-size:12.5px">Your name, company, e-mail, exam result and your acceptance of the Training Terms (with date and time) are saved by QHSE Expert only to issue and verify certificates and to keep a record of this acceptance. They are not sold. Card payment is handled by the payment provider Polar. Certificate details (name, course, date, result) are shown to anyone who enters your certificate number on the verification page.</p>
@@ -277,7 +278,7 @@ document.getElementById("begin").onclick = () => {
   if (attempts() >= 2) { msg.textContent = "You have used both attempts. Contact QHSE Expert to arrange a new attempt."; return; }
   store.set("hazard-identification-risk-assessment-attempts", attempts() + 1);
   store.set("hazard-identification-risk-assessment-terms", {version: TERMS_VER, at: new Date().toISOString()});
-  window.QELog && QELog("start", {code:"QE-HIRA-01", course:"Hazard Identification and Risk Assessment", name, company:document.getElementById("fcomp").value.trim(), email:mail, attempt:attempts(), terms:"accepted " + TERMS_VER});
+  window.QELog && QELog("start", {code:"QE-HIRA-01", course:"Hazard Identification and Risk Assessment", name, company:document.getElementById("fcomp").value.trim(), email:mail, attempt:attempts(), terms:"accepted " + TERMS_VER + (document.getElementById("fmkt").checked ? " | marketing: YES" : " | marketing: no")});
   paper = [];
   for (const p in PLAN) paper.push(...shuffle(QB.filter(q => q.part == p)).slice(0, PLAN[p]));
   paper = shuffle(paper).map(q => { const idx = shuffle(q.o.map((_, i) => i)); return { q: q.q, o: idx.map(i => q.o[i]), a: idx.indexOf(q.a), why: q.why }; });

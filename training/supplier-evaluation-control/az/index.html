@@ -176,6 +176,7 @@ header .qm .qd a.mo{display:none}
 <div class="field"><label for="fcomp">Şirkət (məcburi deyil)</label><input id="fcomp" autocomplete="organization"></div>
 <div class="field"><label for="fmail">E-mail</label><input id="fmail" type="email" autocomplete="email"></div>
 <div class="consent"><label for="fterms"><input type="checkbox" id="fterms"><span>Mən <a href="/terms/training/#az" target="_blank" rel="noopener">Təlim şərtləri</a> ilə tanış oldum və onları qəbul edirəm. Başa düşürəm ki, sertifikat QHSE Expert tərəfindən verilən Certificate of Completion-dır, akkreditasiya olunmuş ixtisas deyil və qanunun, işəgötürənimin və ya sifarişçimin tələb etdiyi təlimi, lisenziyaları və icazələri əvəz etmir.</span></label></div>
+<div class="consent"><label for="fmkt"><input type="checkbox" id="fmkt"><span>İstəyə görə: QHSE Expert-dən vaxtaşırı e-poçtla xəbərlər və təkliflər almaq istəyirəm. İstənilən vaxt abunəlikdən çıxa bilərəm.</span></label></div>
 <button class="btn" id="begin">İmtahana başla</button>
 <p class="muted" id="startMsg"></p>
 <p class="muted" style="font-size:12.5px">Adınız, şirkətiniz, e-mail ünvanınız, imtahan nəticəniz və Təlim şərtlərini qəbul etməyiniz (tarix və vaxtla) QHSE Expert tərəfindən yalnız sertifikatların verilməsi və yoxlanılması və bu razılığın uçotu üçün saxlanılır. Onlar satılmır. Kartla ödənişi ödəniş provayderi Polar emal edir. Sertifikat məlumatlarını (ad, kurs, tarix, nəticə) yoxlama səhifəsində sertifikat nömrənizi daxil edən hər kəs görə bilər.</p>
@@ -255,7 +256,7 @@ document.getElementById("begin").onclick = () => {
   if (attempts() >= 2) { msg.textContent = "Hər iki cəhddən istifadə etmisiniz. Yeni cəhd üçün QHSE Expert ilə əlaqə saxlayın."; return; }
   store.set("supplier-evaluation-control-attempts", attempts() + 1);
   store.set("supplier-evaluation-control-terms", {version: TERMS_VER, at: new Date().toISOString()});
-  window.QELog && QELog("start", {code:"QE-SUP-01", course:"Təchizatçıların qiymətləndirilməsi və nəzarəti", name, company:document.getElementById("fcomp").value.trim(), email:mail, attempt:attempts(), terms:"accepted " + TERMS_VER});
+  window.QELog && QELog("start", {code:"QE-SUP-01", course:"Təchizatçıların qiymətləndirilməsi və nəzarəti", name, company:document.getElementById("fcomp").value.trim(), email:mail, attempt:attempts(), terms:"accepted " + TERMS_VER + (document.getElementById("fmkt").checked ? " | marketing: YES" : " | marketing: no")});
   paper = [];
   for (const p in PLAN) paper.push(...shuffle(QB.filter(q => q.part == p)).slice(0, PLAN[p]));
   paper = shuffle(paper).map(q => { const idx = shuffle(q.o.map((_, i) => i)); return { q: q.q, o: idx.map(i => q.o[i]), a: idx.indexOf(q.a), why: q.why }; });

@@ -176,6 +176,7 @@ header .qm .qd a.mo{display:none}
 <div class="field"><label for="fcomp">Компания (необязательно)</label><input id="fcomp" autocomplete="organization"></div>
 <div class="field"><label for="fmail">E-mail</label><input id="fmail" type="email" autocomplete="email"></div>
 <div class="consent"><label for="fterms"><input type="checkbox" id="fterms"><span>Я прочитал(а) и принимаю <a href="/terms/training/#ru" target="_blank" rel="noopener">Условия обучения</a>. Я понимаю, что сертификат является Certificate of Completion, выданным QHSE Expert, а не аккредитованной квалификацией, и что он не заменяет обучение, лицензии и допуски, которые требуются законом, моим работодателем или заказчиком.</span></label></div>
+<div class="consent"><label for="fmkt"><input type="checkbox" id="fmkt"><span>По желанию: я хочу изредка получать по e-mail новости и предложения QHSE Expert. Я могу отписаться в любой момент.</span></label></div>
 <button class="btn" id="begin">Начать экзамен</button>
 <p class="muted" id="startMsg"></p>
 <p class="muted" style="font-size:12.5px">Ваше имя, компания, e-mail, результат экзамена и ваше согласие с Условиями обучения (с датой и временем) сохраняются QHSE Expert только для выдачи и проверки сертификатов и для учёта этого согласия. Они не продаются. Оплату картой обрабатывает платёжный провайдер Polar. Данные сертификата (имя, курс, дата, результат) видит любой, кто введёт номер вашего сертификата на странице проверки.</p>
@@ -255,7 +256,7 @@ document.getElementById("begin").onclick = () => {
   if (attempts() >= 2) { msg.textContent = "Обе попытки использованы. Свяжитесь с QHSE Expert, чтобы получить новую попытку."; return; }
   store.set("en-1090-execution-classes-fpc-attempts", attempts() + 1);
   store.set("en-1090-execution-classes-fpc-terms", {version: TERMS_VER, at: new Date().toISOString()});
-  window.QELog && QELog("start", {code:"QE-FPC-01", course:"EN 1090: классы исполнения и FPC", name, company:document.getElementById("fcomp").value.trim(), email:mail, attempt:attempts(), terms:"accepted " + TERMS_VER});
+  window.QELog && QELog("start", {code:"QE-FPC-01", course:"EN 1090: классы исполнения и FPC", name, company:document.getElementById("fcomp").value.trim(), email:mail, attempt:attempts(), terms:"accepted " + TERMS_VER + (document.getElementById("fmkt").checked ? " | marketing: YES" : " | marketing: no")});
   paper = [];
   for (const p in PLAN) paper.push(...shuffle(QB.filter(q => q.part == p)).slice(0, PLAN[p]));
   paper = shuffle(paper).map(q => { const idx = shuffle(q.o.map((_, i) => i)); return { q: q.q, o: idx.map(i => q.o[i]), a: idx.indexOf(q.a), why: q.why }; });
