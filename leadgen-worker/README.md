@@ -3,6 +3,8 @@
 A separate Cloudflare Worker and private dashboard for researching potential corporate clients. It is isolated from the existing certificate Worker and must use its own KV namespace.
 
 ## Current capabilities
+- Runs an automatic weekday lead-discovery cycle at 09:00 Baku time for Saudi Arabia, Qatar, the UAE and Oman using the Cloudflare Cron Trigger.
+- Stores a compact report of the latest scheduled run in the dedicated KV namespace.
 - Searches the web for EPC, Oil & Gas, engineering, construction and industrial companies using Brave Search.
 - Uses Hunter.io Domain Search to discover publicly listed business email addresses and contact-role data.
 - Retains discovery URLs and the source URLs Hunter provides for each email.
@@ -16,7 +18,7 @@ A separate Cloudflare Worker and private dashboard for researching potential cor
 - Lead score is a prioritization heuristic, not a probability of conversion.
 - Hunter's verification value is displayed as returned; unknown or unverified addresses must not be treated as verified.
 - Search results can include irrelevant companies or stale pages. Human review is required.
-- This tool does not send emails, submit forms, contact people, create accounts or automate outreach.
+- The current version automatically researches leads on weekdays. It does not yet send emails, submit forms, contact people, create accounts or automate outreach.
 
 ## Deployment
 1. Create a NEW Cloudflare KV namespace named QHSE_LEADS. Do not reuse the certificate service's CERTS namespace.
@@ -57,4 +59,6 @@ The workflow is manual-only; ordinary pushes do not deploy. Never paste secret v
 - Keep all provider API keys and ADMIN_TOKEN in Cloudflare Worker secrets, never in GitHub or HTML.
 - Attach only the dedicated LEADS KV namespace to this Worker.
 - Review applicable privacy and electronic-marketing rules, respect opt-outs and do not use login-protected data or bypass access controls.
-- Human approval is required before any outreach.
+- Outbound email is not enabled yet. Zoho Mail authorization must be configured before any sending can occur.
+- Before enabling sending, implement per-day limits, duplicate suppression, opt-out/suppression handling, delivery logging, and reply-aware follow-up controls. Do not send to unverified or opted-out addresses.
+- Human approval is required before the first campaign is activated; after the user explicitly approves campaign rules, routine sending may follow those rules without repeated prompts.
