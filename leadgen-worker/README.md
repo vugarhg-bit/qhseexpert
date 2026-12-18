@@ -1,37 +1,43 @@
 # QHSE Expert Lead Generation Agent
 
-This is a separate Cloudflare Worker, isolated from the existing certificate Worker.
+A separate Cloudflare Worker and private dashboard for researching potential corporate clients. It is isolated from the existing certificate Worker and must use its own KV namespace.
 
-## Capabilities
-- Searches for companies using Brave Search.
-- Uses Hunter.io Domain Search to discover publicly available business email addresses.
-- Retains company discovery URLs and email source URLs.
-- Separates role-relevant contacts from other contacts.
-- Stores leads in a dedicated Cloudflare KV namespace.
-- Protects lead data and search endpoints with an admin bearer token.
+## Current capabilities
+- Searches the web for EPC, Oil & Gas, engineering, construction and industrial companies using Brave Search.
+- Uses Hunter.io Domain Search to discover publicly listed business email addresses and contact-role data.
+- Retains discovery URLs and the source URLs Hunter provides for each email.
+- Separates contacts whose published role/department appears relevant to QHSE, HSE, safety, quality, procurement, projects, operations or engineering.
+- Adds a heuristic lead score and flags possible buying signals found in search-result titles/snippets: project awards, mobilization, HSE recruitment, tenders/prequalification, ISO/certification needs and expansion.
+- Saves and deduplicates leads by company domain in a dedicated Cloudflare KV namespace.
+- Private dashboard supports review and CSV export.
 
-## Safety and accuracy
-- Never invents email addresses or guesses address patterns.
-- Does not label an address verified unless the provider returns a verification status.
-- Does not send emails, submit forms, contact people, or create accounts.
-- Results are research leads for human review, not proof of buying intent.
+## Important interpretation limits
+- A buying-signal flag means only that related words appeared in a search result. It is a research clue, not proof that the company is buying services or has an active tender.
+- Lead score is a prioritization heuristic, not a probability of conversion.
+- Hunter's verification value is displayed as returned; unknown or unverified addresses must not be treated as verified.
+- Search results can include irrelevant companies or stale pages. Human review is required.
+- This tool does not send emails, submit forms, contact people, create accounts or automate outreach.
 
 ## Deployment
-1. Create a NEW Cloudflare KV namespace named QHSE_LEADS. Do not reuse the certificate CERTS namespace.
-2. Replace the placeholder namespace ID in wrangler.toml.
+1. Create a NEW Cloudflare KV namespace named QHSE_LEADS. Do not reuse the certificate service's CERTS namespace.
+2. Replace the placeholder namespace ID in wrangler.toml with the new namespace ID.
 3. From this directory run npm install.
-4. Add Worker secrets:
+4. Add Worker secrets (do not commit them):
    - wrangler secret put ADMIN_TOKEN (use a long random token)
    - wrangler secret put BRAVE_SEARCH_API_KEY
    - wrangler secret put HUNTER_API_KEY
 5. Deploy with npm run deploy.
 6. Test GET /api/health, then POST /api/search with an Authorization bearer token.
+7. Open https://qhseexpert.com/leadgen/ and enter the Worker URL and admin token. The dashboard keeps the token in page memory only; it is not persisted after reload.
 
 ## API
 - GET /api/health — public configuration status; never returns secrets.
 - POST /api/search — authenticated JSON body: {"industry":"EPC contractors","country":"Oman","limit":10}.
-- GET /api/leads — authenticated list of stored leads.
+- GET /api/leads — authenticated list of saved leads. Supports limit and KV cursor query parameters.
 - DELETE /api/leads?domain=example.com — authenticated deletion.
 
-## Important
-The website is a GitHub Pages static site. Deploy this Worker separately and configure its URL in a future admin dashboard. Keep all API keys and the admin token in Cloudflare Worker secrets, never in GitHub, HTML, or browser storage. Check applicable privacy and electronic-marketing rules before outreach.
+## Security and compliance
+- Keep all provider API keys and ADMIN_TOKEN in Cloudflare Worker secrets, never in GitHub or HTML.
+- Attach only the dedicated LEADS KV namespace to this Worker.
+- Review applicable privacy and electronic-marketing rules, respect opt-outs and do not use login-protected data or bypass access controls.
+- Human approval is required before any outreach.
