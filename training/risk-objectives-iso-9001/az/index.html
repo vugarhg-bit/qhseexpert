@@ -7,7 +7,7 @@
 <title>Risklər və keyfiyyət məqsədləri | QHSE Expert</title>
 <meta name="description" content="Riskə əsaslanan düşüncə, kontekst və maraqlı tərəflər, risklərin müəyyən edilməsi və qiymətləndirilməsi, işlənmə və inteqrasiya, imkanlar, keyfiyyət...">
 <link rel="canonical" href="https://qhseexpert.com/training/risk-objectives-iso-9001/az/">
-<meta property="og:type" content="website"><meta property="og:site_name" content="QHSE Expert"><meta property="og:title" content="Risklər və keyfiyyət məqsədləri | QHSE Expert"><meta property="og:description" content="Riskə əsaslanan düşüncə, kontekst və maraqlı tərəflər, risklərin müəyyən edilməsi və qiymətləndirilməsi, işlənmə və inteqrasiya, imkanlar, keyfiyyət..."><meta property="og:url" content="https://qhseexpert.com/training/risk-objectives-iso-9001/az/"><meta property="og:locale" content="az_AZ"><meta property="og:image" content="https://qhseexpert.com/thumb.png"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website"><meta property="og:site_name" content="QHSE Expert"><meta property="og:title" content="Risklər və keyfiyyət məqsədləri — onlayn kurs və imtahan | QHSE Expert"><meta property="og:description" content="Riskə əsaslanan düşüncə, kontekst və maraqlı tərəflər, risklərin müəyyən edilməsi və qiymətləndirilməsi, işlənmə və inteqrasiya, imkanlar, keyfiyyət..."><meta property="og:url" content="https://qhseexpert.com/training/risk-objectives-iso-9001/az/"><meta property="og:locale" content="az_AZ"><meta property="og:image" content="https://qhseexpert.com/thumb.png"><meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="https://qhseexpert.com/training/risk-objectives-iso-9001/"><link rel="alternate" hreflang="az" href="https://qhseexpert.com/training/risk-objectives-iso-9001/az/"><link rel="alternate" hreflang="ru" href="https://qhseexpert.com/training/risk-objectives-iso-9001/ru/"><link rel="alternate" hreflang="x-default" href="https://qhseexpert.com/training/risk-objectives-iso-9001/">
 
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
@@ -154,8 +154,6 @@ header .qm .qd a.mo{display:none}
 <p>Kurs QE-RBT-01 · 6 hissədə 60 slayd · 20 suallıq yekun imtahan, keçid balı 80% · kurs və imtahan pulsuzdur · qeydiyyatdan sonra nömrəli sertifikat ($20), onlayn yoxlanılır.</p>
 <p class="fine">Kursun başa çatdırılması sertifikatı (Certificate of Completion) QHSE Expert tərəfindən verilir. O, akkreditasiya olunmuş, tənzimləyici və ya dövlət tərəfindən tanınan ixtisas deyil və yerli qanunvericiliyin, tənzimləyici orqanın və ya sifarişçinin tələb etdiyi təlimi, lisenziyaları, icazələri və səriştə yoxlamalarını əvəz etmir. Bax: <a href="/terms/training/#az">Təlim şərtləri</a>.</p>
 </div>
-<p class="rule"><b>QAYDA:</b> imtahan yalnız hər slaydı minimum müddət ərzində öyrəndikdən sonra açılır (cəmi təxminən <span id="ruleMin"></span> dəq). Slaydın vaxtı bitənə qədər «Növbəti» düyməsi bağlı qalır; vaxt yalnız bu səhifə ekranda açıq olduqda hesablanır. İmtahana keçmək üçün slaydları atlamaq olmaz.</p>
-<p class="muted" id="examLock" style="font-weight:600"></p>
 <div class="tabs"><button id="tCourse" aria-pressed="true">1. Kurs</button><button id="tExam" aria-pressed="false">2. İmtahan</button></div>
 
 <section id="vCourse">
@@ -199,39 +197,22 @@ const PLAN = {"1": 3, "2": 3, "3": 3, "4": 4, "5": 4, "6": 3};
 const store = {get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let cur = 0;
-const KT = "risk-objectives-iso-9001-time";
-let spent = store.get(KT) || [];
-const NEEDS = DATA.slides.map(s => Math.max(15, Math.min(60, Math.round(s.replace(/<[^>]*>/g, " ").split(/\s+/).filter(Boolean).length / 2.5))));
-const done = i => (spent[i] || 0) >= NEEDS[i];
-const firstOpen = () => { let i = 0; while (i < DATA.slides.length && done(i)) i++; return i; };
-const allDone = () => firstOpen() >= DATA.slides.length;
-const MINTOTAL = NEEDS.reduce((a, b) => a + b, 0);
 const canvas = document.getElementById("canvas"), stage = document.getElementById("stage");
 function fit(){ canvas.style.transform = "scale(" + (stage.clientWidth / 1920) + ")"; }
 function refresh(){
-  const n = DATA.slides.length, open = firstOpen(), nx = document.getElementById("next");
-  const rem = Math.max(0, NEEDS[cur] - (spent[cur] || 0));
-  document.getElementById("count").textContent = "Slayd " + (cur + 1) + " / " + n + (rem ? " · davam etmək üçün bu slaydı daha " + rem + " san. öyrənin" : "");
-  if (rem) { nx.disabled = true; nx.textContent = "Növbəti " + rem + " san."; }
-  else { nx.disabled = cur >= n - 1; nx.textContent = cur >= n - 1 ? "Son slayd" : "Növbəti →"; }
-  document.getElementById("prog").style.width = (open / n * 100) + "%";
-  const ok = allDone(), te = document.getElementById("tExam");
-  te.disabled = !ok;
-  te.title = ok ? "" : "İmtahan hər slaydı minimum müddət öyrəndikdən sonra açılacaq";
-  const lock = document.getElementById("examLock");
-  if (lock) lock.textContent = ok ? "" : "İmtahan bağlıdır: hər slaydı minimum müddət öyrənin (qalan slayd: " + (n - open) + ", təxminən " + Math.ceil(NEEDS.slice(open).reduce((a, b) => a + b, 0) / 60) + " dəq).";
+  const n = DATA.slides.length, nx = document.getElementById("next");
+  document.getElementById("count").textContent = "Slayd " + (cur + 1) + " / " + n;
+  nx.disabled = cur >= n - 1; nx.textContent = cur >= n - 1 ? "Son slayd" : "Növbəti →";
+  document.getElementById("prog").style.width = ((cur + 1) / n * 100) + "%";
+  document.getElementById("tExam").disabled = false;
 }
 function show(i){
-  cur = Math.max(0, Math.min(DATA.slides.length - 1, firstOpen(), i));
+  cur = Math.max(0, Math.min(DATA.slides.length - 1, i));
   canvas.innerHTML = DATA.slides[cur].replace(/class="pg"><\/p>/, 'class="pg">' + (cur + 1) + '</p>');
   document.getElementById("notes").textContent = DATA.notes[cur] ? "Təlimçi qeydləri: " + DATA.notes[cur] : "";
   refresh();
   fit();
 }
-setInterval(() => {
-  if (document.hidden || document.getElementById("vCourse").hidden || done(cur)) return;
-  spent[cur] = (spent[cur] || 0) + 1; store.set(KT, spent); refresh();
-}, 1000);
 document.getElementById("prev").onclick = () => show(cur - 1);
 document.getElementById("next").onclick = () => show(cur + 1);
 document.addEventListener("keydown", e => { if (document.getElementById("vCourse").hidden) return; if (e.key === "ArrowRight") show(cur + 1); if (e.key === "ArrowLeft") show(cur - 1); });
@@ -240,16 +221,14 @@ const toc = document.getElementById("toc");
 DATA.titles.forEach((t, i) => { if (/^Hissə \d/.test(t) || i === 0) { const b = document.createElement("button"); b.textContent = i === 0 ? "Başlanğıc" : t.split(" — ")[0]; b.onclick = () => show(i); toc.appendChild(b); } });
 function tab(which){ document.getElementById("vCourse").hidden = which !== "c"; document.getElementById("vExam").hidden = which !== "e"; document.getElementById("tCourse").setAttribute("aria-pressed", which === "c"); document.getElementById("tExam").setAttribute("aria-pressed", which === "e"); if (which === "c") fit(); }
 document.getElementById("tCourse").onclick = () => tab("c");
-document.getElementById("tExam").onclick = () => { if (allDone()) tab("e"); };
-document.getElementById("ruleMin").textContent = Math.ceil(MINTOTAL / 60);
-show(firstOpen());
+document.getElementById("tExam").onclick = () => tab("e");;
+show(0);
 
 // ---------- exam ----------
 let paper = [], timer = null, endAt = 0;
 function shuffle(a){ for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 function attempts(){ return store.get("risk-objectives-iso-9001-attempts") || 0; }
 document.getElementById("begin").onclick = () => {
-  if (!allDone()) { document.getElementById("startMsg").textContent = "Əvvəlcə hər slaydı minimum müddət öyrənin."; return; }
   const name = document.getElementById("fname").value.trim(), mail = document.getElementById("fmail").value.trim();
   const msg = document.getElementById("startMsg");
   if (!document.getElementById("fterms").checked) { msg.textContent = "Təlim şərtlərini qəbul etmək üçün qutunu işarələyin."; return; }

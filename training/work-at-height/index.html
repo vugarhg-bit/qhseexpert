@@ -175,8 +175,6 @@ header .qm .qd a.mo{display:none}
 <p>Course QE-WAH-01 · 57 slides in 6 parts · final exam of 20 questions, pass mark 80% · course and exam free · numbered certificate after registration ($20), verifiable online.</p>
 <p class="fine">Certificate of Completion issued by QHSE Expert. It is not an accredited, regulatory or government-recognised qualification, and it does not replace training, licences, permits or competence checks required by local law, a regulator or your client. See the <a href="/terms/training/">Training Terms</a>.</p>
 </div>
-<p class="rule"><b>RULE:</b> the exam opens only after you have studied every slide for its minimum time (about <span id="ruleMin"></span> min in total). “Next” stays locked until the time on the slide has passed; time counts only while this page is open on your screen. You cannot skip to the exam.</p>
-<p class="muted" id="examLock" style="font-weight:600"></p>
 <div class="tabs"><button id="tCourse" aria-pressed="true">1. Course</button><button id="tExam" aria-pressed="false">2. Exam</button></div>
 
 <section id="vCourse">
@@ -220,39 +218,22 @@ const PLAN = {"1": 3, "2": 4, "3": 5, "4": 5, "5": 1, "6": 2};
 const store = {get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let cur = 0;
-const KT = "work-at-height-time";
-let spent = store.get(KT) || [];
-const NEEDS = DATA.slides.map(s => Math.max(15, Math.min(60, Math.round(s.replace(/<[^>]*>/g, " ").split(/\s+/).filter(Boolean).length / 2.5))));
-const done = i => (spent[i] || 0) >= NEEDS[i];
-const firstOpen = () => { let i = 0; while (i < DATA.slides.length && done(i)) i++; return i; };
-const allDone = () => firstOpen() >= DATA.slides.length;
-const MINTOTAL = NEEDS.reduce((a, b) => a + b, 0);
 const canvas = document.getElementById("canvas"), stage = document.getElementById("stage");
 function fit(){ canvas.style.transform = "scale(" + (stage.clientWidth / 1920) + ")"; }
 function refresh(){
-  const n = DATA.slides.length, open = firstOpen(), nx = document.getElementById("next");
-  const rem = Math.max(0, NEEDS[cur] - (spent[cur] || 0));
-  document.getElementById("count").textContent = "Slide " + (cur + 1) + " of " + n + (rem ? " · read this slide for " + rem + " more s to continue" : "");
-  if (rem) { nx.disabled = true; nx.textContent = "Next in " + rem + " s"; }
-  else { nx.disabled = cur >= n - 1; nx.textContent = cur >= n - 1 ? "Last slide" : "Next →"; }
-  document.getElementById("prog").style.width = (open / n * 100) + "%";
-  const ok = allDone(), te = document.getElementById("tExam");
-  te.disabled = !ok;
-  te.title = ok ? "" : "The exam unlocks after you have studied every slide for the minimum time";
-  const lock = document.getElementById("examLock");
-  if (lock) lock.textContent = ok ? "" : "Exam locked: study every slide for its minimum time (" + (n - open) + " slide(s) left, about " + Math.ceil(NEEDS.slice(open).reduce((a, b) => a + b, 0) / 60) + " min).";
+  const n = DATA.slides.length, nx = document.getElementById("next");
+  document.getElementById("count").textContent = "Slide " + (cur + 1) + " of " + n;
+  nx.disabled = cur >= n - 1; nx.textContent = cur >= n - 1 ? "Last slide" : "Next →";
+  document.getElementById("prog").style.width = ((cur + 1) / n * 100) + "%";
+  document.getElementById("tExam").disabled = false;
 }
 function show(i){
-  cur = Math.max(0, Math.min(DATA.slides.length - 1, firstOpen(), i));
+  cur = Math.max(0, Math.min(DATA.slides.length - 1, i));
   canvas.innerHTML = DATA.slides[cur].replace(/class="pg"><\/p>/, 'class="pg">' + (cur + 1) + '</p>');
   document.getElementById("notes").textContent = DATA.notes[cur] ? "Trainer notes: " + DATA.notes[cur] : "";
   refresh();
   fit();
 }
-setInterval(() => {
-  if (document.hidden || document.getElementById("vCourse").hidden || done(cur)) return;
-  spent[cur] = (spent[cur] || 0) + 1; store.set(KT, spent); refresh();
-}, 1000);
 document.getElementById("prev").onclick = () => show(cur - 1);
 document.getElementById("next").onclick = () => show(cur + 1);
 document.addEventListener("keydown", e => { if (document.getElementById("vCourse").hidden) return; if (e.key === "ArrowRight") show(cur + 1); if (e.key === "ArrowLeft") show(cur - 1); });
@@ -261,16 +242,14 @@ const toc = document.getElementById("toc");
 DATA.titles.forEach((t, i) => { if (/^Part \d/.test(t) || i === 0) { const b = document.createElement("button"); b.textContent = i === 0 ? "Start" : t.split(" — ")[0]; b.onclick = () => show(i); toc.appendChild(b); } });
 function tab(which){ document.getElementById("vCourse").hidden = which !== "c"; document.getElementById("vExam").hidden = which !== "e"; document.getElementById("tCourse").setAttribute("aria-pressed", which === "c"); document.getElementById("tExam").setAttribute("aria-pressed", which === "e"); if (which === "c") fit(); }
 document.getElementById("tCourse").onclick = () => tab("c");
-document.getElementById("tExam").onclick = () => { if (allDone()) tab("e"); };
-document.getElementById("ruleMin").textContent = Math.ceil(MINTOTAL / 60);
-show(firstOpen());
+document.getElementById("tExam").onclick = () => tab("e");;
+show(0);
 
 // ---------- exam ----------
 let paper = [], timer = null, endAt = 0;
 function shuffle(a){ for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 function attempts(){ return store.get("work-at-height-attempts") || 0; }
 document.getElementById("begin").onclick = () => {
-  if (!allDone()) { document.getElementById("startMsg").textContent = "Please study every slide for the minimum time first."; return; }
   const name = document.getElementById("fname").value.trim(), mail = document.getElementById("fmail").value.trim();
   const msg = document.getElementById("startMsg");
   if (!document.getElementById("fterms").checked) { msg.textContent = "Please tick the box to accept the Training Terms."; return; }
