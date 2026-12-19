@@ -253,7 +253,7 @@ for (const lang of LANGS) {
 const today = new Date().toISOString().slice(0, 10);
 const seo = require("./build-seo.js")();
 const catalog = require("./catalog-pages.js")(DOCS);
-const all = [...seo, ...catalog, { loc: SITE + "/inspection/" }].concat((() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, "local", "urls.json"), "utf8")).map(loc => ({ loc })); } catch (e) { return []; } })()).concat(urls).concat((() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "training", "courses.json"), "utf8")).filter(c => fs.existsSync(path.join(ROOT, "training", c.slug, "index.html"))).map(c => ({ loc: SITE + "/training/" + c.slug + "/" })); } catch (e) { return []; } })());
+const all = [...seo, ...catalog, { loc: SITE + "/inspection/" }, { loc: SITE + "/training/internal-auditor-professional/" }, { loc: SITE + "/training/internal-auditor-14001-professional/" }, { loc: SITE + "/training/internal-auditor-45001-professional/" }].concat((() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, "local", "urls.json"), "utf8")).map(loc => ({ loc })); } catch (e) { return []; } })()).concat(urls).concat((() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, "training", "courses.json"), "utf8")).filter(c => fs.existsSync(path.join(ROOT, "training", c.slug, "index.html"))).map(c => ({ loc: SITE + "/training/" + c.slug + "/" })); } catch (e) { return []; } })());
 
 // tenders landing page (en/ru/az)
 const TEN = {
