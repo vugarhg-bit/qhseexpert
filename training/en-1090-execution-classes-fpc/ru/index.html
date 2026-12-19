@@ -169,7 +169,7 @@ header .qm .qd a.mo{display:none}
 <section id="vExam" hidden>
 <div class="box" id="examStart">
 <h2>Итоговый экзамен</h2>
-<p>20 вопросов, случайно выбранных из банка вопросов · один правильный ответ в каждом · 30 минут · проходной балл 80% (16 из 20) · две попытки.</p>
+<p>20 вопросов, случайно выбранных из банка вопросов · один правильный ответ в каждом · проходной балл 80% (16 из 20) · две попытки.</p>
 <p class="warn">Ваше имя попадёт в сертификат ровно так, как вы его введёте. Укажите полное имя, как в документе, удостоверяющем личность.</p>
 <div class="field"><label for="fname">Полное имя</label><input id="fname" autocomplete="name"></div>
 <div class="field"><label for="fcomp">Компания (необязательно)</label><input id="fcomp" autocomplete="organization"></div>
@@ -181,7 +181,7 @@ header .qm .qd a.mo{display:none}
 <p class="muted" style="font-size:12.5px">Ваше имя, компания, e-mail, результат экзамена и ваше согласие с Условиями обучения (с датой и временем) сохраняются QHSE Expert только для выдачи и проверки сертификатов и для учёта этого согласия. Они не продаются. Оплату картой обрабатывает платёжный провайдер Polar. Данные сертификата (имя, курс, дата, результат) видит любой, кто введёт номер вашего сертификата на странице проверки.</p>
 </div>
 <div id="examRun" hidden>
-<div class="timer"><span id="tleft">30:00</span><span id="answered">0 / 20 ответов</span></div>
+<div class="timer"><span></span><span id="answered">0 / 20 ответов</span></div>
 <form id="qform"></form>
 <button class="btn" id="submit">Отправить ответы</button>
 </div>
@@ -242,11 +242,10 @@ document.getElementById("begin").onclick = () => {
   paper = shuffle(paper).map(q => { const idx = shuffle(q.o.map((_, i) => i)); return { q: q.q, o: idx.map(i => q.o[i]), a: idx.indexOf(q.a), why: q.why }; });
   document.getElementById("qform").innerHTML = paper.map((q, n) => `<div class="qcard" id="qc${n}"><h3>${n + 1}. ${esc(q.q)}</h3>${q.o.map((o, k) => `<label><input type="radio" name="q${n}" value="${k}"> <span>${esc(o)}</span></label>`).join("")}<div class="why" hidden></div></div>`).join("");
   document.getElementById("examStart").hidden = true; document.getElementById("examRun").hidden = false;
-  endAt = Date.now() + MINUTES * 60000; timer = setInterval(tick, 1000); tick();
+  endAt = Date.now() + MINUTES * 60000; 
   document.getElementById("qform").onchange = () => { document.getElementById("answered").textContent = paper.filter((_, n) => document.querySelector(`input[name=q${n}]:checked`)).length + " / " + NQ + " ответов"; };
   window.scrollTo(0, 0);
 };
-function tick(){ const s = Math.max(0, Math.round((endAt - Date.now()) / 1000)); document.getElementById("tleft").textContent = "Осталось " + String(Math.floor(s / 60)).padStart(2, "0") + ":" + String(s % 60).padStart(2, "0"); if (s <= 0) finish(); }
 document.getElementById("submit").onclick = e => { e.preventDefault(); const left = paper.filter((_, n) => !document.querySelector(`input[name=q${n}]:checked`)).length; if (left && !confirm("Вопросов без ответа: " + left + ". Всё равно отправить?")) return; finish(); };
 window.QE_CERT_API = "https://qhse-certs.vugarhg.workers.dev";
 window.qePay = function(a, ev){
@@ -258,7 +257,6 @@ window.qePay = function(a, ev){
   return false;
 };
 function finish(){
-  clearInterval(timer);
   let score = 0;
   paper.forEach((q, n) => { const c = document.querySelector(`input[name=q${n}]:checked`); const ok = c && +c.value === q.a; if (ok) score++; const card = document.getElementById("qc" + n); card.classList.add(ok ? "ok" : "bad"); const w = card.querySelector(".why"); w.hidden = false; w.textContent = (ok ? "Верно. " : "Правильный ответ: " + q.o[q.a] + ". ") + q.why; card.querySelectorAll("input").forEach(i => i.disabled = true); });
   const pct = Math.round(score / NQ * 100), pass = pct >= PASS;
