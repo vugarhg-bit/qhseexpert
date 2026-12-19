@@ -79,7 +79,7 @@ const DP = {
 
 // Per-document extras (EN pages): topical sentence, at-a-glance table, related guides and kit link.
 const DOC_WHY = [
-  [/^hse-m-01\\b/, "It defines the scope, structure and responsibilities of the integrated HSE management system and explains how the organisation addresses ISO 45001 and ISO 14001 clauses 4–10."],
+  [/^hse-m-01\b/, "It defines the scope, structure and responsibilities of the integrated HSE management system and explains how the organisation addresses ISO 45001 and ISO 14001 clauses 4–10."],
   [/forklift|crane|lifting|sling|hoist|vehicle|truck/, "It supports safe use and inspection of lifting equipment and vehicles, a frequent topic in audits and client site inspections."],
   [/permit|isolation|loto|hot work|confined|work at height|excavat/, "It controls high-risk work before it starts, with checks, sign-offs and a defined closure."],
   [/emergency|evacuation|fire|first aid|spill/, "It prepares the site for emergencies. Auditors check that it is current, known to the workforce and tested in drills."],
