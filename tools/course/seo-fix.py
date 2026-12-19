@@ -29,6 +29,7 @@ for c in courses:
     t = re.sub(r"<title>.*?</title>", lambda m: f"<title>{html.escape(title)}</title>", t, count=1, flags=re.S)
     t = re.sub(r'<meta name="description"[^>]*>\s*', "", t)
     t = re.sub(r'<link rel="canonical"[^>]*>\s*', "", t)
+    t = re.sub(r'<link rel="alternate" hreflang="[^"]*"[^>]*>\s*', "", t)
     t = re.sub(r'<meta (?:property="og:|name="twitter:)[^>]*>\s*', "", t)
     inject = (f'<meta name="description" content="{html.escape(desc, quote=True)}">\n'
               f'<link rel="canonical" href="{url}">\n'
@@ -59,8 +60,19 @@ for c in courses:
         url = f'https://qhseexpert.com/training/{c["slug"]}/{lg}/'
         t = re.sub(r'<meta name="description"[^>]*>\s*', "", t)
         t = re.sub(r'<link rel="canonical"[^>]*>\s*', "", t)
+        t = re.sub(r'<link rel="alternate" hreflang="[^"]*"[^>]*>\s*', "", t)
+        t = re.sub(r'<meta (?:property="og:|name="twitter:)[^>]*>\s*', "", t)
+        mt0 = re.search(r"<title>(.*?)</title>", t, flags=re.S)
+        ttl = html.unescape(mt0.group(1)) if mt0 else c["title"]
+        loc = "ru_RU" if lg == "ru" else "az_AZ"
         inject = (f'<meta name="description" content="{html.escape(desc, quote=True)}">\n'
-                  f'<link rel="canonical" href="{url}">\n' + alts(c))
+                  f'<link rel="canonical" href="{url}">\n'
+                  f'<meta property="og:type" content="website"><meta property="og:site_name" content="QHSE Expert">'
+                  f'<meta property="og:title" content="{html.escape(ttl, quote=True)}">'
+                  f'<meta property="og:description" content="{html.escape(desc, quote=True)}">'
+                  f'<meta property="og:url" content="{url}"><meta property="og:locale" content="{loc}">'
+                  f'<meta property="og:image" content="https://qhseexpert.com/thumb.png">'
+                  f'<meta name="twitter:card" content="summary_large_image">\n' + alts(c))
         mt = re.search(r"<title>(.*?)</title>", t, flags=re.S)
         if mt and len(mt.group(1)) > 65:
             short = re.sub(r" — (онлайн-курс и экзамен|onlayn kurs və imtahan)(?= \| QHSE)", "", mt.group(1))
