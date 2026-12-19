@@ -2,6 +2,8 @@
 """Static site checks: title/description length, canonical, H1, JSON-LD validity, internal links."""
 import json, os, re, sys
 from html.parser import HTMLParser
+from urllib.parse import urlparse
+from xml.etree import ElementTree
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 SKIP_DIRS = {".git", "tools", "private", "node_modules", "samples", "verify", "portal"}
@@ -69,6 +71,40 @@ for f, url in pages():
         if not h: continue
         tgt = h if h.startswith("/") else os.path.normpath(os.path.join(url, h)).replace(os.sep, "/")
         if not exists(tgt): errors.append(f"{url}: broken link {h}")
+
+# Validate every sitemap URL against a real, indexable page and its canonical.
+sitemap = os.path.join(ROOT, "sitemap.xml")
+if os.path.exists(sitemap):
+    try:
+        xml = ElementTree.parse(sitemap).getroot()
+        ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+        locs = [e.text.strip() for e in xml.findall(".//sm:loc", ns) if e.text]
+        if len(locs) != len(set(locs)):
+            errors.append("sitemap.xml: duplicate URL entries")
+        for loc in locs:
+            u = urlparse(loc)
+            if u.scheme != "https" or u.netloc != "qhseexpert.com":
+                errors.append(f"sitemap.xml: non-canonical host or scheme: {loc}")
+                continue
+            rel = u.path.lstrip("/")
+            if not rel:
+                rel = "index.html"
+            elif rel.endswith("/"):
+                rel += "index.html"
+            target = os.path.join(ROOT, rel)
+            if not os.path.isfile(target):
+                errors.append(f"sitemap.xml: URL has no matching HTML file: {loc}")
+                continue
+            p = P()
+            p.feed(open(target, encoding="utf-8", errors="ignore").read())
+            if p.noindex:
+                errors.append(f"sitemap.xml: noindex page included: {loc}")
+            if p.canon != loc:
+                errors.append(f"sitemap.xml: canonical mismatch for {loc} (found {p.canon})")
+    except Exception as e:
+        errors.append(f"sitemap.xml: could not be parsed ({e})")
+else:
+    errors.append("sitemap.xml: missing")
 
 print(f"Checked {n} pages: {len(errors)} errors, {len(warnings)} warnings")
 for w in warnings[:40]: print("WARN", w)
