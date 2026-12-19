@@ -48,6 +48,9 @@ function fitTitle(t) {
   // too long: cut at a word boundary, drop dangling connecting words, no ellipsis
   let c = t.slice(0, 70), sp = c.lastIndexOf(" ");
   if (sp > 40) c = c.slice(0, sp);
+  // Never leave a dangling parenthesis or a half-finished parenthetical standard in a title.
+  const open = c.lastIndexOf("("), close = c.lastIndexOf(")");
+  if (open > close) c = c.slice(0, open).trim();
   const STOP = /^(for|of|the|a|an|to|and|or|in|on|at|by|with|from|that|how|why|what|did|was|were|is|\u0438|\u0432|\u043d\u0430|\u043f\u043e|\u0434\u043b\u044f|\u043a\u0430\u043a|\u0447\u0442\u043e|\u0441|\u0438\u0437|\u043f\u0440\u0438|\u043e|\u043a|\u043d\u0435|v\u0259|\u00fc\u00e7\u00fcn|il\u0259|bir|n\u0259|nec\u0259)$/i;
   let w = c.replace(/[\s,;:\u2013\u2014-]+$/, "").split(" ");
   while (w.length > 3 && STOP.test(w[w.length - 1].replace(/[\u00ab\u00bb"'.,:;]/g, ""))) w.pop();
@@ -76,6 +79,7 @@ const DP = {
 
 // Per-document extras (EN pages): topical sentence, at-a-glance table, related guides and kit link.
 const DOC_WHY = [
+  [/^hse-m-01\\b/, "It defines the scope, structure and responsibilities of the integrated HSE management system and explains how the organisation addresses ISO 45001 and ISO 14001 clauses 4–10."],
   [/forklift|crane|lifting|sling|hoist|vehicle|truck/, "It supports safe use and inspection of lifting equipment and vehicles, a frequent topic in audits and client site inspections."],
   [/permit|isolation|loto|hot work|confined|work at height|excavat/, "It controls high-risk work before it starts, with checks, sign-offs and a defined closure."],
   [/emergency|evacuation|fire|first aid|spill/, "It prepares the site for emergencies. Auditors check that it is current, known to the workforce and tested in drills."],
@@ -181,7 +185,7 @@ for (const lang of LANGS) {
     const guide = (cat ? `<h2>${gh.who}</h2><p>${esc(cat[lang] || cat.en)}</p>` : "") + (typ ? `<h2>${gh.how}</h2><p>${esc(typ[lang] || typ.en)}</p>` : "");
     let overview = "", glance = "", why = "", relg = "", kitl = "", diff = "";
     if (lang === "en") {
-      const hay = (d.title + " " + tr(d.d, "en")).toLowerCase();
+      const hay = (d.code + " " + d.title + " " + tr(d.d, "en")).toLowerCase();
       const w = DOC_WHY.find(([re]) => re.test(hay));
       overview = DOC_OV[d.code] ? `<h2>Overview</h2><p>${esc(DOC_OV[d.code])}</p>` : "";
       glance = `<h2>At a glance</h2><table class="gl"><tr><td>Document code</td><td>${esc(d.code)}</td></tr><tr><td>Type</td><td>${esc(d.type)}</td></tr><tr><td>Area</td><td>${esc(d.cat)}</td></tr><tr><td>Standard</td><td>${esc(d.std)}</td></tr><tr><td>Format</td><td>${esc(d.fmt)}, editable</td></tr><tr><td>Length</td><td>${d.pages} pages (${d.shown} in the free preview)</td></tr></table>`;
