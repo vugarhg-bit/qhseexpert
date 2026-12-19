@@ -63,6 +63,19 @@ export default {
         const id = String(m.cert_id || "").toUpperCase();
         if (ID_RE.test(id) && !(await env.CERTS.get("cert:" + id))) {
           await env.CERTS.put("cert:" + id, JSON.stringify({ id, name: m.name, company: m.company || "", course: m.course, code: m.code || "", date: m.date, score: m.score || "", paid_at: new Date().toISOString(), order: ev.data?.id }));
+          // Best-effort e-mail with the certificate link, so the buyer keeps it even if the success page was closed.
+          // Needs the RESEND_API_KEY secret; without it nothing is sent. A failure never breaks the webhook.
+          try {
+            const to = ev.data?.customer?.email;
+            if (env.RESEND_API_KEY && to && /^\S+@\S+\.\S+$/.test(to)) {
+              const link = `${env.SITE}/verify/?id=${id}`;
+              const text = `Hello,\n\nThank you for your payment. Your certificate has been registered and is ready.\n\nCertificate: ${m.course}\nName on certificate: ${m.name}\nCertificate No.: ${id}\n\nTo get your official certificate (PDF):\n1. Open ${link}\n2. Click "Check", then "Print / save official certificate (PDF)".\n\nAnyone can verify the certificate at qhseexpert.com/verify using this number.\n\nIf anything is wrong with the name or the certificate, reply to this email and we will fix it.\n\nQHSE Expert\ninfo@qhseexpert.com`;
+              const r = await fetch("https://api.resend.com/emails", { method: "POST",
+                headers: { "Authorization": "Bearer " + String(env.RESEND_API_KEY).trim(), "Content-Type": "application/json" },
+                body: JSON.stringify({ from: "QHSE Expert <info@qhseexpert.com>", to: [to], reply_to: "info@qhseexpert.com", subject: "Your QHSE Expert certificate is registered and ready", text }) });
+              if (!r.ok) console.log("resend", r.status, (await r.text()).slice(0, 200));
+            }
+          } catch (e) { console.log("certificate email failed", String(e)); }
         }
       }
       return new Response("ok");

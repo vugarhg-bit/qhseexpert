@@ -14,3 +14,4 @@ CERT_PRODUCT_ID = "0eecc60d-606e-40a9-88ff-72acf9b21278"
 # Secrets (set with `wrangler secret put`, never commit):
 #   POLAR_TOKEN           organization token with checkouts:write
 #   POLAR_WEBHOOK_SECRET  secret of the Polar webhook endpoint for this worker
+#   RESEND_API_KEY        optional; Resend key (sending domain qhseexpert.com) for the certificate e-mail after payment
