@@ -274,7 +274,7 @@ window.qePay = function(a, ev){
   ev.preventDefault(); const t = a.textContent; a.textContent = "Opening payment…";
   fetch(window.QE_CERT_API + "/checkout", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({cert: JSON.parse(a.dataset.cert)})})
     .then(r => r.json()).then(d => { if (d.url) location.href = d.url; else if (d.registered) location.href = d.verify; else throw 0; })
-    .catch(() => { a.textContent = t; window.open(a.href, "_blank", "noopener"); });
+    .catch(() => { a.textContent = t; let m = document.getElementById("payErr"); if (!m) { m = document.createElement("p"); m.id = "payErr"; m.style.cssText = "color:#d64545;margin-top:10px"; a.parentNode.appendChild(m); } let n = ""; try { n = JSON.parse(a.dataset.cert).id; } catch (e) {} m.textContent = "Payment could not be started. Please keep this page open and press the button again in a minute. If it keeps failing, write to info@qhseexpert.com with your certificate number " + n + "."; });
   return false;
 };
 function finish(){
@@ -284,7 +284,7 @@ function finish(){
   document.getElementById("submit").hidden = true;
   const name = document.getElementById("fname").value.trim(), comp = document.getElementById("fcomp").value.trim(), mail = document.getElementById("fmail").value.trim();
   const d = new Date(), date = d.toISOString().slice(0, 10);
-  const id = "QE-IAE-01".replace(/-0?\d+$/,"") + "-" + date.replace(/-/g, "") + "-" + Math.random().toString(36).slice(2, 6).toUpperCase();
+  const id = "QE-IAE-01".replace(/-0?\d+$/,"") + "-" + date.replace(/-/g, "") + "-" + Math.random().toString(36).slice(2).padEnd(4, "0").slice(0, 4).toUpperCase();
   window.QELog && QELog("finish", {code:"QE-IAE-01", course:"Internal Auditor: Professional Level (ISO 14001)", name, company:comp, email:mail, attempt:attempts(), score:score+"/"+NQ, pct:pct+"%", result:pass?"PASSED":"FAILED", cert:pass?id:"", minutes:Math.round((MINUTES*60000-(endAt-Date.now()))/60000)});
   const done = document.getElementById("examDone"); done.hidden = false;
   if (pass) {
