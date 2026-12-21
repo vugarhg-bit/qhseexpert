@@ -26,8 +26,8 @@ The remaining production release gates are end-to-end generation and export test
 Repository Actions secrets used by the deployment workflow:
 - `QHSE_AI_SUPABASE_URL`
 - `QHSE_AI_SUPABASE_ANON_KEY`
-- `QHSE_AI_OPENAI_API_KEY`
-- Optional: `QHSE_AI_OPENAI_MODEL` (defaults to `gpt-4.1-mini`).
+- Optional fallback: `QHSE_AI_OPENAI_API_KEY`
+- Optional fallback model: `QHSE_AI_OPENAI_MODEL` (defaults to `gpt-4.1-mini`). Cloudflare Workers AI is the primary provider.
 
 The deployment workflow syncs configured values to the Cloudflare Worker. Never place private keys in browser code or commit them to Git.
 
