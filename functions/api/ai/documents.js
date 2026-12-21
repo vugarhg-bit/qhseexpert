@@ -21,7 +21,10 @@ export async function onRequest({request,env}){
    return reply({documents:docs});
   }
   if(request.method!=="PATCH"&&request.method!=="POST")return reply({error:"Method not allowed"},405);
-  const input=await request.json(),id=String(input.document_id||"");
+  const raw=await request.text();
+  if(raw.length>160000)return reply({error:"Request body is too large."},413);
+  let input;try{input=JSON.parse(raw)}catch{return reply({error:"Invalid JSON request."},400)}
+  const id=String(input.document_id||"");
   if(!id)return reply({error:"document_id required"},400);
   const docs=await db(base,"/rest/v1/ai_documents?select=*&id=eq."+encodeURIComponent(id),token,key);
   const doc=docs?.[0];if(!doc)return reply({error:"Document not found."},404);
@@ -36,7 +39,9 @@ export async function onRequest({request,env}){
   }
   if(input.action==="submit_review"){
    if(!["admin","specialist"].includes(role))return reply({error:"Insufficient permissions."},403);
-   if(doc.status==="approved")return reply({error:"Approved documents must be reopened by an administrator before review."},409);
+   if(doc.status!=="draft")return reply({error:"Only a complete draft can be submitted for review."},409);
+   if(Array.isArray(doc.missing_information)&&doc.missing_information.length)return reply({error:"Resolve all missing information before submitting this document for review."},409);
+   if(!doc.generated_content||typeof doc.generated_content!=="object")return reply({error:"The document has no generated content to review."},409);
    const updated=await db(base,"/rest/v1/ai_documents?id=eq."+encodeURIComponent(id),token,key,"PATCH",{status:"in_review",reviewed_by:user.id});
    await db(base,"/rest/v1/ai_document_audit_events",token,key,"POST",{organization_id:doc.organization_id,document_id:id,actor_id:user.id,event_type:"submitted_for_review",details:{revision:doc.revision}});
    return reply({document:updated?.[0]});
