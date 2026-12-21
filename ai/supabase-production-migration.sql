@@ -220,3 +220,48 @@ for each row execute function public.touch_updated_at();
 drop trigger if exists documents_touch_updated_at on public.qhse_documents;
 create trigger documents_touch_updated_at before update on public.qhse_documents
 for each row execute function public.touch_updated_at();
+
+-- Explicit API privileges. Row-level security remains the tenant and role boundary.
+grant usage on schema public to authenticated;
+grant select on public.organisations to authenticated;
+grant select on public.organisation_members to authenticated;
+grant select, insert, update on public.projects to authenticated;
+grant select, insert, update on public.qhse_documents to authenticated;
+grant select, insert on public.document_versions to authenticated;
+grant select, insert on public.document_audit_events to authenticated;
+
+-- Approved revisions are immutable while they remain approved. An authorised
+-- editor must first move the document back to draft (which clears approval).
+create or replace function public.enforce_document_approval_authority()
+returns trigger
+language plpgsql
+security definer
+set search_path = public
+as $$
+declare actor_role text;
+begin
+  if old.status = 'approved' and new.status = 'approved' and (
+    new.title is distinct from old.title or
+    new.reference_code is distinct from old.reference_code or
+    new.revision is distinct from old.revision or
+    new.intake is distinct from old.intake or
+    new.generated_content is distinct from old.generated_content or
+    new.rendered_text is distinct from old.rendered_text or
+    new.missing_information is distinct from old.missing_information
+  ) then
+    raise exception 'Approved documents are immutable. Reopen as draft before editing.';
+  end if;
+
+  if new.status = 'approved' and old.status is distinct from 'approved' then
+    select m.role into actor_role
+    from public.organisation_members m
+    where m.organisation_id = new.organisation_id and m.user_id = auth.uid();
+
+    if actor_role is null or actor_role not in ('owner','admin','approver')
+       or new.approved_by is distinct from auth.uid() or new.approved_at is null then
+      raise exception 'Only an authorised organisation approver may approve this document';
+    end if;
+  end if;
+  return new;
+end;
+$$;
