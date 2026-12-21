@@ -52,6 +52,21 @@ def exists(path):
     return os.path.exists(p) or os.path.exists(os.path.join(p, "index.html"))
 
 
+# Keep the large homepage application outside HTML so it can be cached separately.
+for home, bundle in {
+    "index.html": "/assets/home.js",
+    "az/index.html": "/assets/home-az.js",
+    "ru/index.html": "/assets/home-ru.js",
+}.items():
+    fpath = os.path.join(ROOT, home)
+    html = open(fpath, encoding="utf-8", errors="ignore").read() if os.path.isfile(fpath) else ""
+    if bundle not in html:
+        errors.append(f"/{home}: missing external homepage bundle {bundle}")
+    if "/* ===== CONTENT:" in html:
+        errors.append(f"/{home}: large homepage script is still inline")
+    if not os.path.isfile(os.path.join(ROOT, bundle.lstrip("/"))):
+        errors.append(f"/{home}: referenced homepage bundle does not exist")
+
 n = 0
 seen_titles = {}
 for f, url in pages():
