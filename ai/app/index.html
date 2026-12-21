@@ -34,7 +34,8 @@
 </section></div></section></main>
 <script type="module">
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
-const API_BASE="https://qhseexpert-ai-api.vugarhg.workers.dev";\nconst $=id=>document.getElementById(id);let supabase=null,authMode="signin",docType="risk_assessment",orgId=null,currentDoc=null,currentContent=null;
+const API_BASE="https://qhseexpert-ai-api.vugarhg.workers.dev";
+const $=id=>document.getElementById(id);let supabase=null,authMode="signin",docType="risk_assessment",orgId=null,currentDoc=null,currentContent=null;
 const fieldNames=["project","task","location","work_steps","people","equipment","conditions","permits","emergency","risk_matrix"];
 function message(id,text,kind=""){const e=$(id);e.textContent=text;e.className="notice "+kind+(text?"":" hidden")}
 function token(){return supabase?.auth.getSession().then(x=>x.data.session?.access_token)}
