@@ -73,7 +73,9 @@ jobs:
               raise SystemExit("Document Control database migration is missing")
           if 'env.AI' not in config or 'env.OPENAI_API_KEY' not in config:
               raise SystemExit("AI configuration must recognise Workers AI and OpenAI fallback")
-          print("AI template presets, RA/MS mapping, company-template persistence and provider detection: PASS")
+          if 'Not supplied — client confirmation required' not in api:
+              raise SystemExit("Document Control rows must show explicit pending markers for unknown fields")
+          print("AI template presets, RA/MS/Document Control mapping, company-template persistence and provider detection: PASS")
           PY
       - name: Validate Cloudflare Pages function syntax
         run: |
