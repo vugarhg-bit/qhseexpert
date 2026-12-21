@@ -1,6 +1,6 @@
 const JSON_HEADERS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
-const MAX_BODY = 48_000;
+const MAX_BODY = 96_000;
 const TYPES = new Set(["risk_assessment", "method_statement"]);
 const REQUIRED = {
   risk_assessment: ["task", "project", "location", "work_steps", "people", "equipment", "conditions", "emergency", "risk_matrix"],
@@ -58,7 +58,7 @@ export async function onRequestPost({ request, env }) {
       const questions = gaps.map(key => ({ field: key, question: (labels[key] || key) + " — please provide the actual information, or state 'not confirmed'." }));
       return json({ status: "needs_clarification", missing_fields: gaps, questions, message: "The information is not yet sufficient for a responsible document draft. Please answer the questions; unknown site facts will not be assumed." });
     }
-    const safeIntake = Object.fromEntries(Object.entries(intake).map(([k,v]) => [k, safeText(v)]));
+    const template = intake.custom_template && typeof intake.custom_template === "object" ? intake.custom_template : {};\n    const templateText = safeText(template.content, 14000);\n    const templateName = safeText(template.file_name, 180);\n    const safeIntake = Object.fromEntries(Object.entries(intake).filter(([k,v]) => k !== "custom_template" && (typeof v === "string" || typeof v === "number" || typeof v === "boolean")).map(([k,v]) => [k, safeText(String(v), 6000)]));
     const schema = type === "risk_assessment" ? {
       type:"object",additionalProperties:false,required:["title","scope","work_steps","assumptions","missing_information","risk_matrix","review_checks"],
       properties:{
@@ -140,9 +140,9 @@ export async function onRequestPost({ request, env }) {
     const saved = await supabase(base + "/rest/v1/ai_documents", token, env.SUPABASE_ANON_KEY, "POST", {
       organization_id:orgId, project_id:input.project_id || null, document_type:type, title,
       status: document.missing_information.length ? "incomplete" : "draft",
-      intake:safeIntake, missing_information:document.missing_information,
+      intake:{...safeIntake, ...(templateText ? {custom_template_file:templateName, custom_template_reference:templateText} : {})}, missing_information:document.missing_information,
       generated_content:document, rendered_text:JSON.stringify(document,null,2), created_by:profile.id,
-      model_metadata:{model, schema_version:"1.0", generated_at:new Date().toISOString(), quality_issues:issues}
+      model_metadata:{model, schema_version:"1.1", document_format:safeIntake.document_format || "international", custom_template_file:templateName || null, generated_at:new Date().toISOString(), quality_issues:issues}
     });
     const savedDoc = saved?.[0];
     if (savedDoc) {
