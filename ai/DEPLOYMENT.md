@@ -14,8 +14,8 @@ The isolated Cloudflare Worker deployment completed successfully on 21 December 
 Open repository Settings → Secrets and variables → Actions and add:
 - `QHSE_AI_SUPABASE_URL` — Supabase project URL.
 - `QHSE_AI_SUPABASE_ANON_KEY` — Supabase publishable/anon key.
-- `QHSE_AI_OPENAI_API_KEY` — server-side OpenAI API key with API billing enabled.
-- `QHSE_AI_OPENAI_MODEL` — optional; defaults to `gpt-4.1-mini`.
+- `QHSE_AI_OPENAI_API_KEY` — optional server-side fallback if OpenAI generation is used; Cloudflare Workers AI is the primary configured provider.
+- `QHSE_AI_OPENAI_MODEL` — optional fallback model; defaults to `gpt-4.1-mini`.
 
 After adding the secrets, run the **Deploy QHSEExpert AI API Worker** workflow from GitHub Actions. The workflow transfers the values to encrypted Cloudflare Worker secrets. Never paste keys into this document, the website, or Git.
 
