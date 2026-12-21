@@ -135,10 +135,34 @@ export async function onRequestPost({ request, env }) {
     if (!outputText) return json({ error:"The AI provider returned no structured document." }, 502);
     let document; try { document=JSON.parse(outputText); } catch { return json({ error:"The AI output could not be validated as a document." }, 502); }
     const issues = [];
-    if (type==="risk_assessment" && (!Array.isArray(document.work_steps) || document.work_steps.length < 2)) issues.push("Risk assessment must cover each meaningful work step; at least two work-step records are expected.");
-    if (type==="method_statement" && (!Array.isArray(document.work_sequence) || document.work_sequence.length < 3)) issues.push("Method statement work sequence is too short; competent review is required.");
+    const requestedSteps = String(safeIntake.work_steps || "").split(/\\s*;\\s*/).map(x=>x.trim()).filter(Boolean);
+    if (type==="risk_assessment") {
+      const steps = Array.isArray(document.work_steps) ? document.work_steps : [];
+      if (steps.length < Math.max(2, requestedSteps.length)) issues.push("Risk assessment does not cover every supplied work step.");
+      if (!String(document.title || "").trim() || !String(document.scope || "").trim()) issues.push("Document title and scope must be populated.");
+      if (!String(document.risk_matrix || "").trim()) issues.push("The supplied risk matrix and scoring basis must be stated.");
+      steps.forEach((step,index)=>{
+        const n=index+1;
+        if (!String(step.step || "").trim()) issues.push("Work step "+n+" has no activity description.");
+        if (!Array.isArray(step.hazards) || !step.hazards.some(x=>String(x).trim())) issues.push("Work step "+n+" has no identified hazard.");
+        if (!Array.isArray(step.consequences) || !step.consequences.some(x=>String(x).trim())) issues.push("Work step "+n+" has no credible consequence.");
+        if (!Array.isArray(step.additional_controls) || !step.additional_controls.some(x=>String(x).trim())) issues.push("Work step "+n+" has no additional control or explicit pending action.");
+        if (!String(step.initial_risk || "").trim() || !String(step.residual_risk || "").trim()) issues.push("Work step "+n+" is missing initial or residual risk status.");
+        if (!String(step.control_owner || "").trim()) issues.push("Work step "+n+" has no accountable control owner.");
+        if (!String(step.verification || "").trim()) issues.push("Work step "+n+" has no control verification method.");
+      });
+    }
+    if (type==="method_statement") {
+      const sequence = Array.isArray(document.work_sequence) ? document.work_sequence : [];
+      if (sequence.length < Math.max(3, requestedSteps.length)) issues.push("Method statement does not cover the supplied work sequence in sufficient detail.");
+      if (!String(document.title || "").trim() || !String(document.purpose_scope || "").trim()) issues.push("Method statement title and purpose/scope must be populated.");
+      if (!Array.isArray(document.responsibilities) || !document.responsibilities.some(x=>String(x).trim())) issues.push("Method statement responsibilities are missing.");
+      if (!Array.isArray(document.resources) || !document.resources.some(x=>String(x).trim())) issues.push("Method statement resources are missing.");
+      if (!Array.isArray(document.hazards_controls) || !document.hazards_controls.some(x=>String(x).trim())) issues.push("Task hazards and controls are missing.");
+      if (!String(document.emergency || "").trim()) issues.push("Emergency arrangements are missing.");
+    }
     if (!Array.isArray(document.assumptions) || !Array.isArray(document.missing_information) || !Array.isArray(document.review_checks)) issues.push("Assumptions, missing information and review checks are mandatory.");
-    if (issues.length) return json({ status:"incomplete", quality_issues:issues, document, message:"The generated content did not pass the minimum completeness gate. Do not issue it." });
+    if (issues.length) return json({ status:"incomplete", quality_issues:[...new Set(issues)], document, message:"The generated content did not pass the completeness gate. Do not issue it; resolve the flagged sections and regenerate or review them." });
     const title = safeText(document.title || safeIntake.task, 240);
     const saved = await supabase(base + "/rest/v1/ai_documents", token, env.SUPABASE_ANON_KEY, "POST", {
       organization_id:orgId, project_id:input.project_id || null, document_type:type, title,
