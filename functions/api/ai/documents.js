@@ -17,7 +17,7 @@ export async function onRequest({request,env}){
   if(request.method==="GET"){
    const url=new URL(request.url),org=url.searchParams.get("organization_id");
    if(!org)return reply({error:"organization_id required"},400);
-   const docs=await db(base,"/rest/v1/ai_documents?select=id,title,document_type,status,revision,created_at,updated_at,missing_information,generated_content&organization_id=eq."+encodeURIComponent(org)+"&order=updated_at.desc&limit=100",token,key);
+   const docs=await db(base,"/rest/v1/ai_documents?select=id,title,document_type,status,revision,created_at,updated_at,missing_information,generated_content,intake&organization_id=eq."+encodeURIComponent(org)+"&order=updated_at.desc&limit=100",token,key);
    return reply({documents:docs});
   }
   if(request.method!=="PATCH"&&request.method!=="POST")return reply({error:"Method not allowed"},405);
