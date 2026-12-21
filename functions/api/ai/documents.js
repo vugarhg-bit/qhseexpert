@@ -7,9 +7,9 @@ async function db(base,path,token,key,method="GET",body){
 }
 export async function onRequest({request,env}){
  if(!env.SUPABASE_URL||!env.SUPABASE_ANON_KEY)return reply({error:"Supabase is not configured."},503);
- const token=(request.headers.get("authorization")||"").replace(/^Bearer\\s+/,"");
+ const auth=request.headers.get("authorization")||""; const token=auth.startsWith("Bearer ")?auth.slice(7):"";
  if(!token)return reply({error:"Sign in required."},401);
- const base=env.SUPABASE_URL.replace(/\\/$/,""),key=env.SUPABASE_ANON_KEY;
+ const base=env.SUPABASE_URL.endsWith("/")?env.SUPABASE_URL.slice(0,-1):env.SUPABASE_URL,key=env.SUPABASE_ANON_KEY;
  try{
   const u=await fetch(base+"/auth/v1/user",{headers:{apikey:key,authorization:"Bearer "+token}});
   if(!u.ok)return reply({error:"Session expired."},401);
