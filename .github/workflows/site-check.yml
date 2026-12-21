@@ -77,6 +77,7 @@ jobs:
               raise SystemExit("Document Control rows must show explicit pending markers for unknown fields")
           print("AI template presets, RA/MS/Document Control mapping, company-template persistence and provider detection: PASS")
           PY
+          node ai/tests/template-mapping.test.mjs
       - name: Validate Cloudflare Pages function syntax
         run: |
           for file in functions/api/config.js functions/api/ai/generate.js functions/api/ai/documents.js; do
