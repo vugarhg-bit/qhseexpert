@@ -7,29 +7,33 @@ The public entry point is `/ai/`; the authenticated workspace is `/ai/app/`.
 - Product landing page describing the QHSE workflow and module roadmap.
 - Authenticated workspace UI using Supabase Auth.
 - Company onboarding and organisation-scoped document library.
-- Structured intake for Risk Assessment / JSA and Method Statement.
+- Structured intake for Risk Assessment / JSA, Method Statement and Document Control Register.
 - Server-side clarification gate before AI generation.
 - Strict structured JSON output from the configured AI model.
 - Basic completeness checks, editable drafts, revision history, review and role-checked approval.
-- Browser DOCX/PDF export.
+- Browser DOCX/PDF export with built-in table-first layouts and client-template mapping for supported Risk Assessment, Method Statement and Document Control Register forms.
 - Separate Cloudflare Worker API at `https://qhseexpert-ai-api.vugarhg.workers.dev`; it reuses the API handlers under `functions/api/` and applies CORS for qhseexpert.com.
 - GitHub Actions deployment workflow for the API Worker.
 
-## Not yet production-ready
-The API Worker is deployed, but the production credentials are not configured. The last deployment run confirmed that the GitHub Actions secrets below are currently absent. The Supabase migration has not yet been applied or verified against the intended project. Therefore sign-up, generation, saving and approvals are not yet operational.
+## Deployment and acceptance status
+
+The isolated Cloudflare Worker is deployed. The configuration endpoint recognises Cloudflare Workers AI and the OpenAI fallback; server-side credentials are transferred through encrypted GitHub Actions secrets. The additive Supabase AI schema and private `qhse-ai-templates` bucket have been applied to the intended `qhse-platform` project. The Document Control Register type was enabled with a separate additive migration.
+
+The remaining production release gates are end-to-end generation and export tests using real client templates, tenant-isolation tests with separate organisations, role-based review/approval tests, and competent QHSE acceptance of representative documents. A successful CI syntax/SEO check is not a substitute for these tests.
 
 ## Production configuration
-Add these repository Actions secrets:
+
+Repository Actions secrets used by the deployment workflow:
 - `QHSE_AI_SUPABASE_URL`
 - `QHSE_AI_SUPABASE_ANON_KEY`
 - `QHSE_AI_OPENAI_API_KEY`
 - Optional: `QHSE_AI_OPENAI_MODEL` (defaults to `gpt-4.1-mini`).
 
-The deployment workflow syncs these to the Cloudflare Worker when run. Never place private keys in browser code or commit them to Git.
+The deployment workflow syncs configured values to the Cloudflare Worker. Never place private keys in browser code or commit them to Git.
 
-Apply and review `supabase-production-migration.sql` in the intended Supabase project, configure Auth URLs, and test tenant isolation with two separate users before customer launch.
+The additive Document Control migration is `migrations/2026-12-21-document-control-type.sql`. Verify the migration history before applying any SQL again.
 
 ## Product scope
-The first release is intentionally focused on Risk Assessment / JSA and Method Statement. ISO compliance, tender assistance, training builder and QHSE chat are roadmap modules, not live services yet.
+The first release includes Risk Assessment / JSA, Method Statement and Document Control Register. ISO compliance, tender assistance, training builder and QHSE chat remain roadmap modules, not live services yet. ISO compliance, tender assistance, training builder and QHSE chat are roadmap modules, not live services yet.
 
 All generated documents remain drafts for competent-person review. The system must never auto-approve, issue or certify a document.
