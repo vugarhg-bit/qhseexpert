@@ -48,6 +48,10 @@ jobs:
               'data-template-preset="technical"',
               'data-template-preset="field"',
               'data-template-upload',
+              'id="document-template"',
+              'RA-01','RA-02','RA-03','MS-01','MS-02','MS-03','DC-01','DC-02','DC-03',
+              'renderDocumentTemplateOptions(type)',
+              'data.document_template_id=$("document-template").value',
               'data-type="document_control"',
               'document-control-intake',
               'DOCUMENT_CONTROL_HEADER_MAP',
@@ -75,7 +79,7 @@ jobs:
               raise SystemExit("AI configuration must recognise Workers AI and OpenAI fallback")
           if 'Not supplied — client confirmation required' not in api:
               raise SystemExit("Document Control rows must show explicit pending markers for unknown fields")
-          print("AI template presets, RA/MS/Document Control mapping, company-template persistence and provider detection: PASS")
+          print("AI type-specific RA/MS/Document Control templates, custom-template mapping, company-template persistence and provider detection: PASS")
           PY
           node ai/tests/template-mapping.test.mjs
       - name: Validate Cloudflare Pages function syntax
