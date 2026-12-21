@@ -203,7 +203,7 @@ create policy "authors and reviewers update documents" on public.qhse_documents
 for update to authenticated using (
   public.is_org_member(organisation_id)
   and exists (select 1 from public.organisation_members m
-    where m.organisation_id = organisation_id and m.user_id = auth.uid()
+    where m.organisation_id = qhse_documents.organisation_id and m.user_id = auth.uid()
     and m.role in ('owner','admin','author','reviewer','approver'))
 ) with check (
   public.is_org_member(organisation_id)
