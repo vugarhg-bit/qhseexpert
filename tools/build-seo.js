@@ -40,6 +40,19 @@ function homes() {
     out = out.replace(/(<([a-z0-9]+)\b[^>]*\bdata-i="(\w+)"[^>]*>)([^<]*)(<\/\2>)/g, (all, open, tag, k, txt, close) => UI[lang] && UI[lang][k] ? open + esc(UI[lang][k]) + close : all);
     const FL = { az: ['/az/iso-9001-documents/', 'ISO 9001 sənədləri', '/az/iso-45001-documents/', 'ISO 45001 SƏTƏM sənədləri', '/az/hse-consultancy-baku/', 'Bakıda SƏTƏM məsləhətçi'], ru: ['/ru/iso-9001-documents/', 'Документы ISO 9001', '/ru/iso-45001-documents/', 'Документы по охране труда ISO 45001', '/ru/hse-consultancy-baku/', 'Консультант по охране труда в Баку'] }[lang];
     out = out.replace(/<a href="\/iso-9001-documents\/">[^<]*<\/a><a href="\/iso-45001-documents\/">[^<]*<\/a>/, `<a href="${FL[0]}">${FL[1]}</a><a href="${FL[2]}">${FL[3]}</a><a href="${FL[4]}">${FL[5]}</a>`);
+    // Preserve reviewed AZ/RU static fallback copy across future builds.
+    // The language homepages contain six <!--pre--> blocks outside the data-i dictionary;
+    // copying the reviewed localized blocks prevents a rebuild from restoring English text.
+    const priorPath = path.join(ROOT, lang, "index.html");
+    if (fs.existsSync(priorPath)) {
+      const prior = fs.readFileSync(priorPath, "utf8");
+      const priorBlocks = [...prior.matchAll(/<!--pre-->([\s\S]*?)<!--\/pre-->/g)].map(m => m[1]);
+      let blockIndex = 0;
+      out = out.replace(/<!--pre-->[\s\S]*?<!--\/pre-->/g, match => {
+        const localized = priorBlocks[blockIndex++];
+        return localized === undefined ? match : `<!--pre-->${localized}<!--/pre-->`;
+      });
+    }
     fs.mkdirSync(path.join(ROOT, lang), { recursive: true });
     fs.writeFileSync(path.join(ROOT, lang, "index.html"), out);
   }
