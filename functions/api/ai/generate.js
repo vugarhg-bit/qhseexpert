@@ -67,7 +67,11 @@ const TEMPLATE_SOURCE_BASIS = {
  document_control:[
   {source:"TC Energy Contractor Document Control Requirements X000000-TCE-DC-PRO-0002",url:"https://inte.tcenergy.com/siteassets/pdfs/vendors/tce-usgp-contractor-document-control-equirements.pdf",use:"Published operator requirements for deliverable traceability, numbering, revision/status, submissions, review, rejection and comments."},
   {source:"Samuel Engineering Project Document List Procedure 8008",url:"https://www.samuelengineering.com/wp-content/uploads/2022/04/Project-Document-List-Procedure.pdf",use:"Engineering project list: document number/title, responsible owner, deliverable/internal classification and approvals."},
-  {source:"GASCO Ruwais project document control procedure (publicly indexed secondary-host copy)",url:"https://pdfcoffee.com/project-document-control-procedure-pdf-free.html",use:"Indicative EPC structure: EDMS, numbering/revision, MDR, issue tracking, client comments, supplier documents, transmittals and distribution."}
+  {source:"GASCO Ruwais project document control procedure (publicly indexed secondary-host copy)",url:"https://pdfcoffee.com/project-document-control-procedure-pdf-free.html",use:"Indicative EPC structure: EDMS, numbering/revision, MDR, issue tracking, client comments, supplier documents, transmittals and distribution."},
+  {source:"QHSEExpert internal library — QMS-QP-01 Control of Documented Information",url:"https://qhseexpert.com/documents/qms-qp-01/",use:"Internal baseline for documented-information lifecycle, control, review, approval, revision and access; apply only where relevant to the register/procedure."},
+  {source:"QHSEExpert internal library — QMS-F-01-01 Register of QMS Documents",url:"https://qhseexpert.com/documents/qms-f-01-01/",use:"Internal register-field and controlled-document listing reference; map fields to the actual project/client numbering and status rules."},
+  {source:"QHSEExpert internal library — QMS-F-02-01 Register of Records and Retention",url:"https://qhseexpert.com/documents/qms-f-02-01/",use:"Internal record-retention and disposition reference; do not invent retention periods."},
+  {source:"QHSEExpert internal library — QMS-REG-01 Register of Forms and Records",url:"https://qhseexpert.com/documents/qms-reg-01/",use:"Internal controlled forms/records catalogue reference for document classification and traceability."}
  ]
 };
 function missingFields(type, intake) {
