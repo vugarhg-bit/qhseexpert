@@ -48,6 +48,10 @@ jobs:
               'data-template-preset="technical"',
               'data-template-preset="field"',
               'data-template-upload',
+              'data-type="document_control"',
+              'document-control-intake',
+              'DOCUMENT_CONTROL_HEADER_MAP',
+              'document_register_table',
               'async function analyzeDocxTemplate',
               'METHOD_STATEMENT_HEADER_MAP',
               'No.\",\"Work step\",\"Method / execution details\",\"Responsible role',
@@ -62,6 +66,11 @@ jobs:
           api = Path("functions/api/ai/generate.js").read_text()
           if 'work_sequence:{type:"array",items:{type:"object"' not in api or 'responsible_role' not in api:
               raise SystemExit("Method Statement work sequence must use structured row objects")
+          if 'document_control: [' not in api or 'register_rows:{type:"array",items:{type:"object"' not in api:
+              raise SystemExit("Document Control Register schema is missing")
+          migration = Path("ai/migrations/2026-12-21-document-control-type.sql")
+          if not migration.exists() or "document_control" not in migration.read_text():
+              raise SystemExit("Document Control database migration is missing")
           if 'env.AI' not in config or 'env.OPENAI_API_KEY' not in config:
               raise SystemExit("AI configuration must recognise Workers AI and OpenAI fallback")
           print("AI template presets, RA/MS mapping, company-template persistence and provider detection: PASS")
