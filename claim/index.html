@@ -51,7 +51,7 @@ header .qm .qd a.mo{display:none}
 </div></main>
 <script>
 const API = "https://qhse-certs.vugarhg.workers.dev";
-const T = {"QE-HOT-01":"Hot Work and Fire Prevention","QE-PTW-01":"Permit to Work","QE-INA-01":"Internal Audit Basics (ISO 19011)","QE-HIRA-01":"Hazard Identification and Risk Assessment","QE-WAH-01":"Work at Height Safety","QE-JSA-01":"Job Safety Analysis (JSA)","QE-MAN-01":"Manual Handling"};
+const T = {"QE-HOT-01":"Hot Work and Fire Prevention","QE-PTW-01":"Permit to Work","QE-INA-01":"Internal Audit Basics (ISO 19011)","QE-HIRA-01":"Hazard Identification and Risk Assessment","QE-WAH-01":"Work at Height Safety","QE-JSA-01":"Job Safety Analysis (JSA)","QE-MAN-01":"Manual Handling","QE-HSA-01":"H2S Awareness"};
 const q = new URLSearchParams(location.search);
 const id = (q.get("id")||"").toUpperCase(), m = id.match(/^(QE-[A-Z]+)-(\d{4})(\d{2})(\d{2})-[A-Z0-9]{4}$/);
 const code = m ? m[1] + "-01" : "", date = m ? m[2]+"-"+m[3]+"-"+m[4] : "", course = T[code];
