@@ -62,3 +62,37 @@ Use: indicative EPC structure covering EDMS, numbering/revision, MDR, issue trac
 ## Next families to research before adding to the live selector
 
 Permit to Work and certificate registers; lifting plans; confined-space entry packs; hot-work packs; isolation/LOTO certificates; inspection and test plans; inspection checklists; emergency response plans; environmental aspect/impact registers; audit plans/reports; incident investigation reports; training matrices; competency assessments; contractor bridging documents; ISO procedures/forms; tender HSE plans.
+
+
+## QHSEExpert internal document library — primary company baseline
+
+The live QHSEExpert catalogue contains **265 public document entries** (128 HSE, 95 QMS and 42 QAQC) in `documents/index.html`. The repository also contains sample PDF assets under `samples/` and standard-specific kits under `kits/`. A full path/title inventory and initial type mapping are maintained in `ai/QHSEEXPERT_INTERNAL_LIBRARY.md`.
+
+These internal materials are now passed to the generation prompt as additional, type-specific sources:
+
+### Risk Assessment / JSA
+- HSE-P-02 — Hazard Identification and Risk Assessment Procedure: primary internal method for hazard identification, assessment and control selection.
+- HSE-REG-01 — Hazard Register: internal register structure and traceability.
+- HSE-P-03 — Safe System of Work Procedure: planning and operational control interface.
+- HSE-ST-01 — Life Saving Rules Standard: applicability screening.
+- HSE-HCL-14-01 — Workplace HSE Inspection Checklist: field verification prompts.
+
+### Method Statement
+- HSE-P-03 — Safe System of Work Procedure: primary internal safe execution baseline.
+- HSE-P-02 — Hazard Identification and Risk Assessment Procedure: linked RA reference; keep the two deliverables distinct.
+- QAQC-WI-09 — Welding Work Instruction and QAQC-WI-10 — Coating Work Instruction: activity-specific sequence/quality references only when the task is welding/coating.
+- QAQC-ITP-01 — Inspection and Test Plan: linked quality hold/witness/verification reference where applicable.
+- HSE-ERP-01 — Emergency Response Plan: emergency-planning topic reference; actual site response details must be confirmed.
+
+### Document Control / MDR
+- QMS-QP-01 — Control of Documented Information: documented-information lifecycle and control baseline.
+- QMS-F-01-01 — Register of QMS Documents: internal controlled-document register reference.
+- QMS-F-02-01 — Register of Records and Retention: retention/disposition reference; do not invent periods.
+- QMS-REG-01 — Register of Forms and Records: classification and traceability.
+- QMS-F-01 — Document Change Request: change-control input.
+
+### Use restrictions
+- These are QHSEExpert internal genericised materials, not BP, Shell or any operator's controlled templates.
+- Use the relevant source for structure, terminology and workflow, while actual client requirements, approved project documents and applicable law take precedence.
+- Do not use an unrelated library item to populate a document. For example, welding work instructions may inform a welding Method Statement only; they are not a generic Method Statement.
+- The three live generator families remain Risk Assessment, Method Statement and Document Control. ERP, ITP, lifting and other library types require dedicated intake schemas, validators, document contracts and renderers before they can be exposed as generation choices.
