@@ -14,14 +14,18 @@ class P(HTMLParser):
     def __init__(self):
         super().__init__()
         self.title = ""; self.in_title = False; self.desc = None; self.canon = None
+        self.lang = None; self.alternates = []
         self.h1 = 0; self.ld = []; self.in_ld = False; self.links = []; self.noindex = False
 
     def handle_starttag(self, t, a):
         a = dict(a)
-        if t == "title": self.in_title = True
+        if t == "html": self.lang = a.get("lang")
+        elif t == "title": self.in_title = True
         elif t == "meta" and a.get("name") == "description": self.desc = a.get("content", "")
         elif t == "meta" and a.get("name") == "robots" and "noindex" in a.get("content", ""): self.noindex = True
         elif t == "link" and a.get("rel") == "canonical": self.canon = a.get("href")
+        elif t == "link" and a.get("rel") == "alternate" and a.get("hreflang"):
+            self.alternates.append((a.get("hreflang"), a.get("href", "")))
         elif t == "h1": self.h1 += 1
         elif t == "script" and a.get("type") == "application/ld+json": self.in_ld = True; self.ld.append("")
         elif t == "a" and a.get("href"): self.links.append(a["href"])
@@ -49,17 +53,39 @@ def exists(path):
 
 
 n = 0
+seen_titles = {}
 for f, url in pages():
     n += 1
-    p = P(); p.feed(open(f, encoding="utf-8", errors="ignore").read())
+    raw = open(f, encoding="utf-8", errors="ignore").read()
+    p = P(); p.feed(raw)
     if p.noindex: continue
+    if not p.lang: errors.append(f"{url}: missing html lang attribute")
+    elif p.lang not in {"en", "az", "ru"}: warnings.append(f"{url}: unusual html lang={p.lang}")
+    if len(raw.encode("utf-8")) > 300_000:
+        warnings.append(f"{url}: HTML is larger than 300 KB ({len(raw.encode('utf-8')) // 1024} KB); review inline assets")
     t = p.title.strip()
+    if t:
+        key = re.sub(r"\\s+", " ", t).casefold()
+        if key in seen_titles: warnings.append(f"{url}: duplicate title also used by {seen_titles[key]}")
+        else: seen_titles[key] = url
     if not t: errors.append(f"{url}: no <title>")
     elif len(t) > 100: warnings.append(f"{url}: title {len(t)} chars")
     if not p.desc: errors.append(f"{url}: no meta description")
     elif len(p.desc) > 160: warnings.append(f"{url}: description {len(p.desc)} chars")
     if not p.canon: errors.append(f"{url}: no canonical")
+    elif not p.canon.startswith("https://qhseexpert.com/"):
+        errors.append(f"{url}: canonical must use https://qhseexpert.com (found {p.canon})")
     if p.h1 != 1: warnings.append(f"{url}: {p.h1} H1 tags")
+    if p.alternates:
+        langs = [x[0] for x in p.alternates]
+        if len(langs) != len(set(langs)): errors.append(f"{url}: duplicate hreflang values")
+        if p.canon and not any(href == p.canon for _, href in p.alternates):
+            warnings.append(f"{url}: hreflang set does not include its canonical URL")
+        if "x-default" not in langs: warnings.append(f"{url}: hreflang set has no x-default")
+        for lang, href in p.alternates:
+            if lang not in {"en", "az", "ru", "x-default"}: warnings.append(f"{url}: unsupported hreflang value {lang}")
+            if not href.startswith("https://qhseexpert.com/"):
+                errors.append(f"{url}: hreflang URL uses a non-canonical host: {href}")
     for blob in p.ld:
         try: json.loads(blob)
         except Exception as e: errors.append(f"{url}: invalid JSON-LD ({e})")
