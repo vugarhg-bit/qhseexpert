@@ -72,6 +72,38 @@ for f, url in pages():
         tgt = h if h.startswith("/") else os.path.normpath(os.path.join(url, h)).replace(os.sep, "/")
         if not exists(tgt): errors.append(f"{url}: broken link {h}")
 
+# Validate that language-homepage fallback copy survives the SEO build.
+for lang, phrases in {
+    "az": ["Sertifikatlı onlayn təlimlər", "Tender sənədləri", "İstifadəyə hazır sənəd paketləri"],
+    "ru": ["Онлайн-обучение с сертификатами", "Тендерная документация", "Готовые комплекты документации"],
+}.items():
+    f = os.path.join(ROOT, lang, "index.html")
+    if not os.path.isfile(f):
+        errors.append(f"/{lang}/: missing localized homepage")
+        continue
+    html = open(f, encoding="utf-8", errors="ignore").read()
+    for phrase in phrases:
+        if phrase not in html:
+            errors.append(f"/{lang}/: localized fallback phrase missing: {phrase}")
+
+# Keep product counts consistent with the published kits in all languages.
+for f, phrases in {
+    "iso-9001-documents/index.html": ["106 documents", "19 procedures"],
+    "az/iso-9001-documents/index.html": ["106 sənəd", "19 prosedur"],
+    "ru/iso-9001-documents/index.html": ["106 документов", "19 процедур"],
+    "iso-45001-documents/index.html": ["124 editable HSE documents"],
+    "az/iso-45001-documents/index.html": ["124 redaktə edilə bilən SƏTƏM sənədi"],
+    "ru/iso-45001-documents/index.html": ["124 редактируемых документа HSE"],
+}.items():
+    p = os.path.join(ROOT, f)
+    if not os.path.isfile(p):
+        errors.append(f"{f}: generated SEO landing page missing")
+        continue
+    html = open(p, encoding="utf-8", errors="ignore").read()
+    for phrase in phrases:
+        if phrase not in html:
+            errors.append(f"{f}: expected product detail missing: {phrase}")
+
 # Validate every sitemap URL against a real, indexable page and its canonical.
 sitemap = os.path.join(ROOT, "sitemap.xml")
 if os.path.exists(sitemap):
