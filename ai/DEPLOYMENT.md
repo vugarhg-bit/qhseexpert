@@ -8,7 +8,7 @@
 - The Worker imports the tested request handlers from `functions/api/`. The repository's static website deployment does not itself execute those files as Pages Functions.
 
 ## What is already deployed
-The isolated Cloudflare Worker deployment completed successfully on 21 December 2026 (GitHub Actions run `50808314623`). The Worker script is live at the workers.dev endpoint. The deployment workflow transfers configured server-side credentials to encrypted Cloudflare Worker secrets; never expose their values in repository files or browser code. The Worker can generate through its Cloudflare Workers AI binding, with the OpenAI API key as a supported fallback. The public configuration endpoint reports readiness only when Supabase credentials and at least one AI provider are available.
+The latest isolated Cloudflare Worker deployment completed successfully on 21 December 2026 (GitHub Actions run `50817154727`). The Worker script is live at the workers.dev endpoint. The deployment workflow transfers configured server-side credentials to encrypted Cloudflare Worker secrets; never expose their values in repository files or browser code. The Worker can generate through its Cloudflare Workers AI binding, with the OpenAI API key as a supported fallback. The public configuration endpoint reports readiness only when Supabase credentials and at least one AI provider are available.
 
 ## Required GitHub Actions secrets
 Open repository Settings → Secrets and variables → Actions and add:
@@ -21,7 +21,7 @@ After adding the secrets, run the **Deploy QHSEExpert AI API Worker** workflow f
 
 ## Supabase setup
 1. Connect the intended Supabase project and verify it is the correct production project.
-2. The base AI schema and `ai/migrations/2026-12-21-document-control-type.sql` have been applied to the main `qhse-platform` project. Migration history currently includes `20261221135633` (`add_document_control_document_type`); verify this before making any further schema changes.
+2. The base AI schema, Document Control type, and follow-up RLS/security cleanups have been applied to the main `qhse-platform` project. Migration history includes `20261221135633` (`add_document_control_document_type`), `20261221140305` (`cleanup_ai_rls_duplicate_policies`), `20261221140344` (`revoke_public_execute_on_trigger_functions`) and `20261221140418` (`set_search_path_on_existing_trigger_helpers`). Verify this history before making any further schema changes.
 3. Set the Supabase Site URL to `https://qhseexpert.com` and add `https://qhseexpert.com/ai/app/` to allowed redirect URLs.
 4. Enable email confirmation and an appropriate password policy.
 5. Test two independent user accounts and prove that one organisation cannot access another organisation's projects or documents.
@@ -38,4 +38,4 @@ The additive migration creates the AI organisations/projects/documents/version/a
 - DOCX/PDF export is performed in the browser using version-pinned libraries from esm.sh.
 
 ## Release gate and limitations
-The live AI service must not be marketed as production-ready until the current Worker configuration is verified, authentication and tenant isolation are tested with separate organisations, and real task scenarios and client-template exports pass competent QHSE review. Risk scoring must follow the supplied company matrix; legal and client requirements must be independently verified. The system must never auto-issue or represent AI output as certified.
+The live AI service must not be marketed as production-ready until authentication and tenant isolation are tested with separate organisations, and real task scenarios and client-template exports pass competent QHSE review. The Supabase security review no longer reports duplicate AI RLS policies or mutable search paths for the reviewed helper functions; remaining legacy SECURITY DEFINER and leaked-password-protection findings still require a controlled review. Risk scoring must follow the supplied company matrix; legal and client requirements must be independently verified. The system must never auto-issue or represent AI output as certified.
