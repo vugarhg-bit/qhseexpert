@@ -8,7 +8,7 @@
 - The Worker imports the tested request handlers from `functions/api/`. The repository's static website deployment does not itself execute those files as Pages Functions.
 
 ## What is already deployed
-The Cloudflare Worker deployment succeeded on 21 December 2026. The Worker script is live on workers.dev. The API is not configured yet: the deployment log explicitly reported that none of the `QHSE_AI_*` GitHub Actions secrets were present. No Supabase or OpenAI credentials were deployed.
+The isolated Cloudflare Worker deployment completed successfully on 21 December 2026 (GitHub Actions run `50808314623`). The Worker script is live at the workers.dev endpoint. The deployment workflow transfers configured server-side credentials to encrypted Cloudflare Worker secrets; never expose their values in repository files or browser code. The Worker can generate through its Cloudflare Workers AI binding, with the OpenAI API key as a supported fallback. The public configuration endpoint reports readiness only when Supabase credentials and at least one AI provider are available.
 
 ## Required GitHub Actions secrets
 Open repository Settings → Secrets and variables → Actions and add:
@@ -27,14 +27,15 @@ After adding the secrets, run the **Deploy QHSEExpert AI API Worker** workflow f
 5. Test two independent user accounts and prove that one organisation cannot access another organisation's projects or documents.
 6. Verify role-based approval with an owner/approver account and a non-approver account.
 
-The migration creates organisations, memberships, projects, documents, document versions and audit events with row-level security. It does not yet create a private file-upload bucket.
+The additive migration creates the AI organisations/projects/documents/version/audit/template metadata required by the workspace, with row-level security. It also creates the private `qhse-ai-templates` Storage bucket with an 8 MB DOCX/PDF upload limit and organisation-scoped object policies. Verify the deployed project and migration history before applying any additional SQL.
 
 ## Workspace behaviour
 - Structured intake for Risk Assessment / JSA and Method Statement.
+- Six visible format choices, reusable organisation templates, DOCX placeholder support, automatic table-header mapping for supported Risk Assessment and Method Statement templates, and manual column mapping review.
 - Missing required information triggers targeted clarification questions.
 - AI drafts use a strict JSON schema and minimum completeness checks.
 - Drafts can be edited, revised, submitted for review and approved by an authorised role.
 - DOCX/PDF export is performed in the browser using version-pinned libraries from esm.sh.
 
 ## Release gate and limitations
-The live AI service is not ready for customers until the credentials are configured, the migration is applied, authentication and tenant isolation are tested, and real task scenarios pass competent QHSE review. Risk scoring must follow the supplied company matrix; legal and client requirements must be independently verified. The system must never auto-issue or represent AI output as certified.
+The live AI service must not be marketed as production-ready until the current Worker configuration is verified, authentication and tenant isolation are tested with separate organisations, and real task scenarios and client-template exports pass competent QHSE review. Risk scoring must follow the supplied company matrix; legal and client requirements must be independently verified. The system must never auto-issue or represent AI output as certified.
