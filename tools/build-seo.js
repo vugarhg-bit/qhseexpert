@@ -25,7 +25,8 @@ function homes() {
            .replace('<link rel="canonical" href="https://qhseexpert.com/">', '<link rel="canonical" href="https://qhseexpert.com/">' + hre("/"));
   if (!src.includes('href="/iso-9001-documents/"')) src = src.replace('<div class="foot-links seo">', '<div class="foot-links seo"><a href="/iso-9001-documents/">ISO 9001 documentation templates</a><a href="/iso-45001-documents/">ISO 45001 and ISO 14001 HSE documents</a>');
   fs.writeFileSync(p, src);
-  const m = src.match(/const UI = (\{[\s\S]*?\n\});/);
+  const dataSource = fs.readFileSync(path.join(ROOT, "assets", "home.js"), "utf8");
+  const m = dataSource.match(/const UI = (\{[\s\S]*?\n\});/);
   const UI = Function("return " + m[1])();
   for (const lang of ["az", "ru"]) {
     let out = src.replace('<html lang="en"', `<html lang="${lang}"`).replace('let lang = "en";', `let lang = "${lang}";`)
