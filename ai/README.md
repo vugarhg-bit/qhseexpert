@@ -31,7 +31,7 @@ Repository Actions secrets used by the deployment workflow:
 
 The deployment workflow syncs configured values to the Cloudflare Worker. Never place private keys in browser code or commit them to Git.
 
-The additive Document Control migration is `migrations/2026-12-21-document-control-type.sql`. Verify the migration history before applying any SQL again.
+Applied additive migrations include `migrations/2026-12-21-document-control-type.sql`, `migrations/2026-12-21-cleanup-ai-rls-duplicate-policies.sql`, `migrations/2026-12-21-revoke-trigger-rpc-execute.sql` and `migrations/2026-12-21-set-helper-search-paths.sql`. Verify Supabase migration history before applying any SQL again.
 
 ## Product scope
 The first release includes Risk Assessment / JSA, Method Statement and Document Control Register. ISO compliance, tender assistance, training builder and QHSE chat remain roadmap modules, not live services yet. ISO compliance, tender assistance, training builder and QHSE chat are roadmap modules, not live services yet.
