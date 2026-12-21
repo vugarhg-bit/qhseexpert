@@ -35,7 +35,7 @@ def block(lang):
 n = 0
 for f in root.rglob("*.html"):
     rel = f.relative_to(root).as_posix()
-    if rel.startswith(("node_modules", "private", "preview", ".git", "tools/", "samples/")) or rel in ("index.html", "ru/index.html", "az/index.html"): continue
+    if rel.startswith(("node_modules", "private", "preview", ".git", "tools/", "samples/", "ai/")) or rel in ("index.html", "ru/index.html", "az/index.html"): continue
     s = f.read_text(encoding="utf-8")
     m = re.search(r"<header(?: class=\"top\")?>(.*?)</header>", s, re.S)
     if not m or 'class="w"' not in m.group(0) and "<header>" not in m.group(0): continue
