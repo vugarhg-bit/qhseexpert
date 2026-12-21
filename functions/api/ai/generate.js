@@ -135,7 +135,7 @@ export async function onRequestPost({ request, env }) {
     if (!outputText) return json({ error:"The AI provider returned no structured document." }, 502);
     let document; try { document=JSON.parse(outputText); } catch { return json({ error:"The AI output could not be validated as a document." }, 502); }
     const issues = [];
-    const requestedSteps = String(safeIntake.work_steps || "").split(/\\s*;\\s*/).map(x=>x.trim()).filter(Boolean);
+    const requestedSteps = String(safeIntake.work_steps || "").split(/\s*;\s*/).map(x=>x.trim()).filter(Boolean);
     if (type==="risk_assessment") {
       const steps = Array.isArray(document.work_steps) ? document.work_steps : [];
       if (steps.length < Math.max(2, requestedSteps.length)) issues.push("Risk assessment does not cover every supplied work step.");
