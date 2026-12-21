@@ -158,3 +158,6 @@ drop policy if exists qhse_ai_templates_delete on storage.objects;
 create policy qhse_ai_templates_delete on storage.objects for delete to authenticated
 using (bucket_id='qhse-ai-templates' and public.has_org_role(split_part(name,'/',1)::uuid,array['admin','specialist']::public.app_role[]) and public.org_is_writable(split_part(name,'/',1)::uuid));
 grant select,insert,update,delete on public.ai_document_templates to authenticated;
+
+-- Trigger-only function: prevent direct RPC execution by API roles.
+revoke all on function public.ai_enforce_document_approval() from public, anon, authenticated;
