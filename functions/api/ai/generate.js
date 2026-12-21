@@ -202,7 +202,7 @@ export async function onRequestPost({ request, env }) {
       if(!String(document.document_numbering_rule||"").trim())issues.push("The approved document numbering rule must be stated.");
       if(!String(document.revision_scheme||"").trim())issues.push("The revision scheme must be stated.");
       for(const key of ["approval_workflow","status_definitions","distribution_controls","register_columns"])if(!Array.isArray(document[key])||!document[key].length)issues.push("Document control section is missing: "+key+".");
-      const numbers=rows.map(r=>String(r.document_number||"").trim()).filter(Boolean);
+      const numbers=rows.map(r=>String(r.document_number||"").trim()).filter(v=>v&&!/^(not supplied|tbc|n\/a|not applicable)/i.test(v));
       if(new Set(numbers).size!==numbers.length)issues.push("Duplicate document numbers were returned; resolve before issue.");
       rows.forEach((row,i)=>{if(!String(row.document_title||"").trim())issues.push("Document register row "+(i+1)+" has no title.");for(const key of ["document_number","document_type","discipline","originator","checker","approver","revision","status","planned_issue_date","actual_issue_date","review_due_date","distribution","transmittal_reference","comments"])if(!String(row[key]||"").trim())issues.push("Document register row "+(i+1)+" must explicitly state "+key+" or mark it as not supplied / not applicable.");});
     }
@@ -216,7 +216,7 @@ export async function onRequestPost({ request, env }) {
       status: document.missing_information.length ? "incomplete" : "draft",
       intake:{...safeIntake, ...(templateText ? {custom_template_file:templateName, custom_template_reference:templateText} : {})}, missing_information:document.missing_information,
       generated_content:document, rendered_text:JSON.stringify(document,null,2), created_by:profile.id,
-      model_metadata:{model, schema_version:"1.6", industry_standard_profile:INDUSTRY_STANDARD_PROFILE.profile_id, document_format:safeIntake.document_format || "international", custom_template_file:templateName || null, generated_at:new Date().toISOString(), quality_issues:issues}
+      model_metadata:{model, schema_version:"1.7", industry_standard_profile:INDUSTRY_STANDARD_PROFILE.profile_id, document_format:safeIntake.document_format || "international", custom_template_file:templateName || null, generated_at:new Date().toISOString(), quality_issues:issues}
     });
     const savedDoc = saved?.[0];
     if (savedDoc) {
