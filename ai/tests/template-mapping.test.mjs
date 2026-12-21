@@ -35,6 +35,9 @@ function fill(type, headers, mapping, row) {
 
 const raHeaders = ["Work step", "Hazard"];
 const ra = fill("risk_assessment", raHeaders, ["step", "hazards"], { step: "Lift pump", hazards: ["Dropped object"] });
+const hazardRows = rowsFor("risk_assessment", { hazard_scenarios: [{ work_step: "Lift pump", hazard_category: "Mechanical", hazard_source: "Suspended load", exposure_mechanism: "Load swing into work party", persons_exposed: ["Rigger"], potential_consequences: ["Crush injury"], existing_controls: ["Lift plan approved"], initial_risk: "Pending matrix", additional_controls: ["Establish exclusion zone and verify by banksman"], control_owner: "Lifting Supervisor", action_due: "Before lift", verification: "Pre-lift field check", residual_risk: "Pending matrix" }] });
+assert.equal(hazardRows.length, 1, "one row must be rendered per hazard scenario");
+assert(hazardRows[0][2].includes("Suspended load") && hazardRows[0][3].includes("Rigger") && hazardRows[0][7].includes("exclusion zone"));
 assert(ra.includes("Lift pump") && ra.includes("Dropped object"));
 assert.equal(rowsFor("risk_assessment", { work_steps: [{ step: "x" }] })[0].length, 12);
 
