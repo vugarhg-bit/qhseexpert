@@ -25,7 +25,7 @@ export async function onRequest({request,env}){
   if(!id)return reply({error:"document_id required"},400);
   const docs=await db(base,"/rest/v1/ai_documents?select=*&id=eq."+encodeURIComponent(id),token,key);
   const doc=docs?.[0];if(!doc)return reply({error:"Document not found."},404);
-  const members=await db(base,"/rest/v1/memberships?select:role&organization_id=eq."+encodeURIComponent(doc.organization_id)+"&user_id=eq."+encodeURIComponent(user.id),token,key);
+  const members=await db(base,"/rest/v1/memberships?select=role&organization_id=eq."+encodeURIComponent(doc.organization_id)+"&user_id=eq."+encodeURIComponent(user.id),token,key);
   const role=members?.[0]?.role;if(!role)return reply({error:"Organisation access denied."},403);
   if(input.action==="approve"){
    if(role!=="admin")return reply({error:"Only an organisation administrator can approve this document."},403);
