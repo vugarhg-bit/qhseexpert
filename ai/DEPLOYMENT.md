@@ -21,7 +21,7 @@ After adding the secrets, run the **Deploy QHSEExpert AI API Worker** workflow f
 
 ## Supabase setup
 1. Connect the intended Supabase project and verify it is the correct production project.
-2. Review and apply `ai/supabase-production-migration.sql`.
+2. Review and apply `ai/supabase-production-migration.sql`, then apply `ai/migrations/2026-12-21-document-control-type.sql` to enable the Document Control Register type.
 3. Set the Supabase Site URL to `https://qhseexpert.com` and add `https://qhseexpert.com/ai/app/` to allowed redirect URLs.
 4. Enable email confirmation and an appropriate password policy.
 5. Test two independent user accounts and prove that one organisation cannot access another organisation's projects or documents.
@@ -30,8 +30,8 @@ After adding the secrets, run the **Deploy QHSEExpert AI API Worker** workflow f
 The additive migration creates the AI organisations/projects/documents/version/audit/template metadata required by the workspace, with row-level security. It also creates the private `qhse-ai-templates` Storage bucket with an 8 MB DOCX/PDF upload limit and organisation-scoped object policies. Verify the deployed project and migration history before applying any additional SQL.
 
 ## Workspace behaviour
-- Structured intake for Risk Assessment / JSA and Method Statement.
-- Six visible format choices, reusable organisation templates, DOCX placeholder support, automatic table-header mapping for supported Risk Assessment and Method Statement templates, and manual column mapping review.
+- Structured intake for Risk Assessment / JSA, Method Statement and Document Control Register.
+- Six visible format choices, reusable organisation templates, DOCX placeholder support, automatic table-header mapping for supported Risk Assessment, Method Statement and Document Control Register templates, and manual column mapping review.
 - Missing required information triggers targeted clarification questions.
 - AI drafts use a strict JSON schema and minimum completeness checks.
 - Drafts can be edited, revised, submitted for review and approved by an authorised role.
