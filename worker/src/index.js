@@ -37,6 +37,12 @@ export default {
     const url = new URL(req.url);
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(env, req) });
 
+    // Safe configuration diagnostic: reports presence only, never secret values.
+    if (url.pathname === "/health" && req.method === "GET") {
+      const checks = { kv: !!env.CERTS, polarToken: !!env.POLAR_TOKEN, polarWebhookSecret: !!env.POLAR_WEBHOOK_SECRET, certificateProduct: !!env.CERT_PRODUCT_ID };
+      return json(env, req, { service: "qhse-certs", ok: Object.values(checks).every(Boolean), checks });
+    }
+
     if (url.pathname === "/checkout" && req.method === "POST") {
       let c; try { c = (await req.json()).cert; } catch { return json(env, req, { error: "bad json" }, 400); }
       const cert = { id: clip(c?.id, 40).toUpperCase(), name: clip(c?.name, 120), company: clip(c?.company, 120), email: clip(c?.email, 160),
