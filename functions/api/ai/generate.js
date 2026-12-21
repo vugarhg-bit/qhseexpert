@@ -66,7 +66,7 @@ export async function onRequestPost({ request, env }) {
       type:"object",additionalProperties:false,required:["title","scope","work_steps","assumptions","missing_information","risk_matrix","review_checks"],
       properties:{
         title:{type:"string"},scope:{type:"string"},
-        work_steps:{type:"array",items:{type:"object",additionalProperties:false,required:["step","hazards","persons_exposed","consequences","existing_controls","initial_risk","additional_controls","control_owner","verification","residual_risk"],properties:{
+        work_steps:{type:"array",items:{type:"object",additionalProperties:false,required:["step","hazards","persons_exposed","consequences","existing_controls","initial_risk","additional_controls","control_owner","action_due","verification","residual_risk"],properties:{
           step:{type:"string"},hazards:{type:"array",items:{type:"string"}},persons_exposed:{type:"array",items:{type:"string"}},consequences:{type:"array",items:{type:"string"}},existing_controls:{type:"array",items:{type:"string"}},initial_risk:{type:"string"},additional_controls:{type:"array",items:{type:"string"}},control_owner:{type:"string"},verification:{type:"string"},residual_risk:{type:"string"}
         }}},assumptions:{type:"array",items:{type:"string"}},missing_information:{type:"array",items:{type:"string"}},risk_matrix:{type:"string"},review_checks:{type:"array",items:{type:"string"}}
       }
