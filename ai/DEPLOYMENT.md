@@ -1,34 +1,40 @@
 # QHSEExpert AI — deployment and configuration
 
-## Included in this release branch
-- `functions/api/config.js`: exposes only the Supabase URL/public anon key and reports missing server configuration.
-- `functions/api/ai/generate.js`: authenticated Cloudflare Pages Function; verifies the Supabase user and organisation membership, checks required intake fields, asks for missing information, calls the OpenAI Responses API with a strict JSON schema, applies basic completeness gates, and stores the draft/version/audit event using the user's JWT and Supabase RLS.
-- `functions/api/ai/documents.js`: tenant-scoped document list, revision save, submit-for-review and role-checked approval actions.
-- `ai/app/index.html`: sign-up/sign-in, company onboarding, structured Risk Assessment and Method Statement intake, clarification prompts, editable JSON, history, review/approval and DOCX/PDF export.
-- `ai/supabase-production-migration.sql`: organisation onboarding RPC, tenant-scoped tables/RLS and approval safeguards. Review the SQL and run it in the intended Supabase project before opening the application.
+## Current deployment architecture
+- Static product landing page: `https://qhseexpert.com/ai/`.
+- Authenticated workspace: `https://qhseexpert.com/ai/app/`.
+- Separate API Worker: `https://qhseexpert-ai-api.vugarhg.workers.dev`.
+- The Worker routes `/api/config`, `/api/ai/generate` and `/api/ai/documents`, and permits browser requests only from the QHSEExpert website origins.
+- The Worker imports the tested request handlers from `functions/api/`. The repository's static website deployment does not itself execute those files as Pages Functions.
 
-## Required external configuration (not committed to Git)
-Configure these Cloudflare Pages environment variables/secrets for the production project:
-- `SUPABASE_URL` — Supabase project URL.
-- `SUPABASE_ANON_KEY` — Supabase publishable/anon key (safe to expose to authenticated browser clients under RLS).
-- `OPENAI_API_KEY` — server-side secret; never put this in frontend code or Git.
-- `OPENAI_MODEL` — optional model override; default is `gpt-4.1-mini`.
+## What is already deployed
+The Cloudflare Worker deployment succeeded on 21 December 2026. The Worker script is live on workers.dev. The API is not configured yet: the deployment log explicitly reported that none of the `QHSE_AI_*` GitHub Actions secrets were present. No Supabase or OpenAI credentials were deployed.
 
-The AI provider account must have API access and billing enabled. Cloudflare Pages must deploy from the repository root so the `functions/` directory is detected. Redeploy after adding variables.
+## Required GitHub Actions secrets
+Open repository Settings → Secrets and variables → Actions and add:
+- `QHSE_AI_SUPABASE_URL` — Supabase project URL.
+- `QHSE_AI_SUPABASE_ANON_KEY` — Supabase publishable/anon key.
+- `QHSE_AI_OPENAI_API_KEY` — server-side OpenAI API key with API billing enabled.
+- `QHSE_AI_OPENAI_MODEL` — optional; defaults to `gpt-4.1-mini`.
+
+After adding the secrets, run the **Deploy QHSEExpert AI API Worker** workflow from GitHub Actions. The workflow transfers the values to encrypted Cloudflare Worker secrets. Never paste keys into this document, the website, or Git.
 
 ## Supabase setup
-1. Confirm this is the correct production Supabase project and take a backup.
-2. Review and apply `ai/supabase-production-migration.sql` in the Supabase SQL Editor or as a tracked migration.
-3. Confirm Auth email confirmation, password policy, allowed redirect URLs and site URL for `https://qhseexpert.com`.
-4. Confirm the organisation tables and RLS policies are enabled. Do not expose a service-role key.
-5. Test with two separate accounts and verify that neither can read the other's organisations, projects or documents.
+1. Connect the intended Supabase project and verify it is the correct production project.
+2. Review and apply `ai/supabase-production-migration.sql`.
+3. Set the Supabase Site URL to `https://qhseexpert.com` and add `https://qhseexpert.com/ai/app/` to allowed redirect URLs.
+4. Enable email confirmation and an appropriate password policy.
+5. Test two independent user accounts and prove that one organisation cannot access another organisation's projects or documents.
+6. Verify role-based approval with an owner/approver account and a non-approver account.
 
-## Open the application
-After the Pages deployment and external configuration are complete:
-- `https://qhseexpert.com/ai/app/` — authenticated document workspace.
-- `https://qhseexpert.com/api/config` — public configuration health response. It must never return secret values.
+The migration creates organisations, memberships, projects, documents, document versions and audit events with row-level security. It does not yet create a private file-upload bucket.
 
-## Important limitations and release gate
-This is an integration implementation, not proof of a production deployment. It cannot become operational until the project owner configures the external Cloudflare secrets and applies the Supabase migration. The repository connector does not provide access to the user's Cloudflare or Supabase project, so those external steps cannot be truthfully claimed as completed here.
+## Workspace behaviour
+- Structured intake for Risk Assessment / JSA and Method Statement.
+- Missing required information triggers targeted clarification questions.
+- AI drafts use a strict JSON schema and minimum completeness checks.
+- Drafts can be edited, revised, submitted for review and approved by an authorised role.
+- DOCX/PDF export is performed in the browser using version-pinned libraries from esm.sh.
 
-DOCX and PDF are generated in the browser using version-pinned libraries loaded from esm.sh; internet access is required for export. The current generation endpoint uses the OpenAI Responses API. Quality checks enforce structured output and minimum completeness, but they do not replace competent QHSE review, independent risk scoring, legal research or client-specific verification. Never auto-issue generated documents.
+## Release gate and limitations
+The live AI service is not ready for customers until the credentials are configured, the migration is applied, authentication and tenant isolation are tested, and real task scenarios pass competent QHSE review. Risk scoring must follow the supplied company matrix; legal and client requirements must be independently verified. The system must never auto-issue or represent AI output as certified.
