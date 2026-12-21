@@ -1,10 +1,11 @@
-// Builds static, crawlable SEO pages from the data arrays in index.html.
+// Builds static, crawlable SEO pages from the shared homepage data asset.
 // Run: node tools/build-pages.js   (from the repo root). Re-run after every content change.
 const fs = require("fs"), path = require("path"), vm = require("vm");
 const ROOT = path.resolve(__dirname, ".."), SITE = "https://qhseexpert.com";
 const html = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
 const COURSES = (() => { try { return Object.fromEntries(JSON.parse(fs.readFileSync(path.join(ROOT, "training", "courses.json"), "utf8")).map(c => [c.slug, c.title])); } catch (e) { return {}; } })();
-const block = html.slice(html.indexOf("/* ===== CONTENT"), html.indexOf("/* ===== END CONTENT"));
+const dataSource = fs.readFileSync(path.join(ROOT, "assets", "home.js"), "utf8");
+const block = dataSource.slice(dataSource.indexOf("/* ===== CONTENT"), dataSource.indexOf("/* ===== END CONTENT"));
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(block + "\n;this.D={UI,SERVICES,KITS,UPDATES,EPISODES,ARTICLES,DOCS,JOBS:typeof JOBS!==\"undefined\"?JOBS:[],JOBS_L:typeof JOBS_L!==\"undefined\"?JOBS_L:{},JOBS_UPDATED:typeof JOBS_UPDATED!==\"undefined\"?JOBS_UPDATED:\"\"};", ctx);
 const { UI, SERVICES, KITS, UPDATES, EPISODES, ARTICLES, DOCS, JOBS, JOBS_L, JOBS_UPDATED } = ctx.D;
