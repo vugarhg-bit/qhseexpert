@@ -80,4 +80,4 @@ Use Supabase Auth and tenant-scoped organisation membership. Every customer-owne
 - User can inspect assumptions, missing data, references and revision history.
 
 ## Current implementation status
-The current `ai/index.html` is a UI prototype only. It uses local sample drafting logic and TXT export. It does not call a live AI model, authenticate users, persist documents, generate DOCX/PDF, or provide tenant isolation. Do not market it as a live AI document-generation service until the release acceptance tests above are implemented and passed.
+The repository now contains a separate landing page, authenticated workspace UI, Supabase-backed tenant/document workflow, structured AI generation handlers, and a deployed Cloudflare API Worker. The Worker is live on workers.dev, but its Supabase and OpenAI credentials are not configured and the Supabase migration has not been applied or verified. The application is therefore an integration build, not yet an operational production service. Do not market live AI generation until credentials, migration, authentication, tenant isolation and document-quality acceptance tests are completed.
