@@ -135,3 +135,30 @@ for insert to authenticated with check (public.is_org_member(organisation_id) an
 -- Membership creation, role changes, approvals, deletion, and privileged administration
 -- must be performed through trusted server-side functions after authorization checks.
 -- Do not grant broad client-side organisation/member mutation privileges.
+
+-- Enforce approval authority even when a client has update access to a document row.
+create or replace function public.enforce_document_approval_authority()
+returns trigger
+language plpgsql
+security definer
+set search_path = public
+as $$
+declare actor_role text;
+begin
+  if new.status = 'approved' and old.status is distinct from 'approved' then
+    select m.role into actor_role
+    from public.organisation_members m
+    where m.organisation_id = new.organisation_id and m.user_id = auth.uid();
+
+    if actor_role not in ('owner','admin','approver') or new.approved_by is distinct from auth.uid() or new.approved_at is null then
+      raise exception 'Only an authorised organisation approver may approve this document';
+    end if;
+  end if;
+  return new;
+end;
+$$;
+
+drop trigger if exists qhse_document_approval_guard on public.qhse_documents;
+create trigger qhse_document_approval_guard
+before update on public.qhse_documents
+for each row execute function public.enforce_document_approval_authority();
