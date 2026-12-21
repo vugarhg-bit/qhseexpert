@@ -130,6 +130,34 @@ for f, phrases in {
         if phrase not in html:
             errors.append(f"{f}: expected product detail missing: {phrase}")
 
+# Protect the customer-facing training offer from certificate-price ambiguity.
+for f, required in {
+    "hse-training-baku/index.html": ["Free Courses, Optional Certificate", "costs $20", "not an accredited"],
+    "az/hse-training-baku/index.html": ["pulsuz kurslar", "20 ABŞ dollarıdır", "akkreditə olunmuş"],
+    "ru/hse-training-baku/index.html": ["бесплатные курсы", "$20", "не аккредитованная"],
+    "free-hse-courses/index.html": ["Optional Certificate", "$20", "not an accredited qualification"],
+    "az/free-hse-courses/index.html": ["istəyə görə", "20 $", "akkreditə olunmuş"],
+    "ru/free-hse-courses/index.html": ["по желанию", "$20", "не аккредитованная квалификация"],
+}.items():
+    fpath = os.path.join(ROOT, f)
+    if not os.path.isfile(fpath):
+        errors.append(f"{f}: expected training landing page missing")
+        continue
+    html = open(fpath, encoding="utf-8", errors="ignore").read().casefold()
+    for phrase in required:
+        if phrase.casefold() not in html:
+            errors.append(f"{f}: certificate transparency phrase missing: {phrase}")
+
+# Keep the main service pages connected to independently described project evidence.
+for f in ["hse-consultancy-baku/index.html", "iso-consultant-azerbaijan/index.html",
+          "hse-training-baku/index.html", "hse-inspection-baku/index.html",
+          "hse-staffing-azerbaijan/index.html", "qaqc-inspection-baku/index.html"]:
+    fpath = os.path.join(ROOT, f)
+    if os.path.isfile(fpath):
+        html = open(fpath, encoding="utf-8", errors="ignore").read()
+        if "/experience/" not in html:
+            errors.append(f"{f}: missing link to projects and experience")
+
 # Validate every sitemap URL against a real, indexable page and its canonical.
 sitemap = os.path.join(ROOT, "sitemap.xml")
 if os.path.exists(sitemap):
