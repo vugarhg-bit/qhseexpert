@@ -8,7 +8,7 @@
 - The Worker imports the tested request handlers from `functions/api/`. The repository's static website deployment does not itself execute those files as Pages Functions.
 
 ## What is already deployed
-The latest isolated Cloudflare Worker deployment completed successfully on 21 December 2026 (GitHub Actions run `50817154727`). The Worker script is live at the workers.dev endpoint. The deployment workflow transfers configured server-side credentials to encrypted Cloudflare Worker secrets; never expose their values in repository files or browser code. The Worker can generate through its Cloudflare Workers AI binding, with the OpenAI API key as a supported fallback. The public configuration endpoint reports readiness only when Supabase credentials and at least one AI provider are available.
+The latest isolated Cloudflare Worker deployment completed successfully on 21 December 2026 (GitHub Actions run `50817313897`). The Worker script is live at the workers.dev endpoint. The deployment workflow transfers configured server-side credentials to encrypted Cloudflare Worker secrets; never expose their values in repository files or browser code. The Worker can generate through its Cloudflare Workers AI binding, with the OpenAI API key as a supported fallback. The public configuration endpoint reports readiness only when Supabase credentials and at least one AI provider are available.
 
 ## Required GitHub Actions secrets
 Open repository Settings → Secrets and variables → Actions and add:
