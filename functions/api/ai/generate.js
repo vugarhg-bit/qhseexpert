@@ -226,8 +226,12 @@ export async function onRequestPost({ request, env }) {
       if (scenarios.length < Math.max(2, requestedSteps.length)) issues.push("Hazard-level register is too shallow: create separate, task-specific hazard scenarios rather than one generic row per work step.");
       if (!String(document.title || "").trim() || !String(document.scope || "").trim()) issues.push("Document title and scope must be populated.");
       if (!String(document.risk_matrix || "").trim()) issues.push("The supplied risk matrix and scoring basis must be stated.");
-      const scenarioSteps = new Set(scenarios.map(x=>String(x.work_step||"").trim().toLowerCase()));
-      for (const requested of requestedSteps) if (!scenarioSteps.has(requested.toLowerCase())) issues.push("Hazard-level register has no linked scenario for work step: "+requested);
+      const normaliseStep = value => String(value||"").toLowerCase().replace(/^\s*\d+[.)-]?\s*/,"").replace(/[^a-z0-9]+/g," ").trim();
+      for (const requested of requestedSteps) {
+        const target=normaliseStep(requested);
+        const linked=scenarios.some(x=>{const actual=normaliseStep(x.work_step);return actual===target || (actual.length>12 && target.length>12 && (actual.includes(target)||target.includes(actual)));});
+        if (!linked) issues.push("Hazard-level register has no linked scenario for work step: "+requested);
+      }
       scenarios.forEach((scenario,index)=>{const n=index+1;
         for (const key of ["work_step","hazard_category","hazard_source","exposure_mechanism","control_owner","action_due","verification","initial_risk","residual_risk"]) if (!String(scenario[key]||"").trim()) issues.push("Hazard scenario "+n+" is missing "+key+".");
         for (const key of ["persons_exposed","potential_consequences","existing_controls","additional_controls"]) if (!Array.isArray(scenario[key]) || !scenario[key].some(x=>String(x).trim())) issues.push("Hazard scenario "+n+" is missing specific "+key+".");
