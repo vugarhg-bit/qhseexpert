@@ -114,3 +114,47 @@ create trigger ai_document_approval_guard before update on public.ai_documents f
 grant usage on schema public to authenticated;
 grant select,insert,update on public.ai_projects,public.ai_documents to authenticated;
 grant select,insert on public.ai_document_versions,public.ai_document_audit_events to authenticated;
+
+-- Reusable organisation-scoped client templates (DOCX/PDF).
+create table if not exists public.ai_document_templates (
+ id uuid primary key default gen_random_uuid(),
+ organization_id uuid not null references public.organizations(id) on delete cascade,
+ name text not null check (char_length(trim(name)) between 2 and 180),
+ original_file_name text not null check (char_length(original_file_name) between 1 and 240),
+ storage_path text not null unique,
+ mime_type text not null check (mime_type in ('application/vnd.openxmlformats-officedocument.wordprocessingml.document','application/pdf')),
+ file_size bigint not null check (file_size between 1 and 8388608),
+ document_type text check (document_type is null or document_type in ('risk_assessment','method_statement')),
+ extracted_text text not null default '',
+ template_profile jsonb not null default '{}'::jsonb,
+ created_by uuid not null default auth.uid() references auth.users(id),
+ created_at timestamptz not null default now(),
+ updated_at timestamptz not null default now()
+);
+alter table public.ai_document_templates enable row level security;
+grant select,insert,update,delete on public.ai_document_templates to authenticated;
+drop policy if exists ai_templates_select on public.ai_document_templates;
+create policy ai_templates_select on public.ai_document_templates for select to authenticated using (public.is_org_member(organization_id));
+drop policy if exists ai_templates_insert on public.ai_document_templates;
+create policy ai_templates_insert on public.ai_document_templates for insert to authenticated with check (public.has_org_role(organization_id,array['admin','specialist']::public.app_role[]) and public.org_is_writable(organization_id) and created_by=auth.uid());
+drop policy if exists ai_templates_update on public.ai_document_templates;
+create policy ai_templates_update on public.ai_document_templates for update to authenticated using (public.has_org_role(organization_id,array['admin','specialist']::public.app_role[]) and public.org_is_writable(organization_id)) with check (public.has_org_role(organization_id,array['admin','specialist']::public.app_role[]) and public.org_is_writable(organization_id));
+drop policy if exists ai_templates_delete on public.ai_document_templates;
+create policy ai_templates_delete on public.ai_document_templates for delete to authenticated using (public.has_org_role(organization_id,array['admin','specialist']::public.app_role[]) and public.org_is_writable(organization_id));
+insert into storage.buckets (id,name,public,file_size_limit,allowed_mime_types)
+values ('qhse-ai-templates','qhse-ai-templates',false,8388608,array['application/vnd.openxmlformats-officedocument.wordprocessingml.document','application/pdf'])
+on conflict (id) do update set public=false,file_size_limit=8388608,allowed_mime_types=excluded.allowed_mime_types;
+drop policy if exists qhse_ai_templates_select on storage.objects;
+create policy qhse_ai_templates_select on storage.objects for select to authenticated
+using (bucket_id='qhse-ai-templates' and public.is_org_member(split_part(name,'/',1)::uuid));
+drop policy if exists qhse_ai_templates_insert on storage.objects;
+create policy qhse_ai_templates_insert on storage.objects for insert to authenticated
+with check (bucket_id='qhse-ai-templates' and public.has_org_role(split_part(name,'/',1)::uuid,array['admin','specialist']::public.app_role[]) and public.org_is_writable(split_part(name,'/',1)::uuid));
+drop policy if exists qhse_ai_templates_update on storage.objects;
+create policy qhse_ai_templates_update on storage.objects for update to authenticated
+using (bucket_id='qhse-ai-templates' and public.has_org_role(split_part(name,'/',1)::uuid,array['admin','specialist']::public.app_role[]) and public.org_is_writable(split_part(name,'/',1)::uuid))
+with check (bucket_id='qhse-ai-templates' and public.has_org_role(split_part(name,'/',1)::uuid,array['admin','specialist']::public.app_role[]) and public.org_is_writable(split_part(name,'/',1)::uuid));
+drop policy if exists qhse_ai_templates_delete on storage.objects;
+create policy qhse_ai_templates_delete on storage.objects for delete to authenticated
+using (bucket_id='qhse-ai-templates' and public.has_org_role(split_part(name,'/',1)::uuid,array['admin','specialist']::public.app_role[]) and public.org_is_writable(split_part(name,'/',1)::uuid));
+grant select,insert,update,delete on public.ai_document_templates to authenticated;
