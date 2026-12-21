@@ -1,0 +1,83 @@
+# QHSEExpert AI — Product and Engineering Specification
+
+## Product promise
+A user completes a structured, task-specific intake. The system checks whether the information is sufficient, asks targeted follow-up questions when it is not, and only then generates a complete, editable QHSE document. It must never silently invent site facts, equipment, controls already in place, risk scores, legal obligations, approvals, certificates, or evidence.
+
+The output is a professional draft for competent-person review — never an automatically approved or guaranteed-compliant document.
+
+## Initial release scope
+1. Task Risk Assessment / JSA.
+2. Method Statement.
+3. Shared company profile, project context and document control metadata.
+4. Adaptive clarification workflow.
+5. Editable document preview, version history and DOCX/PDF export.
+6. Human review and approval workflow.
+
+Other modules (ISO review, tender assistant, training builder and QHSE chat) remain roadmap items until the core document engine passes acceptance testing.
+
+## Risk Assessment intake — required structured data
+- Document: title, reference, revision, date, prepared/reviewed/approved roles (names only when supplied).
+- Organisation/project: company, client, project, site, exact work area, country/jurisdiction.
+- Task: scope, purpose, step-by-step work sequence, boundaries and exclusions.
+- Workforce: roles, headcount, competence, supervision, contractors and persons potentially exposed.
+- Plant/materials: equipment, tools, lifting appliances/accessories, substances and relevant safety data.
+- Work environment: access/egress, height/depth, weather, lighting, noise, ventilation, ground/structural conditions and nearby operations.
+- Energy and interfaces: electrical/mechanical/pressure/gravity/stored energy, isolation/LOTO, permits, SIMOPS, line breaking, confined space, lifting, excavation, hot work and process hazards as applicable.
+- Emergency: credible scenarios, rescue/recovery method, first aid, communications, muster and emergency resources.
+- Company rules: selected risk matrix, risk acceptance criteria, client requirements, procedures and applicable source documents.
+
+The system must distinguish required, conditional and optional fields. Conditional questions are triggered by the task and hazards (e.g. working at height triggers access, fall prevention, dropped-object and rescue questions). Do not ask irrelevant questions.
+
+## Sufficiency and clarification
+Before drafting, run a completeness check. For every material unknown:
+1. Ask a concise, specific follow-up question.
+2. Explain why the information affects the assessment where useful.
+3. Allow “Unknown / not confirmed” only when the output can safely flag the gap.
+4. Never substitute an assumed answer.
+
+If critical information remains unknown (e.g. task sequence, energy isolation status, rescue method for a high-risk activity, actual risk matrix), block final document generation or mark the document prominently as INCOMPLETE — NOT FOR ISSUE. Provide a missing-information register.
+
+## Risk assessment output contract
+- Document control, scope, location, date, revision and supplied roles.
+- Work activity broken into logical steps.
+- For each step: hazard/source, exposed persons, credible consequence, existing controls (only user-confirmed), initial likelihood/severity/risk, additional controls, control hierarchy, accountable owner, verification evidence, residual likelihood/severity/risk.
+- Risk scoring must use the organisation's selected matrix and rules. If no matrix is supplied, ask for one or use an explicitly labelled configurable example matrix; never imply it is the company's approved matrix.
+- Controls must be specific, actionable and sequenced. Prioritise elimination, substitution, engineering, administrative controls, then PPE.
+- Include permits, isolations/LOTO, SIMOPS, competence, inspection, communication, environmental controls, emergency/rescue and stop-work/change triggers when relevant.
+- Include assumptions, unresolved gaps, references actually supplied/verified, review and approval fields.
+- No fabricated legislation, standard clauses, client rules, signatures, approvals, risk scores or verification evidence.
+
+## Method Statement output contract
+Purpose/scope, references and drawings supplied, responsibilities, competence, resources, prerequisites, permits/isolation, worksite preparation, numbered work sequence, hold/witness points, quality/technical acceptance criteria, task-specific hazards/controls, environmental controls, emergency arrangements, reinstatement/handback, change control, records and approvals. Technical tolerances and acceptance criteria must come from supplied approved documents or be flagged as missing.
+
+## Generation service contract
+Suggested endpoint: POST /api/ai/documents/generate
+- Authenticate user and verify active organisation membership.
+- Validate request against a strict document-type schema and payload size limits.
+- Load only organisation-authorised context and user-selected source documents.
+- Run intake sufficiency/clarification before generation.
+- Use server-side model credentials only; never expose API keys in browser bundles or Git.
+- Require structured model output matching a versioned JSON schema.
+- Validate every required section, risk-score calculation, control owner and unresolved-gap marker server-side.
+- Store prompt/model/schema versions and audit metadata; do not log secrets or unnecessary personal data.
+- Return status: needs_clarification | incomplete | draft_ready | error.
+- Rate-limit and meter usage by organisation; enforce quotas and abuse protection.
+- Never auto-approve, issue, or represent a generated draft as certified.
+
+## Security and data model
+Use Supabase Auth and tenant-scoped organisation membership. Every customer-owned row must carry organisation_id and have row-level security. Storage buckets must be private with short-lived signed URLs. Service-role credentials remain server-side. Keep immutable audit events for generation, edits, exports and approvals.
+
+## Release acceptance tests
+- Missing critical details produce targeted questions, not a generic document.
+- “Unknown” facts are not silently filled.
+- Task-specific hazards change with activity and context.
+- Risk scores follow the configured matrix exactly and can be independently recalculated.
+- Each control has an accountable role and verification method or is flagged.
+- No legal citation appears unless sourced from verified, current reference data.
+- Generated document is editable and exports correctly to DOCX and PDF.
+- Tenant isolation tests prove one organisation cannot read another's projects/documents.
+- Approval requires a named authorised human; generation alone never changes status to approved.
+- User can inspect assumptions, missing data, references and revision history.
+
+## Current implementation status
+The current `ai/index.html` is a UI prototype only. It uses local sample drafting logic and TXT export. It does not call a live AI model, authenticate users, persist documents, generate DOCX/PDF, or provide tenant isolation. Do not market it as a live AI document-generation service until the release acceptance tests above are implemented and passed.
