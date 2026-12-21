@@ -29,8 +29,7 @@ export async function onRequestPost({ request, env }) {
   if (!env.SUPABASE_URL || !env.SUPABASE_ANON_KEY || !env.OPENAI_API_KEY)
     return json({ status: "not_configured", message: "Server configuration is incomplete. Set SUPABASE_URL, SUPABASE_ANON_KEY and OPENAI_API_KEY as Cloudflare environment variables." }, 503);
   const origin = request.headers.get("origin");
-  const host = request.headers.get("host");
-  if (origin && host && new URL(origin).host !== host) return json({ error: "Origin not allowed" }, 403);
+  if (origin && !["https://qhseexpert.com", "https://www.qhseexpert.com"].includes(origin)) return json({ error: "Origin not allowed" }, 403);
   const auth = request.headers.get("authorization") || "";
   const token = auth.startsWith("Bearer ") ? auth.slice(7) : "";
   if (!token) return json({ error: "Sign in is required." }, 401);
