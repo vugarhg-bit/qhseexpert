@@ -48,6 +48,10 @@ export async function onRequestPost({ request, env }) {
     const profile = await user.json();
     const memberships = await supabase(base + "/rest/v1/memberships?select=role&organization_id=eq." + encodeURIComponent(orgId) + "&user_id=eq." + encodeURIComponent(profile.id), token, env.SUPABASE_ANON_KEY);
     if (!memberships?.length) return json({ error: "You do not have access to this organisation." }, 403);
+    if (!["admin", "specialist"].includes(memberships[0].role))
+      return json({ error: "Only organisation administrators and QHSE specialists can generate documents." }, 403);
+    const writable = await supabase(base + "/rest/v1/rpc/org_is_writable", token, env.SUPABASE_ANON_KEY, "POST", { org: orgId });
+    if (writable !== true) return json({ error: "This organisation's workspace is read-only or its subscription is inactive. Update the subscription before generating documents." }, 402);
     const gaps = missingFields(type, intake);
     if (gaps.length) {
       const labels = { task:"Exact task and scope", project:"Project / client", location:"Worksite and precise work area", work_steps:"Actual step-by-step work sequence", people:"Workforce, roles and competence", equipment:"Plant, tools, materials and substances", conditions:"Site conditions, interfaces and SIMOPS", emergency:"Emergency and rescue arrangements", risk_matrix:"Company-approved risk matrix and acceptance criteria", permits:"Required permits, isolations and authorisations" };
