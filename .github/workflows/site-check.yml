@@ -23,3 +23,5 @@ jobs:
         run: node tools/build-pages.js
       - name: Titles, descriptions, canonical, JSON-LD, internal links
         run: python3 -I tools/check-site.py
+      - name: Ensure generated pages are committed
+        run: git diff --exit-code -- . ':!az/index.html' ':!ru/index.html'
