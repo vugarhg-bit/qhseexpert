@@ -51,7 +51,7 @@ If critical information remains unknown (e.g. task sequence, energy isolation st
 Purpose/scope, references and drawings supplied, responsibilities, competence, resources, prerequisites, permits/isolation, worksite preparation, numbered work sequence, hold/witness points, quality/technical acceptance criteria, task-specific hazards/controls, environmental controls, emergency arrangements, reinstatement/handback, change control, records and approvals. Technical tolerances and acceptance criteria must come from supplied approved documents or be flagged as missing.
 
 ## Generation service contract
-Suggested endpoint: POST /api/ai/documents/generate
+Implemented endpoint: POST /api/ai/generate
 - Authenticate user and verify active organisation membership.
 - Validate request against a strict document-type schema and payload size limits.
 - Load only organisation-authorised context and user-selected source documents.
@@ -80,4 +80,4 @@ Use Supabase Auth and tenant-scoped organisation membership. Every customer-owne
 - User can inspect assumptions, missing data, references and revision history.
 
 ## Current implementation status
-The repository now contains a separate landing page, authenticated workspace UI, Supabase-backed tenant/document workflow, structured AI generation handlers, and a deployed Cloudflare API Worker. The Worker is live on workers.dev, but its Supabase and OpenAI credentials are not configured and the Supabase migration has not been applied or verified. The application is therefore an integration build, not yet an operational production service. Do not market live AI generation until credentials, migration, authentication, tenant isolation and document-quality acceptance tests are completed.
+The repository contains the AI landing page, authenticated workspace, structured generation API and isolated Cloudflare Worker. The additive AI schema has now been applied to the existing qhse-platform project and verified: ai_projects, ai_documents, ai_document_versions and ai_document_audit_events exist with RLS enabled. The implementation uses the existing organizations/memberships tables and existing app_role values; no legacy business tables were renamed or replaced. GitHub Pages and Worker deployments still require final CI confirmation. The Worker still needs its three GitHub Actions secrets (QHSE_AI_SUPABASE_URL, QHSE_AI_SUPABASE_ANON_KEY, QHSE_AI_OPENAI_API_KEY) populated before live AI generation can be tested. Authentication, tenant isolation, DOCX/PDF output quality and document-quality acceptance tests remain to be completed before production marketing.
