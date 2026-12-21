@@ -21,7 +21,7 @@ After adding the secrets, run the **Deploy QHSEExpert AI API Worker** workflow f
 
 ## Supabase setup
 1. Connect the intended Supabase project and verify it is the correct production project.
-2. Review and apply `ai/supabase-production-migration.sql`, then apply `ai/migrations/2026-12-21-document-control-type.sql` to enable the Document Control Register type.
+2. The base AI schema and `ai/migrations/2026-12-21-document-control-type.sql` have been applied to the main `qhse-platform` project. Migration history currently includes `20261221135633` (`add_document_control_document_type`); verify this before making any further schema changes.
 3. Set the Supabase Site URL to `https://qhseexpert.com` and add `https://qhseexpert.com/ai/app/` to allowed redirect URLs.
 4. Enable email confirmation and an appropriate password policy.
 5. Test two independent user accounts and prove that one organisation cannot access another organisation's projects or documents.
