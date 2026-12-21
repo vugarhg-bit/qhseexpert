@@ -37,5 +37,15 @@ The additive migration creates the AI organisations/projects/documents/version/a
 - Drafts can be edited, revised, submitted for review and approved by an authorised role.
 - DOCX/PDF export is performed in the browser using version-pinned libraries from esm.sh.
 
+## Security review notes
+
+- Duplicate permissive RLS policies on the AI version/audit tables were removed; AI insert policies now wrap `auth.uid()` in scalar subqueries.
+- Direct RPC execution was revoked from trigger-only functions (`handle_new_user`, `queue_reports_on_completion`, `rls_auto_enable`, `start_trial`). Their database triggers remain attached.
+- Explicit search paths were set on the existing `photo_org_id` and `touch_updated_at` helpers.
+- The remaining anonymous SECURITY DEFINER RPC is `get_shared_report(token)`, which is used for public share links and checks token hash, expiry and revocation.
+- Existing authenticated SECURITY DEFINER RPCs remain for established organisation, invitation, billing and reporting workflows; review these individually rather than revoking them wholesale.
+- Supabase leaked-password protection is still disabled. Enable it in Authentication → Settings → Password Security before public launch.
+- Some performance/RLS lint warnings remain on legacy tables; the AI-specific duplicate-policy warning is cleared.
+
 ## Release gate and limitations
 The live AI service must not be marketed as production-ready until authentication and tenant isolation are tested with separate organisations, and real task scenarios and client-template exports pass competent QHSE review. The Supabase security review no longer reports duplicate AI RLS policies or mutable search paths for the reviewed helper functions; remaining legacy SECURITY DEFINER and leaked-password-protection findings still require a controlled review. Risk scoring must follow the supplied company matrix; legal and client requirements must be independently verified. The system must never auto-issue or represent AI output as certified.
