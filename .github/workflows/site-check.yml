@@ -12,6 +12,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Validate SEO generator syntax
-        run: node --check tools/build-pages.js
+        run: |
+          node --check tools/build-pages.js
+          node --check tools/build-seo.js
+          node --check tools/seo-pages.js
       - name: Titles, descriptions, canonical, JSON-LD, internal links
         run: python3 -I tools/check-site.py
