@@ -50,6 +50,18 @@ If critical information remains unknown (e.g. task sequence, energy isolation st
 ## Method Statement output contract
 Purpose/scope, references and drawings supplied, responsibilities, competence, resources, prerequisites, permits/isolation, worksite preparation, numbered work sequence, hold/witness points, quality/technical acceptance criteria, task-specific hazards/controls, environmental controls, emergency arrangements, reinstatement/handback, change control, records and approvals. Technical tolerances and acceptance criteria must come from supplied approved documents or be flagged as missing.
 
+## Mandatory Western Oil & Gas HSE quality profile
+
+Every generated document, regardless of selected visual layout or uploaded template, must apply the mandatory `international_oil_gas_western_hse_v1` content-quality profile:
+- NEBOSH-style suitable-and-sufficient risk assessment: hazard/category, who may be harmed and how, existing controls, further actions, accountable role, completion timescale and review of effectiveness. NEBOSH is a qualification/assessment framework, not a technical approval body for client documents.
+- ISO 45001:2018 OH&S management principles; ISO 14001 environmental management and ISO 31000 risk-management principles where relevant.
+- BP's publicly described safety foundations only: Operating Management System (OMS), Safety Leadership Principles, IOGP Life-Saving Rules and IOGP Process Safety Fundamentals. Never reproduce or claim access to proprietary BP internal procedures or state that a document is officially BP-approved/compliant.
+- IOGP Life-Saving Rules and Process Safety Fundamentals must be screened for task applicability; include process safety/barrier integrity, permit-to-work, isolation/LOTO, SIMOPS, competence, environmental controls, emergency/rescue arrangements and stop-work/change triggers where relevant.
+- UK HSE guidance and other jurisdictional requirements may be referenced only where the work location makes them applicable and the current requirement has been verified. API, ASME, IEC, NFPA and other engineering codes must be selected only where technically relevant and supported by the project's design basis/specifications.
+- Never invent legal requirements, clause numbers, risk scores, barrier performance standards, client rules, permits, rescue capabilities, technical limits or approvals. If the risk matrix or site-specific evidence is absent, mark scoring/acceptance as pending and ask for clarification.
+- Each additional action must have an accountable role and due time/hold point. If a section is not applicable, record the screening rationale rather than leaving it blank.
+- Every generated document remains a draft for competent-person review and operator/client approval. No claim of BP compliance, NEBOSH approval or ISO certification is permitted.
+
 ## Generation service contract
 Implemented endpoint: POST /api/ai/generate
 - Authenticate user and verify active organisation membership.
