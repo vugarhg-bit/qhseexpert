@@ -37,6 +37,8 @@ function homes() {
       .replace('<meta property="og:url" content="https://qhseexpert.com/">', `<meta property="og:url" content="${SITE}/${lang}/">`)
       .replace('<link rel="canonical" href="https://qhseexpert.com/">', `<link rel="canonical" href="${SITE}/${lang}/">`);
     // prerender translated static texts so they are in the HTML source
+    // Use the matching localized data bundle; AZ/RU course and kit labels stay reviewed.
+    out = out.replace('src="/assets/home.js"', `src="/assets/home-${lang}.js"`);
     out = out.replace(/(<([a-z0-9]+)\b[^>]*\bdata-i="(\w+)"[^>]*>)([^<]*)(<\/\2>)/g, (all, open, tag, k, txt, close) => UI[lang] && UI[lang][k] ? open + esc(UI[lang][k]) + close : all);
     const FL = { az: ['/az/iso-9001-documents/', 'ISO 9001 sənədləri', '/az/iso-45001-documents/', 'ISO 45001 SƏTƏM sənədləri', '/az/hse-consultancy-baku/', 'Bakıda SƏTƏM məsləhətçi'], ru: ['/ru/iso-9001-documents/', 'Документы ISO 9001', '/ru/iso-45001-documents/', 'Документы по охране труда ISO 45001', '/ru/hse-consultancy-baku/', 'Консультант по охране труда в Баку'] }[lang];
     out = out.replace(/<a href="\/iso-9001-documents\/">[^<]*<\/a><a href="\/iso-45001-documents\/">[^<]*<\/a>/, `<a href="${FL[0]}">${FL[1]}</a><a href="${FL[2]}">${FL[3]}</a><a href="${FL[4]}">${FL[5]}</a>`);
