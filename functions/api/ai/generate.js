@@ -146,7 +146,7 @@ export async function onRequestPost({ request, env }) {
       type:"object",additionalProperties:false,required:["title","scope","work_steps","hazard_scenarios","assumptions","missing_information","risk_matrix","review_checks","life_saving_rules_screen","process_safety_considerations","simops_interfaces","environmental_controls","stop_work_triggers","references_and_basis"],
       properties:{
         title:{type:"string"},scope:{type:"string"},
-        work_steps:{type:"array",items:{type:"object",additionalProperties:false,required:["step","hazards","persons_exposed","consequences","existing_controls","initial_risk","additional_controls","control_owner","action_due","verification","residual_risk"],properties:{step:{type:"string"},hazards:{type:"array",items:{type:"string"}},persons_exposed:{type:"array",items:{type:"string"}},consequences:{type:"array",items:{type:"string"}},existing_controls:{type:"array",items:{type:"string"}},initial_risk:{type:"string"},additional_controls:{type:"array",items:{type:"string"}},control_owner:{type:"string"},action_due:{type:"string"},verification:{type:"string"},residual_risk:{type:"string"}}}},
+        work_steps:{type:"array",items:{type:"object",additionalProperties:false,required:["step"],properties:{step:{type:"string"}}}},
         hazard_scenarios:{type:"array",items:{type:"object",additionalProperties:false,required:["work_step","hazard_category","hazard_source","exposure_mechanism","persons_exposed","potential_consequences","existing_controls","initial_risk","additional_controls","control_owner","action_due","verification","residual_risk"],properties:{work_step:{type:"string"},hazard_category:{type:"string"},hazard_source:{type:"string"},exposure_mechanism:{type:"string"},persons_exposed:{type:"array",items:{type:"string"}},potential_consequences:{type:"array",items:{type:"string"}},existing_controls:{type:"array",items:{type:"string"}},initial_risk:{type:"string"},additional_controls:{type:"array",items:{type:"string"}},control_owner:{type:"string"},action_due:{type:"string"},verification:{type:"string"},residual_risk:{type:"string"}}}},
         assumptions:{type:"array",items:{type:"string"}},missing_information:{type:"array",items:{type:"string"}},risk_matrix:{type:"string"},review_checks:{type:"array",items:{type:"string"}},life_saving_rules_screen:{type:"array",items:{type:"string"}},process_safety_considerations:{type:"array",items:{type:"string"}},simops_interfaces:{type:"array",items:{type:"string"}},environmental_controls:{type:"array",items:{type:"string"}},stop_work_triggers:{type:"array",items:{type:"string"}},references_and_basis:{type:"array",items:{type:"string"}}
       }
@@ -238,19 +238,7 @@ export async function onRequestPost({ request, env }) {
         const controls=(scenario.additional_controls||[]).join(" ").toLowerCase();
         if (/\b(follow procedure|be careful|use ppe|toolbox talk|ensure safety)\b/.test(controls) && controls.length<100) issues.push("Hazard scenario "+n+" contains generic controls; specify the actual control, responsible role and verification.");
       });
-      steps.forEach((step,index)=>{
-        const n=index+1;
-        if (!String(step.step || "").trim()) issues.push("Work step "+n+" has no activity description.");
-        if (!Array.isArray(step.hazards) || !step.hazards.some(x=>String(x).trim())) issues.push("Work step "+n+" has no identified hazard.");
-        if (!Array.isArray(step.persons_exposed) || !step.persons_exposed.some(x=>String(x).trim())) issues.push("Work step "+n+" does not identify who may be harmed.");
-        if (!Array.isArray(step.consequences) || !step.consequences.some(x=>String(x).trim())) issues.push("Work step "+n+" has no credible consequence.");
-        if (!Array.isArray(step.existing_controls) || !step.existing_controls.some(x=>String(x).trim())) issues.push("Work step "+n+" must state verified existing controls or explicitly state that none were confirmed.");
-        if (!Array.isArray(step.additional_controls) || !step.additional_controls.some(x=>String(x).trim())) issues.push("Work step "+n+" has no additional control or explicit pending action.");
-        if (!String(step.initial_risk || "").trim() || !String(step.residual_risk || "").trim()) issues.push("Work step "+n+" is missing initial or residual risk status.");
-        if (!String(step.control_owner || "").trim()) issues.push("Work step "+n+" has no accountable control owner.");
-        if (!String(step.action_due || "").trim()) issues.push("Work step "+n+" has no action completion timescale or explicit pending confirmation.");
-        if (!String(step.verification || "").trim()) issues.push("Work step "+n+" has no control verification method.");
-      });
+      steps.forEach((step,index)=>{if (!String(step.step || "").trim()) issues.push("Work step "+(index+1)+" has no activity description.");});
     }
     if (type==="method_statement") {
       const sequence = Array.isArray(document.work_sequence) ? document.work_sequence : [];
