@@ -59,7 +59,9 @@ export async function onRequestPost({ request, env }) {
       return json({ status: "needs_clarification", missing_fields: gaps, questions, message: "The information is not yet sufficient for a responsible document draft. Please answer the questions; unknown site facts will not be assumed." });
     }
     const template = intake.custom_template && typeof intake.custom_template === "object" ? intake.custom_template : {};
-    const templateText = safeText(template.content, 14000);\n    const templateName = safeText(template.file_name, 180);\n    const safeIntake = Object.fromEntries(Object.entries(intake).filter(([k,v]) => k !== "custom_template" && (typeof v === "string" || typeof v === "number" || typeof v === "boolean")).map(([k,v]) => [k, safeText(String(v), 6000)]));
+    const templateText = safeText(template.content, 14000);
+    const templateName = safeText(template.file_name, 180);
+    const safeIntake = Object.fromEntries(Object.entries(intake).filter(([k,v]) => k !== "custom_template" && (typeof v === "string" || typeof v === "number" || typeof v === "boolean")).map(([k,v]) => [k, safeText(String(v), 6000)]));
     const schema = type === "risk_assessment" ? {
       type:"object",additionalProperties:false,required:["title","scope","work_steps","assumptions","missing_information","risk_matrix","review_checks"],
       properties:{
