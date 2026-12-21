@@ -4,13 +4,13 @@
 UI = {
   "en": {"home": "Home", "insp": "On-site inspection", "portal": "Client portal", "contact": "Contact", "kick": "Baku · Azerbaijan",
          "wa": "Ask by email", "prop": "Request a proposal", "faq": "Frequently asked questions", "rel": "Related services in Azerbaijan",
-         "cta": "QHSE Expert · Baku, Azerbaijan · info@qhseexpert.com", "contactBtn": "Contact us"},
+         "cta": "QHSE Expert · Baku, Azerbaijan · info@qhseexpert.com", "contactBtn": "Contact us", "proof": "See selected projects and experience"},
   "az": {"home": "Ana səhifə", "insp": "Obyektdə yoxlama", "portal": "Müştəri kabineti", "contact": "Əlaqə", "kick": "Bakı · Azərbaycan",
          "wa": "E-poçtla yazın", "prop": "Təklif istəyin", "faq": "Tez-tez verilən suallar", "rel": "Azərbaycanda digər xidmətlər",
-         "cta": "QHSE Expert · Bakı, Azərbaycan · info@qhseexpert.com", "contactBtn": "Bizimlə əlaqə"},
+         "cta": "QHSE Expert · Bakı, Azərbaycan · info@qhseexpert.com", "contactBtn": "Bizimlə əlaqə", "proof": "Seçilmiş layihələr və təcrübə"},
   "ru": {"home": "Главная", "insp": "Инспекция объекта", "portal": "Кабинет клиента", "contact": "Контакты", "kick": "Баку · Азербайджан",
          "wa": "Написать на email", "prop": "Запросить предложение", "faq": "Частые вопросы", "rel": "Другие услуги в Азербайджане",
-         "cta": "QHSE Expert · Баку, Азербайджан · info@qhseexpert.com", "contactBtn": "Связаться"},
+         "cta": "QHSE Expert · Баку, Азербайджан · info@qhseexpert.com", "contactBtn": "Связаться", "proof": "Примеры проектов и опыт"},
 }
 
 PAGES = [
@@ -18,7 +18,7 @@ PAGES = [
   "en": {"title": "HSE Training in Baku — Free Courses, Optional Certificate",
          "desc": "HSE training in Baku: free online study and exams; optional QR-verifiable Certificate of Completion costs $20. On-site company training in Azerbaijan.",
          "h1": "HSE training in Baku and across Azerbaijan",
-         "lead": "Practical HSE training for workers, supervisors and HSE teams — online with a verifiable certificate, or delivered on site for your company in Baku and the regions.",
+         "lead": "Practical HSE training for workers, supervisors and HSE teams — online with an optional verifiable Certificate of Completion, or delivered on site for your company in Baku and the regions.",
          "s": [("Free online HSE courses; optional certificate", "Every course on qhseexpert.com is free to study: slides, examples and a 20-question exam. If you pass, you may register a numbered Certificate of Completion with a QR code for online verification for $20. It is issued by QHSE Expert and is not an accredited, regulatory or government-recognised qualification. Topics include work at height, permit to work, lifting operations, fire safety, risk assessment, incident investigation, ISO 45001 awareness and more, with new courses added regularly.", [("Browse the online courses", "/#training"), ("Verify a certificate", "/verify/")]),
                ("On-site HSE training for companies", "For contractors, factories and project teams in Baku we run training at your site or office: HSE induction, supervisor HSE leadership, permit to work, working at height, lifting, risk assessment and job safety analysis, incident reporting and investigation, toolbox talks. Content is adapted to your activities, your procedures and your client's requirements.", None),
                ("Languages and format", "Training is delivered in English, Azerbaijani or Russian. Short toolbox-talk formats work for crews on site; longer sessions with exercises suit supervisors and HSE staff. Our SafeToon animated safety films can be added to keep crews engaged.", [("SafeToon safety films", "/#safetoon")]),
@@ -29,7 +29,7 @@ PAGES = [
   "az": {"title": "Bakıda SƏTƏM təlimləri — pulsuz kurslar, sertifikat istəyə görə",
          "desc": "Bakıda SƏTƏM təlimləri: onlayn dərslər və imtahan pulsuzdur; QR-kodlu Tamamlama Sertifikatı istəyə görə 20 ABŞ dollarıdır. Obyektdə korporativ təlim.",
          "h1": "Bakıda və bütün Azərbaycanda SƏTƏM təlimləri",
-         "lead": "İşçilər, rəhbərlər və SƏTƏM komandaları üçün praktiki təlimlər — onlayn, yoxlanıla bilən sertifikatla və ya Bakıda və regionlarda şirkətinizin obyektində.",
+         "lead": "İşçilər, rəhbərlər və SƏTƏM komandaları üçün praktiki təlimlər — onlayn, istəyə görə yoxlanıla bilən Tamamlama Sertifikatı ilə və ya Bakıda və regionlarda şirkətinizin obyektində.",
          "s": [("Pulsuz onlayn SƏTƏM kursları; sertifikat istəyə görə", "qhseexpert.com saytındakı hər kursu pulsuz öyrənmək olar: slaydlar, nümunələr və 20 sualdan ibarət imtahan. Uğurla keçdikdən sonra QHSE Expert tərəfindən verilən, QR kodu ilə onlayn yoxlanıla bilən nömrəli Tamamlama Sertifikatını 20 ABŞ dollarına qeydiyyatdan keçirə bilərsiniz. Bu, akkreditə olunmuş, dövlət və ya tənzimləyici orqan tərəfindən tanınan ixtisas sənədi deyil. Mövzular: hündürlükdə iş, iş icazəsi sistemi, yükqaldırma, yanğın təhlükəsizliyi, risklərin qiymətləndirilməsi, hadisələrin araşdırılması, ISO 45001 və s. Yeni kurslar mütəmadi əlavə olunur.", [("Onlayn kurslara baxın", "/#training"), ("Sertifikatı yoxlayın", "/verify/")]),
                ("Şirkətlər üçün obyektdə SƏTƏM təlimləri", "Bakıdakı podratçılar, zavodlar və layihə komandaları üçün təlimləri obyektinizdə və ya ofisinizdə keçiririk: giriş təlimatı, rəhbərlər üçün SƏTƏM liderliyi, iş icazəsi, hündürlükdə iş, yükqaldırma, risklərin qiymətləndirilməsi və işin təhlükəsizlik təhlili, hadisələrin bildirilməsi və araşdırılması, təlimatlar (toolbox talk). Məzmun fəaliyyətinizə, prosedurlarınıza və sifarişçinizin tələblərinə uyğunlaşdırılır.", None),
                ("Dillər və format", "Təlimlər azərbaycan, ingilis və ya rus dilində keçirilir. Obyektdəki briqadalar üçün qısa təlimat formatı, rəhbərlər və SƏTƏM mütəxəssisləri üçün isə tapşırıqlı uzun sessiyalar uyğundur. Diqqəti saxlamaq üçün SafeToon animasiya filmlərimizi əlavə etmək olar.", [("SafeToon filmləri", "/#safetoon")]),
@@ -40,7 +40,7 @@ PAGES = [
   "ru": {"title": "Обучение HSE в Баку — бесплатные курсы, сертификат по желанию",
          "desc": "Обучение HSE в Баку: онлайн-обучение и экзамен бесплатны; QR-проверяемый сертификат об окончании по желанию стоит $20. Обучение компаний на объекте.",
          "h1": "Обучение HSE в Баку и по всему Азербайджану",
-         "lead": "Практическое обучение HSE для рабочих, руководителей и HSE-специалистов — онлайн с проверяемым сертификатом или на объекте вашей компании в Баку и регионах.",
+         "lead": "Практическое обучение HSE для рабочих, руководителей и HSE-специалистов — онлайн с необязательным проверяемым Certificate of Completion или на объекте вашей компании в Баку и регионах.",
          "s": [("Бесплатные онлайн-курсы HSE; сертификат по желанию", "Каждый курс на qhseexpert.com можно пройти бесплатно: слайды, примеры и экзамен из 20 вопросов. После успешной сдачи можно за 20 долларов зарегистрировать именной номерной Certificate of Completion от QHSE Expert с QR-кодом для онлайн-проверки. Это не аккредитованная и не признанная государственным или регулирующим органом квалификация. Темы: работы на высоте, наряды-допуски, грузоподъёмные операции, пожарная безопасность, оценка рисков, расследование происшествий, ISO 45001 и другие; новые курсы добавляются регулярно.", [("Смотреть онлайн-курсы", "/#training"), ("Проверить сертификат", "/verify/")]),
                ("Обучение HSE на объекте для компаний", "Для подрядчиков, заводов и проектных команд в Баку проводим обучение на вашем объекте или в офисе: вводный инструктаж, HSE-лидерство для руководителей, наряды-допуски, работы на высоте, подъёмы, оценка рисков и анализ безопасности работ, расследование происшествий, инструктажи (toolbox talks). Программа адаптируется под вашу деятельность, процедуры и требования заказчика.", None),
                ("Языки и формат", "Обучение на русском, азербайджанском или английском. Короткие инструктажи подходят бригадам на объекте, длинные занятия с упражнениями — руководителям и HSE-специалистам. Можно добавить анимационные фильмы SafeToon, чтобы удерживать внимание.", [("Фильмы SafeToon", "/#safetoon")]),
