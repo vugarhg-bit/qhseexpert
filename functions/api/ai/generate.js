@@ -77,7 +77,27 @@ export async function onRequestPost({ request, env }) {
     const ai = await fetch("https://api.openai.com/v1/responses", { method:"POST", headers:{authorization:"Bearer "+env.OPENAI_API_KEY,"content-type":"application/json"}, body:JSON.stringify({
       model, input:[{role:"system",content:[{type:"input_text",text:systemPrompt}]},{role:"user",content:[{type:"input_text",text:userInput}]}], text:{format:{type:"json_schema",name:"qhse_document",strict:true,schema}}, max_output_tokens:7000
     }) });
-    if (!ai.ok) return json({ error:"AI provider request failed. Check the server model configuration and API account." }, 502);
+    if (!ai.ok) {
+      let providerError = {};
+      try { providerError = await ai.json(); } catch { providerError = {}; }
+      const detail = providerError.error || {};
+      console.error("OpenAI request failed", {
+        status: ai.status,
+        code: detail.code || null,
+        type: detail.type || null,
+        param: detail.param || null,
+        message: typeof detail.message === "string" ? detail.message.slice(0, 300) : null,
+        model
+      });
+      return json({
+        error: "AI provider request failed.",
+        provider_status: ai.status,
+        provider_code: detail.code || null,
+        provider_type: detail.type || null,
+        provider_message: typeof detail.message === "string" ? detail.message.slice(0, 300) : "No additional error details were returned.",
+        model
+      }, 502);
+    }
     const aiData = await ai.json();
     const outputText = aiData.output?.flatMap(x=>x.content||[]).find(x=>x.type==="output_text")?.text;
     if (!outputText) return json({ error:"The AI provider returned no structured document." }, 502);
