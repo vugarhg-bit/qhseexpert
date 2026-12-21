@@ -46,9 +46,9 @@ function homes() {
     const priorPath = path.join(ROOT, lang, "index.html");
     if (fs.existsSync(priorPath)) {
       const prior = fs.readFileSync(priorPath, "utf8");
-      const priorBlocks = [...prior.matchAll(/<!--pre-->([\\s\\S]*?)<!--\\/pre-->/g)].map(m => m[1]);
+      const priorBlocks = [...prior.matchAll(/<!--pre-->([\s\S]*?)<!--\/pre-->/g)].map(m => m[1]);
       let blockIndex = 0;
-      out = out.replace(/<!--pre-->[\\s\\S]*?<!--\\/pre-->/g, match => {
+      out = out.replace(/<!--pre-->[\s\S]*?<!--\/pre-->/g, match => {
         const localized = priorBlocks[blockIndex++];
         return localized === undefined ? match : `<!--pre-->${localized}<!--/pre-->`;
       });
