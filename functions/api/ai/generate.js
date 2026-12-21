@@ -39,14 +39,14 @@ export async function onRequestPost({ request, env }) {
   const type = input.document_type;
   if (!TYPES.has(type)) return json({ error: "Unsupported document type." }, 400);
   const intake = input.intake && typeof input.intake === "object" && !Array.isArray(input.intake) ? input.intake : {};
-  const orgId = str(input.organisation_id);
+  const orgId = str(input.organization_id);
   if (!orgId) return json({ error: "Organisation is required." }, 400);
   try {
     const base = env.SUPABASE_URL.replace(/\/$/, "");
     const user = await fetch(base + "/auth/v1/user", { headers: { apikey: env.SUPABASE_ANON_KEY, authorization: "Bearer " + token } });
     if (!user.ok) return json({ error: "Your session is invalid or expired. Please sign in again." }, 401);
     const profile = await user.json();
-    const memberships = await supabase(base + "/rest/v1/organisation_members?select=role&organisation_id=eq." + encodeURIComponent(orgId) + "&user_id=eq." + encodeURIComponent(profile.id), token, env.SUPABASE_ANON_KEY);
+    const memberships = await supabase(base + "/rest/v1/memberships?select=role&organization_id=eq." + encodeURIComponent(orgId) + "&user_id=eq." + encodeURIComponent(profile.id), token, env.SUPABASE_ANON_KEY);
     if (!memberships?.length) return json({ error: "You do not have access to this organisation." }, 403);
     const gaps = missingFields(type, intake);
     if (gaps.length) {
@@ -83,8 +83,8 @@ export async function onRequestPost({ request, env }) {
     if (!Array.isArray(document.assumptions) || !Array.isArray(document.missing_information) || !Array.isArray(document.review_checks)) issues.push("Assumptions, missing information and review checks are mandatory.");
     if (issues.length) return json({ status:"incomplete", quality_issues:issues, document, message:"The generated content did not pass the minimum completeness gate. Do not issue it." });
     const title = safeText(document.title || safeIntake.task, 240);
-    const saved = await supabase(base + "/rest/v1/qhse_documents", token, env.SUPABASE_ANON_KEY, "POST", {
-      organisation_id:orgId, project_id:input.project_id || null, document_type:type, title,
+    const saved = await supabase(base + "/rest/v1/ai_documents", token, env.SUPABASE_ANON_KEY, "POST", {
+      organization_id:orgId, project_id:input.project_id || null, document_type:type, title,
       status: document.missing_information.length ? "incomplete" : "draft",
       intake:safeIntake, missing_information:document.missing_information,
       generated_content:document, rendered_text:JSON.stringify(document,null,2), created_by:profile.id,
@@ -92,11 +92,11 @@ export async function onRequestPost({ request, env }) {
     });
     const savedDoc = saved?.[0];
     if (savedDoc) {
-      await supabase(base + "/rest/v1/document_versions",token,env.SUPABASE_ANON_KEY,"POST",{
-        organisation_id:orgId,document_id:savedDoc.id,revision:0,content:document,created_by:profile.id,change_note:"Initial AI draft"
+      await supabase(base + "/rest/v1/ai_document_versions",token,env.SUPABASE_ANON_KEY,"POST",{
+        organization_id:orgId,document_id:savedDoc.id,revision:0,content:document,created_by:profile.id,change_note:"Initial AI draft"
       });
-      await supabase(base + "/rest/v1/document_audit_events",token,env.SUPABASE_ANON_KEY,"POST",{
-        organisation_id:orgId,document_id:savedDoc.id,actor_id:profile.id,event_type:"ai_draft_generated",details:{document_type:type,model}
+      await supabase(base + "/rest/v1/ai_document_audit_events",token,env.SUPABASE_ANON_KEY,"POST",{
+        organization_id:orgId,document_id:savedDoc.id,actor_id:profile.id,event_type:"ai_draft_generated",details:{document_type:type,model}
       });
     }
     return json({ status: document.missing_information.length ? "incomplete" : "draft_ready", document_id:savedDoc?.id, revision:0, document, quality_issues:issues, message:"Draft saved. A competent person must review site-specific details and approve it before issue." });
