@@ -19,7 +19,7 @@ The public entry point is `/ai/`; the authenticated workspace is `/ai/app/`.
 
 The isolated Cloudflare Worker is deployed. The configuration endpoint recognises Cloudflare Workers AI and the OpenAI fallback; server-side credentials are transferred through encrypted GitHub Actions secrets. The additive Supabase AI schema and private `qhse-ai-templates` bucket have been applied to the intended `qhse-platform` project. The Document Control Register type was enabled with a separate additive migration.
 
-The remaining production release gates are end-to-end generation and export tests using real client templates, tenant-isolation tests with separate organisations, role-based review/approval tests, and competent QHSE acceptance of representative documents. A successful CI syntax/SEO check is not a substitute for these tests.
+The remaining production release gates are end-to-end generation and export tests using real client templates, tenant-isolation tests with separate organisations, role-based review/approval tests, and competent QHSE acceptance of representative documents. A successful CI syntax/SEO check is not a substitute for these tests. The step-by-step customer checklist is in `ai/ACCEPTANCE_TESTS.md`.
 
 ## Production configuration
 
