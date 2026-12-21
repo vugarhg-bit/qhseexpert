@@ -72,8 +72,8 @@ else {
     try {
       const r = await fetch(API + "/checkout", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({cert:{id, name:document.getElementById("name").value.trim(), company:document.getElementById("comp").value.trim(), email:document.getElementById("mail").value.trim(), course, code, date, score:(q.get("s")||"")+"%"}})});
       const d = await r.json();
-      if (d.url) location.href = d.url; else if (d.registered) location.href = d.verify; else throw 0;
-    } catch (e) { er.textContent = "Could not open the payment page. Please try again or write to info@qhseexpert.com."; er.hidden = false; b.disabled = false; b.textContent = "Pay $20 and get my certificate"; }
+      if (d.url) location.href = d.url; else if (d.registered) location.href = d.verify; else throw new Error((d.error || "payment unavailable") + (d.status ? " (Polar HTTP " + d.status + ")" : ""));
+    } catch (e) { er.textContent = "Payment could not be started: " + (e && e.message ? e.message : "network error") + ". Please try again or write to info@qhseexpert.com."; er.hidden = false; b.disabled = false; b.textContent = "Pay $20 and get my certificate"; }
   };
 }
 </script>
