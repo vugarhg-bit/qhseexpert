@@ -23,6 +23,23 @@ jobs:
       - name: Validate AI workspace inline JavaScript
         run: |
           node -e 'const fs=require("fs"); const vm=require("vm"); const html=fs.readFileSync("ai/index.html","utf8"); const start=html.indexOf("<script>"); const end=html.indexOf("</script>",start); if(start<0||end<0) throw new Error("Inline application script not found"); new vm.Script(html.slice(start+8,end), {filename:"ai/index.html"});'
+      - name: Validate live AI application module syntax
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          html = Path("ai/app/index.html").read_text()
+          scripts = re.findall(r'<script type="module">(.*?)</script>', html, re.S)
+          if len(scripts) != 1:
+              raise SystemExit("Expected one live application module script")
+          Path("/tmp/qhse-ai-app.mjs").write_text(scripts[0])
+          PY
+          node --check /tmp/qhse-ai-app.mjs
+      - name: Validate Cloudflare Pages function syntax
+        run: |
+          for file in functions/api/config.js functions/api/ai/generate.js functions/api/ai/documents.js; do
+            node --check --input-type=module < "$file"
+          done
       - name: Build localized service pages
         run: python3 tools/local/build-local.py
       - name: Build generated SEO pages
