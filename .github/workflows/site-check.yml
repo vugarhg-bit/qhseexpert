@@ -35,6 +35,33 @@ jobs:
           Path("/tmp/qhse-ai-app.mjs").write_text(scripts[0])
           PY
           node --check /tmp/qhse-ai-app.mjs
+      - name: Validate AI template engine coverage
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          app = Path("ai/app/index.html").read_text()
+          config = Path("functions/api/config.js").read_text()
+          required = [
+              'data-template-preset="oil_gas"',
+              'data-template-preset="international"',
+              'data-template-preset="operator"',
+              'data-template-preset="technical"',
+              'data-template-preset="field"',
+              'data-template-upload',
+              'async function analyzeDocxTemplate',
+              'METHOD_STATEMENT_HEADER_MAP',
+              'function fillClientRiskRegister',
+              'fillClientRiskRegister(rendered,obj,customTemplateAnalysis,docType)',
+              'data.custom_template_id=customTemplateId',
+              '.eq("document_type",docType)',
+          ]
+          missing = [item for item in required if item not in app]
+          if missing:
+              raise SystemExit("AI template engine checks failed: " + ", ".join(missing))
+          if 'env.AI' not in config or 'env.OPENAI_API_KEY' not in config:
+              raise SystemExit("AI configuration must recognise Workers AI and OpenAI fallback")
+          print("AI template presets, RA/MS mapping, company-template persistence and provider detection: PASS")
+          PY
       - name: Validate Cloudflare Pages function syntax
         run: |
           for file in functions/api/config.js functions/api/ai/generate.js functions/api/ai/documents.js; do
