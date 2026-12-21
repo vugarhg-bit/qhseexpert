@@ -68,7 +68,7 @@ def build(p, lang):
 <div class="top"><div class="w"><b>QHSE Expert</b><a href="{PFX[lang]}/">{e(u["home"])}</a><a href="/inspection/{qs}" class="hide-s">{e(u["insp"])}</a><a href="/portal/{qs}">{e(u["portal"])}</a><a href="/#contact" class="hide-s">{e(u["contact"])}</a><span class="lang" style="display:flex;gap:8px">{langsw}</span></div></div>
 <main><p style="font-size:14px"><a href="{PFX[lang]}/">{e(u["home"])}</a> › {e(c["h1"])}</p><span class="kick">{e(u["kick"])}</span><h1>{e(c["h1"])}</h1><p class="lead">{e(c["lead"])}</p>
 <p><a class="btn" href="{WA}?subject={e("QHSE Expert: " + p["service"])}">{e(u["wa"])}</a><a class="btn dark" href="/#contact">{e(u["prop"])}</a></p>
-{secs}<h2>{e(u["faq"])}</h2>{faq}<h2>{e(u["rel"])}</h2><ul>{others}</ul>
+{secs}<p><a class="btn line" href="{PFX[lang]}/experience/">{e(u["proof"])}</a></p><h2>{e(u["faq"])}</h2>{faq}<h2>{e(u["rel"])}</h2><ul>{others}</ul>
 <div class="cta"><p>{e(u["cta"])}</p><a class="btn" href="/#contact">{e(u["contactBtn"])}</a></div></main>
 <footer>© QHSE Expert · <a href="/">qhseexpert.com</a> · info@qhseexpert.com</footer>
 </body></html>'''
