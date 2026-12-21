@@ -1,0 +1,107 @@
+const JSON_HEADERS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
+const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
+const MAX_BODY = 48_000;
+const TYPES = new Set(["risk_assessment", "method_statement"]);
+const REQUIRED = {
+  risk_assessment: ["task", "project", "location", "work_steps", "people", "equipment", "conditions", "emergency", "risk_matrix"],
+  method_statement: ["task", "project", "location", "work_steps", "people", "equipment", "conditions", "permits", "emergency"]
+};
+const CRITICAL = {
+  risk_assessment: ["task", "location", "work_steps", "people", "equipment", "conditions", "emergency", "risk_matrix"],
+  method_statement: ["task", "location", "work_steps", "people", "equipment", "permits", "emergency"]
+};
+const str = v => typeof v === "string" ? v.trim() : "";
+function missingFields(type, intake) {
+  return REQUIRED[type].filter(k => !str(intake[k]) || str(intake[k]).length < 3);
+}
+function safeText(v, max = 6000) { return str(v).slice(0, max); }
+async function supabase(path, token, anon, method = "GET", body) {
+  const r = await fetch(path, { method, headers: {
+    apikey: anon, authorization: "Bearer " + token,
+    "content-type": "application/json", prefer: "return=representation"
+  }, ...(body === undefined ? {} : { body: JSON.stringify(body) }) });
+  const text = await r.text();
+  let data; try { data = text ? JSON.parse(text) : null; } catch { data = text; }
+  if (!r.ok) throw new Error("Database operation failed (" + r.status + "): " + (data?.message || "request rejected"));
+  return data;
+}
+export async function onRequestPost({ request, env }) {
+  if (!env.SUPABASE_URL || !env.SUPABASE_ANON_KEY || !env.OPENAI_API_KEY)
+    return json({ status: "not_configured", message: "Server configuration is incomplete. Set SUPABASE_URL, SUPABASE_ANON_KEY and OPENAI_API_KEY as Cloudflare environment variables." }, 503);
+  const origin = request.headers.get("origin");
+  const host = request.headers.get("host");
+  if (origin && host && new URL(origin).host !== host) return json({ error: "Origin not allowed" }, 403);
+  const auth = request.headers.get("authorization") || "";
+  const token = auth.startsWith("Bearer ") ? auth.slice(7) : "";
+  if (!token) return json({ error: "Sign in is required." }, 401);
+  const raw = await request.text();
+  if (raw.length > MAX_BODY) return json({ error: "Request is too large." }, 413);
+  let input; try { input = JSON.parse(raw); } catch { return json({ error: "Invalid JSON request." }, 400); }
+  const type = input.document_type;
+  if (!TYPES.has(type)) return json({ error: "Unsupported document type." }, 400);
+  const intake = input.intake && typeof input.intake === "object" && !Array.isArray(input.intake) ? input.intake : {};
+  const orgId = str(input.organisation_id);
+  if (!orgId) return json({ error: "Organisation is required." }, 400);
+  try {
+    const base = env.SUPABASE_URL.replace(/\/$/, "");
+    const user = await fetch(base + "/auth/v1/user", { headers: { apikey: env.SUPABASE_ANON_KEY, authorization: "Bearer " + token } });
+    if (!user.ok) return json({ error: "Your session is invalid or expired. Please sign in again." }, 401);
+    const profile = await user.json();
+    const memberships = await supabase(base + "/rest/v1/organisation_members?select=role&organisation_id=eq." + encodeURIComponent(orgId) + "&user_id=eq." + encodeURIComponent(profile.id), token, env.SUPABASE_ANON_KEY);
+    if (!memberships?.length) return json({ error: "You do not have access to this organisation." }, 403);
+    const gaps = missingFields(type, intake);
+    if (gaps.length) {
+      const labels = { task:"Exact task and scope", project:"Project / client", location:"Worksite and precise work area", work_steps:"Actual step-by-step work sequence", people:"Workforce, roles and competence", equipment:"Plant, tools, materials and substances", conditions:"Site conditions, interfaces and SIMOPS", emergency:"Emergency and rescue arrangements", risk_matrix:"Company-approved risk matrix and acceptance criteria", permits:"Required permits, isolations and authorisations" };
+      const questions = gaps.map(key => ({ field: key, question: (labels[key] || key) + " — please provide the actual information, or state 'not confirmed'." }));
+      return json({ status: "needs_clarification", missing_fields: gaps, questions, message: "The information is not yet sufficient for a responsible document draft. Please answer the questions; unknown site facts will not be assumed." });
+    }
+    const safeIntake = Object.fromEntries(Object.entries(intake).map(([k,v]) => [k, safeText(v)]));
+    const schema = type === "risk_assessment" ? {
+      type:"object",additionalProperties:false,required:["title","scope","work_steps","assumptions","missing_information","risk_matrix","review_checks"],
+      properties:{
+        title:{type:"string"},scope:{type:"string"},
+        work_steps:{type:"array",items:{type:"object",additionalProperties:false,required:["step","hazards","persons_exposed","consequences","existing_controls","initial_risk","additional_controls","control_owner","verification","residual_risk"],properties:{
+          step:{type:"string"},hazards:{type:"array",items:{type:"string"}},persons_exposed:{type:"array",items:{type:"string"}},consequences:{type:"array",items:{type:"string"}},existing_controls:{type:"array",items:{type:"string"}},initial_risk:{type:"string"},additional_controls:{type:"array",items:{type:"string"}},control_owner:{type:"string"},verification:{type:"string"},residual_risk:{type:"string"}
+        }}},assumptions:{type:"array",items:{type:"string"}},missing_information:{type:"array",items:{type:"string"}},risk_matrix:{type:"string"},review_checks:{type:"array",items:{type:"string"}}
+      }
+    } : {
+      type:"object",additionalProperties:false,required:["title","purpose_scope","responsibilities","resources","prerequisites","permits_isolations","work_sequence","hold_points","hazards_controls","emergency","handover","assumptions","missing_information","review_checks"],
+      properties:{title:{type:"string"},purpose_scope:{type:"string"},responsibilities:{type:"array",items:{type:"string"}},resources:{type:"array",items:{type:"string"}},prerequisites:{type:"array",items:{type:"string"}},permits_isolations:{type:"array",items:{type:"string"}},work_sequence:{type:"array",items:{type:"string"}},hold_points:{type:"array",items:{type:"string"}},hazards_controls:{type:"array",items:{type:"string"}},emergency:{type:"string"},handover:{type:"array",items:{type:"string"}},assumptions:{type:"array",items:{type:"string"}},missing_information:{type:"array",items:{type:"string"}},review_checks:{type:"array",items:{type:"string"}}}
+    };
+    const prompt = `You are a senior QHSE document specialist. Create a technically careful, detailed, complete professional ${type} draft from supplied facts only. Never invent site facts, existing controls, legal citations, standard clauses, technical tolerances, risk scores, approval names, inspection evidence or rescue capabilities. Where details are unknown, explicitly flag them in missing_information and review_checks. Distinguish user-confirmed existing controls from proposed additional controls. Apply hierarchy of controls. Use precise industry terminology. If a risk matrix is supplied, do not invent numerical scores; use its criteria exactly and flag any missing likelihood/severity evidence. If the supplied matrix is not interpretable, mark scoring as pending. Tailor hazards and controls to actual work steps and context, not generic boilerplate. Output must be a draft for competent-person review, never approved or certified. Input facts:\n${JSON.stringify(safeIntake)}`;
+    const model = env.OPENAI_MODEL || "gpt-4.1-mini";
+    const ai = await fetch("https://api.openai.com/v1/responses", { method:"POST", headers:{authorization:"Bearer "+env.OPENAI_API_KEY,"content-type":"application/json"}, body:JSON.stringify({
+      model, input:prompt, text:{format:{type:"json_schema",name:"qhse_document",strict:true,schema}}, max_output_tokens:7000
+    }) });
+    if (!ai.ok) return json({ error:"AI provider request failed. Check the server model configuration and API account." }, 502);
+    const aiData = await ai.json();
+    const outputText = aiData.output?.flatMap(x=>x.content||[]).find(x=>x.type==="output_text")?.text;
+    if (!outputText) return json({ error:"The AI provider returned no structured document." }, 502);
+    let document; try { document=JSON.parse(outputText); } catch { return json({ error:"The AI output could not be validated as a document." }, 502); }
+    const issues = [];
+    if (type==="risk_assessment" && (!Array.isArray(document.work_steps) || document.work_steps.length < 2)) issues.push("Risk assessment must cover each meaningful work step; at least two work-step records are expected.");
+    if (type==="method_statement" && (!Array.isArray(document.work_sequence) || document.work_sequence.length < 3)) issues.push("Method statement work sequence is too short; competent review is required.");
+    if (!Array.isArray(document.assumptions) || !Array.isArray(document.missing_information) || !Array.isArray(document.review_checks)) issues.push("Assumptions, missing information and review checks are mandatory.");
+    if (issues.length) return json({ status:"incomplete", quality_issues:issues, document, message:"The generated content did not pass the minimum completeness gate. Do not issue it." });
+    const title = safeText(document.title || safeIntake.task, 240);
+    const saved = await supabase(base + "/rest/v1/qhse_documents", token, env.SUPABASE_ANON_KEY, "POST", {
+      organisation_id:orgId, project_id:input.project_id || null, document_type:type, title,
+      status: document.missing_information.length ? "incomplete" : "draft",
+      intake:safeIntake, missing_information:document.missing_information,
+      generated_content:document, rendered_text:JSON.stringify(document,null,2), created_by:profile.id,
+      model_metadata:{model, schema_version:"1.0", generated_at:new Date().toISOString(), quality_issues:issues}
+    });
+    const savedDoc = saved?.[0];
+    if (savedDoc) {
+      await supabase(base + "/rest/v1/document_versions",token,env.SUPABASE_ANON_KEY,"POST",{
+        organisation_id:orgId,document_id:savedDoc.id,revision:0,content:document,created_by:profile.id,change_note:"Initial AI draft"
+      });
+      await supabase(base + "/rest/v1/document_audit_events",token,env.SUPABASE_ANON_KEY,"POST",{
+        organisation_id:orgId,document_id:savedDoc.id,actor_id:profile.id,event_type:"ai_draft_generated",details:{document_type:type,model}
+      });
+    }
+    return json({ status: document.missing_information.length ? "incomplete" : "draft_ready", document_id:savedDoc?.id, revision:0, document, quality_issues:issues, message:"Draft saved. A competent person must review site-specific details and approve it before issue." });
+  } catch (error) {
+    return json({ error:error.message || "Unexpected server error." }, 500);
+  }
+}
