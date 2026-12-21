@@ -50,6 +50,7 @@ jobs:
               'data-template-upload',
               'async function analyzeDocxTemplate',
               'METHOD_STATEMENT_HEADER_MAP',
+              'No.\",\"Work step\",\"Method / execution details\",\"Responsible role',
               'function fillClientRiskRegister',
               'fillClientRiskRegister(rendered,obj,customTemplateAnalysis,docType)',
               'data.custom_template_id=customTemplateId',
@@ -58,6 +59,9 @@ jobs:
           missing = [item for item in required if item not in app]
           if missing:
               raise SystemExit("AI template engine checks failed: " + ", ".join(missing))
+          api = Path("functions/api/ai/generate.js").read_text()
+          if 'work_sequence:{type:"array",items:{type:"object"' not in api or 'responsible_role' not in api:
+              raise SystemExit("Method Statement work sequence must use structured row objects")
           if 'env.AI' not in config or 'env.OPENAI_API_KEY' not in config:
               raise SystemExit("AI configuration must recognise Workers AI and OpenAI fallback")
           print("AI template presets, RA/MS mapping, company-template persistence and provider detection: PASS")
