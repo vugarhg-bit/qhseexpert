@@ -150,7 +150,7 @@ begin
     from public.organisation_members m
     where m.organisation_id = new.organisation_id and m.user_id = auth.uid();
 
-    if actor_role not in ('owner','admin','approver') or new.approved_by is distinct from auth.uid() or new.approved_at is null then
+    if actor_role is null or actor_role not in ('owner','admin','approver') or new.approved_by is distinct from auth.uid() or new.approved_at is null then
       raise exception 'Only an authorised organisation approver may approve this document';
     end if;
   end if;
