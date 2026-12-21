@@ -200,7 +200,7 @@ export async function onRequestPost({ request, env }) {
       status: document.missing_information.length ? "incomplete" : "draft",
       intake:{...safeIntake, ...(templateText ? {custom_template_file:templateName, custom_template_reference:templateText} : {})}, missing_information:document.missing_information,
       generated_content:document, rendered_text:JSON.stringify(document,null,2), created_by:profile.id,
-      model_metadata:{model, schema_version:"1.2", industry_standard_profile:INDUSTRY_STANDARD_PROFILE.profile_id, document_format:safeIntake.document_format || "international", custom_template_file:templateName || null, generated_at:new Date().toISOString(), quality_issues:issues}
+      model_metadata:{model, schema_version:"1.3", industry_standard_profile:INDUSTRY_STANDARD_PROFILE.profile_id, document_format:safeIntake.document_format || "international", custom_template_file:templateName || null, generated_at:new Date().toISOString(), quality_issues:issues}
     });
     const savedDoc = saved?.[0];
     if (savedDoc) {
