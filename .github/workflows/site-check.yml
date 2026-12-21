@@ -16,6 +16,7 @@ jobs:
           node --check tools/build-pages.js
           node --check tools/build-seo.js
           node --check tools/seo-pages.js
+          node --check tools/catalog-pages.js
       - name: Build localized service pages
         run: python3 tools/local/build-local.py
       - name: Build generated SEO pages
