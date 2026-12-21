@@ -1,38 +1,35 @@
-# QHSEExpert AI Platform — foundation
+# QHSEExpert AI — document studio
 
-This directory contains the first isolated application workspace for the QHSEExpert AI Platform.
+The public entry point is `/ai/`; the authenticated workspace is `/ai/app/`.
 
-## Current build
+## Implemented in the repository
+- Separate AI Document Studio navigation link on the EN, RU and AZ homepages.
+- Product landing page describing the QHSE workflow and module roadmap.
+- Authenticated workspace UI using Supabase Auth.
+- Company onboarding and organisation-scoped document library.
+- Structured intake for Risk Assessment / JSA and Method Statement.
+- Server-side clarification gate before AI generation.
+- Strict structured JSON output from the configured AI model.
+- Basic completeness checks, editable drafts, revision history, review and role-checked approval.
+- Browser DOCX/PDF export.
+- Separate Cloudflare Worker API at `https://qhseexpert-ai-api.vugarhg.workers.dev`; it reuses the API handlers under `functions/api/` and applies CORS for qhseexpert.com.
+- GitHub Actions deployment workflow for the API Worker.
 
-- Responsive workspace shell and navigation.
-- Six module entry points: Risk Assessment, Method Statement, ISO Compliance, Tender Assistant, Training Builder and QHSE Assistant.
-- Structured local draft composer with copy and TXT export.
-- Explicit prototype labels and professional-review warnings.
-- No writes to existing homepage, SEO page generator, certificate service or lead-generation Worker.
+## Not yet production-ready
+The API Worker is deployed, but the production credentials are not configured. The last deployment run confirmed that the GitHub Actions secrets below are currently absent. The Supabase migration has not yet been applied or verified against the intended project. Therefore sign-up, generation, saving and approvals are not yet operational.
 
-## Important implementation status
+## Production configuration
+Add these repository Actions secrets:
+- `QHSE_AI_SUPABASE_URL`
+- `QHSE_AI_SUPABASE_ANON_KEY`
+- `QHSE_AI_OPENAI_API_KEY`
+- Optional: `QHSE_AI_OPENAI_MODEL` (defaults to `gpt-4.1-mini`).
 
-This is an interactive front-end prototype, not yet a production AI service. Drafts are assembled locally from structured templates; no model API is called, no user account is created, and no company document is uploaded or persisted.
+The deployment workflow syncs these to the Cloudflare Worker when run. Never place private keys in browser code or commit them to Git.
 
-## Production architecture planned
+Apply and review `supabase-production-migration.sql` in the intended Supabase project, configure Auth URLs, and test tenant isolation with two separate users before customer launch.
 
-1. Authentication: Supabase Auth with tenant-aware company membership and role-based access.
-2. Data: Supabase Postgres with row-level security; private object storage for company documents.
-3. AI gateway: server-side Cloudflare Pages Function or isolated Worker. Provider credentials remain server-side secrets and are never shipped to browser code.
-4. AI workflow: module-specific prompts, structured JSON outputs, document citations where source material is supplied, input/output limits, audit logging and tenant quotas.
-5. Documents: versioned drafts, review/approval workflow, PDF/DOCX export and immutable activity history.
-6. Billing: payment provider integration only after availability, legal entity and payout eligibility are confirmed for the company.
+## Product scope
+The first release is intentionally focused on Risk Assessment / JSA and Method Statement. ISO compliance, tender assistance, training builder and QHSE chat are roadmap modules, not live services yet.
 
-## Required configuration before live AI
-
-- Supabase project URL and public anon key for the browser client.
-- Supabase Auth providers and redirect URLs for qhseexpert.com.
-- Server-side AI provider key and model selection, stored as Cloudflare secrets.
-- Database schema, row-level security policies, private storage bucket and usage limits.
-- Cloudflare Pages deployment configuration for the repository's existing production project.
-
-Do not put service-role keys, AI provider keys, database passwords or Cloudflare admin tokens in frontend files or Git history.
-
-## Deployment
-
-The application is available at /ai/ after the feature branch is merged and the existing Cloudflare Pages project deploys the repository's main branch. This branch does not itself change the live website.
+All generated documents remain drafts for competent-person review. The system must never auto-approve, issue or certify a document.
