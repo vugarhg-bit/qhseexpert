@@ -1,6 +1,7 @@
 // Toolbox Talk. Free and Standard: built here from the reviewed libraries, no model call. Pro: written by Claude with the same library as the reference.
 import { TOOLBOX_LIBRARY_ENC } from "./toolbox-library-data.js";
-import { getMaster } from "./library.js";
+import { getMaster, generalControls } from "./library.js";
+import { stopLine, readyLines, emergencyLines, checkPoint, GENERAL } from "./toolbox-words.js";
 import { newValues } from "./work-state.js";
 import { TB_FOCUS, TB_REASON, TB_TODAY, TB_SIZE, TB_LANG } from "../../../ai/app/toolbox-core.js";
 let cache = null;
@@ -18,38 +19,42 @@ const picks = (v, map) => str(v, 600).split(/\s*;\s*/).filter(k => Object.hasOwn
 const cap = s => { s = str(s); return s.charAt(0).toUpperCase() + s.slice(1); };
 const clean = s => cap(str(s).replace(/\s*\((?:record )?(?:to be confirmed|TBC)[^)]*\)/gi, "").replace(/^(Elimination|Substitution|Engineering|Administrative|PPE)\s*:\s*/i, "").trim());
 const uniq = l => { const s = new Set(); return l.filter(x => { const k = str(x).toLowerCase(); return k && !s.has(k) && s.add(k); }); };
-export function pickHazards(m, size, focus) {
+const FILLER = /^Administrative: (brief the crew on this hazard|supervisor verifies the controls on site|stop work and report to the supervisor if the controls|written method statement and risk assessment briefed)/i;
+export function pickHazards(m, size, focus, general = new Set()) {
   const freq = {}; for (const h of m.hazards) for (const c of h.controls || []) freq[c] = (freq[c] || 0) + 1;
-  const hit = h => focus.some(f => TB_FOCUS[f][1].test([h.category, h.source, h.mechanism].join(" "))), risk = h => (h.L || 1) * (h.S || 1) + (h.S || 0) / 10;
+  const hit = h => focus.some(f => TB_FOCUS[f][1].test([h.category, h.source, h.mechanism].join(" "))), risk = h => (h.L || 1) * (h.S || 1) + (h.S || 0) / 10 - (GENERAL.test(str(h.source)) ? 100 : 0);
   const all = m.hazards.map((h, i) => ({ h, i })).sort((a, b) => (hit(b.h) - hit(a.h)) || risk(b.h) - risk(a.h) || a.i - b.i), out = [], steps = {}, seen = new Set();
   // Two passes: first not more than two dangers from one step, so the talk covers the whole job.
   for (const max of [2, 99]) for (const x of all) { if (out.length >= size) break; const k = str(x.h.source).toLowerCase(); if (seen.has(k) || (steps[x.h.work_step] || 0) >= max) continue; seen.add(k); steps[x.h.work_step] = (steps[x.h.work_step] || 0) + 1; out.push(x); }
   const used = new Set();
   return out.sort((a, b) => a.i - b.i).map(({ h }) => {
     // Controls written for this hazard come before the general ones that repeat in the whole register; PPE is listed once for the job.
-    const own = (h.controls || []).map((c, n) => ({ c, n })).filter(x => !/^PPE/i.test(x.c)).sort((a, b) => freq[a.c] - freq[b.c] || a.n - b.n), fresh = own.filter(x => !used.has(x.c)), take = (fresh.length >= 2 ? fresh : own).slice(0, 3).sort((a, b) => a.n - b.n);
+    // General rules are used only when the hazard has no measure of its own, and then without "eliminate the task" advice.
+    const real = (h.controls || []).map((c, n) => ({ c, n })).filter(x => !/^PPE/i.test(x.c) && !FILLER.test(x.c)), special = real.filter(x => !general.has(x.c)), own = (special.length ? special : real.filter(x => !/^(Elimination|Substitution)/i.test(x.c))).sort((a, b) => freq[a.c] - freq[b.c] || a.n - b.n), fresh = own.filter(x => !used.has(x.c)), take = (fresh.length ? fresh : own).slice(0, 3).sort((a, b) => a.n - b.n);
     take.forEach(x => used.add(x.c));
-    const does = take.length > 1 ? take : [...take, ...(h.controls || []).filter(c => !take.some(x => x.c === c)).slice(0, 2 - take.length).map(c => ({ c }))];
-    return { hazard: cap(h.source) + (h.mechanism ? ": " + str(h.mechanism).charAt(0).toLowerCase() + str(h.mechanism).slice(1) : ""), what_can_happen: cap((h.consequences || []).map((c, n) => n && /^[A-Z][a-z]/.test(c) ? c.charAt(0).toLowerCase() + c.slice(1) : c).join(", ")), what_we_do: uniq(does.map(x => clean(x.c))), _step: h.work_step };
+    const does = take.length > 1 ? take : [...take, ...(h.controls || []).filter(c => /^PPE/i.test(c) && !general.has(c)).slice(0, 1).map(c => ({ c }))];
+    if (!does.length) does.push(...(h.controls || []).slice(0, 2).map(c => ({ c })));
+    return { hazard: cap(h.source) + (h.mechanism ? ": " + str(h.mechanism).charAt(0).toLowerCase() + str(h.mechanism).slice(1) : ""), what_can_happen: cap((h.consequences || []).map((c, n) => n && /^[A-Z][a-z]/.test(c) ? c.charAt(0).toLowerCase() + c.slice(1) : c).join(", ")), what_we_do: uniq(does.map(x => clean(x.c))), _step: h.work_step, _hit: hit(h) };
   });
 }
 function base({ intake, title, minutes, today, reason }) {
   return { title: "Toolbox Talk - " + title, topic: title, opening: "", what_happened: reason === "incident" ? str(intake.tb_event, 1500) : "", key_hazards: [], today_points: today.map(k => TB_TODAY[k][1]), before_start: today.map(k => TB_TODAY[k][2]), ppe_schedule: [], stop_work_triggers: [], crew_questions: [], emergency: [], missing_information: [], references_and_basis: [], talk_minutes: minutes, talk_reason: TB_REASON[reason], talk_language: "en" };
 }
 export function fromWork(m, ctx) {
-  const d = base({ ...ctx, title: m.title }), size = TB_SIZE[ctx.minutes], hz = pickHazards(m, size, ctx.focus), steps = (m.steps || []).map(s => str(typeof s === "object" ? s.step : s));
-  d.key_hazards = hz.map(({ _step, ...h }) => h);
+  const d = base({ ...ctx, title: m.title }), size = TB_SIZE[ctx.minutes], hz = pickHazards(m, size, ctx.focus, ctx.general), steps = (m.steps || []).map(s => str(typeof s === "object" ? s.step : s));
+  d.key_hazards = hz.map(({ _step, _hit, ...h }) => h);
   d.opening = "Today we do this work: " + m.title.charAt(0).toLowerCase() + m.title.slice(1) + ". " + (ctx.reason === "incident" ? "We talk today because something happened. We look at the cause, not for a guilty person. " : ctx.reason === "change" ? "Something has changed, so the plan of yesterday is not enough. " : ctx.reason === "newcomers" ? "There are new people in the crew. Ask every question, there are no stupid ones. " : "") + "We look at " + hz.length + " dangers that can hurt us most and at what we do against them. Anyone may stop the work if something is not safe.";
-  d.before_start = uniq([...(m.profile?.hold_points || []).map(clean), ...d.before_start]).slice(0, 7);
+  d.before_start = uniq([...readyLines((m.emergency || []).map(clean)).slice(0, 4), ...(m.profile?.hold_points || []).map(x => checkPoint(clean(x))).slice(0, 4), ...d.before_start]);
   d.ppe_schedule = uniq((m.ppe || []).map(clean)).slice(0, 8);
-  d.stop_work_triggers = uniq((m.stop_work || []).map(clean)).slice(0, 6);
-  d.emergency = uniq((m.emergency || []).map(clean)).slice(0, 5);
+  d.stop_work_triggers = uniq((m.stop_work || []).map(x => stopLine(clean(x)))).slice(0, 6);
+  d.emergency = uniq(emergencyLines({ emergency: (m.emergency || []).map(clean) }, d.key_hazards));
   const top = [...hz].slice(0, ctx.minutes === 5 ? 1 : 2), q = top.map(h => ({ question: h.hazard.split(": ")[0] + ": what can happen and what do we do?", answer: h.what_can_happen + ". " + h.what_we_do.join("; ") }));
   if (d.stop_work_triggers.length) q.push({ question: "When do we stop the work?", answer: d.stop_work_triggers.slice(0, 3).join("; ") + ". Also when you are not sure" });
-  if (d.before_start.length && ctx.minutes > 5) q.push({ question: "What must be checked before we start?", answer: d.before_start.slice(0, 3).join("; ") });
+  if (d.before_start.length && ctx.minutes > 5) q.push({ question: "Which check points do we have in this job?", answer: (m.profile?.hold_points || []).map(x => checkPoint(clean(x))).slice(0, 3).join("; ") || d.before_start.slice(0, 3).join("; ") });
   q.push({ question: "Where are the alarm, the exit, the muster point and the first aider today?", answer: "The crew points to them; the supervisor confirms" });
   d.crew_questions = q; d.work_steps = steps;
-  d.missing_information = ["Permits and controls named in the talk are really in place today", "Alarm, muster point, first aider and emergency number for this site"];
+  const lost = ctx.focus.filter(f => !m.hazards.some(h => TB_FOCUS[f][1].test([h.category, h.source, h.mechanism].join(" ")))).map(f => TB_FOCUS[f][0]);
+  d.missing_information = [...(lost.length ? ["Our library has no separate danger for this work under: " + lost.join(", ") + ". The talk shows the highest risks instead; add your own point if you need it"] : []), "Permits and controls named in the talk are really in place today", "Alarm, muster point, first aider and emergency number for this site"];
   d.references_and_basis = uniq([...(m.references || []).filter(r => !/to be confirmed/i.test(r)).slice(0, 4)]);
   return d;
 }
@@ -71,6 +76,7 @@ async function claude(env, ref, facts, lang, minutes) {
     "LANGUAGE: write every field in " + lang + ", in short everyday sentences that a worker understands at the first hearing, no abbreviations without explanation, no slogans, no praise. " +
     "LENGTH: for " + minutes + " minutes: exactly " + TB_SIZE[minutes] + " key_hazards" + (facts.topic_only ? " or the three of the reference if the topic has no more" : "") + ", each with 2 to 3 what_we_do actions; opening 3 to 5 sentences; 3 to 5 crew_questions that make people think about this job and cannot be answered with yes or no; other lists 2 to 6 short lines. " +
     "CONTENT: use the reviewed reference as the technical base. Keep every serious danger and stop condition of the reference that belongs to the chosen focus. Speak about this work, site and conditions, and connect the dangers with what the client wrote. For each danger say where and when it appears in the job. Actions are things the crew does, engineering measures before protective equipment. " +
+    "before_start: check points before and during the work. emergency: actions of the crew only, never arrangements. stop_work_triggers: full sentences that a worker can recognise on site. If the reference says that a chosen focus has no danger in the library, add one only when it is realistic for this work. " +
     "If an event is given, what_happened describes only the supplied facts in neutral words without names or blame, and the talk shows how to prevent a repeat; do not invent a cause. Without an event leave what_happened empty. " +
     "Never invent facts: no names, phone numbers, places, statistics, accidents, legal clauses or measured limits that are not in the reference or the client data. Put what only the site knows into points_to_confirm. Do not say that a control is in place; say what we do or check. Never include health data or names of persons. " +
     "Deliver by calling emit_talk exactly once and write nothing else.";
@@ -90,7 +96,7 @@ export async function buildToolbox({ env, intake, planInfo }) {
   if (reason === "incident" && str(intake.tb_event).length < 20) return fail("Write in one or two sentences what happened, without names.");
   const ctx = { intake, reason, minutes, focus, today };
   let doc = null;
-  if (topicId) { const t = (await getTopics(env))?.[topicId]; if (t) doc = fromTopic(t, ctx); } else if (workId) { const m = await getMaster(env, workId); if (m) doc = fromWork(m, ctx); }
+  if (topicId) { const t = (await getTopics(env))?.[topicId]; if (t) doc = fromTopic(t, ctx); } else if (workId) { const m = await getMaster(env, workId); if (m) doc = fromWork(m, { ...ctx, general: await generalControls(env) }); }
   if (!doc && !own) return fail("Choose a type of work or a topic.");
   const facts = { work_or_topic: own || doc.topic, topic_only: !!topicId || undefined, site: str(intake.location), project: str(intake.project), reason: TB_REASON[reason], what_happened: reason === "incident" ? str(intake.tb_event, 1500) : "", focus: focus.map(k => TB_FOCUS[k][0]), different_today: today.map(k => TB_TODAY[k][0]), notes: str(intake.tb_notes, 1000) };
   let model = "library", usage = { calls: 0 }, note = "";

@@ -1,5 +1,5 @@
 // Toolbox Talk: form, on-screen talk card and Word / PDF export (A4, 1 to 2 pages and the attendance list).
-import { TB_FOCUS, TB_REASON, TB_TODAY, TB_LANG, TB_WORDS } from "./toolbox-core.js";
+import { TB_FOCUS, TB_REASON, TB_TODAY, TB_LANG, TB_WORDS } from "./toolbox-core.js?v=2";
 import { TB_TOPICS } from "./toolbox-topics.js";
 const S = v => v === null || v === undefined ? "" : Array.isArray(v) ? v.map(S).join("\n") : typeof v === "object" ? Object.values(v).map(S).join(" ") : String(v), arr = v => Array.isArray(v) ? v.filter(x => S(x).trim()) : S(v).trim() ? [S(v)] : [];
 const esc = t => S(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -54,7 +54,7 @@ export function buildToolboxDocx(lib, o, intake, accent = "1F4E79") {
 export function buildToolboxPdf(jsPDF, autoTable, o, intake, accent = "1F4E79") {
   const p = talkParts(o, intake), w = p.w, pdf = new jsPDF({ unit: "mm", format: "a4", orientation: "portrait" }), M = 11, W = 188, Hh = 297, rgb = [0, 2, 4].map(i => parseInt(accent.slice(i, i + 2), 16)), soft = [232, 238, 245], fix = t => S(t).replace(/≥/g, ">=").replace(/≤/g, "<=").replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/[–—]/g, "-");
   let y = 16; pdf.setFont("helvetica", "bold"); pdf.setFontSize(15); pdf.setTextColor(...rgb); const tl = pdf.splitTextToSize(fix(p.title), W); pdf.text(tl, M, y); y += tl.length * 6;
-  const add = x => { autoTable(pdf, { theme: "grid", margin: { left: M, right: M, top: 12, bottom: 15 }, startY: y, rowPageBreak: "avoid", styles: { font: "helvetica", fontSize: 9, cellPadding: 1.4, overflow: "linebreak", valign: "top", textColor: [30, 40, 48], lineColor: [170, 183, 196], lineWidth: 0.1 }, headStyles: { fillColor: rgb, textColor: [255, 255, 255], fontStyle: "bold" }, ...x }); y = pdf.lastAutoTable.finalY + 6; };
+  const add = x => { autoTable(pdf, { theme: "grid", margin: { left: M, right: M, top: 12, bottom: 15 }, startY: y, rowPageBreak: "avoid", styles: { font: "helvetica", fontSize: 9, cellPadding: 1.4, overflow: "linebreak", valign: "top", textColor: [30, 40, 48], lineColor: [170, 183, 196], lineWidth: 0.1 }, headStyles: { fillColor: rgb, textColor: [255, 255, 255], fontStyle: "bold" }, ...x }); y = pdf.lastAutoTable.finalY + 5; };
   const H = (t, need = 28) => { if (y > Hh - 15 - need) { pdf.addPage(); y = 16; } pdf.setFont("helvetica", "bold"); pdf.setFontSize(11); pdf.setTextColor(...rgb); pdf.text(fix(t), M, y); y += 2; }, dots = l => l.map(x => "\u2022 " + fix(x)).join("\n"), key = x => ({ cellWidth: x, fontStyle: "bold", fillColor: soft });
   const info = []; for (let i = 0; i < p.info.length; i += 2) info.push([...p.info[i], ...(p.info[i + 1] || ["", ""])].map(fix)); add({ body: info, columnStyles: { 0: key(32), 1: { cellWidth: 66 }, 2: key(32), 3: { cellWidth: 58 } } });
   H(w.h1); add({ body: [[{ content: fix(p.opening), styles: { fontSize: 10, fillColor: [234, 244, 236] } }]] });
@@ -63,8 +63,8 @@ export function buildToolboxPdf(jsPDF, autoTable, o, intake, accent = "1F4E79") 
   for (const [t, l, check, red] of p.lists) { H(t, check ? 24 : 10 + l.length * 5); if (check) add({ body: l.map(x => [fix(x), ""]), columnStyles: { 0: { cellWidth: 176 }, 1: { cellWidth: 12 } }, didDrawCell: d => { if (d.section === "body" && d.column.index === 1) { pdf.setDrawColor(60, 80, 100); pdf.rect(d.cell.x + 4, d.cell.y + 1.3, 3.6, 3.6); } } }); else add({ body: [[{ content: dots(l), styles: red ? { fillColor: [251, 227, 227] } : {} }]] }); }
   if (p.questions.length) { H(w.h8, 36); add({ head: [["", w.q, w.a].map(fix)], body: p.questions.map(r => r.map(fix)), columnStyles: { 0: { cellWidth: 8 }, 1: { cellWidth: 88, fontStyle: "bold" }, 2: { cellWidth: 92 } } }); }
   if (p.confirm.length) { H(w.confirm, 8 + p.confirm.length * 5); add({ body: [[dots(p.confirm)]] }); }
-  H(w.h10, 24); add({ body: [[{ content: "", styles: { minCellHeight: 17 } }]] });
-  H(w.h11, 50); y += 4; pdf.setFont("helvetica", "normal"); pdf.setFontSize(8.5); pdf.setTextColor(60); pdf.text(fix(w.sign), M, y); y += 2; add({ head: [["", w.name, w.role, w.s].map(fix)], body: Array.from({ length: p.rows }, (_, i) => [i + 1, "", "", ""]), bodyStyles: { minCellHeight: 8 }, columnStyles: { 0: { cellWidth: 8 }, 1: { cellWidth: 70 }, 2: { cellWidth: 55 }, 3: { cellWidth: 55 } } });
+  H(w.h10, 18); add({ body: [[{ content: "", styles: { minCellHeight: 13 } }]] });
+  H(w.h11, p.rows > 10 ? 60 : 16 + p.rows * 7.2); y += 4; pdf.setFont("helvetica", "normal"); pdf.setFontSize(8.5); pdf.setTextColor(60); pdf.text(fix(w.sign), M, y); y += 2; add({ head: [["", w.name, w.role, w.s].map(fix)], body: Array.from({ length: p.rows }, (_, i) => [i + 1, "", "", ""]), bodyStyles: { minCellHeight: 7 }, columnStyles: { 0: { cellWidth: 8 }, 1: { cellWidth: 70 }, 2: { cellWidth: 55 }, 3: { cellWidth: 55 } } });
   const n = pdf.getNumberOfPages(); for (let i = 1; i <= n; i++) { pdf.setPage(i); pdf.setFont("helvetica", "normal"); pdf.setFontSize(6.5); pdf.setTextColor(100); pdf.text(pdf.splitTextToSize(fix(w.note), W - 24), M, Hh - 8); pdf.text(fix(w.page) + " " + i + " / " + n, M + W, Hh - 8, { align: "right" }); }
   return pdf;
 }

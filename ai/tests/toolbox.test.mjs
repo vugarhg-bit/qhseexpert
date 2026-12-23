@@ -20,6 +20,14 @@ test("Pro: language, values to check and no invented event", async () => {
   const f = globalThis.fetch, input = { title: "Talk", opening: "Keep 7.5 m away.", what_happened: "Invented", key_hazards: [1, 2].map(n => ({ hazard: "h" + n, what_can_happen: "x", what_we_do: ["a", "b"] })), today_points: [], before_start: ["b"], ppe_schedule: [], stop_work_triggers: ["s"], crew_questions: [{ question: "q", answer: "a" }], emergency: ["e"], points_to_confirm: ["p"] };
   globalThis.fetch = async () => new Response(JSON.stringify({ stop_reason: "tool_use", content: [{ type: "tool_use", input }] }));
   try { const r = await buildToolbox({ env: { ANTHROPIC_API_KEY: "x" }, intake: { tb_own_topic: "New conveyor" }, planInfo: pro }); assert.equal(r.doc.what_happened, ""); assert.ok(r.doc.missing_information.some(x => /7\.5 m/.test(x)));
-    const ru = await buildToolbox({ env: { ANTHROPIC_API_KEY: "x" }, intake: { tb_own_topic: "New conveyor", tb_language: "ru" }, planInfo: pro }); assert.equal(talkParts(ru.doc, {}).w, TB_WORDS.ru); } finally { globalThis.fetch = f; }
+    const ru = await buildToolbox({ env: { ANTHROPIC_API_KEY: "x" }, intake: { tb_own_topic: "New conveyor", tb_language: "ru" }, planInfo: pro }); assert.deepEqual(talkParts(ru.doc, {}).w, TB_WORDS.ru); } finally { globalThis.fetch = f; }
 });
 test("every language has all fixed words", () => { const k = Object.keys(TB_WORDS.en).sort(); for (const l of Object.values(TB_WORDS)) assert.deepEqual(Object.keys(l).sort(), k); });
+import { emergencyLines, readyLines, stopLine, checkPoint } from "../../functions/api/ai/toolbox-words.js";
+test("an emergency list holds actions, arrangements become check points", () => {
+  const m = { emergency: ["Alarm and muster point briefed to all crew", "Burns: cool the burn"] }, e = emergencyLines(m, [{ hazard: "Live cable: electric shock", what_can_happen: "Death" }]);
+  assert.ok(!e.some(x => /briefed/.test(x)) && e.some(x => /^Burns/.test(x)) && e.some(x => /switch off the power/.test(x))); assert.deepEqual(readyLines(m.emergency), ["Everybody knows the alarm, the way out and the muster point"]);
+  assert.equal(stopLine("Weather"), "The weather goes outside the limits for this work"); assert.match(checkPoint("Fit: released by the Foreman"), /only after release by the Foreman/);
+});
+test("general rules never push out or join the measures of the hazard itself", () => { const g = new Set(["Elimination: general rule"]), p = pickHazards(m, 5, [], g); assert.ok(!JSON.stringify(p).includes("eneral rule")); });
+test("a focus that the work does not have is said openly", () => assert.match(fromWork(m, { ...ctx, focus: ["electric"] }).missing_information[0], /no separate danger.*Electricity/));

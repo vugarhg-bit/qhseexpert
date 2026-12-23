@@ -123,6 +123,13 @@ export async function getMaster(env, id) {
   const more = await loadExtra(env);
   return more && more[id] ? { id, ...more[id] } : null;
 }
+// Sentences that stand in many registers of the library: general rules added by theme. They fit a register, not always a short talk.
+let general = null;
+export async function generalControls(env) {
+  if (general) return general;
+  const n = new Map(); for (const lib of [await load(env), await loadExtra(env)]) for (const m of Object.values(lib || {})) for (const c of new Set((m.hazards || []).flatMap(h => h.controls || []))) if (c.length > 45) n.set(c, (n.get(c) || 0) + 1);
+  return general = new Set([...n].filter(x => x[1] > 3).map(x => x[0]));
+}
 // Compact text for the prompt: hazards without the work-step wording so the model matches by meaning.
 export function masterForSteps(m) {
   return JSON.stringify(m.hazards.map(h => ({ master_step: h.work_step, category: h.category, source: h.source, mechanism: h.mechanism, persons: h.persons, consequences: h.consequences, L: h.L, S: h.S, additional_controls: h.controls, owner: h.owner, due: h.due, verification: h.verify, residual_L: h.rL, residual_S: h.rS })));
