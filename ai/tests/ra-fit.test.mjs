@@ -1,7 +1,0 @@
-import test from "node:test"; import assert from "node:assert/strict";
-import { fitControls } from "../../functions/api/ai/ra-fit.js";
-const own = ["Engineering: metal bin with a lid for oily rags", "Administrative: waste taken away every day", "PPE: gloves"], cold = "Elimination: use cold methods (mechanical cutting, bolted joints) instead of hot work wherever practicable", sup = "Administrative: supervisor verifies the controls on site and records the check on the permit or checklist";
-const h = (source, mechanism, controls) => ({ category: "Fire - x", source, mechanism, controls });
-test("a general control stays only where it fits the hazard", () => { const r = fitControls({ hazards: [h("Oily rags in a waste store", "Fire", [cold, ...own]), h("Welding near a tank", "Sparks start a fire", [cold, ...own])] }); assert.ok(!r.hazards[0].controls.includes(cold)); assert.ok(r.hazards[1].controls.includes(cold)); });
-test("a general sentence stands once in a register and own controls are never removed", () => { const r = fitControls({ hazards: [h("a", "b", [...own, sup]), h("c", "d", [...own, sup])] }); assert.equal(r.hazards.filter(x => x.controls.includes(sup)).length, 1); assert.deepEqual(r.hazards[1].controls, own); });
-test("a row is not left with fewer than three controls because of a repeated sentence", () => { const r = fitControls({ hazards: [h("a", "b", [...own, sup]), h("c", "d", [own[0], own[1], sup])] }); assert.equal(r.hazards[1].controls.length, 3); });

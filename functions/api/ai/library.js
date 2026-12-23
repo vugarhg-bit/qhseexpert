@@ -1,19 +1,17 @@
-// Expert Risk Assessment library: encrypted at rest in the repo, decrypted in memory with the AI_LIBRARY_KEY Worker secret.
+// Expert Risk Assessment library: encrypted at rest in the repo, decrypted in memory with a Worker secret.
 import { LIBRARY_ENC } from "./library-data.js";
 import { RA_EXTRA_ENC } from "./ra-extra-data.js";
-import { fitControls } from "./ra-fit.js";
 let cache = null, extra = null;
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 async function load(env) {
   if (cache) return cache;
-  if (!env.AI_LIBRARY_KEY) return null;
-  try {
-    const raw = b64(LIBRARY_ENC), iv = raw.slice(0, 12), body = raw.slice(12);
-    const key = await crypto.subtle.importKey("raw", b64(env.AI_LIBRARY_KEY), "AES-GCM", false, ["decrypt"]);
-    const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv }, key, body);
-    cache = JSON.parse(new TextDecoder().decode(plain));
+  // Since December 2026 the file uses the key of the method statement library; the older key is still tried.
+  for (const secret of [env.AI_MS_LIBRARY_KEY, env.AI_LIBRARY_KEY].filter(Boolean)) try {
+    const raw = b64(LIBRARY_ENC), key = await crypto.subtle.importKey("raw", b64(secret), "AES-GCM", false, ["decrypt"]);
+    cache = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: raw.slice(0, 12) }, key, raw.slice(12))));
     return cache;
-  } catch (e) { console.error("library decrypt failed", String(e).slice(0, 200)); return null; }
+  } catch (e) { if (secret === env.AI_LIBRARY_KEY || !env.AI_LIBRARY_KEY) console.error("library decrypt failed", String(e).slice(0, 200)); }
+  return null;
 }
 // Part 2 (tank erection, pipeline construction, well services) has its own file and uses the key of the method statement library.
 async function loadExtra(env) {
@@ -120,7 +118,7 @@ export const LIBRARY_IDS = {
 export async function getMaster(env, id) {
   if (!id || !/^[a-z_]{3,40}$/.test(id)) return null;
   const lib = await load(env);
-  if (lib && lib[id]) return { id, ...fitControls(lib[id]) };
+  if (lib && lib[id]) return { id, ...lib[id] };
   const more = await loadExtra(env);
   return more && more[id] ? { id, ...more[id] } : null;
 }
