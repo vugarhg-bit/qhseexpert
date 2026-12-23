@@ -22,14 +22,17 @@ export function basisRows(type, obj) {
     ["Risk matrix", obj.risk_matrix], ["PPE", obj.ppe_schedule], ["Competence", obj.competence_and_training], ["Emergency", obj.emergency_arrangements], ["Stop work if", obj.stop_work_triggers],
     ["Hold points and monitoring", obj.monitoring_and_review], ["Life-saving rules", obj.life_saving_rules_screen], ["Process safety", obj.process_safety_considerations], ["Simultaneous operations", obj.simops_interfaces], ["Environment", obj.environmental_controls]
   ] : [
-    ["Purpose and scope", obj.purpose_scope], ["Summary", obj.activity_summary], ["Responsibilities", obj.responsibilities], ["Equipment and materials", obj.resources], ["PPE", obj.ppe_schedule], ["Competence", obj.competence_and_training],
-    ["Before the work starts", obj.prerequisites], ["Permits and isolations", obj.permits_isolations], ["Critical controls", obj.hazards_controls], ["Hold points", obj.hold_points], ["Stop work if", obj.stop_work_triggers], ["Emergency", obj.emergency],
-    ["Life-saving rules", obj.life_saving_rules_screen], ["Process safety", obj.process_safety_barriers], ["Simultaneous operations", obj.simops_controls], ["Environment", obj.environmental_controls], ["Completion and handover", obj.handover]
+    ["Purpose and scope", obj.purpose_scope], ["How the work is done", obj.activity_summary], ["Crew and responsibilities", obj.responsibilities], ["Work area and site set-up", obj.site_setup],
+    ["Before the work starts", obj.prerequisites], ["Permits and isolations", obj.permits_isolations], ["Standards and references", obj.references_and_basis],
+    ["Risk assessment", obj.risk_assessment_reference], ["PPE", obj.ppe_schedule], ["Emergency", obj.emergency],
+    // Documents saved before the method statement was separated from the risk assessment.
+    ...(obj.equipment_schedule ? [] : [["Equipment and materials", obj.resources], ["Critical controls", obj.hazards_controls], ["Hold points", obj.hold_points], ["Stop work if", obj.stop_work_triggers], ["Environment", obj.environmental_controls]]), ["Competence", obj.competence_and_training],
+    ["Changes to the method", obj.change_control], ["Completion and handover", obj.handover], ["Attachments", obj.attachments]
   ];
-  map.push(["To confirm before issue", [...arr(obj.missing_information), ...arr(obj.review_checks)]], ["Assumptions", obj.assumptions], ["Based on", obj.references_and_basis]);
+  map.push(["To confirm before issue", [...arr(obj.missing_information), ...arr(obj.review_checks)]], ["Assumptions", obj.assumptions], ...(ra ? [["Based on", obj.references_and_basis]] : []));
   // Lists of short items run on one line, so the block stays compact.
   const compact = v => v.length > 3 && v.every(x => x.length <= 80 && !/[;:]/.test(x)) ? [v.join("; ")] : v;
-  return map.map(([k, v]) => [k, compact(lines(v))]).filter(([, v]) => v.length);
+  return map.map(([k, v]) => [k, k === "Standards and references" ? [lines(v).join("; ")].filter(Boolean) : compact(lines(v))]).filter(([, v]) => v.length);
 }
 export function register(type, obj) {
   if (type === "risk_assessment") {
@@ -41,10 +44,21 @@ export function register(type, obj) {
     });
     return { title: "Hazard and control register", headers: ["No.", "Work step", "Hazard", "Who may be harmed", "Consequences", "Existing controls", "Initial risk", "Further controls", "Owner", "Due / hold point", "Verification", "Residual risk"], bullets: [4, 5, 7], riskCols: [6, 11], rows };
   }
-  const rows = arr(obj.work_sequence).map((s, i) => s && typeof s === "object"
-    ? [[String(i + 1)], lines(s.step), lines(s.method), lines(s.responsible_role), lines(s.resources), lines(s.prerequisites), lines(s.permits_isolations), lines(s.hazards_controls), lines(s.hold_points), String(s.verification || "").split(/;\s+/).map(x => x.trim()).filter(Boolean)]
-    : [[String(i + 1)], lines(s), [], [], [], [], [], [], [], []]);
-  return { title: "Work sequence", headers: ["No.", "Work step", "Method: what to do, in order", "Responsible", "Equipment and PPE", "Before this step", "Permits / isolations", "Hazards and controls", "Hold points", "Checks and records"], bullets: [4, 5, 6, 7, 8, 9], riskCols: [], rows };
+  const legacy = !obj.equipment_schedule;
+  const rows = arr(obj.work_sequence).map((s, i) => { const o = s && typeof s === "object" ? s : { step: s }, records = String(o.verification || "").split(/;\s+/).map(x => x.trim()).filter(Boolean);
+    return legacy ? [[String(i + 1)], lines(o.step), lines(o.method), lines(o.responsible_role), lines(o.resources), lines(o.prerequisites), lines(o.permits_isolations), lines(o.hazards_controls), lines(o.hold_points), records]
+      : [[String(i + 1)], lines(o.step), lines(o.method), lines(o.responsible_role), lines(o.resources), lines(o.acceptance), lines(o.hold_points), records]; });
+  return { title: "Work method by stage", headers: legacy ? ["No.", "Work step", "Method: what to do, in order", "Responsible", "Equipment and PPE", "Before this step", "Permits / isolations", "Hazards and controls", "Hold points", "Checks and records"] : ["No.", "Stage", "How the work is done", "Responsible", "Equipment and materials", "Stage is complete when", "Control point", "Record"], bullets: legacy ? [4, 5, 6, 7, 8, 9] : [4, 7], riskCols: [], rows };
+}
+// Tables that come before the work method: values to enter, equipment and materials.
+export function methodTables(obj) {
+  const out = [], data = lines(obj.job_data), eq = arr(obj.equipment_schedule).filter(x => x && typeof x === "object"), mt = arr(obj.materials).filter(x => x && typeof x === "object");
+  if (data.length) { const split = t => { const k = t.indexOf(": "); return k > 0 && k < 60 ? [t.slice(0, k), t.slice(k + 2)] : [t, ""]; }, rows = []; for (let i = 0; i < data.length; i += 2) rows.push([...split(data[i]), ...(data[i + 1] ? split(data[i + 1]) : ["", ""])].map(x => [x])); out.push({ title: "Job data to enter before issue", headers: ["Item", "Value", "Item", "Value"], rows, widths: [0.24, 0.26, 0.24, 0.26], keys: [0, 2] }); }
+  if (eq.length) out.push({ title: "Plant, equipment and tools", headers: ["No.", "Item", "What it is used for", "Requirement and standard", "Check before use", "Stages"], rows: eq.map((e, i) => [[String(i + 1)], lines(e.item), lines(e.used_for), lines(e.requirement), lines(e.pre_use_check), lines(e.used_in_steps)]), keys: [1] });
+  if (mt.length) out.push({ title: "Materials", headers: ["No.", "Material", "Requirement"], rows: mt.map((e, i) => [[String(i + 1)], lines(e.item), lines(e.requirement)]), widths: [0.03, 0.37, 0.6], keys: [1] });
+  const tq = arr(obj.technical_requirements).filter(x => x && typeof x === "object");
+  if (tq.length) out.push({ title: "Technical requirements and tolerances", headers: ["No.", "Parameter", "Requirement (the approved project specification takes priority)", "Source"], rows: tq.map((e, i) => [[String(i + 1)], lines(e.parameter), lines(e.requirement), lines(e.source)]), widths: [0.03, 0.22, 0.5, 0.25], keys: [1] });
+  return out;
 }
 // Widths in the units of `total`. More text gives a wider column; no column is narrower than its longest word.
 export function columnWidths(headers, rows, total, charUnit) {
@@ -77,15 +91,17 @@ export function buildDocx(lib, { type, obj, intake, accent = "1F4E79", font = "A
   const kids = [new Paragraph({ text: obj.title || "QHSE Document", heading: HeadingLevel.TITLE })];
   const dp = detailPairs(type, obj, intake), dw = [3000, 8200, 3000, 8200], dr = [];
   for (let i = 0; i < dp.length; i += 2) dr.push(new TableRow({ cantSplit: true, children: [dp[i], dp[i + 1]].flatMap(([k, v], j) => [cell([para(k, { bold: true })], dw[j * 2], { fill: "E8EEF5" }), cell([para(v, /^DRAFT/.test(v) ? { bold: true, color: "9B2C2C" } : {})], dw[j * 2 + 1])]) }));
-  kids.push(table(dw, dr), h2(type === "risk_assessment" ? "1. Activity and basis of the assessment" : "1. Work, resources and controls"));
+  kids.push(table(dw, dr), h2(type === "risk_assessment" ? "1. Activity and basis of the assessment" : "1. Scope, method and organisation"));
   const kw = [3600, TOTAL - 3600];
   kids.push(table(kw, basisRows(type, obj).map(([k, v]) => new TableRow({ children: [cell([para(k, { bold: true })], kw[0], { fill: "E8EEF5" }), cell(body(v, true), kw[1])] }))));
   const reg = register(type, obj), rw = columnWidths(reg.headers, reg.rows, TOTAL, 92);
-  kids.push(h2("2. " + reg.title), table(rw, [head(reg.headers, rw), ...reg.rows.map(r => new TableRow({ cantSplit: type === "risk_assessment", children: r.map((v, i) => cell(body(v, reg.bullets.includes(i), i < 2 ? { bold: true } : {}), rw[i], { fill: reg.riskCols.includes(i) ? riskFill(v.join(" ")) : undefined })) }))]));
+  let no = 2;
+  if (type === "method_statement") for (const t of methodTables(obj)) { const w = t.widths ? t.widths.map(x => Math.round(x * TOTAL)) : columnWidths(t.headers, t.rows, TOTAL, 92); kids.push(h2(no++ + ". " + t.title), table(w, [head(t.headers, w), ...t.rows.map(r => new TableRow({ cantSplit: true, children: r.map((v, i) => cell(body(v, false, t.keys.includes(i) ? { bold: true } : {}), w[i])) }))])); }
+  kids.push(h2(no++ + ". " + reg.title), table(rw, [head(reg.headers, rw), ...reg.rows.map(r => new TableRow({ cantSplit: type === "risk_assessment", children: r.map((v, i) => cell(body(v, reg.bullets.includes(i), i < 2 ? { bold: true } : {}), rw[i], { fill: reg.riskCols.includes(i) ? riskFill(v.join(" ")) : undefined })) }))]));
   const sw = [6400, 4400, 4400, 4200, 3000];
   const blank = r => new TableRow({ cantSplit: true, height: { value: 480, rule: "atLeast" }, children: r.map((v, i) => cell([para(v, { bold: i === 0, keepNext: true })], sw[i])) });
-  kids.push(h2("3. Sign-off"), table(sw, [head(["", "Name", "Position", "Signature", "Date"], sw), ...signRows.map(blank)]));
-  if (type === "method_statement") kids.push(h2("4. Crew briefing record"), para("Signed by each crew member after the briefing and before the work starts.", { keepNext: true }), table(sw, [head(["Name", "Role", "Company", "Signature", "Date"], sw), ...Array.from({ length: 6 }, () => blank(["", "", "", "", ""]))]));
+  kids.push(h2(no++ + ". Sign-off"), table(sw, [head(["", "Name", "Position", "Signature", "Date"], sw), ...signRows.map(blank)]));
+  if (type === "method_statement") kids.push(h2(no++ + ". Crew briefing record"), para("Signed by each crew member after the briefing and before the work starts.", { keepNext: true }), table(sw, [head(["Name", "Role", "Company", "Signature", "Date"], sw), ...Array.from({ length: 6 }, () => blank(["", "", "", "", ""]))]));
   const hd = (size, before, after) => ({ run: { font, size, bold: true, color: accent }, paragraph: { spacing: { before, after }, keepNext: true } });
   return new Document({
     creator: "QHSE Expert AI", title: obj.title || "QHSE Document",
@@ -110,15 +126,17 @@ export function buildPdf(jsPDF, autoTable, { type, obj, intake, accent = "1F4E79
   const key = w => ({ fontStyle: "bold", fillColor: soft, cellWidth: w });
   const dp = detailPairs(type, obj, intake), dr = []; for (let i = 0; i < dp.length; i += 2) dr.push([...dp[i], ...dp[i + 1]].map(pdfText));
   add({ body: dr, columnStyles: { 0: key(42), 1: { cellWidth: W / 2 - 42 }, 2: key(42), 3: { cellWidth: W / 2 - 42 } } });
-  h(type === "risk_assessment" ? "1. Activity and basis of the assessment" : "1. Work, resources and controls");
+  h(type === "risk_assessment" ? "1. Activity and basis of the assessment" : "1. Scope, method and organisation");
   add({ body: basisRows(type, obj).map(([k, v]) => [k, join(v, true)]), columnStyles: { 0: key(48), 1: { cellWidth: W - 48 } } });
   const reg = register(type, obj), w = columnWidths(reg.headers, reg.rows, W * 100, 150).map(x => x / 100);
-  h("2. " + reg.title);
+  let no = 2;
+  if (type === "method_statement") for (const t of methodTables(obj)) { const cw = t.widths ? t.widths.map(x => x * W) : columnWidths(t.headers, t.rows, W * 100, 150).map(x => x / 100); h(no++ + ". " + t.title); add({ head: [t.headers], body: t.rows.map(r => r.map(v => join(v, false))), rowPageBreak: "avoid", columnStyles: Object.fromEntries(cw.map((x, i) => [i, { cellWidth: x, ...(t.keys.includes(i) ? { fontStyle: "bold" } : {}) }])) }); }
+  h(no++ + ". " + reg.title);
   add({ head: [reg.headers], body: reg.rows.map(r => r.map((v, i) => join(v, reg.bullets.includes(i)))), styles: { ...base.styles, fontSize: 7 }, columnStyles: Object.fromEntries(w.map((x, i) => [i, { cellWidth: x, ...(i < 2 ? { fontStyle: "bold" } : {}) }])), rowPageBreak: type === "risk_assessment" ? "avoid" : "auto", showHead: "everyPage",
     didParseCell: d => { if (d.section === "body" && reg.riskCols.includes(d.column.index)) { const f = riskFill(String(d.cell.raw)); if (f) d.cell.styles.fillColor = hex(f); } } });
   const sign = (head, rows) => { if (y > H - 60) { pdf.addPage(); y = 16; } add({ head: [head], body: rows, styles: { ...base.styles, minCellHeight: 9 } }); };
-  h("3. Sign-off"); sign(["", "Name", "Position", "Signature", "Date"], signRows);
-  if (type === "method_statement") { if (y > H - 85) { pdf.addPage(); y = 16; } h("4. Crew briefing record"); sign(["Name", "Role", "Company", "Signature", "Date"], Array.from({ length: 6 }, () => ["", "", "", "", ""])); }
+  h(no++ + ". Sign-off"); sign(["", "Name", "Position", "Signature", "Date"], signRows);
+  if (type === "method_statement") { if (y > H - 85) { pdf.addPage(); y = 16; } h(no++ + ". Crew briefing record"); sign(["Name", "Role", "Company", "Signature", "Date"], Array.from({ length: 6 }, () => ["", "", "", "", ""])); }
   const n = pdf.getNumberOfPages(); for (let i = 1; i <= n; i++) { pdf.setPage(i); pdf.setFont("helvetica", "normal"); pdf.setFontSize(6.5); pdf.setTextColor(100); pdf.text(pdfText(DRAFT_NOTE), M, H - 6); pdf.text("Page " + i + " of " + n, M + W, H - 6, { align: "right" }); }
   return pdf;
 }

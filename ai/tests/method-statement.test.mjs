@@ -2,10 +2,12 @@ import test from "node:test";
 import { readFileSync } from "node:fs";
 import assert from "node:assert/strict";
 import { onRequestPost } from "../../functions/api/ai/generate.js";
-import { columnWidths, methodClientRows, rebalanceEqualColumns } from "../app/export-layout.js";
+import { templateFromMaster, buildMsDocument, pickMsTemplate } from "../../functions/api/ai/ms-library.js";
+import { MS_STAGES, MS_ONLY } from "../app/ms-stages.js";
+import { methodTables, register, columnWidths, methodClientRows, rebalanceEqualColumns } from "../app/export-layout.js";
 
 const intake = { task: "Replace a pipe flange gasket", location: "Unit 3 pipe rack", work_steps: "Isolate and drain the line\nBreak the flange joint\nFit the new gasket and bolt up" };
-const row = st => ({ step: st, method: "The crew completes " + st + " in a controlled order.\n1. Confirm the permit is valid at the work point.\n2. Prove the line is at zero pressure at the gauge.\n3. Loosen the bolts on the far side first.\n4. Record the result.", responsible_role: "Pipe fitter", resources: ["Torque wrench"], prerequisites: ["Permit valid"], permits_isolations: ["Isolation certificate"], hazards_controls: ["Residual pressure (line contents): double block and bleed; gauge check; stand clear", "Dropped tools (work above ground): tool lanyards; barrier below; hard hats"], hold_points: ["Zero pressure confirmed by the Permit Issuer"], verification: "Signed isolation certificate" });
+const row = st => ({ step: st, method: "The crew completes " + st + " in a controlled order.\n1. Confirm the permit is valid at the work point.\n2. Prove the line is at zero pressure at the gauge.\n3. Loosen the bolts on the far side first.\n4. Record the result.", acceptance: "Gauge reads zero and the certificate is signed.", responsible_role: "Pipe fitter", resources: ["Torque wrench"], prerequisites: ["Permit valid"], permits_isolations: ["Isolation certificate"], hazards_controls: ["Residual pressure (line contents): double block and bleed; gauge check; stand clear", "Dropped tools (work above ground): tool lanyards; barrier below; hard hats"], hold_points: ["Zero pressure confirmed by the Permit Issuer"], verification: "Signed isolation certificate" });
 
 function setup(plan, claude) {
   const calls = [];
@@ -22,7 +24,7 @@ function setup(plan, claude) {
   return calls;
 }
 const post = (env, i = intake) => onRequestPost({ env: { SUPABASE_URL: "https://x.supabase.co", SUPABASE_ANON_KEY: "k", ...env }, request: new Request("https://qhseexpert.com/api/ai/generate", { method: "POST", headers: { authorization: "Bearer t", origin: "https://qhseexpert.com" }, body: JSON.stringify({ document_type: "method_statement", organization_id: "o1", intake: i }) }) });
-const general = schema => Object.fromEntries(Object.entries(schema.properties).map(([k, v]) => [k, v.type === "array" ? ["Checked item for " + k.replace(/_/g, " ")] : "Written text for " + k.replace(/_/g, " ") + " at Unit 3 pipe rack"]));
+const general = schema => Object.fromEntries(Object.entries(schema.properties).map(([k, v]) => [k, v.type === "array" ? v.items.type === "object" ? [Object.fromEntries(Object.keys(v.items.properties).map(x => [x, "Value of " + x]))] : ["Checked item for " + k.replace(/_/g, " ")] : "Written text for " + k.replace(/_/g, " ") + " at Unit 3 pipe rack"]));
 const reply = o => new Response(JSON.stringify({ model: "claude-test", stop_reason: "tool_use", content: [{ type: "tool_use", name: "document", input: o }] }), { status: 200 });
 const stepOf = b => { const t = JSON.stringify(b); return t.includes("STEP TASK") ? intake.work_steps.split("\n").find(s => t.includes('work_step\\\\\\"') ? t.includes('work_step\\\\\\":\\\\\\"' + s) : t.includes('work_step\\":\\"' + s)) : null; };
 
@@ -68,4 +70,39 @@ test("blank client cells written by Word as <w:p/> are filled", () => {
   const html = readFileSync("ai/app/index.html", "utf8"), at = html.indexOf("function openEmptyParagraphs");
   const open = new Function(html.slice(at, html.indexOf("\n", at)) + "; return openEmptyParagraphs;")();
   assert.equal(open('<w:tc><w:p w:rsidR="1"/></w:tc><w:tc><w:p/></w:tc><w:pPr/>'), '<w:tc><w:p w:rsidR="1"></w:p></w:tc><w:tc><w:p></w:p></w:tc><w:pPr/>');
+});
+
+const tpl = { id: "demo_work", approach: "The joint is opened and closed in stages.", crew: [["Supervisor", "controls the work"], ["Fitter (2)", ""]], equipment: ["Calibrated torque wrench", "Chain blocks", "Reaction arms"], materials: [["Gasket", "from the piping class"], ["Lubricant", ""]], standards: ["ASME PCC-1"], data: ["Line number", "Target torque"], limits: [["Passes", "Three passes", "ASME PCC-1"]],
+  stages: [{ title: "Prepare the joint", role: "Supervisor", actions: ["Tag the joint", "Check the gasket", "Support the pipe with chain blocks"], accept: "Joint tagged", record: "Checklist", point: "S" }, { title: "Tighten the bolts", role: "Fitter", actions: ["Set the torque wrench", "Tighten in a cross pattern", "Check the gap"], accept: "All bolts at target", record: "Bolting record", point: "H QC Inspector" }] };
+
+test("the template becomes a method statement about the work, not a hazard list", () => {
+  const d = buildMsDocument(tpl, { task: "Close a flange", location: "Unit 3" }, ["Prepare the joint", "Tighten the bolts", "Paint the marker post"]);
+  assert.match(d.work_sequence[1].method, /1\. Set the torque wrench\.\n2\. Tighten/);
+  assert.match(d.work_sequence[1].hold_points[0], /HOLD POINT.*QC Inspector/);
+  assert.ok(d.work_sequence[2].method.split("\n").length >= 3, "an added step still gets actions");
+  assert.equal(d.equipment_schedule.length, 3);
+  assert.ok(d.equipment_schedule.every(e => e.used_for && e.requirement && e.pre_use_check));
+  assert.ok(!("stop_work_triggers" in d) && !("life_saving_rules_screen" in d));
+  assert.match(d.risk_assessment_reference[0], /Risk assessment no/);
+  const heads = register("method_statement", d).headers.join("|");
+  assert.match(heads, /How the work is done.*Stage is complete when/); assert.doesNotMatch(heads, /Hazard/);
+  assert.deepEqual(methodTables(d).map(t => t.title), ["Job data to enter before issue", "Plant, equipment and tools", "Materials", "Technical requirements and tolerances"]);
+});
+
+test("template choice: by type first, then by the wording of the task", () => {
+  const lib = { demo_work: tpl, tank_erection: { ...tpl, id: "tank_erection" } };
+  assert.equal(pickMsTemplate(lib, { library_id: "demo_work" }).id, "demo_work");
+  assert.equal(pickMsTemplate(lib, { task: "Erection of a storage tank" })?.id, "tank_erection");
+  assert.equal(pickMsTemplate(lib, { task: "Office party" }), null);
+  assert.equal(templateFromMaster({ id: "x", steps: ["Clean the hall"], ms: { res: ["Vacuum"], steps: [{ method: "Clean the hall.", role: "Cleaner" }] } }).stages[0].role, "Cleaner");
+});
+
+test("documents saved with the earlier fields still export with their own columns", () => {
+  assert.match(register("method_statement", { work_sequence: [{ step: "A", method: "B", hazards_controls: ["C"] }] }).headers.join("|"), /Hazards and controls/);
+});
+
+test("the form offers stages for every template", () => {
+  assert.ok(Object.keys(MS_STAGES).length >= 80);
+  for (const x of Object.values(MS_ONLY)) assert.ok(MS_STAGES[x.id]?.length >= 5);
+  assert.ok(Object.values(MS_STAGES).every(s => s.length >= 5 && s.length <= 12));
 });
