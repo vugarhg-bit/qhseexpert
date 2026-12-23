@@ -149,3 +149,6 @@ body:not([data-page=training]) #training .tfull,body[data-page=training] #traini
 .certb li::before{content:"✓";position:absolute;left:0;top:0;width:21px;height:21px;border-radius:50%;background:#FF5B1F;color:#0B0C0E;font:800 12px/21px Inter,sans-serif;text-align:center}
 @media(max-width:800px){.certb{grid-template-columns:1fr;border-radius:20px;padding:16px 16px 22px;margin:24px 0}.certb .btn{width:100%}}
 .certb .btn.line{display:inline-flex!important;color:#0B0C0E!important;background:#fff!important;border:1.5px solid #0B0C0E!important;opacity:1!important}
+
+/* Phones: the header is not sticky, so opening a section must not scroll it (and the home button) out of view */
+@media(max-width:900px){section[id],[data-pg]{scroll-margin-top:240px}}
