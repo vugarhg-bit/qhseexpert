@@ -25,7 +25,14 @@ export const LIBRARY_IDS = {
   "Painting / abrasive blasting": "painting_blasting",
   "Chemical handling / transfer": "chemical_handling",
   "Manual handling / warehouse storage": "manual_handling_warehouse",
-  "Vehicle loading / driving on site": "vehicles"
+  "Vehicle loading / driving on site": "vehicles",
+  "Scaffold erection / dismantling": "scaffolding",
+  "Cold cutting / grinding / power tools": "grinding_cutting",
+  "Tank cleaning / sludge removal": "tank_cleaning",
+  "Valve / instrument maintenance": "valve_maintenance",
+  "Rotating equipment (pumps, compressors, motors)": "rotating_equipment",
+  "Concrete / civil works": "civil_concrete",
+  "Workshop fabrication (welding, machining)": "workshop_fabrication"
 };
 export async function getMaster(env, id) {
   if (!id || !/^[a-z_]{3,40}$/.test(id)) return null;
