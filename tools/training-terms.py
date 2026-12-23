@@ -33,7 +33,7 @@ EN = dict(
              "a licence, permit, ticket, card or authorisation to carry out any work or operate any equipment;",
              "proof of practical skill or of competence on any site;",
              "a personnel certification (for example lead auditor, inspector, NDT or welding personnel certification) or a degree or diploma of an awarding body, university or professional institution."],
-            "We do not claim or imply accreditation or recognition by any body unless the certificate or the course page says so in writing and names that body. Where a partner organisation is named (for example QCS LLC), its role is limited to what is stated there."]),
+            "We do not claim or imply accreditation or recognition by any body unless the certificate or the course page says so in writing and names that body. Where a partner organisation is named, its role is limited to what is stated there."]),
         ("4. Mandatory training, licences and local rules", [
             "Many countries, regulators and clients require specific training, licences or cards that can only be obtained from approved or registered providers, sometimes face-to-face only (for example, in some jurisdictions, construction induction cards and high-risk work licences). Online training from a foreign provider is not accepted for such purposes.",
             "The Training does not replace, and must not be presented as, any training, licence, permit, certification or competence check required by law, a regulator, a certification body, your employer or your client. You alone are responsible for finding out what applies to you before relying on the Training."]),
@@ -99,7 +99,7 @@ RU = dict(
              "лицензией, разрешением, допуском, удостоверением или правом выполнять какие-либо работы или управлять оборудованием;",
              "подтверждением практических навыков или компетентности на каком-либо объекте;",
              "персональной сертификацией (например, ведущего аудитора, инспектора, специалиста по НК или сварщика), дипломом или степенью организации, присваивающей квалификации, университета или профессионального института."],
-            "Мы не заявляем и не подразумеваем аккредитацию или признание каким-либо органом, если об этом прямо не сказано в сертификате или на странице курса с названием этого органа. Если указана организация-партнёр (например, QCS LLC), её роль ограничена тем, что там сказано."]),
+            "Мы не заявляем и не подразумеваем аккредитацию или признание каким-либо органом, если об этом прямо не сказано в сертификате или на странице курса с названием этого органа. Если указана организация-партнёр, её роль ограничена тем, что там сказано."]),
         ("4. Обязательное обучение, лицензии и местные правила", [
             "Во многих странах регуляторы и заказчики требуют конкретного обучения, лицензий или удостоверений, которые можно получить только у утверждённых или зарегистрированных организаций, иногда только очно (например, в некоторых юрисдикциях — удостоверения о вводном обучении в строительстве и лицензии на работы повышенной опасности). Онлайн-обучение иностранного поставщика для таких целей не принимается.",
             "Обучение не заменяет и не должно выдаваться за обучение, лицензию, разрешение, сертификацию или проверку компетентности, которые требуются законом, регулятором, органом по сертификации, вашим работодателем или заказчиком. Вы сами отвечаете за то, чтобы выяснить, что применимо к вам, прежде чем полагаться на Обучение."]),
@@ -165,7 +165,7 @@ AZ = dict(
              "hər hansı işi görmək və ya avadanlığı idarə etmək üçün lisenziya, icazə, vəsiqə, kart və ya səlahiyyət;",
              "praktiki bacarığın və ya hər hansı obyektdə səriştənin sübutu;",
              "şəxsi sertifikatlaşdırma (məsələn, baş auditor, inspektor, NDT və ya qaynaqçı sertifikatı), ixtisas verən qurumun, universitetin və ya peşə institutunun diplomu və ya dərəcəsi."],
-            "Sertifikatda və ya kurs səhifəsində həmin qurumun adı göstərilməklə yazılı şəkildə bildirilməyibsə, heç bir qurum tərəfindən akkreditasiyanı və ya tanınmanı iddia etmirik və nəzərdə tutmuruq. Tərəfdaş təşkilat göstərildikdə (məsələn, QCS LLC), onun rolu orada deyilənlərlə məhdudlaşır."]),
+            "Sertifikatda və ya kurs səhifəsində həmin qurumun adı göstərilməklə yazılı şəkildə bildirilməyibsə, heç bir qurum tərəfindən akkreditasiyanı və ya tanınmanı iddia etmirik və nəzərdə tutmuruq. Tərəfdaş təşkilat göstərildikdə, onun rolu orada deyilənlərlə məhdudlaşır."]),
         ("4. Məcburi təlim, lisenziyalar və yerli qaydalar", [
             "Bir çox ölkədə tənzimləyici orqanlar və sifarişçilər yalnız təsdiq olunmuş və ya qeydiyyatdan keçmiş təşkilatlardan, bəzən yalnız üzbəüz alına bilən müəyyən təlim, lisenziya və ya vəsiqə tələb edir (məsələn, bəzi yurisdiksiyalarda tikintidə giriş təlimi vəsiqələri və yüksək risk tələb edən işlər üçün lisenziyalar). Belə məqsədlər üçün xarici provayderin onlayn təlimi qəbul edilmir.",
             "Təlim qanunun, tənzimləyici orqanın, sertifikatlaşdırma orqanının, işəgötürənin və ya sifarişçinin tələb etdiyi heç bir təlimi, lisenziyanı, icazəni, sertifikatlaşdırmanı və ya səriştə yoxlamasını əvəz etmir və belə təqdim edilməməlidir. Təlimə əsaslanmazdan əvvəl sizə nəyin aid olduğunu öyrənmək yalnız sizin məsuliyyətinizdir."]),
