@@ -31,8 +31,8 @@ export function pickHazards(m, size, focus, general = new Set()) {
   const used = new Set();
   return out.sort((a, b) => a.i - b.i).map(({ h }) => {
     // Controls written for this hazard come before the general ones that repeat in the whole register; PPE is listed once for the job.
-    // General rules are used only when the hazard has no measure of its own, and then without "eliminate the task" advice.
-    const real = (h.controls || []).map((c, n) => ({ c, n })).filter(x => !/^PPE/i.test(x.c) && !FILLER.test(x.c)), special = real.filter(x => !general.has(x.c)), own = (special.length ? special : real.filter(x => !/^(Elimination|Substitution)/i.test(x.c))).sort((a, b) => freq[a.c] - freq[b.c] || a.n - b.n), fresh = own.filter(x => !used.has(x.c)), take = (fresh.length ? fresh : own).slice(0, 3).sort((a, b) => a.n - b.n);
+    // General rules only fill up to two measures, and never with "eliminate the task" advice.
+    const real = (h.controls || []).map((c, n) => ({ c, n })).filter(x => !/^PPE/i.test(x.c) && !FILLER.test(x.c)), special = real.filter(x => !general.has(x.c)), extra = real.filter(x => general.has(x.c) && !/^(Elimination|Substitution)/i.test(x.c)), own = (special.length > 1 ? special : [...special, ...extra.slice(0, 2 - special.length)]).sort((a, b) => freq[a.c] - freq[b.c] || a.n - b.n), fresh = own.filter(x => !used.has(x.c)), take = (fresh.length ? fresh : own).slice(0, 3).sort((a, b) => a.n - b.n);
     take.forEach(x => used.add(x.c));
     const does = take.length > 1 ? take : [...take, ...(h.controls || []).filter(c => /^PPE/i.test(c) && !general.has(c)).slice(0, 1).map(c => ({ c }))];
     if (!does.length) does.push(...(h.controls || []).slice(0, 2).map(c => ({ c })));
