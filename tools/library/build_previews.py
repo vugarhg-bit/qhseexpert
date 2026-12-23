@@ -7,6 +7,25 @@ from reportlab.pdfbase.ttfonts import TTFont
 FONT='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'; FONTB='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 pdfmetrics.registerFont(TTFont('DV',FONT)); pdfmetrics.registerFont(TTFont('DVB',FONTB))
 ORG=HexColor('#FF5B1F'); INK=HexColor('#0B0C0E')
+from reportlab.lib.utils import ImageReader
+BRAND=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..','assets','brand')
+_img={}
+def _logo(name,px):
+    """Brand PNG downsized once so every preview stays small."""
+    from PIL import Image as I
+    if (name,px) not in _img:
+        im=I.open(os.path.join(BRAND,name)).convert('RGBA'); im.thumbnail((px,px),I.LANCZOS); _img[name,px]=(ImageReader(im),im.width/im.height)
+    return _img[name,px]
+def brand_page(c,w,h):
+    """Company logo on a preview page: pale logo in the centre, emblem in the bottom bar."""
+    r,a=_logo('qhse-expert-logo.png',420); lw=min(w,h)*0.5
+    c.saveState(); c.setFillAlpha(0.09); c.drawImage(r,(w-lw)/2,(h-lw/a)/2,lw,lw/a,mask='auto'); c.restoreState()
+    r,a=_logo('qhse-expert-icon.png',72)
+    c.setFillColor(HexColor('#ffffff')); c.roundRect(5,1,16,16,3,fill=1,stroke=0); c.drawImage(r,6.5,2.5,13,13,mask='auto')
+def brand_end(c,w,h):
+    """Company logo on a white plate, top right of the closing page."""
+    r,a=_logo('qhse-expert-logo.png',420); lh=112; lw=lh*a; x=w-56-lw-20; y=h-52-lh-20
+    c.setFillColor(HexColor('#ffffff')); c.roundRect(x,y,lw+20,lh+20,10,fill=1,stroke=0); c.drawImage(r,x+10,y+10,lw,lh,mask='auto')
 def wm(w,h,code,cover=0.0,soon=False):
     b=io.BytesIO(); c=canvas.Canvas(b,pagesize=(w,h))
     c.saveState(); c.setFillColor(Color(1,0.36,0.12,alpha=0.10)); c.setFont('DVB',30)
@@ -23,6 +42,7 @@ def wm(w,h,code,cover=0.0,soon=False):
     c.setFillColor(INK); c.rect(0,0,w,18,fill=1,stroke=0)
     c.setFillColor(HexColor('#ffffff')); c.setFont('DV',7.5)
     c.drawCentredString(w/2,6,(f'{code}  |  Preview by QHSE Expert — HSE, Quality & Compliance Solutions  |  Full editable version: coming soon at qhseexpert.com' if soon else f'{code}  |  Preview by QHSE Expert — HSE, Quality & Compliance Solutions  |  Full editable version: qhseexpert.com  |  WhatsApp +994 50 628 77 31'))
+    brand_page(c,w,h)
     c.save(); b.seek(0); return PdfReader(b).pages[0]
 def endpage(w,h,title,code,shown,total,fmt,soon=False):
     b=io.BytesIO(); c=canvas.Canvas(b,pagesize=(w,h))
@@ -41,6 +61,7 @@ def endpage(w,h,title,code,shown,total,fmt,soon=False):
         if l.startswith('Order') or l.startswith('The full version will'): c.setFillColor(ORG); c.setFont('DVB',12)
         else: c.setFillColor(HexColor('#ffffff')); c.setFont('DV',12)
         c.drawString(56,y,l); y-=21
+    brand_end(c,w,h)
     c.save(); b.seek(0); return PdfReader(b).pages[0]
 
 import sys, glob, shutil

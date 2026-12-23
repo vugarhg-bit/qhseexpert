@@ -9,12 +9,11 @@
 .qc *{box-sizing:border-box}
 .qc .bg{position:absolute;inset:0;width:100%;height:100%}
 .qc .in{position:absolute;inset:6% 8% 10.5%;display:flex;flex-direction:column;align-items:center;text-align:center}
-.qc .brand{display:flex;align-items:center;gap:1.2cqw;font:800 1.45cqw/1 Manrope,sans-serif;letter-spacing:.32em;text-transform:uppercase}
-.qc .brand i{width:4.2cqw;height:4.2cqw;display:block;flex:0 0 4.2cqw}
-.qc .brand i img{display:block;width:100%;height:100%;object-fit:contain}
-.qc .t1{margin-top:2.6cqw;font:700 6.2cqw/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.14em;text-transform:uppercase}
-.qc .t2{margin-top:.8cqw;font:800 1.35cqw/1 Manrope,sans-serif;letter-spacing:.5em;text-transform:uppercase;color:var(--gold)}
-.qc .rule{display:flex;align-items:center;gap:1.2cqw;margin:1.8cqw 0 1.2cqw;color:var(--gold)}
+.qc .lg{display:block;height:11cqw;width:auto;margin-top:.8cqw}
+.qc .bgl{position:absolute;left:50%;top:47%;width:44%;transform:translate(-50%,-50%);opacity:.055;pointer-events:none}
+.qc .t1{margin-top:.9cqw;font:700 5.6cqw/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.14em;text-transform:uppercase}
+.qc .t2{margin-top:.5cqw;font:800 1.35cqw/1 Manrope,sans-serif;letter-spacing:.5em;text-transform:uppercase;color:var(--gold)}
+.qc .rule{display:flex;align-items:center;gap:1.2cqw;margin:1cqw 0 .7cqw;color:var(--gold)}
 .qc .rule:before,.qc .rule:after{content:"";width:13cqw;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
 .qc .rule:after{transform:scaleX(-1)}
 .qc .rule b{width:.8cqw;height:.8cqw;transform:rotate(45deg);background:var(--gold)}
@@ -134,10 +133,9 @@
       var X = TX[o.lang];
       var url = "https://qhseexpert.com/verify/?id=" + encodeURIComponent(o.id);
       var wm = o.registered ? "" : '<div class="wm" aria-hidden="true">' + Array(40).fill("<span>" + (X ? X.wm : "NOT REGISTERED · PREVIEW") + "</span>").join("") + "</div>";
-      var logo = '<img src="/assets/brand/qhse-expert-icon.svg" alt="" />';
+      var logo = '<img class="lg" src="/assets/brand/qhse-expert-logo.svg" alt="QHSE expert compliance and solutions" />';
       var q = qr(url);
-      return '<div class="qc' + (o.registered ? "" : " unreg") + '">' + border() + '<div class="in">' +
-        '<div class="brand"><i>' + logo + "</i>QHSE Expert</div>" +
+      return '<div class="qc' + (o.registered ? "" : " unreg") + '">' + border() + '<img class="bgl" src="/assets/brand/qhse-expert-icon.svg" alt="" />' + '<div class="in">' + logo +
         '<div class="t1">' + (X ? X.cert : "Certificate") + '</div><div class="t2">' + (X ? X.of : "of Completion") + '</div>' +
         '<div class="rule"><b></b></div>' +
         '<div class="s">' + (X ? X.certify : "This is to certify that") + '</div>' +
