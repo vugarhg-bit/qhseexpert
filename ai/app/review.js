@@ -1,6 +1,6 @@
 // Document Review (Pro): file reading in the browser, on-screen result and Word / Excel / PDF export.
-import {wordKit} from "./dc.js?v=6";
-import {AU_PROFILES} from "./audit.js?v=5";
+import {wordKit} from "./dc.js?v=7";
+import {AU_PROFILES} from "./audit.js?v=6";
 import {CRITERIA,PRIORITY,STATUS,refreshReview,pageFrame} from "./review-core.js?v=2";
 export {refreshReview};
 const S=v=>v===null||v===undefined?"":Array.isArray(v)?v.map(S).join("\n"):String(v),arr=v=>Array.isArray(v)?v.filter(x=>typeof x==="object"||S(x).trim()):S(v).trim()?[S(v)]:[];
