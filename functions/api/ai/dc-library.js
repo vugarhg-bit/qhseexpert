@@ -1,5 +1,6 @@
 // Document Control Register engine: builds and finalises registers from the encrypted deliverables library (no model call).
 import { DC_LIBRARY_ENC } from "./dc-library-data.js";
+import { TENDER, summarise, planDates, validDate } from "../../../ai/app/dc-core.js";
 let cache = null;
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 export async function getDcLibrary(env) {
@@ -27,9 +28,7 @@ export const DC_DEFAULTS = {
     statuses: ["Draft - in preparation, not for use", "In review - with the checker or approver", "Effective - approved and in use", "Under revision - current copy stays valid until replaced", "Obsolete - withdrawn, archive copy only"]
   }
 };
-const TENDER = "Before tender submission";
 export const STAGES = { K: "Contract kick-off", M: "Before mobilisation", E: "Detailed design stage", P: "Before purchase or delivery", B: "Before the related activity starts", W: "Progressively during the work", R: "Monthly", T: "Before testing or start-up", H: "At handover or close-out", S: "Before the system goes live", A: "Yearly" };
-const GATE = { [TENDER]: "Tender submission gate", "Contract kick-off": "Kick-off", "Before mobilisation": "Mobilisation gate", "Before purchase or delivery": "Purchase or delivery gate", "Before the related activity starts": "Activity gate", "Before testing or start-up": "Testing and start-up gate", "At handover or close-out": "Handover gate", "Before the system goes live": "System launch gate" };
 const CLASS = { A: "A - approval", R: "R - review", I: "I - information", N: "Internal" };
 // originator, checker, approver, distribution
 const ROLES = {
@@ -63,7 +62,7 @@ const SUBJECT = [
   [/\b(noise|dust|silica|exposure|legionella)\b/, "Occupational Hygienist", "HSE; supervisors of exposed groups"],
   [/\b(traffic management|traffic flow|journey|drivers?|vehicle)\b/, "Transport Coordinator", "Drivers; gate security; site supervision"],
   [/asbestos/, "Licensed Asbestos Surveyor", "HSE; demolition or work crew; authority"],
-  [/waste (management|transfer|recycling)|drilling waste|recycling/, "Waste Coordinator", "Site supervision; licensed waste carrier"],
+  [/waste (management|transfer|recycling)|drilling fluids|recycling/, "Waste Coordinator", "Site supervision; licensed waste carrier"],
   [/ndt|radiograph|ultrasonic/, "NDT Coordinator", "Welding engineer; {client}inspection body"],
   [/weld|wps|heat treatment/, "Welding Engineer", "Welding foremen; QC inspectors; inspection body"],
   [/\bcoating\b|surface preparation/, "Coating Inspector", "Coating crew; QC; paint supplier"],
@@ -94,13 +93,21 @@ const purpose = (t, c, kind) => kind === "company" ? (RECORD.has(t) ? "Record or
 const retention = (t, d, kind) => d === "HS" && /REG|RPT|RSK|CHK|CER|DOS|TRN/.test(t) ? "HSE record: legal minimum" : /DWG|DIA|CAL|MAN|SPC|DTS/.test(t) && kind !== "company" ? "Life of the asset" : /CER|DOS/.test(t) ? (kind === "company" ? "Validity plus one audit cycle" : "Life of the asset") : t === "ITP" || /RPT|REG|CHK/.test(t) ? (kind === "company" ? "Three years (proposed)" : "Contract liability period") : kind === "company" ? "While valid; old issue archived" : "Contract liability period";
 const reviewDue = (t, stage, kind) => stage === "W" ? "Live: at each entry" : stage === "R" ? "Every month" : stage === "A" ? "Every 12 months" : kind === "company" ? (t === "POL" || t === "RSK" ? "Every 12 months" : /PLN|LST|MTX/.test(t) ? "Every 12 months or on change" : "Every 3 years or on change") : t === "RSK" || t === "PLN" ? "On change, at least yearly" : /PRO|MST/.test(t) ? "On change of method or lesson learned" : "On design or scope change";
 // Guess type and discipline of a document title typed by the user.
-const GUESS_T = [["MST", /method statement/], ["ITP", /inspection and test plan|\bitp\b/], ["RSK", /risk assessment|\bjsa\b|hazid/], ["MAN", /manual/], ["POL", /policy/], ["PRO", /procedure|instruction/], ["REG", /register|\blog\b/], ["CAL", /calculation|study|analysis/], ["DTS", /data ?sheet/], ["DIA", /diagram|schematic|p&id|\bpfd\b/], ["DWG", /drawing|layout|isometric|section|elevation/], ["SPC", /specification|basis/], ["CER", /certificate/], ["SCH", /schedule|programme/], ["MTX", /matrix/], ["LST", /\blist\b|index/], ["CHK", /check ?(list|sheet)/], ["FRM", /form\b|template/], ["DOS", /dossier|file|package/], ["PLN", /plan\b/], ["RPT", /report|record|result/]];
-const GUESS_D = [["HS", /hse|safety|emergency|permit|ppe|health|first aid|rescue/], ["EV", /environment|waste|spill|emission/], ["QA", /quality|weld|ndt|inspection|\bitp\b|coating|calibration|nonconform/], ["FS", /fire/], ["EL", /electric|cable|switchgear|transformer|earthing|lighting/], ["IN", /instrument|control system|loop|scada/], ["PI", /piping|pipe|valve|isometric/], ["PS", /process|p&id|hazop|\bpfd\b/], ["ST", /steel|structur/], ["CV", /civil|concrete|foundation|excavation|soil|road|drainage/], ["AR", /architect|facade|finish/], ["HV", /hvac|ventilation|duct/], ["ME", /mechanic|pump|equipment|crane|vessel|tank/], ["CO", /commission|start-up|punch/], ["PU", /purchase|supplier|procure|vendor/], ["CN", /construction|erection|method|scaffold|site/], ["PM", /schedule|progress|organi[sz]ation|meeting|contract|execution/]];
+const GUESS_T = [["MST", /method statement|технологическ\p{L}* карт|метод\p{L}* (?:работ|производств)|(?<!\p{L})ппр(?!\p{L})|iş metod/u], ["ITP", /inspection and test plan|\bitp\b|план\p{L}* (?:контрол|инспекц)/u], ["RSK", /risk assessment|\bjsa\b|hazid|оценк\p{L}* риск|risk qiym/u], ["MAN", /manual|руководство|təlimat kitab/u], ["POL", /policy|политик|siyasət/u], ["PRO", /procedure|instruction|процедур|инструкц|порядок|prosedur|təlimat/u], ["REG", /register|\blog\b|реестр|журнал|reyestr|jurnal/u], ["CAL", /calculation|study|analysis|расч[её]т|анализ|hesablama/u], ["DTS", /data ?sheet/], ["DIA", /diagram|schematic|p&id|\bpfd\b/], ["DWG", /drawing|layout|isometric|section|elevation|черт[её]ж|(?<!\p{L})план расположен|схем|çertyoj|sxem/u], ["SPC", /specification|basis|спецификац|техническ\p{L}* задани|spesifikasiya/u], ["CER", /certificate|сертификат|свидетельств|паспорт|sertifikat/u], ["SCH", /schedule|programme|график|qrafik/u], ["MTX", /matrix|матриц|matris/u], ["LST", /\blist\b|index|перечень|список|siyahı/u], ["CHK", /check ?(list|sheet)|чек-?лист|yoxlama vərəq/u], ["FRM", /form\b|template/], ["DOS", /dossier|file|package/], ["PLN", /plan\b|план|\bplan/u], ["RPT", /report|record|result|отч[её]т|протокол|акт(?!\p{L})|hesabat|protokol/u]];
+const GUESS_D = [["HS", /hse|safety|emergency|permit|ppe|health|first aid|rescue|охран\p{L}* труда|безопасн|аварийн|təhlükəsizlik|əməyin/u], ["EV", /environment|waste|spill|emission|эколог|отход|окружающ|ekoloji|tullantı|ətraf mühit/u], ["QA", /quality|weld|ndt|inspection|\bitp\b|coating|calibration|nonconform|качеств|сварк|сварщик|калибровк|неразруш|keyfiyyət|qaynaq/u], ["FS", /fire|пожар|yanğın/u], ["EL", /electric|cable|switchgear|transformer|earthing|lighting|электр|кабел|подстанц|заземлен|elektrik|kabel/u], ["IN", /instrument|control system|loop|scada|кип(?!\p{L})|автоматик|avtomatika/u], ["PI", /piping|pipe|valve|isometric|трубопровод|арматур|boru/u], ["PS", /process|p&id|hazop|\bpfd\b/], ["ST", /steel|structur|металлоконструкц|конструктив|konstruksiya/u], ["CV", /civil|concrete|foundation|excavation|soil|road|drainage|бетон|фундамент|земляны|грунт|дренаж|beton|bünövrə/u], ["AR", /architect|facade|finish|архитектур|фасад|memarlıq/u], ["HV", /hvac|ventilation|duct|вентиляц|кондиционир|ventilyasiya/u], ["ME", /mechanic|pump|equipment|crane|vessel|tank|насос|оборудован|кран(?!\p{L})|резервуар|nasos|avadanlıq/u], ["CO", /commission|start-up|punch|пуско-?налад|ввод\p{L}* в эксплуатац|işəsalma/u], ["PU", /purchase|supplier|procure|vendor|закупк|поставщик|satınalma|təchizatçı/u], ["CN", /construction|erection|method|scaffold|site|строительств|монтаж|леса(?!\p{L})|tikinti|quraşdırma/u], ["PM", /schedule|progress|organi[sz]ation|meeting|contract|execution|организационн|совещан|layihə idarə/u]];
 const guess = (tbl, t, d) => (tbl.find(([, re]) => re.test(t)) || [d])[0];
 
+// One line typed by the client, or a row pasted from Excel: number <tab> title <tab> revision <tab> status.
 export function parseUserRow(line) {
-  const m = String(line).trim().match(/^\s*([A-Z0-9]{1,12}(?:[-_/.][A-Z0-9]{1,12}){1,8})\s*(?:[:|,–—-]\s*|\s+|\t)(.{3,})$/);
-  return m && /\d/.test(m[1]) && /[A-Z]/.test(m[1]) ? { number: m[1], title: m[2].trim() } : { number: "", title: String(line).trim() };
+  const cells = String(line).split("\t").map(x => x.trim());
+  if (cells.length >= 3 || (cells.length === 2 && /\d/.test(cells[0]) && !/\s/.test(cells[0]))) {
+    if (/^\d{1,4}\.?$/.test(cells[0]) && cells.length > 2) cells.shift();
+    const numbered = /\d/.test(cells[0]) && !/\s/.test(cells[0]);
+    const [number, title, revision, status] = numbered ? cells : ["", ...cells];
+    return /^(document |doc\.? )?(no\.?|number|title)$/i.test(title || "") ? { number: "", title: "" } : { number, title: title || "", ...(revision && revision.length <= 6 ? { revision } : {}), ...(status && status.length <= 40 ? { status } : {}) };
+  }
+  const m = String(line).trim().match(/^\s*([A-ZА-ЯƏÖÜĞŞÇİ0-9]{1,12}(?:[-_/.][A-ZА-ЯƏÖÜĞŞÇİ0-9]{1,12}){1,8})\s*(?:[:|,–—-]\s*|\s+)(.{3,})$/);
+  return m && /\d/.test(m[1]) && /\p{L}/u.test(m[1]) ? { number: m[1], title: m[2].trim() } : { number: "", title: String(line).trim() };
 }
 const TOK = { PROJECT: "P", PROJ: "P", PRJ: "P", CONTRACT: "P", ORIGINATOR: "O", ORIG: "O", ORG: "O", COMPANY: "O", CONTRACTOR: "O", DISCIPLINE: "D", DISC: "D", DEPARTMENT: "D", DEPT: "D", TYPE: "T", DOCTYPE: "T", DOC: "T", SEQUENCE: "S", SEQ: "S", SERIAL: "S", NUMBER: "S", NUM: "S", NO: "S" };
 // Turns "[PROJECT]-[DISCIPLINE]-[TYPE]-[0001]" (brackets optional) into a formatter; null when the rule is not a readable pattern.
@@ -120,6 +127,8 @@ export function numberPattern(rule) {
 }
 const code = (v, d) => str(v).toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 10) || d;
 
+const reviewDays = i => { const n = Math.round(Number(str(i.dc_review_days))); return n > 0 && n <= 90 ? n : 0; };
+const stageDates = i => Object.fromEntries([[TENDER, i.dc_date_start], [STAGES.M, i.dc_date_mobilisation], [STAGES.T, i.dc_date_testing], [STAGES.H, i.dc_date_handover], [STAGES.S, i.dc_date_start]].filter(([, v]) => validDate(str(v))).map(([k, v]) => [k, str(v)]));
 // Numbers, codes, summary and gates are always computed here, so they are consistent whatever engine wrote the rows.
 export function finaliseRegister(doc, intake, lib, kind) {
   const rows = Array.isArray(doc.register_rows) ? doc.register_rows : [];
@@ -144,15 +153,9 @@ export function finaliseRegister(doc, intake, lib, kind) {
       r.document_number = make(seq[key]); used.add(r.document_number);
     } else r.document_number = "To be allocated";
   }
-  const by = {}, gates = {}, tc = new Map(), dc = new Map();
-  for (const r of doc.register_rows) {
-    const s = by[r.discipline] = by[r.discipline] || { discipline: r.discipline, total: 0, for_approval: 0, for_review: 0, for_information: 0 };
-    s.total++; const c = str(r.review_class)[0]; if (c === "A") s.for_approval++; else if (c === "R") s.for_review++; else s.for_information++;
-    const g = GATE[r.planned_issue_date]; if (g) (gates[g] = gates[g] || []).push(r);
-    dc.set(r._d, r.discipline); tc.set(r._t, r.document_type); delete r._d; delete r._t;
-  }
-  doc.register_summary = Object.values(by);
-  doc.release_gates = Object.values(GATE).filter(g => gates[g]).map(g => { const a = gates[g], ap = a.filter(r => str(r.review_class)[0] === "A"), n = (ap.length ? ap : a); return g + ": " + a.length + " document" + (a.length > 1 ? "s" : "") + (ap.length ? ", " + ap.length + " need client approval" : "") + ". Key: " + n.slice(0, 4).map(r => r.document_title).join("; ") + "."; });
+  const tc = new Map(), dc = new Map(), days = reviewDays(intake), dates = stageDates(intake);
+  for (const r of doc.register_rows) { planDates(r, dates, days); dc.set(r._d, r.discipline); tc.set(r._t, r.document_type); delete r._d; delete r._t; }
+  Object.assign(doc, summarise(doc.register_rows));
   doc.discipline_codes = [...dc].map(([k, v]) => k + " - " + v); doc.type_codes = [...tc].map(([k, v]) => k + " - " + v);
   doc.document_numbering_rule = rule + (pat ? ". Example: " + (doc.register_rows.find(r => r.document_number)?.document_number || "") : ". Numbers are allocated by the Document Controller because this rule needs project data that was not supplied.") + (own(intake.document_numbering) ? "" : " (standard proposal, used because no approved convention was supplied)");
   return doc;
@@ -175,10 +178,12 @@ export function buildRegister(lib, intake, templateId) {
     if (sub) { if (sub[1] && sub[1] !== ro[1] && !(t === "DWG" && d !== "CN")) ro[0] = sub[1]; if (c === "N" || kind === "company" || t !== "DWG") ro[3] = sub[2].replace("{client}", kind === "company" ? "" : "client "); }
     else if (t === "DWG" && kind !== "company") ro[0] = ro[0].replace(/ Engineer$/, " Designer");
     if (kind === "company") { ro[0] = ro[0].replace("Project Secretary", "Management Secretary"); ro[3] = ro[3].replace("Project management", "Management"); }
+    if (t === "CER" && kind !== "company" && /certificate|approval|calibration/i.test(title) && !/taking-over|ready for start-up|handback|hydrocarbon-free|falsework|hydrostatic|declaration|management system/i.test(title)) ro[0] = "Issuing body or supplier; collected by " + ro[0];
+    if (/^taking-over certificate/i.test(title)) { ro[0] = "Project Manager"; ro[1] = "Commissioning Manager"; ro[2] = "Client Representative"; }
     ro[3] = ro[3][0].toUpperCase() + ro[3].slice(1);
     if (kind !== "company" && c !== "N" && !/client/i.test(ro[3])) ro[3] = "Client; " + ro[3][0].toLowerCase() + ro[3].slice(1);
     ro[3] = ro[3].replace(/^Client; (hR|hSE|qC)/, (_, x) => "Client; " + x.toUpperCase());
-    return { document_number: "", document_title: title, document_type: t, discipline: d, originator: ro[0], checker: ro[1], approver: ro[2] + (kind !== "company" && c === "A" ? " + client" : ""), revision: firstRev, status: kind === "company" ? "Draft" : "Planned", issue_purpose: purpose(t, c, kind), review_class: CLASS[c], planned_issue_date: str(intake.library_id) === "tender_package" && st === "K" ? TENDER : STAGES[st], actual_issue_date: "Not issued", review_due_date: reviewDue(t, st, kind), distribution: ro[3], transmittal_reference: c === "N" ? "Not required (internal)" : "At first issue", retention: retention(t, d, kind), comments: note };
+    return { document_number: "", document_title: title, document_type: t, discipline: d, originator: ro[0], checker: ro[1], approver: ro[2] + (kind !== "company" && c === "A" && !/client/i.test(ro[2]) ? " + client" : ""), revision: firstRev, status: kind === "company" ? "Draft" : "Planned", issue_purpose: purpose(t, c, kind), review_class: CLASS[c], planned_issue_date: str(intake.library_id) === "tender_package" && st === "K" ? TENDER : STAGES[st], actual_issue_date: "Not issued", review_due_date: reviewDue(t, st, kind), distribution: ro[3], transmittal_reference: c === "N" ? "Not required (internal)" : "At first issue", retention: retention(t, d, kind), comments: note };
   };
   const rows = src.map(mk);
   // Titles typed by the client: update the matching library row or add a new one.
@@ -187,10 +192,10 @@ export function buildRegister(lib, intake, templateId) {
   for (const u of extra) {
     const a = tok(u.title); let hit = null, best = 0;
     for (const r of rows) { const b = tok(r.document_title); let n = 0; for (const w of a) if (b.has(w)) n++; const s = n / Math.max(a.size, b.size, 1); if (s > best) { best = s; hit = r; } }
-    if (hit && best >= 0.75) { hit.document_title = u.title; if (u.number) hit.document_number = u.number; continue; }
+    if (hit && best >= 0.75) { hit.document_title = u.title; if (u.number) hit.document_number = u.number; if (u.revision) hit.revision = u.revision; if (u.status) hit.status = u.status; continue; }
     const n = norm(u.title) + " " + u.title.toLowerCase(), t = guess(GUESS_T, n, "DOS"), d = guess(GUESS_D, n, kind === "company" ? "MS" : "PM");
     const r = mk([d, u.title, t, kind === "company" ? "S" : /DWG|DIA|CAL|DTS|SPC/.test(t) ? "E" : "B", kind === "company" ? "N" : "R", "Added by the client; confirm stage and review class"]);
-    if (u.number) r.document_number = u.number; rows.push(r); added++;
+    if (u.number) r.document_number = u.number; if (u.revision) r.revision = u.revision; if (u.status) r.status = u.status; rows.push(r); added++;
   }
   if (!rows.length) return null;
   const project = str(intake.project), loc = str(intake.location), what = pack ? pack.name : str(intake.task) || "the project";
@@ -200,7 +205,14 @@ export function buildRegister(lib, intake, templateId) {
   if (kind !== "company" && !str(intake.project_code)) missing.push("Project code for the numbers (PRJ is a placeholder)");
   if (!str(intake.originator_code)) missing.push("Company code for the numbers (ORG is a placeholder)");
   if (kind !== "company" && !loc) missing.push("Project location and country, needed for legal retention periods");
-  if (kind !== "company") missing.push("Client review period in days, from the contract", "Planned calendar dates for each stage, from the approved schedule");
+  if (pack && str(intake.library_id) === "tender_package") { if (!validDate(str(intake.dc_date_start))) missing.push("Tender submission date"); }
+  else if (kind !== "company") {
+    if (!reviewDays(intake)) missing.push("Client review period in days, from the contract");
+    missing.push("Deadline for kick-off documents after contract start, from the contract");
+    const need = [["mobilisation", "dc_date_mobilisation"], ["testing or start-up", "dc_date_testing"], ["handover", "dc_date_handover"]], none = need.filter(([, k]) => !validDate(str(intake[k]))).map(([n]) => n);
+    if (none.length) missing.push("Dates from the approved schedule: " + none.join(", "));
+    const got = need.map(([, k]) => str(intake[k])).filter(validDate); if (got.some((v, i) => i && v < got[i - 1])) missing.push("Milestone dates are not in time order; check them against the schedule");
+  }
   if (!own(intake.approval_workflow)) missing.push("Names of the persons who hold the proposed roles");
   const doc = {
     title: (kind === "company" ? "Controlled Document Register - " : templateId === "DC-03" ? "Document Control Procedure and Master Document Register - " : "Master Document Register - ") + (project || what),
@@ -209,6 +221,7 @@ export function buildRegister(lib, intake, templateId) {
     approval_workflow: own(intake.approval_workflow) ? list(intake.approval_workflow) : kind === "company" ? ["Originator drafts the document with the people who do the work", "Checker confirms that it matches real practice and the standard", "Approver signs and sets the effective date", "Document Controller publishes it, updates this register and withdraws the old issue", "Users are informed and trained where the change affects their work"] : ["Originator prepares the document and completes a self-check", "Checker reviews technical content and interfaces; comments are closed before approval", "Approver authorises the issue; approver and originator are different persons", "Document Controller checks number, revision and format, then issues it with a transmittal", "Client replies with a return code; class A documents release work only after code 1, or code 2 where the client states that work may proceed", "Originator closes comments and issues the next revision with the comment sheet"],
     status_definitions: own(intake.document_statuses) ? list(intake.document_statuses) : def.statuses,
     distribution_controls: [...(own(intake.distribution_rules) ? list(intake.distribution_rules) : []), ...(exch.length ? exch.map(x => ({ "EDMS / common data environment": "EDMS is the master location; access rights follow the distribution column", "Shared company folder": "Shared folder: read-only for users, only the Document Controller can write", "E-mail with transmittal": "E-mail issues always carry a numbered transmittal; an attachment without one is not a formal issue", "Controlled paper copies on site": "Paper copies are stamped, numbered and signed for; old copies are collected on the day of the new issue" })[x] || x) : ["Master files are kept in one location named by the Document Controller"]), ...(parties.length ? ["Parties that receive documents: " + parties.join(", ")] : []), "Printed copies without a control stamp are for information only"],
+    submission_rule: kind !== "company" && reviewDays(intake) && Object.keys(stageDates(intake)).length ? "Submit by = date needed minus two client review periods of " + reviewDays(intake) + " calendar days for approval documents (first review and resubmission) and one period for review documents. Proposed rule." : "",
     register_columns: ["Number: unique, never reused", "Review class: A approval, R review, I information", "Planned issue: the stage that needs the document", "Issue purpose: planned route of issues", "Control note: what to verify for this document"],
     procedure_sections: templateId === "DC-03" ? lib.procedure.filter(x => kind !== "company" || !/client review|comment resolution/i.test(x.heading)).map(s => ({ heading: s.heading, items: s.items.map(x => x.replaceAll("{project}", project || (kind === "company" ? "the company" : "the project"))) })) : [],
     register_rows: rows, register_summary: [], release_gates: [], discipline_codes: [], type_codes: [],

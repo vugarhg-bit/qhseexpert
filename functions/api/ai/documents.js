@@ -22,7 +22,7 @@ export async function onRequest({request,env}){
   }
   if(request.method!=="PATCH"&&request.method!=="POST")return reply({error:"Method not allowed"},405);
   const raw=await request.text();
-  if(raw.length>160000)return reply({error:"Request body is too large."},413);
+  if(raw.length>400000)return reply({error:"Request body is too large."},413);
   let input;try{input=JSON.parse(raw)}catch{return reply({error:"Invalid JSON request."},400)}
   const id=String(input.document_id||"");
   if(!id)return reply({error:"document_id required"},400);

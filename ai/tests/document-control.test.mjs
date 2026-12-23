@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { buildRegister, finaliseRegister, registerChunks, numberPattern, parseUserRow } from "../../functions/api/ai/dc-library.js";
-import { dcTable, dcWidths, dcFill, collectDc, DC_PACKS } from "../app/dc.js";
+import { dcTable, dcWidths, dcFill, collectDc, DC_PACKS, refreshRegister } from "../app/dc.js";
 
 // Small stand-in for the encrypted library.
 const lib = {
@@ -50,6 +50,27 @@ test("export table: grouped rows, column widths fit the page and follow the text
   assert.ok(w.reduce((a, b) => a + b, 0) <= 22400 && w[0] < w[2]);
   assert.equal(dcFill("review_class", "A - approval"), "F9D3A8"); assert.equal(dcFill("review_class", "Internal"), undefined);
   assert.equal(dcTable({ register_rows: [{ document_title: "Old", status: "IFR" }] }).count, 1, "registers saved before this version still open");
+});
+test("dates: submit-by follows the client's milestones and review period only", () => {
+  const d = make({ library_id: "substation", project: "P", dc_review_days: "14", dc_date_mobilisation: "2027-03-01", dc_date_start: "2026-01-01" });
+  const r = d.register_rows.find(x => x.document_title === "Project HSE Plan");
+  assert.equal(r.needed_by, "2027-03-01"); assert.equal(r.submit_by, "2027-02-01");
+  assert.equal(d.register_rows.find(x => x.document_title === "Project Execution Plan").submit_by, undefined, "kick-off documents are not back-dated before the contract");
+  const n = make({ library_id: "substation", project: "P", dc_date_mobilisation: "2027-02-31" }); assert.ok(n.register_rows.every(x => !x.needed_by));
+});
+test("rows pasted from Excel and Russian or Azerbaijani titles", () => {
+  assert.deepEqual(parseUserRow("3\tABC-1\tCable test report\t2\tIFC"), { number: "ABC-1", title: "Cable test report", revision: "2", status: "IFC" });
+  assert.equal(parseUserRow("No.\tDocument number\tTitle").title === "" || parseUserRow("Document number\tTitle\tRev").title === "", true);
+  const d = make({ library_id: "substation", project: "P", register_rows: "План по охране труда; Kabel çertyoju" });
+  const a = d.register_rows.find(r => r.document_title.startsWith("План")); assert.equal(a.discipline, "Health and safety"); assert.equal(a.document_type, "Plan");
+  assert.equal(d.register_rows.find(r => r.document_title.startsWith("Kabel")).discipline, "Electrical");
+});
+test("manual edits refresh numbers, summary and gates", () => {
+  const d = make({ library_id: "substation", project: "P" });
+  d.register_rows.push({ document_number: "", document_title: "Second HSE plan", document_type: "Plan", discipline: "Health and safety", review_class: "A - approval", planned_issue_date: "Before mobilisation" });
+  refreshRegister(d);
+  assert.equal(d.register_rows.find(r => r.document_title === "Second HSE plan").document_number, "PRJ-ORG-HS-PLN-0002");
+  assert.equal(d.register_summary.reduce((a, s) => a + s.total, 0), 5); assert.ok(d.release_gates.some(g => g.startsWith("Mobilisation gate: 2")));
 });
 test("every project type in the form is unique", () => {
   const ids = DC_PACKS.flatMap(([, p]) => p.map(x => x[0]));
