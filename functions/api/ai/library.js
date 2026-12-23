@@ -32,7 +32,10 @@ export const LIBRARY_IDS = {
   "Valve / instrument maintenance": "valve_maintenance",
   "Rotating equipment (pumps, compressors, motors)": "rotating_equipment",
   "Concrete / civil works": "civil_concrete",
-  "Workshop fabrication (welding, machining)": "workshop_fabrication"
+  "Workshop fabrication (welding, machining)": "workshop_fabrication",
+  "Pipe installation / fit-up / welding": "pipe_installation",
+  "Radiography / NDT": "radiography",
+  "Demolition / dismantling": "demolition"
 };
 export async function getMaster(env, id) {
   if (!id || !/^[a-z_]{3,40}$/.test(id)) return null;
