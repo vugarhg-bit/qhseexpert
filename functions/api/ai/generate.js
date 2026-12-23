@@ -67,7 +67,6 @@ const TEMPLATE_SOURCE_BASIS = {
   {source:"QHSEExpert internal library — HSE-HCL-14-01 Workplace HSE Inspection Checklist",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-HCL-14-01-Workplace-HSE-Inspection-Checklist-preview.pdf",use:"Field verification prompts for workplace conditions and implementation of controls."}
  ],
  method_statement:[
-  {source:"Shell Eastern Petroleum HS236OP Method Statement Template (publicly indexed third-party copy)",url:"https://www.scribd.com/document/452863388/HS236OP-Rev-4-Appendix-3-Method-Statement-template",use:"Operator-style approvals, activity objective/scope, preparation, tools/equipment, sequence and drawings."},
   {source:"Alcumus SafeContractor Guidance Note 11 — Gas Work Method Statement, Appendix 2",url:"https://www.safecontractor.com/wp-content/uploads/Guidance-Note-11-Gas-Work-Method-Statement.pdf",use:"Public blank template: accountable person, deviations, access, environment, emergency, competence, PPE, plant, materials, sequence, stage checks and clearance."},
   {source:"QHSEExpert internal library — HSE-P-03 Safe System of Work Procedure",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-P-03-Safe-System-of-Work-Procedure-sample.pdf",use:"Primary internal baseline for planning, authorisation, safe execution, supervision and close-out interfaces."},
   {source:"QHSEExpert internal library — HSE-P-02 Hazard Identification and Risk Assessment Procedure",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-P-02-Hazard-Identification-and-Risk-Assessment-Procedure-sample.pdf",use:"Linked RA/JSA reference only; preserve separate RA and Method Statement deliverables."},
@@ -127,6 +126,17 @@ export async function onRequestPost({ request, env }) {
       return json({ error: "Only organisation administrators and QHSE specialists can generate documents." }, 403);
     const writable = await supabase(base + "/rest/v1/rpc/org_is_writable", token, env.SUPABASE_ANON_KEY, "POST", { org: orgId });
     if (writable !== true) return json({ error: "This organisation's workspace is read-only or its subscription is inactive. Update the subscription before generating documents." }, 402);
+    // Usage limits (cost and abuse protection): per organisation per day and per user per hour.
+    const dayLimit = Math.max(1, parseInt(env.AI_DAILY_ORG_LIMIT, 10) || 30);
+    const hourLimit = Math.max(1, parseInt(env.AI_HOURLY_USER_LIMIT, 10) || 8);
+    const since = h => encodeURIComponent(new Date(Date.now() - h * 3600e3).toISOString());
+    const evt = "/rest/v1/ai_document_audit_events?select=id&event_type=eq.ai_draft_generated&organization_id=eq." + encodeURIComponent(orgId);
+    const orgUsed = await supabase(base + evt + "&created_at=gte." + since(24) + "&limit=" + (dayLimit + 1), token, env.SUPABASE_ANON_KEY);
+    if (Array.isArray(orgUsed) && orgUsed.length >= dayLimit)
+      return json({ status: "error", error: "The daily document generation limit for this organisation (" + dayLimit + ") has been reached. Please try again tomorrow or contact QHSE Expert to raise the limit." }, 429);
+    const userUsed = await supabase(base + evt + "&actor_id=eq." + encodeURIComponent(profile.id) + "&created_at=gte." + since(1) + "&limit=" + (hourLimit + 1), token, env.SUPABASE_ANON_KEY);
+    if (Array.isArray(userUsed) && userUsed.length >= hourLimit)
+      return json({ status: "error", error: "Too many documents generated in the last hour (limit " + hourLimit + "). Please wait before generating more." }, 429);
     const gaps = missingFields(type, intake);
     if (gaps.length) {
       const labels = { task:"Exact task and scope / register purpose", project:"Project / client", location:"Worksite and project location", work_steps:"Actual step-by-step work sequence", people:"Workforce, roles and competence", equipment:"Plant, tools, materials and substances", conditions:"Site conditions, interfaces and SIMOPS", emergency:"Emergency and rescue arrangements", risk_matrix:"Company-approved risk matrix and acceptance criteria", permits:"Required permits, isolations and authorisations", document_categories:"Document types and disciplines to be controlled", document_numbering:"Approved document numbering convention", revision_scheme:"Revision and status coding convention", approval_workflow:"Originator, checker and approver workflow", document_statuses:"Client-approved document statuses", distribution_rules:"Distribution, transmittal and controlled-copy rules", register_rows:"List of document titles/deliverables to include, one per line" };
