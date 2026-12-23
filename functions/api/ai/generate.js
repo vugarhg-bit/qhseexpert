@@ -163,13 +163,13 @@ export async function onRequestPost({ request, env }) {
     if (!memberships?.length) return json({ error: "You do not have access to this organisation." }, 403);
     if (!["admin", "specialist"].includes(memberships[0].role))
       return json({ error: "Only organisation administrators and QHSE specialists can generate documents." }, 403);
-    const writable = await supabase(base + "/rest/v1/rpc/org_is_writable", token, env.SUPABASE_ANON_KEY, "POST", { org: orgId });
-    if (writable !== true) return json({ error: "This organisation's workspace is read-only or its subscription is inactive. Update the subscription before generating documents." }, 402);
     const planInfo = await planUsage(base, token, env.SUPABASE_ANON_KEY, orgId);
     // Paid service: refused here for Free and Standard, whatever the page sends.
     if (type === "document_review" && !planInfo.premium) return json({ status: "error", pro_only: true, plan: planInfo, error: PRO_ONLY }, 403);
     if (planInfo.used >= planInfo.limit)
       return json({ status: "error", plan: planInfo, error: planInfo.plan === "free" ? "The free plan includes 1 document. Choose Standard (20 documents/month) or Pro (30 documents/month, advanced engine) to continue." : "The " + planInfo.label + " plan allows " + planInfo.limit + " documents " + (planInfo.period === "month" ? "per month" : "in total") + " and the limit has been reached. Upgrade your plan or contact QHSE Expert for an extra document pack." }, 402);
+    const writable = await supabase(base + "/rest/v1/rpc/ai_org_is_writable", token, env.SUPABASE_ANON_KEY, "POST", { org: orgId });
+    if (writable !== true) return json({ error: "This organisation's workspace is read-only or its subscription is inactive. Update the subscription before generating documents." }, 402);
     const useClaude = planInfo.premium && !!env.ANTHROPIC_API_KEY;
     // Usage limits (cost and abuse protection): per organisation per day and per user per hour.
     const dayLimit = Math.max(1, parseInt(env.AI_DAILY_ORG_LIMIT, 10) || 30);
