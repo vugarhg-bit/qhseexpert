@@ -94,7 +94,10 @@ function safeText(v, max = 6000) { return str(v).slice(0, max); }
 export const AI_PLANS = {
   free: { limit: 1, period: "lifetime", premium: false, label: "Free", engine: "QHSE Expert AI Agent" },
   standard: { limit: 20, period: "month", premium: false, label: "Standard", engine: "QHSE Expert AI Agent" },
-  pro: { limit: 30, period: "month", premium: true, label: "Pro", engine: "QHSE Expert AI Pro \u00b7 Claude" }
+  pro15: { limit: 15, period: "month", premium: true, label: "Pro 15", engine: "QHSE Expert AI Pro \u00b7 Claude" },
+  pro: { limit: 30, period: "month", premium: true, label: "Pro 30", engine: "QHSE Expert AI Pro \u00b7 Claude" },
+  pro50: { limit: 50, period: "month", premium: true, label: "Pro 50", engine: "QHSE Expert AI Pro \u00b7 Claude" },
+  pro100: { limit: 100, period: "month", premium: true, label: "Pro 100", engine: "QHSE Expert AI Pro \u00b7 Claude" }
 };
 export async function planUsage(base, token, anon, orgId) {
   const rows = await supabase(base + "/rest/v1/ai_org_plans?select=plan,extra_documents&organization_id=eq." + encodeURIComponent(orgId), token, anon);
