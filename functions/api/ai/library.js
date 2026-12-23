@@ -94,6 +94,16 @@ export const LIBRARY_IDS = {
   "Vehicle workshop maintenance": "vehicle_workshop_maintenance",
   "Sewer / drain maintenance": "sewer_drain_maintenance",
   "Land surveying / geotechnical fieldwork": "land_surveying_fieldwork",
+  "Concrete pumping and placing": "concrete_pumping",
+  "Scaffold inspection / tagging": "scaffold_inspection",
+  "Internal tank / steelwork coating": "painting_tanks_coating",
+  "Hot tapping (live pipeline connection)": "hot_tapping",
+  "Cooling tower / boiler water dosing": "chemical_dosing_cooling",
+  "Data centre / server room work": "data_centre_work",
+  "Working near live traffic": "working_near_live_traffic",
+  "Tunnelling / shotcrete works": "shotcrete_tunnel",
+  "Welding inspection / NDT (non-radiographic)": "welding_inspection_ndt",
+  "Site safety inspection / audit": "workplace_inspection_audit",
 };
 export async function getMaster(env, id) {
   if (!id || !/^[a-z_]{3,40}$/.test(id)) return null;
