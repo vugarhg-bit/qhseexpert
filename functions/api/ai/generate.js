@@ -87,8 +87,8 @@ const TEMPLATE_SOURCE_BASIS = {
   {source:"QHSEExpert internal library — QMS-REG-01 Register of Forms and Records",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/QMS-REG-01-Annex-C-Register-of-Forms-and-Records-preview.pdf",use:"Internal controlled forms/records catalogue reference for document classification and traceability."}
  ]
 };
-function missingFields(type, intake) {
-  return REQUIRED[type].filter(k => !str(intake[k]) || str(intake[k]).length < 3);
+function missingFields(type, intake, lenient = false) {
+  return (lenient && type === "method_statement" ? REQUIRED.risk_assessment : REQUIRED[type]).filter(k => !str(intake[k]) || str(intake[k]).length < 3);
 }
 function safeText(v, max = 6000) { return str(v).slice(0, max); }
 export const AI_PLANS = {
@@ -158,7 +158,7 @@ export async function onRequestPost({ request, env }) {
     const userUsed = await supabase(base + evt + "&actor_id=eq." + encodeURIComponent(profile.id) + "&created_at=gte." + since(1) + "&limit=" + (hourLimit + 1), token, env.SUPABASE_ANON_KEY);
     if (Array.isArray(userUsed) && userUsed.length >= hourLimit)
       return json({ status: "error", error: "Too many documents generated in the last hour (limit " + hourLimit + "). Please wait before generating more." }, 429);
-    const gaps = missingFields(type, intake);
+    const gaps = missingFields(type, intake, !useClaude && !!str(intake.library_id));
     if (gaps.length) {
       const labels = { task:"Exact task and scope / register purpose", project:"Project / client", location:"Worksite and project location", work_steps:"Actual step-by-step work sequence", people:"Workforce, roles and competence", equipment:"Plant, tools, materials and substances", conditions:"Site conditions, interfaces and SIMOPS", emergency:"Emergency and rescue arrangements", risk_matrix:"Company-approved risk matrix and acceptance criteria", permits:"Required permits, isolations and authorisations", document_categories:"Document types and disciplines to be controlled", document_numbering:"Approved document numbering convention", revision_scheme:"Revision and status coding convention", approval_workflow:"Originator, checker and approver workflow", document_statuses:"Client-approved document statuses", distribution_rules:"Distribution, transmittal and controlled-copy rules", register_rows:"List of document titles/deliverables to include, one per line" };
       const questions = gaps.map(key => ({ field: key, question: (labels[key] || key) + " — please provide the actual information, or state 'not confirmed'." }));
