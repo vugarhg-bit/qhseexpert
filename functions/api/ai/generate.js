@@ -1,4 +1,4 @@
-import { getMaster, masterForSteps, masterForGeneral, assembleStep, conditionRows, buildGeneral } from "./library.js";
+import { getMaster, masterForSteps, masterForGeneral, assembleStep, conditionRows, buildGeneral, buildMethodStatement } from "./library.js";
 const JSON_HEADERS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
 const MAX_BODY = 96_000;
@@ -293,11 +293,11 @@ export async function onRequestPost({ request, env }) {
     const t0 = Date.now();
     // Risk assessments are generated in parallel: one call for the general sections and one call per work step,
     // which is much faster than one very long call and keeps every call far below the output limit.
-    const stepList = type === "risk_assessment" ? String(safeIntake.work_steps || "").split(/\s*;\s*|\n+/).map(x => x.replace(/^\s*\d+[.)-]?\s*/, "").trim()).filter(Boolean) : [];
-    const master = type === "risk_assessment" ? await getMaster(env, safeIntake.library_id) : null;
+    const stepList = (type === "risk_assessment" || type === "method_statement") ? String(safeIntake.work_steps || "").split(/\s*;\s*|\n+/).map(x => x.replace(/^\s*\d+[.)-]?\s*/, "").trim()).filter(Boolean) : [];
+    const master = (type === "risk_assessment" || type === "method_statement") ? await getMaster(env, safeIntake.library_id) : null;
     let first = null, generationMode = "single", codeSteps = 0;
     // Code-only path: when the library covers every step, the whole document is assembled without a model call.
-    if (master && !useClaude && stepList.length >= 2 && stepList.length <= 12) {
+    if (master && type === "risk_assessment" && !useClaude && stepList.length >= 2 && stepList.length <= 12) {
       const usedHz = new Set(); const libRows = stepList.map((st, i) => assembleStep(master, st, usedHz, { i, n: stepList.length }));
       if (libRows.every(r => r && r.length >= 3)) {
         const rows = libRows.flat();
@@ -307,6 +307,13 @@ export async function onRequestPost({ request, env }) {
         doc.hazard_scenarios = rows;
         first = { outputText: JSON.stringify(doc), model: "QHSE Expert library (rule-based)" };
         generationMode = "library_" + stepList.length + "_steps";
+      }
+    }
+    if (master && type === "method_statement" && !useClaude && stepList.length >= 2 && stepList.length <= 12) {
+      const usedMs = new Set(); const msRows = stepList.map((st, i) => assembleStep(master, st, usedMs, { i, n: stepList.length }));
+      if (msRows.every(r => r && r.length >= 3)) {
+        first = { outputText: JSON.stringify(buildMethodStatement(master, safeIntake, stepList, msRows)), model: "QHSE Expert library (rule-based)" };
+        generationMode = "library_ms_" + stepList.length + "_steps";
       }
     }
     if (!first && type === "risk_assessment" && stepList.length >= 2 && stepList.length <= 12) {

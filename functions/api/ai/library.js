@@ -252,3 +252,71 @@ export function buildGeneral(m, intake, stepList) {
     references_and_basis: m.references && m.references.length ? m.references : ["IOGP Life-Saving Rules (public version)", "ISO 45001", "UK HSE: Five steps to risk assessment"]
   };
 }
+
+// Method statement assembled in code from the same expert library (no model call).
+const low1 = s => { s = String(s || "").trim(); return s ? s[0].toLowerCase() + s.slice(1) : s; };
+const strip = s => String(s || "").replace(/^(Elimination|Substitution|Engineering|Administrative|PPE):\s*/i, "").trim();
+export function buildMethodStatement(m, intake, stepList, stepRows) {
+  const task = String(intake.task || m.title || "Work activity").trim(), loc = String(intake.location || "").trim();
+  const permits = String(intake.permits || "").split(/\s*[;,]\s*/).filter(Boolean);
+  const equipment = String(intake.equipment || "").trim();
+  const crew = String(intake.people || "").replace(/^a crew of [^;]*;?\s*/i, "").trim();
+  const ra = buildGeneral(m, intake, stepList);
+  const pr = m.profile || {};
+  const holdsAll = (pr.hold_points || []).map(h => h);
+  const seq = stepList.map((st, i) => {
+    const rows = stepRows[i] || [];
+    const top = rows.slice().sort((a, b) => (b.initial_likelihood * b.initial_severity) - (a.initial_likelihood * a.initial_severity));
+    const ctl = [];
+    for (const r of top) for (const c of (r.additional_controls || [])) { const t = strip(c); if (t && !ctl.some(x => x.toLowerCase() === t.toLowerCase())) ctl.push(t); }
+    const prep = ctl.filter(c => /^(permit|isolat|brief|inspect|check|verify|confirm|obtain|survey|plan|structural survey|refurbishment|gas test|pre-|competent|work permit|lift plan)/i.test(c) || /\b(permit|certificate|survey|briefing|gas test)\b/i.test(c.slice(0, 60))).slice(0, 3);
+    const doing = ctl.filter(c => !prep.includes(c)).slice(0, 4);
+    const owners = {}; for (const r of top) { const o = r.control_owner || "Supervisor"; owners[o] = (owners[o] || 0) + 1; }
+    const role = Object.entries(owners).sort((a, b) => b[1] - a[1])[0]?.[0] || "Supervisor";
+    const holds = [...new Set(top.map(r => String(r.action_due || "")).filter(d => /hold point/i.test(d)))];
+    const holdText = top.filter(r => /hold point/i.test(String(r.action_due || ""))).slice(0, 2).map(r => "Hold point: " + String(r.hazard_category || "").replace(/^[^-]*-\s*/, "").toLowerCase() + " controls verified before continuing");
+    const ver = [...new Set(top.map(r => r.verification).filter(Boolean))].slice(0, 3).join("; ") || "Supervisor inspection";
+    const sent = c => { c = c[0].toUpperCase() + c.slice(1); return /[.!?]$/.test(c) ? c : c + "."; };
+    const method = "Scope of this step: " + st + ". " +
+      (prep.length ? "Before starting: " + prep.map(sent).join(" ") + " " : "") +
+      (doing.length ? "Carry out the step as follows: " + doing.map(sent).join(" ") + " " : "") +
+      "Stop work and report to the supervisor if the conditions, equipment or scope differ from this method statement.";
+    return {
+      step: st, method, responsible_role: role,
+      resources: [...(equipment ? [equipment] : []), ...(ra.ppe_schedule || []).slice(0, 3)],
+      prerequisites: prep.length ? prep.map(c => c[0].toUpperCase() + c.slice(1)) : ["Pre-job briefing held and the crew has read the risk assessment"],
+      permits_isolations: permits.length ? permits : ["Permit and isolation requirements to be confirmed before work"],
+      hazards_controls: top.slice(0, 3).map(r => String(r.hazard_category || "") + ": " + strip((r.additional_controls || [])[0] || (r.existing_controls || [])[0] || "")),
+      hold_points: holdText.length ? holdText : (i === 0 && holdsAll.length ? [holdsAll[0]] : []),
+      verification: ver
+    };
+  });
+  return {
+    title: "Method Statement - " + task,
+    purpose_scope: "This method statement describes how " + task.toLowerCase() + (loc ? " at " + loc : "") + " will be carried out safely, in " + stepList.length + " steps. It applies to all personnel involved and is read together with the risk assessment and the work permit.",
+    responsibilities: [
+      "Work Supervisor: leads the work, holds the pre-job briefing, checks controls at each step and stops work when conditions change",
+      "Permit Issuer / Area Authority: issues and controls the permit and isolations and confirms the area is safe to start",
+      "Crew members: work to this method statement, use the specified PPE and equipment and stop work when unsafe",
+      "QHSE Representative: checks that the method is followed, audits controls and records deviations",
+      ...(crew ? ["Crew and competence as supplied: " + crew] : [])
+    ],
+    resources: [...(equipment ? ["Equipment as supplied: " + equipment] : ["Equipment list to be confirmed by the supervisor"]), ...(ra.ppe_schedule || []).map(p => "PPE: " + p)],
+    prerequisites: [...(ra.competence_and_training || []).map(c => "Competence: " + c), "Pre-job briefing completed and signed by every crew member", "Area inspected and hazards in the work area identified", "Risk assessment reviewed and understood by the crew"],
+    permits_isolations: permits.length ? permits : ["Permit and isolation requirements not supplied; confirm with the area authority before work"],
+    work_sequence: seq,
+    hold_points: [...(pr.hold_points || []), "Work does not continue past a hold point until the competent person has signed it off"],
+    hazards_controls: (m.hazards || []).slice(0, 8).map(h => (h.category || "") + ": " + strip((h.controls || [])[0] || "")),
+    emergency: (ra.emergency_arrangements || []).join("; "),
+    handover: ["Work area inspected, cleaned and left safe", "Permits closed and isolations removed or handed over", "Equipment and tools returned and recorded", "Waste removed and spills reported", "Handover recorded and signed by the supervisor"],
+    life_saving_rules_screen: ra.life_saving_rules_screen || [],
+    process_safety_barriers: ra.process_safety_considerations || [],
+    simops_controls: ra.simops_interfaces || [],
+    environmental_controls: ra.environmental_controls || [],
+    stop_work_triggers: ra.stop_work_triggers || [],
+    references_and_basis: ra.references_and_basis || [],
+    assumptions: ra.assumptions || [],
+    missing_information: ra.missing_information || [],
+    review_checks: ra.review_checks || []
+  };
+}
