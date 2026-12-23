@@ -268,8 +268,8 @@ export function buildMethodStatement(m, intake, stepList, stepRows) {
     const rows = stepRows[i] || [];
     const top = rows.slice().sort((a, b) => (b.initial_likelihood * b.initial_severity) - (a.initial_likelihood * a.initial_severity));
     const ctl = [];
-    for (const r of top) for (const c of (r.additional_controls || [])) { const t = strip(c); if (t && !ctl.some(x => x.toLowerCase() === t.toLowerCase())) ctl.push(t); }
-    const prep = ctl.filter(c => /^(permit|isolat|brief|inspect|check|verify|confirm|obtain|survey|plan|structural survey|refurbishment|gas test|pre-|competent|work permit|lift plan)/i.test(c) || /\b(permit|certificate|survey|briefing|gas test)\b/i.test(c.slice(0, 60))).slice(0, 3);
+    for (const r of top) for (const c of (r.additional_controls || [])) { const t = strip(c); if (t && !/this hazard|shifts and breaks|fatigue|unfit, unwell/i.test(t) && !ctl.some(x => x.toLowerCase() === t.toLowerCase())) ctl.push(t); }
+    const prep = ctl.filter(c => /^(permit|isolat|brief|inspect|check|verify|confirm|obtain|survey|structural survey|refurbishment|gas test|pre-|competent|work permit|lift plan)/i.test(c) || /\b(permit|certificate|survey|briefing|gas test)\b/i.test(c.slice(0, 60))).slice(0, 3);
     const doing = ctl.filter(c => !prep.includes(c)).slice(0, 4);
     const owners = {}; for (const r of top) { const o = r.control_owner || "Supervisor"; owners[o] = (owners[o] || 0) + 1; }
     const role = Object.entries(owners).sort((a, b) => b[1] - a[1])[0]?.[0] || "Supervisor";
