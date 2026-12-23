@@ -6,7 +6,7 @@ import { templateFromMaster, buildMsDocument, pickMsTemplate } from "../../funct
 import { MS_STAGES, MS_ONLY } from "../app/ms-stages.js";
 import { methodTables, register, columnWidths, methodClientRows, rebalanceEqualColumns } from "../app/export-layout.js";
 
-const intake = { task: "Replace a pipe flange gasket", location: "Unit 3 pipe rack", work_steps: "Isolate and drain the line\nBreak the flange joint\nFit the new gasket and bolt up" };
+const intake = { work_confirmed: "yes", task: "Replace a pipe flange gasket", location: "Unit 3 pipe rack", work_steps: "Isolate and drain the line\nBreak the flange joint\nFit the new gasket and bolt up" };
 const row = st => ({ step: st, method: "The crew completes " + st + " in a controlled order.\n1. Confirm the permit is valid at the work point.\n2. Prove the line is at zero pressure at the gauge.\n3. Loosen the bolts on the far side first.\n4. Record the result.", acceptance: "Gauge reads zero and the certificate is signed.", responsible_role: "Pipe fitter", resources: ["Torque wrench"], prerequisites: ["Permit valid"], permits_isolations: ["Isolation certificate"], hazards_controls: ["Residual pressure (line contents): double block and bleed; gauge check; stand clear", "Dropped tools (work above ground): tool lanyards; barrier below; hard hats"], hold_points: ["Zero pressure confirmed by the Permit Issuer"], verification: "Signed isolation certificate" });
 
 function setup(plan, claude) {

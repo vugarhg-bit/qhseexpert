@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { onRequestPost } from "../../functions/api/ai/generate.js";
 
-const intake = { task: "Pipe flange replacement", project: "North Field Platform Upgrade Project, client Example Oil", location: "Platform deck", work_steps: "Isolate line; Remove flange", people: "2 fitters", equipment: "Torque wrench", conditions: "Daylight", emergency: "Muster A", risk_matrix: "5x5 company matrix" };
+const intake = { work_confirmed: "yes", task: "Pipe flange replacement", project: "North Field Platform Upgrade Project, client Example Oil", location: "Platform deck", work_steps: "Isolate line; Remove flange", people: "2 fitters", equipment: "Torque wrench", conditions: "Daylight", emergency: "Muster A", risk_matrix: "5x5 company matrix" };
 const scen = (step, ctl) => ({ work_step: step, hazard_category: "Energy", hazard_source: "Residual pressure", exposure_mechanism: "Release on flange break", persons_exposed: ["Fitter"], potential_consequences: ["Injury"], existing_controls: ["None confirmed"], initial_risk: "pending", additional_controls: [ctl], control_owner: "Supervisor", action_due: "Before work", verification: "PTW check", residual_risk: "pending" });
 const base = { title: "RA", scope: "Flange replacement", risk_matrix: "5x5", work_steps: [{ step: "Isolate line" }, { step: "Remove flange" }], assumptions: ["a"], missing_information: [], review_checks: ["r"], life_saving_rules_screen: ["x"], process_safety_considerations: ["x"], simops_interfaces: ["x"], environmental_controls: ["x"], stop_work_triggers: ["x"], references_and_basis: ["x"] };
 const weak = { ...base, hazard_scenarios: [scen("Isolate line", "be careful"), scen("Remove flange", "use PPE"), scen("Remove flange", "toolbox talk")] };
@@ -57,7 +57,7 @@ test("risk assessment needs only task, site and steps; standard matrix and RA-00
   globalThis.fetch = async url => { url = String(url); const ok = b => new Response(JSON.stringify(b)); if (url.includes("/auth/v1/user")) return ok({ id: "u1" }); if (url.includes("/memberships")) return ok([{ role: "admin" }]); if (url.includes("org_is_writable")) return ok(true); if (url.includes("select=id&event_type")) return ok([]); return ok([{ id: "d1" }]); };
   let sent = "";
   const env = { SUPABASE_URL: "https://x.supabase.co", SUPABASE_ANON_KEY: "k", AI: { run: async (m, a) => { sent = JSON.stringify(a); return { response: JSON.stringify(good) }; } } };
-  const small = { task: "Pipe flange replacement", location: "Platform deck", work_steps: "Isolate line; Remove flange" };
+  const small = { work_confirmed: "yes", task: "Pipe flange replacement", location: "Platform deck", work_steps: "Isolate line; Remove flange" };
   const req = new Request("https://qhseexpert.com/api/ai/generate", { method: "POST", headers: { authorization: "Bearer t", origin: "https://qhseexpert.com" }, body: JSON.stringify({ document_type: "risk_assessment", organization_id: "o1", intake: small }) });
   const body = await (await onRequestPost({ request: req, env })).json();
   assert.notEqual(body.status, "needs_clarification");

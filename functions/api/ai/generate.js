@@ -1,4 +1,5 @@
 import { getMaster, masterForSteps, masterForGeneral, assembleStep, conditionRows, buildGeneral } from "./library.js";
+import { checkWork, SPECIALIST } from "./work-match.js";
 import { getMsLibrary, pickMsTemplate, templateFromMaster, buildMsDocument, finaliseMs } from "./ms-library.js";
 import { getAuditLibrary, buildAudit, auditChunks, standardsOf } from "./audit-library.js";
 import { reviewDocument, REVIEW_MAX_BODY, PRO_ONLY } from "./review.js";
@@ -198,6 +199,14 @@ export async function onRequestPost({ request, env }) {
       const questions = gaps.map(key => ({ field: key, question: (labels[key] || key) + " — please provide the actual information, or state 'not confirmed'." }));
       return json({ status: "needs_clarification", missing_fields: gaps, questions, message: "The information is not yet sufficient for a responsible document draft. Please answer the questions; unknown site facts will not be assumed." });
     }
+    // The written task and steps must belong to the chosen type of work; otherwise ask instead of filling a wrong template.
+    if (type === "risk_assessment" || type === "method_statement") {
+      const id = str(intake.library_id), steps = str(intake.work_steps).split(/\s*;\s*|\n+/).map(x => x.replace(/^\s*\d+[.)-]?\s*/, "").trim()).filter(Boolean);
+      const m = id ? await getMaster(env, id) : null, t = id ? (await getMsLibrary(env))?.[id] : null;
+      const known = [...(m?.steps || []).map(x => typeof x === "object" ? x.step : x), ...(m?.hazards || []).flatMap(h => [h.source, h.mechanism]), ...(t?.stages || []).flatMap(x => [x.title, ...x.actions])].join(" ");
+      const ask = checkWork({ task: str(intake.task), steps, id, confirmed: str(intake.work_confirmed) === "yes", known });
+      if (ask) return json({ status: "choose_work", ...ask, questions: [] });
+    }
     const template = intake.custom_template && typeof intake.custom_template === "object" ? intake.custom_template : {};
     const STANDARD_MATRIX = "Standard 5x5 matrix (ISO 31000 / UK HSE practice): Likelihood 1 rare, 2 unlikely, 3 possible, 4 likely, 5 almost certain; Severity 1 minor, 2 moderate, 3 serious, 4 major, 5 catastrophic. Rating = L x S: 1-4 Low (acceptable with monitoring), 5-9 Medium (reduce as far as reasonably practicable), 10-16 High (senior approval and added controls before work), 17-25 Intolerable (do not start). Used because no company matrix was supplied.";
     if (type === "risk_assessment") for (const k of ["risk_matrix"]) if (!str(intake[k]) || str(intake[k]).length < 3) intake[k] = STANDARD_MATRIX;
@@ -351,7 +360,7 @@ export async function onRequestPost({ request, env }) {
       }
     }
     // Method statements: the template for the type of work, with short hazard notes only for client forms that have a hazard column.
-    const msTemplate = type === "method_statement" ? pickMsTemplate(await getMsLibrary(env), safeIntake) || templateFromMaster(master) : null;
+    const msTemplate = type === "method_statement" && str(safeIntake.library_id) ? pickMsTemplate(await getMsLibrary(env), safeIntake) || templateFromMaster(master) : null;
     let msDraft = null;
     if (msTemplate && stepList.length >= 2 && stepList.length <= 12) {
       const used = new Set(), notes = master ? stepList.map((st, i) => (assembleStep(master, st, used, { i, n: stepList.length }) || []).slice(0, 3).map(r => String(r.hazard_category || "").replace(/^[^-]*-\s*/, "") + ": " + (r.additional_controls || []).slice(0, 2).map(c => String(c).replace(/^(Elimination|Substitution|Engineering|Administrative|PPE):\s*/i, "")).join("; "))) : null;
@@ -670,6 +679,10 @@ export async function onRequestPost({ request, env }) {
           if (revisedIssues.length <= issues.length) { document = revised; issues = revisedIssues; model = second.model; repair_pass = revisedIssues.length ? "improved" : "resolved"; } else repair_pass = "rejected";
         } catch { repair_pass = "unparseable"; }
       }
+    }
+    if ((type === "risk_assessment" && !master) || (type === "method_statement" && !msTemplate)) {
+      const note = "There is no reviewed template for this type of work. The text was drafted by AI from your task and steps only: a person who knows this work must check every line before use";
+      document.missing_information = [note, ...(SPECIALIST.test(str(safeIntake.task) + " " + str(safeIntake.work_steps)) ? ["This work needs a licensed specialist and its own approved plan; this draft does not replace them"] : []), ...(document.missing_information || [])];
     }
     if (type === "method_statement") finaliseMs(document, templateId, safeIntake);
     if (issues.length) return json({ status:"incomplete", quality_issues:[...new Set(issues)], document, message:"The generated content did not pass the completeness gate. Do not issue it; resolve the flagged sections and regenerate or review them." });
