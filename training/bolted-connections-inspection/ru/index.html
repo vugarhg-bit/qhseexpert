@@ -42,6 +42,7 @@ main.app{max-width:1200px;margin:auto;padding:28px 16px 60px}
 .box{background:#fff;border-radius:14px;padding:26px;box-shadow:0 6px 24px rgba(8,27,51,.08)}
 .box h2{font:800 28px Archivo,Inter,sans-serif;color:var(--deep);margin:0 0 10px}
 .field{display:grid;gap:6px;margin:12px 0}.field input{font:16px Inter,sans-serif;padding:11px 12px;border:1px solid var(--line);border-radius:8px}
+[hidden]{display:none!important}
 .btn{display:inline-block;font:700 16px Inter,sans-serif;border:0;border-radius:8px;padding:12px 22px;cursor:pointer;background:var(--grn);color:#fff;text-decoration:none}
 .btn.n{background:var(--navy)}
 .qcard{border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:14px 0}
@@ -257,6 +258,7 @@ window.qePay = function(a, ev){
   return false;
 };
 function finish(){
+  if (document.getElementById("submit").hidden) return;
   let score = 0;
   paper.forEach((q, n) => { const c = document.querySelector(`input[name=q${n}]:checked`); const ok = c && +c.value === q.a; if (ok) score++; const card = document.getElementById("qc" + n); card.classList.add(ok ? "ok" : "bad"); const w = card.querySelector(".why"); w.hidden = false; w.textContent = (ok ? "Верно. " : "Правильный ответ: " + q.o[q.a] + ". ") + q.why; card.querySelectorAll("input").forEach(i => i.disabled = true); });
   const pct = Math.round(score / NQ * 100), pass = pct >= PASS;
