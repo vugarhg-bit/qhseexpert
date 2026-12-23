@@ -143,19 +143,20 @@ export function buildGeneral(m, intake, stepList) {
   const mtx = String(intake.risk_matrix || "Standard 5x5");
   const flam = has(cond, /flammable|pressuri/) || m.id === "line_breaking" || m.id === "hot_work" || m.id === "pressure_test" || m.id === "tank_cleaning";
   const simopsOn = has(cond, /simops|simultaneous/);
+  const pr = m.profile || {};
   return {
     title: "Risk Assessment - " + task,
     scope: task + (loc ? " at " + loc : "") + ". Covers: " + stepList.join("; ") + ".",
-    activity_summary: "This assessment covers " + task.toLowerCase() + (loc ? " at " + loc : "") + ", carried out in " + stepList.length + " steps by " + (intake.people && intake.people.trim() ? intake.people.trim() : "the work crew") + (intake.equipment && intake.equipment.trim() ? " using " + intake.equipment.trim() : "") + ". Conditions identified: " + (intake.conditions && intake.conditions.trim() ? intake.conditions.trim() : "none declared") + ". Permits: " + (permits.trim() || "to be confirmed") + ". Controls follow the hierarchy of controls and every proposed rating is to be confirmed by the assessment team.",
+    activity_summary: "This assessment covers " + task.toLowerCase() + (loc ? " at " + loc : "") + ", carried out in " + stepList.length + " steps by " + (intake.people && intake.people.trim() ? intake.people.trim() : "the work crew") + (intake.equipment && intake.equipment.trim() ? " using " + intake.equipment.trim() : "") + ". Conditions identified: " + (intake.conditions && intake.conditions.trim() ? intake.conditions.trim() : "none declared") + ". Permits: " + (permits.trim() || "to be confirmed") + ". " + (pr.method ? pr.method + " " : "") + "Controls follow the hierarchy of controls and every proposed rating is to be confirmed by the assessment team.",
     work_steps: stepList.map(s => ({ step: s })),
     competence_and_training: m.competence || [],
     ppe_schedule: ppe,
     emergency_arrangements: emergencyList,
-    monitoring_and_review: ["Supervisor monitors controls throughout the task and records deviations", "Stop work and re-assess if conditions, crew or scope change", "Review this assessment after completion, after any incident or near miss, and at the next scheduled revision", "Lessons learned shared at the next toolbox talk"],
-    assumptions: ["Ratings and controls are proposed from an expert-reviewed base and adapted to the information supplied", "Equipment, crew and permits are as stated in the intake; anything marked 'to be confirmed' must be verified before issue"],
+    monitoring_and_review: [...(pr.monitoring || ["Supervisor monitors controls throughout the task and records deviations"]), ...(pr.hold_points ? ["Hold points: " + pr.hold_points.join("; ")] : []), "Stop work and re-assess if conditions, crew or scope change", "Review this assessment after completion, after any incident or near miss, and at the next scheduled revision", "Lessons learned shared at the next toolbox talk"],
+    assumptions: ["Ratings and controls are proposed from an expert-reviewed base and adapted to the information supplied", ...(pr.assumptions || []), "Equipment, crew and permits are as stated in the intake; anything marked 'to be confirmed' must be verified before issue"],
     missing_information: missing,
     risk_matrix: mtx,
-    review_checks: ["Competent person has reviewed every hazard and control against actual site conditions", "Isolation and permit details confirmed on site", "Crew briefed and signed on to the assessment", "Emergency arrangements verified at the work location"],
+    review_checks: ["Competent person has reviewed every hazard and control against actual site conditions", ...(pr.review_checks || ["Isolation and permit details confirmed on site"]), "Crew briefed and signed on to the assessment", "Emergency arrangements verified at the work location"],
     life_saving_rules_screen: m.life_saving_rules || [],
     process_safety_considerations: flam ? (m.process_safety || []) : (m.process_safety || []).slice(0, 2),
     simops_interfaces: simopsOn || (m.simops || []).length ? (m.simops || []) : ["No simultaneous operations declared; confirm with the area authority before work starts"],
