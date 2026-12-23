@@ -249,21 +249,26 @@ export async function onRequestPost({ request, env }) {
     if (useClaude) {
       try {
         const cm = env.ANTHROPIC_MODEL || "claude-sonnet-5-5";
+        // A cut answer is useless, so the limit is generous (only used tokens cost money) and a cut answer is repeated once with the highest limit.
+        for (const limit of [Math.max(20000, opts.claudeMax || 0), 40000]) {
         const r = await fetch("https://api.anthropic.com/v1/messages", {
           method: "POST",
           headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
-          body: JSON.stringify({ model: cm, max_tokens: opts.claudeMax || 32000, system: sys + " You must deliver the finished document by calling the emit_document tool exactly once, and write nothing else.", messages: [{ role: "user", content: usr }], tools: [{ name: "emit_document", description: "Return the finished document as structured data.", input_schema: sch }], tool_choice: { type: "auto" } })
+          body: JSON.stringify({ model: cm, max_tokens: limit, system: sys + " You must deliver the finished document by calling the emit_document tool exactly once, and write nothing else.", messages: [{ role: "user", content: usr }], tools: [{ name: "emit_document", description: "Return the finished document as structured data.", input_schema: sch }], tool_choice: { type: "auto" } })
         });
         if (r.ok) {
           const d = await r.json();
           if (d.usage) { usageTotals.calls++; usageTotals.input_tokens += d.usage.input_tokens || 0; usageTotals.output_tokens += d.usage.output_tokens || 0; usageTotals.cache_read_tokens += d.usage.cache_read_input_tokens || 0; }
           const block = (d.content || []).find(b => b.type === "tool_use");
           if (block?.input && d.stop_reason !== "max_tokens") return { outputText: JSON.stringify(block.input), model: cm };
+          if (d.stop_reason === "max_tokens" && limit < 40000) continue;
           claudeNote = "no tool output, stop_reason=" + d.stop_reason;
         } else {
           claudeNote = "HTTP " + r.status + " " + (await r.text()).slice(0, 300);
         }
         console.error("Claude call failed", claudeNote);
+        break;
+        }
       } catch (e) { claudeNote = "exception " + String(e?.message || e).slice(0, 200); console.error("Claude call exception", claudeNote); /* fall through to the standard engine */ }
     }
     if (env.AI) {
@@ -704,7 +709,8 @@ export async function onRequestPost({ request, env }) {
         organization_id:orgId,document_id:savedDoc.id,actor_id:profile.id,event_type:"ai_draft_generated",details:{document_type:type,model}
       });
     }
-    return json({ status: "draft_ready", open_items: document.missing_information.length, plan:{ ...planInfo, used: planInfo.used + 1 }, document_id:savedDoc?.id, revision:0, document, quality_issues:issues, message:"Draft saved. A competent person must review site-specific details and approve it before issue." });
+    const template_parts = useClaude && !!claudeNote;
+    return json({ status: "draft_ready", template_parts, open_items: document.missing_information.length, plan:{ ...planInfo, used: planInfo.used + 1 }, document_id:savedDoc?.id, revision:0, document, quality_issues:issues, message:"Draft saved. A competent person must review site-specific details and approve it before issue." });
   } catch (error) {
     return json({ error:error.message || "Unexpected server error." }, 500);
   }
