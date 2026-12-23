@@ -52,3 +52,15 @@ test("reasoning model Responses-API output is parsed", async () => {
   assert.match(used, /gpt-oss/);
   assert.equal(body.status, "draft_ready");
 });
+
+test("risk assessment needs only task, site and steps; standard matrix and RA-00 are defaults", async () => {
+  globalThis.fetch = async url => { url = String(url); const ok = b => new Response(JSON.stringify(b)); if (url.includes("/auth/v1/user")) return ok({ id: "u1" }); if (url.includes("/memberships")) return ok([{ role: "admin" }]); if (url.includes("org_is_writable")) return ok(true); if (url.includes("select=id&event_type")) return ok([]); return ok([{ id: "d1" }]); };
+  let sent = "";
+  const env = { SUPABASE_URL: "https://x.supabase.co", SUPABASE_ANON_KEY: "k", AI: { run: async (m, a) => { sent = JSON.stringify(a); return { response: JSON.stringify(good) }; } } };
+  const small = { task: "Pipe flange replacement", location: "Platform deck", work_steps: "Isolate line; Remove flange" };
+  const req = new Request("https://qhseexpert.com/api/ai/generate", { method: "POST", headers: { authorization: "Bearer t", origin: "https://qhseexpert.com" }, body: JSON.stringify({ document_type: "risk_assessment", organization_id: "o1", intake: small }) });
+  const body = await (await onRequestPost({ request: req, env })).json();
+  assert.notEqual(body.status, "needs_clarification");
+  assert.match(sent, /RA-00/);
+  assert.match(sent, /Standard 5x5 matrix/);
+});

@@ -3,12 +3,12 @@ const json = (body, status = 200) => new Response(JSON.stringify(body), { status
 const MAX_BODY = 96_000;
 const TYPES = new Set(["risk_assessment", "method_statement", "document_control"]);
 const REQUIRED = {
-  risk_assessment: ["task", "project", "location", "work_steps", "people", "equipment", "conditions", "emergency", "risk_matrix"],
+  risk_assessment: ["task", "location", "work_steps"],
   method_statement: ["task", "project", "location", "work_steps", "people", "equipment", "conditions", "permits", "emergency"],
   document_control: ["project", "task", "location", "document_categories", "document_numbering", "revision_scheme", "approval_workflow", "document_statuses", "distribution_rules", "register_rows"]
 };
 const CRITICAL = {
-  risk_assessment: ["task", "location", "work_steps", "people", "equipment", "conditions", "emergency", "risk_matrix"],
+  risk_assessment: ["task", "location", "work_steps"],
   method_statement: ["task", "location", "work_steps", "people", "equipment", "permits", "emergency"],
   document_control: ["project", "document_categories", "document_numbering", "revision_scheme", "approval_workflow", "document_statuses", "register_rows"]
 };
@@ -40,6 +40,7 @@ const INDUSTRY_STANDARD_PROFILE = {
 };
 const TEMPLATE_CONTRACTS = {
   risk_assessment: {
+    "RA-00": "STANDARD RISK ASSESSMENT (NEBOSH / UK HSE 5-STEP FORMAT) \u2014 the simplest, widely recognised layout. Header: activity, location, assessor, date, review date. Then one table with exactly these columns: Ref, Activity/step, Hazard, Who might be harmed and how, Controls already in place, Likelihood, Severity, Risk rating, Further action needed, Action by (role), Due, Residual risk. Plain language, short entries, 2-4 task-specific hazards per step, hierarchy of controls, no padding. Sections that do not apply (life-saving rules, process safety, SIMOPS, environmental, stop-work) still need a one-line reasoned entry or \"Not applicable \u2014 reason\". End with review/sign-off block.",
     "RA-01": "OIL & GAS TASK RISK ASSESSMENT REGISTER. Use document-control cover; scope/boundaries; workforce and affected persons; permits/certificates; one row per task step with activity, hazard/energy source, persons exposed, consequence, confirmed existing controls, initial risk from supplied matrix only, additional controls in hierarchy order, accountable owner, due date/hold point, verification, residual risk; then critical-control verification, applicable Life-Saving Rules screen, process safety, SIMOPS, environment, emergency/rescue, stop-work triggers, assumptions, missing data, review and approvals.",
     "RA-02": "CONTRACTOR JOB SAFETY ANALYSIS. Use a concise field JSA: job/site/permit identification; scope and team; tools/plant/PPE; pre-job and permit conditions; job-step table with step, hazard, who may be harmed, consequence, existing precautions, further precautions, responsible person, before/after risk using supplied matrix only, and sign-off; emergency/communications; briefing acknowledgement; review/change control. Expand high-consequence tasks rather than hiding complexity.",
     "RA-03": "DETAILED SIMOPS & PROCESS SAFETY RISK ASSESSMENT. Use document control, scope/battery limits, phases/interfaces, hazard identification by energy source, detailed risk register, critical-control/barrier verification, PTW/isolation and zero-energy verification, SIMOPS interface matrix, process-safety barrier status/impairment, task-specific lifting/confined-space/hot-work appendices where relevant, environmental aspects, emergency/rescue, hold points, field verification, change triggers, residual risk and approvals."
@@ -144,10 +145,12 @@ export async function onRequestPost({ request, env }) {
       return json({ status: "needs_clarification", missing_fields: gaps, questions, message: "The information is not yet sufficient for a responsible document draft. Please answer the questions; unknown site facts will not be assumed." });
     }
     const template = intake.custom_template && typeof intake.custom_template === "object" ? intake.custom_template : {};
+    const STANDARD_MATRIX = "Standard 5x5 matrix (ISO 31000 / UK HSE practice): Likelihood 1 rare, 2 unlikely, 3 possible, 4 likely, 5 almost certain; Severity 1 minor, 2 moderate, 3 serious, 4 major, 5 catastrophic. Rating = L x S: 1-4 Low (acceptable with monitoring), 5-9 Medium (reduce as far as reasonably practicable), 10-16 High (senior approval and added controls before work), 17-25 Intolerable (do not start). Used because no company matrix was supplied.";
+    if (type === "risk_assessment") for (const k of ["risk_matrix"]) if (!str(intake[k]) || str(intake[k]).length < 3) intake[k] = STANDARD_MATRIX;
     const templateText = safeText(template.content, 14000);
     const templateName = safeText(template.file_name, 180);
     const safeIntake = Object.fromEntries(Object.entries(intake).filter(([k,v]) => k !== "custom_template" && (typeof v === "string" || typeof v === "number" || typeof v === "boolean")).map(([k,v]) => [k, safeText(String(v), 6000)]));
-    const defaultTemplateId = { risk_assessment:"RA-01", method_statement:"MS-01", document_control:"DC-01" }[type];
+    const defaultTemplateId = { risk_assessment:"RA-00", method_statement:"MS-01", document_control:"DC-01" }[type];
     const templateId = safeText(safeIntake.document_template_id || defaultTemplateId, 20);
     const templateContract = TEMPLATE_CONTRACTS[type]?.[templateId];
     const templateSourceBasis = TEMPLATE_SOURCE_BASIS[type] || [];
