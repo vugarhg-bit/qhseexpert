@@ -185,6 +185,8 @@ const EQUIP = [
   [/impact protection|vehicle|beacon/i, ["drive"], "Transport and protection of the crew", "Suited to the load, road and speed; markings as the traffic rules", "Daily check of brakes, tyres, lights and load; documents in date"],
   [/control|sheaves|rollers|bellmouth|injector|power pack|hammer|jumbo|bolting rig|water tank|silos|batch tanks|cleaning ball|drain/i, [], "Main or auxiliary equipment for this work", "Capacity and rating as the approved plan or drawing", "Function test, certificate and connections checked before start"]
 ];
+// Standards named in the reviewed equipment list.
+export const standardsInEquipment = [...EXACT, ...EQUIP].map(e => e[3]).join("; ");
 const NOT_EQUIPMENT = /permit|\bplan\b|report|drawing|procedure|certificate$|register|checklist|check-?list|\blog|logs\b|schedule|paperwork|\bnotes?\b|method|ticket|programme|weather|data sheet|\bsds\b|sds for|analyst|contractor|person\b|crew$|banksman|^fire watch$|rest area|hot drinks|drinking water|sunscreen|site maps?|calculation|load chart|tracker|spoil heaps|\bpen\b|chair|desk|area$|classification|footrest|with certification$/i;
 const PPE = /^ppe\b|glove|goggle|helmet|clothing|face shield|coverall|apron|safety (shoes|glasses)|footwear|hearing protection|ear and dust|dust masks?|lifejacket|arc[- ](flash|rated)|respirator|seat ?belt|towels/i;
 const capital = s => { s = String(s || "").trim(); return s ? s[0].toUpperCase() + s.slice(1) : s; };

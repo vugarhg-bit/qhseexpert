@@ -41,7 +41,7 @@ test("Pro method statement is written by Claude, one call per step, in order", a
   assert.ok(body.document, JSON.stringify(body));
   assert.deepEqual(body.document.work_sequence.map(s => s.step), intake.work_steps.split("\n"));
   assert.equal(calls.filter(b => JSON.stringify(b).includes("STEP TASK")).length, 3);
-  assert.ok(calls.length <= 5, "calls: " + calls.length);
+  assert.ok(calls.length <= 7, "calls: " + calls.length);
   assert.match(body.document.work_sequence[0].method, /\n2\. /);
 });
 
