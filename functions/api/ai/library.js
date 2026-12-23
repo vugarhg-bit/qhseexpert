@@ -150,7 +150,7 @@ export function buildGeneral(m, intake, stepList) {
     missing.push("Emergency arrangements not confirmed in the intake: " + unconfirmed.join("; "));
   }
   if (!loc) missing.push("Site and work area not supplied");
-  if (!String(intake.people || "").trim()) missing.push("Crew names, roles and competence records not supplied");
+  if (!String(intake.people || "").replace(/^a crew of [^;]*;?\s*/i, "").trim()) missing.push("Crew names, roles and competence records not supplied");
   if (!permits.trim()) missing.push("Permit types and numbers not supplied");
   const mtx = String(intake.risk_matrix || "Standard 5x5");
   const flam = has(cond, /flammable|pressuri/) || m.id === "line_breaking" || m.id === "hot_work" || m.id === "pressure_test" || m.id === "tank_cleaning";
