@@ -676,7 +676,8 @@ export async function onRequestPost({ request, env }) {
     const title = safeText(document.title || safeIntake.task, 240);
     const saved = await supabase(base + "/rest/v1/ai_documents", token, env.SUPABASE_ANON_KEY, "POST", {
       organization_id:orgId, project_id:input.project_id || null, document_type:type, title,
-      status: document.missing_information.length ? "incomplete" : "draft",
+      // Open points belong to a normal draft; review stays blocked until they are resolved (see documents.js).
+      status: "draft",
       intake:{...safeIntake, ...(templateText ? {custom_template_file:templateName, custom_template_reference:templateText} : {})}, missing_information:document.missing_information,
       generated_content:document, rendered_text:JSON.stringify(document,null,2), created_by:profile.id,
       model_metadata:{model, expert_library: master ? master.id : dcLib && dcLib.packs[str(safeIntake.library_id)] ? safeIntake.library_id : audit?.profile ? audit.profile.id : null, schema_version:"1.9", industry_standard_profile:INDUSTRY_STANDARD_PROFILE.profile_id, document_format:safeIntake.document_format || "international", document_template_id:templateId, custom_template_file:templateName || null, generated_at:new Date().toISOString(), quality_issues:issues, repair_pass, hazard_expansion:expansion, generation_mode:generationMode, claude_fallback_reason:claudeNote, token_usage:usageTotals.calls ? usageTotals : null}
@@ -690,7 +691,7 @@ export async function onRequestPost({ request, env }) {
         organization_id:orgId,document_id:savedDoc.id,actor_id:profile.id,event_type:"ai_draft_generated",details:{document_type:type,model}
       });
     }
-    return json({ status: document.missing_information.length ? "incomplete" : "draft_ready", plan:{ ...planInfo, used: planInfo.used + 1 }, document_id:savedDoc?.id, revision:0, document, quality_issues:issues, message:"Draft saved. A competent person must review site-specific details and approve it before issue." });
+    return json({ status: "draft_ready", open_items: document.missing_information.length, plan:{ ...planInfo, used: planInfo.used + 1 }, document_id:savedDoc?.id, revision:0, document, quality_issues:issues, message:"Draft saved. A competent person must review site-specific details and approve it before issue." });
   } catch (error) {
     return json({ error:error.message || "Unexpected server error." }, 500);
   }
