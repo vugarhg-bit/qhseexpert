@@ -58,7 +58,7 @@ jobs:
               'document_register_table',
               'async function analyzeDocxTemplate',
               'METHOD_STATEMENT_HEADER_MAP',
-              'No.\",\"Work step\",\"Method / execution details\",\"Responsible role',
+              'from "./export-layout.js',
               'function fillClientRiskRegister',
               'fillClientRiskRegister(rendered,obj,customTemplateAnalysis,docType)',
               'data.custom_template_id=customTemplateId',
@@ -67,6 +67,9 @@ jobs:
           missing = [item for item in required if item not in app]
           if missing:
               raise SystemExit("AI template engine checks failed: " + ", ".join(missing))
+          layout = Path("ai/app/export-layout.js").read_text()
+          if '"No.", "Work step", "Method: what to do, in order", "Responsible"' not in layout or '"No.", "Work step", "Hazard", "Who may be harmed"' not in layout:
+              raise SystemExit("Word/PDF layout must keep the method statement and risk assessment registers")
           api = Path("functions/api/ai/generate.js").read_text()
           if 'const TEMPLATE_CONTRACTS = {' not in api or 'SELECTED DOCUMENT TEMPLATE' not in api or 'TEMPLATE_CONTRACTS[type]?.[templateId]' not in api:
               raise SystemExit("Type-specific document template contracts are missing")
