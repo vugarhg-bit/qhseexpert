@@ -1,5 +1,5 @@
 // ISO Compliance Assistant: questionnaire, on-screen result and Word / Excel / PDF export.
-import {wordKit} from "./dc.js?v=3";
+import {wordKit} from "./dc.js?v=4";
 import {VERDICTS,planRows,refreshAssessment} from "./assess-core.js";
 export {refreshAssessment};
 export const AS_DOCS={"scope":["Scope statement","QES"],"policy":["Policy","QES"],"context":["Context and interested parties review","QES"],"roles":["Roles, authorities and organisation chart","QES"],"process":["Process map with owners","QES"],"legal":["Legal register with compliance check","ES"],"risk":["Risk and opportunity register","QES"],"aspects":["Environmental aspects register","E"],"hazard":["Hazard and risk assessment register","S"],"objectives":["Objectives, plans and indicators","QES"],"docs":["Document and record control","QES"],"change":["Change control","QES"],"competence":["Competence matrix and training records","QES"],"customer":["Contract review and customer feedback","Q"],"design":["Design control","Q"],"supplier":["Supplier evaluation","QE"],"contractor":["Contractor safety control","QS"],"operation":["Work instructions and operating limits","QES"],"trace":["Identification, traceability and storage rules","Q"],"calibration":["Calibration register","Q"],"maintenance":["Maintenance plan","Q"],"release":["Inspection and release records","Q"],"emergency":["Emergency plan and drills","ES"],"consult":["Worker consultation","S"],"incident":["Incident and near miss reporting","S"],"capa":["Nonconformity and corrective action","QES"],"audit":["Internal audit programme and reports","QES"],"review":["Management review","QES"]};
@@ -13,11 +13,11 @@ export function initAssessForm(root){
   box.innerHTML=Object.entries(AS_DOCS).filter(([,d])=>std.some(s=>d[1].includes(s))).map(([k,d])=>'<div class="field"><label for="as-'+k+'">'+d[0]+'</label><select id="as-'+k+'" data-k="'+k+'">'+[...OPT,...(NA.includes(k)?[["na","Does not apply to us"]]:[])].map(([v,t])=>'<option value="'+v+'"'+((keep[k]||"unsure")===v?" selected":"")+">"+t+"</option>").join("")+"</select></div>").join("");count()};
  const count=()=>{const s=[...box.querySelectorAll("select")],n=s.filter(x=>x.value!=="unsure").length;q("#as-count").textContent=n+" of "+s.length+" answered"};
  box.addEventListener("change",count);root.querySelectorAll('[data-au="std"]').forEach(e=>e.addEventListener("change",draw));
- q("#as-preset").onchange=e=>{const v=e.target.value;if(v)box.querySelectorAll("select").forEach(s=>s.value=v);e.target.value="";count()};draw();return draw;
+ q("#au-when").onchange=e=>q("#au-target").classList.toggle("hidden",e.target.value!=="date");q("#as-preset").onchange=e=>{const v=e.target.value;if(v)box.querySelectorAll("select").forEach(s=>s.value=v);e.target.value="";count()};draw();return draw;
 }
 export function collectAssess(root,data){
  const a=[...root.querySelectorAll("#as-answers select")].filter(s=>s.value!=="unsure");if(!a.length)throw Error("Answer at least a few questions about what you have, so that a result can be given.");
- data.au_answers=a.map(s=>s.dataset.k+"="+s.value).join("; ");data.au_signals=[...root.querySelectorAll('[data-as="sig"]:checked')].map(e=>e.value).join("; ");data.au_goal=root.querySelector("#as-goal").value;data.au_certificate=root.querySelector("#as-cert").value;return data;
+ data.au_answers=a.map(s=>s.dataset.k+"="+s.value).join("; ");data.au_signals=[...root.querySelectorAll('[data-as="sig"]:checked')].map(e=>e.value).join("; ");data.au_goal=root.querySelector("#as-goal").value;data.au_problems=[...root.querySelectorAll('[data-as="prob"]:checked')].map(e=>e.value).join("; ");for(const k of["lead","sites","shifts"])data["au_"+k]=root.querySelector("#as-"+k).value;data.au_certificate=root.querySelector("#as-cert").value;return data;
 }
 const COLOR={Create:"F4B6B6",Update:"F9D3A8",Improve:"FBEFA8","Find out":"DCEBF7",Keep:"CDEBC8"},HEAD={Create:"Missing: create it",Update:"Old or only on paper: update it",Improve:"Works: improve it and prove it","Find out":"Not sure: find out",Keep:"Strong: keep it"};
 export const verdictOptions=VERDICTS;

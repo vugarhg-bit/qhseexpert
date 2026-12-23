@@ -10,6 +10,7 @@ on:
       - 'ai/app/dc-core.js'
       - 'ai/app/audit-core.js'
       - 'ai/app/assess-core.js'
+      - 'ai/app/review-core.js'
       - '.github/workflows/deploy-ai-worker.yml'
 
 permissions:

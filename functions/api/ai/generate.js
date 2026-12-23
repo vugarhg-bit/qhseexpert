@@ -1,6 +1,7 @@
 import { getMaster, masterForSteps, masterForGeneral, assembleStep, conditionRows, buildGeneral } from "./library.js";
 import { getMsLibrary, pickMsTemplate, templateFromMaster, buildMsDocument, finaliseMs } from "./ms-library.js";
 import { getAuditLibrary, buildAudit, auditChunks, standardsOf } from "./audit-library.js";
+import { reviewDocument, REVIEW_MAX_BODY, PRO_ONLY } from "./review.js";
 import { buildAssessment } from "./assess-library.js";
 import { refreshAssessment } from "../../../ai/app/assess-core.js";
 import { refreshAudit } from "../../../ai/app/audit-core.js";
@@ -8,7 +9,7 @@ import { getDcLibrary, buildRegister, finaliseRegister, registerChunks, complete
 const JSON_HEADERS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
 const MAX_BODY = 96_000;
-const TYPES = new Set(["risk_assessment", "method_statement", "document_control", "iso_audit"]);
+const TYPES = new Set(["risk_assessment", "method_statement", "document_control", "iso_audit", "document_review"]);
 const REQUIRED = {
   risk_assessment: ["task", "location", "work_steps"],
   method_statement: ["task", "location", "work_steps"],
@@ -145,7 +146,7 @@ export async function onRequestPost({ request, env }) {
   const token = auth.startsWith("Bearer ") ? auth.slice(7) : "";
   if (!token) return json({ error: "Sign in is required." }, 401);
   const raw = await request.text();
-  if (raw.length > MAX_BODY) return json({ error: "Request is too large." }, 413);
+  if (raw.length > (/"document_type"\s*:\s*"document_review"/.test(raw.slice(0, 200)) ? REVIEW_MAX_BODY : MAX_BODY)) return json({ error: "Request is too large." }, 413);
   let input; try { input = JSON.parse(raw); } catch { return json({ error: "Invalid JSON request." }, 400); }
   const type = input.document_type;
   if (!TYPES.has(type)) return json({ error: "Unsupported document type." }, 400);
@@ -164,6 +165,8 @@ export async function onRequestPost({ request, env }) {
     const writable = await supabase(base + "/rest/v1/rpc/org_is_writable", token, env.SUPABASE_ANON_KEY, "POST", { org: orgId });
     if (writable !== true) return json({ error: "This organisation's workspace is read-only or its subscription is inactive. Update the subscription before generating documents." }, 402);
     const planInfo = await planUsage(base, token, env.SUPABASE_ANON_KEY, orgId);
+    // Paid service: refused here for Free and Standard, whatever the page sends.
+    if (type === "document_review" && !planInfo.premium) return json({ status: "error", pro_only: true, plan: planInfo, error: PRO_ONLY }, 403);
     if (planInfo.used >= planInfo.limit)
       return json({ status: "error", plan: planInfo, error: planInfo.plan === "free" ? "The free plan includes 1 document. Choose Standard (20 documents/month) or Pro (30 documents/month, advanced engine) to continue." : "The " + planInfo.label + " plan allows " + planInfo.limit + " documents " + (planInfo.period === "month" ? "per month" : "in total") + " and the limit has been reached. Upgrade your plan or contact QHSE Expert for an extra document pack." }, 402);
     const useClaude = planInfo.premium && !!env.ANTHROPIC_API_KEY;
@@ -178,6 +181,17 @@ export async function onRequestPost({ request, env }) {
     const userUsed = await supabase(base + evt + "&actor_id=eq." + encodeURIComponent(profile.id) + "&created_at=gte." + since(1) + "&limit=" + (hourLimit + 1), token, env.SUPABASE_ANON_KEY);
     if (Array.isArray(userUsed) && userUsed.length >= hourLimit)
       return json({ status: "error", error: "Too many documents generated in the last hour (limit " + hourLimit + "). Please wait before generating more." }, 429);
+    if (type === "document_review") {
+      const rv = await reviewDocument({ env, intake, planInfo });
+      if (rv.fail) return json(rv.fail, rv.code);
+      // The uploaded text itself is not stored; only the client's choices and the finished review are.
+      const row = (await supabase(base + "/rest/v1/ai_documents", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, project_id:input.project_id || null, document_type:type, title:safeText(rv.doc.title, 240), status:"draft", intake:rv.facts, missing_information:[], generated_content:rv.doc, rendered_text:JSON.stringify(rv.doc, null, 2), created_by:profile.id, model_metadata:{ model:rv.model, generation_mode:"pro_review", schema_version:"1.9", token_usage:rv.usage, generated_at:new Date().toISOString() } }))?.[0];
+      if (row) {
+        await supabase(base + "/rest/v1/ai_document_versions", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, document_id:row.id, revision:0, content:rv.doc, created_by:profile.id, change_note:"Document review" });
+        await supabase(base + "/rest/v1/ai_document_audit_events", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, document_id:row.id, actor_id:profile.id, event_type:"ai_draft_generated", details:{ document_type:type, model:rv.model } });
+      }
+      return json({ status:"draft_ready", plan:{ ...planInfo, used:planInfo.used + 1 }, document_id:row?.id, revision:0, document:rv.doc, quality_issues:[], message:"Review finished." });
+    }
     const gaps = missingFields(type, intake);
     if (gaps.length) {
       const labels = { au_standards:"At least one standard: ISO 9001, ISO 14001 or ISO 45001", task:"Exact task and scope / register purpose", project:"Project / client", location:"Worksite and project location", work_steps:"Actual step-by-step work sequence", people:"Workforce, roles and competence", equipment:"Plant, tools, materials and substances", conditions:"Site conditions, interfaces and SIMOPS", emergency:"Emergency and rescue arrangements", risk_matrix:"Company-approved risk matrix and acceptance criteria", permits:"Required permits, isolations and authorisations", document_categories:"Document types and disciplines to be controlled", document_numbering:"Approved document numbering convention", revision_scheme:"Revision and status coding convention", approval_workflow:"Originator, checker and approver workflow", document_statuses:"Client-approved document statuses", distribution_rules:"Distribution, transmittal and controlled-copy rules", register_rows:"List of document titles/deliverables to include, one per line" };

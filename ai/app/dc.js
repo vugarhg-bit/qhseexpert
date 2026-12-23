@@ -24,6 +24,7 @@ export function initDcForm(root){
   const company=p&&p[2]==="c";q("#dc-project-label").textContent=company?"Company name *":"Project / client *";const tender=p&&p[0]==="tender_package",show=(e,on)=>{e.classList.toggle("hidden",!on);if(!on)e.querySelector("input").value=""};q("#dc-start-label").textContent=company?"System goes live":"Tender submission";show(q("#dc-start-label").closest(".field"),company||tender);root.querySelectorAll(".dc-proj").forEach(e=>show(e,!company&&!tender));
   const tpl=document.getElementById("document-template");if(tpl&&[...tpl.options].some(o=>o.value==="DC-02")&&tpl.value!=="DC-03")tpl.value=company?"DC-02":"DC-01"};
  sel.onchange=draw;sel.value="commercial_building";draw();
+ root.querySelectorAll("[data-dcrule]").forEach(e=>e.onchange=()=>e.parentNode.querySelector("textarea").classList.toggle("hidden",e.value!=="own"));
  q("#dc-num").onchange=q("#dc-rev").onchange=()=>{if(q("#dc-num").value==="own"||q("#dc-rev").value==="own")q("#dc-more").open=true};
  return draw;
 }
@@ -33,6 +34,7 @@ export function collectDc(root,data){
  if(!data.library_id||d.length<all.length)data.dc_disciplines=d.join("; ");
  data.dc_size=q("#dc-size").value;
  for(const k of["start","mobilisation","testing","handover"])data["dc_date_"+k]=q("#dc-date-"+k).value;data.dc_review_days=q("#dc-review-days").value;data.dc_parties=v("party").join("; ");data.dc_exchange=v("exch").join("; ");
+ root.querySelectorAll("[data-dcrule]").forEach(e=>{if(e.value!=="own")data[e.dataset.dcrule]=e.value});
  if(q("#dc-num").value!=="own")data.document_numbering="";if(q("#dc-rev").value!=="own")data.revision_scheme="";
  return data;
 }
