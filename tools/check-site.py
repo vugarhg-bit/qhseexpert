@@ -129,12 +129,12 @@ for lang, phrases in {
 
 # Keep product counts consistent with the published kits in all languages.
 for f, phrases in {
-    "iso-9001-documents/index.html": ["106 documents", "19 procedures"],
-    "az/iso-9001-documents/index.html": ["106 sənəd", "19 prosedur"],
-    "ru/iso-9001-documents/index.html": ["106 документов", "19 процедур"],
-    "iso-45001-documents/index.html": ["124 editable HSE documents"],
-    "az/iso-45001-documents/index.html": ["124 redaktə edilə bilən SƏTƏM sənədi"],
-    "ru/iso-45001-documents/index.html": ["124 редактируемых документа HSE"],
+    "iso-9001-documents/index.html": ["105 documents", "19 procedures"],
+    "az/iso-9001-documents/index.html": ["105 sənəd", "19 prosedur"],
+    "ru/iso-9001-documents/index.html": ["105 документов", "19 процедур"],
+    "iso-45001-documents/index.html": ["129 editable HSE documents"],
+    "az/iso-45001-documents/index.html": ["129 redaktə edilə bilən SƏTƏM sənədi"],
+    "ru/iso-45001-documents/index.html": ["129 редактируемых документа HSE"],
 }.items():
     p = os.path.join(ROOT, f)
     if not os.path.isfile(p):

@@ -13,7 +13,7 @@ module.exports = { WA, BUY, PAGES: [
     title: "ISO 9001 Documentation Templates & Forms | QHSE Expert",
     desc: "Editable ISO 9001:2015 kit: Quality Manual, policy, 19 procedures, forms, registers, checklists, 22 job descriptions. Word and Excel.",
     kick: "ISO 9001:2015 · Word + Excel", h1: "ISO 9001 documentation templates",
-    lead: "A complete, editable ISO 9001:2015 quality management system — 106 documents from a real implementation in manufacturing and installation, prepared by an ISO 9001 Lead Auditor.",
+    lead: "A complete, editable ISO 9001:2015 quality management system — 105 documents from a real implementation in manufacturing and installation, prepared by an ISO 9001 Lead Auditor.",
     buy: "Buy the ISO 9001 kit · $200", note: "Pay by Visa / Mastercard · instant download",
     secs: [
       ["What is in the ISO 9001 kit", "Quality Manual with the scope, context, process map and ISO 9001 cross-reference; quality policy and 19 corporate policies (ethics, anti-bribery, conflict of interest, data protection, supplier code of conduct); 19 procedures covering documented information, records, nonconformity and corrective action, internal audit, risks and opportunities, contract review, purchasing and supplier evaluation, incoming inspection, production control, competence, installation, maintenance, measuring equipment, design, warranty, customer satisfaction and management review."],
@@ -28,7 +28,7 @@ module.exports = { WA, BUY, PAGES: [
     title: "ISO 9001 sənədləri və şablonları | QHSE Expert",
     desc: "Redaktə edilə bilən ISO 9001:2015 dəsti: təlimat, siyasət, 19 prosedur, formalar, reyestrlər, yoxlama siyahıları, 22 vəzifə təlimatı. Word, Excel.",
     kick: "ISO 9001:2015 · Word + Excel", h1: "ISO 9001 sənədləri və şablonları",
-    lead: "Tam, redaktə edilə bilən ISO 9001:2015 keyfiyyət idarəetmə sistemi — istehsal və quraşdırma sahəsində real tətbiqdən 106 sənəd, ISO 9001 Baş Auditoru tərəfindən hazırlanıb.",
+    lead: "Tam, redaktə edilə bilən ISO 9001:2015 keyfiyyət idarəetmə sistemi — istehsal və quraşdırma sahəsində real tətbiqdən 105 sənəd, ISO 9001 Baş Auditoru tərəfindən hazırlanıb.",
     buy: "ISO 9001 dəstini al · $200", note: "Visa / Mastercard ilə ödəniş · dərhal yükləmə",
     secs: [
       ["ISO 9001 dəstinə nələr daxildir", "Əhatə dairəsi, kontekst, proses xəritəsi və ISO 9001 uyğunluq cədvəli olan Keyfiyyət təlimatı; keyfiyyət siyasəti və 19 korporativ siyasət (etika, korrupsiyaya qarşı, maraqların toqquşması, məlumatların qorunması, təchizatçı davranış kodeksi); sənədləşdirilmiş informasiya, qeydlər, uyğunsuzluq və düzəldici tədbirlər, daxili audit, risklər və imkanlar, müqavilə təhlili, satınalma və təchizatçıların qiymətləndirilməsi, giriş nəzarəti, istehsala nəzarət, səriştə, quraşdırma, texniki xidmət, ölçmə avadanlığı, layihələndirmə, zəmanət, müştəri məmnuniyyəti və rəhbərlik təhlili üzrə 19 prosedur."],
@@ -43,7 +43,7 @@ module.exports = { WA, BUY, PAGES: [
     title: "Документы ISO 9001: шаблоны и формы | QHSE Expert",
     desc: "Редактируемый комплект ISO 9001:2015: руководство по качеству, политика, 19 процедур, формы, реестры, чек-листы, 22 должностные инструкции.",
     kick: "ISO 9001:2015 · Word + Excel", h1: "Документы и шаблоны ISO 9001",
-    lead: "Полная редактируемая система менеджмента качества ISO 9001:2015 — 106 документов из реального внедрения на производстве и монтаже, подготовлено ведущим аудитором ISO 9001.",
+    lead: "Полная редактируемая система менеджмента качества ISO 9001:2015 — 105 документов из реального внедрения на производстве и монтаже, подготовлено ведущим аудитором ISO 9001.",
     buy: "Купить комплект ISO 9001 · $200", note: "Оплата картой Visa / Mastercard · скачивание сразу",
     secs: [
       ["Что входит в комплект ISO 9001", "Руководство по качеству с областью применения, контекстом, картой процессов и таблицей соответствия ISO 9001; политика в области качества и 19 корпоративных политик (этика, антикоррупция, конфликт интересов, защита данных, кодекс поставщика); 19 процедур: управление документацией и записями, несоответствия и корректирующие действия, внутренний аудит, риски и возможности, анализ контрактов, закупки и оценка поставщиков, входной контроль, управление производством, компетентность, монтаж, техобслуживание, средства измерений, проектирование, гарантия, удовлетворённость потребителей и анализ со стороны руководства."],
@@ -61,7 +61,7 @@ module.exports = { WA, BUY, PAGES: [
     title: "ISO 45001 and 14001 HSE Templates | QHSE Expert",
     desc: "Editable ISO 45001 and 14001 HSE kit: manual, policies, 15 procedures, 14 work instructions, permits to work, JSA, checklists, registers.",
     kick: "ISO 45001:2018 · ISO 14001:2015", h1: "ISO 45001 and ISO 14001 HSE documentation templates",
-    lead: "124 editable HSE documents from a real implementation in a manufacturing plant and on construction sites, prepared by an ISO 45001 Lead Auditor. English, with Azerbaijani versions of key forms.",
+    lead: "129 editable HSE documents from a real implementation in a manufacturing plant and on construction sites, prepared by an ISO 45001 Lead Auditor. English, with Azerbaijani versions of key forms.",
     buy: "Buy the ISO 45001 HSE kit · $200", note: "Pay by Visa / Mastercard · instant download",
     secs: [
       ["HSE manual, policies and procedures", "HSE Management System Manual; HSE, Stop Work Authority, drug and alcohol, PPE and incident reporting policies; 15 procedures: hazard identification and risk assessment, environmental aspects, legal requirements and compliance evaluation, HSE objectives, competence and induction, communication and consultation, permit to work, contractors and visitors, emergency preparedness, incident investigation, waste and hazardous substances, occupational health and PPE, management of change, monitoring and audit, inspection of special equipment."],
@@ -76,7 +76,7 @@ module.exports = { WA, BUY, PAGES: [
     title: "ISO 45001 və 14001 SƏTƏM sənədləri | QHSE Expert",
     desc: "Redaktə edilə bilən ISO 45001 və 14001 SƏTƏM dəsti: təlimat, siyasətlər, 15 prosedur, 14 iş təlimatı, iş icazələri, JSA, reyestrlər.",
     kick: "ISO 45001:2018 · ISO 14001:2015", h1: "ISO 45001 və ISO 14001 SƏTƏM sənədləri",
-    lead: "İstehsal müəssisəsində və tikinti sahələrində real tətbiqdən 124 redaktə edilə bilən SƏTƏM sənədi, ISO 45001 Baş Auditoru tərəfindən hazırlanıb. Əsas formalar Azərbaycan dilində də var.",
+    lead: "İstehsal müəssisəsində və tikinti sahələrində real tətbiqdən 129 redaktə edilə bilən SƏTƏM sənədi, ISO 45001 Baş Auditoru tərəfindən hazırlanıb. Əsas formalar Azərbaycan dilində də var.",
     buy: "ISO 45001 SƏTƏM dəstini al · $200", note: "Visa / Mastercard ilə ödəniş · dərhal yükləmə",
     secs: [
       ["SƏTƏM təlimatı, siyasətlər və prosedurlar", "SƏTƏM idarəetmə sistemi təlimatı; SƏTƏM siyasəti, işin dayandırılması hüququ, narkotik və alkoqol, FMV və hadisələrin məruzə edilməsi siyasətləri; təhlükələrin müəyyən edilməsi və risklərin qiymətləndirilməsi, ekoloji aspektlər, hüquqi tələblər, SƏTƏM məqsədləri, təlim və ilkin təlimat, kommunikasiya, iş icazəsi sistemi, podratçılar, fövqəladə hallara hazırlıq, hadisələrin araşdırılması, tullantılar və təhlükəli maddələr, peşə sağlamlığı, dəyişikliklərin idarə edilməsi, audit və xüsusi avadanlığa nəzarət üzrə 15 prosedur."],
@@ -91,7 +91,7 @@ module.exports = { WA, BUY, PAGES: [
     title: "Документы ISO 45001 и 14001 по охране труда | QHSE Expert",
     desc: "Редактируемый комплект ISO 45001 и 14001 по охране труда: руководство, политики, 15 процедур, 14 инструкций, наряды-допуски, JSA, реестры.",
     kick: "ISO 45001:2018 · ISO 14001:2015", h1: "Документы по охране труда ISO 45001 и ISO 14001",
-    lead: "124 редактируемых документа HSE из реального внедрения на заводе и строительных объектах, подготовлено ведущим аудитором ISO 45001. На английском, ключевые формы — также на азербайджанском.",
+    lead: "129 редактируемых документа HSE из реального внедрения на заводе и строительных объектах, подготовлено ведущим аудитором ISO 45001. На английском, ключевые формы — также на азербайджанском.",
     buy: "Купить комплект ISO 45001 · $200", note: "Оплата картой Visa / Mastercard · скачивание сразу",
     secs: [
       ["Руководство HSE, политики и процедуры", "Руководство по системе менеджмента HSE; политики: HSE, право остановки работ, алкоголь и наркотики, СИЗ, сообщение о происшествиях; 15 процедур: идентификация опасностей и оценка рисков, экологические аспекты, законодательные требования, цели HSE, обучение и инструктажи, коммуникация, наряды-допуски, подрядчики и посетители, аварийная готовность, расследование происшествий, отходы и опасные вещества, производственная санитария и СИЗ, управление изменениями, мониторинг и аудит, контроль особого оборудования."],
