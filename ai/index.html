@@ -15,6 +15,7 @@ header .wrap{display:flex;justify-content:space-between;align-items:center}.back
 .notice{margin:0 0 44px;padding:14px 17px;border:1px solid #6c5831;background:#2a241a;color:#e8d6b2;border-radius:11px;font-size:12px}.notice b{color:#ffe2a7}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:linear-gradient(160deg,#14283d,#0e1d2e);border:1px solid var(--line);border-radius:14px;padding:22px;min-height:195px}.icon{width:42px;height:42px;border-radius:11px;background:#183d3b;color:#75e0c1;display:grid;place-items:center;font-size:20px;margin-bottom:17px}.card h2{font-size:17px;margin:0 0 7px}.card p{font-size:12px;color:var(--muted);margin:0}.tag{display:inline-block;margin-top:17px;color:#b6d7f2;font-size:10px;font-weight:800;letter-spacing:.8px;text-transform:uppercase}
 section{padding:28px 0 60px}h3{font-size:22px;margin:0 0 12px}.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.step{border-top:2px solid #2d806e;padding:15px 12px}.step b{display:block;font-size:13px}.step span{font-size:11px;color:var(--muted)}
+.lead{color:#b4c4d4;max-width:760px;margin:0 0 16px}#examples .grid{grid-template-columns:repeat(2,1fr)}#examples .card{min-height:0}#examples .card p{font-size:14px}.ex{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.ex a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid #49627b;border-radius:9px;background:#132940;font-size:14px;font-weight:700}@media(max-width:760px){#examples .grid{grid-template-columns:1fr}}
 footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:11px}
 @media(max-width:760px){.hero{padding:58px 0 40px}.grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.hero h1{letter-spacing:-1px}.wrap{width:min(100% - 28px,1120px)}}
 </style>
@@ -26,7 +27,7 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 <div class="eyebrow">AI-ASSISTED QHSE WORKSPACE</div>
 <h1>Professional QHSE documents, built around your real work.</h1>
 <p>Provide project and task information through structured fields. The AI checks what is missing, asks focused questions and prepares a detailed, editable document for competent-person review.</p>
-<div class="actions"><a class="btn primary" href="/ai/app/">Open document workspace ↗</a><a class="btn secondary" href="#how">How it works</a></div>
+<div class="actions"><a class="btn primary" href="/ai/app/">Open document workspace ↗</a><a class="btn secondary" href="#examples">See examples, no sign-up</a><a class="btn secondary" href="#how">How it works</a></div>
 </section>
 <div class="notice"><b>Professional control comes first.</b> AI output is a draft, not an approved or certified document. The system must not invent site conditions, existing controls, legal obligations, risk scores, evidence or approvals. A competent person remains responsible for verification and approval.</div>
 <section>
@@ -41,6 +42,16 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 <article class="card"><div class="icon">▣</div><h2>Tender Assistant</h2><p>Extract QHSE requirements, build compliance matrices and organise the supporting submission evidence.</p><span class="tag">Planned module</span></article>
 <article class="card"><div class="icon">◇</div><h2>Training Builder</h2><p>Prepare toolbox talks, learning objectives, assessments and role-based training materials.</p><span class="tag">Planned module</span></article>
 <article class="card"><div class="icon">✧</div><h2>QHSE Expert Assistant</h2><p>Structured technical guidance for HSE, quality, environmental and operational assurance topics.</p><span class="tag">Planned module</span></article>
+</div>
+</section>
+<section id="examples">
+<h3>See finished examples, no sign-up</h3>
+<p class="lead">These documents were made in the studio with fictional company data and the expert library that Free and Standard use. Nothing was corrected by hand.</p>
+<div class="grid">
+<article class="card"><h2>Risk assessment: welding and gas cutting</h2><p>Hazards for each work step, controls in the right order, risk before and after.</p><div class="ex"><a href="/samples/AI-RA-01-Welding-and-Gas-Cutting-sample.pdf">Open PDF</a><a href="/samples/AI-RA-01-Welding-and-Gas-Cutting-sample.docx" download>Word file</a></div></article>
+<article class="card"><h2>Method statement: storage tank erection</h2><p>The stages of the work, equipment, materials, limits and control points.</p><div class="ex"><a href="/samples/AI-MS-01-Storage-Tank-Erection-sample.pdf">Open PDF</a><a href="/method-statements/">More examples</a></div></article>
+<article class="card"><h2>Document register: 110/10 kV substation</h2><p>Which documents the project needs, who approves them and when to submit them.</p><div class="ex"><a href="/samples/AI-DC-01-Substation-Document-Register-sample.pdf">Open PDF</a><a href="/samples/AI-DC-01-Substation-Document-Register-sample.xlsx" download>Excel file</a></div></article>
+<article class="card"><h2>ISO result: construction company</h2><p>What the company has, what to improve, what is missing and an action plan with dates.</p><div class="ex"><a href="/samples/AI-ISO-01-Compliance-Result-sample.pdf">Open PDF</a><a href="/samples/AI-ISO-01-Compliance-Result-sample.docx" download>Word file</a></div></article>
 </div>
 </section>
 <section id="how">
