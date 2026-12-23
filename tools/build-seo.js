@@ -4,9 +4,9 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), SITE = "https://qhseexpert.com";
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const HOME_META = {
-  en: { t: "QHSE Expert: HSE, ISO Systems & Tender Documents, Baku", d: "ISO 9001, 14001 and 45001 systems and templates, tender documentation, audits and training by Vugar Hasanov, QHSE consultant. Baku, Azerbaijan." },
-  az: { t: "QHSE Expert: SƏTƏM, ISO və tender sənədləri, Bakı", d: "ISO 9001, 14001, 45001 sistemləri və şablonları, tender sənədləri, audit və təlim. SƏTƏM və keyfiyyət məsləhətçisi Vüqar Həsənov, Bakı." },
-  ru: { t: "QHSE Expert: HSE, ISO и тендерная документация, Баку", d: "Системы и шаблоны ISO 9001, 14001, 45001, тендерная документация, аудит и обучение. Консультант по HSE и качеству Вугар Гасанов, Баку." },
+  en: { t: "QHSE Expert: HSE, ISO Systems & Tender Documents, Baku", d: "ISO 9001, 14001 and 45001 systems and templates, tender documentation, audits and training. Baku, Azerbaijan." },
+  az: { t: "QHSE Expert: SƏTƏM, ISO və tender sənədləri, Bakı", d: "ISO 9001, 14001, 45001 sistemləri və şablonları, tender sənədləri, audit və təlim. Bakı, Azərbaycan." },
+  ru: { t: "QHSE Expert: HSE, ISO и тендерная документация, Баку", d: "Системы и шаблоны ISO 9001, 14001, 45001, тендерная документация, аудит и обучение. Баку, Азербайджан." },
 };
 const LP = { en: "/", az: "/az/", ru: "/ru/" };
 const hre = rel => ["en", "az", "ru"].map(l => `<link rel="alternate" hreflang="${l}" href="${SITE}${l === "en" ? "" : "/" + l}${rel}">`).join("") + `<link rel="alternate" hreflang="x-default" href="${SITE}${rel}">`;
@@ -41,7 +41,7 @@ function homes() {
     // Use the matching localized data bundle; AZ/RU course and kit labels stay reviewed.
     out = out.replace('src="/assets/home.js"', `src="/assets/home-${lang}.js"`);
     out = out.replace(/(<([a-z0-9]+)\b[^>]*\bdata-i="(\w+)"[^>]*>)([^<]*)(<\/\2>)/g, (all, open, tag, k, txt, close) => UI[lang] && UI[lang][k] ? open + esc(UI[lang][k]) + close : all);
-    const FL = { az: ['/az/iso-9001-documents/', 'ISO 9001 sənədləri', '/az/iso-45001-documents/', 'ISO 45001 SƏTƏM sənədləri', '/az/hse-consultancy-baku/', 'Bakıda SƏTƏM məsləhətçi'], ru: ['/ru/iso-9001-documents/', 'Документы ISO 9001', '/ru/iso-45001-documents/', 'Документы по охране труда ISO 45001', '/ru/hse-consultancy-baku/', 'Консультант по охране труда в Баку'] }[lang];
+    const FL = { az: ['/az/iso-9001-documents/', 'ISO 9001 sənədləri', '/az/iso-45001-documents/', 'ISO 45001 SƏTƏM sənədləri', '/az/services/', 'Bakıda SƏTƏM məsləhətçi'], ru: ['/ru/iso-9001-documents/', 'Документы ISO 9001', '/ru/iso-45001-documents/', 'Документы по охране труда ISO 45001', '/ru/services/', 'Консультант по охране труда в Баку'] }[lang];
     out = out.replace(/<a href="\/iso-9001-documents\/">[^<]*<\/a><a href="\/iso-45001-documents\/">[^<]*<\/a>/, `<a href="${FL[0]}">${FL[1]}</a><a href="${FL[2]}">${FL[3]}</a><a href="${FL[4]}">${FL[5]}</a>`);
     // Preserve reviewed AZ/RU static fallback copy across future builds.
     // The language homepages contain six <!--pre--> blocks outside the data-i dictionary;
@@ -96,7 +96,7 @@ ${pg.buy ? `<p><a class="btn dark" href="${pg.buy}" target="_blank" rel="noopene
   }
   // existing English consultancy page: add hreflang to its new AZ/RU versions
   const cp = path.join(ROOT, "hse-consultancy-baku", "index.html");
-  if (fs.existsSync(cp)) { let t = fs.readFileSync(cp, "utf8"); if (!t.includes('hreflang="az"')) { t = t.replace('<link rel="canonical" href="https://qhseexpert.com/hse-consultancy-baku/">', '<link rel="canonical" href="https://qhseexpert.com/hse-consultancy-baku/">' + hre("/hse-consultancy-baku/")); fs.writeFileSync(cp, t); } }
+  if (fs.existsSync(cp)) { let t = fs.readFileSync(cp, "utf8"); if (!t.includes('hreflang="az"')) { t = t.replace('<link rel="canonical" href="https://qhseexpert.com/hse-consultancy-baku/">', '<link rel="canonical" href="https://qhseexpert.com/hse-consultancy-baku/">' + hre("/services/")); fs.writeFileSync(cp, t); } }
   return urls;
 }
 

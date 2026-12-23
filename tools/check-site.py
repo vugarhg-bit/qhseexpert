@@ -170,7 +170,7 @@ for f in ["hse-consultancy-baku/index.html", "iso-consultant-azerbaijan/index.ht
     fpath = os.path.join(ROOT, f)
     if os.path.isfile(fpath):
         html = open(fpath, encoding="utf-8", errors="ignore").read()
-        if "/experience/" not in html:
+        if "/services/" not in html:
             errors.append(f"{f}: missing link to projects and experience")
 
 # Validate every sitemap URL against a real, indexable page and its canonical.

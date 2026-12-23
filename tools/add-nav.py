@@ -24,10 +24,10 @@ header .qm .qd a.mo{display:none}
 @media(min-width:901px) and (max-width:1500px){header .qn{display:flex;order:5;flex-basis:100%;gap:18px;flex-wrap:wrap}header .qm{order:4;margin-left:0}}
 @media(max-width:900px){header .w{gap:8px}header .qn{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;order:5;flex-basis:100%;width:100%;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:24px}header .qn::-webkit-scrollbar{display:none}header .qn>a{flex:none;display:flex;align-items:center;justify-content:center;min-height:44px;padding:4px 16px!important;border-radius:14px;font-size:13.5px!important;font-weight:700;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);white-space:nowrap}header .qm{order:4;margin-left:auto}header .qm .qd{right:0;left:auto;max-width:92vw}}
 </style>"""
-OLD = re.compile(r'<a href="(?:/(?:ru/|az/)?|/(?:ru/|az/)?#contact|/(?:ru/|az/)?(?:documents|news|guides)/)">[^<]*</a>')
+OLD = re.compile(r'<a href="(?:/(?:ru/|az/)?|/(?:ru/|az/)?#contact|/(?:ru/|az/)?(?:documents|news|guides|tenders|services)/)">[^<]*</a>')
 def block(lang):
     t = L[lang]; p = "" if lang == "en" else "/" + lang
-    main = [(p + "/#services", t["services"]), (p + "/tenders/", t["tenders"]), (p + "/documents/", t["docs"]), (p + "/#training", t["training"]), (p + "/#jobs", t["jobs"]), ("https://app.qhseexpert.com", t["plat"])]
+    main = [(p + "/services/", t["services"]), (p + "/#kits", t["docs"]), (p + "/#training", t["training"]), (p + "/#jobs", t["jobs"]), ("https://app.qhseexpert.com", t["plat"])]
     more = [(p + "/#contact", t["contact"]), (p + "/guides/", t["guides"]), (p + "/#kits", t["kits"]), (p + "/#safetoon", t["toon"]), (p + "/portal/" if lang == "en" else "/portal/", t["portal"]), (p + "/#about", t["about"])]
     a = "".join(f'<a href="{h}">{x}</a>' for h, x in main)
     d = "".join(f'<a href="{h}">{x}</a>' for h, x in more)

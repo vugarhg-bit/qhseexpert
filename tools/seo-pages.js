@@ -21,7 +21,7 @@ module.exports = { WA, BUY, PAGES: [
       ["Ready for your certification audit", "Every document uses [Company Name] placeholders and a consistent numbering system. Add your logo, adjust the processes to how your company really works, approve the documents and keep the records — the structure follows ISO 9001:2015 clause by clause, so auditors find what they look for."],
     ],
     faq: [["Which file formats are included?", "Microsoft Word (.docx) and Excel (.xlsx), fully editable."], ["Is it suitable for small companies?", "Yes. Remove the processes you do not have (for example design) and keep the rest."], ["Can you help with implementation?", "Yes — gap analysis, training, internal audit and support until certification are available as a service."]],
-    rel: [["/iso-45001-documents/", "ISO 45001 and ISO 14001 HSE documentation templates"], ["/hse-consultancy-baku/", "ISO consultancy in Baku"], ["/documents/", "Document library with free previews"]],
+    rel: [["/iso-45001-documents/", "ISO 45001 and ISO 14001 HSE documentation templates"], ["/services/", "ISO consultancy in Baku"], ["/#kits", "Document library with free previews"]],
     home: "Home", wa: "Ask by email",
   },
   az: {
@@ -36,7 +36,7 @@ module.exports = { WA, BUY, PAGES: [
       ["Sertifikasiya auditinə hazır", "Bütün sənədlərdə [Company Name] yer tutucusu və vahid nömrələmə sistemi var. Loqonuzu əlavə edin, prosesləri şirkətinizə uyğunlaşdırın, sənədləri təsdiqləyin — struktur ISO 9001:2015 standartının bəndlərinə uyğun qurulub."],
     ],
     faq: [["Hansı fayl formatları var?", "Microsoft Word (.docx) və Excel (.xlsx), tam redaktə edilə bilən."], ["Kiçik şirkət üçün uyğundurmu?", "Bəli. Olmayan prosesləri (məsələn, layihələndirmə) çıxarın, qalanını saxlayın."], ["Tətbiqdə kömək edirsinizmi?", "Bəli — boşluq təhlili, təlim, daxili audit və sertifikasiyaya qədər dəstək xidmət kimi mövcuddur."]],
-    rel: [["/az/iso-45001-documents/", "ISO 45001 və ISO 14001 SƏTƏM sənədləri"], ["/az/hse-consultancy-baku/", "Bakıda SƏTƏM və ISO məsləhət xidməti"], ["/az/documents/", "Pulsuz nümunələrlə sənəd kitabxanası"]],
+    rel: [["/az/iso-45001-documents/", "ISO 45001 və ISO 14001 SƏTƏM sənədləri"], ["/az/services/", "Bakıda SƏTƏM və ISO məsləhət xidməti"], ["/az/#kits", "Pulsuz nümunələrlə sənəd kitabxanası"]],
     home: "Ana səhifə", wa: "E-poçtla soruşun",
   },
   ru: {
@@ -51,7 +51,7 @@ module.exports = { WA, BUY, PAGES: [
       ["Готово к сертификационному аудиту", "Во всех документах — поле [Company Name] и единая система нумерации. Добавьте логотип, адаптируйте процессы под вашу компанию и утвердите документы — структура построена по пунктам ISO 9001:2015."],
     ],
     faq: [["В каком формате файлы?", "Microsoft Word (.docx) и Excel (.xlsx), полностью редактируемые."], ["Подойдёт ли небольшой компании?", "Да. Уберите процессы, которых у вас нет (например, проектирование), остальное оставьте."], ["Поможете с внедрением?", "Да — аудит соответствия, обучение, внутренний аудит и сопровождение до сертификации."]],
-    rel: [["/ru/iso-45001-documents/", "Документы ISO 45001 и ISO 14001 по охране труда"], ["/ru/hse-consultancy-baku/", "Консалтинг по ISO и охране труда в Баку"], ["/ru/documents/", "Библиотека документов с бесплатными образцами"]],
+    rel: [["/ru/iso-45001-documents/", "Документы ISO 45001 и ISO 14001 по охране труда"], ["/ru/services/", "Консалтинг по ISO и охране труда в Баку"], ["/ru/#kits", "Библиотека документов с бесплатными образцами"]],
     home: "Главная", wa: "Написать на email",
   },
 },
@@ -69,7 +69,7 @@ module.exports = { WA, BUY, PAGES: [
       ["Inspection checklists and HSE registers", "Daily pre-use checks for mobile and overhead cranes, forklifts, trucks, self-loaders and MEWPs; inspections of lifting accessories, fall protection, compressors and gas cylinders, power tools, scaffolds; workplace and site HSE inspections; registers of hazards, environmental aspects, legal requirements, incidents, waste, chemicals, special equipment and medical examinations; monthly HSE report and annual HSE plan."],
     ],
     faq: [["Does it cover ISO 14001 too?", "Yes — environmental aspects, waste, hazardous substances and legal compliance are integrated with ISO 45001."], ["Are Azerbaijani versions included?", "Key policies, permits and forms are included in Azerbaijani as well as English."], ["Can I use it for tenders?", "Yes — the HSE plan, risk assessment, permits and emergency plan are what operators ask contractors for in pre-qualification."]],
-    rel: [["/iso-9001-documents/", "ISO 9001 documentation templates"], ["/hse-consultancy-baku/", "HSE consultancy in Baku"], ["/hse-training-baku/", "HSE training in Baku"]],
+    rel: [["/iso-9001-documents/", "ISO 9001 documentation templates"], ["/services/", "HSE consultancy in Baku"], ["/hse-training-baku/", "HSE training in Baku"]],
     home: "Home", wa: "Ask by email",
   },
   az: {
@@ -84,7 +84,7 @@ module.exports = { WA, BUY, PAGES: [
       ["Yoxlama siyahıları və SƏTƏM reyestrləri", "Kranlar, forkliftlər, yük maşınları və hava platformaları üçün gündəlik yoxlamalar; yükqaldırma vasitələri, yıxılmadan mühafizə, kompressor və qaz balonları, elektrik alətləri və iskələlərin yoxlanması; təhlükələr, ekoloji aspektlər, hüquqi tələblər, hadisələr, tullantılar, kimyəvi maddələr və tibbi müayinələr reyestrləri; aylıq SƏTƏM hesabatı və illik plan."],
     ],
     faq: [["ISO 14001-i də əhatə edirmi?", "Bəli — ekoloji aspektlər, tullantılar və hüquqi uyğunluq ISO 45001 ilə inteqrasiya olunub."], ["Azərbaycan dilində versiyalar varmı?", "Əsas siyasətlər, iş icazələri və formalar həm Azərbaycan, həm ingilis dilindədir."], ["Tenderlər üçün istifadə etmək olarmı?", "Bəli — SƏTƏM planı, risklərin qiymətləndirilməsi, iş icazələri və fövqəladə hallar planı podratçılardan tələb olunan sənədlərdir."]],
-    rel: [["/az/iso-9001-documents/", "ISO 9001 sənədləri və şablonları"], ["/az/hse-consultancy-baku/", "Bakıda SƏTƏM məsləhət xidməti"], ["/az/documents/", "Sənəd kitabxanası"]],
+    rel: [["/az/iso-9001-documents/", "ISO 9001 sənədləri və şablonları"], ["/az/services/", "Bakıda SƏTƏM məsləhət xidməti"], ["/az/#kits", "Sənəd kitabxanası"]],
     home: "Ana səhifə", wa: "E-poçtla soruşun",
   },
   ru: {
@@ -99,41 +99,8 @@ module.exports = { WA, BUY, PAGES: [
       ["Чек-листы проверок и реестры HSE", "Ежедневные проверки кранов, погрузчиков, грузовиков, манипуляторов и подъёмников; осмотр грузозахватных приспособлений, страховочных систем, компрессоров и баллонов, электроинструмента и лесов; реестры опасностей, экологических аспектов, законодательных требований, происшествий, отходов, химикатов и медосмотров; ежемесячный отчёт и годовой план HSE."],
     ],
     faq: [["Охватывает ли комплект ISO 14001?", "Да — экологические аспекты, отходы и соответствие законодательству интегрированы с ISO 45001."], ["Есть ли версии на азербайджанском?", "Да, ключевые политики, наряды-допуски и формы — на азербайджанском и английском."], ["Подойдёт для тендеров?", "Да — план HSE, оценка рисков, наряды-допуски и аварийный план — то, что заказчики требуют от подрядчиков."]],
-    rel: [["/ru/iso-9001-documents/", "Документы и шаблоны ISO 9001"], ["/ru/hse-consultancy-baku/", "Консалтинг по охране труда в Баку"], ["/ru/documents/", "Библиотека документов"]],
+    rel: [["/ru/iso-9001-documents/", "Документы и шаблоны ISO 9001"], ["/ru/services/", "Консалтинг по охране труда в Баку"], ["/ru/#kits", "Библиотека документов"]],
     home: "Главная", wa: "Написать на email",
   },
-},
-{
-  slug: "hse-consultancy-baku", onlyLangs: ["az", "ru"],
-  az: {
-    title: "Bakıda SƏTƏM və ISO məsləhətçi | QHSE Expert",
-    desc: "Bakıda və Azərbaycanda SƏTƏM və keyfiyyət məsləhəti: ISO 45001, 9001, 14001 tətbiqi, boşluq təhlili, daxili audit, tender sənədləri, kadrlar.",
-    kick: "Bakı · Azərbaycan", h1: "Bakıda SƏTƏM və keyfiyyət məsləhət xidməti",
-    lead: "Azərbaycandakı şirkətlər üçün SƏTƏM, keyfiyyət (QMS) və QA/QC dəstəyi — tender üçün bir prosedurdan sertifikasiyaya hazır tam ISO 45001, ISO 9001 və ya ISO 14001 sisteminə qədər.",
-    buy: "", note: "",
-    secs: [
-      ["ISO 45001, ISO 9001 və ISO 14001 tətbiqi", "Standarta qarşı boşluq təhlili, aydın plan, sənədləşdirilmiş sistem (siyasətlər, prosedurlar, formalar, reyestrlər, KPI), komandanız üçün təlim, daxili audit və sertifikasiya auditinə qədər dəstək. İnteqrasiya olunmuş idarəetmə sistemləri də mümkündür."],
-      ["Tenderlər və ilkin seçim üçün SƏTƏM sənədləri", "Podratçı anketləri, SƏTƏM planları, risklərin qiymətləndirilməsi, iş metodikaları, fövqəladə hallar planları və Azərbaycandakı sifarişçilərin podratçılardan gözlədiyi prosedurlar."],
-      ["Auditlər, yoxlamalar və mütəxəssislər", "Daxili və sertifikasiyaqabağı auditlər, podratçıların SƏTƏM auditi, obyektlərdə SƏTƏM və QA/QC yoxlamaları, layihələr üçün SƏTƏM menecerləri və QA/QC inspektorları."],
-    ],
-    faq: [["Məsləhətçi kimdir?", "Vüqar Həsənov — neft-qaz, EPC, enerji və tikinti layihələrində 25+ il keyfiyyət və SƏTƏM təcrübəsi olan ISO 9001 və ISO 45001 Baş Auditoru."], ["İlk görüş pulsuzdurmu?", "Bəli, ilk 30 dəqiqəlik konsultasiya pulsuzdur."], ["Hansı dillərdə işləyirsiniz?", "Azərbaycan, rus və ingilis dillərində."]],
-    rel: [["/az/iso-45001-documents/", "ISO 45001 SƏTƏM sənədləri"], ["/az/iso-9001-documents/", "ISO 9001 sənədləri"], ["/az/", "QHSE Expert ana səhifə"]],
-    home: "Ana səhifə", wa: "E-poçtla soruşun",
-  },
-  ru: {
-    title: "Консультант по охране труда и ISO в Баку | QHSE Expert",
-    desc: "Консалтинг по охране труда (HSE) и качеству в Баку: внедрение ISO 45001, 9001, 14001, анализ соответствия, внутренний аудит, документы для тендеров.",
-    kick: "Баку · Азербайджан", h1: "Консалтинг по охране труда и качеству в Баку",
-    lead: "Поддержка HSE, СМК и QA/QC для компаний в Азербайджане — от одной процедуры для тендера до полной системы ISO 45001, ISO 9001 или ISO 14001, готовой к сертификации.",
-    buy: "", note: "",
-    secs: [
-      ["Внедрение ISO 45001, ISO 9001 и ISO 14001", "Аудит соответствия требованиям стандарта, понятный план, документированная система (политики, процедуры, формы, реестры, KPI), обучение команды, внутренний аудит и сопровождение до сертификационного аудита. Возможны интегрированные системы менеджмента."],
-      ["Документы HSE для тендеров и предквалификации", "Анкеты подрядчиков, планы HSE, оценки рисков, ППР и методики работ, аварийные планы и процедуры, которые заказчики в Азербайджане требуют от подрядчиков."],
-      ["Аудиты, проверки и специалисты", "Внутренние и предсертификационные аудиты, аудит подрядчиков, проверки HSE и QA/QC на объектах, подбор HSE-менеджеров и инспекторов QA/QC для проектов."],
-    ],
-    faq: [["Кто консультант?", "Вугар Гасанов — ведущий аудитор ISO 9001 и ISO 45001, более 25 лет в качестве и HSE на проектах нефтегаза, EPC, энергетики и строительства."], ["Первая консультация бесплатна?", "Да, первые 30 минут — бесплатно."], ["На каких языках вы работаете?", "На русском, азербайджанском и английском."]],
-    rel: [["/ru/iso-45001-documents/", "Документы по охране труда ISO 45001"], ["/ru/iso-9001-documents/", "Документы ISO 9001"], ["/ru/", "Главная QHSE Expert"]],
-    home: "Главная", wa: "Написать на email",
-  },
-},
+}
 ] };
