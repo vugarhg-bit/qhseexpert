@@ -202,7 +202,7 @@ export async function onRequestPost({ request, env }) {
         const r = await fetch("https://api.anthropic.com/v1/messages", {
           method: "POST",
           headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
-          body: JSON.stringify({ model: cm, max_tokens: 16000, system: sys + " You must deliver the finished document by calling the emit_document tool exactly once, and write nothing else.", messages: [{ role: "user", content: usr }], tools: [{ name: "emit_document", description: "Return the finished document as structured data.", input_schema: sch }], tool_choice: { type: "auto" } })
+          body: JSON.stringify({ model: cm, max_tokens: 32000, system: sys + " You must deliver the finished document by calling the emit_document tool exactly once, and write nothing else.", messages: [{ role: "user", content: usr }], tools: [{ name: "emit_document", description: "Return the finished document as structured data.", input_schema: sch }], tool_choice: { type: "auto" } })
         });
         if (r.ok) {
           const d = await r.json();
