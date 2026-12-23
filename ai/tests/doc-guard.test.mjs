@@ -57,3 +57,10 @@ test("unknown standards and contacts are marked", () => {
   assert.equal(o.length, 2); assert.match(o[0], /EN 99123/); assert.doesNotMatch(o[0], /EN 361/);
 });
 test("a plan that does not follow the steps is not used", () => { assert.equal(readPlan(JSON.stringify({ chosen_method: "x", stages: [{}] }), ["a", "b"]), null); assert.equal(readPlan("", ["a"]), null); });
+test("the frame is read when a list comes as text, a stage is missing or a name differs", () => {
+  const st = n => ({ stage: n, state_at_start: "a", state_at_end: "b", key_actions: ["x"], not_allowed: [] }), steps = ["Isolate the line", "Break the flange", "Leak test"];
+  assert.equal(readPlan(JSON.stringify({ chosen_method: "m", stages: JSON.stringify(steps.map(st)), fixed_values: [] }), steps).stages.length, 3);
+  const p = readPlan(JSON.stringify({ chosen_method: "m", stages: [st("Stage 1: Isolate the line"), st("Leak test")] }), steps); assert.equal(p.stages[2].state_at_start, "a"); assert.equal(p.stages[1].stage, "Break the flange"); assert.match(p.stages[1].state_at_start, /stage before/);
+  assert.equal(readPlan(JSON.stringify({ chosen_method: "m", stages: [st("Paint the wall")] }), steps), null); assert.equal(readPlan("", steps), null);
+});
+test("a lowered severity goes back when the second reading objects", () => { const d = { work_steps: [{ step: "Lift" }], hazard_scenarios: [{ work_step: "Lift", hazard_source: "a", initial_severity: 5, residual_severity: 4, additional_controls: [] }] }; applyRaReview(d, { findings: [{ row: 1, severity: "major", problem: "Severity is lowered from 5 to 4 with no reason", change: "replace_controls", controls: ["Engineering: relief valve on the test set", "Administrative: closed area"] }], missing_hazards: [] }); assert.equal(d.hazard_scenarios[0].residual_severity, 5); });

@@ -111,7 +111,7 @@ const UNIT = "(?:mm|cm|m|km|bar|barg|kPa|MPa|psi|°C|%(?:\\s*(?:LEL|O2|oxygen))?
 const VALUE = new RegExp("(?:\\d+(?:[.,]\\d+)?\\s*(?:-|–|to)\\s*)?\\d+(?:[.,]\\d+)?\\s*" + UNIT + "(?![A-Za-z\\d])", "g"), flat = s => s.toLowerCase().replace(/\s+/g, "").replace(/–/g, "-").replace(/,/g, ".").replace(/minutes?|min$/, "min").replace(/hours?/, "h");
 export const valuesIn = t => [...new Set(String(t).match(VALUE) || [])];
 // Values that are neither in the supplied facts nor in the reviewed template.
-export const newValues = (text, known) => { const k = new Set(valuesIn(known).map(flat)), nums = new Set((String(known).match(/\d+(?:[.,]\d+)?/g) || []).map(x => x.replace(",", "."))); return valuesIn(text).filter(v => !/^0\s*[^\d.,\s]/.test(v) && !k.has(flat(v)) && !(v.match(/\d+(?:[.,]\d+)?/g) || []).every(n => nums.has(n.replace(",", ".")))); };
+export const newValues = (text, known) => { const k = new Set(valuesIn(known).map(flat)), nums = new Set((String(known).match(/\d+(?:[.,]\d+)?/g) || []).map(x => x.replace(",", "."))); return valuesIn(text).filter(v => !/^(0|100)\s*[^\d.,\s]/.test(v) && !k.has(flat(v)) && !(v.match(/\d+(?:[.,]\d+)?/g) || []).every(n => nums.has(n.replace(",", ".")))); };
 // Reviewed limits always stay in the document; a written row about the same limit with other numbers is replaced.
 export function lockLimits(rows, limits) {
   const out = [...list(rows)], done = [];

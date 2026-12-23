@@ -2,7 +2,7 @@
 // 1. planPrompt: one method and the state of the plant at every stage, agreed before the stages are written.
 // 2. reviewPrompt + applyReview: a second reading that looks for contradictions and corrects single actions.
 // 3. checkDocument + cleanText: rules in code. They do not depend on a model and run for every plan.
-import { checkState, newStateChanges, TAG_NAMES } from "./work-state.js";
+import { checkState, newStateChanges, covers, TAG_NAMES } from "./work-state.js";
 const str = v => typeof v === "string" ? v.trim() : "", list = v => Array.isArray(v) ? v : [];
 const S = { type: "string" }, L = { type: "array", items: S }, obj = p => ({ type: "object", additionalProperties: false, required: Object.keys(p), properties: p });
 
@@ -34,7 +34,18 @@ export const planPrompt = (kind, baseline, limits) => " PLAN TASK: do not write 
   + "fixed_values: every number that is used in more than one place, with its source; use the reviewed limits below and do not weaken them. Keep every text short. " + ERROR_CLASSES
   + (limits ? " REVIEWED LIMITS: " + limits : "") + (baseline ? " REVIEWED BASELINE OF THE STAGES (its order was checked by a specialist; change it only for a stated reason): " + baseline : "");
 export function readPlan(text, steps) {
-  try { const p = JSON.parse(text || "{}"); if (!str(p.chosen_method) || list(p.stages).length !== steps.length) return null; p.stages.forEach((s, i) => { s.stage = steps[i]; }); return p; } catch { return null; }
+  // A model sometimes returns a list as text, joins two stages or changes a name; the frame is still useful when most stages are found.
+  const open = v => { if (typeof v === "string") try { return JSON.parse(v); } catch { return v; } return v; };
+  try {
+    const p = open(text || "{}"), stages = list(open(p.stages)).filter(s => s && typeof s === "object"), name = s => str(s.stage).toLowerCase().replace(/^(stage|step)?\s*\d+\s*[.):-]*\s*/, "").replace(/[^a-z0-9\u0400-\u04ff]+/g, " ").trim(), free = new Set(stages.keys());
+    if (!stages.length || !(str(p.chosen_method) || stages.some(s => list(open(s.key_actions)).length))) return null;
+    const take = i => { free.delete(i); return stages[i]; }, found = steps.map(() => null);
+    steps.forEach((st, k) => { const i = [...free].find(i => name(stages[i]) === name({ stage: st })); if (i !== undefined) found[k] = take(i); });
+    if (stages.length === steps.length) steps.forEach((_, k) => { if (!found[k] && free.has(k)) found[k] = take(k); });
+    else steps.forEach((st, k) => { if (found[k]) return; const best = [...free].map(i => [covers(name(stages[i]), st), i]).sort((a, b) => b[0] - a[0])[0]; if (best?.[0] >= 0.5) found[k] = take(best[1]); });
+    if (found.filter(Boolean).length < Math.ceil(steps.length * 0.6)) return null;
+    return { ...p, chosen_method: str(p.chosen_method), fixed_values: list(open(p.fixed_values)), stages: found.map((s, k) => s ? { ...s, stage: steps[k], key_actions: list(open(s.key_actions)), not_allowed: list(open(s.not_allowed)) } : { stage: steps[k], state_at_start: "as the stage before leaves it", state_at_end: "as the next stage needs it" }) };
+  } catch { return null; }
 }
 export const planNote = (p, i = -1) => p ? " BINDING PLAN: the text below is agreed for the whole document. Use this method, these media, values, roles and states only. " + (i >= 0 ? "You write stage " + (i + 1) + ". It starts in its state_at_start and ends in its state_at_end. Do not do work of another stage, do not undo a state that a later stage needs, and do not name another method. " : "") + "Do not mention the plan. PLAN: " + JSON.stringify(p) : "";
 export const WRITING = " Write short: one instruction per action, not more than 40 words, no comparison of methods inside a stage, no field names of the data schema, no remarks about this instruction. ";
@@ -86,6 +97,8 @@ export function applyRaReview(doc, review) {
   for (const f of list(review?.findings)) {
     const r = rows[f.row - 1]; if (!r) continue;
     if (f.change === "replace_controls" && list(f.controls).filter(x => str(x).length > 8).length >= 2) { r.additional_controls = f.controls.filter(x => str(x)); done.push(f); }
+    // The reader finds a severity that was lowered without a reason: the residual severity goes back to the initial one.
+    if (/severity/i.test(str(f.problem)) && /(lower|reduc)/i.test(str(f.problem)) && Number(r.residual_severity) < Number(r.initial_severity)) { r.residual_severity = r.initial_severity; r._rated = true; }
     // A fatal hazard of the reviewed library is not deleted; the doubt is shown to the user.
     if (f.change === "delete_row" && r._fatal) { kept.push("Second reading on a reviewed fatal hazard (" + str(r.hazard_source).slice(0, 100) + "): " + str(f.problem)); continue; }
     if (f.change === "delete_row" && rows.filter((x, i) => x.work_step === r.work_step && !drop.has(i)).length > 3) { drop.add(f.row - 1); done.push(f); }

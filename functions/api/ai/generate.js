@@ -382,8 +382,8 @@ export async function onRequestPost({ request, env }) {
     const agreePlan = async (kind, tpl) => {
       if (!useClaude) return null;
       const base = tpl ? JSON.stringify({ approach: tpl.approach, stages: tpl.stages.map(x => ({ stage: x.title, actions: x.short || x.actions, complete: x.accept, control: x.point })) }).slice(0, 9000) : "", limits = tpl?.limits ? JSON.stringify(tpl.limits) : "";
-      const plan = readPlan(await strong(planPrompt(kind, base, limits), JSON.stringify({ stages: stepList, supplied_facts: safeIntake }), PLAN_SCHEMA, 6000), stepList);
-      guard.plan = plan ? "agreed" : "failed"; return plan;
+      const raw = await strong(planPrompt(kind, base, limits), JSON.stringify({ stages: stepList, supplied_facts: safeIntake }), PLAN_SCHEMA, 6000), plan = readPlan(raw, stepList);
+      guard.plan = plan ? "agreed" : "failed"; if (!plan) guard.plan_reason = raw ? "answer of " + raw.length + " characters could not be read: " + raw.slice(0, 200) : "no answer"; return plan;
     };
     let first = null, generationMode = "single", codeSteps = 0;
     // Fatal hazards of this work from the reviewed library; they and their main controls stay in every register.
@@ -612,15 +612,17 @@ export async function onRequestPost({ request, env }) {
           if (seen.has(key)) return false; seen.add(key); return true;
         });
         for (const sc of document.hazard_scenarios) {
+          // One type per control, and no "Proposed:" inside a column that holds only proposals.
+          if (Array.isArray(sc.additional_controls)) sc.additional_controls = sc.additional_controls.map(c => typeof c === "string" ? c.replace(/^\s*(?:Elimination|Substitution|Engineering|Administrative)\s*(?:\/|and|or)\s*(Substitution|Engineering|Administrative|PPE)\s*:/i, (_, t) => (/ppe/i.test(t) ? "PPE" : t[0].toUpperCase() + t.slice(1).toLowerCase()) + ":").replace(/^(\s*(?:Elimination|Substitution|Engineering|Administrative|PPE)\s*:\s*)?Proposed\s*(?:\([^)]*\))?\s*:\s*(\w)/i, (_, t, x) => (t || "") + x) : c).filter(c => typeof c !== "string" || !/^\W*(no|none)\b.{0,60}\b(control|controls)\b.{0,60}\bconfirmed\b/i.test(c));
           if (!Array.isArray(sc.existing_controls)) continue;
           const keep = [], moved = [];
           for (const c of sc.existing_controls) {
             const words = String(c).toLowerCase().match(/[a-z]{5,}/g) || [];
-            (/none confirmed|not supplied|pending|to be confirmed/i.test(String(c)) || words.some(w => supplied.has(w)) ? keep : moved).push(c);
+            (/none confirmed|not supplied|pending|to be confirmed|\bno\b.{0,60}\bconfirmed\b/i.test(String(c)) || words.some(w => supplied.has(w)) ? keep : moved).push(c);
           }
           if (moved.length) {
             sc.existing_controls = keep.length ? keep : ["None confirmed in the supplied information"];
-            sc.additional_controls = [...(Array.isArray(sc.additional_controls) ? sc.additional_controls : []), ...moved.map(c => "Proposed (not confirmed as existing): " + c)];
+            sc.additional_controls = [...(Array.isArray(sc.additional_controls) ? sc.additional_controls : []), ...moved.map(c => (/^\s*(Elimination|Substitution|Engineering|Administrative|PPE)\s*:/i.test(c) ? "" : "Administrative: ") + String(c).replace(/[.\s]+$/, "") + " (to be confirmed on site)")];
           }
         }
       }
@@ -790,7 +792,7 @@ export async function onRequestPost({ request, env }) {
       if (extra.length) notes.push("Actions written by AI in addition to the reviewed order of work. Read these first: " + extra.map(([i, a]) => "stage " + i + ": " + a.join(", ")).join("; "));
       if (written) { const known = JSON.stringify([safeIntake, msTemplate, master, fatal ? FAMILIES.map(f => f[2].map(c => c[1])) : null]) + standardsInEquipment, text = ms ? JSON.stringify([document.activity_summary, (document.work_sequence || []).map(x => [x.method, x.acceptance]), document.technical_requirements]) : JSON.stringify((document.hazard_scenarios || []).map(x => x.additional_controls)), odd = newValues(text, known); guard.new_values = odd.length; if (odd.length) notes.push("These values come from AI, not from your data or the reviewed template. Confirm each one or replace it: " + odd.slice(0, 20).join("; ")); }
       if (written && !/^done/.test(guard.review)) notes.push("CHECK BEFORE USE. The automatic second reading was not completed. Read all stages in order and look for contradictions");
-      else if (lastCritical && guard.review === "done_2") notes.push("CHECK BEFORE USE. The second reading corrected critical points until its last pass. Read the order of work with special care");
+      else if (lastCritical) notes.push("CHECK BEFORE USE. The second reading corrected critical points until its last pass. Read the order of work with special care");
       if (written || (!master && !msTemplate)) { const lib = await getMsLibrary(env).catch(() => null); notes.push(...checkFacts(document, safeIntake, [...standardsBase(JSON.stringify(Object.values(lib || {}).map(t => [t.standards, t.limits]))), ...standardsBase(standardsInEquipment), ...standardsBase(JSON.stringify(master?.references || []))])); }
       guard.warnings = notes; document.missing_information = [...notes, ...(document.missing_information || [])];
     }
