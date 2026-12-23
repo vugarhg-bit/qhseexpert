@@ -64,3 +64,13 @@ test("risk assessment needs only task, site and steps; standard matrix and RA-00
   assert.match(sent, /RA-00/);
   assert.match(sent, /Standard 5x5 matrix/);
 });
+
+test("reworded step names are linked back to the supplied steps", async () => {
+  const draft = JSON.parse(JSON.stringify(good));
+  draft.hazard_scenarios[0].work_step = "Isolate the line (PTW)";
+  globalThis.fetch = async url => { url = String(url); const ok = b => new Response(JSON.stringify(b)); if (url.includes("/auth/v1/user")) return ok({ id: "u1" }); if (url.includes("/memberships")) return ok([{ role: "admin" }]); if (url.includes("org_is_writable")) return ok(true); if (url.includes("select=id&event_type")) return ok([]); return ok([{ id: "d1" }]); };
+  const env = { SUPABASE_URL: "https://x.supabase.co", SUPABASE_ANON_KEY: "k", AI: { run: async () => ({ response: JSON.stringify(draft) }) } };
+  const req = new Request("https://qhseexpert.com/api/ai/generate", { method: "POST", headers: { authorization: "Bearer t", origin: "https://qhseexpert.com" }, body: JSON.stringify({ document_type: "risk_assessment", organization_id: "o1", intake }) });
+  const body = await (await onRequestPost({ request: req, env })).json();
+  assert.equal(body.document.hazard_scenarios[0].work_step, "Isolate line");
+});

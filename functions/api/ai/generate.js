@@ -268,6 +268,16 @@ export async function onRequestPost({ request, env }) {
       if (Array.isArray(document.work_steps)) document.work_steps = document.work_steps.map(x => x && typeof x === "object" ? { ...x, step: unnumber(x.step) } : x);
       if (Array.isArray(document.hazard_scenarios)) for (const sc of document.hazard_scenarios) sc.work_step = unnumber(sc.work_step);
       if (Array.isArray(document.references_and_basis)) document.references_and_basis = document.references_and_basis.filter(r => !/QHSEExpert internal/i.test(String(r)));
+      if (type === "risk_assessment" && steps.length) {
+        const toks = v => new Set(String(v || "").toLowerCase().replace(/\([^)]*\)/g, " ").match(/[a-z0-9]{3,}/g) || []);
+        const best = text => {
+          const a = toks(text); let top = null, topScore = 0;
+          for (const st of steps) { const b = toks(st); if (!a.size || !b.size) continue; let inter = 0; for (const t of a) if (b.has(t)) inter++; const score = inter / Math.max(a.size, b.size); if (score > topScore) { topScore = score; top = st; } }
+          return topScore >= 0.6 ? top : null;
+        };
+        if (Array.isArray(document.work_steps)) document.work_steps = document.work_steps.map(x => { const m = x && typeof x === "object" ? best(x.step) : null; return m ? { ...x, step: m } : x; });
+        if (Array.isArray(document.hazard_scenarios)) for (const sc of document.hazard_scenarios) { const m = best(sc.work_step); if (m) sc.work_step = m; }
+      }
       if (type === "risk_assessment" && Array.isArray(document.hazard_scenarios)) {
         const supplied = new Set(String([safeIntake.work_steps, safeIntake.permits, safeIntake.conditions, safeIntake.equipment, safeIntake.emergency, safeIntake.people].join(" ")).toLowerCase().match(/[a-z]{5,}/g) || []);
         const seen = new Set();
