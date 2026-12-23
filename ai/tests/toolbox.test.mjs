@@ -31,3 +31,6 @@ test("an emergency list holds actions, arrangements become check points", () => 
 });
 test("general rules never push out or join the measures of the hazard itself", () => { const g = new Set(["Elimination: general rule"]), p = pickHazards(m, 5, [], g); assert.ok(!JSON.stringify(p).includes("eneral rule")); });
 test("a focus that the work does not have is said openly", () => assert.match(fromWork(m, { ...ctx, focus: ["electric"] }).missing_information[0], /no separate danger.*Electricity/));
+
+import { inner } from "../../functions/api/ai/toolbox.js";
+test("abbreviations keep their capitals inside a sentence", () => { assert.equal(inner("Fall of a tool"), "fall of a tool"); assert.equal(inner("H2S gas"), "H2S gas"); assert.equal(inner("HVAC maintenance"), "HVAC maintenance"); assert.equal(inner("A trench falls in"), "a trench falls in"); });

@@ -18,6 +18,8 @@ const str = (v, n = 400) => typeof v === "string" ? v.trim().slice(0, n) : "";
 const picks = (v, map) => str(v, 600).split(/\s*;\s*/).filter(k => Object.hasOwn(map, k));
 const cap = s => { s = str(s); return s.charAt(0).toUpperCase() + s.slice(1); };
 const clean = s => cap(str(s).replace(/\s*\((?:record )?(?:to be confirmed|TBC)[^)]*\)/gi, "").replace(/^(Elimination|Substitution|Engineering|Administrative|PPE)\s*:\s*/i, "").trim());
+// First letter small inside a sentence; abbreviations such as H2S, CO, HVAC and MEWP stay as they are.
+export const inner = s => { s = str(s); return /^[A-Z][a-z]|^A /.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s; };
 const uniq = l => { const s = new Set(); return l.filter(x => { const k = str(x).toLowerCase(); return k && !s.has(k) && s.add(k); }); };
 const FILLER = /^Administrative: (brief the crew on this hazard|supervisor verifies the controls on site|stop work and report to the supervisor if the controls|written method statement and risk assessment briefed)/i;
 export function pickHazards(m, size, focus, general = new Set()) {
@@ -34,7 +36,7 @@ export function pickHazards(m, size, focus, general = new Set()) {
     take.forEach(x => used.add(x.c));
     const does = take.length > 1 ? take : [...take, ...(h.controls || []).filter(c => /^PPE/i.test(c) && !general.has(c)).slice(0, 1).map(c => ({ c }))];
     if (!does.length) does.push(...(h.controls || []).slice(0, 2).map(c => ({ c })));
-    return { hazard: cap(h.source) + (h.mechanism ? ": " + str(h.mechanism).charAt(0).toLowerCase() + str(h.mechanism).slice(1) : ""), what_can_happen: cap((h.consequences || []).map((c, n) => n && /^[A-Z][a-z]/.test(c) ? c.charAt(0).toLowerCase() + c.slice(1) : c).join(", ")), what_we_do: uniq(does.map(x => clean(x.c))), _step: h.work_step, _hit: hit(h) };
+    return { hazard: cap(h.source) + (h.mechanism ? ": " + inner(h.mechanism) : ""), what_can_happen: cap((h.consequences || []).map((c, n) => n && /^[A-Z][a-z]/.test(c) ? c.charAt(0).toLowerCase() + c.slice(1) : c).join(", ")), what_we_do: uniq(does.map(x => clean(x.c))), _step: h.work_step, _hit: hit(h) };
   });
 }
 function base({ intake, title, minutes, today, reason }) {
@@ -43,7 +45,7 @@ function base({ intake, title, minutes, today, reason }) {
 export function fromWork(m, ctx) {
   const d = base({ ...ctx, title: m.title }), size = TB_SIZE[ctx.minutes], hz = pickHazards(m, size, ctx.focus, ctx.general), steps = (m.steps || []).map(s => str(typeof s === "object" ? s.step : s));
   d.key_hazards = hz.map(({ _step, _hit, ...h }) => h);
-  d.opening = "Today we do this work: " + m.title.charAt(0).toLowerCase() + m.title.slice(1) + ". " + (ctx.reason === "incident" ? "We talk today because something happened. We look at the cause, not for a guilty person. " : ctx.reason === "change" ? "Something has changed, so the plan of yesterday is not enough. " : ctx.reason === "newcomers" ? "There are new people in the crew. Ask every question, there are no stupid ones. " : "") + "We look at " + hz.length + " dangers that can hurt us most and at what we do against them. Anyone may stop the work if something is not safe.";
+  d.opening = "Today we do this work: " + inner(m.title) + ". " + (ctx.reason === "incident" ? "We talk today because something happened. We look at the cause, not for a guilty person. " : ctx.reason === "change" ? "Something has changed, so the plan of yesterday is not enough. " : ctx.reason === "newcomers" ? "There are new people in the crew. Ask every question, there are no stupid ones. " : "") + "We look at " + hz.length + " dangers that can hurt us most and at what we do against them. Anyone may stop the work if something is not safe.";
   d.before_start = uniq([...readyLines((m.emergency || []).map(clean)).slice(0, 4), ...(m.profile?.hold_points || []).map(x => checkPoint(clean(x))).slice(0, 4), ...d.before_start]);
   d.ppe_schedule = uniq((m.ppe || []).map(clean)).slice(0, 8);
   d.stop_work_triggers = uniq((m.stop_work || []).map(x => stopLine(clean(x)))).slice(0, 6);

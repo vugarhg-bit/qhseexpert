@@ -76,3 +76,4 @@ test("every project type in the form is unique", () => {
   const ids = DC_PACKS.flatMap(([, p]) => p.map(x => x[0]));
   assert.equal(new Set(ids).size, ids.length); assert.ok(ids.length >= 70); assert.equal(typeof collectDc, "function");
 });
+test("internal records are not sent to the client", () => { const d = make({ library_id: "substation", project: "P" }), r = d.register_rows.find(x => x.document_title === "Toolbox Talk Register"); assert.equal(r.review_class, "Internal"); assert.ok(r.distribution && !/client/i.test(r.distribution)); });

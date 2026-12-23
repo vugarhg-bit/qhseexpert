@@ -181,8 +181,9 @@ export function buildRegister(lib, intake, templateId) {
     if (t === "CER" && kind !== "company" && /certificate|approval|calibration/i.test(title) && !/taking-over|ready for start-up|handback|hydrocarbon-free|falsework|hydrostatic|declaration|management system/i.test(title)) ro[0] = "Issuing body or supplier; collected by " + ro[0];
     if (/^taking-over certificate/i.test(title)) { ro[0] = "Project Manager"; ro[1] = "Commissioning Manager"; ro[2] = "Client Representative"; }
     ro[3] = ro[3][0].toUpperCase() + ro[3].slice(1);
-    if (kind !== "company" && c !== "N" && !/client/i.test(ro[3])) ro[3] = "Client; " + ro[3][0].toLowerCase() + ro[3].slice(1);
-    ro[3] = ro[3].replace(/^Client; (hR|hSE|qC)/, (_, x) => "Client; " + x.toUpperCase());
+    if (kind !== "company" && c !== "N" && !/client/i.test(ro[3])) ro[3] = "Client; " + (/^[A-Z][a-z]/.test(ro[3]) ? ro[3][0].toLowerCase() + ro[3].slice(1) : ro[3]);
+    // Internal records stay in the company: the client is not on their distribution list.
+    if (c === "N" && kind !== "company") { const own = ro[3].split(/\s*;\s*/).filter(x => !/\bclient\b/i.test(x)).join("; ") || "project team"; ro[3] = own[0].toUpperCase() + own.slice(1); }
     return { document_number: "", document_title: title, document_type: t, discipline: d, originator: ro[0], checker: ro[1], approver: ro[2] + (kind !== "company" && c === "A" && !/client/i.test(ro[2]) ? " + client" : ""), revision: firstRev, status: kind === "company" ? "Draft" : "Planned", issue_purpose: purpose(t, c, kind), review_class: CLASS[c], planned_issue_date: str(intake.library_id) === "tender_package" && st === "K" ? TENDER : STAGES[st], actual_issue_date: "Not issued", review_due_date: reviewDue(t, st, kind), distribution: ro[3], transmittal_reference: c === "N" ? "Not required (internal)" : "At first issue", retention: retention(t, d, kind), comments: note };
   };
   const rows = src.map(mk);

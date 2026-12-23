@@ -255,7 +255,7 @@ export function buildGeneral(m, intake, stepList) {
   return {
     title: "Risk Assessment - " + task,
     scope: task + (loc ? " at " + loc : "") + ". Covers: " + stepList.join("; ") + ".",
-    activity_summary: "This assessment covers " + task.toLowerCase() + (loc ? " at " + loc : "") + ", carried out in " + stepList.length + " steps by " + (intake.people && intake.people.trim() ? intake.people.trim() : "the work crew") + (intake.equipment && intake.equipment.trim() ? " using " + intake.equipment.trim() : "") + ". Conditions identified: " + (intake.conditions && intake.conditions.trim() ? intake.conditions.trim() : "none declared") + ". Permits: " + (permits.trim() || "to be confirmed") + ". " + (pr.method ? pr.method + " " : "") + "Controls follow the hierarchy of controls and every proposed rating is to be confirmed by the assessment team.",
+    activity_summary: "This assessment covers " + (/^[A-Z][a-z]/.test(task) ? task[0].toLowerCase() + task.slice(1) : task) + (loc ? " at " + loc : "") + ", carried out in " + stepList.length + " steps by " + (intake.people && intake.people.trim() ? intake.people.trim() : "the work crew") + (intake.equipment && intake.equipment.trim() ? " using " + intake.equipment.trim() : "") + ". Conditions identified: " + (intake.conditions && intake.conditions.trim() ? intake.conditions.trim() : "none declared") + ". Permits: " + (permits.trim() || "to be confirmed") + ". " + (pr.method ? pr.method + " " : "") + "Controls follow the hierarchy of controls and every proposed rating is to be confirmed by the assessment team.",
     work_steps: stepList.map(s => ({ step: s })),
     competence_and_training: m.competence || [],
     ppe_schedule: ppe,
@@ -264,7 +264,7 @@ export function buildGeneral(m, intake, stepList) {
     assumptions: ["Ratings and controls are proposed from an expert-reviewed base and adapted to the information supplied", ...(pr.assumptions || []), "Equipment, crew and permits are as stated in the intake; anything marked 'to be confirmed' must be verified before issue"],
     missing_information: missing,
     risk_matrix: mtx,
-    review_checks: ["Competent person has reviewed every hazard and control against actual site conditions", ...(pr.review_checks || ["Isolation and permit details confirmed on site"]), "Crew briefed and signed on to the assessment", "Emergency arrangements verified at the work location"],
+    review_checks: [...new Set(["Competent person has reviewed every hazard and control against actual site conditions", ...(pr.review_checks || ["Isolation and permit details confirmed on site"]), "Crew briefed and signed on to the assessment", "Emergency arrangements verified at the work location"])],
     life_saving_rules_screen: m.life_saving_rules || [],
     process_safety_considerations: flam ? (m.process_safety || []) : (m.process_safety || []).slice(0, 2),
     simops_interfaces: simopsOn || (m.simops || []).length ? (m.simops || []) : ["No simultaneous operations declared; confirm with the area authority before work starts"],
