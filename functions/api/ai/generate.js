@@ -1,4 +1,4 @@
-import { getMaster, masterForSteps, masterForGeneral, assembleStep, conditionRows, buildGeneral, buildMethodStatement } from "./library.js";
+import { getMaster, masterForSteps, masterForGeneral, assembleStep, conditionRows, buildGeneral, buildMethodStatement, buildMethodSteps } from "./library.js";
 import { getDcLibrary, buildRegister, finaliseRegister, registerChunks, completeRow, DC_DEFAULTS, STAGES as DC_STAGES } from "./dc-library.js";
 const JSON_HEADERS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
@@ -6,12 +6,12 @@ const MAX_BODY = 96_000;
 const TYPES = new Set(["risk_assessment", "method_statement", "document_control"]);
 const REQUIRED = {
   risk_assessment: ["task", "location", "work_steps"],
-  method_statement: ["task", "project", "location", "work_steps", "people", "equipment", "conditions", "permits", "emergency"],
+  method_statement: ["task", "location", "work_steps"],
   document_control: ["project", "task", "location", "document_categories", "document_numbering", "revision_scheme", "approval_workflow", "document_statuses", "distribution_rules", "register_rows"]
 };
 const CRITICAL = {
   risk_assessment: ["task", "location", "work_steps"],
-  method_statement: ["task", "location", "work_steps", "people", "equipment", "permits", "emergency"],
+  method_statement: ["task", "location", "work_steps"],
   document_control: ["project", "document_categories", "document_numbering", "revision_scheme", "approval_workflow", "document_statuses", "register_rows"]
 };
 const str = v => typeof v === "string" ? v.trim() : "";
@@ -88,10 +88,10 @@ const TEMPLATE_SOURCE_BASIS = {
   {source:"QHSEExpert internal library — QMS-REG-01 Register of Forms and Records",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/QMS-REG-01-Annex-C-Register-of-Forms-and-Records-preview.pdf",use:"Internal controlled forms/records catalogue reference for document classification and traceability."}
  ]
 };
-function missingFields(type, intake, lenient = false) {
+function missingFields(type, intake) {
   // Numbering, revision, status and distribution rules have standard defaults, so only the project and the document list source are needed.
   if (type === "document_control") return ["project", ...(str(intake.library_id) || str(intake.dc_disciplines) ? [] : ["register_rows"])].filter(k => str(intake[k]).length < 3);
-  return (lenient && type === "method_statement" ? REQUIRED.risk_assessment : REQUIRED[type]).filter(k => !str(intake[k]) || str(intake[k]).length < 3);
+  return REQUIRED[type].filter(k => !str(intake[k]) || str(intake[k]).length < 3);
 }
 function safeText(v, max = 6000) { return str(v).slice(0, max); }
 export const AI_PLANS = {
@@ -164,7 +164,7 @@ export async function onRequestPost({ request, env }) {
     const userUsed = await supabase(base + evt + "&actor_id=eq." + encodeURIComponent(profile.id) + "&created_at=gte." + since(1) + "&limit=" + (hourLimit + 1), token, env.SUPABASE_ANON_KEY);
     if (Array.isArray(userUsed) && userUsed.length >= hourLimit)
       return json({ status: "error", error: "Too many documents generated in the last hour (limit " + hourLimit + "). Please wait before generating more." }, 429);
-    const gaps = missingFields(type, intake, !useClaude && !!str(intake.library_id));
+    const gaps = missingFields(type, intake);
     if (gaps.length) {
       const labels = { task:"Exact task and scope / register purpose", project:"Project / client", location:"Worksite and project location", work_steps:"Actual step-by-step work sequence", people:"Workforce, roles and competence", equipment:"Plant, tools, materials and substances", conditions:"Site conditions, interfaces and SIMOPS", emergency:"Emergency and rescue arrangements", risk_matrix:"Company-approved risk matrix and acceptance criteria", permits:"Required permits, isolations and authorisations", document_categories:"Document types and disciplines to be controlled", document_numbering:"Approved document numbering convention", revision_scheme:"Revision and status coding convention", approval_workflow:"Originator, checker and approver workflow", document_statuses:"Client-approved document statuses", distribution_rules:"Distribution, transmittal and controlled-copy rules", register_rows:"List of document titles/deliverables to include, one per line" };
       const questions = gaps.map(key => ({ field: key, question: (labels[key] || key) + " — please provide the actual information, or state 'not confirmed'." }));
@@ -191,8 +191,8 @@ export async function onRequestPost({ request, env }) {
         assumptions:{type:"array",items:{type:"string"}},missing_information:{type:"array",items:{type:"string"}},risk_matrix:{type:"string"},review_checks:{type:"array",items:{type:"string"}},life_saving_rules_screen:{type:"array",items:{type:"string"}},process_safety_considerations:{type:"array",items:{type:"string"}},simops_interfaces:{type:"array",items:{type:"string"}},environmental_controls:{type:"array",items:{type:"string"}},stop_work_triggers:{type:"array",items:{type:"string"}},references_and_basis:{type:"array",items:{type:"string"}}
       }
     } : type === "method_statement" ? {
-      type:"object",additionalProperties:false,required:["title","purpose_scope","responsibilities","resources","prerequisites","permits_isolations","work_sequence","hold_points","hazards_controls","emergency","handover","assumptions","missing_information","review_checks","life_saving_rules_screen","process_safety_barriers","simops_controls","environmental_controls","stop_work_triggers","references_and_basis"],
-      properties:{title:{type:"string"},purpose_scope:{type:"string"},responsibilities:{type:"array",items:{type:"string"}},resources:{type:"array",items:{type:"string"}},prerequisites:{type:"array",items:{type:"string"}},permits_isolations:{type:"array",items:{type:"string"}},work_sequence:{type:"array",items:{type:"object",additionalProperties:false,required:["step","method","responsible_role","resources","prerequisites","permits_isolations","hazards_controls","hold_points","verification"],properties:{step:{type:"string"},method:{type:"string"},responsible_role:{type:"string"},resources:{type:"array",items:{type:"string"}},prerequisites:{type:"array",items:{type:"string"}},permits_isolations:{type:"array",items:{type:"string"}},hazards_controls:{type:"array",items:{type:"string"}},hold_points:{type:"array",items:{type:"string"}},verification:{type:"string"}}}},hold_points:{type:"array",items:{type:"string"}},hazards_controls:{type:"array",items:{type:"string"}},emergency:{type:"string"},handover:{type:"array",items:{type:"string"}},life_saving_rules_screen:{type:"array",items:{type:"string"}},process_safety_barriers:{type:"array",items:{type:"string"}},simops_controls:{type:"array",items:{type:"string"}},environmental_controls:{type:"array",items:{type:"string"}},stop_work_triggers:{type:"array",items:{type:"string"}},references_and_basis:{type:"array",items:{type:"string"}},assumptions:{type:"array",items:{type:"string"}},missing_information:{type:"array",items:{type:"string"}},review_checks:{type:"array",items:{type:"string"}}}
+      type:"object",additionalProperties:false,required:["title","purpose_scope","activity_summary","responsibilities","resources","ppe_schedule","competence_and_training","prerequisites","permits_isolations","work_sequence","hold_points","hazards_controls","emergency","handover","assumptions","missing_information","review_checks","life_saving_rules_screen","process_safety_barriers","simops_controls","environmental_controls","stop_work_triggers","references_and_basis"],
+      properties:{title:{type:"string"},purpose_scope:{type:"string"},activity_summary:{type:"string"},responsibilities:{type:"array",items:{type:"string"}},resources:{type:"array",items:{type:"string"}},ppe_schedule:{type:"array",items:{type:"string"}},competence_and_training:{type:"array",items:{type:"string"}},prerequisites:{type:"array",items:{type:"string"}},permits_isolations:{type:"array",items:{type:"string"}},work_sequence:{type:"array",items:{type:"object",additionalProperties:false,required:["step","method","responsible_role","resources","prerequisites","permits_isolations","hazards_controls","hold_points","verification"],properties:{step:{type:"string"},method:{type:"string"},responsible_role:{type:"string"},resources:{type:"array",items:{type:"string"}},prerequisites:{type:"array",items:{type:"string"}},permits_isolations:{type:"array",items:{type:"string"}},hazards_controls:{type:"array",items:{type:"string"}},hold_points:{type:"array",items:{type:"string"}},verification:{type:"string"}}}},hold_points:{type:"array",items:{type:"string"}},hazards_controls:{type:"array",items:{type:"string"}},emergency:{type:"string"},handover:{type:"array",items:{type:"string"}},life_saving_rules_screen:{type:"array",items:{type:"string"}},process_safety_barriers:{type:"array",items:{type:"string"}},simops_controls:{type:"array",items:{type:"string"}},environmental_controls:{type:"array",items:{type:"string"}},stop_work_triggers:{type:"array",items:{type:"string"}},references_and_basis:{type:"array",items:{type:"string"}},assumptions:{type:"array",items:{type:"string"}},missing_information:{type:"array",items:{type:"string"}},review_checks:{type:"array",items:{type:"string"}}}
     } : {
       type:"object",additionalProperties:false,required:["title","purpose_scope","document_numbering_rule","revision_scheme","approval_workflow","status_definitions","distribution_controls","register_columns","register_rows","assumptions","missing_information","review_checks","references_and_basis","procedure_sections"],
       properties:{procedure_sections:{type:"array",items:{type:"object",additionalProperties:false,required:["heading","items"],properties:{heading:{type:"string"},items:{type:"array",items:{type:"string"}}}}},title:{type:"string"},purpose_scope:{type:"string"},document_numbering_rule:{type:"string"},revision_scheme:{type:"string"},approval_workflow:{type:"array",items:{type:"string"}},status_definitions:{type:"array",items:{type:"string"}},distribution_controls:{type:"array",items:{type:"string"}},register_columns:{type:"array",items:{type:"string"}},register_rows:{type:"array",items:{type:"object",additionalProperties:false,required:["document_number","document_title","document_type","discipline","originator","checker","approver","revision","status","planned_issue_date","actual_issue_date","review_due_date","distribution","transmittal_reference","comments","issue_purpose","review_class","retention"],properties:{issue_purpose:{type:"string"},review_class:{type:"string"},retention:{type:"string"},document_number:{type:"string"},document_title:{type:"string"},document_type:{type:"string"},discipline:{type:"string"},originator:{type:"string"},checker:{type:"string"},approver:{type:"string"},revision:{type:"string"},status:{type:"string"},planned_issue_date:{type:"string"},actual_issue_date:{type:"string"},review_due_date:{type:"string"},distribution:{type:"string"},transmittal_reference:{type:"string"},comments:{type:"string"}}}},assumptions:{type:"array",items:{type:"string"}},missing_information:{type:"array",items:{type:"string"}},review_checks:{type:"array",items:{type:"string"}},references_and_basis:{type:"array",items:{type:"string"}}}
@@ -351,6 +351,36 @@ export async function onRequestPost({ request, env }) {
         } catch { first = null; }
       } else if (g && g.errResp) first = g;
     }
+    // Method statements follow the same pattern: general sections in one call and one call per work step, in parallel.
+    if (!first && type === "method_statement" && stepList.length >= 2 && stepList.length <= 12) {
+      const genSchema = JSON.parse(JSON.stringify(schema));
+      delete genSchema.properties.work_sequence;
+      genSchema.required = genSchema.required.filter(k => k !== "work_sequence");
+      const stepSchema = { type:"object", additionalProperties:false, required:["work_sequence"], properties:{ work_sequence: schema.properties.work_sequence } };
+      const usedMs = new Set(), libRows = master ? stepList.map((st, i) => assembleStep(master, st, usedMs, { i, n: stepList.length }) || []) : [];
+      const libSteps = master && libRows.every(r => r.length >= 3) ? buildMethodSteps(master, safeIntake, stepList, libRows) : null;
+      const MS_RULES = " METHOD STATEMENT RULES: the reader is the crew at the work point. Write numbered actions in the order they are done, one instruction per action, starting with a verb. Say who does it, with what, to what standard and how it is checked. Never repeat the same sentence in several steps, never fill a field with a generic phrase, and never write that a client fact, certificate, value or resource exists unless it was supplied; mark it Proposed or to be confirmed.";
+      const PRO_MS = useClaude ? " PAID-TIER STANDARD: you are the lead construction and operations engineer on this job and a chartered safety practitioner, with 20+ years in oil, gas, construction and industry. The text must be clearly beyond a generic template: specific to this step, equipment, location, crew and conditions; with measurable acceptance criteria, tolerances or intervals where the facts or a well-known standard support them; naming the governing standard where you are sure of it (ISO, EN, IEC, API, ASME, OSHA, IOGP); covering failure modes, interfaces, recovery if something goes wrong and the point of no return." : "";
+      const genSystem = systemPrompt + MS_RULES + PRO_MS + " PART TASK: produce every field EXCEPT work_sequence (the steps are written separately). activity_summary: 4 to 6 sentences on what is done, where, by whom, with what, the main energy sources and the critical stage. responsibilities: one line per role with its real duties and the hold points it releases. hazards_controls: 6 to 10 critical controls, each with the step it belongs to and how it is verified. prerequisites, handover and review_checks: concrete, checkable items. emergency: credible scenarios for this work, one per line, each with the first actions." + (master ? " REFERENCE ONLY (learn from it, improve on it, omit what does not fit): " + masterForGeneral(master) + (master.ms ? " Typical resources and prerequisites: " + JSON.stringify({ resources: master.ms.res, prerequisites: master.ms.pre }) : "") : "");
+      const stepSystem = systemPrompt + MS_RULES + PRO_MS + " STEP TASK: you are given ONE work step. Return exactly one work_sequence row for it with step set to the exact step text. method: a one-sentence summary, then 7 to 12 numbered actions separated by line breaks, covering preparation, execution, checks and leaving the step safe. resources: only what this step needs, with rating or type. prerequisites: what must be complete from the previous step and which documents must be valid. permits_isolations: only those that apply to this step. hazards_controls: 4 to 6 entries in the form Hazard (source): control; control; control, with 3 to 5 controls each in the order of the hierarchy of controls. hold_points: the hold or witness points with the releasing role and the acceptance criterion, or a reasoned statement that none applies. verification: the checks, criteria and records.";
+      const results = await Promise.all([
+        callModel(genSystem, userInput, genSchema, { claudeMax: 9000, wMax: 9000 }).catch(() => ({ outputText: "" })),
+        ...stepList.map((st, i) => {
+          const facts = JSON.stringify({ work_step: st, step_number: i + 1, all_steps: stepList, confirmed_project_facts: safeIntake, selected_template_contract: templateContract });
+          const sys = stepSystem + (libSteps ? " REFERENCE ONLY: a reviewed baseline for this step is given below. Learn from it, but do not copy it or limit yourself to it; your own judgement leads and must exceed it: " + JSON.stringify(libSteps[i]).slice(0, 5000) : "");
+          const read = r => { try { const row = JSON.parse(r?.outputText || "{}").work_sequence?.[0]; return row && str(row.method).length > 60 ? { ...row, step: st } : null; } catch { return null; } };
+          return callModel(sys, facts, stepSchema, { claudeMax: 6000, wMax: 7000 }).then(read).catch(() => null).then(row => { if (row) return row; if (libSteps) { codeSteps++; return libSteps[i]; } return callModel(sys, facts, stepSchema, { claudeMax: 6000, wMax: 7000 }).then(read).catch(() => null); });
+        })
+      ]);
+      const g = results[0], rows = results.slice(1);
+      let doc = null; try { doc = g?.outputText ? JSON.parse(g.outputText) : null; } catch { doc = null; }
+      if (!doc && libSteps) { doc = buildMethodStatement(master, safeIntake, stepList, libRows); generationMode = "library_general_"; }
+      if (doc && rows.every(Boolean)) {
+        doc.work_sequence = rows;
+        first = { outputText: JSON.stringify(doc), model: g?.model || "QHSE Expert library (rule-based)" };
+        generationMode = (generationMode === "library_general_" ? generationMode : "") + "parallel_ms_" + stepList.length + "_steps" + (codeSteps ? "_lib" + codeSteps : "");
+      } else if (g?.errResp && !libSteps) first = g;
+    }
     const dcLib = type === "document_control" ? await getDcLibrary(env) : null;
     if (dcLib && !useClaude) {
       const b = buildRegister(dcLib, safeIntake, templateId);
@@ -451,13 +481,24 @@ export async function onRequestPost({ request, env }) {
           const keep = [], moved = [];
           for (const c of sc.existing_controls) {
             const words = String(c).toLowerCase().match(/[a-z]{5,}/g) || [];
-            (/none confirmed|not supplied|pending/i.test(String(c)) || words.some(w => supplied.has(w)) ? keep : moved).push(c);
+            (/none confirmed|not supplied|pending|to be confirmed/i.test(String(c)) || words.some(w => supplied.has(w)) ? keep : moved).push(c);
           }
           if (moved.length) {
             sc.existing_controls = keep.length ? keep : ["None confirmed in the supplied information"];
             sc.additional_controls = [...(Array.isArray(sc.additional_controls) ? sc.additional_controls : []), ...moved.map(c => "Proposed (not confirmed as existing): " + c)];
           }
         }
+      }
+      if (type === "method_statement" && Array.isArray(document.work_sequence)) {
+        document.work_sequence = document.work_sequence.filter(x => x && typeof x === "object");
+        document.work_sequence.forEach((row, i) => {
+          row.step = unnumber(row.step);
+          if (steps.length === document.work_sequence.length) row.step = steps[i];
+          // Keep numbered actions on separate lines even when the model returns one paragraph.
+          if (typeof row.method === "string" && !/\n/.test(row.method)) row.method = row.method.replace(/\s+(?=\d{1,2}[.)]\s+[A-Z])/g, "\n");
+          for (const k of ["resources", "prerequisites", "permits_isolations", "hazards_controls", "hold_points"]) { if (typeof row[k] === "string") row[k] = row[k].split(/\n+/).map(x => x.trim()).filter(Boolean); if (Array.isArray(row[k])) row[k] = [...new Set(row[k].map(x => String(x ?? "").trim()).filter(Boolean))]; }
+          if (Array.isArray(row.verification)) row.verification = row.verification.join("; ");
+        });
       }
       return document;
     };
@@ -487,8 +528,8 @@ export async function onRequestPost({ request, env }) {
     }
     if (type==="method_statement") {
       const sequence = Array.isArray(document.work_sequence) ? document.work_sequence : [];
-      if (sequence.length < Math.max(3, requestedSteps.length)) issues.push("Method statement does not cover the supplied work sequence in sufficient detail.");
-      sequence.forEach((step,i)=>{const n=i+1;if(!step||typeof step!=="object"||Array.isArray(step)){issues.push("Method statement sequence row "+n+" is not structured.");return;}for(const key of ["step","method","responsible_role","verification"])if(!String(step[key]||"").trim())issues.push("Method statement sequence row "+n+" is missing "+key+".");for(const key of ["resources","prerequisites","permits_isolations","hazards_controls","hold_points"])if(!Array.isArray(step[key]))issues.push("Method statement sequence row "+n+" has an invalid "+key+" list.");});
+      if (sequence.length < Math.max(2, requestedSteps.length)) issues.push("Method statement does not cover the supplied work sequence in sufficient detail.");
+      sequence.forEach((step,i)=>{const n=i+1;if(step&&typeof step==="object"&&String(step.method||"").length<150)issues.push("Method statement sequence row "+n+" is too short: describe the actions in order.");if(step&&typeof step==="object"&&(!Array.isArray(step.hazards_controls)||step.hazards_controls.length<2))issues.push("Method statement sequence row "+n+" needs at least two hazards with their controls.");if(!step||typeof step!=="object"||Array.isArray(step)){issues.push("Method statement sequence row "+n+" is not structured.");return;}for(const key of ["step","method","responsible_role","verification"])if(!String(step[key]||"").trim())issues.push("Method statement sequence row "+n+" is missing "+key+".");for(const key of ["resources","prerequisites","permits_isolations","hazards_controls","hold_points"])if(!Array.isArray(step[key]))issues.push("Method statement sequence row "+n+" has an invalid "+key+" list.");});
       if (!String(document.title || "").trim() || !String(document.purpose_scope || "").trim()) issues.push("Method statement title and purpose/scope must be populated.");
       if (!Array.isArray(document.responsibilities) || !document.responsibilities.some(x=>String(x).trim())) issues.push("Method statement responsibilities are missing.");
       if (!Array.isArray(document.resources) || !document.resources.some(x=>String(x).trim())) issues.push("Method statement resources are missing.");

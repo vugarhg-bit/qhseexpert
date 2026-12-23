@@ -1,11 +1,12 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
+import { methodClientRows, rebalanceEqualColumns } from "../app/export-layout.js";
 const html = readFileSync("ai/app/index.html", "utf8");
 const helperStart = html.indexOf("function xmlEscape(v)");
 const helperEnd = html.indexOf("async function extractTemplate", helperStart);
 assert(helperStart >= 0 && helperEnd > helperStart, "DOCX table helper functions must exist");
-const fillClientRiskRegister = new Function(html.slice(helperStart, helperEnd) + "; return fillClientRiskRegister;")();
+const fillClientRiskRegister = new Function("methodClientRows", "rebalanceEqualColumns", html.slice(helperStart, helperEnd) + "; return fillClientRiskRegister;")(methodClientRows, rebalanceEqualColumns);
 
 const rowsStart = html.indexOf("function rowsFor(type,obj)");
 const rowsEnd = html.indexOf("\nfunction sectionRows", rowsStart);
