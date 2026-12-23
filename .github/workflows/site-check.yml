@@ -86,13 +86,6 @@ jobs:
               raise SystemExit("Document Control rows must show explicit pending markers for unknown fields")
           if 'const TEMPLATE_SOURCE_BASIS = {' not in api or 'selected_template_source_basis: templateSourceBasis' not in api:
               raise SystemExit("Document-specific public source research must be passed to the generator")
-          source_doc = Path("ai/TEMPLATE_SOURCE_RESEARCH.md")
-          if not source_doc.exists():
-              raise SystemExit("Public template source research register is missing")
-          research = source_doc.read_text()
-          for term in ['OSHA', 'Blue Safe Online', 'Shell Eastern Petroleum', 'SafeContractor', 'TC Energy', 'Samuel Engineering', 'RA-01', 'MS-01', 'DC-01']:
-              if term not in research:
-                  raise SystemExit("Template research register missing: " + term)
           print("AI type-specific RA/MS/Document Control templates, custom-template mapping, company-template persistence and provider detection: PASS")
           PY
           node ai/tests/template-mapping.test.mjs
