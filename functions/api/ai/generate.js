@@ -1,4 +1,4 @@
-import { getMaster, masterForSteps, masterForGeneral } from "./library.js";
+import { getMaster, masterForSteps, masterForGeneral, assembleStep } from "./library.js";
 const JSON_HEADERS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
 const MAX_BODY = 96_000;
@@ -295,7 +295,7 @@ export async function onRequestPost({ request, env }) {
     // which is much faster than one very long call and keeps every call far below the output limit.
     const stepList = type === "risk_assessment" ? String(safeIntake.work_steps || "").split(/\s*;\s*|\n+/).map(x => x.replace(/^\s*\d+[.)-]?\s*/, "").trim()).filter(Boolean) : [];
     const master = type === "risk_assessment" ? await getMaster(env, safeIntake.library_id) : null;
-    let first = null, generationMode = "single";
+    let first = null, generationMode = "single", codeSteps = 0;
     if (type === "risk_assessment" && stepList.length >= 2 && stepList.length <= 12) {
       const genSchema = JSON.parse(JSON.stringify(schema));
       delete genSchema.properties.hazard_scenarios;
@@ -305,7 +305,7 @@ export async function onRequestPost({ request, env }) {
       const stepSystem = systemPrompt + " STEP TASK: you are given ONE work step. Return 3 to 5 distinct, credible hazard rows for that step only. Set work_step to the exact step text. Cover different hazard categories relevant to the supplied facts (energy, physical, chemical, ergonomic, environmental, human factors, interfaces), apply the hierarchy of controls, give integer likelihood and severity values from 1 to 5 for initial and residual risk, and follow every rule above on existing versus proposed controls." + (master ? " EXPERT MASTER: the JSON below holds expert-reviewed hazard rows for this type of work. Use it as the primary basis: select the master hazards that apply to this step by meaning (the step wording may differ), keep their specific controls, owners, hold points and ratings, adapt the wording to the supplied facts and site conditions, drop master hazards that do not apply, and add a new hazard only if the supplied conditions require one the master lacks. Return 3 to 5 rows. Master: " + masterForSteps(master) : "");
       const [g, ...parts] = await Promise.all([
         callModel(genSystem, userInput, genSchema, { claudeMax: 9000, wMax: 9000 }).catch(e => ({ outputText: "" })),
-        ...stepList.map(st => callModel(stepSystem, JSON.stringify({ work_step: st, all_steps: stepList, confirmed_project_facts: safeIntake, selected_template_contract: templateContract }), hazSchema, { claudeMax: 6000, wMax: 7000 }).catch(() => ({ outputText: "" })))
+        ...stepList.map(st => { const rows = assembleStep(master, st); if (rows && rows.length >= 3) { codeSteps++; return Promise.resolve({ outputText: JSON.stringify({ hazard_scenarios: rows }) }); } return callModel(stepSystem, JSON.stringify({ work_step: st, all_steps: stepList, confirmed_project_facts: safeIntake, selected_template_contract: templateContract }), hazSchema, { claudeMax: 6000, wMax: 7000 }).catch(() => ({ outputText: "" })); })
       ]);
       if (g && g.outputText) {
         try {
@@ -314,7 +314,7 @@ export async function onRequestPost({ request, env }) {
           parts.forEach((pt, i) => { try { const arr = JSON.parse(pt.outputText || "{}").hazard_scenarios; if (Array.isArray(arr)) rows.push(...arr.map(x => ({ ...x, work_step: stepList[i] }))); } catch { /* the expansion pass fills thin steps */ } });
           doc.hazard_scenarios = rows;
           first = { outputText: JSON.stringify(doc), model: g.model };
-          generationMode = "parallel_" + stepList.length + "_steps";
+          generationMode = "parallel_" + stepList.length + "_steps" + (codeSteps ? "_lib" + codeSteps : "");
         } catch { first = null; }
       } else if (g && g.errResp) first = g;
     }

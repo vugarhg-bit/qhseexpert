@@ -39,3 +39,26 @@ export function masterForSteps(m) {
 export function masterForGeneral(m) {
   return JSON.stringify({ ppe: m.ppe, competence: m.competence, emergency: m.emergency, stop_work: m.stop_work, life_saving_rules: m.life_saving_rules, process_safety: m.process_safety, simops: m.simops, environmental: m.environmental });
 }
+// Code-first assembly: map a user work step to the closest master step and copy its hazard rows (no model call).
+const stem = s => new Set((String(s || "").toLowerCase().match(/[a-z]{4,}/g) || []).map(w => w.slice(0, 5)));
+export function assembleStep(m, stepText) {
+  if (!m || !Array.isArray(m.hazards)) return null;
+  const a = stem(stepText); if (!a.size) return null;
+  const groups = new Map();
+  for (const h of m.hazards) { if (!groups.has(h.work_step)) groups.set(h.work_step, []); groups.get(h.work_step).push(h); }
+  let best = null, bestScore = 0;
+  for (const [name, rows] of groups) {
+    const b = stem(name); let inter = 0; for (const t of a) if (b.has(t)) inter++;
+    const score = inter / Math.min(a.size, b.size || 1) * 0.6 + inter / Math.max(a.size, b.size || 1) * 0.4;
+    if (inter >= 1 && score > bestScore) { best = rows; bestScore = score; }
+  }
+  if (!best || bestScore < 0.25) return null;
+  return [...best].sort((x, y) => y.L * y.S - x.L * x.S).slice(0, 6).map(h => ({
+    work_step: stepText, hazard_category: h.category, hazard_source: h.source, exposure_mechanism: h.mechanism,
+    persons_exposed: Array.isArray(h.persons) ? h.persons : [h.persons].filter(Boolean),
+    potential_consequences: h.consequences || [], existing_controls: h.existing && h.existing.length ? h.existing : ["Site permit-to-work and safe-system-of-work arrangements (to be confirmed on site)"],
+    initial_likelihood: h.L, initial_severity: h.S, residual_likelihood: h.rL, residual_severity: h.rS,
+    initial_risk: "PENDING", additional_controls: h.controls || [], control_owner: h.owner || "Performing Authority",
+    action_due: h.due || "Before work starts", verification: h.verify || "Supervisor check and sign-off", residual_risk: "PENDING"
+  }));
+}
