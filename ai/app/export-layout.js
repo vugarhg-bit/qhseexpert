@@ -47,8 +47,8 @@ export function register(type, obj, tpl = "") {
       return [[n + "." + seen[n]], [st], lines([[s.hazard_category, s.hazard_source].filter(Boolean).join(": "), s.exposure_mechanism]), lines(s.persons_exposed), lines(s.potential_consequences), lines(s.existing_controls), [shortRisk(s.initial_risk)], lines(s.additional_controls), lines(s.control_owner), lines(s.action_due), lines(s.verification), [shortRisk(s.residual_risk)]];
     });
     const pick = f => rows.map(f), hazard = r => r[2], harm = r => [...r[3], ...(r[4].length ? ["May cause: " + r[4].join("; ")] : [])];
-    if (tpl === "RA-00") return { title: "Hazards, controls and actions", headers: ["No.", "Activity / step", "Hazard", "Who may be harmed and how", "Controls already in place", "Risk now", "What else is needed", "By whom", "By when", "Risk after", "Done"], bullets: [4, 6], riskCols: [5, 9], rows: pick(r => [r[0], r[1], hazard(r), harm(r), r[5], r[6], r[7], r[8], r[9], r[11], [""]]) };
-    if (tpl === "RA-02") return { title: "Job steps, hazards and precautions", headers: ["No.", "Job step", "Hazard", "Harm", "Precautions in place", "Further precautions", "Responsible", "Risk after"], bullets: [4, 5], riskCols: [7], rows: pick(r => [r[0], r[1], hazard(r), harm(r), r[5], r[7], r[8], r[11]]) };
+    if (tpl === "RA-00") return { title: "Hazards, controls and actions", headers: ["No.", "Activity / step", "Hazard", "Who may be harmed and how", "Controls already in place", "Risk now", "What else is needed", "By whom", "By when", "Risk after", "Done"], bullets: [4, 6], riskCols: [5, 9], widths: [0.035, 0.09, 0.115, 0.09, 0.12, 0.072, 0.216, 0.075, 0.075, 0.072, 0.04], rows: pick(r => [r[0], r[1], hazard(r), harm(r), r[5], r[6], r[7], r[8], r[9], r[11], [""]]) };
+    if (tpl === "RA-02") return { title: "Job steps, hazards and precautions", headers: ["No.", "Job step", "Hazard", "Harm", "Precautions in place", "Further precautions", "Responsible", "Risk after"], bullets: [4, 5], riskCols: [7], widths: [0.04, 0.11, 0.15, 0.12, 0.2, 0.23, 0.08, 0.07], rows: pick(r => [r[0], r[1], hazard(r), harm(r), r[5], r[7], r[8], r[11]]) };
     return { title: "Hazard and control register", headers: ["No.", "Work step", "Hazard", "Who may be harmed", "Consequences", "Existing controls", "Initial risk", "Further controls", "Owner", "Due / hold point", "Verification", "Residual risk"], bullets: [4, 5, 7], riskCols: [6, 11], rows };
   }
   const legacy = !obj.equipment_schedule;
@@ -152,7 +152,7 @@ export function buildDocx(lib, { type, obj, intake, accent = "1F4E79", font = "A
   kids.push(table(dw, dr), h2(type === "risk_assessment" ? "1. Activity and basis of the assessment" : "1. Scope, method and organisation"));
   const kw = [small ? 2300 : 3600, TOTAL - (small ? 2300 : 3600)];
   kids.push(table(kw, basisRows(type, obj, tpl).map(([k, v]) => new TableRow({ children: [cell([para(k, { bold: true })], kw[0], { fill: "E8EEF5" }), cell(body(v, true), kw[1])] }))));
-  const reg = register(type, obj, tpl), rw = columnWidths(reg.headers, reg.rows, TOTAL, small ? 112 : 92);
+  const reg = register(type, obj, tpl), rw = reg.widths ? reg.widths.map(x => Math.round(x * TOTAL)) : columnWidths(reg.headers, reg.rows, TOTAL, 92);
   let no = 2;
   for (const t of type === "method_statement" ? methodTables(obj) : raTables(obj, tpl)) { const w = t.widths ? t.widths.map(x => Math.round(x * TOTAL)) : columnWidths(t.headers, t.rows, TOTAL, 92); kids.push(h2(no++ + ". " + t.title), ...(t.flow ? flow() : []), table(w, [head(t.headers, w), ...t.rows.map(r => new TableRow({ cantSplit: true, children: r.map((v, i) => cell(body(v, (t.bullets || []).includes(i), t.keys.includes(i) ? { bold: true } : {}), w[i])) }))])); if (t.flow) kids.push(h2(no++ + ". Site drawing and photos"), ...pics()); }
   kids.push(h2(no++ + ". " + reg.title), table(rw, [head(reg.headers, rw), ...reg.rows.map(r => new TableRow({ cantSplit: type === "risk_assessment", children: r.map((v, i) => cell(body(v, reg.bullets.includes(i), i < 2 ? { bold: true } : {}), rw[i], { fill: reg.riskCols.includes(i) ? riskFill(v.join(" ")) : undefined })) }))]));
@@ -200,7 +200,7 @@ export function buildPdf(jsPDF, autoTable, { type, obj, intake, accent = "1F4E79
   add({ body: dr, columnStyles: { 0: key(small ? 34 : 42), 1: { cellWidth: W / 2 - (small ? 34 : 42) }, 2: key(small ? 34 : 42), 3: { cellWidth: W / 2 - (small ? 34 : 42) } } });
   h(type === "risk_assessment" ? "1. Activity and basis of the assessment" : "1. Scope, method and organisation");
   add({ body: basisRows(type, obj, tpl).map(([k, v]) => [k, join(v, true)]), columnStyles: { 0: key(small ? 34 : 48), 1: { cellWidth: W - (small ? 34 : 48) } } });
-  const reg = register(type, obj, tpl), w = columnWidths(reg.headers, reg.rows, W * 100, 150).map(x => x / 100);
+  const reg = register(type, obj, tpl), w = reg.widths ? reg.widths.map(x => x * W) : columnWidths(reg.headers, reg.rows, W * 100, 150).map(x => x / 100);
   let no = 2;
   for (const t of type === "method_statement" ? methodTables(obj) : raTables(obj, tpl)) { const cw = t.widths ? t.widths.map(x => x * W) : columnWidths(t.headers, t.rows, W * 100, 150).map(x => x / 100); h(no++ + ". " + t.title); if (t.flow) { y += 1; flow(); } add({ head: [t.headers], body: t.rows.map(r => r.map((v, i) => join(v, (t.bullets || []).includes(i)))), rowPageBreak: "avoid", columnStyles: Object.fromEntries(cw.map((x, i) => [i, { cellWidth: x, ...(t.keys.includes(i) ? { fontStyle: "bold" } : {}) }])) }); if (t.flow) { h(no++ + ". Site drawing and photos"); pics(); } }
   h(no++ + ". " + reg.title);
