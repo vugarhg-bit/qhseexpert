@@ -340,7 +340,15 @@ export async function onRequestPost({ request, env }) {
         } catch { first = null; }
       } else if (g && g.errResp) first = g;
     }
-    if (!first) first = await callModel(systemPrompt, userInput);
+    let finalSystem = systemPrompt;
+    if (!first && master && type === "method_statement" && useClaude) {
+      // Paid engine: the expert library is the reviewed starting point; the model tailors it to the supplied facts.
+      let base = masterForGeneral(master) + " HAZARDS AND CONTROLS BY TYPICAL STEP: " + masterForSteps(master);
+      if (master.ms) base += " TYPICAL METHOD CONTENT: " + JSON.stringify(master.ms).slice(0, 6000);
+      finalSystem = systemPrompt + " EXPERT BASE: use the following expert-reviewed lists as the primary basis for the work sequence (method, responsible role, resources, prerequisites, hold points, verification), permits, emergency arrangements and hazard controls; adapt them to the supplied facts and steps, drop items that clearly do not apply, add what the conditions require, keep the wording professional, and mark anything not supplied by the client as Proposed or to be confirmed: " + base.slice(0, 14000);
+      generationMode = "pro_ms_expert_base";
+    }
+    if (!first) first = await callModel(finalSystem, userInput);
     const firstMs = Date.now() - t0;
     if (first.errResp) return first.errResp;
     let { outputText, model } = first;
