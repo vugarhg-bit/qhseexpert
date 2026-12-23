@@ -27,3 +27,28 @@ test("weak first draft is repaired by the review pass", async () => {
   assert.equal(calls, 2, "model should be called twice (draft + review)");
   assert.notEqual(body.status, "incomplete", JSON.stringify(body.quality_issues));
 });
+
+test("clean-up fixes title prefix, empty steps and invented existing controls", async () => {
+  const draft = JSON.parse(JSON.stringify(good));
+  draft.title = ": Flange RA"; draft.work_steps = [];
+  draft.hazard_scenarios[0].existing_controls = ["Non-slip surface coating", "Torque wrench inspection"];
+  globalThis.fetch = async url => { url = String(url); const ok = b => new Response(JSON.stringify(b)); if (url.includes("/auth/v1/user")) return ok({ id: "u1" }); if (url.includes("/memberships")) return ok([{ role: "admin" }]); if (url.includes("org_is_writable")) return ok(true); if (url.includes("select=id&event_type")) return ok([]); return ok([{ id: "d1" }]); };
+  const env = { SUPABASE_URL: "https://x.supabase.co", SUPABASE_ANON_KEY: "k", AI: { run: async () => ({ response: JSON.stringify(draft) }) } };
+  const req = new Request("https://qhseexpert.com/api/ai/generate", { method: "POST", headers: { authorization: "Bearer t", origin: "https://qhseexpert.com" }, body: JSON.stringify({ document_type: "risk_assessment", organization_id: "o1", intake }) });
+  const body = await (await onRequestPost({ request: req, env })).json();
+  assert.equal(body.document.title, "Flange RA");
+  assert.equal(body.document.work_steps.length, 2);
+  const sc = body.document.hazard_scenarios[0];
+  assert.ok(!sc.existing_controls.join(" ").includes("Non-slip"));
+  assert.ok(sc.additional_controls.join(" ").includes("Non-slip"));
+});
+
+test("reasoning model Responses-API output is parsed", async () => {
+  globalThis.fetch = async url => { url = String(url); const ok = b => new Response(JSON.stringify(b)); if (url.includes("/auth/v1/user")) return ok({ id: "u1" }); if (url.includes("/memberships")) return ok([{ role: "admin" }]); if (url.includes("org_is_writable")) return ok(true); if (url.includes("select=id&event_type")) return ok([]); return ok([{ id: "d1" }]); };
+  let used = "";
+  const env = { SUPABASE_URL: "https://x.supabase.co", SUPABASE_ANON_KEY: "k", AI: { run: async (m) => { used = m; return { output: [{ type: "reasoning", content: [] }, { type: "message", content: [{ type: "output_text", text: JSON.stringify(good) }] }] }; } } };
+  const req = new Request("https://qhseexpert.com/api/ai/generate", { method: "POST", headers: { authorization: "Bearer t", origin: "https://qhseexpert.com" }, body: JSON.stringify({ document_type: "risk_assessment", organization_id: "o1", intake }) });
+  const body = await (await onRequestPost({ request: req, env })).json();
+  assert.match(used, /gpt-oss/);
+  assert.equal(body.status, "draft_ready");
+});
