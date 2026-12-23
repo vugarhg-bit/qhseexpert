@@ -15,7 +15,7 @@ class P(HTMLParser):
         super().__init__()
         self.title = ""; self.in_title = False; self.desc = None; self.canon = None
         self.lang = None; self.alternates = []
-        self.h1 = 0; self.ld = []; self.in_ld = False; self.links = []; self.noindex = False
+        self.h1 = 0; self.ld = []; self.in_ld = False; self.links = []; self.noindex = False; self.redirect = False
 
     def handle_starttag(self, t, a):
         a = dict(a)
@@ -23,6 +23,7 @@ class P(HTMLParser):
         elif t == "title": self.in_title = True
         elif t == "meta" and a.get("name") == "description": self.desc = a.get("content", "")
         elif t == "meta" and a.get("name") == "robots" and "noindex" in a.get("content", ""): self.noindex = True
+        elif t == "meta" and a.get("http-equiv") == "refresh": self.redirect = True
         elif t == "link" and a.get("rel") == "canonical": self.canon = a.get("href")
         elif t == "link" and a.get("rel") == "alternate" and a.get("hreflang"):
             self.alternates.append((a.get("hreflang"), a.get("href", "")))
@@ -73,7 +74,7 @@ for f, url in pages():
     n += 1
     raw = open(f, encoding="utf-8", errors="ignore").read()
     p = P(); p.feed(raw)
-    if p.noindex: continue
+    if p.noindex or p.redirect: continue
     if not p.lang: errors.append(f"{url}: missing html lang attribute")
     elif p.lang not in {"en", "az", "ru"}: warnings.append(f"{url}: unusual html lang={p.lang}")
     if len(raw.encode("utf-8")) > 300_000:
@@ -198,7 +199,7 @@ if os.path.exists(sitemap):
                 continue
             p = P()
             p.feed(open(target, encoding="utf-8", errors="ignore").read())
-            if p.noindex:
+            if p.noindex or p.redirect:
                 errors.append(f"sitemap.xml: noindex page included: {loc}")
             if p.canon != loc:
                 errors.append(f"sitemap.xml: canonical mismatch for {loc} (found {p.canon})")

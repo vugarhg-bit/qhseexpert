@@ -51,15 +51,16 @@ header .qm .qd a.mo{display:none}
 </div></main>
 <script>
 const API = "https://qhse-certs.vugarhg.workers.dev";
-const T = {"QE-HOT-01":"Hot Work and Fire Prevention","QE-PTW-01":"Permit to Work","QE-INA-01":"Internal Audit Basics (ISO 19011)","QE-HIRA-01":"Hazard Identification and Risk Assessment","QE-WAH-01":"Work at Height Safety","QE-JSA-01":"Job Safety Analysis (JSA)","QE-MAN-01":"Manual Handling","QE-HSA-01":"H2S Awareness"};
+const T = {"QE-IAS-01": "Internal Auditor: Professional Level (ISO 45001)", "QE-IAP-01": "Internal Auditor: Professional Level (ISO 9001:2026)", "QE-IAE-01": "Internal Auditor: Professional Level (ISO 14001)", "QE-VWI-01": "Visual Weld Inspection Basics", "QE-SUP-01": "Supplier Evaluation and Control", "QE-RBT-01": "Risk and Quality Objectives", "QE-NDT-01": "NDT Methods Awareness for QA/QC", "QE-MRV-01": "Management Review and KPIs", "QE-MRI-01": "Material Receiving and Traceability", "QE-JSA-01": "Job Safety Analysis (JSA)", "QE-ISO-01": "ISO 9001:2015 Awareness", "QE-FPC-01": "EN 1090 Classes and FPC", "QE-DOC-01": "Document and Record Control", "QE-CPI-01": "Coating Inspection Basics", "QE-BOL-01": "Bolted Connections Inspection", "QE-MAN-01": "Manual Handling", "QE-ITP-01": "Inspection and Test Plans (ITP)", "QE-INA-01": "Internal Audit Basics (ISO 19011)", "QE-GHS-01": "Hazardous Substances: GHS, SDS and COSHH", "QE-DRO-01": "Dropped Objects Prevention", "QE-CAL-01": "Calibration and Control of Measuring Equipment", "QE-PTW-01": "Permit to Work", "QE-NCR-01": "Nonconformance Reports (NCR) and CAPA", "QE-LOTO-01": "Electrical Safety and Lockout/Tagout (LOTO)", "QE-LFT-01": "Lifting Operations and Rigging", "QE-IIRCA-01": "Incident Investigation and Root Cause Analysis", "QE-HSA-01": "H2S Awareness", "QE-HOT-01": "Hot Work and Fire Prevention", "QE-HIRA-01": "Hazard Identification and Risk Assessment", "QE-EXC-01": "Excavation and Trenching", "QE-CSE-01": "Confined Space Entry", "QE-WAH-01": "Work at Height Safety"};
+const PRO = ["QE-IAS-01", "QE-IAP-01", "QE-IAE-01"];
 const q = new URLSearchParams(location.search);
 const id = (q.get("id")||"").toUpperCase(), m = id.match(/^(QE-[A-Z]+)-(\d{4})(\d{2})(\d{2})-[A-Z0-9]{4}$/);
-const code = m ? m[1] + "-01" : "", date = m ? m[2]+"-"+m[3]+"-"+m[4] : "", course = T[code];
+const code = m ? m[1] + "-01" : "", FEE = PRO.includes(code) ? 88 : 20, date = m ? m[2]+"-"+m[3]+"-"+m[4] : "", course = T[code];
 const f = document.getElementById("f"), intro = document.getElementById("intro");
 if (!m || !course) { intro.textContent = "This link is not valid. Please write to info@qhseexpert.com."; }
 else {
-  intro.textContent = "You passed the exam. Check the details below and pay the $20 registration fee to receive your official, verifiable certificate.";
-  f.hidden = false;
+  intro.textContent = `You passed the exam. Check the details below and pay $${FEE} to receive your official, verifiable certificate${FEE === 88 ? ", the course manual and the presentation" : ""}.`;
+  f.hidden = false; document.getElementById("pay").textContent = `Pay $${FEE} and get my certificate`;
   document.getElementById("course").value = course;
   document.getElementById("id").value = id;
   document.getElementById("res").value = (q.get("s")||"") + "%  ·  " + date;
@@ -73,7 +74,7 @@ else {
       const r = await fetch(API + "/checkout", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({cert:{id, name:document.getElementById("name").value.trim(), company:document.getElementById("comp").value.trim(), email:document.getElementById("mail").value.trim(), course, code, date, score:(q.get("s")||"")+"%"}})});
       const d = await r.json();
       if (d.url) location.href = d.url; else if (d.registered) location.href = d.verify; else throw new Error((d.error || "payment unavailable") + (d.status ? " (Polar HTTP " + d.status + ")" : ""));
-    } catch (e) { er.textContent = "Payment could not be started: " + (e && e.message ? e.message : "network error") + ". Please try again or write to info@qhseexpert.com."; er.hidden = false; b.disabled = false; b.textContent = "Pay $20 and get my certificate"; }
+    } catch (e) { er.textContent = "Payment could not be started: " + (e && e.message ? e.message : "network error") + ". Please try again or write to info@qhseexpert.com."; er.hidden = false; b.disabled = false; b.textContent = `Pay $${FEE} and get my certificate`; }
   };
 }
 </script>

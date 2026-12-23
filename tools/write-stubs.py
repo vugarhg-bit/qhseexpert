@@ -5,11 +5,15 @@ import pathlib
 root = pathlib.Path(__file__).resolve().parent.parent
 def stub(d, target, title):
     d.mkdir(parents=True, exist_ok=True)
-    (d / "index.html").write_text(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{title}</title><meta name="robots" content="noindex,follow"><link rel="canonical" href="https://qhseexpert.com{target}"><meta http-equiv="refresh" content="0;url={target}"><script>location.replace("{target}")</script></head><body><p>This page has moved to <a href="{target}">{target}</a>.</p></body></html>\n', encoding="utf-8")
+    (d / "index.html").write_text(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>{title}</title><link rel="canonical" href="https://qhseexpert.com{target}"><meta http-equiv="refresh" content="0;url={target}"><script>location.replace("{target}")</script></head><body><p>This page has moved to <a href="{target}">{target}</a>.</p></body></html>\n', encoding="utf-8")
 for pre in ("", "az", "ru"):
     P = ("/" + pre) if pre else ""
     base = root / pre if pre else root
-    for g in ["tenders", "experience", "hse-consultancy-baku", "iso-consultant-azerbaijan", "hse-inspection-baku", "qaqc-inspection-baku", "inspection"]:
+    for g in ["tenders", "experience", "hse-consultancy-baku", "iso-consultant-azerbaijan", "hse-inspection-baku", "qaqc-inspection-baku", "inspection", "hse-staffing-azerbaijan"]:
         stub(base / g, P + "/services/", "QHSE Expert services")
     stub(base / "documents", P + "/#kits", "QHSE Expert template kits")
+    # removed single-document pages: send visitors and search engines to the kit that contains the document
+    for code in (root / "tools" / "removed-documents.txt").read_text().split():
+        kit = "iso-9001-2015" if code.startswith("qms") else "iso-45001-2018" if code.startswith("hse") else "qaqc-kit-en-1090-iec-61439"
+        stub(base / "documents" / code, f"{P}/kits/{kit}/", "QHSE Expert template kits")
 print("redirect stubs written")
