@@ -15,13 +15,15 @@ export const SIGNALS = {
   highrisk: ["S", "work at height, lifting, hot work, energy or chemicals is part of the job"], accident: ["S", "there was an accident or a serious near miss in the last 12 months"], contractors: ["S", "contractors work on your sites"],
   permit: ["E", "you need environmental permits or handle hazardous waste"], neighbours: ["E", "neighbours, authorities or clients ask about your environmental impact"]
 };
+// An accident described in the free text counts like the ticked answer.
+const HURT = /\baccident|\binjur|\bfell\b|fatal|несчастн|травм|bədbəxt|xəsarət/i;
 // Problems ticked by the client: which elements they concern.
 export const PROBLEMS = { unused:[["docs","operation"],"people do not use the documents"], records:[["docs","release"],"records are missing or cannot be found"], repeat:[["capa"],"the same problems come back"], untrained:[["competence"],"people work without the right training"], permits:[["legal"],"a permit or licence has expired or will expire soon"], instruments:[["calibration"],"measuring tools are not calibrated"], suppliers_bad:[["supplier"],"suppliers deliver late or in poor quality"], orders:[["customer"],"orders and changes are misunderstood"], management:[["review","objectives"],"management has no time for the system"], findings:[["audit","capa"],"findings of the last audit are still open"], paper:[[],"there is too much paper"] };
 const DAYS = { S: 2, M: 8, L: 18 }, LEAD = { dedicated:[4,"a full-time person"], part:[1,"a person with about one day a week"], consultant:[2,"a consultant with about two days a week"] };
 export function buildAssessment(lib, intake, today = new Date()) {
   const std = standardsOf(intake), ans = Object.fromEntries(list(intake.au_answers).map(x => x.split("=")).filter(([k, v]) => lib.docs[k] && ANSWERS[v] && (v !== "na" || MAY_NOT_APPLY.includes(k)))); if (!std.length) return null;
   const all = Object.keys(lib.docs).filter(k => std.some(s => lib.docs[k][1].includes(s))), keys = all.filter(k => ans[k] !== "na"), na = all.filter(k => ans[k] === "na"); if (!keys.some(k => ans[k] && ans[k] !== "unsure")) return null;
-  const goal = str(intake.au_goal), cert = str(intake.au_certificate), sig = list(intake.au_signals).filter(k => SIGNALS[k]), profile = lib.profiles.find(p => p.id === str(intake.library_id));
+  const goal = str(intake.au_goal), cert = str(intake.au_certificate), sig = [...new Set([...list(intake.au_signals), ...(HURT.test(str(intake.au_notes)) ? ["accident"] : [])])].filter(k => SIGNALS[k]), profile = lib.profiles.find(p => p.id === str(intake.library_id));
   const base = new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate())), start = iso(intake.au_date) || base, target = iso(intake.au_target), late = !!(target && target <= start);
   const prob = list(intake.au_problems).filter(k => PROBLEMS[k]), said = k => prob.filter(p => PROBLEMS[p][0].includes(k)).map(p => PROBLEMS[p][1]);
   const urgent = std.includes("S") && sig.some(k => k === "accident" || k === "highrisk") ? ["hazard", "emergency", "incident"] : [], cap = s => s[0].toUpperCase() + s.slice(1), low = s => s[0].toLowerCase() + s.slice(1);

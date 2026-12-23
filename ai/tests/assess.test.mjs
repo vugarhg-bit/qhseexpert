@@ -28,3 +28,9 @@ test("changing a result on the page updates score, steps and view", () => {
   const d = go({ au_answers: "policy=no; audit=no", au_target: "2027-06-01" }).doc; const s = d.result.score; d.assessment_rows.find(r => r.key === "policy").verdict = "Keep"; refreshAssessment(d);
   assert.ok(d.result.score > s); assert.ok(!d.first_steps.some(x => x.startsWith("Policy"))); assert.ok(d.assessment_rows.filter(r => r.verdict !== "Keep").every(r => r.due <= "2027-06-01" && r.due > "2026-12-23"));
 });
+
+test("Pro text with numbered steps: the first page shows only the first step; an accident in the free text is urgent", () => {
+  const d = go({ au_standards: "9001; 45001", au_answers: "policy=paper; hazard=paper; audit=no", au_notes: "A worker fell from a ladder in March." }).doc; assert.match(d.first_steps[0], /^Hazard/);
+  for (const r of d.assessment_rows) r.recommendation = "1. Do one thing.\n2. Do another."; refreshAssessment(d); assert.ok(d.first_steps[0].endsWith("Do one thing."));
+  for (const r of d.assessment_rows) r.recommendation = "1. Do one thing. 2. Do another."; refreshAssessment(d); assert.ok(d.first_steps[0].endsWith("Do one thing."));
+});

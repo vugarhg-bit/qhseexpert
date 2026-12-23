@@ -1,5 +1,7 @@
 // ISO Compliance Assistant: score, counts and first steps always follow the current rows. Shared by the page and the API worker.
 const S = v => typeof v === "string" ? v.trim() : v === null || v === undefined ? "" : String(v);
+// Short list on the first page: only the first numbered step; the full text stays in the table.
+const firstStep = t => String(t || "").trim().split(/\s*\n|\s+(?=2[.)]\s)/)[0].replace(/^1[.)]\s*/, "").trim();
 export const VERDICTS = ["Create", "Update", "Improve", "Find out", "Keep"];
 const POINTS = { Create: 0, Update: 1, Improve: 2, Keep: 3 };
 export const GATES = ["audit", "review", "capa"];
@@ -15,7 +17,7 @@ export function refreshAssessment(doc) {
     stage: !enough ? "Not enough answers for a clear picture" : ready ? "Ready for a gap check on site, then for the certification audit" : score >= 70 ? "The system works; close the remaining points and prove it with records" : score >= 35 ? "A part of the system works; build the missing parts and use them" : "Start with the foundation" };
   doc.certification_view = ready ? ["By your answers nothing blocks a certification audit. Confirm it on site with the gap analysis checklist first."] : ["Do not book the certification audit yet.", ...(weak.length ? [weak.length + " required element" + (weak.length > 1 ? "s are" : " is") + " missing, outdated or unknown: " + weak.map(r => r.element.toLowerCase()).join(", ") + "."] : []), ...(gate.length ? ["Still without proof: " + gate.map(r => r.element.toLowerCase()).join(", ") + ". Auditors normally ask for these before certification."] : [])];
   const order = planRows(doc), open = order.filter(r => r.verdict === "Find out");
-  doc.first_steps = [...order.filter(r => r.verdict !== "Find out").slice(0, 5).map(r => r.element + ": " + S(r.recommendation)), ...(open.length ? ["Clear up what you are not sure about: " + open.map(r => r.element.toLowerCase()).join(", ") + "."] : [])];
+  doc.first_steps = [...order.filter(r => r.verdict !== "Find out").slice(0, 5).map(r => r.element + ": " + firstStep(r.recommendation)), ...(open.length ? ["Clear up what you are not sure about: " + open.map(r => r.element.toLowerCase()).join(", ") + "."] : [])];
   return doc;
 }
 export const planRows = doc => [...(doc.assessment_rows || [])].filter(r => r.verdict !== "Keep").sort((a, b) => (b.urgent === "yes") - (a.urgent === "yes") || (Number(a.step) || 9) - (Number(b.step) || 9) || VERDICTS.indexOf(a.verdict) - VERDICTS.indexOf(b.verdict));
