@@ -63,13 +63,13 @@ const sumRows=obj=>{const s=Array.isArray(obj.register_summary)?obj.register_sum
 export function dcSections(obj){const p=(Array.isArray(obj.procedure_sections)?obj.procedure_sections:[]).filter(x=>x&&arr(x.items).length);return{procedure:p,info:infoRows,rules:ruleRows(obj),summary:sumRows(obj),gates:arr(obj.release_gates),open:openRows(obj)}}
 
 // ---- editor: search box, discipline filter and "add document" for long registers ----
-export function dcToolbar(host,rows,onAdd){
+export function dcToolbar(host,rows,onAdd,o={group:"discipline",all:"All disciplines",label:"Discipline",find:"Find by number, title or role",what:"document",fields:["document_number","document_title","document_type","originator","checker","approver","status"]}){
  const bar=document.createElement("div");bar.className="row";bar.style.cssText="gap:8px;flex-wrap:wrap;margin-bottom:8px;align-items:center";
  const find=document.createElement("input"),sel=document.createElement("select"),add=document.createElement("button"),info=document.createElement("span");
- find.type="search";find.placeholder="Find by number, title or role";find.setAttribute("aria-label","Find a document");const box="min-height:44px;border:1px solid #3a536e;background:#091827;color:#eaf1f8;border-radius:8px;padding:9px;";find.style.cssText=box+"flex:1 1 220px;min-width:0";
- sel.setAttribute("aria-label","Discipline");sel.style.cssText=box+"flex:0 1 220px;min-width:0";sel.append(new Option("All disciplines",""),...[...new Set(rows.map(r=>S(r.discipline)).filter(Boolean))].map(d=>new Option(d,d)));
- add.type="button";add.className="fv-btn";add.textContent="+ Add document";add.style.minHeight="44px";add.onclick=()=>onAdd(sel.value);info.className="small muted";info.setAttribute("aria-live","polite");
- const cards=()=>[...host.querySelectorAll(":scope > .fv-card")],run=()=>{const q=find.value.trim().toLowerCase();let n=0;cards().forEach((c,i)=>{const r=rows[i]||{},ok=(!sel.value||S(r.discipline)===sel.value)&&(!q||[r.document_number,r.document_title,r.document_type,r.originator,r.checker,r.approver,r.status].map(S).join(" ").toLowerCase().includes(q));c.classList.toggle("hidden",!ok);if(ok)n++});info.textContent=n+" of "+rows.length+" documents"};
+ find.type="search";find.placeholder=o.find;find.setAttribute("aria-label","Find a "+o.what);const box="min-height:44px;border:1px solid #3a536e;background:#091827;color:#eaf1f8;border-radius:8px;padding:9px;";find.style.cssText=box+"flex:1 1 220px;min-width:0";
+ sel.setAttribute("aria-label",o.label);sel.style.cssText=box+"flex:0 1 220px;min-width:0";sel.append(new Option(o.all,""),...[...new Set(rows.map(r=>S(r[o.group])).filter(Boolean))].map(d=>new Option(d,d)));
+ add.type="button";add.className="fv-btn";add.textContent="+ Add "+o.what;add.style.minHeight="44px";add.onclick=()=>onAdd(sel.value);info.className="small muted";info.setAttribute("aria-live","polite");
+ const cards=()=>[...host.querySelectorAll(":scope > .fv-card")],run=()=>{const q=find.value.trim().toLowerCase();let n=0;cards().forEach((c,i)=>{const r=rows[i]||{},ok=(!sel.value||S(r[o.group])===sel.value)&&(!q||o.fields.map(k=>S(r[k])).join(" ").toLowerCase().includes(q));c.classList.toggle("hidden",!ok);if(ok)n++});info.textContent=n+" of "+rows.length+" "+o.what+"s"};
  find.oninput=sel.onchange=run;bar.append(find,sel,add,info);host.prepend(bar);run();
 }
 export const dcNewRow=(rows,discipline)=>{const like=rows.find(r=>S(r.discipline)===discipline)||rows[0]||{},r={};for(const k of Object.keys(like))r[k]="";return Object.assign(r,{document_number:"",document_title:"",discipline:discipline||S(like.discipline),document_type:S(like.document_type),originator:S(like.originator),checker:S(like.checker),approver:S(like.approver),revision:S(like.revision),status:S(like.status),review_class:S(like.review_class),actual_issue_date:"Not issued",comments:""})};
@@ -82,16 +82,26 @@ export async function pdfUnicodeFont(jsPDF,...texts){
 }
 
 // ---- Word ----
-export function buildDcDocx(lib,obj,intake,accent="1F4E79"){
- const {Document,Paragraph,TextRun,Table,TableRow,TableCell,PageOrientation,HeadingLevel,Footer,PageNumber,AlignmentType,TableLayoutType}=lib,W=22400;
+// Word building blocks shared by the register and the ISO audit export.
+export function wordKit(lib,accent,W=22400){
+ const {Document,Paragraph,TextRun,Table,TableRow,TableCell,PageOrientation,HeadingLevel,Footer,PageNumber,AlignmentType,TableLayoutType}=lib;
  const b={style:"single",size:4,color:"AAB7C4"},borders={top:b,bottom:b,left:b,right:b,insideHorizontal:b,insideVertical:b};
  const cell=(v,w,o={})=>new TableCell({width:{size:w,type:"dxa"},columnSpan:o.span,verticalAlign:o.head?"center":"top",shading:o.fill?{fill:o.fill,type:"clear",color:"auto"}:undefined,margins:{top:50,bottom:50,left:80,right:80},children:(Array.isArray(v)?v:S(v).split("\n")).map(t=>new Paragraph({spacing:{before:0,after:20},alignment:o.center?AlignmentType.CENTER:undefined,keepNext:o.keep,children:[new TextRun({text:S(t),bold:!!o.bold,color:o.color,size:o.size||18})]}))});
  const table=(ws,rows)=>new Table({layout:TableLayoutType.FIXED,width:{size:ws.reduce((a,c)=>a+c,0),type:"dxa"},columnWidths:ws,borders,rows});
+ const row=(cells,o={})=>new TableRow({cantSplit:true,...o,children:cells});
  const H=t=>new Paragraph({heading:HeadingLevel.HEADING_2,keepNext:true,spacing:{before:240,after:100},children:[new TextRun({text:t,bold:true,size:26,color:accent})]});
- const kv=(rows,w1=3000)=>table([w1,W-w1],rows.map(([k,v])=>new TableRow({cantSplit:true,children:[cell(k,w1,{bold:true,fill:"E8EEF5"}),cell(v,W-w1)]})));
+ const title=t=>new Paragraph({heading:HeadingLevel.TITLE,spacing:{after:140},children:[new TextRun({text:t,bold:true,size:36,color:accent})]});
+ const gap=()=>new Paragraph({text:"",spacing:{after:60}});
+ const kv=(rows,w1=3000)=>table([w1,W-w1],rows.map(([k,v])=>row([cell(k,w1,{bold:true,fill:"E8EEF5"}),cell(v,W-w1)])));
  const head=(hs,ws)=>new TableRow({tableHeader:true,cantSplit:true,children:hs.map((h,i)=>cell(h,ws[i],{head:true,bold:true,fill:accent,color:"FFFFFF",size:17}))});
+ const sign=who=>{const sw=[4400,5200,5200,4400,3200];return table(sw,[head(["","Name","Position","Signature","Date"],sw),...who.map(x=>row([cell(x,sw[0],{bold:true}),...sw.slice(1).map(w=>cell(["",""],w))]))])};
+ const doc=(name,description,children)=>new Document({creator:"QHSE Expert",title:name,description,styles:{default:{document:{run:{font:"Arial",size:18}}}},sections:[{properties:{page:{size:{width:16838,height:23811,orientation:PageOrientation.LANDSCAPE},margin:{top:700,right:700,bottom:700,left:700}}},footers:{default:new Footer({children:[new Paragraph({alignment:AlignmentType.RIGHT,children:["Draft for competent-person review. Page ",PageNumber.CURRENT," of ",PageNumber.TOTAL_PAGES].map(x=>new TextRun({size:15,color:"667788",children:[x]}))})]})},children}]});
+ return {W,cell,table,row,H,title,gap,kv,head,sign,doc};
+}
+export function buildDcDocx(lib,obj,intake,accent="1F4E79"){
+ const {TableRow,Paragraph}=lib,W=22400,{cell,table,H,title,kv,head,sign,doc}=wordKit(lib,accent,W);
  const s=dcSections(obj),t=dcTable(obj),out=[];let n=0;
- out.push(new Paragraph({heading:HeadingLevel.TITLE,spacing:{after:140},children:[new TextRun({text:S(obj.title)||"Document Register",bold:true,size:36,color:accent})]}));
+ out.push(title(S(obj.title)||"Document Register"));
  out.push(kv(s.info(obj,intake||{})));
  if(s.procedure.length){out.push(H(++n+". Document control procedure"));out.push(kv(s.procedure.map(x=>[S(x.heading).replace(/^\s*\d+[.)]\s*/,""),arr(x.items)]),4200))}
  out.push(H(++n+". Control rules"));out.push(kv(s.rules));
@@ -102,9 +112,8 @@ export function buildDcDocx(lib,obj,intake,accent="1F4E79"){
  const ws=dcWidths(t.cols,t.groups,W,560);
  out.push(table(ws,[head(t.cols.map(c=>c[0]),ws),...t.groups.flatMap(g=>[new TableRow({cantSplit:true,children:[cell(g.name+" ("+g.cells.length+")",W,{span:t.cols.length,bold:true,fill:"D5E0EB",keep:true})]}),...g.cells.map(c=>new TableRow({cantSplit:true,children:c.map((v,i)=>cell(v,ws[i],{size:16,fill:dcFill(t.cols[i][1],v)}))}))])]));
  out.push(H(++n+". Open items before issue"));out.push(kv(s.open));
- out.push(H(++n+". Review and sign-off"));const sw=[4400,5200,5200,4400,3200];
- out.push(table(sw,[head(["","Name","Position","Signature","Date"],sw),...["Prepared by","Checked by","Approved by"].map(x=>new TableRow({cantSplit:true,children:[cell(x,sw[0],{bold:true}),...sw.slice(1).map(w=>cell(["",""],w))]}))]));
- return new Document({creator:"QHSE Expert",title:S(obj.title),description:"Document control register, draft for review",styles:{default:{document:{run:{font:"Arial",size:18}}}},sections:[{properties:{page:{size:{width:16838,height:23811,orientation:PageOrientation.LANDSCAPE},margin:{top:700,right:700,bottom:700,left:700}}},footers:{default:new Footer({children:[new Paragraph({alignment:AlignmentType.RIGHT,children:["Draft for competent-person review. Page ",PageNumber.CURRENT," of ",PageNumber.TOTAL_PAGES].map(x=>new TextRun({size:15,color:"667788",children:[x]}))})]})},children:out}]});
+ out.push(H(++n+". Review and sign-off"));out.push(sign(["Prepared by","Checked by","Approved by"]));
+ return doc(S(obj.title),"Document control register, draft for review",out);
 }
 
 // ---- Excel: a working register with filters, status list and frozen header ----

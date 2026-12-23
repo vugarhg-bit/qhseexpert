@@ -8,6 +8,7 @@ on:
       - 'ai-worker/**'
       - 'functions/api/**'
       - 'ai/app/dc-core.js'
+      - 'ai/app/audit-core.js'
       - '.github/workflows/deploy-ai-worker.yml'
 
 permissions:
