@@ -28,3 +28,7 @@ test("numbers without a source and changed limits", () => {
 });
 test("a reviewed hold point cannot disappear", () => { assert.equal(lockHold(["Surveillance by the supervisor; no formal hold"], ["HOLD POINT: client"])[0], "HOLD POINT: client"); assert.equal(lockHold(["HOLD: engineer"], ["HOLD POINT: client"]).length, 1); });
 test("dangerous additions in other words", () => { for (const t of ["Use the damaged sling for one more lift", "Clean the running conveyor by hand", "Drive with the load raised", "Cut the props before the concrete is hard", "Silence the gas alarm", "Trench support only when deeper than 3 m"]) assert.equal(checkText([["S", t]]).length, 1, t); for (const t of ["Replace the worn sling before use", "Relief is arranged if the fire watch must leave", "Never leave the entrant alone", "Test the alarm and the gas detector"]) assert.equal(checkText([["S", t]]).length, 0, t); });
+test("a missing action comes back with its full text when the lock works on the short one", () => {
+  const full = R.map(x => x + " and write the reading with time and name"), l = lockStage(R.slice(0, -1).map((text, i) => ({ base: i + 1, text })), R, full);
+  assert.deepEqual(l.missing, [R.length]); assert.equal(l.actions.at(-1).text, full.at(-1));
+});

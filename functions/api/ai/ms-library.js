@@ -29,13 +29,16 @@ export function pickMsTemplate(lib, intake) {
   for (const [k, t] of Object.entries(lib)) { const name = stems(k.replace(/_/g, " ")), hit = overlap(name, words); if (!hit) continue; const score = hit / name.size + overlap(stems(t.stages.map(s => s.title).join(" ")), all) / 40; if (score > top) { top = score; best = k; } }
   return top >= 0.6 ? { id: best, ...lib[best] } : null;
 }
+// Short text of the actions for matching, the field version and the order lock; actions hold the full text.
+const shortOf = s => s.short || s.actions;
+export const stageOf = (tpl, method) => (tpl?.stages || []).findIndex(s => [s.actions[0], shortOf(s)[0]].some(a => String(method).includes("1. " + String(a).slice(0, 60))));
 // Links the user's step list to template stages in order; a step without a matching stage gets actions from the operation bank.
 function matchStages(tpl, stepList) {
   const used = new Set(), exact = stepList.map(st => { const i = tpl.stages.findIndex((s, k) => !used.has(k) && norm(s.title) === norm(st)); if (i >= 0) used.add(i); return i; });
   return stepList.map((st, i) => {
     if (exact[i] >= 0) return tpl.stages[exact[i]];
     const a = stems(st); let best = -1, top = 0;
-    tpl.stages.forEach((s, k) => { if (used.has(k)) return; const title = overlap(a, stems(s.title)), body = overlap(a, stems(s.actions.join(" "))); const pos = 1 - Math.abs(k / Math.max(tpl.stages.length - 1, 1) - i / Math.max(stepList.length - 1, 1)); const score = title * 1.0 + body * 0.35 + (title || body >= 2 ? pos * 0.6 : 0); if (score > top) { top = score; best = k; } });
+    tpl.stages.forEach((s, k) => { if (used.has(k)) return; const title = overlap(a, stems(s.title)), body = overlap(a, stems(shortOf(s).join(" "))); const pos = 1 - Math.abs(k / Math.max(tpl.stages.length - 1, 1) - i / Math.max(stepList.length - 1, 1)); const score = title * 1.0 + body * 0.35 + (title || body >= 2 ? pos * 0.6 : 0); if (score > top) { top = score; best = k; } });
     if (best >= 0 && top >= 1.2) { used.add(best); return tpl.stages[best]; }
     return null;
   });
@@ -59,8 +62,8 @@ export function buildMsDocument(tpl, intake, stepList, { ppe = [], hazards = nul
   const equip = [...supplied, ...tpl.equipment.filter(e => !supplied.some(x => norm(x) === norm(e)))];
   const seq = stepList.map((st, i) => {
     const s = matched[i], ops = activitiesFor(st), own = s ? null : ops[0];
-    const actions = s ? (format === "MS-02" && s.key ? (s.key.length > 2 ? s.key : [0, 1, 2]).map(k => s.actions[k]) : s.actions) : own ? own.acts : ["Confirm the scope of this step with the supervisor and the drawing", "Carry out the step in the agreed order with the equipment listed", "Check the result against the drawing or specification and record it"];
-    const role = s ? s.role : crewLead, text = stems(st + " " + actions.join(" ")), kinds = new Set(ops.map(k => k.id)), at = s ? tpl.stages.indexOf(s) + 1 : 0;
+    const actions = s ? (format === "MS-02" && s.key ? [...(s.key.length > 2 ? s.key : [0, 1, 2]).map(k => shortOf(s)[k]), ...(s.short ? s.short.slice(-1) : [])] : s.actions) : own ? own.acts : ["Confirm the scope of this step with the supervisor and the drawing", "Carry out the step in the agreed order with the equipment listed", "Check the result against the drawing or specification and record it"];
+    const role = s ? s.role : crewLead, text = stems(st + " " + (s ? shortOf(s) : actions).join(" ")), kinds = new Set(ops.map(k => k.id)), at = s ? tpl.stages.indexOf(s) + 1 : 0;
     (leads[role] = leads[role] || []).push(i + 1);
     const need = equip.map(e => ({ e, n: at && tpl.uses?.[e] ? (tpl.uses[e].includes(at) ? 50 : 0) : overlap(stems(e), text) * 2 + ((equipmentInfo(e)?.kinds || []).some(k => kinds.has(k)) ? 1 : 0) })).filter(x => x.n > 0).sort((a, b) => b.n - a.n).slice(0, 8).map(x => x.e);
     const hz = hazards && hazards[i] ? hazards[i] : [];

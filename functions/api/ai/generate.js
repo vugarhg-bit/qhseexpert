@@ -1,6 +1,6 @@
 import { getMaster, masterForSteps, masterForGeneral, assembleStep, conditionRows, buildGeneral } from "./library.js";
 import { checkWork, SPECIALIST } from "./work-match.js";
-import { getMsLibrary, pickMsTemplate, templateFromMaster, buildMsDocument, finaliseMs } from "./ms-library.js";
+import { getMsLibrary, pickMsTemplate, templateFromMaster, buildMsDocument, finaliseMs, stageOf } from "./ms-library.js";
 import { standardsInEquipment } from "./method-equipment.js";
 import { lockStage, lockLimits, newValues } from "./work-state.js";
 import { LOCKED_ACTIONS, lockPrompt, actionsOf, methodOf, lockHold, PLAN_SCHEMA, planPrompt, readPlan, planNote, WRITING, REVIEW_MS_SCHEMA, reviewMsPrompt, reviewMsInput, applyMsReview, reviewRaSchema, reviewRaPrompt, reviewRaInput, applyRaReview, checkDocument, checkFacts, tidyDocument, fixRatings, missingFatal, standardsBase } from "./doc-guard.js";
@@ -362,7 +362,7 @@ export async function onRequestPost({ request, env }) {
     const strong = async (sys, usr, sch, size) => { const note = claudeNote; const x = await callModel(EXPERT + sys, usr, sch, { claudeOnly: true, claudeMax: size }).catch(() => null); if (!x?.outputText) claudeNote = note; return x?.outputText || ""; };
     const agreePlan = async (kind, tpl) => {
       if (!useClaude) return null;
-      const base = tpl ? JSON.stringify({ approach: tpl.approach, stages: tpl.stages.map(x => ({ stage: x.title, actions: x.actions, complete: x.accept, control: x.point })) }).slice(0, 9000) : "", limits = tpl?.limits ? JSON.stringify(tpl.limits) : "";
+      const base = tpl ? JSON.stringify({ approach: tpl.approach, stages: tpl.stages.map(x => ({ stage: x.title, actions: x.short || x.actions, complete: x.accept, control: x.point })) }).slice(0, 9000) : "", limits = tpl?.limits ? JSON.stringify(tpl.limits) : "";
       const plan = readPlan(await strong(planPrompt(kind, base, limits), JSON.stringify({ stages: stepList, supplied_facts: safeIntake }), PLAN_SCHEMA, 6000), stepList);
       guard.plan = plan ? "agreed" : "failed"; return plan;
     };
@@ -432,11 +432,11 @@ export async function onRequestPost({ request, env }) {
           const facts = JSON.stringify({ work_step: st, step_number: i + 1, all_steps: stepList, confirmed_project_facts: safeIntake, selected_template_contract: templateContract });
           const sys = stepSystem + (msDraft ? " REFERENCE ONLY: a reviewed baseline for this step is given below. Learn from it, but do not copy it or limit yourself to it; your own judgement leads and must exceed it: " + JSON.stringify(msDraft.work_sequence[i]).slice(0, 5000) : "") + (plan ? planNote(plan, i) : others);
           // Reviewed actions of this stage; null when the user's own step has no reviewed stage.
-          const base = useClaude && msDraft && msTemplate.stages.some(t => msDraft.work_sequence[i].method.includes(str(t.actions[0]).slice(0, 40))) ? actionsOf(msDraft.work_sequence[i].method).map(x => x.replace(/[.]$/, "")) : null;
+          const base = useClaude && msDraft && stageOf(msTemplate, msDraft.work_sequence[i].method) >= 0 ? actionsOf(msDraft.work_sequence[i].method).map(x => x.replace(/[.]$/, "")) : null, brief = base ? msTemplate.stages[stageOf(msTemplate, msDraft.work_sequence[i].method)].short : null, short = brief?.length === base?.length ? brief : base;
           const lockedSchema = base ? (() => { const c = JSON.parse(JSON.stringify(stepSchema)), it = c.properties.work_sequence.items; delete it.properties.method; it.properties.actions = LOCKED_ACTIONS; it.properties.objection = { type: "string" }; it.required = Object.keys(it.properties); return c; })() : stepSchema;
           const read = r => { try { const row = JSON.parse(r?.outputText || "{}").work_sequence?.[0]; if (!row) return null;
             if (base && (Array.isArray(row.actions) || str(row.method).length > 60)) {
-              const given = Array.isArray(row.actions) ? row.actions : actionsOf(row.method).map(text => ({ text })), tags = new Map(given.map(a => [str(a.text).replace(/^\d{1,2}[.)]\s*/, ""), a.changes || []])), l = lockStage(given, base);
+              const given = Array.isArray(row.actions) ? row.actions : actionsOf(row.method).map(text => ({ text })), tags = new Map(given.map(a => [str(a.text).replace(/^\d{1,2}[.)]\s*/, ""), a.changes || []])), l = lockStage(given, short, base);
               if (l.actions.length < 3) return null;
               if (l.restored || l.missing.length) guard.locked.push({ stage: i + 1, order_restored: l.restored, missing: l.missing });
               const { actions, objection, ...rest } = row; if (str(objection).length > 15) guard.warnings.push("Stage " + (i + 1) + ", remark on the reviewed order: " + str(objection).slice(0, 300));
@@ -748,7 +748,7 @@ export async function onRequestPost({ request, env }) {
       if (guard.replaced_stages.length || guard.removed_controls) found = checkDocument(type, document, safeIntake);
       if (written && !ms) guard.ratings_corrected = fixRatings(document, band);
       // The user's own order of stages is compared with the reviewed one.
-      if (ms && msTemplate && msDraft) { let top = -1, last = ""; steps.forEach((st, i) => { const k = msTemplate.stages.findIndex(t => msDraft.work_sequence[i]?.method.includes(str(t.actions[0]).slice(0, 40))); if (k < 0) return; if (k < top) found.push({ severity: "major", problem: "Order of stages: \"" + st + "\" stands after \"" + last + "\", but the reviewed order is the other way round" }); else { top = k; last = st; } }); }
+      if (ms && msTemplate && msDraft) { let top = -1, last = ""; steps.forEach((st, i) => { const k = stageOf(msTemplate, msDraft.work_sequence[i]?.method); if (k < 0) return; if (k < top) found.push({ severity: "major", problem: "Order of stages: \"" + st + "\" stands after \"" + last + "\", but the reviewed order is the other way round" }); else { top = k; last = st; } }); }
       const notes = [...new Set(guard.warnings)].concat(found.filter(x => x.severity !== "minor").map(x => "CHECK BEFORE USE. " + x.problem));
       // Everything the model added to the reviewed order is listed for the person who checks the document.
       const extra = (document.work_sequence || []).map((s, i) => [i + 1, (s._trace || []).map((t, n) => t.base ? 0 : n + 1).filter(Boolean)]).filter(x => x[1].length);

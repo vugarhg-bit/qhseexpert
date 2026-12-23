@@ -9,7 +9,8 @@ export const stems = t => new Set((str(t).match(/[A-Za-z]{3,}/g) || []).filter(w
 // Share of the reviewed action that is found in the written action.
 export const covers = (written, base) => { const b = stems(base), w = stems(written); if (!b.size) return 0; let n = 0; for (const x of b) if (w.has(x)) n++; return n / b.size; };
 // actions: [{ text, base }], base = number of the reviewed action (from 1), 0 = added by the model. Returns the corrected list.
-export function lockStage(actions, reviewed) {
+// full: the complete text that is inserted for a missing action when reviewed holds the short one.
+export function lockStage(actions, reviewed, full = reviewed) {
   const acts = list(actions).map(a => ({ text: str(a.text).replace(/^\d{1,2}[.)]\s*/, ""), base: Number.isInteger(a.base) && a.base >= 0 && a.base <= reviewed.length ? a.base : null })).filter(a => a.text.length > 5);
   const numbered = acts.length > 0 && acts.every(a => a.base !== null);
   for (const a of acts) {
@@ -26,7 +27,7 @@ export function lockStage(actions, reviewed) {
   const seen = new Set(); let top = 0, restored = false;
   for (const g of groups) { const b = g[0].base; if (!seen.has(b)) { if (b < top) restored = true; top = Math.max(top, b); seen.add(b); } }
   if (restored) groups.sort((x, y) => x[0].base - y[0].base);
-  for (const k of missing) { let at = 0; groups.forEach((g, i) => { if (g[0].base < k) at = i + 1; }); groups.splice(at, 0, [{ text: reviewed[k - 1], base: k }]); }
+  for (const k of missing) { let at = 0; groups.forEach((g, i) => { if (g[0].base < k) at = i + 1; }); groups.splice(at, 0, [{ text: full[k - 1], base: k }]); }
   return { actions: [...head, ...groups.flat()], restored, missing };
 }
 
