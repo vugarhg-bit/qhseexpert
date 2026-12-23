@@ -210,18 +210,18 @@ for (const lang of LANGS) {
   // kits
 // unique SEO title + description per kit page (en/az/ru); h1 and on-page text are unchanged
 const KM = {
-  k9: { en: ["ISO 9001:2015 Documents: QMS Manual, Procedures, Forms", "Editable ISO 9001:2015 QMS kit: quality manual, 19 procedures, forms, internal audit set and registers. 105 Word and Excel files, instant download."],
-        az: ["ISO 9001:2015 sənədlər dəsti: Keyfiyyət Təlimatı, prosedurlar", "Redaktə edilə bilən ISO 9001:2015 dəsti: Keyfiyyət Təlimatı, 19 prosedur, formalar, daxili audit dəsti və reyestrlər. 105 Word və Excel sənədi."],
-        ru: ["Документы ISO 9001:2015: руководство, процедуры, формы", "Редактируемый комплект СМК по ISO 9001:2015: руководство по качеству, 19 процедур, формы, комплект внутреннего аудита и реестры. 105 файлов Word и Excel."] },
-  k45: { en: ["ISO 45001 & 14001 HSE Documents: Manual, JSA, Permits", "Editable ISO 45001 + ISO 14001 HSE kit: manual, policies, 17 procedures, permit-to-work forms, JSA and inspection checklists. 129 documents."],
-         az: ["ISO 45001 və 14001 SƏTƏM sənədləri: təlimat, JSA, icazələr", "Redaktə edilə bilən ISO 45001 + 14001 SƏTƏM dəsti: təlimat, siyasətlər, 17 prosedur, iş icazələri, JSA və yoxlama siyahıları. 129 sənəd."],
-         ru: ["Документы ISO 45001 и 14001 HSE: руководство, JSA, допуски", "Редактируемый комплект HSE по ISO 45001 + 14001: руководство, политики, 17 процедур, наряды-допуски, JSA и чек-листы проверок. 129 документов."] },
-  kqa: { en: ["QA/QC Documents for EN 1090 & IEC 61439: ITP, Records", "QA/QC kit for steel fabrication and electrical panels: ITPs, quality plans, work instructions, weld/NDT and panel test records. 46 documents."],
-         az: ["EN 1090 və IEC 61439 üçün QA/QC sənədləri: ITP, qeydlər", "Metal konstruksiya və elektrik panelləri üçün QA/QC dəsti: ITP, keyfiyyət planları, iş təlimatları, qaynaq/NDT və panel sınaq qeydləri. 46 sənəd."],
-         ru: ["Документы QA/QC для EN 1090 и IEC 61439: ITP, записи", "Комплект QA/QC для металлоконструкций и электрощитов: ITP, планы качества, рабочие инструкции, записи по сварке, НК и испытаниям щитов. 46 документов."] },
-  kims: { en: ["Integrated IMS Kit: ISO 9001, 14001, 45001 Documents", "Integrated management system documents for ISO 9001, 14001 and 45001 with one numbering: 280 editable files for certification and tenders."],
-          az: ["İnteqrasiya olunmuş IMS dəsti: ISO 9001, 14001, 45001", "ISO 9001, 14001 və 45001 üçün vahid nömrələməli inteqrasiya olunmuş idarəetmə sistemi sənədləri: sertifikasiya və tenderlər üçün 280 redaktə edilə bilən fayl."],
-          ru: ["Комплект ИСМ: документы ISO 9001, 14001, 45001", "Документы интегрированной системы менеджмента ISO 9001, 14001 и 45001 с единой нумерацией: 280 редактируемых файлов для сертификации и тендеров."] },
+  k9: { en: ["ISO 9001:2015 Documents: QMS Manual, Procedures, Forms", "Editable ISO 9001:2015 QMS kit: quality manual, 17 procedures, forms, internal audit set and registers. 106 Word and Excel files, instant download."],
+        az: ["ISO 9001:2015 sənədlər dəsti: Keyfiyyət Təlimatı, prosedurlar", "Redaktə edilə bilən ISO 9001:2015 dəsti: Keyfiyyət Təlimatı, 17 prosedur, formalar, daxili audit dəsti və reyestrlər. 106 Word və Excel sənədi."],
+        ru: ["Документы ISO 9001:2015: руководство, процедуры, формы", "Редактируемый комплект СМК по ISO 9001:2015: руководство по качеству, 17 процедур, формы, комплект внутреннего аудита и реестры. 106 файлов Word и Excel."] },
+  k45: { en: ["ISO 45001 & 14001 HSE Documents: Manual, JSA, Permits", "Editable ISO 45001 + ISO 14001 HSE kit: manual, policies, 15 procedures, permit-to-work forms, JSA and inspection checklists. 127 documents."],
+         az: ["ISO 45001 və 14001 SƏTƏM sənədləri: təlimat, JSA, icazələr", "Redaktə edilə bilən ISO 45001 + 14001 SƏTƏM dəsti: təlimat, siyasətlər, 15 prosedur, iş icazələri, JSA və yoxlama siyahıları. 127 sənəd."],
+         ru: ["Документы ISO 45001 и 14001 HSE: руководство, JSA, допуски", "Редактируемый комплект HSE по ISO 45001 + 14001: руководство, политики, 15 процедур, наряды-допуски, JSA и чек-листы проверок. 127 документов."] },
+  kqa: { en: ["QA/QC Documents for EN 1090 & IEC 61439: ITP, Records", "QA/QC kit for steel fabrication and electrical panels: ITPs, quality plans, work instructions, weld/NDT and panel test records. 41 documents."],
+         az: ["EN 1090 və IEC 61439 üçün QA/QC sənədləri: ITP, qeydlər", "Metal konstruksiya və elektrik panelləri üçün QA/QC dəsti: ITP, keyfiyyət planları, iş təlimatları, qaynaq/NDT və panel sınaq qeydləri. 41 sənəd."],
+         ru: ["Документы QA/QC для EN 1090 и IEC 61439: ITP, записи", "Комплект QA/QC для металлоконструкций и электрощитов: ITP, планы качества, рабочие инструкции, записи по сварке, НК и испытаниям щитов. 41 документ."] },
+  kims: { en: ["Integrated IMS Kit: ISO 9001, 14001, 45001 Documents", "Integrated management system documents for ISO 9001, 14001 and 45001 with one numbering: 274 editable files for certification and tenders."],
+          az: ["İnteqrasiya olunmuş IMS dəsti: ISO 9001, 14001, 45001", "ISO 9001, 14001 və 45001 üçün vahid nömrələməli inteqrasiya olunmuş idarəetmə sistemi sənədləri: sertifikasiya və tenderlər üçün 274 redaktə edilə bilən fayl."],
+          ru: ["Комплект ИСМ: документы ISO 9001, 14001, 45001", "Документы интегрированной системы менеджмента ISO 9001, 14001 и 45001 с единой нумерацией: 274 редактируемых файла для сертификации и тендеров."] },
 };
   for (const k of KITS) {
     const dpx0 = DP[lang];
