@@ -115,8 +115,8 @@ for f, url in pages():
 
 # Validate that language-homepage fallback copy survives the SEO build.
 for lang, phrases in {
-    "az": ["Sertifikatlı onlayn təlimlər", "Tender sənədləri", "İstifadəyə hazır sənəd paketləri"],
-    "ru": ["Онлайн-обучение с сертификатами", "Тендерная документация", "Готовые комплекты документации"],
+    "az": ["Onlayn təlim və sertifikatlaşdırma", "SƏTƏM, QMS və QAQC şablon dəstləri"],
+    "ru": ["Онлайн-обучение и сертификация", "Комплекты шаблонов HSE, QMS и QAQC"],
 }.items():
     f = os.path.join(ROOT, lang, "index.html")
     if not os.path.isfile(f):
