@@ -127,7 +127,7 @@ export function finaliseMs(doc, format, intake) {
     const i = data.findIndex(x => norm(x.split(": ")[0]) === norm(k)); if (i >= 0) data[i] = k + ": " + v; else data.push(k + ": " + v);
     const w = stems(k); let best = 0, top = 0;
     rows.forEach((r, n) => { const x = overlap(w, stems(r.step)) * 2 + overlap(w, stems(r.method)); if (x > top) { top = x; best = n; } });
-    (perStage[best] = perStage[best] || []).push(k + " " + v);
+    (perStage[best] = perStage[best] || []).push(k + ": " + v);
   }
   doc.job_data = data;
   for (const [n, list] of Object.entries(perStage)) { const a = actionsOf(rows[n]); if (!/^Values for this job/.test(a[0])) rows[n].method = ["Values for this job: " + list.join("; ") + ".", ...a].map((x, i) => (i + 1) + ". " + x).join("\n"); }

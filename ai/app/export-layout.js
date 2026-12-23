@@ -192,7 +192,7 @@ export function buildPdf(jsPDF, autoTable, { type, obj, intake, accent = "1F4E79
   add({ head: [reg.headers], body: reg.rows.map(r => r.map((v, i) => join(v, reg.bullets.includes(i)))), styles: { ...base.styles, fontSize: 7 }, columnStyles: Object.fromEntries(w.map((x, i) => [i, { cellWidth: x, ...(i < 2 ? { fontStyle: "bold" } : {}) }])), rowPageBreak: type === "risk_assessment" ? "avoid" : "auto", showHead: "everyPage",
     didParseCell: d => { if (d.section === "body" && reg.riskCols.includes(d.column.index)) { const f = riskFill(String(d.cell.raw)); if (f) d.cell.styles.fillColor = hex(f); } } });
   const sign = (head, rows) => { if (y > H - 60) { pdf.addPage(); y = 16; } add({ head: [head], body: rows, styles: { ...base.styles, minCellHeight: 9 }, columnStyles: Object.fromEntries([0.28, 0.2, 0.2, 0.19, 0.13].map((x, i) => [i, { cellWidth: x * W }])) }); };
-  h(no++ + ". Sign-off"); sign(["", "Name", "Position", "Signature", "Date"], signRows);
+  if (y > H - 68) { pdf.addPage(); y = 16; } h(no++ + ". Sign-off"); sign(["", "Name", "Position", "Signature", "Date"], signRows);
   if (type === "method_statement") { if (y > H - 85) { pdf.addPage(); y = 16; } h(no++ + ". Crew briefing record"); sign(["Name", "Role", "Company", "Signature", "Date"], Array.from({ length: 6 }, () => ["", "", "", "", ""])); }
   }
   const n = pdf.getNumberOfPages(); for (let i = 1; i <= n; i++) { pdf.setPage(i); pdf.setFont("helvetica", "normal"); pdf.setFontSize(6.5); pdf.setTextColor(100); pdf.text(pdf.splitTextToSize(pdfText(DRAFT_NOTE), W - 22), M, H - 7); pdf.text("Page " + i + " of " + n, M + W, H - 6, { align: "right" }); }

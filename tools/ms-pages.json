@@ -1,0 +1,1864 @@
+{
+ "groups": [
+  [
+   "Mechanical, piping and equipment",
+   [
+    [
+     "Replace a pipe flange / break containment (line breaking)",
+     "line_breaking"
+    ],
+    [
+     "Flange bolting / torquing / tensioning",
+     "bolt_tensioning"
+    ],
+    [
+     "Pressure / leak testing",
+     "pressure_test"
+    ],
+    [
+     "Valve / instrument maintenance",
+     "valve_maintenance"
+    ],
+    [
+     "Rotating equipment (pumps, compressors, motors)",
+     "rotating_equipment"
+    ],
+    [
+     "Pipe installation / fit-up / welding",
+     "pipe_installation"
+    ],
+    [
+     "Hot tapping (live pipeline connection)",
+     "hot_tapping"
+    ],
+    [
+     "Insulation and cladding works",
+     "insulation_cladding"
+    ],
+    [
+     "Refractory replacement (kiln / preheater / furnace)",
+     "refractory_maintenance"
+    ],
+    [
+     "Boiler / steam system maintenance",
+     "boiler_maintenance"
+    ],
+    [
+     "Tank cleaning / sludge removal",
+     "tank_cleaning"
+    ],
+    [
+     "Storage tank inspection and repair",
+     "tank_inspection"
+    ],
+    [
+     "Steel storage tank erection",
+     "tank_erection"
+    ],
+    [
+     "Crusher / mill maintenance",
+     "crusher_mill_maintenance"
+    ],
+    [
+     "Conveyor maintenance / belt replacement",
+     "conveyor_maintenance"
+    ],
+    [
+     "Generator / diesel engine maintenance",
+     "generator_maintenance"
+    ],
+    [
+     "HVAC / refrigeration maintenance",
+     "hvac_maintenance"
+    ]
+   ]
+  ],
+  [
+   "Oil and gas, pipelines and wells",
+   [
+    [
+     "Pipeline construction (onshore)",
+     "pipeline_construction"
+    ],
+    [
+     "Pipeline pigging",
+     "pipeline_pigging"
+    ],
+    [
+     "Wellhead / Christmas tree valve maintenance",
+     "wellhead_valve_maintenance"
+    ],
+    [
+     "Wireline / slickline well operations",
+     "wireline_operations"
+    ],
+    [
+     "Well cementing operations",
+     "cementing_operations"
+    ],
+    [
+     "Coiled tubing operations",
+     "coiled_tubing"
+    ],
+    [
+     "Sampling of hydrocarbons / products",
+     "sampling_hydrocarbons"
+    ],
+    [
+     "Crane transfer to/from supply vessel",
+     "vessel_crane_transfer"
+    ]
+   ]
+  ],
+  [
+   "Civil and building works",
+   [
+    [
+     "Excavation / trenching",
+     "excavation"
+    ],
+    [
+     "Concrete / civil works",
+     "civil_concrete"
+    ],
+    [
+     "Concrete pumping and placing",
+     "concrete_pumping"
+    ],
+    [
+     "Formwork and rebar works",
+     "formwork_rebar"
+    ],
+    [
+     "Masonry / blockwork",
+     "masonry_blockwork"
+    ],
+    [
+     "Piling works",
+     "piling_works"
+    ],
+    [
+     "Demolition / dismantling",
+     "demolition"
+    ],
+    [
+     "Drilling / core drilling",
+     "drilling_boring"
+    ],
+    [
+     "Road works / traffic management",
+     "road_works_traffic"
+    ],
+    [
+     "Street lighting / pole installation",
+     "street_lighting_installation"
+    ],
+    [
+     "Tunnelling / shotcrete works",
+     "shotcrete_tunnel"
+    ],
+    [
+     "Roof work / sheeting",
+     "roofing"
+    ],
+    [
+     "Waterproofing / bituminous membranes",
+     "waterproofing_works"
+    ],
+    [
+     "Glazing / curtain wall installation",
+     "glazing_installation"
+    ],
+    [
+     "Structural steel erection",
+     "steel_erection"
+    ],
+    [
+     "Land surveying / geotechnical fieldwork",
+     "land_surveying_fieldwork"
+    ],
+    [
+     "Sewer / drain maintenance",
+     "sewer_drain_maintenance"
+    ]
+   ]
+  ],
+  [
+   "Lifting and access",
+   [
+    [
+     "Lifting operation (crane / hoist / rigging)",
+     "lifting"
+    ],
+    [
+     "Manual rigging / chain blocks / jacking",
+     "manual_rigging_hoisting"
+    ],
+    [
+     "Tower crane erection / operation",
+     "tower_crane_operation"
+    ],
+    [
+     "Work at height (scaffold, MEWP, ladders)",
+     "work_at_height"
+    ],
+    [
+     "Scaffold erection / dismantling",
+     "scaffolding"
+    ],
+    [
+     "Scaffold inspection / tagging",
+     "scaffold_inspection"
+    ],
+    [
+     "MEWP / scissor lift operation",
+     "mewp_operation"
+    ],
+    [
+     "Working over or near water",
+     "working_over_water"
+    ]
+   ]
+  ],
+  [
+   "Electrical, controls and energy",
+   [
+    [
+     "Electrical maintenance / isolation (LOTO)",
+     "electrical_loto"
+    ],
+    [
+     "Building electrical installation",
+     "building_electrical_installation"
+    ],
+    [
+     "Electrical panel assembly and testing",
+     "panel_assembly_testing"
+    ],
+    [
+     "High-voltage cable laying / jointing",
+     "hv_cable_work"
+    ],
+    [
+     "Substation switching / HV maintenance",
+     "substation_switching"
+    ],
+    [
+     "Transformer inspection / oil handling",
+     "transformer_maintenance"
+    ],
+    [
+     "Battery room / UPS maintenance",
+     "battery_room_maintenance"
+    ],
+    [
+     "Solar PV installation",
+     "solar_pv_installation"
+    ],
+    [
+     "Data centre / server room work",
+     "data_centre_work"
+    ],
+    [
+     "Ex equipment inspection (hazardous areas)",
+     "ex_equipment_inspection"
+    ],
+    [
+     "Lift / elevator maintenance",
+     "lift_elevator_maintenance"
+    ],
+    [
+     "Fire and gas system testing",
+     "fire_system_testing"
+    ]
+   ]
+  ],
+  [
+   "Welding, coating and inspection",
+   [
+    [
+     "Hot work: welding or cutting",
+     "hot_work"
+    ],
+    [
+     "Cold cutting / grinding / power tools",
+     "grinding_cutting"
+    ],
+    [
+     "Workshop fabrication (welding, machining)",
+     "workshop_fabrication"
+    ],
+    [
+     "Welding inspection / NDT (non-radiographic)",
+     "welding_inspection_ndt"
+    ],
+    [
+     "Radiography / NDT",
+     "radiography"
+    ],
+    [
+     "Painting / abrasive blasting",
+     "painting_blasting"
+    ],
+    [
+     "Internal tank / steelwork coating",
+     "painting_tanks_coating"
+    ]
+   ]
+  ],
+  [
+   "Chemicals, fuels and special environments",
+   [
+    [
+     "Chemical handling / transfer",
+     "chemical_handling"
+    ],
+    [
+     "Refuelling / fuel handling",
+     "refuelling_fuel_handling"
+    ],
+    [
+     "Road tanker loading / unloading",
+     "road_tanker_loading"
+    ],
+    [
+     "Gas cylinder handling and storage",
+     "gas_cylinder_handling"
+    ],
+    [
+     "Hazardous waste handling",
+     "hazardous_waste_handling"
+    ],
+    [
+     "Asbestos removal (licensed work)",
+     "asbestos_removal"
+    ],
+    [
+     "High-pressure water jetting",
+     "hydro_jetting"
+    ],
+    [
+     "Water treatment / chlorine handling",
+     "water_treatment_chlorine"
+    ],
+    [
+     "Cooling tower / boiler water dosing",
+     "chemical_dosing_cooling"
+    ],
+    [
+     "Confined space entry (tank / vessel)",
+     "confined_space"
+    ],
+    [
+     "Laboratory work (chemicals, samples)",
+     "laboratory_work"
+    ]
+   ]
+  ],
+  [
+   "Transport, workshop and general work",
+   [
+    [
+     "Heavy vehicle tyre changing",
+     "tyre_fitting_heavy"
+    ],
+    [
+     "Vehicle workshop maintenance",
+     "vehicle_workshop_maintenance"
+    ],
+    [
+     "Manual handling / warehouse storage",
+     "manual_handling_warehouse"
+    ],
+    [
+     "Forklift operation",
+     "forklift_operation"
+    ],
+    [
+     "Vehicle loading / driving on site",
+     "vehicles"
+    ],
+    [
+     "Mobile plant (excavator, loader, dozer)",
+     "mobile_plant_operation"
+    ],
+    [
+     "Warehouse racking inspection / repair",
+     "warehouse_racking_inspection"
+    ],
+    [
+     "Facility cleaning / housekeeping",
+     "facility_cleaning"
+    ],
+    [
+     "Working near live traffic",
+     "working_near_live_traffic"
+    ],
+    [
+     "Site safety inspection / audit",
+     "workplace_inspection_audit"
+    ],
+    [
+     "Commercial kitchen / catering",
+     "kitchen_catering"
+    ],
+    [
+     "Office / display screen workstation",
+     "office_workstation"
+    ],
+    [
+     "Lone / remote working",
+     "lone_working"
+    ],
+    [
+     "Outdoor work in extreme heat",
+     "hot_weather_work"
+    ],
+    [
+     "Night shift work",
+     "night_work"
+    ]
+   ]
+  ]
+ ],
+ "pages": [
+  {
+   "id": "excavation",
+   "slug": "excavation",
+   "name": "Excavation and trenching",
+   "intro": "A trench fails at the sides and at the services that nobody located. The method statement has to show how the ground is checked, how the sides are supported as the depth grows and who accepts the formation before pipe or concrete goes in.",
+   "faq": [
+    [
+     "Does every trench need support?",
+     "Under OSHA 1926.652 a protective system is required from 1.5 m (5 ft) unless the trench is cut entirely in stable rock. A competent person can require support in shallower trenches. Check your national rules as well."
+    ],
+    [
+     "Which drawings belong to it?",
+     "A plan with the trench line, known services, spoil area, plant route and access points, and a section with depth, support type, bedding and backfill layers."
+    ]
+   ],
+   "approach": "Services are located and exposed first. The trench is dug in short lengths from outside, supported as it goes down, trimmed by hand to formation and backfilled in tested layers.",
+   "crew": [
+    "Site Supervisor",
+    "Excavator Operator",
+    "Banksman",
+    "Ground Workers (2-3)",
+    "Temporary Works Coordinator",
+    "Surveyor"
+   ],
+   "equipment": [
+    "Excavator with toothless bucket for final trim",
+    "Cable and pipe locator",
+    "Trench boxes or sheets",
+    "Dewatering pump",
+    "Trench ladder",
+    "Plate or trench compactor",
+    "Laser level",
+    "Barriers and signs",
+    "Dumper or tipper"
+   ],
+   "data": [
+    "Trench length, width and depth",
+    "Soil type and water level",
+    "Known services",
+    "Support type",
+    "Bedding and backfill specification",
+    "Compaction requirement",
+    "Spoil and tip location"
+   ],
+   "limits": [
+    [
+     "Protective system",
+     "Required from 1.5 m (5 ft) unless in stable rock; engineer's design above 6 m (20 ft)",
+     "OSHA 1926.652"
+    ],
+    [
+     "Spoil distance",
+     "At least 0.6 m (2 ft) from the edge",
+     "OSHA 1926.651"
+    ],
+    [
+     "Access",
+     "Ladder or ramp within 7.5 m (25 ft) in trenches 1.2 m (4 ft) or deeper",
+     "OSHA 1926.651"
+    ],
+    [
+     "Compaction",
+     "Commonly 95% of maximum dry density under paved areas",
+     "ASTM D698 or D1557, project specification"
+    ],
+    [
+     "Layer thickness",
+     "Commonly 150-300 mm loose, by plant and material",
+     "Project specification"
+    ]
+   ],
+   "stages": [
+    {
+     "t": "Survey, locate services and set out",
+     "a": [
+      "Collect service drawings and scan the full working width in two directions",
+      "Mark services on the ground and dig trial holes by hand to confirm depth"
+     ],
+     "c": "Services confirmed by trial holes, line and level checked",
+     "p": "Hold point: Site Supervisor"
+    },
+    {
+     "t": "Prepare the area and strip the surface",
+     "a": [
+      "Fence the area and set up crossing points",
+      "Saw-cut asphalt or concrete at the trench edges"
+     ],
+     "c": "Area closed, surface materials separated",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Excavate and support in stages",
+     "a": [
+      "Dig in lengths that can be supported the same shift",
+      "Use a toothless bucket and hand digging near services"
+     ],
+     "c": "Line and depth to drawing, support in place before entry",
+     "p": "Hold point: Temporary Works Coordinator"
+    },
+    {
+     "t": "Prepare the formation and install the works",
+     "a": [
+      "Remove loose, soft or wet soil and replace it with approved material",
+      "Check level and gradient with the laser"
+     ],
+     "c": "Formation and installation accepted before cover",
+     "p": "Hold point: Client Inspector"
+    },
+    {
+     "t": "Backfill and compact",
+     "a": [
+      "Place surround by hand on both sides equally",
+      "Lay warning tape above the service"
+     ],
+     "c": "Compaction results accepted for each layer",
+     "p": "Witness point: Client Inspector"
+    },
+    {
+     "t": "Reinstate and hand over",
+     "a": [
+      "Rebuild the surface layers to match the adjacent level",
+      "Remove surplus spoil, barriers and pumps"
+     ],
+     "c": "Surface level and clean, as-built complete",
+     "p": "Witness point: Client"
+    }
+   ]
+  },
+  {
+   "id": "lifting",
+   "slug": "lifting-operations",
+   "name": "Lifting operations",
+   "intro": "A lifting method statement explains the lift itself: load, radius, crane position, rigging, route and landing. The lift plan gives the calculation, and the method statement tells the crew in which order the work is done.",
+   "faq": [
+    [
+     "What is the difference between a lift plan and a method statement?",
+     "The lift plan proves that the crane, rigging and ground can carry the load. The method statement describes the stages, the roles and the control points around that lift. Critical lifts need both."
+    ],
+    [
+     "Who gives the signals?",
+     "One appointed signaller. The crane operator follows only that person, except for a stop signal, which anyone can give."
+    ]
+   ],
+   "approach": "The lift follows an approved plan with known weight, radius and ground capacity. One signaller controls the load from trial lift to landing.",
+   "crew": [
+    "Appointed Person",
+    "Lift Supervisor",
+    "Crane Operator",
+    "Slinger and Signaller",
+    "Riggers (2)"
+   ],
+   "equipment": [
+    "Mobile crane, tower crane or hoist",
+    "Slings, shackles and spreader beam",
+    "Outrigger pads or mats",
+    "Tag lines",
+    "Load cell",
+    "Anemometer",
+    "Two-way radios",
+    "Barriers and signs"
+   ],
+   "data": [
+    "Load weight, size and centre of gravity",
+    "Crane type and configuration",
+    "Maximum radius and capacity",
+    "Percentage of capacity used",
+    "Sling arrangement",
+    "Ground bearing pressure",
+    "Wind limit"
+   ],
+   "limits": [
+    [
+     "Outriggers",
+     "Fully extended on pads sized for the load",
+     "BS 7121-3"
+    ],
+    [
+     "Overhead lines",
+     "At least 3 m (10 ft) up to 50 kV, more for higher voltage",
+     "OSHA 1926.1408"
+    ],
+    [
+     "Sling angle",
+     "Included angle not above 120°; tension calculated for the angle",
+     "EN 1492, LEEA code"
+    ],
+    [
+     "Examination of lifting accessories",
+     "Every 6 months",
+     "LOLER 1998"
+    ]
+   ],
+   "stages": [
+    {
+     "t": "Plan and classify the lift",
+     "a": [
+      "Confirm the weight from drawing, plate or load cell and add rigging weight",
+      "Select crane, radius and boom from the load chart with a margin"
+     ],
+     "c": "Lift plan approved, capacity margin confirmed",
+     "p": "Hold point: Appointed Person"
+    },
+    {
+     "t": "Set up the crane",
+     "a": [
+      "Check certificate, inspection and operator licence",
+      "Set the crane on level mats with outriggers fully extended"
+     ],
+     "c": "Crane level, limits working, area closed",
+     "p": "Hold point: Lift Supervisor"
+    },
+    {
+     "t": "Rig the load",
+     "a": [
+      "Inspect slings, shackles and lifting points",
+      "Attach as shown in the plan with the hook over the centre of gravity"
+     ],
+     "c": "Rigging as the plan, load free",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Trial lift, lift and move",
+     "a": [
+      "Tension slowly and check that slings are even",
+      "Lift 100-200 mm, hold and check balance, brakes and ground"
+     ],
+     "c": "Load stable, readings within the plan",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Land and release",
+     "a": [
+      "Prepare level packing at the landing point",
+      "Lower to just above it, turn with tag lines and set down"
+     ],
+     "c": "Load in position and stable before release",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Close out",
+     "a": [
+      "Inspect and store the rigging",
+      "Stow the crane, then retract outriggers"
+     ],
+     "c": "Area open, equipment stored",
+     "p": "Surveillance"
+    }
+   ]
+  },
+  {
+   "id": "hot_work",
+   "slug": "hot-work",
+   "name": "Hot work: welding and cutting",
+   "intro": "For hot work the client usually looks at three things: how the area is cleared, how the weld or cut is made, and how long the fire watch stays. The method statement puts them in one sequence with the permit.",
+   "faq": [
+    [
+     "How long does the fire watch stay?",
+     "At least 30 minutes after work under OSHA 1910.252. NFPA 51B asks for at least one hour. The permit or the insurer can require longer."
+    ],
+    [
+     "Is a welding procedure needed?",
+     "For pressure parts and structural steel, yes: the welding procedure specification (WPS) and welder qualifications are attached to the method statement."
+    ]
+   ],
+   "approach": "The joint is made to a qualified welding procedure in an area cleared of combustibles. Fit-up, welding and inspection are separate released stages.",
+   "crew": [
+    "Welding Supervisor",
+    "Qualified Welder",
+    "Fire Watch",
+    "Welding Inspector",
+    "Gas Tester"
+   ],
+   "equipment": [
+    "Welding set or oxy-fuel cutting set",
+    "Flashback arrestors and regulators",
+    "Angle grinder",
+    "Electrode oven",
+    "Welding screens and fire blankets",
+    "Fume extraction",
+    "Extinguishers and charged hose",
+    "Temperature crayons",
+    "Gas detector"
+   ],
+   "data": [
+    "Joint number and drawing",
+    "Material and thickness",
+    "WPS number",
+    "Preheat and interpass temperature",
+    "NDT method and extent",
+    "Fire watch time"
+   ],
+   "limits": [
+    [
+     "Clear distance",
+     "Combustibles moved at least 11 m (35 ft) or protected",
+     "NFPA 51B, OSHA 1910.252"
+    ],
+    [
+     "Fire watch",
+     "At least 30 minutes after the work under OSHA; longer if the permit states it",
+     "OSHA 1910.252"
+    ],
+    [
+     "Fit-up, preheat and interpass",
+     "From the approved WPS",
+     "ISO 15614-1, ASME IX"
+    ],
+    [
+     "Weld quality",
+     "Level B, C or D as the drawing",
+     "ISO 5817"
+    ]
+   ],
+   "stages": [
+    {
+     "t": "Prepare the work area",
+     "a": [
+      "Remove combustibles within about 11 m or cover them",
+      "Check the other side of walls, floors and ducts"
+     ],
+     "c": "Area accepted by the permit issuer",
+     "p": "Hold point: Permit Issuer"
+    },
+    {
+     "t": "Test gas and set up equipment",
+     "a": [
+      "Test for flammable gas at the work point and low places",
+      "Inspect cables, clamps, hoses and arrestors and leak-test"
+     ],
+     "c": "Gas test clear, equipment sound",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Prepare and fit up the joint",
+     "a": [
+      "Cut and bevel to the WPS angle",
+      "Grind to bright metal 25 mm on each side"
+     ],
+     "c": "Fit-up within the WPS",
+     "p": "Hold point: Welding Inspector"
+    },
+    {
+     "t": "Weld or cut",
+     "a": [
+      "Use the current, voltage, speed and gas flow in the WPS",
+      "Weld in the planned sequence to limit distortion"
+     ],
+     "c": "Weld complete within WPS parameters",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Cool, inspect and repair",
+     "a": [
+      "Let the joint cool slowly where the WPS asks for it",
+      "Inspect visually for cracks, undercut, porosity and size"
+     ],
+     "c": "Weld accepted to ISO 5817 level or project code",
+     "p": "Witness point: Client Inspector"
+    },
+    {
+     "t": "Fire watch and close out",
+     "a": [
+      "Stay for the time on the permit, at least 30 minutes under OSHA rules",
+      "Check hidden and adjacent areas for heat"
+     ],
+     "c": "No heat or smoke at the final check",
+     "p": "Hold point: Permit Issuer"
+    }
+   ]
+  },
+  {
+   "id": "work_at_height",
+   "slug": "work-at-height",
+   "name": "Work at height",
+   "intro": "The best method keeps people on the ground for as long as possible. The method statement shows what is prepared below, which access is used and why, and how tools and material go up without people carrying them.",
+   "faq": [
+    [
+     "When is a harness the right choice?",
+     "When a platform with guardrails cannot be used. The document then names the anchor, the lanyard type, the clearance below and the rescue method."
+    ],
+    [
+     "What does the client check first?",
+     "The type of access and the reason for choosing it, the inspection tag, and the rescue arrangement."
+    ]
+   ],
+   "approach": "The work is moved to ground level where possible. For the rest, the most protective access equipment is chosen, inspected and used within its limits.",
+   "crew": [
+    "Work Supervisor",
+    "Trained Operatives (2-3)",
+    "Competent Access Inspector",
+    "Ground Watch"
+   ],
+   "equipment": [
+    "Scaffold, tower or MEWP",
+    "Ladder for access only",
+    "Harness, lanyard and anchors where needed",
+    "Tool lanyards and bags",
+    "Hoist line",
+    "Barriers and signs",
+    "Rescue kit"
+   ],
+   "data": [
+    "Working height and duration",
+    "Access type and load class",
+    "Anchor points and rating",
+    "Wind limit",
+    "Rescue method",
+    "Task drawing"
+   ],
+   "limits": [
+    [
+     "Guardrail",
+     "At least 950 mm (UK) or 1.07 m ± 76 mm (OSHA)",
+     "Work at Height Regulations, OSHA 1926.502"
+    ],
+    [
+     "Anchor point",
+     "22 kN (5,000 lbf) per person or engineered system with factor 2",
+     "OSHA 1926.502"
+    ],
+    [
+     "Ladders",
+     "About 75°, extending about 1 m above the landing",
+     "EN 131, OSHA 1926.1053"
+    ]
+   ],
+   "stages": [
+    {
+     "t": "Plan the task and choose access",
+     "a": [
+      "Decide what can be pre-assembled at ground level",
+      "Compare platform, tower, MEWP and rope access for height, reach and duration"
+     ],
+     "c": "Access type and rescue method agreed",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Install and inspect access",
+     "a": [
+      "Erect or position the equipment by trained people",
+      "Check base, guardrails, ties, access and tag"
+     ],
+     "c": "Access tagged and area below closed",
+     "p": "Hold point: Competent Access Inspector"
+    },
+    {
+     "t": "Prepare materials and tools",
+     "a": [
+      "Cut, drill and mark on the ground",
+      "Tie tools and put small parts into closed bags"
+     ],
+     "c": "Platform within its load class, nothing loose",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Carry out the task",
+     "a": [
+      "Work in front of the body from the platform",
+      "Follow the task drawing and fixings specified"
+     ],
+     "c": "Work accepted to drawing before access is moved",
+     "p": "Witness point: Client"
+    },
+    {
+     "t": "Clear and dismantle",
+     "a": [
+      "Lower tools, offcuts and waste",
+      "Inspect the completed work from the platform"
+     ],
+     "c": "Nothing left at height, area open",
+     "p": "Surveillance"
+    }
+   ]
+  },
+  {
+   "id": "confined_space",
+   "slug": "confined-space-entry",
+   "name": "Confined space entry",
+   "intro": "The first question is whether the task can be done from outside. If entry is needed, the method statement describes isolation, cleaning, ventilation, air tests, the entry itself and the way people come out if something changes.",
+   "faq": [
+    [
+     "Which gas limits are used?",
+     "OSHA 1910.146 treats oxygen below 19.5% or above 23.5% and flammable gas above 10% of the lower explosive limit as hazardous. The site permit may set tighter limits."
+    ],
+    [
+     "Does the method statement replace the entry permit?",
+     "No. The permit authorises one entry at one time. The method statement explains how the whole job is done."
+    ]
+   ],
+   "approach": "The space is emptied, isolated and ventilated so that entry conditions are proved before anyone goes in. The work inside is prepared outside to keep the time in the space short.",
+   "crew": [
+    "Entry Supervisor",
+    "Entrants (2)",
+    "Attendant",
+    "Gas Tester",
+    "Rescue Team"
+   ],
+   "equipment": [
+    "Forced ventilation fan and ducting",
+    "Calibrated multi-gas detector",
+    "Rescue tripod and winch",
+    "Harness and lifeline",
+    "Breathing apparatus",
+    "24 V or Ex-rated lighting",
+    "Radios",
+    "Entry board",
+    "Task tools"
+   ],
+   "data": [
+    "Space number, size and openings",
+    "Last contents",
+    "Isolation list",
+    "Entry limits",
+    "Ventilation rate",
+    "Task, tools and time inside",
+    "Rescue method"
+   ],
+   "limits": [
+    [
+     "Entry atmosphere",
+     "Oxygen 19.5-23.5%, flammable gas below 10% of the lower explosive limit, toxics below exposure limits",
+     "OSHA 1910.146"
+    ],
+    [
+     "Lighting voltage",
+     "25 V or lower in conductive spaces",
+     "IEC 60364-7-706"
+    ],
+    [
+     "Attendant",
+     "At the entry for the whole time",
+     "OSHA 1910.146, ACOP L101"
+    ]
+   ],
+   "stages": [
+    {
+     "t": "Define the task and prepare outside",
+     "a": [
+      "Confirm that the task cannot be done from outside",
+      "Pre-assemble tools and materials"
+     ],
+     "c": "Entry justified, task prepared",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Empty and isolate",
+     "a": [
+      "Drain, flush and clean as far as possible from outside",
+      "Blind or disconnect every line on the list"
+     ],
+     "c": "All lines and drives positively isolated",
+     "p": "Hold point: Entry Supervisor"
+    },
+    {
+     "t": "Ventilate and test",
+     "a": [
+      "Set the duct to sweep the whole space and check outlet air",
+      "Test from outside at all levels in the order oxygen, flammable, toxic"
+     ],
+     "c": "Readings within the entry limits",
+     "p": "Hold point: Entry Supervisor"
+    },
+    {
+     "t": "Set up the entry point",
+     "a": [
+      "Place tripod, ladder, lighting and barrier",
+      "Test communication and alarm"
+     ],
+     "c": "Rescue equipment ready, entry log open",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Carry out the work",
+     "a": [
+      "Go directly to the work position and keep the exit in view",
+      "Do the task from the drawing in the planned order"
+     ],
+     "c": "Task complete to drawing and inspected",
+     "p": "Witness point: Client"
+    },
+    {
+     "t": "Exit and close",
+     "a": [
+      "Bring out tools, waste and people and check them against the log",
+      "Inspect the space and take photos"
+     ],
+     "c": "Space empty, closed and handed over",
+     "p": "Hold point: Entry Supervisor"
+    }
+   ]
+  },
+  {
+   "id": "scaffolding",
+   "slug": "scaffold-erection",
+   "name": "Scaffold erection and dismantling",
+   "intro": "A scaffold method statement follows the build: ground, base, lifts, ties, platforms and handover, then the same order in reverse. It also says at which point the structure may be loaded.",
+   "faq": [
+    [
+     "How often is a scaffold inspected?",
+     "In the UK, before first use, then at intervals of not more than 7 days, and after any event that could affect its stability. Other countries set their own interval."
+    ],
+    [
+     "When is a design needed?",
+     "When the scaffold is outside the supplier’s compliance sheet or a recognised standard configuration, for example with sheeting, cantilevers or heavy loading bays."
+    ]
+   ],
+   "approach": "The scaffold is built to a drawing or a recognised standard configuration, from a level base, tied as it rises and handed over only with a signed tag.",
+   "crew": [
+    "Scaffold Supervisor",
+    "Scaffolders (3-4)",
+    "Ground Man",
+    "Scaffold Designer"
+   ],
+   "equipment": [
+    "Gin wheel or hoist",
+    "Scaffold spanners on lanyards",
+    "Harness with double lanyard and advance guardrail",
+    "Spirit level",
+    "Tie test pump",
+    "Barriers and signs"
+   ],
+   "data": [
+    "Purpose and load class",
+    "Height, length and lifts",
+    "Tie pattern",
+    "Ground bearing capacity",
+    "Sheeting or netting",
+    "Design number",
+    "Inspection dates"
+   ],
+   "limits": [
+    [
+     "Guardrail",
+     "Main rail at least 950 mm, gap not above 470 mm, toe board 150 mm",
+     "EN 12811-1, Work at Height Regulations"
+    ],
+    [
+     "Inspection",
+     "Before first use, every 7 days and after events that affect stability",
+     "Work at Height Regulations 2005"
+    ],
+    [
+     "Boards",
+     "Supported and overlapped or tied; gaps not above 25 mm",
+     "EN 12811-1"
+    ],
+    [
+     "Freestanding height",
+     "Ties or bracing above 4 times the base width (4:1)",
+     "OSHA 1926.451"
+    ]
+   ],
+   "stages": [
+    {
+     "t": "Plan and check materials",
+     "a": [
+      "Confirm use, load class, access points and duration with the user",
+      "Choose a standard configuration or get a design"
+     ],
+     "c": "Design or compliance sheet approved, damaged parts removed",
+     "p": "Hold point: Scaffold Supervisor"
+    },
+    {
+     "t": "Set out the base",
+     "a": [
+      "Clear and level the ground",
+      "Place sole boards and base plates under every standard"
+     ],
+     "c": "Base level and square, all standards on plates",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Erect lift by lift",
+     "a": [
+      "Work from a boarded lift with an advance guardrail or clipped on",
+      "Fit standards with staggered joints, ledgers, transoms and boards in order"
+     ],
+     "c": "Each lift tied, braced and boarded before the next",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Fit access and protection",
+     "a": [
+      "Fit main guardrail at 950 mm or higher, mid-rail and toe boards",
+      "Install internal ladder or stair with self-closing gates"
+     ],
+     "c": "Platforms fully protected, access complete",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Inspect, tag and hand over",
+     "a": [
+      "Check foundation, ties, bracing, boards and access against the design",
+      "Test anchors at the required number and load"
+     ],
+     "c": "Tag signed, user briefed",
+     "p": "Hold point: Scaffold Supervisor"
+    },
+    {
+     "t": "Dismantle",
+     "a": [
+      "Check that the scaffold is complete before starting",
+      "Remove from the top down in the reverse order"
+     ],
+     "c": "Remaining scaffold stable at every stage, area clear",
+     "p": "Surveillance"
+    }
+   ]
+  },
+  {
+   "id": "steel_erection",
+   "slug": "structural-steel-erection",
+   "name": "Structural steel erection",
+   "intro": "During erection the frame is not yet stable. The method statement gives the order of columns, beams and bracing, the temporary guys, the bolting stages and the survey points where the next bay is released.",
+   "faq": [
+    [
+     "When may the hook be released?",
+     "When the member has the number of bolts given in the erection plan at each end. OSHA 1926.756 asks for at least two bolts per connection for solid web members."
+    ],
+    [
+     "Which tolerances apply?",
+     "Those in the project specification, usually based on EN 1090-2 or the AISC Code of Standard Practice."
+    ]
+   ],
+   "approach": "The frame is erected bay by bay from a braced bay outwards. Each member is held by the crane until enough bolts and temporary bracing make it stable, and final bolting follows alignment.",
+   "crew": [
+    "Erection Manager",
+    "Appointed Person",
+    "Crane Operator, Slinger and Signaller",
+    "Steel Erectors (4)",
+    "Surveyor",
+    "Welding or Bolting Inspector"
+   ],
+   "equipment": [
+    "Mobile crane",
+    "Slings, shackles and beam clamps",
+    "MEWPs",
+    "Tag lines",
+    "Torque or impact wrenches",
+    "Drift pins and podgers",
+    "Temporary bracing, guys and props",
+    "Total station",
+    "Welding sets"
+   ],
+   "data": [
+    "Erection drawings and sequence",
+    "Heaviest member and radius",
+    "Anchor bolt survey",
+    "Bolt grade and tightening method",
+    "Temporary bracing plan",
+    "Wind limit",
+    "Alignment tolerance"
+   ],
+   "limits": [
+    [
+     "Bolts before release",
+     "At least two bolts per connection, or the number in the erection plan",
+     "OSHA 1926.756"
+    ],
+    [
+     "Anchor bolts per column",
+     "At least four",
+     "OSHA 1926.755"
+    ],
+    [
+     "Column plumb",
+     "Commonly within 1/500 of height",
+     "AISC 303"
+    ],
+    [
+     "Execution class and tolerance",
+     "EXC2 unless specified; tolerances from the annex",
+     "EN 1090-2"
+    ],
+    [
+     "Preloaded bolts",
+     "Method, sequence and inspection as specified",
+     "EN 1090-2, EN 14399"
+    ]
+   ],
+   "stages": [
+    {
+     "t": "Check foundations and plan the sequence",
+     "a": [
+      "Survey anchor bolts, base levels and grid",
+      "Confirm the concrete strength in writing"
+     ],
+     "c": "Bolts and levels within tolerance, sequence approved",
+     "p": "Hold point: Structural Engineer"
+    },
+    {
+     "t": "Receive and lay out the steel",
+     "a": [
+      "Check marks, dimensions, straightness and coating",
+      "Unload with the crane and place on timber in erection order"
+     ],
+     "c": "Members complete, undamaged and in order",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Erect columns and first braced bay",
+     "a": [
+      "Place shims at base level",
+      "Lift the column with a release shackle, lower over the bolts and fit all nuts"
+     ],
+     "c": "First bay stable without the crane",
+     "p": "Hold point: Structural Engineer"
+    },
+    {
+     "t": "Erect the remaining frame",
+     "a": [
+      "Work outwards from the stable bay",
+      "Bring each beam in with a tag line and align holes with a podger"
+     ],
+     "c": "Every member secured before release, structure stable each day",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Align and complete connections",
+     "a": [
+      "Survey plumb, level and line and adjust with guys and jacks",
+      "Fill all holes and snug-tighten from the stiffest part outwards"
+     ],
+     "c": "Alignment to EN 1090-2 or project limits, connections accepted",
+     "p": "Hold point: Inspector"
+    },
+    {
+     "t": "Grout, repair coating and hand over",
+     "a": [
+      "Grout bases after final alignment and let the grout cure",
+      "Remove temporary bracing only with the engineer's release"
+     ],
+     "c": "Permanent stability confirmed, frame released to other trades",
+     "p": "Witness point: Client"
+    }
+   ]
+  },
+  {
+   "id": "civil_concrete",
+   "slug": "concrete-works",
+   "name": "Concrete works",
+   "intro": "Concrete does not wait. The method statement prepares everything before the first truck: checked formwork and reinforcement, pour order, layer height, vibration, joints and curing, with tests at fixed points.",
+   "faq": [
+    [
+     "What is the usual hold point?",
+     "The pre-pour inspection: formwork, reinforcement, cover, embedded items and cleanliness are accepted before concrete is ordered."
+    ],
+    [
+     "How long is concrete cured?",
+     "It depends on cement, temperature and exposure. EN 13670 gives curing classes and ACI 308 gives minimum periods; the specification decides."
+    ]
+   ],
+   "approach": "Concrete is placed in one planned pour behind checked formwork and reinforcement, compacted in layers, finished to level and cured until the required strength is proved.",
+   "crew": [
+    "Site Engineer",
+    "Concrete Foreman",
+    "Carpenters and Steel Fixers",
+    "Concreting Gang (4-6)",
+    "Lab Technician"
+   ],
+   "equipment": [
+    "Formwork and props",
+    "Concrete pump or skip with crane",
+    "Poker vibrators including a spare",
+    "Screed and power float",
+    "Laser level",
+    "Slump cone and cube moulds",
+    "Curing covers or sprayer"
+   ],
+   "data": [
+    "Element and drawing number",
+    "Concrete mix and volume",
+    "Pour rate and sequence",
+    "Construction joints",
+    "Cover",
+    "Curing time",
+    "Strength for striking"
+   ],
+   "limits": [
+    [
+     "Free fall and layers",
+     "Layers about 300-500 mm; segregation avoided",
+     "ACI 304R, EN 13670"
+    ],
+    [
+     "Placing time",
+     "Within the time limit of the mix; commonly 90 minutes from batching unless retarded",
+     "ASTM C94, project specification"
+    ],
+    [
+     "Fresh concrete temperature",
+     "Commonly 5-30 °C at placing",
+     "EN 13670"
+    ],
+    [
+     "Curing",
+     "At least 7 days for normal cement or to the specified strength class",
+     "ACI 308R, EN 13670"
+    ],
+    [
+     "Cover",
+     "Nominal cover with permitted deviation, commonly 10 mm",
+     "EN 1992-1-1, EN 13670"
+    ]
+   ],
+   "stages": [
+    {
+     "t": "Set out and prepare the base",
+     "a": [
+      "Set out lines and levels from the benchmark",
+      "Clean and level the base; place blinding if specified"
+     ],
+     "c": "Lines and levels within tolerance, base clean",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Erect formwork and fix reinforcement",
+     "a": [
+      "Apply release agent before the bars go in",
+      "Erect and brace the forms to the approved design and seal the joints"
+     ],
+     "c": "Dimensions, cover and embedded items to drawing",
+     "p": "Hold point: Client Inspector"
+    },
+    {
+     "t": "Receive and test the concrete",
+     "a": [
+      "Check each ticket: mix, volume, batching time and water",
+      "Measure slump or flow and temperature"
+     ],
+     "c": "Fresh concrete within the specified limits",
+     "p": "Witness point: Client Inspector"
+    },
+    {
+     "t": "Place and compact",
+     "a": [
+      "Dampen the forms and start at the lowest or furthest point",
+      "Place in even layers of about 300-500 mm and keep the free fall low"
+     ],
+     "c": "Full compaction, no cold joint, forms stable",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Finish and cure",
+     "a": [
+      "Strike off to level with the screed and finish as specified",
+      "Start curing as soon as the surface allows it"
+     ],
+     "c": "Surface and level within tolerance, curing continuous",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Strike, inspect and make good",
+     "a": [
+      "Confirm strength by cube or maturity test",
+      "Remove side forms first and soffit props in the approved order"
+     ],
+     "c": "Strength reached before striking, element accepted",
+     "p": "Hold point: Site Engineer"
+    }
+   ]
+  },
+  {
+   "id": "pressure_test",
+   "slug": "hydrostatic-pressure-test",
+   "name": "Hydrostatic and pneumatic pressure test",
+   "intro": "A pressure test is a planned sequence: test pack, blinds and gauges, filling, stepwise pressurising, hold, drain and reinstatement. The method statement keeps the test boundary and the reinstatement list under control.",
+   "faq": [
+    [
+     "What test pressure is used?",
+     "For process piping under ASME B31.3 the hydrostatic test is at least 1.5 times the design pressure, corrected for temperature. Other codes use other factors."
+    ],
+    [
+     "When is a pneumatic test acceptable?",
+     "Only when water cannot be used and the owner agrees, because compressed gas stores far more energy than water."
+    ]
+   ],
+   "approach": "The system is tested as one defined test pack. It is filled from the low point, vented at the high points, raised in stages, held and examined, then drained and reinstated against the reinstatement list.",
+   "crew": [
+    "Test Engineer",
+    "Pipe Fitters",
+    "Pump Operator",
+    "QC Inspector",
+    "Client Inspector"
+   ],
+   "equipment": [
+    "Test pump with isolating valve",
+    "Two calibrated pressure gauges and a chart recorder",
+    "Relief valve set for the test",
+    "Test hoses with whip checks",
+    "Blinds, spades and test flanges",
+    "Temperature probe",
+    "Filling pump and filters",
+    "Barriers and signs"
+   ],
+   "data": [
+    "Test pack number and limits",
+    "Design and test pressure",
+    "Test medium and temperature",
+    "Holding time",
+    "Relief valve set pressure",
+    "Fill, vent and drain points",
+    "Water source and disposal point"
+   ],
+   "limits": [
+    [
+     "Hydrostatic test pressure",
+     "Normally not less than 1.5 times design pressure, corrected for temperature",
+     "ASME B31.3, 345.4"
+    ],
+    [
+     "Pneumatic test pressure",
+     "Between 1.1 and 1.33 times design pressure, only with the owner's approval",
+     "ASME B31.3, 345.5"
+    ],
+    [
+     "Hold time",
+     "At least 10 minutes before the examination of all joints",
+     "ASME B31.3, 345.2"
+    ],
+    [
+     "Chlorides in water",
+     "Normally below 50 ppm for austenitic stainless steel",
+     "Common project requirement"
+    ],
+    [
+     "Gauges",
+     "Range about 1.5 to 4 times test pressure; calibration in date",
+     "Common practice (ASME V)"
+    ]
+   ],
+   "stages": [
+    {
+     "t": "Prepare the test pack and walk the line",
+     "a": [
+      "Mark the test boundary, vents, drains, gauges and blinds on the P&ID and isometrics",
+      "Check that welding, NDT and supports are complete and that punch items affecting the test are closed"
+     ],
+     "c": "Test pack approved, line walked and punch list cleared for test",
+     "p": "Hold point: Client Inspector"
+    },
+    {
+     "t": "Install blinds, gauges and test equipment",
+     "a": [
+      "Remove or isolate the listed items and fit spools or blinds",
+      "Fit test blinds of the correct thickness and tag each one"
+     ],
+     "c": "Equipment installed as marked, gauges and relief valve in calibration",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Fill and vent the system",
+     "a": [
+      "Open the high-point vents",
+      "Fill slowly from the low point with clean water"
+     ],
+     "c": "System full, no air at the vents, no seepage",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Pressurise in stages and hold",
+     "a": [
+      "Clear everyone from the barricaded area",
+      "Raise to about 50% of test pressure, hold and check from a safe position"
+     ],
+     "c": "No leak and no unexplained pressure drop during the hold and examination",
+     "p": "Hold point: Client Inspector"
+    },
+    {
+     "t": "Depressurise, drain and dry",
+     "a": [
+      "Release pressure slowly at the pump bleed",
+      "Open the high vents before the drains so that no vacuum forms"
+     ],
+     "c": "Zero pressure, system drained and dried as specified",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Reinstate the system",
+     "a": [
+      "Remove every blind on the blind list and sign it off",
+      "Refit valves, instruments and spools in the correct flow direction"
+     ],
+     "c": "Blind list fully closed, line matches the P&ID",
+     "p": "Witness point: Client Inspector"
+    }
+   ]
+  },
+  {
+   "id": "electrical_loto",
+   "slug": "electrical-isolation-loto",
+   "name": "Electrical maintenance with isolation (LOTO)",
+   "intro": "Work on electrical equipment starts with identification and ends with a controlled return to service. The method statement gives the switching order, the locks, the proof that conductors are dead and the tests before energising.",
+   "faq": [
+    [
+     "How is a circuit proved dead?",
+     "The voltage detector is tested on a known source, used on all conductors, and tested again on the known source."
+    ],
+    [
+     "Who removes the lock?",
+     "The person who fitted it. A site procedure defines the exception when that person has left."
+    ]
+   ],
+   "approach": "The circuit is identified, isolated and proved dead under the five safety rules of EN 50110-1. Work is done to the drawing, tested dead, then energised by the authorised person.",
+   "crew": [
+    "Authorised Person",
+    "Electricians (2)",
+    "Safety Observer"
+   ],
+   "equipment": [
+    "Voltage detector and proving unit",
+    "Insulated tools",
+    "Portable earths",
+    "Locks, tags and hasps",
+    "Insulation and continuity tester",
+    "Torque screwdriver",
+    "Insulating barriers"
+   ],
+   "data": [
+    "Equipment and circuit number",
+    "Voltage and fault level",
+    "Isolation points",
+    "Drawing numbers",
+    "Terminal torque values",
+    "Test values required"
+   ],
+   "limits": [
+    [
+     "Insulation resistance up to 500 V",
+     "At least 1 MΩ at 500 V DC",
+     "IEC 60364-6"
+    ],
+    [
+     "Proving dead",
+     "Test instrument proved before and after",
+     "EN 50110-1"
+    ],
+    [
+     "Terminal torque",
+     "Maker's value, marked after tightening",
+     "IEC 61439-1"
+    ]
+   ],
+   "stages": [
+    {
+     "t": "Identify the circuit and plan",
+     "a": [
+      "Check the drawing against the equipment and labels",
+      "Find all supplies including controls, UPS, generators and back-feeds"
+     ],
+     "c": "All supplies identified, outage approved",
+     "p": "Hold point: Authorised Person"
+    },
+    {
+     "t": "Isolate and prove dead",
+     "a": [
+      "Switch off the load, then open the isolators in the listed order",
+      "Lock and tag each point"
+     ],
+     "c": "Dead at the point of work, locks and earths recorded",
+     "p": "Hold point: Authorised Person"
+    },
+    {
+     "t": "Carry out the work",
+     "a": [
+      "Mark and photograph connections before removal",
+      "Replace or repair parts with the same rating or an approved change"
+     ],
+     "c": "Work matches the drawing, terminals torqued",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Test before energising",
+     "a": [
+      "Inspect visually",
+      "Test continuity, insulation resistance, polarity and earth"
+     ],
+     "c": "Results within limits",
+     "p": "Witness point: Client"
+    },
+    {
+     "t": "Restore and hand over",
+     "a": [
+      "Clear people, tools and barriers",
+      "Remove earths, then locks, in the listed order"
+     ],
+     "c": "Normal voltage, rotation and load, permit closed",
+     "p": "Hold point: Authorised Person"
+    }
+   ]
+  },
+  {
+   "id": "painting_blasting",
+   "slug": "blasting-and-painting",
+   "name": "Abrasive blasting and painting",
+   "intro": "Coating quality is decided before the first coat: steel temperature, dew point, cleanliness and profile. The method statement links each coat to its climate limits, thickness and recoat window.",
+   "faq": [
+    [
+     "What are the usual climate limits?",
+     "Steel temperature at least 3 °C above the dew point, and humidity within the paint data sheet, commonly not above 85%."
+    ],
+    [
+     "Which standard gives the blast grade?",
+     "ISO 8501-1, for example Sa 2½, together with a surface profile measured to ISO 8503."
+    ]
+   ],
+   "approach": "Coating life depends on preparation. The steel is cleaned and blasted to grade, checked against weather limits and coated in the specified layers with measured thickness.",
+   "crew": [
+    "Coating Supervisor",
+    "Blasters (2)",
+    "Painters (2)",
+    "Coating Inspector"
+   ],
+   "equipment": [
+    "Compressor with oil and water separators",
+    "Blast pot, hoses and nozzle with dead-man",
+    "Airless spray unit",
+    "Dehumidifier or heater",
+    "Surface profile and thickness gauges",
+    "Hygrometer and surface thermometer",
+    "Holiday detector",
+    "Screens and dust collection"
+   ],
+   "data": [
+    "Area and drawing",
+    "Coating system number",
+    "Surface grade and profile",
+    "Dry thickness per coat",
+    "Overcoating interval",
+    "Colour",
+    "Weather limits"
+   ],
+   "limits": [
+    [
+     "Surface preparation",
+     "Commonly Sa 2½ for steel in corrosive service",
+     "ISO 8501-1, ISO 12944"
+    ],
+    [
+     "Steel temperature",
+     "At least 3 °C above the dew point",
+     "ISO 12944-7"
+    ],
+    [
+     "Relative humidity",
+     "Normally not above 85% unless the data sheet allows",
+     "Coating maker's data"
+    ],
+    [
+     "Dry thickness",
+     "Mean at or above nominal, single readings at least 80% of nominal",
+     "ISO 19840"
+    ],
+    [
+     "Dust",
+     "Quantity and size class 2 or better unless specified",
+     "ISO 8502-3"
+    ]
+   ],
+   "stages": [
+    {
+     "t": "Prepare area and steel",
+     "a": [
+      "Screen the area and protect machinery, plates and valves",
+      "Remove oil and salts by washing"
+     ],
+     "c": "Steel free of oil and salt, air clean",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Blast",
+     "a": [
+      "Hold the nozzle at the correct angle and distance and move evenly",
+      "Start at the top and overlap passes"
+     ],
+     "c": "Grade, profile and dust level accepted",
+     "p": "Hold point: Coating Inspector"
+    },
+    {
+     "t": "Check conditions and mix",
+     "a": [
+      "Measure air and steel temperature, humidity and dew point",
+      "Proceed only when steel is at least 3 °C above the dew point and inside product limits"
+     ],
+     "c": "Conditions inside limits, mix correct",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Apply the coats",
+     "a": [
+      "Coat bare steel before it turns, usually within the same shift",
+      "Stripe-coat welds, edges and bolts"
+     ],
+     "c": "Even film, no runs or dry spray",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Inspect and repair",
+     "a": [
+      "Measure dry thickness on the sampling plan",
+      "Look for pinholes, runs and missed areas; holiday-test linings"
+     ],
+     "c": "Thickness and defects within the specification",
+     "p": "Witness point: Client Inspector"
+    },
+    {
+     "t": "Cure, demobilise and dispose",
+     "a": [
+      "Protect until cured for handling or service",
+      "Collect spent abrasive and test it before disposal"
+     ],
+     "c": "Fully cured, area clean",
+     "p": "Witness point: Client Inspector"
+    }
+   ]
+  },
+  {
+   "id": "pipe_installation",
+   "slug": "pipe-installation-and-welding",
+   "name": "Pipe installation and welding",
+   "intro": "Pipework moves through fixed stages: spool check, positioning, fit-up, welding, examination and release for test. The method statement shows which joint may go forward and which record proves it.",
+   "faq": [
+    [
+     "What is checked at fit-up?",
+     "Bevel, root gap, internal alignment, line number, material marking and the welding procedure. The result is recorded before welding starts."
+    ],
+    [
+     "How much NDT is needed?",
+     "The piping class and code decide. Under ASME B31.3 normal fluid service, at least 5% of butt welds are examined by radiography or ultrasonics."
+    ]
+   ],
+   "approach": "Spools are checked against the isometric, set on finished supports, fitted without forcing and joined by qualified welders or by controlled bolting. The line is released for testing only when inspection is complete.",
+   "crew": [
+    "Piping Supervisor",
+    "Pipe Fitters",
+    "Qualified Welders",
+    "Riggers and Signaller",
+    "QC Welding Inspector"
+   ],
+   "equipment": [
+    "Mobile crane or hoist",
+    "Slings and shackles",
+    "Chain blocks",
+    "Pipe stands and external clamps",
+    "Welding sets",
+    "Electrode oven and quivers",
+    "Angle grinders",
+    "Spirit level and measuring instruments",
+    "Welding screens",
+    "Extinguishers"
+   ],
+   "data": [
+    "Isometric and line numbers",
+    "Pipe size, schedule and material",
+    "WPS numbers",
+    "NDT extent",
+    "Bolting table",
+    "Lifting weights"
+   ],
+   "limits": [
+    [
+     "Internal misalignment",
+     "Within the WPS value; commonly not above 1.5 mm",
+     "ASME B31.3, 328.4"
+    ],
+    [
+     "Radiography of normal fluid service",
+     "At least 5% random of circumferential butt welds, or as line list",
+     "ASME B31.3, 341.4"
+    ],
+    [
+     "Preheat",
+     "From the WPS, by material and thickness",
+     "ASME B31.3, 330"
+    ],
+    [
+     "Erection tolerance",
+     "Commonly ±3 mm on spool dimensions, as the project specification",
+     "Project specification"
+    ]
+   ],
+   "stages": [
+    {
+     "t": "Check drawings, spools and supports",
+     "a": [
+      "Match each spool to the latest isometric, line list and heat number",
+      "Check end preparation, cleanliness and flange protection"
+     ],
+     "c": "Spools released by QC, supports in place, route free of clashes",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Lift and position spools",
+     "a": [
+      "Sling the spool so that it hangs level and protect the coating",
+      "Lift with tag lines along the agreed route"
+     ],
+     "c": "Spool on its supports, stable, at line and elevation",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Fit up and align",
+     "a": [
+      "Clean the bevel and 25 mm either side to bright metal",
+      "Align with clamps, check root gap and internal misalignment against the WPS"
+     ],
+     "c": "Fit-up dimensions within the WPS and isometric",
+     "p": "Hold point: QC Welding Inspector"
+    },
+    {
+     "t": "Weld or bolt the joints",
+     "a": [
+      "Preheat where the WPS requires it and check with a contact thermometer or crayon",
+      "Purge stainless and alloy pipe with inert gas until the root is protected"
+     ],
+     "c": "Joint complete, marked and traceable to welder and WPS",
+     "p": "Surveillance"
+    },
+    {
+     "t": "Inspect and repair",
+     "a": [
+      "Inspect each weld visually after cooling",
+      "Carry out the NDT percentage in the line list after the specified delay"
+     ],
+     "c": "All welds accepted, no open repair",
+     "p": "Witness point: Client Inspector"
+    },
+    {
+     "t": "Complete supports and release for test",
+     "a": [
+      "Set guides, anchors and spring hangers as shown and remove temporary supports",
+      "Check slope, vents, drains and clearances"
+     ],
+     "c": "Line complete to drawing, only accepted punch items open",
+     "p": "Witness point: Client Inspector"
+    }
+   ]
+  }
+ ]
+}
