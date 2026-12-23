@@ -73,8 +73,14 @@ export function assembleStep(m, stepText, used = new Set(), pos = null) {
   // Positional fallback: map step i of n onto the master's own step sequence when words do not match well enough.
   if (pool.length < 3 && pos && Array.isArray(m.steps) && m.steps.length) {
     const M = m.steps.length, j = Math.round(pos.i * (M - 1) / Math.max(pos.n - 1, 1));
-    const byStep = k => groups.get(m.steps[k]) || [];
-    for (const k of [j, j - 1, j + 1]) { if (k < 0 || k >= M) continue; for (const h of byStep(k)) if (!pool.includes(h)) pool.push(h); if (pool.length >= 5) break; }
+    const key0 = h => h.source + "|" + h.mechanism;
+    const order = [...Array(M).keys()].sort((p, q) => Math.abs(p - j) - Math.abs(q - j) || p - q);
+    const fresh0 = pool.filter(h => !used.has(key0(h)));
+    const cand = [], reuse = [];
+    for (const k of order) for (const h of (groups.get(m.steps[k]) || [])) { if (pool.includes(h)) continue; (used.has(key0(h)) ? reuse : cand).push(h); }
+    pool = [...fresh0];
+    for (const h of cand) { if (pool.length >= 4) break; pool.push(h); }
+    for (const h of reuse) { if (pool.length >= 3) break; pool.push(h); }
   }
   if (!pool.length) return null;
   const key = h => h.source + "|" + h.mechanism;
