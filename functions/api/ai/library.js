@@ -281,6 +281,28 @@ export function buildMethodStatement(m, intake, stepList, stepRows) {
       (prep.length ? "Before starting: " + prep.map(sent).join(" ") + " " : "") +
       (doing.length ? "Carry out the step as follows: " + doing.map(sent).join(" ") + " " : "") +
       "Stop work and report to the supervisor if the conditions, equipment or scope differ from this method statement.";
+    const ms = m.ms && Array.isArray(m.ms.steps) ? m.ms.steps : null;
+    let tpl = null;
+    if (ms) {
+      const a = stem(st); let best = -1, bs = 0;
+      (m.steps || []).forEach((ls, j) => { const b = stem(ls); let n = 0; for (const x of a) if (b.has(x)) n++; if (n > bs) { bs = n; best = j; } });
+      if (best >= 0 && bs >= 2 && ms[best]) tpl = ms[best];
+      else if (stepList.length === ms.length && ms[i] && bs >= 1) tpl = ms[i];
+    }
+    if (tpl) {
+      const sent2 = x => { x = String(x || "").trim(); return x && !/[.!?]$/.test(x) ? x + "." : x; };
+      const keyCtl = ctl.slice(0, 2).map(c => sent2(c[0].toUpperCase() + c.slice(1))).join(" ");
+      return {
+        step: st, method: sent2(tpl.method) + " Stop work and report to the supervisor if conditions, equipment or scope change.",
+        responsible_role: tpl.role || role,
+        resources: [...(equipment ? [equipment] : []), ...((m.ms.res || []).slice(0, 4)), ...(ra.ppe_schedule || []).slice(0, 2)],
+        prerequisites: prep.length ? prep.map(c => c[0].toUpperCase() + c.slice(1)) : ((m.ms.pre || []).slice(0, 2).length ? (m.ms.pre || []).slice(0, 2) : ["Pre-job briefing held and the crew has read the risk assessment"]),
+        permits_isolations: permits.length ? permits : ["Permit and isolation requirements to be confirmed before work"],
+        hazards_controls: top.slice(0, 3).map(r => String(r.hazard_category || "") + ": " + strip((r.additional_controls || [])[0] || (r.existing_controls || [])[0] || "")),
+        hold_points: tpl.hold ? [tpl.hold, ...holdText.slice(0, 1)] : holdText,
+        verification: tpl.check || ver
+      };
+    }
     return {
       step: st, method, responsible_role: role,
       resources: [...(equipment ? [equipment] : []), ...(ra.ppe_schedule || []).slice(0, 3)],
@@ -301,8 +323,8 @@ export function buildMethodStatement(m, intake, stepList, stepRows) {
       "QHSE Representative: checks that the method is followed, audits controls and records deviations",
       ...(crew ? ["Crew and competence as supplied: " + crew] : [])
     ],
-    resources: [...(equipment ? ["Equipment as supplied: " + equipment] : ["Equipment list to be confirmed by the supervisor"]), ...(ra.ppe_schedule || []).map(p => "PPE: " + p)],
-    prerequisites: [...(ra.competence_and_training || []).map(c => "Competence: " + c), "Pre-job briefing completed and signed by every crew member", "Area inspected and hazards in the work area identified", "Risk assessment reviewed and understood by the crew"],
+    resources: [...(equipment ? ["Equipment as supplied: " + equipment] : ["Equipment list to be confirmed by the supervisor"]), ...((m.ms && m.ms.res) || []).map(r => "Typical: " + r), ...(ra.ppe_schedule || []).map(p => "PPE: " + p)],
+    prerequisites: [...((m.ms && m.ms.pre) || []), ...(ra.competence_and_training || []).map(c => "Competence: " + c), "Pre-job briefing completed and signed by every crew member", "Area inspected and hazards in the work area identified", "Risk assessment reviewed and understood by the crew"],
     permits_isolations: permits.length ? permits : ["Permit and isolation requirements not supplied; confirm with the area authority before work"],
     work_sequence: seq,
     hold_points: [...(pr.hold_points || []), "Work does not continue past a hold point until the competent person has signed it off"],
