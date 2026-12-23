@@ -128,6 +128,8 @@ export function numberPattern(rule) {
 const code = (v, d) => str(v).toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 10) || d;
 
 const reviewDays = i => { const n = Math.round(Number(str(i.dc_review_days))); return n > 0 && n <= 90 ? n : 0; };
+// Documents that should have been submitted before today: the client must hear it, not find it in the table.
+export const lateRows = (rows, today = new Date().toISOString().slice(0, 10)) => rows.filter(r => r.submit_by && r.submit_by < today).length;
 const stageDates = i => Object.fromEntries([[TENDER, i.dc_date_start], [STAGES.M, i.dc_date_mobilisation], [STAGES.T, i.dc_date_testing], [STAGES.H, i.dc_date_handover], [STAGES.S, i.dc_date_start]].filter(([, v]) => validDate(str(v))).map(([k, v]) => [k, str(v)]));
 // Numbers, codes, summary and gates are always computed here, so they are consistent whatever engine wrote the rows.
 export function finaliseRegister(doc, intake, lib, kind) {
@@ -155,6 +157,8 @@ export function finaliseRegister(doc, intake, lib, kind) {
   }
   const tc = new Map(), dc = new Map(), days = reviewDays(intake), dates = stageDates(intake);
   for (const r of doc.register_rows) { planDates(r, dates, days); dc.set(r._d, r.discipline); tc.set(r._t, r.document_type); delete r._d; delete r._t; }
+  const late = lateRows(doc.register_rows);
+  if (late) (doc.missing_information ||= []).unshift(late + (late === 1 ? " document has" : " documents have") + " a \"submit by\" date that has already passed. Agree new dates or a shorter review time with the client before the register is issued");
   Object.assign(doc, summarise(doc.register_rows));
   doc.discipline_codes = [...dc].map(([k, v]) => k + " - " + v); doc.type_codes = [...tc].map(([k, v]) => k + " - " + v);
   doc.document_numbering_rule = rule + (pat ? ". Example: " + (doc.register_rows.find(r => r.document_number)?.document_number || "") : ". Numbers are allocated by the Document Controller because this rule needs project data that was not supplied.") + (own(intake.document_numbering) ? "" : " (standard proposal, used because no approved convention was supplied)");
