@@ -85,3 +85,14 @@ test("numeric step references are mapped to the supplied step text", async () =>
   assert.equal(body.status, "draft_ready", JSON.stringify(body.quality_issues));
   assert.equal(body.document.hazard_scenarios[0].work_step, "Isolate line");
 });
+
+test("risk ratings are computed from numeric likelihood and severity", async () => {
+  const draft = JSON.parse(JSON.stringify(good));
+  Object.assign(draft.hazard_scenarios[0], { initial_likelihood: 4, initial_severity: 5, residual_likelihood: 2, residual_severity: 3, initial_risk: "PENDING", residual_risk: "PENDING" });
+  globalThis.fetch = async url => { url = String(url); const ok = b => new Response(JSON.stringify(b)); if (url.includes("/auth/v1/user")) return ok({ id: "u1" }); if (url.includes("/memberships")) return ok([{ role: "admin" }]); if (url.includes("org_is_writable")) return ok(true); if (url.includes("select=id&event_type")) return ok([]); return ok([{ id: "d1" }]); };
+  const env = { SUPABASE_URL: "https://x.supabase.co", SUPABASE_ANON_KEY: "k", AI: { run: async () => ({ response: JSON.stringify(draft) }) } };
+  const req = new Request("https://qhseexpert.com/api/ai/generate", { method: "POST", headers: { authorization: "Bearer t", origin: "https://qhseexpert.com" }, body: JSON.stringify({ document_type: "risk_assessment", organization_id: "o1", intake }) });
+  const body = await (await onRequestPost({ request: req, env })).json();
+  assert.match(body.document.hazard_scenarios[0].initial_risk, /^L4 x S5 = 20 \(Intolerable\)/);
+  assert.match(body.document.hazard_scenarios[0].residual_risk, /^L2 x S3 = 6 \(Medium\)/);
+});
