@@ -22,7 +22,8 @@ export const PROBLEMS = { unused:[["docs","operation"],"people do not use the do
 const DAYS = { S: 2, M: 8, L: 18 }, LEAD = { dedicated:[4,"a full-time person"], part:[1,"a person with about one day a week"], consultant:[2,"a consultant with about two days a week"] };
 export function buildAssessment(lib, intake, today = new Date()) {
   const std = standardsOf(intake), ans = Object.fromEntries(list(intake.au_answers).map(x => x.split("=")).filter(([k, v]) => lib.docs[k] && ANSWERS[v] && (v !== "na" || MAY_NOT_APPLY.includes(k)))); if (!std.length) return null;
-  const all = Object.keys(lib.docs).filter(k => std.some(s => lib.docs[k][1].includes(s))), keys = all.filter(k => ans[k] !== "na"), na = all.filter(k => ans[k] === "na"); if (!keys.some(k => ans[k] && ans[k] !== "unsure")) return null;
+  // An element belongs to the result only when the chosen standards have a question about it.
+  const all = Object.keys(lib.docs).filter(k => std.some(s => lib.docs[k][1].includes(s)) && lib.core.some(r => r.d === k && r.m === 1 && r.c.some(([s]) => std.includes(s)))), keys = all.filter(k => ans[k] !== "na"), na = all.filter(k => ans[k] === "na"); if (!keys.some(k => ans[k] && ans[k] !== "unsure")) return null;
   const goal = str(intake.au_goal), cert = str(intake.au_certificate), sig = [...new Set([...list(intake.au_signals), ...(HURT.test(str(intake.au_notes)) ? ["accident"] : [])])].filter(k => SIGNALS[k]), profile = lib.profiles.find(p => p.id === str(intake.library_id));
   const base = new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate())), start = iso(intake.au_date) || base, target = iso(intake.au_target), late = !!(target && target <= start);
   const prob = list(intake.au_problems).filter(k => PROBLEMS[k]), said = k => prob.filter(p => PROBLEMS[p][0].includes(k)).map(p => PROBLEMS[p][1]);

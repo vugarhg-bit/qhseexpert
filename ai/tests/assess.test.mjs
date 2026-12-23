@@ -34,3 +34,9 @@ test("Pro text with numbered steps: the first page shows only the first step; an
   for (const r of d.assessment_rows) r.recommendation = "1. Do one thing.\n2. Do another."; refreshAssessment(d); assert.ok(d.first_steps[0].endsWith("Do one thing."));
   for (const r of d.assessment_rows) r.recommendation = "1. Do one thing. 2. Do another."; refreshAssessment(d); assert.ok(d.first_steps[0].endsWith("Do one thing."));
 });
+
+test("ISO 9001 alone: an element that only another standard asks about is left out and does not break the result", () => {
+  const lib = { docs: { policy: ["Policy", "QS", 1], contractor: ["Contractor safety control", "QS", 3] }, aud: { TM: "x" }, profiles: [], core: [{ c: [["Q", "5.2"], ["S", "5.2"]], a: "TM", d: "policy", m: 1, q: "?", e: "Papers", g: "G" }, { c: [["S", "8.1.4"]], a: "TM", d: "contractor", m: 1, q: "?", e: "Papers", g: "G" }], guide: Object.fromEntries(["policy", "contractor"].map(d => [d, { f: "S", good: "g", why: "w", do: ["a", "b", "c", "d"] }])) };
+  const r = s => buildAssessment(lib, { project: "C", au_standards: s, au_answers: "policy=no; contractor=no" }, new Date("2026-12-23")).doc.assessment_rows.map(x => x.key);
+  assert.deepEqual(r("9001"), ["policy"]); assert.deepEqual(r("9001; 45001").sort(), ["contractor", "policy"]);
+});
