@@ -1,6 +1,7 @@
 // Expert Risk Assessment library: encrypted at rest in the repo, decrypted in memory with the AI_LIBRARY_KEY Worker secret.
 import { LIBRARY_ENC } from "./library-data.js";
 import { RA_EXTRA_ENC } from "./ra-extra-data.js";
+import { fitControls } from "./ra-fit.js";
 let cache = null, extra = null;
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 async function load(env) {
@@ -119,7 +120,7 @@ export const LIBRARY_IDS = {
 export async function getMaster(env, id) {
   if (!id || !/^[a-z_]{3,40}$/.test(id)) return null;
   const lib = await load(env);
-  if (lib && lib[id]) return { id, ...lib[id] };
+  if (lib && lib[id]) return { id, ...fitControls(lib[id]) };
   const more = await loadExtra(env);
   return more && more[id] ? { id, ...more[id] } : null;
 }

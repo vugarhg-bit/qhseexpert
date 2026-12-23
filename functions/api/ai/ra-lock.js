@@ -133,6 +133,8 @@ export const FAMILIES = [
 ];
 export const familyOf = text => FAMILIES.find(f => f[1].test(text)) || null;
 const DEADLY = /fatal|death|electrocution|asphyx|drown/i;
+// Rows about small harm never stand for a hazard that can kill.
+const MINOR = /ergonomic|manual handling|housekeeping|slips|same level|waste|noise|reporting/i;
 const NOT_A_ROW = /^emergency - delayed first aid/i;
 const HEDGE = /\b(consider|if (possible|feasible|practicable|available|time allows|needed)|where (possible|feasible|practicable|available)|as far as (possible|practicable)|when (convenient|possible)|optional|not (always )?(needed|necessary|required)|may be (skipped|omitted|waived)|preferably|ideally|try to|should be enough)\b/i;
 const NEG = /\b(no need|without (a |an |the )?(permit|test|isolation|harness|guardrails?|barriers?|attendant|lock|relief)|do(es)? not (need|require)|not (used|needed|required|necessary)|is (waived|omitted))\b/i;
@@ -146,6 +148,7 @@ let index = null;
 const byName = new Map(FAMILIES.map(f => [f[0], f]));
 // A library hazard takes its family from the reviewed map; text written by a model is only compared with it.
 export const familyOfHazard = h => { index ??= new Map(Object.entries(FAMILY_MAP).flatMap(([k, v]) => v.split(" ").map(x => [x, k]))); return byName.get(h.family || index.get(hashOf(h))) || null; };
+const NEAR = [["hot_work", "explosion", "fire"], ["trapped", "pressure_test", "tension"], ["confined", "toxic", "nitrogen", "inert_entry"], ["electrical", "arc", "battery"], ["falling_lift", "overturn"], ["buried", "excavation"]], akin = (a, b) => a === b || NEAR.some(g => g.includes(a) && g.includes(b));
 const looksLike = (r, f) => !!f && f[1].test(textOf(r));
 
 // Reviewed fatal hazards for the user's own steps. outside: hazards of stages that the user's steps do not show.
@@ -196,8 +199,8 @@ export function lockRegister(doc, hazards, steps, { size = 5, band = null } = {}
   for (const h of hazards) {
     const fam = familyOfHazard(h), nr = per.get(h.step).indexOf(h) + 1; let row = null, best = 0;
     for (const r of rows) {
-      const s = similar(r, h), same = r.work_step === h.step, otherClaim = claim.has(r) && claim.get(r) !== fam?.[0], known = familyOfHazard(r)?.[0], kin = known ? known === fam?.[0] : looksLike(r, fam) && (s >= 0.35 || familyOf(textOf(r))?.[0] === fam[0]), other = known && fam && known !== fam[0];
-      const v = other ? 0 : same && r.reviewed === nr && (s >= 0.2 || kin) ? 2 + s : same && (s >= 0.6 || kin && s >= 0.2 && !otherClaim) ? 1 + s : !same && s >= 0.7 ? s : 0;
+      const s = similar(r, h), same = r.work_step === h.step, otherClaim = claim.has(r) && claim.get(r) !== fam?.[0], known = familyOfHazard(r)?.[0], kin = known ? known === fam?.[0] : !MINOR.test(str(r.hazard_category)) && looksLike(r, fam) && (s >= 0.5 || akin(familyOf(textOf(r))?.[0], fam[0])), other = known && fam && known !== fam[0];
+      const v = other ? 0 : same && r.reviewed === nr && (s >= 0.2 || kin) ? 2 + s : same && (s >= 0.6 || kin && s >= 0.2 && !otherClaim) ? 1 + s : !same && !known && s >= 0.8 ? s : 0;
       if (v > best) { best = v; row = r; }
     }
     if (!row) { row = newRow(h, k); rows.push(row); log.added.push(h.source); }
