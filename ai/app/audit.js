@@ -13,13 +13,13 @@ export function initAuditForm(root){
  sel.innerHTML=AU_PROFILES.map(([id,n])=>'<option value="'+id+'">'+n+"</option>").join("")+'<option value="">Other: I will choose the areas</option>';
  const areas=()=>{const p=AU_PROFILES.find(x=>x[0]===sel.value),mine=p?p[2]:[];q("#au-areas").innerHTML=[...mine,...Object.keys(AU_AREAS).filter(a=>!mine.includes(a))].map(a=>chip("area",a,AU_AREAS[a],mine.includes(a))).join("")};
  const docs=()=>{const keep=new Set(on("doc")),std=on("std").map(x=>({9001:"Q",14001:"E",45001:"S"})[x]);q("#au-docs").innerHTML=Object.entries(AU_DOCS).filter(([,d])=>std.some(s=>d[1].includes(s))).map(([k,d])=>chip("doc",k,d[0],keep.has(k))).join("")};
- const mode=()=>{const t=document.getElementById("document-template").value,gap=t!=="AU-02",tr=t==="AU-03";q("#au-doc-block").classList.toggle("hidden",t!=="AU-01");q("#au-target-field").classList.toggle("hidden",!gap);q("#au-area-field").classList.toggle("hidden",tr);q("#au-edition-field").classList.toggle("hidden",tr);q("#au-doc-list").classList.toggle("hidden",q("#au-known").value!=="yes")};
+ const mode=()=>{const t=document.getElementById("document-template").value,gap=t!=="AU-02",tr=t==="AU-03",as=t==="AU-00";q("#as-block").classList.toggle("hidden",!as);q("#as-notes").classList.toggle("hidden",!as);q("#au-questions-field").classList.toggle("hidden",as);q("#au-doc-block").classList.toggle("hidden",t!=="AU-01");q("#au-target-field").classList.toggle("hidden",!gap);q("#au-area-field").classList.toggle("hidden",tr||as);q("#au-edition-field").classList.toggle("hidden",tr||as);q("#au-doc-list").classList.toggle("hidden",q("#au-known").value!=="yes")};
  sel.onchange=areas;root.querySelectorAll('[data-au="std"]').forEach(e=>e.onchange=docs);q("#au-known").onchange=mode;document.getElementById("document-template").addEventListener("change",mode);
  areas();docs();return()=>{if(!on("std").length)root.querySelectorAll('[data-au="std"]').forEach((e,i)=>e.checked=i===0);docs();mode()};
 }
 export function collectAudit(root,data){
  const q=s=>root.querySelector(s),v=g=>[...root.querySelectorAll('[data-au="'+g+'"]:checked')].map(e=>e.value),t=document.getElementById("document-template").value;
- data.library_id=q("#au-profile").value;data.au_standards=v("std").join("; ");data.au_areas=v("area").join("; ");data.au_edition=t==="AU-03"?"":q("#au-edition").value;
+ data.library_id=q("#au-profile").value;data.au_standards=v("std").join("; ");data.au_areas=v("area").join("; ");if(t==="AU-00")data.au_areas="";data.au_edition=t==="AU-03"||t==="AU-00"?"":q("#au-edition").value;
  data.au_docs_known=t==="AU-01"?q("#au-known").value:"";data.au_docs=data.au_docs_known==="yes"?v("doc").join("; ").replace(/^$/,"none"):"";data.au_employees=q("#au-employees").value;data.au_date=q("#au-date").value;data.au_target=t==="AU-02"?"":q("#au-target").value;
  if(!data.au_standards)throw Error("Choose at least one standard.");if(t==="AU-03"&&data.au_standards==="45001")throw Error("ISO 45001:2018 is still the current edition, so there is no transition to analyse. Choose ISO 9001 or ISO 14001, or another template.");
  return data;

@@ -9,6 +9,7 @@ on:
       - 'functions/api/**'
       - 'ai/app/dc-core.js'
       - 'ai/app/audit-core.js'
+      - 'ai/app/assess-core.js'
       - '.github/workflows/deploy-ai-worker.yml'
 
 permissions:
