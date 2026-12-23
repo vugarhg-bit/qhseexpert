@@ -139,3 +139,13 @@ body:not([data-page=training]) #training .tfull,body[data-page=training] #traini
 @media(max-width:700px){#svc .offer{margin:16px 20px -6px}}
 @media(min-width:1001px) and (max-width:1280px){.h3d .htop{max-width:42%!important}.h3d h1{font-size:40px!important}.h3d .cta{flex-direction:column;align-items:flex-start!important}}
 .tcard b{font:inherit;display:block}
+/* certificate sample */
+.certb{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(22px,4vw,56px);align-items:center;margin:34px 0;padding:clamp(18px,3vw,40px);border-radius:26px;background:#fff;box-shadow:var(--card-sh)}
+.certi{display:block;text-decoration:none!important;color:#5B5D63!important;font-size:13px;text-align:center}
+.certi img{display:block;width:100%;height:auto;border-radius:6px;box-shadow:0 2px 4px rgba(11,12,14,.12),0 22px 44px -16px rgba(11,12,14,.38);transition:transform .25s}
+.certi:hover img{transform:translateY(-3px)}.certi:focus-visible{outline:3px solid #FF5B1F;outline-offset:6px}.certi span{display:block;margin-top:14px}
+.certb h3{font-size:clamp(22px,2.2vw,30px);line-height:1.15;letter-spacing:-.02em;margin:0 0 10px}.certb p{margin:0 0 18px;color:#5B5D63;font-size:16px;line-height:1.5}
+.certb ul{list-style:none;margin:0 0 24px;padding:0;display:grid;gap:12px;font-size:16px;line-height:1.4}.certb li{position:relative;padding-left:32px}
+.certb li::before{content:"✓";position:absolute;left:0;top:0;width:21px;height:21px;border-radius:50%;background:#FF5B1F;color:#0B0C0E;font:800 12px/21px Inter,sans-serif;text-align:center}
+@media(max-width:800px){.certb{grid-template-columns:1fr;border-radius:20px;padding:16px 16px 22px;margin:24px 0}.certb .btn{width:100%}}
+.certb .btn.line{display:inline-flex!important;color:#0B0C0E!important;background:#fff!important;border:1.5px solid #0B0C0E!important;opacity:1!important}
