@@ -90,6 +90,21 @@ function missingFields(type, intake) {
   return REQUIRED[type].filter(k => !str(intake[k]) || str(intake[k]).length < 3);
 }
 function safeText(v, max = 6000) { return str(v).slice(0, max); }
+export const AI_PLANS = {
+  free: { limit: 1, period: "lifetime", premium: false, label: "Free", engine: "QHSE Expert AI Agent" },
+  standard: { limit: 20, period: "month", premium: false, label: "Standard", engine: "QHSE Expert AI Agent" },
+  pro: { limit: 30, period: "month", premium: true, label: "Pro", engine: "QHSE Expert AI Pro \u00b7 Claude" }
+};
+export async function planUsage(base, token, anon, orgId) {
+  const rows = await supabase(base + "/rest/v1/ai_org_plans?select=plan,extra_documents&organization_id=eq." + encodeURIComponent(orgId), token, anon);
+  const plan = AI_PLANS[rows?.[0]?.plan] ? rows[0].plan : "free";
+  const cfg = AI_PLANS[plan];
+  const limit = cfg.limit + (rows?.[0]?.extra_documents || 0);
+  const now = new Date();
+  const since = cfg.period === "month" ? "&created_at=gte." + encodeURIComponent(new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1)).toISOString()) : "";
+  const used = await supabase(base + "/rest/v1/ai_document_audit_events?select=id&event_type=eq.ai_draft_generated&organization_id=eq." + encodeURIComponent(orgId) + since + "&limit=" + (limit + 1), token, anon);
+  return { plan, limit, used: Array.isArray(used) ? used.length : 0, period: cfg.period, label: cfg.label, engine: cfg.engine, premium: cfg.premium };
+}
 async function supabase(path, token, anon, method = "GET", body) {
   const r = await fetch(path, { method, headers: {
     apikey: anon, authorization: "Bearer " + token,
@@ -127,6 +142,10 @@ export async function onRequestPost({ request, env }) {
       return json({ error: "Only organisation administrators and QHSE specialists can generate documents." }, 403);
     const writable = await supabase(base + "/rest/v1/rpc/org_is_writable", token, env.SUPABASE_ANON_KEY, "POST", { org: orgId });
     if (writable !== true) return json({ error: "This organisation's workspace is read-only or its subscription is inactive. Update the subscription before generating documents." }, 402);
+    const planInfo = await planUsage(base, token, env.SUPABASE_ANON_KEY, orgId);
+    if (planInfo.used >= planInfo.limit)
+      return json({ status: "error", plan: planInfo, error: planInfo.plan === "free" ? "The free plan includes 1 document. Choose Standard (20 documents/month) or Pro (30 documents/month, advanced engine) to continue." : "The " + planInfo.label + " plan allows " + planInfo.limit + " documents " + (planInfo.period === "month" ? "per month" : "in total") + " and the limit has been reached. Upgrade your plan or contact QHSE Expert for an extra document pack." }, 402);
+    const useClaude = planInfo.premium && !!env.ANTHROPIC_API_KEY;
     // Usage limits (cost and abuse protection): per organisation per day and per user per hour.
     const dayLimit = Math.max(1, parseInt(env.AI_DAILY_ORG_LIMIT, 10) || 30);
     const hourLimit = Math.max(1, parseInt(env.AI_HOURLY_USER_LIMIT, 10) || 8);
@@ -176,6 +195,21 @@ export async function onRequestPost({ request, env }) {
     const callModel = async (sys, usr, sch = schema) => {
       let outputText = "";
       let model = "";
+    if (useClaude) {
+      try {
+        const cm = env.ANTHROPIC_MODEL || "claude-sonnet-5-5";
+        const r = await fetch("https://api.anthropic.com/v1/messages", {
+          method: "POST",
+          headers: { "x-api-key": env.ANTHROPIC_API_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json" },
+          body: JSON.stringify({ model: cm, max_tokens: 16000, system: sys, messages: [{ role: "user", content: usr }], tools: [{ name: "emit_document", description: "Return the finished document as structured data.", input_schema: sch }], tool_choice: { type: "tool", name: "emit_document" } })
+        });
+        if (r.ok) {
+          const d = await r.json();
+          const block = (d.content || []).find(b => b.type === "tool_use");
+          if (block?.input && d.stop_reason !== "max_tokens") return { outputText: JSON.stringify(block.input), model: cm };
+        }
+      } catch { /* fall through to the standard engine */ }
+    }
     if (env.AI) {
       const FALLBACK_MODEL = "@cf/meta/llama-3.3-70b-instruct-fp8-fast";
       model = env.WORKERS_AI_MODEL || "@cf/openai/gpt-oss-120b";
@@ -435,7 +469,7 @@ export async function onRequestPost({ request, env }) {
         organization_id:orgId,document_id:savedDoc.id,actor_id:profile.id,event_type:"ai_draft_generated",details:{document_type:type,model}
       });
     }
-    return json({ status: document.missing_information.length ? "incomplete" : "draft_ready", document_id:savedDoc?.id, revision:0, document, quality_issues:issues, message:"Draft saved. A competent person must review site-specific details and approve it before issue." });
+    return json({ status: document.missing_information.length ? "incomplete" : "draft_ready", plan:{ ...planInfo, used: planInfo.used + 1 }, document_id:savedDoc?.id, revision:0, document, quality_issues:issues, message:"Draft saved. A competent person must review site-specific details and approve it before issue." });
   } catch (error) {
     return json({ error:error.message || "Unexpected server error." }, 500);
   }

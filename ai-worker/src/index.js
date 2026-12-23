@@ -1,5 +1,6 @@
 import { onRequestGet as configGet } from "../../functions/api/config.js";
 import { onRequestPost as generatePost } from "../../functions/api/ai/generate.js";
+import { onRequestGet as planGet } from "../../functions/api/ai/plan.js";
 import { onRequest as documentsRequest } from "../../functions/api/ai/documents.js";
 
 const ALLOWED_ORIGINS = new Set(["https://qhseexpert.com", "https://www.qhseexpert.com"]);
@@ -37,6 +38,7 @@ export default {
     let response;
     if (url.pathname === "/api/config" && request.method === "GET") response = await configGet(context);
     else if (url.pathname === "/api/ai/generate" && request.method === "POST") response = await generatePost(context);
+    else if (url.pathname === "/api/ai/plan" && request.method === "GET") response = await planGet(context);
     else if (url.pathname === "/api/ai/documents") response = await documentsRequest(context);
     else response = notFound();
     return withCors(response, origin);

@@ -40,6 +40,8 @@ jobs:
           QHSE_AI_SUPABASE_ANON_KEY: ${{ secrets.QHSE_AI_SUPABASE_ANON_KEY }}
           QHSE_AI_OPENAI_API_KEY: ${{ secrets.QHSE_AI_OPENAI_API_KEY }}
           QHSE_AI_OPENAI_MODEL: ${{ secrets.QHSE_AI_OPENAI_MODEL }}
+          QHSE_AI_ANTHROPIC_API_KEY: ${{ secrets.QHSE_AI_ANTHROPIC_API_KEY }}
+          QHSE_AI_ANTHROPIC_MODEL: ${{ secrets.QHSE_AI_ANTHROPIC_MODEL }}
         run: |
           node - <<'NODE'
           const fs = require('fs');
@@ -47,7 +49,9 @@ jobs:
             SUPABASE_URL: process.env.QHSE_AI_SUPABASE_URL,
             SUPABASE_ANON_KEY: process.env.QHSE_AI_SUPABASE_ANON_KEY,
             OPENAI_API_KEY: process.env.QHSE_AI_OPENAI_API_KEY,
-            OPENAI_MODEL: process.env.QHSE_AI_OPENAI_MODEL
+            OPENAI_MODEL: process.env.QHSE_AI_OPENAI_MODEL,
+            ANTHROPIC_API_KEY: process.env.QHSE_AI_ANTHROPIC_API_KEY,
+            ANTHROPIC_MODEL: process.env.QHSE_AI_ANTHROPIC_MODEL
           };
           const values = Object.fromEntries(Object.entries(mapping).filter(([, value]) => value && value.trim()));
           fs.writeFileSync('ai-secrets.json', JSON.stringify(values));

@@ -112,3 +112,12 @@ test("steps with fewer than three hazards are expanded by a focused pass", async
   const steps = body.document.work_steps.map(x => x.step);
   for (const st of steps) assert.ok(body.document.hazard_scenarios.filter(x => x.work_step === st).length >= 3, st);
 });
+
+test("free plan allows one document and then asks to upgrade", async () => {
+  globalThis.fetch = async url => { url = String(url); const ok = b => new Response(JSON.stringify(b)); if (url.includes("/auth/v1/user")) return ok({ id: "u1" }); if (url.includes("/memberships")) return ok([{ role: "admin" }]); if (url.includes("org_is_writable")) return ok(true); if (url.includes("ai_org_plans")) return ok([]); if (url.includes("select=id&event_type")) return ok([{ id: "e1" }]); return ok([{ id: "x" }]); };
+  const env = { SUPABASE_URL: "https://x.supabase.co", SUPABASE_ANON_KEY: "k", AI: { run: async () => ({ response: "{}" }) } };
+  const req = new Request("https://qhseexpert.com/api/ai/generate", { method: "POST", headers: { authorization: "Bearer t", origin: "https://qhseexpert.com" }, body: JSON.stringify({ document_type: "risk_assessment", organization_id: "o1", intake }) });
+  const res = await onRequestPost({ request: req, env });
+  assert.equal(res.status, 402);
+  assert.match((await res.json()).error, /free plan/i);
+});
