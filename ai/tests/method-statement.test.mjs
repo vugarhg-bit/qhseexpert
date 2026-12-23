@@ -86,7 +86,7 @@ test("the template becomes a method statement about the work, not a hazard list"
   assert.match(d.risk_assessment_reference[0], /Risk assessment no/);
   const heads = register("method_statement", d).headers.join("|");
   assert.match(heads, /How the work is done.*Stage is complete when/); assert.doesNotMatch(heads, /Hazard/);
-  assert.deepEqual(methodTables(d).map(t => t.title), ["Job data to enter before issue", "Plant, equipment and tools", "Materials", "Technical requirements and tolerances"]);
+  assert.deepEqual(methodTables(d).map(t => t.title), ["Job data: complete the empty values before issue", "Plant, equipment and tools", "Materials", "Technical requirements and tolerances"]);
 });
 
 test("template choice: by type first, then by the wording of the task", () => {
@@ -105,4 +105,19 @@ test("the form offers stages for every template", () => {
   assert.ok(Object.keys(MS_STAGES).length >= 80);
   for (const x of Object.values(MS_ONLY)) assert.ok(MS_STAGES[x.id]?.length >= 5);
   assert.ok(Object.values(MS_STAGES).every(s => s.length >= 5 && s.length <= 12));
+});
+
+test("three formats differ, job values reach the text and the programme calculates dates", async () => {
+  const { finaliseMs } = await import("../../functions/api/ai/ms-library.js");
+  const { fieldParts, programmeRows, flowStages } = await import("../app/export-layout.js");
+  const make = () => ({ job_data: ["Test pressure", "Trench depth"], missing_information: ["Job data in section 2: enter the values before issue"], responsibilities: ["Site Supervisor: leads"], technical_requirements: [{ parameter: "Trench depth", requirement: "As drawn", source: "Drawing" }],
+    work_sequence: [{ step: "Dig the trench", method: "1. Dig to depth.\n2. Check the depth.", responsible_role: "Operator", acceptance: "Depth accepted.", hold_points: ["HOLD POINT: work stops until released in writing by the Client Inspector"], verification: "Record" }, { step: "Test the pipe", method: "1. Raise the pressure.\n2. Measure the loss.", responsible_role: "Site Supervisor", acceptance: "No loss.", hold_points: ["Surveillance by the supervisor; no formal hold"], verification: "Test record" }] });
+  const intake = { job_values: "Trench depth: 2 m || Test pressure: 10 bar", start_date: "2027-01-04" }, full = finaliseMs(make(), "MS-01", intake), field = finaliseMs(make(), "MS-02", intake), eng = finaliseMs(make(), "MS-03", intake);
+  assert.match(full.work_sequence[0].method, /^1\. Values for this job: Trench depth 2 m\./); assert.match(full.work_sequence[1].method, /Test pressure 10 bar/);
+  assert.deepEqual(full.job_data, ["Test pressure: 10 bar", "Trench depth: 2 m"]); assert.equal(full.missing_information.length, 0);
+  assert.ok(full.programme && !full.inspection_test_plan && !field.programme && eng.inspection_test_plan.length === 2 && eng.responsibility_matrix.length === 2);
+  assert.equal(eng.inspection_test_plan[0].client_point, "H"); assert.deepEqual(flowStages(eng).map(x => x.point), ["H", "S"]);
+  full.programme[0].duration_days = "3"; full.programme[1].duration_days = "1";
+  assert.deepEqual(programmeRows(full.programme).map(r => [r[5][0], r[6][0]]), [["2027-01-04", "2027-01-06"], ["2027-01-07", "2027-01-07"]]);
+  assert.match(fieldParts(field, {}).steps[0][5][0], /^HOLD: Client Inspector/);
 });

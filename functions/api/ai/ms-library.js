@@ -52,14 +52,14 @@ export function templateFromMaster(m) {
   };
 }
 const POINT = { H: r => "HOLD POINT: work stops until released in writing by the " + r, W: r => "WITNESS POINT: " + r + " is invited; work continues if the witness does not attend after notice", S: () => "Surveillance by the supervisor; no formal hold" };
-export function buildMsDocument(tpl, intake, stepList, { ppe = [], hazards = null } = {}) {
+export function buildMsDocument(tpl, intake, stepList, { ppe = [], hazards = null, format = "MS-01" } = {}) {
   const str = v => String(v || "").trim(), task = str(intake.task) || cap(tpl.id.replace(/_/g, " ")), loc = str(intake.location), cond = str(intake.conditions);
   const permits = str(intake.permits).split(/\s*[;\n]\s*/).filter(Boolean), supplied = str(intake.equipment).split(/\s*[;,\n]\s*/).filter(x => x.length > 2);
   const matched = matchStages(tpl, stepList), crewLead = tpl.crew[0][0], leads = {};
   const equip = [...supplied, ...tpl.equipment.filter(e => !supplied.some(x => norm(x) === norm(e)))];
   const seq = stepList.map((st, i) => {
     const s = matched[i], ops = activitiesFor(st), own = s ? null : ops[0];
-    const actions = s ? s.actions : own ? own.acts : ["Confirm the scope of this step with the supervisor and the drawing", "Carry out the step in the agreed order with the equipment listed", "Check the result against the drawing or specification and record it"];
+    const actions = s ? (format === "MS-02" && s.key ? (s.key.length > 2 ? s.key : [0, 1, 2]).map(k => s.actions[k]) : s.actions) : own ? own.acts : ["Confirm the scope of this step with the supervisor and the drawing", "Carry out the step in the agreed order with the equipment listed", "Check the result against the drawing or specification and record it"];
     const role = s ? s.role : crewLead, text = stems(st + " " + actions.join(" ")), kinds = new Set(ops.map(k => k.id));
     (leads[role] = leads[role] || []).push(i + 1);
     const need = equip.map(e => ({ e, n: overlap(stems(e), text) * 2 + ((equipmentInfo(e)?.kinds || []).some(k => kinds.has(k)) ? 1 : 0) })).filter(x => x.n > 0).sort((a, b) => b.n - a.n).slice(0, 6).map(x => x.e);
@@ -111,3 +111,41 @@ export function buildMsDocument(tpl, intake, stepList, { ppe = [], hazards = nul
     review_checks: ["Competent person has walked the stages at the work location", "Equipment, materials and job data checked against drawings and certificates", "Hold and witness points agreed with the client", "Risk assessment covers every stage"]
   };
 }
+// Values the user entered for this job ("Label: value" separated by " || ").
+export const jobValues = intake => String(intake.job_values || "").split(/\s*\|\|\s*|\n+/).map(x => { const k = x.indexOf(": "); return k > 0 ? [x.slice(0, k).trim(), x.slice(k + 2).trim()] : ["", ""]; }).filter(([k, v]) => k && v);
+const CHECK = /^(check|measure|test|verify|inspect|confirm|survey|prove|compare|calibrate|record|witness|examine)\b/i;
+const actionsOf = row => String(row.method || "").split(/\n+/).map(x => x.replace(/^\s*\d+[.)]\s*/, "").trim()).filter(Boolean);
+const listText = v => Array.isArray(v) ? v.join(" ") : String(v || "");
+const pointOf = row => { const t = listText(row.hold_points); return /\bhold\b(?!s)/i.test(t) && !/no formal hold/i.test(t) ? "H" : /witness/i.test(t) ? "W" : "S"; };
+const ownerOf = row => (/released[^.;]* by (?:the )?([A-Z][^.;:,]{2,50})/.exec(listText(row.hold_points)) || /(?:POINT: )([^.;:,]{3,50}?) is invited/.exec(listText(row.hold_points)) || [])[1] || "";
+// Adds the parts that depend on the chosen format and on the job values. Works for library and Claude documents.
+export function finaliseMs(doc, format, intake) {
+  const rows = (Array.isArray(doc.work_sequence) ? doc.work_sequence : []).filter(x => x && typeof x === "object"); if (!rows.length) return doc;
+  doc.method_format = format;
+  const values = jobValues(intake), data = (Array.isArray(doc.job_data) ? doc.job_data : []).map(String), perStage = {};
+  for (const [k, v] of values) {
+    const i = data.findIndex(x => norm(x.split(": ")[0]) === norm(k)); if (i >= 0) data[i] = k + ": " + v; else data.push(k + ": " + v);
+    const w = stems(k); let best = 0, top = 0;
+    rows.forEach((r, n) => { const x = overlap(w, stems(r.step)) * 2 + overlap(w, stems(r.method)); if (x > top) { top = x; best = n; } });
+    (perStage[best] = perStage[best] || []).push(k + " " + v);
+  }
+  doc.job_data = data;
+  for (const [n, list] of Object.entries(perStage)) { const a = actionsOf(rows[n]); if (!/^Values for this job/.test(a[0])) rows[n].method = ["Values for this job: " + list.join("; ") + ".", ...a].map((x, i) => (i + 1) + ". " + x).join("\n"); }
+  if (values.length && Array.isArray(doc.missing_information)) {
+    const open = data.filter(x => !/: \S/.test(x)).map(x => x.replace(/:\s*$/, ""));
+    doc.missing_information = [...(open.length ? ["Job data still open: " + open.join("; ")] : []), ...doc.missing_information.filter(x => !/^Job data/.test(x))];
+  }
+  if (format !== "MS-02") doc.programme = rows.map((r, i) => ({ stage: str1(r.step), responsible_role: str1(r.responsible_role), depends_on: i ? "Stage " + i : "Permit and briefing", duration_days: "", planned_start: i ? "" : str1(intake.start_date) }));
+  if (format === "MS-03") {
+    const limits = (Array.isArray(doc.technical_requirements) ? doc.technical_requirements : []).filter(x => x && x.parameter), of = rows.map(() => []);
+    for (const l of limits) { const w = stems(l.parameter), all = stems(l.parameter + " " + l.requirement); let best = -1, top = 0; rows.forEach((r, i) => { const x = overlap(w, stems(r.step)) * 3 + overlap(w, stems(r.method + " " + r.acceptance)) * 2 + overlap(all, stems(r.method)) * 0.4; if (x > top) { top = x; best = i; } }); if (best >= 0 && top >= 2) of[best].push(l); }
+    doc.inspection_test_plan = rows.map((r, i) => {
+      const checks = actionsOf(r).filter(a => CHECK.test(a)).slice(0, 5), code = pointOf(r), owner = ownerOf(r), client = /client|company|third|owner|authority/i.test(owner);
+      return { stage: str1(r.step), inspections: checks.length ? checks : ["Inspect the finished stage and review the record: " + str1(r.verification).replace(/^([A-Z])(?=[a-z])/, c => c.toLowerCase())], criteria: [str1(r.acceptance), ...of[i].map(l => l.parameter + ": " + l.requirement)].filter(Boolean), reference: [...new Set(of[i].map(l => l.source))].join("; ") || "Approved drawing and specification", record: str1(r.verification), contractor_point: code, client_point: code === "H" ? (client ? "H" : "W") : code === "W" ? "W" : "R" };
+    });
+    const lead = str1((doc.responsibilities || [])[0]).split(/[:(]/)[0].trim() || "Work Supervisor";
+    doc.responsibility_matrix = rows.map(r => ({ stage: str1(r.step), carries_out: str1(r.responsible_role), checks: str1(r.responsible_role) === lead ? "QC Inspector or a second competent person" : lead, releases: ownerOf(r) || lead, receives_record: "Client representative" }));
+  }
+  return doc;
+}
+const str1 = v => String(v ?? "").trim();
