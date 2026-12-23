@@ -1,13 +1,13 @@
 // Document Review (Pro): file reading in the browser, on-screen result and Word / Excel / PDF export.
 import {wordKit} from "./dc.js?v=6";
 import {AU_PROFILES} from "./audit.js?v=5";
-import {CRITERIA,PRIORITY,STATUS,refreshReview} from "./review-core.js";
+import {CRITERIA,PRIORITY,STATUS,refreshReview,pageFrame} from "./review-core.js?v=2";
 export {refreshReview};
 const S=v=>v===null||v===undefined?"":Array.isArray(v)?v.map(S).join("\n"):String(v),arr=v=>Array.isArray(v)?v.filter(x=>typeof x==="object"||S(x).trim()):S(v).trim()?[S(v)]:[];
 let current=null;
 export async function readFile(file){
  const n=file.name.toLowerCase(),buf=await file.arrayBuffer();let text="";
- if(n.endsWith(".docx")){const m=await import("https://esm.sh/mammoth@1.9.0");text=((m.default||m).extractRawText?await (m.default||m).extractRawText({arrayBuffer:buf}):{value:""}).value||""}
+ if(n.endsWith(".docx")){const m=await import("https://esm.sh/mammoth@1.9.0");text=((m.default||m).extractRawText?await (m.default||m).extractRawText({arrayBuffer:buf}):{value:""}).value||"";try{const Z=await import("https://esm.sh/pizzip@3.1.7"),z=new (Z.default||Z)(buf);text=pageFrame(z.file(/^word\/(header|footer)\d*\.xml$/).map(f=>f.asText()))+text}catch(x){console.warn("page header not read",x)}}
  else if(n.endsWith(".pdf")){const p=await import("https://esm.sh/pdfjs-dist@4.10.38");p.GlobalWorkerOptions.workerSrc="https://esm.sh/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs";const pdf=await p.getDocument({data:buf}).promise;for(let i=1;i<=Math.min(pdf.numPages,200)&&text.length<120000;i++){const c=await(await pdf.getPage(i)).getTextContent();let y=null;for(const t of c.items){const ny=t.transform?Math.round(t.transform[5]):null;text+=(y!==null&&ny!==null&&Math.abs(ny-y)>3?"\n":" ")+t.str;if(ny!==null)y=ny}text+="\n\n"}}
  else if(n.endsWith(".xlsx")){const E=await import("https://esm.sh/exceljs@4.4.0"),wb=new (E.default||E).Workbook();await wb.xlsx.load(buf);wb.eachSheet(w=>{text+="\n["+w.name+"]\n";w.eachRow(r=>{const c=[];r.eachCell(x=>c.push(S(x.text).trim()));if(c.some(Boolean))text+=c.join(" | ")+"\n"})})}
  else if(/\.(txt|md|csv)$/.test(n))text=new TextDecoder().decode(buf);

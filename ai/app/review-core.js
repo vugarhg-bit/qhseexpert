@@ -8,7 +8,7 @@ export function refreshReview(d) {
   if (!d || !Array.isArray(d.findings)) return d;
   d.findings = d.findings.filter(f => f && S(f.problem)); for (const f of d.findings) { if (!PRIORITY.includes(S(f.priority))) f.priority = "Medium"; if (!STATUS.includes(S(f.status))) f.status = "Open"; }
   d.findings.sort((a, b) => PRIORITY.indexOf(a.priority) - PRIORITY.indexOf(b.priority)); d.findings.forEach((f, i) => f.no = String(i + 1));
-  d.criteria = (d.criteria || []).filter(c => CRITERIA[c.key]).map(c => ({ ...c, name: CRITERIA[c.key][0], score: Math.min(5, Math.max(1, Math.round(Number(c.score) || 1))) }));
+  d.criteria = (d.criteria || []).filter((c, i, l) => c && CRITERIA[c.key] && l.findIndex(x => x?.key === c.key) === i).map(c => ({ ...c, name: CRITERIA[c.key][0], score: Math.min(5, Math.max(1, Math.round(Number(c.score) || 1))) }));
   const w = d.criteria.reduce((a, c) => a + CRITERIA[c.key][1], 0), raw = w ? Math.round(d.criteria.reduce((a, c) => a + c.score * CRITERIA[c.key][1], 0) / w * 20) : 0;
   const live = d.findings.filter(f => f.status !== "Rejected"), crit = live.some(f => f.priority === "Critical" && f.status !== "Done");
   // One critical point is enough to keep a document out of use, whatever the average says.
@@ -22,4 +22,13 @@ export function checkQuotes(d, text) {
   const hay = " " + flat(text) + " "; let lost = 0;
   for (const f of d.findings || []) { const q = flat(f.quote); if (q && !hay.includes(q)) { f.quote = ""; lost++; } }
   return lost;
+}
+// Page headers and footers of a Word file. They usually hold the number, revision and approval, and the text reader leaves them out.
+export function pageFrame(xmls) {
+  const seen = new Set(), dec = t => t.replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&amp;/g, "&");
+  for (const x of xmls) for (const p of S(x).replace(/<mc:Fallback>[\s\S]*?<\/mc:Fallback>/g, "").split(/<\/w:p>/)) {
+    const t = dec([...p.matchAll(/<w:t(?:\s[^>]*)?>([^<]*)<\/w:t>|<w:(?:tab|br)\s*\/>/g)].map(m => m[1] ?? " ").join("")).replace(/\s+/g, " ").trim();
+    if (/[\p{L}\p{N}]/u.test(t)) seen.add(t);
+  }
+  return seen.size ? "[Page header and footer]\n" + [...seen].join("\n") + "\n[Document text]\n" : "";
 }

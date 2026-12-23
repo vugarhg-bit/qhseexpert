@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { onRequestPost } from "../../functions/api/ai/generate.js";
-import { refreshReview, checkQuotes, CRITERIA } from "../app/review-core.js";
+import { refreshReview, checkQuotes, CRITERIA, pageFrame } from "../app/review-core.js";
 import { buildAssessment } from "../../functions/api/ai/assess-library.js";
 const TEXT = "Hot Work Procedure. 3.1 The supervisor may start work before the permit is signed. SECRETMARK " + "Fire watch stays for thirty minutes. ".repeat(400) + " LASTWORDS";
 const answer = () => ({ document_title: "Hot Work Procedure", what_it_is: "A procedure", summary: "Weak.", strengths: ["Fire watch"], criteria: Object.keys(CRITERIA).map(key => ({ key, score: 4, reason: "r" })), findings: [{ priority: "Low", place: "1", quote: "words that are not there", problem: "p2", why: "w", suggestion: "s", reference: "" }, { priority: "Critical", place: "3.1", quote: "may start work before the permit is signed", problem: "p1", why: "w", suggestion: "s", reference: "" }], missing_content: [], simplify: [], next_steps: ["x"], questions: [] });
@@ -35,4 +35,9 @@ test("ISO assistant: ticked problems raise priority and show a contradiction", (
   const D = { calibration: ["Calibration register", "Q", 4], policy: ["Policy", "Q", 1] }, lib = { docs: D, aud: { TM: "x" }, profiles: [], core: Object.keys(D).map(d => ({ c: [["Q", "1"]], a: "TM", d, m: 1, q: "?", e: "Papers", g: "G" })), guide: Object.fromEntries(Object.keys(D).map(d => [d, { f: "S", good: "g", why: "w", do: ["a", "b", "c", "d"] }])) };
   const go = a => buildAssessment(lib, { project: "C", au_standards: "9001", au_answers: a, au_problems: "instruments", au_lead: "nobody" }, new Date("2026-12-23")).doc;
   assert.match(go("calibration=used; policy=no").assessment_rows.find(r => r.key === "calibration").situation, /You told us/); assert.ok(go("calibration=proven; policy=no").missing_information.some(x => x.includes("Check which is true"))); assert.match(go("policy=no; calibration=no").what_is_better.join(" "), /Name one responsible person/);
+});
+test("number and revision in the page header are read, once, and a repeated criterion counts once", () => {
+  const h = '<w:hdr><w:p><w:r><w:t>Doc. No.: HSE-PR-04</w:t></w:r><w:r><w:tab/><w:t xml:space="preserve">Rev. 2 &amp; approved</w:t></w:r></w:p><w:p></w:p></w:hdr>';
+  assert.equal(pageFrame([h, h]), "[Page header and footer]\nDoc. No.: HSE-PR-04 Rev. 2 & approved\n[Document text]\n"); assert.equal(pageFrame([]), "");
+  const d = answer(); d.findings = []; d.criteria.push({ ...d.criteria[0], score: 1 }); refreshReview(d); assert.equal(d.criteria.length, 9); assert.equal(d.result.score, 80);
 });
