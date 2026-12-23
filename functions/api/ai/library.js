@@ -125,11 +125,14 @@ const EMERG = [
 ];
 export function conditionRows(m, intake, stepList, rows) {
   const out = [], cond = String(intake.conditions || "").toLowerCase();
-  const pickStep = () => stepList.find(s => /break|open|install|execute|carry|remove|replace/i.test(s)) || stepList[Math.floor(stepList.length / 2)] || stepList[0];
+  const fallbackStep = () => stepList.find(s => /break|open|install|execute|carry|remove|replace/i.test(s)) || stepList[Math.floor(stepList.length / 2)] || stepList[0];
+  // Put each condition hazard on the step it most plausibly belongs to (by words in the step text).
+  const STEP_HINT = { "Physical - work at height": /height|scaffold|roof|ladder|erect|dismantl|strip|install|cladding/, "Health - confined space": /confined|enter|entry|tank|vessel|clean/, "Fire and explosion - ignition source": /weld|cut|burn|hot|grind|flame|torch/, "Energy - electrical": /electric|isolat|energi|connect|test|cable|wiring/, "Physical - lifting operations": /lift|crane|hoist|rig|position|erect|install|dismantl/, "Chemical - hazardous substances": /clean|paint|coat|wash|chemical|solvent|dispos|treat|blast/, "Health - noise": /cut|break|grind|drill|strip|dismantl|demoli|blast|machin|hammer/, "Physical - vehicles and mobile plant": /access|deliver|transport|load|mobilis|exclusion|traffic|haul|remove|site/, "Environmental - weather": /outdoor|roof|height|lift|erect|excavat/, "Physical - poor visibility": /night|access|set up|mobilis/, "Ergonomic - manual handling": /handl|carry|load|install|strip|remove|assembl|fit/, "Health - thermal stress": /outdoor|roof|weld|blast|erect|strip/, "Physical - limited access or escape": /access|enter|entry|confined|tank|vessel/ };
+  const pickStep = (cat) => { const re = STEP_HINT[cat]; return (re && stepList.find(st => re.test(st.toLowerCase()))) || fallbackStep(); };
   for (const c of COND) {
     if (!has(cond, c.re)) continue;
     if (rows.some(r => c.key.test((r.hazard_category + " " + r.hazard_source + " " + r.exposure_mechanism).toLowerCase()))) continue;
-    out.push({ work_step: pickStep(), hazard_category: c.cat, hazard_source: c.src, exposure_mechanism: c.mech, persons_exposed: ["Work crew"], potential_consequences: c.cons, existing_controls: ["Site safe-system-of-work arrangements (to be confirmed on site)"], initial_likelihood: c.L, initial_severity: c.S, residual_likelihood: c.rL, residual_severity: c.rS, initial_risk: "PENDING", additional_controls: c.ctl, control_owner: c.owner, action_due: "Before work starts (hold point)", verification: "Supervisor check and permit sign-off", residual_risk: "PENDING" });
+    out.push({ work_step: pickStep(c.cat), hazard_category: c.cat, hazard_source: c.src, exposure_mechanism: c.mech, persons_exposed: ["Work crew"], potential_consequences: c.cons, existing_controls: ["Site safe-system-of-work arrangements (to be confirmed on site)"], initial_likelihood: c.L, initial_severity: c.S, residual_likelihood: c.rL, residual_severity: c.rS, initial_risk: "PENDING", additional_controls: c.ctl, control_owner: c.owner, action_due: "Before work starts (hold point)", verification: "Supervisor check and permit sign-off", residual_risk: "PENDING" });
   }
   return out;
 }
@@ -140,7 +143,12 @@ export function buildGeneral(m, intake, stepList) {
   for (const c of COND) if (c.ppe && has(cond, c.re) && !ppe.some(p => p.toLowerCase().includes(c.ppe.slice(0, 12).toLowerCase()))) ppe.push(c.ppe);
   const emergencyList = [...(m.emergency || [])];
   const missing = [];
-  for (const [re, label] of EMERG) if (!has(emergency, re)) { emergencyList.push("PROPOSED - " + label + " (not confirmed in the intake; confirm before work)"); missing.push("Confirm emergency arrangement: " + label); }
+  const offshore = has([loc, cond, task, m.title].join(" "), /offshore|platform|vessel|rig\b|\bsea\b|marine/);
+  const unconfirmed = EMERG.filter(([re, label]) => !has(emergency, re) && (offshore || !/offshore/.test(label))).map(([, label]) => label.replace(/ \(offshore\)/, ""));
+  if (unconfirmed.length) {
+    emergencyList.push("PROPOSED, to be confirmed before work: " + unconfirmed.join("; "));
+    missing.push("Emergency arrangements not confirmed in the intake: " + unconfirmed.join("; "));
+  }
   if (!loc) missing.push("Site and work area not supplied");
   if (!String(intake.people || "").trim()) missing.push("Crew names, roles and competence records not supplied");
   if (!permits.trim()) missing.push("Permit types and numbers not supplied");
