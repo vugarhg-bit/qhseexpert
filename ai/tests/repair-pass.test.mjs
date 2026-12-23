@@ -1,0 +1,29 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { onRequestPost } from "../../functions/api/ai/generate.js";
+
+const intake = { task: "Pipe flange replacement", project: "North Field Platform Upgrade Project, client Example Oil", location: "Platform deck", work_steps: "Isolate line; Remove flange", people: "2 fitters", equipment: "Torque wrench", conditions: "Daylight", emergency: "Muster A", risk_matrix: "5x5 company matrix" };
+const scen = (step, ctl) => ({ work_step: step, hazard_category: "Energy", hazard_source: "Residual pressure", exposure_mechanism: "Release on flange break", persons_exposed: ["Fitter"], potential_consequences: ["Injury"], existing_controls: ["None confirmed"], initial_risk: "pending", additional_controls: [ctl], control_owner: "Supervisor", action_due: "Before work", verification: "PTW check", residual_risk: "pending" });
+const base = { title: "RA", scope: "Flange replacement", risk_matrix: "5x5", work_steps: [{ step: "Isolate line" }, { step: "Remove flange" }], assumptions: ["a"], missing_information: [], review_checks: ["r"], life_saving_rules_screen: ["x"], process_safety_considerations: ["x"], simops_interfaces: ["x"], environmental_controls: ["x"], stop_work_triggers: ["x"], references_and_basis: ["x"] };
+const weak = { ...base, hazard_scenarios: [scen("Isolate line", "be careful"), scen("Remove flange", "use PPE"), scen("Remove flange", "toolbox talk")] };
+const good = { ...base, hazard_scenarios: [scen("Isolate line", "Double block and bleed isolation with zero-energy verification by the PTW issuer before breaking containment"), scen("Remove flange", "Install physical barrier and exclusion zone; bleed and gas test before breaking flange"), scen("Remove flange", "Mechanical lifting plan with tag line control and drop zone barrier")] };
+
+test("weak first draft is repaired by the review pass", async () => {
+  let calls = 0;
+  globalThis.fetch = async (url, opts) => {
+    url = String(url);
+    const ok = b => new Response(JSON.stringify(b), { status: 200 });
+    if (url.includes("/auth/v1/user")) return ok({ id: "u1" });
+    if (url.includes("/memberships")) return ok([{ role: "admin" }]);
+    if (url.includes("org_is_writable")) return ok(true);
+    if (url.includes("select=id&event_type")) return ok([]);
+    if (url.includes("/ai_documents")) return ok([{ id: "d1" }]);
+    return ok([{ id: "x" }]);
+  };
+  const env = { SUPABASE_URL: "https://x.supabase.co", SUPABASE_ANON_KEY: "k", AI: { run: async () => ({ response: JSON.stringify(++calls === 1 ? weak : good) }) } };
+  const req = new Request("https://qhseexpert.com/api/ai/generate", { method: "POST", headers: { authorization: "Bearer t", origin: "https://qhseexpert.com" }, body: JSON.stringify({ document_type: "risk_assessment", organization_id: "o1", intake }) });
+  const res = await onRequestPost({ request: req, env });
+  const body = await res.json();
+  assert.equal(calls, 2, "model should be called twice (draft + review)");
+  assert.notEqual(body.status, "incomplete", JSON.stringify(body.quality_issues));
+});

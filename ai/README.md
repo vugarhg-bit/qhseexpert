@@ -37,3 +37,10 @@ Applied additive migrations include `migrations/2026-12-21-document-control-type
 The first release includes Risk Assessment / JSA, Method Statement and Document Control Register. ISO compliance, tender assistance, training builder and QHSE chat remain roadmap modules, not live services yet. ISO compliance, tender assistance, training builder and QHSE chat are roadmap modules, not live services yet.
 
 All generated documents remain drafts for competent-person review. The system must never auto-approve, issue or certify a document.
+
+## Quality and limits (Dec 2026)
+- Review pass: if the completeness gate finds issues, the model is called a second time as a senior reviewer with the draft and the issue list; the revised draft is used only if it has no more issues than the first. Result is stored in `model_metadata.repair_pass`.
+- Hierarchy-of-controls check: a risk register with 3+ scenarios must contain at least one elimination, substitution, engineering or isolation control.
+- Limits: `AI_DAILY_ORG_LIMIT` (default 30 per organisation per day), `AI_HOURLY_USER_LIMIT` (default 8 per user per hour).
+- Model: `WORKERS_AI_MODEL` (default Llama 3.3 70B). A stronger reasoning model can be set here without code changes.
+- Tests: `node --test ai/tests/*.mjs`
