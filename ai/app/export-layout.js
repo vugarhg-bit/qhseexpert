@@ -15,7 +15,11 @@ export function detailPairs(type, obj, intake) {
     ["Permits", i.permits || TBC], ["Status", "DRAFT for review by a competent person. Not approved."]
   ];
 }
-export function basisRows(type, obj) {
+// The four risk assessment formats differ in size, columns and extra tables, not only in name.
+const RA_BASIS = { "RA-00": ["Scope", "Work steps", "Risk matrix", "PPE", "Emergency", "Stop work if", "To confirm before issue", "Based on"], "RA-02": ["Scope", "PPE", "Competence", "Emergency", "Stop work if", "Hold points and monitoring", "To confirm before issue"] };
+export const raFormat = (type, intake) => type === "risk_assessment" && ["RA-00", "RA-01", "RA-02", "RA-03"].includes(intake && intake.document_template_id) ? intake.document_template_id : type === "risk_assessment" ? "RA-01" : "";
+const compactRa = tpl => tpl === "RA-00" || tpl === "RA-02";
+export function basisRows(type, obj, tpl = "") {
   const ra = type === "risk_assessment";
   const map = ra ? [
     ["Scope", obj.scope], ["Summary", obj.activity_summary], ["Work steps", arr(obj.work_steps).map((s, i) => (i + 1) + ". " + (s && typeof s === "object" ? s.step : s))],
@@ -32,9 +36,9 @@ export function basisRows(type, obj) {
   map.push(["To confirm before issue", [...arr(obj.missing_information), ...arr(obj.review_checks)]], ["Assumptions", obj.assumptions], ...(ra ? [["Based on", obj.references_and_basis]] : []));
   // Lists of short items run on one line, so the block stays compact.
   const compact = v => v.length > 3 && v.every(x => x.length <= 80 && !/[;:]/.test(x)) ? [v.join("; ")] : v;
-  return map.map(([k, v]) => [k, k === "Standards and references" ? [lines(v).join("; ")].filter(Boolean) : compact(lines(v))]).filter(([, v]) => v.length);
+  return map.map(([k, v]) => [k, k === "Standards and references" ? [lines(v).join("; ")].filter(Boolean) : compact(lines(v))]).filter(([k, v]) => v.length && (!RA_BASIS[tpl] || RA_BASIS[tpl].includes(k)));
 }
-export function register(type, obj) {
+export function register(type, obj, tpl = "") {
   if (type === "risk_assessment") {
     const order = [], seen = {};
     const rows = arr(obj.hazard_scenarios).map(s => {
@@ -42,6 +46,9 @@ export function register(type, obj) {
       const n = order.indexOf(st) + 1; seen[n] = (seen[n] || 0) + 1;
       return [[n + "." + seen[n]], [st], lines([[s.hazard_category, s.hazard_source].filter(Boolean).join(": "), s.exposure_mechanism]), lines(s.persons_exposed), lines(s.potential_consequences), lines(s.existing_controls), [shortRisk(s.initial_risk)], lines(s.additional_controls), lines(s.control_owner), lines(s.action_due), lines(s.verification), [shortRisk(s.residual_risk)]];
     });
+    const pick = f => rows.map(f), hazard = r => r[2], harm = r => [...r[3], ...(r[4].length ? ["May cause: " + r[4].join("; ")] : [])];
+    if (tpl === "RA-00") return { title: "Hazards, controls and actions", headers: ["No.", "Activity / step", "Hazard", "Who may be harmed and how", "Controls already in place", "Risk now", "What else is needed", "By whom", "By when", "Risk after", "Done"], bullets: [4, 6], riskCols: [5, 9], rows: pick(r => [r[0], r[1], hazard(r), harm(r), r[5], r[6], r[7], r[8], r[9], r[11], [""]]) };
+    if (tpl === "RA-02") return { title: "Job steps, hazards and precautions", headers: ["No.", "Job step", "Hazard", "Harm", "Precautions in place", "Further precautions", "Responsible", "Risk after"], bullets: [4, 5], riskCols: [7], rows: pick(r => [r[0], r[1], hazard(r), harm(r), r[5], r[7], r[8], r[11]]) };
     return { title: "Hazard and control register", headers: ["No.", "Work step", "Hazard", "Who may be harmed", "Consequences", "Existing controls", "Initial risk", "Further controls", "Owner", "Due / hold point", "Verification", "Residual risk"], bullets: [4, 5, 7], riskCols: [6, 11], rows };
   }
   const legacy = !obj.equipment_schedule;
@@ -49,6 +56,14 @@ export function register(type, obj) {
     return legacy ? [[String(i + 1)], lines(o.step), lines(o.method), lines(o.responsible_role), lines(o.resources), lines(o.prerequisites), lines(o.permits_isolations), lines(o.hazards_controls), lines(o.hold_points), records]
       : [[String(i + 1)], lines(o.step), lines(o.method), lines(o.responsible_role), lines(o.resources), lines(o.acceptance), lines(o.hold_points), records]; });
   return { title: "Work method by stage", headers: legacy ? ["No.", "Work step", "Method: what to do, in order", "Responsible", "Equipment and PPE", "Before this step", "Permits / isolations", "Hazards and controls", "Hold points", "Checks and records"] : ["No.", "Stage", "How the work is done", "Responsible", "Equipment and materials", "Stage is complete when", "Control point", "Record"], bullets: legacy ? [4, 5, 6, 7, 8, 9] : [4, 7], riskCols: [], rows };
+}
+// Extra tables of the detailed SIMOPS and process safety format.
+export function raTables(obj, tpl) {
+  if (tpl !== "RA-03") return [];
+  const crit = register("risk_assessment", obj).rows.filter(r => /Intolerable|\(High\)/.test(r[6].join(" "))), sim = lines(obj.simops_interfaces), out = [];
+  if (crit.length) out.push({ title: "Critical controls: check before the start and during the work", headers: ["No.", "Hazard", "Critical controls", "Owner", "How it is verified", "Checked by, date, time"], rows: crit.map(r => [r[0], r[2], r[7], r[8], r[10], [""]]), widths: [0.03, 0.23, 0.38, 0.11, 0.14, 0.11], keys: [0], bullets: [2] });
+  out.push({ title: "Simultaneous operations: agree with every neighbouring team", headers: ["No.", "Rule or interface", "Nearby activity and location", "Contact person", "Agreed limit: distance, time or stop", "Agreed by, date"], rows: [...sim, ...Array(Math.max(1, 3 - sim.length)).fill("")].map((x, i) => [[String(i + 1)], lines(x), [""], [""], [""], [""]]), widths: [0.03, 0.31, 0.2, 0.13, 0.2, 0.13], keys: [0] });
+  return out;
 }
 // Tables that come before the work method: values to enter, equipment and materials.
 export function methodTables(obj) {
@@ -109,7 +124,7 @@ export const DRAFT_NOTE = "AI-generated draft. Verify site conditions, permits, 
 const isLabel = t => /:$/.test(t) && t.length < 60;
 export function buildDocx(lib, { type, obj, intake, accent = "1F4E79", font = "Arial", images = [] }) {
   const { Document, Paragraph, TextRun, HeadingLevel, Table, TableRow, TableCell, WidthType, TableLayoutType, PageOrientation, Footer, PageNumber, AlignmentType, LevelFormat, ImageRun } = lib;
-  const field = type === "method_statement" && obj.method_format === "MS-02", TOTAL = field ? 10700 : 22400, border = { style: "single", size: 4, color: "AAB7C4" }, borders = { top: border, bottom: border, left: border, right: border, insideHorizontal: border, insideVertical: border };
+  const tpl = raFormat(type, intake), small = compactRa(tpl), field = type === "method_statement" && obj.method_format === "MS-02", TOTAL = field ? 10700 : small ? 15600 : 22400, border = { style: "single", size: 4, color: "AAB7C4" }, borders = { top: border, bottom: border, left: border, right: border, insideHorizontal: border, insideVertical: border };
   const para = (t, o = {}) => new Paragraph({ spacing: { before: 20, after: 20 }, keepNext: !!o.keepNext, ...(o.bullet ? { numbering: { reference: "dot", level: 0 } } : o.hang ? { indent: { left: 300, hanging: 300 } } : {}), children: [new TextRun({ text: String(t), size: o.size || 16, bold: !!o.bold, color: o.color, font })] });
   const body = (ls, bullets, o = {}) => (ls.length ? ls : [""]).map(t => /^[-•]\s+/.test(t) ? para(t.replace(/^[-•]\s+/, ""), { ...o, bullet: true }) : /^\d{1,2}[.)]\s+/.test(t) ? para(t, { ...o, hang: true }) : isLabel(t) ? para(t, { ...o, bold: true }) : para(t, { ...o, bullet: bullets && ls.length > 1 }));
   const cell = (children, width, o = {}) => new TableCell({ children, width: { size: width, type: WidthType.DXA }, margins: { top: 50, bottom: 50, left: 80, right: 80 }, verticalAlign: o.header ? "center" : "top", ...(o.fill ? { shading: { fill: o.fill, type: "clear", color: "auto" } } : {}) });
@@ -132,33 +147,33 @@ export function buildDocx(lib, { type, obj, intake, accent = "1F4E79", font = "A
     const line = (r, ws, h) => new TableRow({ cantSplit: true, height: { value: h, rule: "atLeast" }, children: r.map((v, i) => cell([para(v, { bold: i === 0, keepNext: true })], ws[i])) });
     kids.push(h2("4. Sign-off and crew briefing"), table(sw, [head(["", "Name", "Position", "Signature", "Date"], sw), ...signRows.map(r => line(r, sw, 360))]), para("", { size: 8, keepNext: true }), table(bw, [head(["Crew member", "Signature", "Crew member", "Signature"], bw), ...Array.from({ length: 4 }, () => line(["", "", "", ""], bw, 340))]));
   } else {
-  const dp = detailPairs(type, obj, intake), dw = [3000, 8200, 3000, 8200], dr = [];
+  const dp = detailPairs(type, obj, intake), dw = small ? [2300, 5500, 2300, 5500] : [3000, 8200, 3000, 8200], dr = [];
   for (let i = 0; i < dp.length; i += 2) dr.push(new TableRow({ cantSplit: true, children: [dp[i], dp[i + 1]].flatMap(([k, v], j) => [cell([para(k, { bold: true })], dw[j * 2], { fill: "E8EEF5" }), cell([para(v, /^DRAFT/.test(v) ? { bold: true, color: "9B2C2C" } : {})], dw[j * 2 + 1])]) }));
   kids.push(table(dw, dr), h2(type === "risk_assessment" ? "1. Activity and basis of the assessment" : "1. Scope, method and organisation"));
-  const kw = [3600, TOTAL - 3600];
-  kids.push(table(kw, basisRows(type, obj).map(([k, v]) => new TableRow({ children: [cell([para(k, { bold: true })], kw[0], { fill: "E8EEF5" }), cell(body(v, true), kw[1])] }))));
-  const reg = register(type, obj), rw = columnWidths(reg.headers, reg.rows, TOTAL, 92);
+  const kw = [small ? 2300 : 3600, TOTAL - (small ? 2300 : 3600)];
+  kids.push(table(kw, basisRows(type, obj, tpl).map(([k, v]) => new TableRow({ children: [cell([para(k, { bold: true })], kw[0], { fill: "E8EEF5" }), cell(body(v, true), kw[1])] }))));
+  const reg = register(type, obj, tpl), rw = columnWidths(reg.headers, reg.rows, TOTAL, small ? 112 : 92);
   let no = 2;
-  if (type === "method_statement") for (const t of methodTables(obj)) { const w = t.widths ? t.widths.map(x => Math.round(x * TOTAL)) : columnWidths(t.headers, t.rows, TOTAL, 92); kids.push(h2(no++ + ". " + t.title), ...(t.flow ? flow() : []), table(w, [head(t.headers, w), ...t.rows.map(r => new TableRow({ cantSplit: true, children: r.map((v, i) => cell(body(v, (t.bullets || []).includes(i), t.keys.includes(i) ? { bold: true } : {}), w[i])) }))])); if (t.flow) kids.push(h2(no++ + ". Site drawing and photos"), ...pics()); }
+  for (const t of type === "method_statement" ? methodTables(obj) : raTables(obj, tpl)) { const w = t.widths ? t.widths.map(x => Math.round(x * TOTAL)) : columnWidths(t.headers, t.rows, TOTAL, 92); kids.push(h2(no++ + ". " + t.title), ...(t.flow ? flow() : []), table(w, [head(t.headers, w), ...t.rows.map(r => new TableRow({ cantSplit: true, children: r.map((v, i) => cell(body(v, (t.bullets || []).includes(i), t.keys.includes(i) ? { bold: true } : {}), w[i])) }))])); if (t.flow) kids.push(h2(no++ + ". Site drawing and photos"), ...pics()); }
   kids.push(h2(no++ + ". " + reg.title), table(rw, [head(reg.headers, rw), ...reg.rows.map(r => new TableRow({ cantSplit: type === "risk_assessment", children: r.map((v, i) => cell(body(v, reg.bullets.includes(i), i < 2 ? { bold: true } : {}), rw[i], { fill: reg.riskCols.includes(i) ? riskFill(v.join(" ")) : undefined })) }))]));
-  const sw = [6400, 4400, 4400, 4200, 3000];
+  const sw = small ? [4500, 3100, 3100, 2900, 2000] : [6400, 4400, 4400, 4200, 3000];
   const blank = r => new TableRow({ cantSplit: true, height: { value: 480, rule: "atLeast" }, children: r.map((v, i) => cell([para(v, { bold: i === 0, keepNext: true })], sw[i])) });
   kids.push(h2(no++ + ". Sign-off"), table(sw, [head(["", "Name", "Position", "Signature", "Date"], sw), ...signRows.map(blank)]));
-  if (type === "method_statement") kids.push(h2(no++ + ". Crew briefing record"), para("Signed by each crew member after the briefing and before the work starts.", { keepNext: true }), table(sw, [head(["Name", "Role", "Company", "Signature", "Date"], sw), ...Array.from({ length: 6 }, () => blank(["", "", "", "", ""]))]));
+  if (type === "method_statement" || tpl === "RA-02") kids.push(h2(no++ + ". Crew briefing record"), para("Signed by each crew member after the briefing and before the work starts.", { keepNext: true }), table(sw, [head(["Name", "Role", "Company", "Signature", "Date"], sw), ...Array.from({ length: 6 }, () => blank(["", "", "", "", ""]))]));
   }
   const hd = (size, before, after) => ({ run: { font, size, bold: true, color: accent }, paragraph: { spacing: { before, after }, keepNext: true } });
   return new Document({
     creator: "QHSE Expert AI", title: obj.title || "QHSE Document",
     styles: { default: { document: { run: { font, size: 16 } }, title: field ? hd(26, 0, 80) : hd(34, 0, 140), heading1: hd(26, 240, 100), heading2: field ? hd(19, 120, 50) : hd(22, 260, 100) } },
     numbering: { config: [{ reference: "dot", levels: [{ level: 0, format: LevelFormat.BULLET, text: "•", alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 200, hanging: 200 } } } }] }] },
-    sections: [{ properties: { page: field ? { size: { width: 11906, height: 16838 }, margin: { top: 600, right: 600, bottom: 650, left: 600, footer: 300 } } : { size: { width: 16838, height: 23811, orientation: PageOrientation.LANDSCAPE }, margin: { top: 700, right: 700, bottom: 700, left: 700, footer: 350 } } },
+    sections: [{ properties: { page: field ? { size: { width: 11906, height: 16838 }, margin: { top: 600, right: 600, bottom: 650, left: 600, footer: 300 } } : small ? { size: { width: 11906, height: 16838, orientation: PageOrientation.LANDSCAPE }, margin: { top: 620, right: 619, bottom: 620, left: 619, footer: 300 } } : { size: { width: 16838, height: 23811, orientation: PageOrientation.LANDSCAPE }, margin: { top: 700, right: 700, bottom: 700, left: 700, footer: 350 } } },
       footers: { default: new Footer({ children: [new Paragraph({ children: [new TextRun({ text: DRAFT_NOTE + "   Page ", size: 14, color: "666666", font }), new TextRun({ children: [PageNumber.CURRENT, " of ", PageNumber.TOTAL_PAGES], size: 14, color: "666666", font })] })] }) }, children: kids }]
   });
 }
 // The built-in PDF fonts only cover Western characters; replace the symbols they lack.
 const pdfText = t => String(t).replace(/[‘’]/g, "'").replace(/[“”]/g, '"').replace(/[–—]/g, "-").replace(/≥/g, ">=").replace(/≤/g, "<=").replace(/…/g, "...").replace(/[→›]/g, ">").replace(/₂/g, "2");
 export function buildPdf(jsPDF, autoTable, { type, obj, intake, accent = "1F4E79", images = [] }) {
-  const field = type === "method_statement" && obj.method_format === "MS-02", pdf = new jsPDF(field ? { unit: "mm", format: "a4", orientation: "portrait" } : { unit: "mm", format: "a3", orientation: "landscape" }), M = 10, W = pdf.internal.pageSize.getWidth() - M * 2, H = pdf.internal.pageSize.getHeight();
+  const field = type === "method_statement" && obj.method_format === "MS-02", tpl = raFormat(type, intake), small = compactRa(tpl), pdf = new jsPDF(field ? { unit: "mm", format: "a4", orientation: "portrait" } : small ? { unit: "mm", format: "a4", orientation: "landscape" } : { unit: "mm", format: "a3", orientation: "landscape" }), M = 10, W = pdf.internal.pageSize.getWidth() - M * 2, H = pdf.internal.pageSize.getHeight();
   const hex = h => [0, 2, 4].map(i => parseInt(h.slice(i, i + 2), 16)), rgb = hex(accent), soft = [232, 238, 245];
   let y = 16;
   pdf.setFont("helvetica", "bold"); pdf.setFontSize(16); pdf.setTextColor(...rgb);
@@ -166,7 +181,7 @@ export function buildPdf(jsPDF, autoTable, { type, obj, intake, accent = "1F4E79
   const join = (ls, b) => ls.map(t => pdfText(/^[-•]\s+/.test(t) ? "\u2022 " + t.replace(/^[-•]\s+/, "") : b && ls.length > 1 && !/^\d{1,2}[.)]\s/.test(t) && !isLabel(t) ? "\u2022 " + t : t)).join("\n");
   const base = { theme: "grid", margin: { left: M, right: M, top: 12, bottom: 14 }, styles: { font: "helvetica", fontSize: 7.5, cellPadding: 1.4, overflow: "linebreak", valign: "top", textColor: [30, 40, 48], lineColor: [170, 183, 196], lineWidth: 0.1 }, headStyles: { fillColor: rgb, textColor: [255, 255, 255], fontStyle: "bold" } };
   const add = o => { autoTable(pdf, { ...base, ...o, startY: y }); y = pdf.lastAutoTable.finalY + 8; };
-  const h = t => { if (y > H - 40) { pdf.addPage(); y = 16; } pdf.setFont("helvetica", "bold"); pdf.setFontSize(11); pdf.setTextColor(...rgb); pdf.text(t, M, y); y += 3; };
+  const h = t => { if (y > H - 48) { pdf.addPage(); y = 16; } pdf.setFont("helvetica", "bold"); pdf.setFontSize(11); pdf.setTextColor(...rgb); pdf.text(t, M, y); y += 3; };
   const key = w => ({ fontStyle: "bold", fillColor: soft, cellWidth: w });
   const pics = () => { if (!images.length) { if (y > H - 75) { pdf.addPage(); y = 16; } pdf.setDrawColor(170, 183, 196); pdf.rect(M, y, W, 55); pdf.setFont("helvetica", "normal"); pdf.setFontSize(7.5); pdf.setTextColor(110); pdf.text(SKETCH, M + 2, y + 5); y += 63; return; } for (const p of images) { const k = Math.min((field ? 90 : 190) / p.w, (field ? 55 : 105) / p.h), w = p.w * k, hh = p.h * k; if (y + hh > H - 16) { pdf.addPage(); y = 16; } pdf.addImage(p.dataUrl, "JPEG", M, y, w, hh); y += hh + 5; } y += 4; };
   const flow = () => { const f = flowRows(flowStages(obj)), gap = 7, bw = (W - gap * (f.per - 1)) / f.per; pdf.setFont("helvetica", "bold"); pdf.setFontSize(8);
@@ -182,18 +197,18 @@ export function buildPdf(jsPDF, autoTable, { type, obj, intake, accent = "1F4E79
     if (y > H - 78) { pdf.addPage(); y = 16; } h("4. Sign-off and crew briefing"); table({ head: [["", "Name", "Position", "Signature", "Date"]], body: signRows, styles: { ...st, minCellHeight: 7 }, columnStyles: Object.fromEntries([0.28, 0.24, 0.2, 0.18, 0.1].map((x, i) => [i, { cellWidth: x * W }])) }); table({ head: [["Crew member", "Signature", "Crew member", "Signature"]], body: Array.from({ length: 4 }, () => ["", "", "", ""]), styles: { ...st, minCellHeight: 7 } });
   } else {
   const dp = detailPairs(type, obj, intake), dr = []; for (let i = 0; i < dp.length; i += 2) dr.push([...dp[i], ...dp[i + 1]].map(pdfText));
-  add({ body: dr, columnStyles: { 0: key(42), 1: { cellWidth: W / 2 - 42 }, 2: key(42), 3: { cellWidth: W / 2 - 42 } } });
+  add({ body: dr, columnStyles: { 0: key(small ? 34 : 42), 1: { cellWidth: W / 2 - (small ? 34 : 42) }, 2: key(small ? 34 : 42), 3: { cellWidth: W / 2 - (small ? 34 : 42) } } });
   h(type === "risk_assessment" ? "1. Activity and basis of the assessment" : "1. Scope, method and organisation");
-  add({ body: basisRows(type, obj).map(([k, v]) => [k, join(v, true)]), columnStyles: { 0: key(48), 1: { cellWidth: W - 48 } } });
-  const reg = register(type, obj), w = columnWidths(reg.headers, reg.rows, W * 100, 150).map(x => x / 100);
+  add({ body: basisRows(type, obj, tpl).map(([k, v]) => [k, join(v, true)]), columnStyles: { 0: key(small ? 34 : 48), 1: { cellWidth: W - (small ? 34 : 48) } } });
+  const reg = register(type, obj, tpl), w = columnWidths(reg.headers, reg.rows, W * 100, 150).map(x => x / 100);
   let no = 2;
-  if (type === "method_statement") for (const t of methodTables(obj)) { const cw = t.widths ? t.widths.map(x => x * W) : columnWidths(t.headers, t.rows, W * 100, 150).map(x => x / 100); h(no++ + ". " + t.title); if (t.flow) { y += 1; flow(); } add({ head: [t.headers], body: t.rows.map(r => r.map((v, i) => join(v, (t.bullets || []).includes(i)))), rowPageBreak: "avoid", columnStyles: Object.fromEntries(cw.map((x, i) => [i, { cellWidth: x, ...(t.keys.includes(i) ? { fontStyle: "bold" } : {}) }])) }); if (t.flow) { h(no++ + ". Site drawing and photos"); pics(); } }
+  for (const t of type === "method_statement" ? methodTables(obj) : raTables(obj, tpl)) { const cw = t.widths ? t.widths.map(x => x * W) : columnWidths(t.headers, t.rows, W * 100, 150).map(x => x / 100); h(no++ + ". " + t.title); if (t.flow) { y += 1; flow(); } add({ head: [t.headers], body: t.rows.map(r => r.map((v, i) => join(v, (t.bullets || []).includes(i)))), rowPageBreak: "avoid", columnStyles: Object.fromEntries(cw.map((x, i) => [i, { cellWidth: x, ...(t.keys.includes(i) ? { fontStyle: "bold" } : {}) }])) }); if (t.flow) { h(no++ + ". Site drawing and photos"); pics(); } }
   h(no++ + ". " + reg.title);
   add({ head: [reg.headers], body: reg.rows.map(r => r.map((v, i) => join(v, reg.bullets.includes(i)))), styles: { ...base.styles, fontSize: 7 }, columnStyles: Object.fromEntries(w.map((x, i) => [i, { cellWidth: x, ...(i < 2 ? { fontStyle: "bold" } : {}) }])), rowPageBreak: type === "risk_assessment" ? "avoid" : "auto", showHead: "everyPage",
     didParseCell: d => { if (d.section === "body" && reg.riskCols.includes(d.column.index)) { const f = riskFill(String(d.cell.raw)); if (f) d.cell.styles.fillColor = hex(f); } } });
   const sign = (head, rows) => { if (y > H - 60) { pdf.addPage(); y = 16; } add({ head: [head], body: rows, styles: { ...base.styles, minCellHeight: 9 }, columnStyles: Object.fromEntries([0.28, 0.2, 0.2, 0.19, 0.13].map((x, i) => [i, { cellWidth: x * W }])) }); };
   if (y > H - 68) { pdf.addPage(); y = 16; } h(no++ + ". Sign-off"); sign(["", "Name", "Position", "Signature", "Date"], signRows);
-  if (type === "method_statement") { if (y > H - 85) { pdf.addPage(); y = 16; } h(no++ + ". Crew briefing record"); sign(["Name", "Role", "Company", "Signature", "Date"], Array.from({ length: 6 }, () => ["", "", "", "", ""])); }
+  if (type === "method_statement" || tpl === "RA-02") { if (y > H - 85) { pdf.addPage(); y = 16; } h(no++ + ". Crew briefing record"); sign(["Name", "Role", "Company", "Signature", "Date"], Array.from({ length: 6 }, () => ["", "", "", "", ""])); }
   }
   const n = pdf.getNumberOfPages(); for (let i = 1; i <= n; i++) { pdf.setPage(i); pdf.setFont("helvetica", "normal"); pdf.setFontSize(6.5); pdf.setTextColor(100); pdf.text(pdf.splitTextToSize(pdfText(DRAFT_NOTE), W - 22), M, H - 7); pdf.text("Page " + i + " of " + n, M + W, H - 6, { align: "right" }); }
   return pdf;
