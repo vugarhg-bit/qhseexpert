@@ -138,3 +138,4 @@ body:not([data-page=training]) #training .tfull,body[data-page=training] #traini
 #svc .offer{position:static;align-self:flex-start;margin:18px 24px -8px}
 @media(max-width:700px){#svc .offer{margin:16px 20px -6px}}
 @media(min-width:1001px) and (max-width:1280px){.h3d .htop{max-width:42%!important}.h3d h1{font-size:40px!important}.h3d .cta{flex-direction:column;align-items:flex-start!important}}
+.tcard b{font:inherit;display:block}
