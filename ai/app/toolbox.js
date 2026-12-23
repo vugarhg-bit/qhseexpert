@@ -1,24 +1,25 @@
 // Toolbox Talk: form, on-screen talk card and Word / PDF export (A4, 1 to 2 pages and the attendance list).
 import { TB_FOCUS, TB_REASON, TB_TODAY, TB_LANG, TB_WORDS } from "./toolbox-core.js?v=2";
-import { TB_TOPICS } from "./toolbox-topics.js";
+import { TB_TOPICS } from "./toolbox-topics.js?v=2";
 const S = v => v === null || v === undefined ? "" : Array.isArray(v) ? v.map(S).join("\n") : typeof v === "object" ? Object.values(v).map(S).join(" ") : String(v), arr = v => Array.isArray(v) ? v.filter(x => S(x).trim()) : S(v).trim() ? [S(v)] : [];
 const esc = t => S(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const words = o => TB_WORDS[o?.talk_language] || TB_WORDS.en;
 export function initToolboxForm(root, works) {
   const q = s => root.querySelector(s), chips = (box, g, map) => q(box).innerHTML = Object.entries(map).map(([k, v]) => `<label class="chip"><input type="checkbox" data-tb="${g}" value="${k}"><span>${esc(v[0])}</span></label>`).join("");
-  q("#tb-work").innerHTML = '<option value="">Choose the type of work</option>' + works.map(([g, l]) => `<optgroup label="${esc(g)}">` + l.map(([id, n]) => `<option value="${id}">${esc(n)}</option>`).join("") + "</optgroup>").join("");
-  q("#tb-topic").innerHTML = '<option value="">Choose the topic</option>' + Object.entries(TB_TOPICS).map(([g, l]) => `<optgroup label="${esc(g)}">` + l.map(([id, n]) => `<option value="${id}">${esc(n)}</option>`).join("") + "</optgroup>").join("");
+  // The search shortens the lists; a single hit is chosen at once and a chosen entry never disappears.
+  const lists = { work: ["Choose the type of work", works], topic: ["Choose the topic", Object.entries(TB_TOPICS)] };
+  const fill = () => { const t = q("#tb-find").value.toLowerCase().split(/\s+/).filter(Boolean); for (const [k, [first, groups]] of Object.entries(lists)) { const e = q("#tb-" + k), keep = e.value; let n = 0, one = ""; e.innerHTML = `<option value="">${first}</option>` + groups.map(([g, l]) => { const hit = l.filter(([id, x]) => { const s = (x + " " + g + " " + id.replace(/_/g, " ")).toLowerCase(), ok = t.every(w => s.includes(w)); if (ok) { n++; one = id; } return ok || id === keep; }); return hit.length ? `<optgroup label="${esc(g)}">` + hit.map(([id, x]) => `<option value="${id}">${esc(x)}</option>`).join("") + "</optgroup>" : ""; }).join(""); e.value = t.length && n === 1 ? one : keep; if (q("#tb-kind").value === k) q("#tb-found").textContent = t.length ? n + (n === 1 ? " entry found and chosen" : " entries found; open the list below") : ""; } };
   q("#tb-reason").innerHTML = Object.entries(TB_REASON).map(([k, v]) => `<option value="${k}">${v}</option>`).join("");
   q("#tb-language").innerHTML = Object.entries(TB_LANG).map(([k, v]) => `<option value="${k}">${v}${k === "en" ? "" : " (Pro)"}</option>`).join("");
   chips("#tb-focus", "focus", TB_FOCUS); chips("#tb-today", "today", TB_TODAY);
-  const sync = () => { const k = q("#tb-kind").value; for (const x of ["work", "topic", "own"]) q("#tb-" + x + "-field").classList.toggle("hidden", x !== k); q("#tb-focus-field").classList.toggle("hidden", k === "topic"); q("#tb-event-field").classList.toggle("hidden", q("#tb-reason").value !== "incident"); };
-  q("#tb-kind").onchange = sync; q("#tb-reason").onchange = sync; sync();
+  const sync = () => { const k = q("#tb-kind").value; fill(); q("#tb-find-field").classList.toggle("hidden", k === "own"); q("#tb-minutes-field").classList.toggle("hidden", k === "topic"); for (const x of ["work", "topic", "own"]) q("#tb-" + x + "-field").classList.toggle("hidden", x !== k); q("#tb-focus-field").classList.toggle("hidden", k === "topic"); q("#tb-event-field").classList.toggle("hidden", q("#tb-reason").value !== "incident"); };
+  q("#tb-kind").onchange = sync; q("#tb-reason").onchange = sync; q("#tb-find").oninput = fill; sync();
 }
 export function collectToolbox(root) {
   const v = s => root.querySelector(s).value.trim(), l = g => [...root.querySelectorAll(`[data-tb="${g}"]:checked`)].map(e => e.value).join("; "), kind = v("#tb-kind"), pick = root.querySelector("#tb-" + kind), name = kind === "own" ? v("#tb-own") : pick.value ? pick.selectedOptions[0].textContent : "";
   if (!name) throw Error(kind === "work" ? "Choose the type of work." : kind === "topic" ? "Choose the topic." : "Write the topic of the talk.");
   const reason = v("#tb-reason"), event = v("#tb-event"); if (reason === "incident" && event.length < 20) throw Error("Write in one or two sentences what happened, without names.");
-  return { task: name, library_id: kind === "work" ? v("#tb-work") : "", tb_topic: kind === "topic" ? v("#tb-topic") : "", tb_own_topic: kind === "own" ? name : "", tb_reason: reason, tb_event: reason === "incident" ? event : "", tb_minutes: v("#tb-minutes"), tb_crew: v("#tb-crew"), tb_language: v("#tb-language"), tb_focus: kind === "topic" ? "" : l("focus"), tb_today: l("today"), tb_notes: v("#tb-notes"), project: v("#tb-project"), location: v("#tb-site") };
+  return { task: name, library_id: kind === "work" ? v("#tb-work") : "", tb_topic: kind === "topic" ? v("#tb-topic") : "", tb_own_topic: kind === "own" ? name : "", tb_reason: reason, tb_event: reason === "incident" ? event : "", tb_minutes: kind === "topic" ? "10" : v("#tb-minutes"), tb_crew: v("#tb-crew"), tb_language: v("#tb-language"), tb_focus: kind === "topic" ? "" : l("focus"), tb_today: l("today"), tb_notes: v("#tb-notes"), project: v("#tb-project"), location: v("#tb-site") };
 }
 // The talk as plain sections; the screen, Word and PDF all use this one list.
 export function talkParts(o, intake) {

@@ -119,11 +119,12 @@ label.chip.consent{border-radius:12px;align-items:flex-start;font-weight:400;pad
 <div id="toolbox-intake" class="hidden">
 <div class="quick panel2"><h3>Toolbox talk: a short talk for the crew before the work</h3><p class="muted small">You get a page to read aloud, the main dangers, questions with answers and an attendance list to sign. Free and Standard: built from our own reviewed library, in English. Pro: Claude writes the talk for your site, also on your own topic and in Russian, Azerbaijani or Turkish. One talk counts as one document of your plan.</p>
 <div class="two"><div class="field"><label>The talk is about</label><select id="tb-kind"><option value="work">A type of work</option><option value="topic">A general safety topic</option><option value="own">My own topic (Pro)</option></select></div>
+<div class="field" id="tb-find-field"><label>Find in the list</label><input id="tb-find" type="search" placeholder="e.g. ladder, gas, crane"><div class="file-note"><span id="tb-found"></span></div></div>
 <div class="field" id="tb-work-field"><label>Type of work *</label><select id="tb-work"></select></div>
 <div class="field hidden" id="tb-topic-field"><label>Topic *</label><select id="tb-topic"></select></div>
 <div class="field hidden" id="tb-own-field"><label>Your topic *</label><input id="tb-own" maxlength="300" placeholder="e.g. Safe work next to the new conveyor"></div>
 <div class="field"><label>Why now</label><select id="tb-reason"></select></div>
-<div class="field"><label>Length</label><select id="tb-minutes"><option value="5">5 minutes: 3 dangers</option><option value="10" selected>10 minutes: 4 dangers</option><option value="15">15 minutes: 6 dangers</option></select></div>
+<div class="field" id="tb-minutes-field"><label>Length</label><select id="tb-minutes"><option value="5">5 minutes: 3 dangers</option><option value="10" selected>10 minutes: 4 dangers</option><option value="15">15 minutes: 6 dangers</option></select></div>
 <div class="field"><label>Lines in the attendance list</label><select id="tb-crew"><option>10</option><option>20</option><option>30</option></select></div>
 <div class="field"><label>Language of the talk</label><select id="tb-language"></select></div></div>
 <div class="field hidden" id="tb-event-field"><label>What happened? * (no names)</label><textarea id="tb-event" rows="3" maxlength="1500" placeholder="e.g. A spanner fell from the platform and landed two metres from a fitter. Nobody was hurt."></textarea></div>
@@ -159,7 +160,7 @@ import { initAuditForm, collectAudit, refreshAudit, buildAuditDocx, buildAuditXl
 import { initAssessForm, collectAssess, refreshAssessment, renderAssessment, buildAssessDocx, buildAssessXlsx, buildAssessPdf, verdictOptions, assessTool, assessNewRow } from "./assess.js?v=4";
 import { initReviewForm, collectReview, refreshReview, renderReview, buildReviewDocx, buildReviewXlsx, buildReviewPdf, statusOptions, reviewTool, reviewNewRow } from "./review.js?v=3";
 import { buildDocx, buildPdf, methodClientRows, rebalanceEqualColumns } from "./export-layout.js?v=7";
-import { initToolboxForm, collectToolbox, renderToolbox, buildToolboxDocx, buildToolboxPdf } from "./toolbox.js?v=3";
+import { initToolboxForm, collectToolbox, renderToolbox, buildToolboxDocx, buildToolboxPdf } from "./toolbox.js?v=4";
 import { MS_STAGES, MS_ONLY, MS_DATA } from "./ms-stages.js?v=4";
 const API_BASE="https://qhseexpert-ai-api.vugarhg.workers.dev";
 const $=id=>document.getElementById(id);let supabase=null,authMode="signin",docType="risk_assessment",orgId=null,currentDoc=null,currentContent=null,customTemplate=null,customTemplateBuffer=null,customPdfTemplateBuffer=null,customTemplateId=null,customTemplateAnalysis=null,currentIntake={};
