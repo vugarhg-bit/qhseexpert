@@ -79,18 +79,21 @@ export const reviewRaSchema = row => obj({
   missing_hazards: { type: "array", items: row }
 });
 export const reviewRaPrompt = " REVIEW TASK: you are an independent senior risk assessor who did not write this register. Read all rows as one document in the order of the work steps. Look for: a control that is itself dangerous or cannot work in that step; controls in different rows that contradict each other or the state of the plant; a control that comes after the hazard; a fatal hazard controlled only by training, supervision or PPE; severity lowered without a reason; a rating that does not fit the described consequence; the same hazard twice in one step; a fatal hazard of this work that is missing. " + ERROR_CLASSES
-  + " Return only real errors; empty lists are a correct answer. replace_controls: the full corrected list for the row, each control starting with its type (Elimination:, Substitution:, Engineering:, Administrative:, PPE:). delete_row: only for a true duplicate or a hazard that cannot occur. missing_hazards: not more than 4 full rows, with work_step as the exact step text. Never invent site facts.";
-export const reviewRaInput = (doc, facts, hints) => JSON.stringify({ supplied_facts: facts, automatic_warnings: hints, steps: list(doc.work_steps).map(x => x.step), rows: list(doc.hazard_scenarios).map((r, i) => ({ row: i + 1, step: r.work_step, category: r.hazard_category, source: r.hazard_source, what_happens: r.exposure_mechanism, consequences: r.potential_consequences, initial: r.initial_risk, controls: r.additional_controls, residual: r.residual_risk })) });
+  + " Return only real errors; empty lists are a correct answer. replace_controls: the full corrected list for the row, each control starting with its type (Elimination:, Substitution:, Engineering:, Administrative:, PPE:). delete_row: only for a true duplicate or a hazard that cannot occur; never for a row with locked true, which is a reviewed fatal hazard. missing_hazards: not more than 4 full rows, with work_step as the exact step text. Never invent site facts.";
+export const reviewRaInput = (doc, facts, hints) => JSON.stringify({ supplied_facts: facts, automatic_warnings: hints, steps: list(doc.work_steps).map(x => x.step), rows: list(doc.hazard_scenarios).map((r, i) => ({ row: i + 1, ...(r._fatal ? { locked: true } : {}), step: r.work_step, category: r.hazard_category, source: r.hazard_source, what_happens: r.exposure_mechanism, consequences: r.potential_consequences, initial: r.initial_risk, controls: r.additional_controls, residual: r.residual_risk })) });
 export function applyRaReview(doc, review) {
-  const rows = list(doc.hazard_scenarios), drop = new Set(), done = [], steps = list(doc.work_steps).map(x => x.step);
+  const rows = list(doc.hazard_scenarios), drop = new Set(), done = [], kept = [], steps = list(doc.work_steps).map(x => x.step);
   for (const f of list(review?.findings)) {
     const r = rows[f.row - 1]; if (!r) continue;
     if (f.change === "replace_controls" && list(f.controls).filter(x => str(x).length > 8).length >= 2) { r.additional_controls = f.controls.filter(x => str(x)); done.push(f); }
+    // A fatal hazard of the reviewed library is not deleted; the doubt is shown to the user.
+    if (f.change === "delete_row" && r._fatal) { kept.push("Second reading on a reviewed fatal hazard (" + str(r.hazard_source).slice(0, 100) + "): " + str(f.problem)); continue; }
     if (f.change === "delete_row" && rows.filter((x, i) => x.work_step === r.work_step && !drop.has(i)).length > 3) { drop.add(f.row - 1); done.push(f); }
   }
   doc.hazard_scenarios = rows.filter((_, i) => !drop.has(i));
   for (const r of list(review?.missing_hazards).slice(0, 4)) if (steps.includes(r.work_step) && str(r.hazard_source) && list(r.additional_controls).length) { doc.hazard_scenarios.push(r); done.push({ severity: "major", problem: "Missing hazard: " + r.hazard_source, change: "add_row" }); }
   doc.hazard_scenarios.sort((a, b) => steps.indexOf(a.work_step) - steps.indexOf(b.work_step));
+  done.kept = kept;
   return done;
 }
 
@@ -212,12 +215,6 @@ export function fixRatings(doc, band) {
   }
   return n;
 }
-// Fatal hazards from the reviewed library that the written register does not cover in that step.
-export function missingFatal(rows, libraryRows) {
-  const key = r => String(r.hazard_category || "").toLowerCase().replace(/^[^-]*-\s*/, "").split(/[^a-z]+/).filter(w => w.length > 4), all = r => (r.hazard_category + " " + r.hazard_source + " " + r.exposure_mechanism).toLowerCase();
-  return libraryRows.filter(l => Number(l.initial_severity) >= 5 && !rows.some(r => r.work_step === l.work_step && key(l).some(w => all(r).includes(w.slice(0, 6)))));
-}
-
 // ---- Clean text ----
 const FIELD = { job_data: "the job data table", technical_requirements: "the table of limits", equipment_schedule: "the equipment table", work_sequence: "the work method", missing_information: "the open points", hazard_scenarios: "the hazard register", additional_controls: "the additional controls", existing_controls: "the existing controls", job_values: "the job data table", responsible_role: "the responsible person", hold_points: "the hold points", confirmed_project_facts: "the supplied facts" };
 const DISCLAIMER = /(BP publicly|publicly (described|available)[^.]{0,60}principles|no BP|BP approval|BP\/NEBOSH|NEBOSH suitable|no certification is claimed|wording not quoted|IOGP Life-Saving Rules and Process Safety Fundamentals\)\.?$|not approved, certified)/i;

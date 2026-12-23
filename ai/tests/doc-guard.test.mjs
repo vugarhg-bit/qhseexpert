@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { checkOrder, checkText, applyMsReview, applyRaReview, cleanText, tidyDocument, checkFacts, fixRatings, missingFatal, readPlan } from "../../functions/api/ai/doc-guard.js";
+import { checkOrder, checkText, applyMsReview, applyRaReview, cleanText, tidyDocument, checkFacts, fixRatings, readPlan } from "../../functions/api/ai/doc-guard.js";
 const st = (...a) => a.map(x => ({ step: "s", method: x.map((t, i) => (i + 1) + ". " + t).join("\n") })), ids = (s, c) => checkOrder(s, c).map(x => x.id);
 
 test("dangerous order of work is found", () => {
@@ -46,8 +46,6 @@ test("risk register: corrections, fatal hazards from the library and honest seve
   applyRaReview(d, { findings: [{ row: 1, severity: "major", problem: "p", change: "replace_controls", controls: ["Engineering: load cell on the hook", "Administrative: closed area"] }, { row: 2, severity: "minor", problem: "duplicate", change: "delete_row", controls: [] }, { row: 3, severity: "minor", problem: "duplicate", change: "delete_row", controls: [] }], missing_hazards: [] });
   assert.equal(d.hazard_scenarios.length, 3); assert.match(d.hazard_scenarios[0].additional_controls[0], /load cell/);
   assert.equal(fixRatings(d, v => v > 4 ? "Medium" : "Low"), 2); assert.equal(d.hazard_scenarios[1].residual_risk, "L1 x S5 = 5 (Medium) — proposed");
-  const lib = [row(), row({ hazard_category: "Energy - electricity", hazard_source: "Overhead line", exposure_mechanism: "contact" })];
-  assert.deepEqual(missingFatal(d.hazard_scenarios, lib).map(x => x.hazard_source), ["Overhead line"]);
 });
 test("text for the client has no field names, disclaimers or doubled words", () => {
   assert.equal(cleanText("Values are in job_data and the the limit limit stays"), "Values are in the job data table and the limit stays");

@@ -4,7 +4,8 @@ import { checkWork, SPECIALIST } from "./work-match.js";
 import { getMsLibrary, pickMsTemplate, templateFromMaster, buildMsDocument, finaliseMs, stageOf } from "./ms-library.js";
 import { standardsInEquipment } from "./method-equipment.js";
 import { lockStage, lockLimits, newValues } from "./work-state.js";
-import { LOCKED_ACTIONS, lockPrompt, actionsOf, methodOf, lockHold, PLAN_SCHEMA, planPrompt, readPlan, planNote, WRITING, REVIEW_MS_SCHEMA, reviewMsPrompt, reviewMsInput, applyMsReview, reviewRaSchema, reviewRaPrompt, reviewRaInput, applyRaReview, checkDocument, checkFacts, tidyDocument, fixRatings, missingFatal, standardsBase } from "./doc-guard.js";
+import { LOCKED_ACTIONS, lockPrompt, actionsOf, methodOf, lockHold, PLAN_SCHEMA, planPrompt, readPlan, planNote, WRITING, REVIEW_MS_SCHEMA, reviewMsPrompt, reviewMsInput, applyMsReview, reviewRaSchema, reviewRaPrompt, reviewRaInput, applyRaReview, checkDocument, checkFacts, tidyDocument, fixRatings, standardsBase } from "./doc-guard.js";
+import { FAMILIES, fatalHazards, lockRaPrompt, lockRegister, unmark } from "./ra-lock.js";
 import { getAuditLibrary, buildAudit, auditChunks, standardsOf } from "./audit-library.js";
 import { reviewDocument, REVIEW_MAX_BODY, PRO_ONLY } from "./review.js";
 import { buildAssessment } from "./assess-library.js";
@@ -379,11 +380,16 @@ export async function onRequestPost({ request, env }) {
       guard.plan = plan ? "agreed" : "failed"; return plan;
     };
     let first = null, generationMode = "single", codeSteps = 0;
+    // Fatal hazards of this work from the reviewed library; they and their main controls stay in every register.
+    const fatal = type === "risk_assessment" && master && stepList.length >= 2 ? fatalHazards(master, stepList) : null, ratingBand = (v, k = 5) => k === 3 ? (v <= 2 ? "Low" : v <= 4 ? "Medium" : "High") : v <= 4 ? "Low" : v <= 9 ? "Medium" : v <= 16 ? "High" : "Intolerable";
+    const matrixSize = /^Simple 3x3/i.test(str(safeIntake.risk_matrix)) ? 3 : !str(safeIntake.risk_matrix) || /^Standard 5x5/i.test(str(safeIntake.risk_matrix)) ? 5 : 0;
     // Code-only path: when the library covers every step, the whole document is assembled without a model call.
     if (master && type === "risk_assessment" && !useClaude && stepList.length >= 2 && stepList.length <= 12) {
       const usedHz = new Set(); const libRows = stepList.map((st, i) => assembleStep(master, st, usedHz, { i, n: stepList.length }));
       if (libRows.every(r => r && r.length >= 3)) {
-        const rows = libRows.flat();
+        const draft = { hazard_scenarios: libRows.flat() };
+        lockRegister(draft, fatal.rows, stepList, { size: matrixSize });
+        const rows = unmark(draft).hazard_scenarios;
         rows.push(...conditionRows(master, safeIntake, stepList, rows));
         rows.sort((a, b) => stepList.indexOf(a.work_step) - stepList.indexOf(b.work_step));
         const doc = buildGeneral(master, safeIntake, stepList);
@@ -404,7 +410,7 @@ export async function onRequestPost({ request, env }) {
       const genSchema = JSON.parse(JSON.stringify(schema));
       delete genSchema.properties.hazard_scenarios;
       genSchema.required = genSchema.required.filter(k => k !== "hazard_scenarios");
-      const hazSchema = { type:"object", additionalProperties:false, required:["hazard_scenarios"], properties:{ hazard_scenarios: schema.properties.hazard_scenarios } };
+      const hazSchema = { type:"object", additionalProperties:false, required:["hazard_scenarios"], properties:{ hazard_scenarios: fatal ? { ...schema.properties.hazard_scenarios, items: { ...schema.properties.hazard_scenarios.items, required: [...schema.properties.hazard_scenarios.items.required, "reviewed"], properties: { ...schema.properties.hazard_scenarios.items.properties, reviewed: { type:"integer" } } } } : schema.properties.hazard_scenarios } };
       const genSystem = systemPrompt + " PART TASK: produce every field EXCEPT hazard_scenarios (the hazard register is generated separately, one work step at a time). Return work_steps exactly as the supplied steps, in order." + (master ? " REFERENCE BASE (learn from it, do not be limited by it; your own professional judgement leads and should exceed it): the following expert-reviewed lists cover ppe_schedule, competence_and_training, emergency_arrangements, life_saving_rules_screen, process_safety_considerations, simops_interfaces, environmental_controls and stop_work_triggers; adapt them to the supplied facts, drop items that clearly do not apply, add what the conditions require, keep the wording professional, and mark anything not supplied by the client as Proposed or to be confirmed: " + masterForGeneral(master) : "");
       const PRO_LEAD = " PAID-TIER STANDARD: you are the lead QHSE professional on this document. Write at the level of a chartered safety practitioner with 20+ years of oil, gas, construction and industrial experience, clearly beyond a generic template: make every hazard, control, owner and hold point specific to this step, equipment, location, crew and conditions supplied; use measurable controls (distances, limits, ratings, frequencies, acceptance criteria) where the facts allow, name the governing standards or regulations where you are sure of them (e.g. ISO 45001, IOGP, OSHA, relevant EN/IEC/API), identify credible interfaces and failure modes a checklist would miss, and ensure the hierarchy of controls is applied honestly (elimination and engineering before administrative and PPE). Never invent client facts; mark unknowns as Proposed or to be confirmed.";
       const REF_NOTE = " REFERENCE ONLY: the expert base below is a baseline of reviewed content. Learn from it where useful, but do not copy it or limit yourself to it: your own judgement leads, improve on it, and omit anything that does not fit.";
@@ -412,7 +418,7 @@ export async function onRequestPost({ request, env }) {
       const usedPro = new Set(), plan = await agreePlan("risk assessment", str(safeIntake.library_id) ? pickMsTemplate(await getMsLibrary(env), safeIntake) : null);
       const [g, ...parts] = await Promise.all([
         callModel(genSystem + planNote(plan), userInput, genSchema, { claudeMax: 9000, wMax: 9000 }).catch(e => ({ outputText: "" })),
-        ...stepList.map((st, i) => { const rows = assembleStep(master, st, usedPro, { i, n: stepList.length }); const libFallback = () => { if (rows && rows.length >= 3) { codeSteps++; return { outputText: JSON.stringify({ hazard_scenarios: rows }) }; } return { outputText: "" }; }; return callModel(stepSystem + planNote(plan, i), JSON.stringify({ work_step: st, all_steps: stepList, confirmed_project_facts: safeIntake, selected_template_contract: templateContract }), hazSchema, { claudeMax: 6000, wMax: 7000 }).then(r => (r && r.outputText) ? r : libFallback()).catch(() => libFallback()); })
+        ...stepList.map((st, i) => { const rows = assembleStep(master, st, usedPro, { i, n: stepList.length }); const libFallback = () => { if (rows && rows.length >= 3) { codeSteps++; return { outputText: JSON.stringify({ hazard_scenarios: rows }) }; } return { outputText: "" }; }; return callModel(stepSystem + (fatal ? lockRaPrompt(fatal.rows.filter(h => h.step === st)) : "") + planNote(plan, i), JSON.stringify({ work_step: st, all_steps: stepList, confirmed_project_facts: safeIntake, selected_template_contract: templateContract }), hazSchema, { claudeMax: 6000, wMax: 7000 }).then(r => (r && r.outputText) ? r : libFallback()).catch(() => libFallback()); })
       ]);
       if (g && g.outputText) {
         try {
@@ -729,7 +735,9 @@ export async function onRequestPost({ request, env }) {
       const steps = stepList, band = v => v <= 4 ? "Low" : v <= 9 ? "Medium" : v <= 16 ? "High" : "Intolerable", written = useClaude && first.model !== "QHSE Expert library (rule-based)";
       const ms = type === "method_statement", rowSchema = ms ? null : schema.properties.hazard_scenarios.items;
       if (written) tidyDocument(type, document, safeIntake);
-      if (written && !ms && master) { const used = new Set(), lib = steps.flatMap((st, i) => assembleStep(master, st, used, { i, n: steps.length }) || []), add = missingFatal(document.hazard_scenarios || [], lib); if (add.length) { document.hazard_scenarios.push(...add); document.hazard_scenarios.sort((a, b) => steps.indexOf(a.work_step) - steps.indexOf(b.work_step)); guard.added_fatal = add.length; } }
+      const restored = { added: new Set(), controls: 0, weak: 0, severity: 0 };
+      const lock = () => { if (!written || !fatal) return; const l = lockRegister(document, fatal.rows, steps, { size: matrixSize, band: v => ratingBand(v, matrixSize || 5) }); l.added.forEach(x => restored.added.add(x)); for (const k of ["controls", "weak", "severity"]) restored[k] += l[k]; };
+      lock();
       // The reviewed limits stay in the document with their own numbers.
       if (written && ms && msTemplate?.limits) { const l = lockLimits(document.technical_requirements, msTemplate.limits); document.technical_requirements = l.rows; guard.limits = l.done; }
       let found = checkDocument(type, document, safeIntake), lastCritical = false;
@@ -740,7 +748,7 @@ export async function onRequestPost({ request, env }) {
         let rv = null; try { rv = JSON.parse(out); } catch { /* handled below */ }
         if (!rv) { if (pass === 1) guard.review = "failed"; break; }
         const backup = JSON.stringify(document), done = (ms ? applyMsReview : applyRaReview)(document, rv);
-        cleanDocument(document); tidyDocument(type, document, safeIntake);
+        lock(); cleanDocument(document); tidyDocument(type, document, safeIntake);
         const after = checkDocument(type, document, safeIntake);
         // A correction that creates a new critical error or breaks the document is not accepted.
         if (validate(document).length > issues.length || after.filter(x => x.severity === "critical").length > found.filter(x => x.severity === "critical").length) { document = JSON.parse(backup); guard.review = "rejected_" + pass; break; }
@@ -759,13 +767,21 @@ export async function onRequestPost({ request, env }) {
       if (!ms && written) for (const r of document.hazard_scenarios || []) { const safe = (r.additional_controls || []).filter(c => !checkDocument(type, { hazard_scenarios: [{ additional_controls: [c] }] }).some(x => x.severity === "critical")); if (safe.length && safe.length < r.additional_controls.length) { guard.removed_controls = (guard.removed_controls || 0) + r.additional_controls.length - safe.length; r.additional_controls = safe; } }
       if (guard.replaced_stages.length || guard.removed_controls) found = checkDocument(type, document, safeIntake);
       if (written && !ms) guard.ratings_corrected = fixRatings(document, band);
+      if (written && fatal) {
+        // Dangers that the user named in the form are checked once more after the second reading.
+        const extraRows = conditionRows(master, safeIntake, steps, document.hazard_scenarios); if (extraRows.length) { document.hazard_scenarios.push(...extraRows); cleanDocument(document); }
+        lock();
+        guard.fatal = { hazards: fatal.rows.length, added: [...restored.added], controls: restored.controls, softened: restored.weak, severity: restored.severity, outside: fatal.outside.length };
+        if (restored.added.size) guard.warnings.push("Fatal hazards that AI left out were put back from the reviewed library. Adapt them to the site: " + [...restored.added].slice(0, 8).join("; "));
+        if (fatal.outside.length) guard.warnings.push("Your steps do not show these parts of the work. Add the step if it belongs to the job: " + [...new Set(fatal.outside.map(h => h.work_step))].slice(0, 6).join("; "));
+      }
       // The user's own order of stages is compared with the reviewed one.
       if (ms && msTemplate && msDraft) { let top = -1, last = ""; steps.forEach((st, i) => { const k = stageOf(msTemplate, msDraft.work_sequence[i]?.method); if (k < 0) return; if (k < top) found.push({ severity: "major", problem: "Order of stages: \"" + st + "\" stands after \"" + last + "\", but the reviewed order is the other way round" }); else { top = k; last = st; } }); }
       const notes = [...new Set(guard.warnings)].concat(found.filter(x => x.severity !== "minor").map(x => "CHECK BEFORE USE. " + x.problem));
       // Everything the model added to the reviewed order is listed for the person who checks the document.
       const extra = (document.work_sequence || []).map((s, i) => [i + 1, (s._trace || []).map((t, n) => t.base ? 0 : n + 1).filter(Boolean)]).filter(x => x[1].length);
       if (extra.length) notes.push("Actions written by AI in addition to the reviewed order of work. Read these first: " + extra.map(([i, a]) => "stage " + i + ": " + a.join(", ")).join("; "));
-      if (written) { const known = JSON.stringify([safeIntake, msTemplate, master]) + standardsInEquipment, text = ms ? JSON.stringify([document.activity_summary, (document.work_sequence || []).map(x => [x.method, x.acceptance]), document.technical_requirements]) : JSON.stringify((document.hazard_scenarios || []).map(x => x.additional_controls)), odd = newValues(text, known); guard.new_values = odd.length; if (odd.length) notes.push("These values come from AI, not from your data or the reviewed template. Confirm each one or replace it: " + odd.slice(0, 20).join("; ")); }
+      if (written) { const known = JSON.stringify([safeIntake, msTemplate, master, fatal ? FAMILIES.map(f => f[2].map(c => c[1])) : null]) + standardsInEquipment, text = ms ? JSON.stringify([document.activity_summary, (document.work_sequence || []).map(x => [x.method, x.acceptance]), document.technical_requirements]) : JSON.stringify((document.hazard_scenarios || []).map(x => x.additional_controls)), odd = newValues(text, known); guard.new_values = odd.length; if (odd.length) notes.push("These values come from AI, not from your data or the reviewed template. Confirm each one or replace it: " + odd.slice(0, 20).join("; ")); }
       if (written && !/^done/.test(guard.review)) notes.push("CHECK BEFORE USE. The automatic second reading was not completed. Read all stages in order and look for contradictions");
       else if (lastCritical && guard.review === "done_2") notes.push("CHECK BEFORE USE. The second reading corrected critical points until its last pass. Read the order of work with special care");
       if (written || (!master && !msTemplate)) { const lib = await getMsLibrary(env).catch(() => null); notes.push(...checkFacts(document, safeIntake, [...standardsBase(JSON.stringify(Object.values(lib || {}).map(t => [t.standards, t.limits]))), ...standardsBase(standardsInEquipment), ...standardsBase(JSON.stringify(master?.references || []))])); }
@@ -775,6 +791,7 @@ export async function onRequestPost({ request, env }) {
       const note = "There is no reviewed template for this type of work. The text was drafted by AI from your task and steps only: a person who knows this work must check every line before use";
       document.missing_information = [note, ...(SPECIALIST.test(str(safeIntake.task) + " " + str(safeIntake.work_steps)) ? ["This work needs a licensed specialist and its own approved plan; this draft does not replace them"] : []), ...(document.missing_information || [])];
     }
+    unmark(document);
     for (const x of document.work_sequence || []) { delete x._trace; delete x._reviewed; }
     if (type === "method_statement") finaliseMs(document, templateId, safeIntake);
     if (issues.length) return json({ status:"incomplete", quality_issues:[...new Set(issues)], document, message:"The generated content did not pass the completeness gate. Do not issue it; resolve the flagged sections and regenerate or review them." });
