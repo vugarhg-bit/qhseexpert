@@ -215,6 +215,12 @@ export async function onRequestPost({ request, env }) {
       const questions = gaps.map(key => ({ field: key, question: (labels[key] || key) + " — please provide the actual information, or state 'not confirmed'." }));
       return json({ status: "needs_clarification", missing_fields: gaps, questions, message: "The information is not yet sufficient for a responsible document draft. Please answer the questions; unknown site facts will not be assumed." });
     }
+    // Steps: numbers and repeated lines are taken out; the count has to fit one readable document.
+    if (type === "risk_assessment" || type === "method_statement") {
+      const seen = new Set(), list = str(intake.work_steps).split(/\s*;\s*|\n+/).map(x => x.replace(/^\s*\d+\s*[.):-]?\s*/, "").trim().slice(0, 300)).filter(x => { const k = x.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim(); return k.length > 1 && !seen.has(k) && seen.add(k); }), most = useClaude ? 12 : 20;
+      if (list.length < 2 || list.length > most) return json({ status: "needs_clarification", missing_fields: ["work_steps"], questions: [{ field: "work_steps", question: list.length < 2 ? "Please write at least two different work steps, in the order of the work." : "Your list has " + list.length + " steps. Please combine small ones: one document takes up to " + most + " steps." }], message: list.length < 2 ? "One step is not enough for this document." : "There are too many steps for one document." });
+      intake.work_steps = list.join("; ");
+    }
     // The written task and steps must belong to the chosen type of work; otherwise ask instead of filling a wrong template.
     if (type === "risk_assessment" || type === "method_statement") {
       const id = str(intake.library_id), steps = str(intake.work_steps).split(/\s*;\s*|\n+/).map(x => x.replace(/^\s*\d+[.)-]?\s*/, "").trim()).filter(Boolean);
@@ -384,7 +390,7 @@ export async function onRequestPost({ request, env }) {
     const fatal = type === "risk_assessment" && master && stepList.length >= 2 ? fatalHazards(master, stepList) : null, ratingBand = (v, k = 5) => k === 3 ? (v <= 2 ? "Low" : v <= 4 ? "Medium" : "High") : v <= 4 ? "Low" : v <= 9 ? "Medium" : v <= 16 ? "High" : "Intolerable";
     const matrixSize = /^Simple 3x3/i.test(str(safeIntake.risk_matrix)) ? 3 : !str(safeIntake.risk_matrix) || /^Standard 5x5/i.test(str(safeIntake.risk_matrix)) ? 5 : 0;
     // Code-only path: when the library covers every step, the whole document is assembled without a model call.
-    if (master && type === "risk_assessment" && !useClaude && stepList.length >= 2 && stepList.length <= 12) {
+    if (master && type === "risk_assessment" && !useClaude && stepList.length >= 2 && stepList.length <= 20) {
       const usedHz = new Set(); const libRows = stepList.map((st, i) => assembleStep(master, st, usedHz, { i, n: stepList.length }));
       if (libRows.every(r => r && r.length >= 3)) {
         const draft = { hazard_scenarios: libRows.flat() };
@@ -401,7 +407,7 @@ export async function onRequestPost({ request, env }) {
     // Method statements: the template for the type of work, with short hazard notes only for client forms that have a hazard column.
     const msTemplate = type === "method_statement" && str(safeIntake.library_id) ? pickMsTemplate(await getMsLibrary(env), safeIntake) || templateFromMaster(master) : null;
     let msDraft = null;
-    if (msTemplate && stepList.length >= 2 && stepList.length <= 12) {
+    if (msTemplate && stepList.length >= 2 && stepList.length <= 20) {
       const used = new Set(), notes = master ? stepList.map((st, i) => (assembleStep(master, st, used, { i, n: stepList.length }) || []).slice(0, 3).map(r => String(r.hazard_category || "").replace(/^[^-]*-\s*/, "") + ": " + (r.additional_controls || []).slice(0, 2).map(c => String(c).replace(/^(Elimination|Substitution|Engineering|Administrative|PPE):\s*/i, "")).join("; "))) : null;
       msDraft = buildMsDocument(msTemplate, safeIntake, stepList, { ppe: master ? buildGeneral(master, safeIntake, stepList).ppe_schedule : ["Hard hat, safety boots, eye protection, gloves and high-visibility clothing", "Task-specific protection as the risk assessment requires"], hazards: notes, format: templateId });
       if (!useClaude) { first = { outputText: JSON.stringify(msDraft), model: "QHSE Expert library (rule-based)" }; generationMode = "library_ms_" + stepList.length + "_steps"; }
@@ -586,6 +592,7 @@ export async function onRequestPost({ request, env }) {
       if (type === "risk_assessment" && steps.length) {
         const toks = v => new Set(String(v || "").toLowerCase().replace(/\([^)]*\)/g, " ").match(/[a-z0-9]{3,}/g) || []);
         const best = text => {
+          if (steps.includes(text)) return text; // "row 1" and "row 2" are different steps
           const a = toks(text); let top = null, topScore = 0;
           for (const st of steps) { const b = toks(st); if (!a.size || !b.size) continue; let inter = 0; for (const t of a) if (b.has(t)) inter++; const score = inter / Math.max(a.size, b.size); if (score > topScore) { topScore = score; top = st; } }
           return topScore >= 0.6 ? top : null;

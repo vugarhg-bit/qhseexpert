@@ -199,7 +199,7 @@ export function lockRegister(doc, hazards, steps, { size = 5, band = null } = {}
   for (const h of hazards) {
     const fam = familyOfHazard(h), nr = per.get(h.step).indexOf(h) + 1; let row = null, best = 0;
     for (const r of rows) {
-      const s = similar(r, h), same = r.work_step === h.step, otherClaim = claim.has(r) && claim.get(r) !== fam?.[0], known = familyOfHazard(r)?.[0], kin = known ? known === fam?.[0] : !MINOR.test(str(r.hazard_category)) && looksLike(r, fam) && (s >= 0.5 || akin(familyOf(textOf(r))?.[0], fam[0])), other = known && fam && known !== fam[0];
+      const s = similar(r, h), same = r.work_step === h.step, otherClaim = claim.has(r) && claim.get(r) !== fam?.[0], known = familyOfHazard(r)?.[0], kin = known ? known === fam?.[0] : !MINOR.test(str(r.hazard_category)) && looksLike(r, fam) && (s >= 0.5 || akin(familyOf(textOf(r))?.[0], fam[0]) || akin(familyOf(tail(r.hazard_category))?.[0], fam[0])), other = known && fam && known !== fam[0];
       const v = other ? 0 : same && r.reviewed === nr && (s >= 0.2 || kin) ? 2 + s : same && (s >= 0.6 || kin && s >= 0.2 && !otherClaim) ? 1 + s : !same && !known && s >= 0.8 ? s : 0;
       if (v > best) { best = v; row = r; }
     }
