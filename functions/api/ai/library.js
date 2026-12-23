@@ -55,9 +55,9 @@ export function masterForGeneral(m) {
 }
 // Code-first assembly: map a user work step to the closest master step and copy its hazard rows (no model call).
 const stem = s => new Set((String(s || "").toLowerCase().match(/[a-z]{4,}/g) || []).map(w => w.slice(0, 5)));
-export function assembleStep(m, stepText, used = new Set()) {
+export function assembleStep(m, stepText, used = new Set(), pos = null) {
   if (!m || !Array.isArray(m.hazards)) return null;
-  const a = stem(stepText); if (!a.size) return null;
+  const a = stem(stepText);
   const groups = new Map();
   for (const h of m.hazards) { if (!groups.has(h.work_step)) groups.set(h.work_step, []); groups.get(h.work_step).push(h); }
   const scored = [];
@@ -67,9 +67,16 @@ export function assembleStep(m, stepText, used = new Set()) {
     if (inter >= 1) scored.push({ rows, score });
   }
   scored.sort((x, y) => y.score - x.score);
-  if (!scored.length || scored[0].score < 0.25) return null;
-  let pool = [...scored[0].rows];
-  if (scored[1] && scored[1].score >= scored[0].score * 0.5) pool.push(...scored[1].rows);
+  const lexical = scored.length && scored[0].score >= 0.25;
+  let pool = [];
+  if (lexical) { pool = [...scored[0].rows]; if (scored[1] && scored[1].score >= scored[0].score * 0.5) pool.push(...scored[1].rows); }
+  // Positional fallback: map step i of n onto the master's own step sequence when words do not match well enough.
+  if (pool.length < 3 && pos && Array.isArray(m.steps) && m.steps.length) {
+    const M = m.steps.length, j = Math.round(pos.i * (M - 1) / Math.max(pos.n - 1, 1));
+    const byStep = k => groups.get(m.steps[k]) || [];
+    for (const k of [j, j - 1, j + 1]) { if (k < 0 || k >= M) continue; for (const h of byStep(k)) if (!pool.includes(h)) pool.push(h); if (pool.length >= 5) break; }
+  }
+  if (!pool.length) return null;
   const key = h => h.source + "|" + h.mechanism;
   const fresh = pool.filter(h => !used.has(key(h)));
   if (fresh.length >= 3) pool = fresh;

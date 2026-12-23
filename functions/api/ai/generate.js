@@ -298,7 +298,7 @@ export async function onRequestPost({ request, env }) {
     let first = null, generationMode = "single", codeSteps = 0;
     // Code-only path: when the library covers every step, the whole document is assembled without a model call.
     if (master && !useClaude && stepList.length >= 2 && stepList.length <= 12) {
-      const usedHz = new Set(); const libRows = stepList.map(st => assembleStep(master, st, usedHz));
+      const usedHz = new Set(); const libRows = stepList.map((st, i) => assembleStep(master, st, usedHz, { i, n: stepList.length }));
       if (libRows.every(r => r && r.length >= 3)) {
         const rows = libRows.flat();
         rows.push(...conditionRows(master, safeIntake, stepList, rows));
@@ -319,7 +319,7 @@ export async function onRequestPost({ request, env }) {
       const usedPro = new Set();
       const [g, ...parts] = await Promise.all([
         callModel(genSystem, userInput, genSchema, { claudeMax: 9000, wMax: 9000 }).catch(e => ({ outputText: "" })),
-        ...stepList.map(st => { const rows = assembleStep(master, st, usedPro); if (rows && rows.length >= 3) { codeSteps++; return Promise.resolve({ outputText: JSON.stringify({ hazard_scenarios: rows }) }); } return callModel(stepSystem, JSON.stringify({ work_step: st, all_steps: stepList, confirmed_project_facts: safeIntake, selected_template_contract: templateContract }), hazSchema, { claudeMax: 6000, wMax: 7000 }).catch(() => ({ outputText: "" })); })
+        ...stepList.map((st, i) => { const rows = assembleStep(master, st, usedPro, { i, n: stepList.length }); if (rows && rows.length >= 3) { codeSteps++; return Promise.resolve({ outputText: JSON.stringify({ hazard_scenarios: rows }) }); } return callModel(stepSystem, JSON.stringify({ work_step: st, all_steps: stepList, confirmed_project_facts: safeIntake, selected_template_contract: templateContract }), hazSchema, { claudeMax: 6000, wMax: 7000 }).catch(() => ({ outputText: "" })); })
       ]);
       if (g && g.outputText) {
         try {
