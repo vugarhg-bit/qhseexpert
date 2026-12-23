@@ -1,3 +1,4 @@
+import { buildToolbox } from "./toolbox.js";
 import { getMaster, masterForSteps, masterForGeneral, assembleStep, conditionRows, buildGeneral } from "./library.js";
 import { checkWork, SPECIALIST } from "./work-match.js";
 import { getMsLibrary, pickMsTemplate, templateFromMaster, buildMsDocument, finaliseMs, stageOf } from "./ms-library.js";
@@ -13,7 +14,7 @@ import { getDcLibrary, buildRegister, finaliseRegister, registerChunks, complete
 const JSON_HEADERS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
 const MAX_BODY = 96_000;
-const TYPES = new Set(["risk_assessment", "method_statement", "document_control", "iso_audit", "document_review"]);
+const TYPES = new Set(["risk_assessment", "method_statement", "document_control", "iso_audit", "document_review", "toolbox_talk"]);
 const REQUIRED = {
   risk_assessment: ["task", "location", "work_steps"],
   method_statement: ["task", "location", "work_steps"],
@@ -195,6 +196,17 @@ export async function onRequestPost({ request, env }) {
         await supabase(base + "/rest/v1/ai_document_audit_events", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, document_id:row.id, actor_id:profile.id, event_type:"ai_draft_generated", details:{ document_type:type, model:rv.model } });
       }
       return json({ status:"draft_ready", plan:{ ...planInfo, used:planInfo.used + 1 }, document_id:row?.id, revision:0, document:rv.doc, quality_issues:[], message:"Review finished." });
+    }
+    if (type === "toolbox_talk") {
+      const tb = await buildToolbox({ env, intake, planInfo });
+      if (tb.fail) return json(tb.fail, tb.code);
+      const facts = Object.fromEntries(Object.entries(intake).filter(([k, v]) => /^(tb_|library_id$|project$|location$|task$|document_format$)/.test(k) && typeof v === "string").map(([k, v]) => [k, safeText(v, 1500)]));
+      const row = (await supabase(base + "/rest/v1/ai_documents", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, project_id:input.project_id || null, document_type:type, title:safeText(tb.doc.title, 240), status:"draft", intake:facts, missing_information:tb.doc.missing_information, generated_content:tb.doc, rendered_text:JSON.stringify(tb.doc, null, 2), created_by:profile.id, model_metadata:{ model:tb.model, generation_mode:tb.usage.calls ? "pro_toolbox" : "library", schema_version:"1.9", token_usage:tb.usage, generated_at:new Date().toISOString() } }))?.[0];
+      if (row) {
+        await supabase(base + "/rest/v1/ai_document_versions", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, document_id:row.id, revision:0, content:tb.doc, created_by:profile.id, change_note:"Toolbox talk" });
+        await supabase(base + "/rest/v1/ai_document_audit_events", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, document_id:row.id, actor_id:profile.id, event_type:"ai_draft_generated", details:{ document_type:type, model:tb.model } });
+      }
+      return json({ status:"draft_ready", plan:{ ...planInfo, used:planInfo.used + 1 }, document_id:row?.id, revision:0, document:tb.doc, open_items:tb.doc.missing_information.length, quality_issues:[], message:tb.note || "The talk is ready." });
     }
     const gaps = missingFields(type, intake);
     if (gaps.length) {
