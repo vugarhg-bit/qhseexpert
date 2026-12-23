@@ -20,11 +20,11 @@ test("weak first draft is repaired by the review pass", async () => {
     if (url.includes("/ai_documents")) return ok([{ id: "d1" }]);
     return ok([{ id: "x" }]);
   };
-  const env = { SUPABASE_URL: "https://x.supabase.co", SUPABASE_ANON_KEY: "k", AI: { run: async (m, args) => JSON.stringify(args).includes("EXPANSION TASK") ? { response: JSON.stringify({ hazard_scenarios: [] }) } : ({ response: JSON.stringify(++calls === 1 ? weak : good) }) } };
+  const env = { SUPABASE_URL: "https://x.supabase.co", SUPABASE_ANON_KEY: "k", AI: { run: async (m, args) => { const t = JSON.stringify(args); if (t.includes("EXPANSION TASK") || t.includes("STEP TASK")) return { response: JSON.stringify({ hazard_scenarios: [] }) }; if (t.includes("PART TASK")) return { response: JSON.stringify(weak) }; calls++; return { response: JSON.stringify(good) }; } } };
   const req = new Request("https://qhseexpert.com/api/ai/generate", { method: "POST", headers: { authorization: "Bearer t", origin: "https://qhseexpert.com" }, body: JSON.stringify({ document_type: "risk_assessment", organization_id: "o1", intake }) });
   const res = await onRequestPost({ request: req, env });
   const body = await res.json();
-  assert.equal(calls, 2, "model should be called twice (draft + review)");
+  assert.equal(calls, 1, "the review pass runs once after the parallel draft");
   assert.notEqual(body.status, "incomplete", JSON.stringify(body.quality_issues));
 });
 
@@ -120,4 +120,20 @@ test("free plan allows one document and then asks to upgrade", async () => {
   const res = await onRequestPost({ request: req, env });
   assert.equal(res.status, 402);
   assert.match((await res.json()).error, /free plan/i);
+});
+
+test("risk assessment is generated in parallel: one general call plus one call per work step", async () => {
+  globalThis.fetch = async url => { url = String(url); const ok = b => new Response(JSON.stringify(b)); if (url.includes("/auth/v1/user")) return ok({ id: "u1" }); if (url.includes("/memberships")) return ok([{ role: "admin" }]); if (url.includes("org_is_writable")) return ok(true); if (url.includes("select=id&event_type")) return ok([]); return ok([{ id: "d1" }]); };
+  const seen = { part: 0, step: 0, other: 0 };
+  const env = { SUPABASE_URL: "https://x.supabase.co", SUPABASE_ANON_KEY: "k", AI: { run: async (m, args) => {
+    const t = JSON.stringify(args);
+    if (t.includes("STEP TASK")) { seen.step++; return { response: JSON.stringify({ hazard_scenarios: good.hazard_scenarios }) }; }
+    if (t.includes("PART TASK")) { seen.part++; const d = JSON.parse(JSON.stringify(good)); delete d.hazard_scenarios; return { response: JSON.stringify(d) }; }
+    seen.other++; return { response: JSON.stringify(good) };
+  } } };
+  const req = new Request("https://qhseexpert.com/api/ai/generate", { method: "POST", headers: { authorization: "Bearer t", origin: "https://qhseexpert.com" }, body: JSON.stringify({ document_type: "risk_assessment", organization_id: "o1", intake }) });
+  const body = await (await onRequestPost({ request: req, env })).json();
+  assert.equal(seen.part, 1);
+  assert.equal(seen.step, 2, "one call per work step");
+  assert.ok(Array.isArray(body.document.hazard_scenarios) && body.document.hazard_scenarios.length >= 2);
 });
