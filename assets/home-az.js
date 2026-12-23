@@ -384,13 +384,14 @@ window.QE_COUNTS = {docs: DOCS.length, news: UPDATES.length, films: EPISODES.len
 const AZM = ["yanvar","fevral","mart","aprel","may","iyun","iyul","avqust","sentyabr","oktyabr","noyabr","dekabr"]; // Chrome has no az month names ("M12")
 const fmt = d => { const [y,m,dd] = d.split("-").map(Number); if (lang === "az") return `${dd} ${AZM[m-1]} ${y}`; return new Date(y, m-1, dd).toLocaleDateString(lang, {day:"numeric", month:"short", year:"numeric"}); };
 
+const SVC_IMG = {TRN:["train","hp2s"],AI:["ai","hpAis"],PLT:["platform","hp3s"],TND:["tender","hpInsS"],DOC:["kit","hp1s"]};
 function render() {
   const u = UI[lang];
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-i]").forEach(el => { const k = el.dataset.i; if (u[k]) { if (k === "fPriv") el.innerHTML = u[k]; else el.textContent = u[k]; } });
   document.querySelectorAll("a[data-lp]").forEach(a => { a.href = (lang === "en" ? "" : "/" + lang) + a.dataset.lp; });
   document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === lang));
-  document.getElementById("svc").innerHTML = SERVICES.map(s => `<article class="card"><div class="sign" style="background:${s.c}">${SVC_IC[s.ic] ? `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${SVC_IC[s.ic]}</svg>` : `<b style="font:700 ${s.ic.length > 2 ? 13 : 20}px Archivo,sans-serif">${esc(s.ic)}</b>`}</div><h3>${esc(s.t[lang])}</h3><p>${esc(s.d[lang])}</p><div class="price">${esc(s.price ? s.price[lang] : u.onReq)}</div><a class="more" href="${esc((s.href && s.href[0] === "/" && s.href.indexOf("/ai/") !== 0 ? (lang === "en" ? "" : "/" + lang) : "") + (s.href || "#contact"))}">${esc(u.more)} →</a></article>`).join("");
+  document.getElementById("svc").innerHTML = SERVICES.map(s => `<article class="card">${SVC_IMG[s.ic] ? `<img class="svi" src="/assets/img/${SVC_IMG[s.ic][0]}.webp" alt="" loading="lazy" width="1200" height="800">` : ""}${s.ic === "DOC" && u.hpOff ? `<span class="offer">${esc(u.hpOff)}</span>` : ""}<div class="sign" style="background:${s.c}">${SVC_IC[s.ic] ? `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${SVC_IC[s.ic]}</svg>` : `<b style="font:700 ${s.ic.length > 2 ? 13 : 20}px Archivo,sans-serif">${esc(s.ic)}</b>`}</div><h3>${esc(s.t[lang])}</h3><p class="sshort">${esc((SVC_IMG[s.ic] && u[SVC_IMG[s.ic][1]]) || s.d[lang])}</p><p class="sfull">${esc(s.d[lang])}</p><div class="price">${esc(s.price ? s.price[lang] : u.onReq)}</div><a class="more" href="${esc((s.href && s.href[0] === "/" && s.href.indexOf("/ai/") !== 0 ? (lang === "en" ? "" : "/" + lang) : "") + (s.href || "#contact"))}">${esc(u.more)} →</a></article>`).join("");
   const BUY = { k9001: "https://buy.polar.sh/polar_cl_RFKkN4Ou24O24gVZ2zkuI1kFlFuhFxJqsF9c84eI4G2", k45001: "https://buy.polar.sh/polar_cl_uogIyRUtvSMKujXs0iPJvLvQjxYmqZ7j1GjNu1pBWjx", qaqc: "https://buy.polar.sh/polar_cl_ruY0FlsmLWSOhKs7fjuNPPTsnaDptP2Ry55GS3VRbA4", bundle: "https://buy.polar.sh/polar_cl_6rgTA5cn0BIB8nraLDIWdSM8BswULRjbNqXIo2uzWmj" };
   const BUYT = { en: ["Buy now · pay by card", "Instant download after payment", "Buy 9001 + 45001 bundle · $300", "Choose a standard ↓", "Details & buy →"], az: ["İndi al · kartla ödə", "Ödənişdən dərhal sonra yükləmə", "9001 + 45001 dəsti al · $300", "Standartı seçin ↓", "Ətraflı və al →"], ru: ["Купить · оплата картой", "Скачивание сразу после оплаты", "Купить комплект 9001 + 45001 · $300", "Выбрать стандарт ↓", "Подробнее и купить →"] }[lang] || ["Buy now · pay by card", "Instant download after payment", "Buy 9001 + 45001 bundle · $300", "Choose a standard ↓", "Details & buy →"];
   const kitPg = k => "/kits/" + (/QAQC/.test(k.name) ? "qaqc-kit-en-1090-iec-61439" : /^ISO 9001/.test(k.name) ? "iso-9001-2015" : /^ISO 45001/.test(k.name) ? "iso-45001-2018" : "integrated-ims-kit-iso-9001-14001-45001") + "/";
@@ -539,6 +540,7 @@ function route() {
   let pg = location.hash.slice(1) || "home";
   if (pg === "top" || pg === "library") pg = pg === "library" ? "guides" : "home";
   if (!PAGES.includes(pg)) pg = "home";
+  document.body.dataset.page = pg;
   document.querySelectorAll("[data-pg]").forEach(el => { el.hidden = !el.dataset.pg.split(" ").includes(pg); });
   document.querySelectorAll("#navlinks a, #navmore a").forEach(a => { if (a.getAttribute("href") === "#" + pg) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
   window.scrollTo(0, 0);
