@@ -298,7 +298,7 @@ export async function onRequestPost({ request, env }) {
     let first = null, generationMode = "single", codeSteps = 0;
     // Code-only path: when the library covers every step, the whole document is assembled without a model call.
     if (master && !useClaude && stepList.length >= 2 && stepList.length <= 12) {
-      const libRows = stepList.map(st => assembleStep(master, st));
+      const usedHz = new Set(); const libRows = stepList.map(st => assembleStep(master, st, usedHz));
       if (libRows.every(r => r && r.length >= 3)) {
         const rows = libRows.flat();
         rows.push(...conditionRows(master, safeIntake, stepList, rows));
@@ -316,15 +316,17 @@ export async function onRequestPost({ request, env }) {
       const hazSchema = { type:"object", additionalProperties:false, required:["hazard_scenarios"], properties:{ hazard_scenarios: schema.properties.hazard_scenarios } };
       const genSystem = systemPrompt + " PART TASK: produce every field EXCEPT hazard_scenarios (the hazard register is generated separately, one work step at a time). Return work_steps exactly as the supplied steps, in order." + (master ? " EXPERT BASE: use the following expert-reviewed lists as the primary basis for ppe_schedule, competence_and_training, emergency_arrangements, life_saving_rules_screen, process_safety_considerations, simops_interfaces, environmental_controls and stop_work_triggers; adapt them to the supplied facts, drop items that clearly do not apply, add what the conditions require, keep the wording professional, and mark anything not supplied by the client as Proposed or to be confirmed: " + masterForGeneral(master) : "");
       const stepSystem = systemPrompt + " STEP TASK: you are given ONE work step. Return 3 to 5 distinct, credible hazard rows for that step only. Set work_step to the exact step text. Cover different hazard categories relevant to the supplied facts (energy, physical, chemical, ergonomic, environmental, human factors, interfaces), apply the hierarchy of controls, give integer likelihood and severity values from 1 to 5 for initial and residual risk, and follow every rule above on existing versus proposed controls." + (master ? " EXPERT MASTER: the JSON below holds expert-reviewed hazard rows for this type of work. Use it as the primary basis: select the master hazards that apply to this step by meaning (the step wording may differ), keep their specific controls, owners, hold points and ratings, adapt the wording to the supplied facts and site conditions, drop master hazards that do not apply, and add a new hazard only if the supplied conditions require one the master lacks. Return 3 to 5 rows. Master: " + masterForSteps(master) : "");
+      const usedPro = new Set();
       const [g, ...parts] = await Promise.all([
         callModel(genSystem, userInput, genSchema, { claudeMax: 9000, wMax: 9000 }).catch(e => ({ outputText: "" })),
-        ...stepList.map(st => { const rows = assembleStep(master, st); if (rows && rows.length >= 3) { codeSteps++; return Promise.resolve({ outputText: JSON.stringify({ hazard_scenarios: rows }) }); } return callModel(stepSystem, JSON.stringify({ work_step: st, all_steps: stepList, confirmed_project_facts: safeIntake, selected_template_contract: templateContract }), hazSchema, { claudeMax: 6000, wMax: 7000 }).catch(() => ({ outputText: "" })); })
+        ...stepList.map(st => { const rows = assembleStep(master, st, usedPro); if (rows && rows.length >= 3) { codeSteps++; return Promise.resolve({ outputText: JSON.stringify({ hazard_scenarios: rows }) }); } return callModel(stepSystem, JSON.stringify({ work_step: st, all_steps: stepList, confirmed_project_facts: safeIntake, selected_template_contract: templateContract }), hazSchema, { claudeMax: 6000, wMax: 7000 }).catch(() => ({ outputText: "" })); })
       ]);
       if (g && g.outputText) {
         try {
           const doc = JSON.parse(g.outputText);
           const rows = [];
           parts.forEach((pt, i) => { try { const arr = JSON.parse(pt.outputText || "{}").hazard_scenarios; if (Array.isArray(arr)) rows.push(...arr.map(x => ({ ...x, work_step: stepList[i] }))); } catch { /* the expansion pass fills thin steps */ } });
+          if (master) rows.push(...conditionRows(master, safeIntake, stepList, rows));
           doc.hazard_scenarios = rows;
           first = { outputText: JSON.stringify(doc), model: g.model };
           generationMode = "parallel_" + stepList.length + "_steps" + (codeSteps ? "_lib" + codeSteps : "");

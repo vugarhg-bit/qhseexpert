@@ -41,19 +41,27 @@ export function masterForGeneral(m) {
 }
 // Code-first assembly: map a user work step to the closest master step and copy its hazard rows (no model call).
 const stem = s => new Set((String(s || "").toLowerCase().match(/[a-z]{4,}/g) || []).map(w => w.slice(0, 5)));
-export function assembleStep(m, stepText) {
+export function assembleStep(m, stepText, used = new Set()) {
   if (!m || !Array.isArray(m.hazards)) return null;
   const a = stem(stepText); if (!a.size) return null;
   const groups = new Map();
   for (const h of m.hazards) { if (!groups.has(h.work_step)) groups.set(h.work_step, []); groups.get(h.work_step).push(h); }
-  let best = null, bestScore = 0;
+  const scored = [];
   for (const [name, rows] of groups) {
     const b = stem(name); let inter = 0; for (const t of a) if (b.has(t)) inter++;
     const score = inter / Math.min(a.size, b.size || 1) * 0.6 + inter / Math.max(a.size, b.size || 1) * 0.4;
-    if (inter >= 1 && score > bestScore) { best = rows; bestScore = score; }
+    if (inter >= 1) scored.push({ rows, score });
   }
-  if (!best || bestScore < 0.25) return null;
-  return [...best].sort((x, y) => y.L * y.S - x.L * x.S).slice(0, 6).map(h => ({
+  scored.sort((x, y) => y.score - x.score);
+  if (!scored.length || scored[0].score < 0.25) return null;
+  let pool = [...scored[0].rows];
+  if (scored[1] && scored[1].score >= scored[0].score * 0.5) pool.push(...scored[1].rows);
+  const key = h => h.source + "|" + h.mechanism;
+  const fresh = pool.filter(h => !used.has(key(h)));
+  if (fresh.length >= 3) pool = fresh;
+  const pick = [...pool].sort((x, y) => y.L * y.S - x.L * x.S).slice(0, 6);
+  pick.forEach(h => used.add(key(h)));
+  return pick.map(h => ({
     work_step: stepText, hazard_category: h.category, hazard_source: h.source, exposure_mechanism: h.mechanism,
     persons_exposed: Array.isArray(h.persons) ? h.persons : [h.persons].filter(Boolean),
     potential_consequences: h.consequences || [], existing_controls: h.existing && h.existing.length ? h.existing : ["Site permit-to-work and safe-system-of-work arrangements (to be confirmed on site)"],
@@ -62,7 +70,6 @@ export function assembleStep(m, stepText) {
     action_due: h.due || "Before work starts", verification: h.verify || "Supervisor check and sign-off", residual_risk: "PENDING"
   }));
 }
-
 // ---- Input-driven general sections and condition hazards (no model call) ----
 const has = (txt, re) => re.test(String(txt || "").toLowerCase());
 const COND = [
