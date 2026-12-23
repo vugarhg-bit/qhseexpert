@@ -276,7 +276,11 @@ export async function onRequestPost({ request, env }) {
           return topScore >= 0.6 ? top : null;
         };
         if (Array.isArray(document.work_steps)) document.work_steps = document.work_steps.map(x => { const m = x && typeof x === "object" ? best(x.step) : null; return m ? { ...x, step: m } : x; });
-        if (Array.isArray(document.hazard_scenarios)) for (const sc of document.hazard_scenarios) { const m = best(sc.work_step); if (m) sc.work_step = m; }
+        if (Array.isArray(document.hazard_scenarios)) for (const sc of document.hazard_scenarios) {
+          const num = String(sc.work_step || "").trim().match(/^(?:step\s*)?(\d{1,2})$/i);
+          const m = num && steps[parseInt(num[1], 10) - 1] ? steps[parseInt(num[1], 10) - 1] : best(sc.work_step);
+          if (m) sc.work_step = m;
+        }
       }
       if (type === "risk_assessment" && Array.isArray(document.hazard_scenarios)) {
         const supplied = new Set(String([safeIntake.work_steps, safeIntake.permits, safeIntake.conditions, safeIntake.equipment, safeIntake.emergency, safeIntake.people].join(" ")).toLowerCase().match(/[a-z]{5,}/g) || []);
