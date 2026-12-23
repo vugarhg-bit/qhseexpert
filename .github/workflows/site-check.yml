@@ -94,8 +94,6 @@ jobs:
           for file in functions/api/config.js functions/api/ai/generate.js functions/api/ai/documents.js; do
             node --check --input-type=module < "$file"
           done
-      - name: Build localized service pages
-        run: python3 tools/local/build-local.py
       - name: Build generated SEO pages
         run: node tools/build-pages.js
       - name: Titles, descriptions, canonical, JSON-LD, internal links
