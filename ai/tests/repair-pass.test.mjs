@@ -20,7 +20,7 @@ test("weak first draft is repaired by the review pass", async () => {
     if (url.includes("/ai_documents")) return ok([{ id: "d1" }]);
     return ok([{ id: "x" }]);
   };
-  const env = { SUPABASE_URL: "https://x.supabase.co", SUPABASE_ANON_KEY: "k", AI: { run: async () => ({ response: JSON.stringify(++calls === 1 ? weak : good) }) } };
+  const env = { SUPABASE_URL: "https://x.supabase.co", SUPABASE_ANON_KEY: "k", AI: { run: async (m, args) => JSON.stringify(args).includes("EXPANSION TASK") ? { response: JSON.stringify({ hazard_scenarios: [] }) } : ({ response: JSON.stringify(++calls === 1 ? weak : good) }) } };
   const req = new Request("https://qhseexpert.com/api/ai/generate", { method: "POST", headers: { authorization: "Bearer t", origin: "https://qhseexpert.com" }, body: JSON.stringify({ document_type: "risk_assessment", organization_id: "o1", intake }) });
   const res = await onRequestPost({ request: req, env });
   const body = await res.json();
@@ -95,4 +95,20 @@ test("risk ratings are computed from numeric likelihood and severity", async () 
   const body = await (await onRequestPost({ request: req, env })).json();
   assert.match(body.document.hazard_scenarios[0].initial_risk, /^L4 x S5 = 20 \(Intolerable\)/);
   assert.match(body.document.hazard_scenarios[0].residual_risk, /^L2 x S3 = 6 \(Medium\)/);
+});
+
+test("steps with fewer than three hazards are expanded by a focused pass", async () => {
+  const draft = JSON.parse(JSON.stringify(good));
+  const mk = (st, n) => ({ ...draft.hazard_scenarios[0], work_step: st, hazard_category: "Extra hazard " + n, hazard_source: "src " + n, initial_likelihood: 3, initial_severity: 3, residual_likelihood: 2, residual_severity: 2 });
+  let expansionCalls = 0;
+  globalThis.fetch = async url => { url = String(url); const ok = b => new Response(JSON.stringify(b)); if (url.includes("/auth/v1/user")) return ok({ id: "u1" }); if (url.includes("/memberships")) return ok([{ role: "admin" }]); if (url.includes("org_is_writable")) return ok(true); if (url.includes("select=id&event_type")) return ok([]); return ok([{ id: "d1" }]); };
+  const env = { SUPABASE_URL: "https://x.supabase.co", SUPABASE_ANON_KEY: "k", AI: { run: async (m, args) => {
+    if (JSON.stringify(args).includes("EXPANSION TASK")) { expansionCalls++; const st = JSON.parse(args.input?.[1]?.content?.[0]?.text || args.messages?.[1]?.content || "{}").work_step; return { response: JSON.stringify({ hazard_scenarios: [mk(st, 1), mk(st, 2), mk(st, 3)] }) }; }
+    return { response: JSON.stringify(draft) };
+  } } };
+  const req = new Request("https://qhseexpert.com/api/ai/generate", { method: "POST", headers: { authorization: "Bearer t", origin: "https://qhseexpert.com" }, body: JSON.stringify({ document_type: "risk_assessment", organization_id: "o1", intake }) });
+  const body = await (await onRequestPost({ request: req, env })).json();
+  assert.ok(expansionCalls >= 1);
+  const steps = body.document.work_steps.map(x => x.step);
+  for (const st of steps) assert.ok(body.document.hazard_scenarios.filter(x => x.work_step === st).length >= 3, st);
 });
