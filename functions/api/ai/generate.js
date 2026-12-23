@@ -195,8 +195,8 @@ export async function onRequestPost({ request, env }) {
             { role: "user", content: usr }
           ],
           text: { format: { type: "json_schema", name: "qhse_document", schema } },
-          reasoning: { effort: "medium" },
-          max_output_tokens: 12000
+          reasoning: { effort: env.WORKERS_AI_REASONING || "low" },
+          max_output_tokens: 9000
         });
         const msg = Array.isArray(d?.output) ? d.output.find(x => x.type === "message") : null;
         return msg?.content?.find(x => x.type === "output_text")?.text || (typeof d?.response === "string" ? d.response : "");
@@ -247,7 +247,9 @@ export async function onRequestPost({ request, env }) {
     }
       return { outputText, model };
     };
+    const t0 = Date.now();
     const first = await callModel(systemPrompt, userInput);
+    const firstMs = Date.now() - t0;
     if (first.errResp) return first.errResp;
     let { outputText, model } = first;
     if (!outputText) return json({ error:"The AI provider returned no structured document." }, 502);
@@ -340,7 +342,8 @@ export async function onRequestPost({ request, env }) {
     cleanDocument(document);
     let issues = validate(document);
     let repair_pass = "not_needed";
-    if (issues.length) {
+    if (issues.length && firstMs > 50000) repair_pass = "skipped_slow";
+    else if (issues.length) {
       repair_pass = "attempted";
       const reviewSystem = systemPrompt + " REVIEW PASS: you are the senior reviewer. Revise the previous draft so that every listed quality issue is resolved. Keep correct content, add the missing specific content, keep the same JSON schema, and never invent facts that were not supplied; use pending or not supplied where information is missing.";
       const reviewInput = JSON.stringify({ confirmed_project_facts: safeIntake, selected_document_template: templateId, quality_issues: issues, previous_draft: document });
