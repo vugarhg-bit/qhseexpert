@@ -1,4 +1,4 @@
-import { getMaster, masterForSteps, masterForGeneral, assembleStep } from "./library.js";
+import { getMaster, masterForSteps, masterForGeneral, assembleStep, conditionRows, buildGeneral } from "./library.js";
 const JSON_HEADERS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
 const MAX_BODY = 96_000;
@@ -296,7 +296,20 @@ export async function onRequestPost({ request, env }) {
     const stepList = type === "risk_assessment" ? String(safeIntake.work_steps || "").split(/\s*;\s*|\n+/).map(x => x.replace(/^\s*\d+[.)-]?\s*/, "").trim()).filter(Boolean) : [];
     const master = type === "risk_assessment" ? await getMaster(env, safeIntake.library_id) : null;
     let first = null, generationMode = "single", codeSteps = 0;
-    if (type === "risk_assessment" && stepList.length >= 2 && stepList.length <= 12) {
+    // Code-only path: when the library covers every step, the whole document is assembled without a model call.
+    if (master && !useClaude && stepList.length >= 2 && stepList.length <= 12) {
+      const libRows = stepList.map(st => assembleStep(master, st));
+      if (libRows.every(r => r && r.length >= 3)) {
+        const rows = libRows.flat();
+        rows.push(...conditionRows(master, safeIntake, stepList, rows));
+        rows.sort((a, b) => stepList.indexOf(a.work_step) - stepList.indexOf(b.work_step));
+        const doc = buildGeneral(master, safeIntake, stepList);
+        doc.hazard_scenarios = rows;
+        first = { outputText: JSON.stringify(doc), model: "QHSE Expert library (rule-based)" };
+        generationMode = "library_" + stepList.length + "_steps";
+      }
+    }
+    if (!first && type === "risk_assessment" && stepList.length >= 2 && stepList.length <= 12) {
       const genSchema = JSON.parse(JSON.stringify(schema));
       delete genSchema.properties.hazard_scenarios;
       genSchema.required = genSchema.required.filter(k => k !== "hazard_scenarios");
