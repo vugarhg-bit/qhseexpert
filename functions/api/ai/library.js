@@ -39,7 +39,11 @@ export const LIBRARY_IDS = {
   "Crane transfer to/from supply vessel": "vessel_crane_transfer",
   "Drilling / core drilling": "drilling_boring",
   "Roof work / sheeting": "roofing",
-  "Night shift work": "night_work"
+  "Night shift work": "night_work"  ,
+  "Forklift operation": "forklift_operation",
+  "Refractory replacement (kiln / preheater / furnace)": "refractory_maintenance",
+  "Street lighting / pole installation": "street_lighting_installation",
+  "Electrical panel assembly and testing": "panel_assembly_testing"
 };
 export async function getMaster(env, id) {
   if (!id || !/^[a-z_]{3,40}$/.test(id)) return null;
