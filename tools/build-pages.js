@@ -270,7 +270,7 @@ if (fs.existsSync(path.join(ROOT, "training"))) for (const d of fs.readdirSync(p
   const f = path.join(ROOT, "training", d, l, "index.html");
   if (fs.existsSync(f) && !/name="robots"[^>]*noindex/.test(fs.readFileSync(f, "utf8"))) urls.push({ loc: SITE + "/training/" + d + "/" + l + "/" });
 }
-for (const r of ["/terms/", "/terms/training/", "/privacy/"]) urls.push({ loc: SITE + r });
+for (const r of ["/ai/", "/terms/", "/terms/training/", "/privacy/"]) urls.push({ loc: SITE + r });
 // pages created after the sitemap list was assembled (tenders, experience)
 for (const u of urls) if (!all.some(a => a.loc === u.loc)) all.push(u);
 // pages that were merged or removed must not stay in the sitemap
