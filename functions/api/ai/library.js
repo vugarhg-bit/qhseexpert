@@ -64,7 +64,7 @@ export function assembleStep(m, stepText, used = new Set()) {
   return pick.map(h => ({
     work_step: stepText, hazard_category: h.category, hazard_source: h.source, exposure_mechanism: h.mechanism,
     persons_exposed: Array.isArray(h.persons) ? h.persons : [h.persons].filter(Boolean),
-    potential_consequences: h.consequences || [], existing_controls: h.existing && h.existing.length ? h.existing : ["Site permit-to-work and safe-system-of-work arrangements (to be confirmed on site)"],
+    potential_consequences: h.consequences || [], existing_controls: h.existing && h.existing.some(x => !/^\(to be confirmed\)$/i.test(x)) ? h.existing : ["Site permit-to-work and safe-system-of-work arrangements (to be confirmed on site)"],
     initial_likelihood: h.L, initial_severity: h.S, residual_likelihood: h.rL, residual_severity: h.rS,
     initial_risk: "PENDING", additional_controls: h.controls || [], control_owner: h.owner || "Performing Authority",
     action_due: h.due || "Before work starts", verification: h.verify || "Supervisor check and sign-off", residual_risk: "PENDING"
