@@ -603,7 +603,7 @@ export async function onRequestPost({ request, env }) {
       scenarios.forEach((scenario,index)=>{const n=index+1;
         for (const key of ["work_step","hazard_category","hazard_source","exposure_mechanism","control_owner","action_due","verification","initial_risk","residual_risk"]) if (!String(scenario[key]||"").trim()) issues.push("Hazard scenario "+n+" is missing "+key+".");
         for (const key of ["persons_exposed","potential_consequences","existing_controls","additional_controls"]) if (!Array.isArray(scenario[key]) || !scenario[key].some(x=>String(x).trim())) issues.push("Hazard scenario "+n+" is missing specific "+key+".");
-        const controls=(scenario.additional_controls||[]).join(" ").toLowerCase();
+        const controls=(scenario.additional_controls||[]).join("; ").toLowerCase();
         if (/\b(follow procedure|be careful|use ppe|toolbox talk|ensure safety)\b/.test(controls) && controls.length<100) issues.push("Hazard scenario "+n+" contains generic controls; specify the actual control, responsible role and verification.");
       });
       steps.forEach((step,index)=>{if (!String(step.step || "").trim()) issues.push("Work step "+(index+1)+" has no activity description.");});

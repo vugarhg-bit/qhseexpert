@@ -60,9 +60,9 @@ export function buildMsDocument(tpl, intake, stepList, { ppe = [], hazards = nul
   const seq = stepList.map((st, i) => {
     const s = matched[i], ops = activitiesFor(st), own = s ? null : ops[0];
     const actions = s ? (format === "MS-02" && s.key ? (s.key.length > 2 ? s.key : [0, 1, 2]).map(k => s.actions[k]) : s.actions) : own ? own.acts : ["Confirm the scope of this step with the supervisor and the drawing", "Carry out the step in the agreed order with the equipment listed", "Check the result against the drawing or specification and record it"];
-    const role = s ? s.role : crewLead, text = stems(st + " " + actions.join(" ")), kinds = new Set(ops.map(k => k.id));
+    const role = s ? s.role : crewLead, text = stems(st + " " + actions.join(" ")), kinds = new Set(ops.map(k => k.id)), at = s ? tpl.stages.indexOf(s) + 1 : 0;
     (leads[role] = leads[role] || []).push(i + 1);
-    const need = equip.map(e => ({ e, n: overlap(stems(e), text) * 2 + ((equipmentInfo(e)?.kinds || []).some(k => kinds.has(k)) ? 1 : 0) })).filter(x => x.n > 0).sort((a, b) => b.n - a.n).slice(0, 6).map(x => x.e);
+    const need = equip.map(e => ({ e, n: at && tpl.uses?.[e] ? (tpl.uses[e].includes(at) ? 50 : 0) : overlap(stems(e), text) * 2 + ((equipmentInfo(e)?.kinds || []).some(k => kinds.has(k)) ? 1 : 0) })).filter(x => x.n > 0).sort((a, b) => b.n - a.n).slice(0, 8).map(x => x.e);
     const hz = hazards && hazards[i] ? hazards[i] : [];
     const [, code, who] = /^([HWS])\s*(.*)$/.exec(s ? s.point : "S") || [, "S", ""];
     return {

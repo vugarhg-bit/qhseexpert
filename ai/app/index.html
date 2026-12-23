@@ -144,7 +144,7 @@ import { initAuditForm, collectAudit, refreshAudit, buildAuditDocx, buildAuditXl
 import { initAssessForm, collectAssess, refreshAssessment, renderAssessment, buildAssessDocx, buildAssessXlsx, buildAssessPdf, verdictOptions, assessTool, assessNewRow } from "./assess.js?v=3";
 import { initReviewForm, collectReview, refreshReview, renderReview, buildReviewDocx, buildReviewXlsx, buildReviewPdf, statusOptions, reviewTool, reviewNewRow } from "./review.js?v=2";
 import { buildDocx, buildPdf, methodClientRows, rebalanceEqualColumns } from "./export-layout.js?v=4";
-import { MS_STAGES, MS_ONLY, MS_DATA } from "./ms-stages.js?v=3";
+import { MS_STAGES, MS_ONLY, MS_DATA } from "./ms-stages.js?v=4";
 const API_BASE="https://qhseexpert-ai-api.vugarhg.workers.dev";
 const $=id=>document.getElementById(id);let supabase=null,authMode="signin",docType="risk_assessment",orgId=null,currentDoc=null,currentContent=null,customTemplate=null,customTemplateBuffer=null,customPdfTemplateBuffer=null,customTemplateId=null,customTemplateAnalysis=null,currentIntake={};
 const fieldNames=["project","task","location","work_steps","people","equipment","conditions","permits","emergency","risk_matrix"];
@@ -398,9 +398,9 @@ document.querySelectorAll("#operational-intake .quick .field").forEach(f=>{const
 function pickCounts(){document.querySelectorAll("details.pick").forEach(d=>{const n=d.querySelectorAll("input:checked").length,c=d.querySelector(".count");c.textContent=n;c.classList.toggle("hidden",!n)})}
 document.querySelector("details.template-panel").open=!PHONE();
 // Method statement: values for the chosen type of work.
-const MS_GENERAL=["Work order and drawing numbers","Quantities and dimensions","Equipment numbers and capacities","Acceptance limits"];
+const MS_G0="Oil and gas construction and well services",MS_GENERAL=["Work order and drawing numbers","Quantities and dimensions","Equipment numbers and capacities","Acceptance limits"];
 function msForm(){const on=docType==="method_statement";$("ms-data").classList.toggle("hidden",!on);if(!on)return;const box=$("ms-values"),labels=MS_DATA[qpLib()]||MS_GENERAL,key=labels.join("|");if(box.dataset.key===key)return;box.dataset.key=key;box.innerHTML="";labels.forEach((t,i)=>{const f=document.createElement("div"),l=document.createElement("label"),e=document.createElement("input");f.className="field";l.textContent=t;e.id="ms-v"+i;l.htmlFor=e.id;e.dataset.ms=t;e.maxLength=200;f.append(l,e);box.append(f)})}
-(function(){const sel=$("qp-work"),options=()=>{const keep=sel.value,ms=docType==="method_statement"||docType==="risk_assessment";sel.innerHTML=Object.keys(QP_WORK).map(k=>`<option>${k}</option>`).join("")+(ms?'<optgroup label="Oil and gas construction and well services">'+Object.keys(MS_ONLY).map(k=>`<option>${k}</option>`).join("")+"</optgroup>":"");if([...sel.options].some(o=>o.value===keep))sel.value=keep};options();
+(function(){const sel=$("qp-work"),options=()=>{const keep=sel.value,ms=docType==="method_statement"||docType==="risk_assessment";sel.innerHTML=Object.keys(QP_WORK).map(k=>`<option>${k}</option>`).join("")+(ms?[...new Set(Object.values(MS_ONLY).map(x=>x.g||MS_G0))].map(g=>`<optgroup label="${g}">`+Object.keys(MS_ONLY).filter(k=>(MS_ONLY[k].g||MS_G0)===g).map(k=>`<option>${k}</option>`).join("")+"</optgroup>").join(""):"");if([...sel.options].some(o=>o.value===keep))sel.value=keep};options();
  // The step list follows the document type until the user edits it.
  let auto="";
  qpRefresh=()=>{const before=sel.value;options();const box=document.querySelector('#operational-intake [data-field="work_steps"]');if(sel.value!==before||box.value===auto)apply()};
