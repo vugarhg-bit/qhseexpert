@@ -121,3 +121,7 @@ test("three formats differ, job values reach the text and the programme calculat
   assert.deepEqual(programmeRows(full.programme).map(r => [r[5][0], r[6][0]]), [["2027-01-04", "2027-01-06"], ["2027-01-07", "2027-01-07"]]);
   assert.match(fieldParts(field, {}).steps[0][5][0], /^HOLD: Client Inspector/);
 });
+
+test("oil and gas works carry their own ticked conditions and stages for the risk assessment", () => {
+  for (const w of Object.values(MS_ONLY)) { assert.ok(w.c.length && w.p.includes(0), w.id); assert.ok(MS_STAGES[w.id].length >= 5, w.id); }
+});

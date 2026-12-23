@@ -1,6 +1,7 @@
 // Expert Risk Assessment library: encrypted at rest in the repo, decrypted in memory with the AI_LIBRARY_KEY Worker secret.
 import { LIBRARY_ENC } from "./library-data.js";
-let cache = null;
+import { RA_EXTRA_ENC } from "./ra-extra-data.js";
+let cache = null, extra = null;
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 async function load(env) {
   if (cache) return cache;
@@ -12,6 +13,16 @@ async function load(env) {
     cache = JSON.parse(new TextDecoder().decode(plain));
     return cache;
   } catch (e) { console.error("library decrypt failed", String(e).slice(0, 200)); return null; }
+}
+// Part 2 (tank erection, pipeline construction, well services) has its own file and uses the key of the method statement library.
+async function loadExtra(env) {
+  if (extra) return extra;
+  if (!env.AI_MS_LIBRARY_KEY) return null;
+  try {
+    const raw = b64(RA_EXTRA_ENC), key = await crypto.subtle.importKey("raw", b64(env.AI_MS_LIBRARY_KEY), "AES-GCM", false, ["decrypt"]);
+    extra = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: raw.slice(0, 12) }, key, raw.slice(12))));
+    return extra;
+  } catch (e) { console.error("library part 2 decrypt failed", String(e).slice(0, 200)); return null; }
 }
 export const LIBRARY_IDS = {
   "Replace a pipe flange / break containment (line breaking)": "line_breaking",
@@ -108,7 +119,9 @@ export const LIBRARY_IDS = {
 export async function getMaster(env, id) {
   if (!id || !/^[a-z_]{3,40}$/.test(id)) return null;
   const lib = await load(env);
-  return lib && lib[id] ? { id, ...lib[id] } : null;
+  if (lib && lib[id]) return { id, ...lib[id] };
+  const more = await loadExtra(env);
+  return more && more[id] ? { id, ...more[id] } : null;
 }
 // Compact text for the prompt: hazards without the work-step wording so the model matches by meaning.
 export function masterForSteps(m) {
