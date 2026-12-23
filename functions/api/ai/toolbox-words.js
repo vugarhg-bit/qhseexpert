@@ -22,4 +22,6 @@ export function emergencyLines(m, chosen) {
 }
 export const checkPoint = s => s.replace(/: released by (the )?(.+)$/i, ": the next stage starts only after release by the $2");
 // Two rows that stand in many registers in the same words. They are true, but a short talk needs the dangers of this work first.
-export const GENERAL = /^(Work differs from the plan or the area changes|Long shifts, noise, unclear signals|Remote location, congested work area)/i;
+export const GENERAL = /^(Work differs from the plan or the area changes|Long shifts, noise, unclear signals|Remote location, congested work area|Cables, hoses, offcuts and tools left)/i;
+const HARM = { release: "Release of product", shock: "Electric shock", crush: "Crushing injury", incident: "Accident", collapse: "Collapse on people" };
+export const harmLine = s => HARM[s.trim().toLowerCase()] || s;

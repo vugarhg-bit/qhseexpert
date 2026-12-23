@@ -1,7 +1,7 @@
 // Toolbox Talk. Free and Standard: built here from the reviewed libraries, no model call. Pro: written by Claude with the same library as the reference.
 import { TOOLBOX_LIBRARY_ENC } from "./toolbox-library-data.js";
 import { getMaster, generalControls } from "./library.js";
-import { stopLine, readyLines, emergencyLines, checkPoint, GENERAL } from "./toolbox-words.js";
+import { stopLine, readyLines, emergencyLines, checkPoint, harmLine, GENERAL } from "./toolbox-words.js";
 import { newValues } from "./work-state.js";
 import { TB_FOCUS, TB_REASON, TB_TODAY, TB_SIZE, TB_LANG } from "../../../ai/app/toolbox-core.js";
 let cache = null;
@@ -36,7 +36,7 @@ export function pickHazards(m, size, focus, general = new Set()) {
     take.forEach(x => used.add(x.c));
     const does = take.length > 1 ? take : [...take, ...(h.controls || []).filter(c => /^PPE/i.test(c) && !general.has(c)).slice(0, 1).map(c => ({ c }))];
     if (!does.length) does.push(...(h.controls || []).slice(0, 2).map(c => ({ c })));
-    return { hazard: cap(h.source) + (h.mechanism ? ": " + inner(h.mechanism) : ""), what_can_happen: cap((h.consequences || []).map((c, n) => n && /^[A-Z][a-z]/.test(c) ? c.charAt(0).toLowerCase() + c.slice(1) : c).join(", ")), what_we_do: uniq(does.map(x => clean(x.c))), _step: h.work_step, _hit: hit(h) };
+    return { hazard: cap(h.source) + (h.mechanism ? ": " + inner(h.mechanism) : ""), what_can_happen: cap(harmLine((h.consequences || []).map((c, n) => n && /^[A-Z][a-z]/.test(c) ? c.charAt(0).toLowerCase() + c.slice(1) : c).join(", "))), what_we_do: uniq(does.map(x => clean(x.c))), _step: h.work_step, _hit: hit(h) };
   });
 }
 function base({ intake, title, minutes, today, reason }) {
