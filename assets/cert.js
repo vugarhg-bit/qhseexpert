@@ -10,8 +10,8 @@
 .qc .bg{position:absolute;inset:0;width:100%;height:100%}
 .qc .in{position:absolute;inset:6% 8% 10.5%;display:flex;flex-direction:column;align-items:center;text-align:center}
 .qc .brand{display:flex;align-items:center;gap:1.2cqw;font:800 1.45cqw/1 Manrope,sans-serif;letter-spacing:.32em;text-transform:uppercase}
-.qc .brand i{width:3.2cqw;height:3.2cqw;border-radius:50%;background:var(--acc);display:grid;place-items:center}
-.qc .brand i svg{width:58%;height:58%}
+.qc .brand i{width:4.2cqw;height:4.2cqw;display:block;flex:0 0 4.2cqw}
+.qc .brand i img{display:block;width:100%;height:100%;object-fit:contain}
 .qc .t1{margin-top:2.6cqw;font:700 6.2cqw/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.14em;text-transform:uppercase}
 .qc .t2{margin-top:.8cqw;font:800 1.35cqw/1 Manrope,sans-serif;letter-spacing:.5em;text-transform:uppercase;color:var(--gold)}
 .qc .rule{display:flex;align-items:center;gap:1.2cqw;margin:1.8cqw 0 1.2cqw;color:var(--gold)}
@@ -134,7 +134,7 @@
       var X = TX[o.lang];
       var url = "https://qhseexpert.com/verify/?id=" + encodeURIComponent(o.id);
       var wm = o.registered ? "" : '<div class="wm" aria-hidden="true">' + Array(40).fill("<span>" + (X ? X.wm : "NOT REGISTERED · PREVIEW") + "</span>").join("") + "</div>";
-      var logo = '<svg viewBox="0 0 24 24" fill="none" stroke="#0B0C0E" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 12 4 4 8-8"/></svg>';
+      var logo = '<img src="/assets/brand/qhse-expert-icon.svg" alt="" />';
       var q = qr(url);
       return '<div class="qc' + (o.registered ? "" : " unreg") + '">' + border() + '<div class="in">' +
         '<div class="brand"><i>' + logo + "</i>QHSE Expert</div>" +
