@@ -11,3 +11,6 @@ drop policy if exists ai_org_plans_member_select on public.ai_org_plans;
 create policy ai_org_plans_member_select on public.ai_org_plans for select to authenticated
   using (exists (select 1 from public.memberships m where m.organization_id = ai_org_plans.organization_id and m.user_id = (select auth.uid())));
 -- No insert/update/delete policies: plans are changed only by the platform owner (service role / SQL) or the payment webhook.
+
+grant select on public.ai_org_plans to authenticated;
+revoke insert, update, delete on public.ai_org_plans from authenticated, anon;
