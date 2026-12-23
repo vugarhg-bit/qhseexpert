@@ -120,7 +120,8 @@ label.chip.consent{border-radius:12px;align-items:flex-start;font-weight:400;pad
 <div class="notice" id="rv-pro"><strong>Pro service.</strong> Document Review works only on the Pro plans (Pro 15, Pro 30, Pro 50, Pro 100). It is not included in Free or Standard. One review counts as one document of your plan.</div>
 <div id="rv-locked" class="panel2 hidden"><h3>Upgrade to Pro to review your documents</h3><p>Upload your own policy, procedure, plan, risk assessment or other document. Claude checks its quality and tells you what is good, what is wrong and why, what is missing, and gives ready wording to paste.</p><div id="rv-plans" class="actions"></div></div>
 <div id="rv-form" class="hidden"><div class="quick panel2"><h3>1. Your document</h3>
-<div class="field"><label for="rv-file">File: Word (.docx), PDF, Excel (.xlsx) or text, up to 15 MB</label><input type="file" id="rv-file" accept=".docx,.pdf,.xlsx,.txt,.md,.csv"><p class="muted small" id="rv-status" aria-live="polite">A scanned PDF has no text inside and cannot be read.</p></div>
+<div class="field"><label for="rv-file">File: Word (.docx), PDF, Excel (.xlsx) or text, up to 15 MB</label><input type="file" id="rv-file" accept=".docx,.pdf,.xlsx,.txt,.md,.csv"><p class="muted small" id="rv-status" aria-live="polite">A scanned PDF has no text inside and cannot be read.</p>
+<details class="pick"><summary>No file at hand? Paste the text <span class="count hidden"></span></summary><textarea id="rv-paste" rows="6" maxlength="100000" aria-label="Text of the document" placeholder="Paste the text of the document here"></textarea></details></div>
 <div class="two"><div class="field"><label>Kind of document</label><select id="rv-kind"><option>Policy</option><option>Procedure</option><option>Work instruction</option><option>Management system manual</option><option>HSE plan</option><option>Quality plan</option><option>Emergency plan</option><option>Risk assessment or JSA</option><option>Method statement</option><option>Inspection and test plan</option><option>Audit report or checklist</option><option>Register or log</option><option>Form or record</option><option>Job description</option><option>Contract or tender document</option><option>Training material</option><option>Other</option></select></div>
 <div class="field"><label>Who works with it?</label><select id="rv-readers"><option>Workers on site or in the shop</option><option selected>Supervisors and engineers</option><option>Managers</option><option>Client</option><option>Auditor or authority</option></select></div>
 <div class="field"><label>Type of company</label><select id="rv-industry"></select></div>
@@ -141,7 +142,7 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 import { initDcForm, collectDc, dcReady, buildDcDocx, buildDcXlsx, buildDcPdf, refreshRegister, dcToolbar, dcNewRow, pdfUnicodeFont } from "./dc.js?v=4";
 import { initAuditForm, collectAudit, refreshAudit, buildAuditDocx, buildAuditXlsx, buildAuditPdf, resultOptions, auditTool, auditNewRow } from "./audit.js?v=3";
 import { initAssessForm, collectAssess, refreshAssessment, renderAssessment, buildAssessDocx, buildAssessXlsx, buildAssessPdf, verdictOptions, assessTool, assessNewRow } from "./assess.js?v=2";
-import { initReviewForm, collectReview, refreshReview, renderReview, buildReviewDocx, buildReviewXlsx, buildReviewPdf, statusOptions, reviewTool, reviewNewRow } from "./review.js?v=1";
+import { initReviewForm, collectReview, refreshReview, renderReview, buildReviewDocx, buildReviewXlsx, buildReviewPdf, statusOptions, reviewTool, reviewNewRow } from "./review.js?v=2";
 import { buildDocx, buildPdf, methodClientRows, rebalanceEqualColumns } from "./export-layout.js?v=4";
 import { MS_STAGES, MS_ONLY, MS_DATA } from "./ms-stages.js?v=3";
 const API_BASE="https://qhseexpert-ai-api.vugarhg.workers.dev";
@@ -157,7 +158,7 @@ async function init(){
  const {data}=await supabase.auth.getSession();if(data.session)await signedIn(data.session.user);
  }catch(e){message("config-msg","Unable to load service configuration: "+e.message,"error")}
 }
-async function signedIn(user){$("setup").classList.add("hidden");$("app").classList.remove("hidden");$("logout").classList.remove("hidden");$("user-label").textContent=user.email||"Signed in";await loadOrgs()}
+async function signedIn(user){$("password").value="";$("setup").classList.add("hidden");$("app").classList.remove("hidden");$("logout").classList.remove("hidden");$("user-label").textContent=user.email||"Signed in";await loadOrgs()}
 document.querySelectorAll("[data-auth]").forEach(b=>b.onclick=()=>{authMode=b.dataset.auth;document.querySelectorAll("[data-auth]").forEach(x=>x.classList.toggle("active",x===b));$("auth-submit").textContent=authMode==="signin"?"Sign in":"Create account";$("password").autocomplete=authMode==="signin"?"current-password":"new-password"});
 $("auth-submit").onclick=async()=>{try{const email=$("email").value.trim(),password=$("password").value;if(!email||password.length<8)throw Error("Enter a valid email and a password with at least 8 characters.");let result=authMode==="signin"?await supabase.auth.signInWithPassword({email,password}):await supabase.auth.signUp({email,password});if(result.error)throw result.error;if(result.data.session)await signedIn(result.data.user);else message("auth-msg","Check your email to confirm your account, then sign in.");}catch(e){$("auth-msg").textContent=e.message}};
 $("logout").onclick=async()=>{await supabase.auth.signOut();location.reload()};

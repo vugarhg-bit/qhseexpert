@@ -20,12 +20,13 @@ export function initReviewForm(root){
  const q=s=>root.querySelector(s),msg=(t,bad)=>{q("#rv-status").textContent=t;q("#rv-status").style.color=bad?"#ffb4b4":""};
  q("#rv-industry").innerHTML='<option value="">Not specified</option>'+AU_PROFILES.map(p=>"<option>"+p[1]+"</option>").join("");
  root.querySelectorAll('[data-rv="against"]').forEach(e=>e.onchange=()=>q("#rv-req-field").classList.toggle("hidden",!root.querySelector('[value="Client or contract requirements"]').checked));
- q("#rv-file").onchange=async e=>{const f=e.target.files[0];current=null;if(!f)return msg("Choose a file.");if(f.size>15*1048576)return msg("The file is larger than 15 MB.",1);msg("Reading "+f.name+"…");
+ q("#rv-paste").oninput=e=>{const t=e.target.value.trim();if(t){q("#rv-file").value="";current={name:"Pasted text",text:t,pasted:true};msg("Pasted: about "+t.split(/\s+/).length.toLocaleString("en-US")+" words. Choose the kind of document below.")}else if(current?.pasted){current=null;msg("Choose a file or paste the text.")}};
+ q("#rv-file").onchange=async e=>{q("#rv-paste").value="";const f=e.target.files[0];current=null;if(!f)return msg("Choose a file.");if(f.size>15*1048576)return msg("The file is larger than 15 MB.",1);msg("Reading "+f.name+"…");
   try{const t=await readFile(f);if(e.target.files[0]!==f)return;if(t.replace(/\s/g,"").length<200)throw Error("Almost no text was found. A scanned PDF has no text inside; upload the Word file or a PDF exported from it.");current={name:f.name,text:t};const n=f.name.toLowerCase().replace(/[_-]+/g," "),g=GUESS.find(([,re])=>re.test(n));if(g)q("#rv-kind").value=g[0];const w=t.split(/\s+/).length;msg("Read: about "+w.toLocaleString("en-US")+" words."+(t.length>100000?" The file is long; the first part (about 100,000 characters) will be reviewed.":"")+(g?" Kind of document: "+g[0]+". Change it if it is wrong.":""))}catch(x){msg(x.message||"The file could not be read.",1)}};
 }
 export function collectReview(root){
  const q=s=>root.querySelector(s),v=g=>[...root.querySelectorAll('[data-rv="'+g+'"]:checked')].map(e=>e.value).join("; ");
- if(!current)throw Error("Choose a file first and wait until it is read.");if(!v("against"))throw Error("Choose at least one thing to check the document against.");
+ if(!current)throw Error("Choose a file or paste the text first.");if(!v("against"))throw Error("Choose at least one thing to check the document against.");
  const req=/Client or contract/.test(v("against"))?q("#rv-req").value.trim():"";if(/Client or contract/.test(v("against"))&&!req)throw Error("Paste the requirements of the client or contract, or untick this choice.");
  if(!q("#rv-consent").checked)throw Error("Please confirm that you may share this document.");
  return{project:current.name,review_file:current.name,review_text:current.text.slice(0,101000),review_kind:q("#rv-kind").value,review_readers:q("#rv-readers").value,review_industry:q("#rv-industry").value,review_depth:q("#rv-depth").value,review_language:q("#rv-lang").value,review_against:v("against"),review_requirements:req,review_focus:v("focus"),review_consent:"yes"};
