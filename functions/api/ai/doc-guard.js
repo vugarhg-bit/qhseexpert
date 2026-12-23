@@ -2,6 +2,7 @@
 // 1. planPrompt: one method and the state of the plant at every stage, agreed before the stages are written.
 // 2. reviewPrompt + applyReview: a second reading that looks for contradictions and corrects single actions.
 // 3. checkDocument + cleanText: rules in code. They do not depend on a model and run for every plan.
+import { checkState, newStateChanges, TAG_NAMES } from "./work-state.js";
 const str = v => typeof v === "string" ? v.trim() : "", list = v => Array.isArray(v) ? v : [];
 const S = { type: "string" }, L = { type: "array", items: S }, obj = p => ({ type: "object", additionalProperties: false, required: Object.keys(p), properties: p });
 
@@ -41,17 +42,21 @@ export const WRITING = " Write short: one instruction per action, not more than 
 // ---- 2. Review after writing ----
 const splitActions = m => { const a = str(m).split(/\n+/).map(x => x.trim()).filter(Boolean); const out = []; for (const l of a) /^\d{1,2}[.)]\s/.test(l) || !out.length ? out.push(l.replace(/^\d{1,2}[.)]\s*/, "")) : out[out.length - 1] += " " + l; return out; };
 const joinActions = a => a.map((x, i) => (i + 1) + ". " + x).join("\n");
+export const actionsOf = splitActions, methodOf = joinActions;
+// A stage written by the strong model over a reviewed stage: every action says which reviewed action it details.
+export const LOCKED_ACTIONS = { type: "array", items: obj({ base: { type: "integer" }, text: S, changes: { type: "array", items: { type: "string", enum: TAG_NAMES } } }) };
+export const lockPrompt = reviewed => " LOCKED ORDER: the actions below were checked by a specialist and their order is fixed. Return actions instead of method. Detail every reviewed action in the given order; one reviewed action may become several actions with the same base. base = number of the reviewed action; 0 = an action that you add for detail, a check, a record or a failed result. An added action must not open, enter, energise, pressurise, let air in, remove isolation, release a support, dig or pour. If you think that the reviewed order is wrong, keep it and write the reason in objection; otherwise leave objection empty. changes = only the states that this action really changes; an empty list is normal. REVIEWED ACTIONS: " + reviewed.map((r, i) => (i + 1) + ". " + r).join(" ");
 export const REVIEW_MS_SCHEMA = obj({
   findings: { type: "array", items: obj({ stage: { type: "integer" }, action: { type: "integer" }, severity: { type: "string", enum: ["critical", "major", "minor"] }, problem: S, change: { type: "string", enum: ["replace", "delete", "insert_after", "acceptance", "add_hold_point", "replace_summary"] }, text: S }) },
   open_points: L
 });
 export const reviewMsPrompt = " REVIEW TASK: you are an independent senior engineer who did not write this method statement. Read all stages as one sequence and follow the state of the plant, the energy, the atmosphere, the supports and the people from the first action to the last. Compare the summary, limits, equipment and roles with the stages. " + ERROR_CLASSES
-  + " Return only real errors, not matters of taste; an empty list is a correct answer. For each one give the stage number (from 1; 0 for the summary), the action number, the severity (critical: could kill, injure, cause a fire or a release; major: the work would fail or be rejected; minor: wording) and one change that corrects it: replace = new full text of that action; delete = remove the action (text empty); insert_after = new action after that number (0 = at the start); acceptance = new acceptance text of the stage; add_hold_point = one more hold point; replace_summary = new activity summary. If an action is in the wrong stage, delete it there and insert it in the right one. All changes together must give one consistent sequence. Texts have no number in front and keep the style of the document. open_points: questions only the site can answer, not more than 3. Never invent site facts.";
-export const reviewMsInput = (doc, facts, plan, hints) => JSON.stringify({ supplied_facts: facts, agreed_plan: plan, automatic_warnings: hints, summary: doc.activity_summary, responsibilities: doc.responsibilities, limits: doc.technical_requirements, equipment: list(doc.equipment_schedule).map(e => e.item + " | stages " + e.used_in_steps), stages: list(doc.work_sequence).map((s, i) => ({ stage: i + 1, name: s.step, responsible: s.responsible_role, actions: splitActions(s.method).map((a, n) => (n + 1) + ". " + a), acceptance: s.acceptance, hold_points: s.hold_points })) });
+  + " Return only real errors, not matters of taste; an empty list is a correct answer. For each one give the stage number (from 1; 0 for the summary), the action number, the severity (critical: could kill, injure, cause a fire or a release; major: the work would fail or be rejected; minor: wording) and one change that corrects it: replace = new full text of that action; delete = remove the action (text empty); insert_after = new action after that number (0 = at the start); acceptance = new acceptance text of the stage; add_hold_point = one more hold point; replace_summary = new activity summary. If an action is in the wrong stage, delete it there and insert it in the right one. All changes together must give one consistent sequence. Actions marked [reviewed] were checked by a specialist: correct their wording or values when needed, but do not delete or move them; if you doubt their order, write it in open_points. Actions marked [added] come from the writer and need the closest look. Texts have no number and no mark in front and keep the style of the document. open_points: questions only the site can answer, not more than 3. Never invent site facts.";
+export const reviewMsInput = (doc, facts, plan, hints) => JSON.stringify({ supplied_facts: facts, agreed_plan: plan, automatic_warnings: hints, summary: doc.activity_summary, responsibilities: doc.responsibilities, limits: doc.technical_requirements, equipment: list(doc.equipment_schedule).map(e => e.item + " | stages " + e.used_in_steps), stages: list(doc.work_sequence).map((s, i) => ({ stage: i + 1, name: s.step, responsible: s.responsible_role, actions: splitActions(s.method).map((a, n) => (n + 1) + ". " + (s._trace ? s._trace[n]?.base ? "[reviewed] " : "[added] " : "") + a), acceptance: s.acceptance, hold_points: s.hold_points })) });
 export function applyMsReview(doc, review) {
-  const seq = list(doc.work_sequence), acts = seq.map(s => splitActions(s.method)), size = acts.map(a => a.length), ins = {}, done = [];
+  const seq = list(doc.work_sequence), acts = seq.map(s => splitActions(s.method)), size = acts.map(a => a.length), ins = {}, done = [], kept = [];
   for (const f of list(review?.findings)) {
-    const i = f.stage - 1, n = f.action, t = str(f.text).replace(/^\d{1,2}[.)]\s*/, "");
+    const i = f.stage - 1, n = f.action, t = str(f.text).replace(/^\d{1,2}[.)]\s*/, "").replace(/^\[(reviewed|added)\]\s*/i, "");
     if (f.change === "replace_summary") { if (t.length > 80) { doc.activity_summary = t; done.push(f); } continue; }
     if (!seq[i]) continue;
     if (f.change === "acceptance") { if (t.length > 20) { seq[i].acceptance = t; done.push(f); } continue; }
@@ -59,10 +64,14 @@ export function applyMsReview(doc, review) {
     if (f.change === "insert_after" && n >= 0 && n <= size[i] && t.length > 10) { (ins[i + ":" + n] ??= []).push(t); done.push(f); continue; }
     if (!(n >= 1 && n <= size[i])) continue;
     if (f.change === "replace" && t.length > 10) { acts[i][n - 1] = t; done.push(f); }
+    // A reviewed action is never removed by the model; its doubt is shown to the user.
+    const tr = seq[i]._trace, b = tr?.[n - 1]?.base;
+    if (f.change === "delete" && b && tr.filter((x, k) => x.base === b && acts[i][k]).length < 2) { kept.push("Stage " + f.stage + ": the second reading doubts the reviewed action \"" + acts[i][n - 1].slice(0, 120) + "\". " + str(f.problem)); continue; }
     // A stage never loses so many actions that nothing useful is left.
     if (f.change === "delete" && acts[i].filter(Boolean).length + (Object.keys(ins).filter(k => k.startsWith(i + ":")).length) > 3) { acts[i][n - 1] = ""; done.push(f); }
   }
-  seq.forEach((s, i) => { const out = [...(ins[i + ":0"] || [])]; for (let n = 1; n <= size[i]; n++) { if (acts[i][n - 1]) out.push(acts[i][n - 1]); out.push(...(ins[i + ":" + n] || [])); } s.method = joinActions(out); });
+  seq.forEach((s, i) => { const out = [], tr = []; const add = (t, x) => { out.push(t); tr.push(x); }; for (const t of ins[i + ":0"] || []) add(t, { base: 0, tags: [] }); for (let n = 1; n <= size[i]; n++) { if (acts[i][n - 1]) add(acts[i][n - 1], s._trace?.[n - 1] || { base: 0, tags: [] }); for (const t of ins[i + ":" + n] || []) add(t, { base: 0, tags: [] }); } s.method = joinActions(out); if (s._trace) s._trace = tr; });
+  done.kept = kept;
   return done;
 }
 export const reviewRaSchema = row => obj({
@@ -86,6 +95,8 @@ export function applyRaReview(doc, review) {
 }
 
 // ---- 3. Rules in code ----
+// Reviewed hold points stay in the stage even when the writer left them out.
+export const lockHold = (points, reviewed) => { const isHold = h => /\bhold\b/i.test(h) && !/no formal hold/i.test(h), p = list(points), r = list(reviewed).filter(isHold); return r.length && !p.some(isHold) ? [...r, ...p.filter(x => !/no formal hold/i.test(x))] : p; };
 // Order rules: "then" may not happen before the first "first". need: the rule applies only when the text or task fits.
 const NOT = /^(do not|never|no |not |don['’]t|nobody|without|stop|if |only |keep |confirm|check that|verify that|plan|agree|brief|review|prepare|request|obtain|get |discuss|hold (a|the)|calculate|choose|compare)/i;
 const ORDER = [
@@ -112,6 +123,22 @@ const FORBIDDEN = [
   [/\b(stand|work|walk|pass)\b[^.;]{0,20}\b(under|below|beneath) (the |a )?(suspended )?load\b/i, "people are under a suspended load"],
   [/\b(bypass|defeat|bridge|disable)\b[^.;]{0,25}\b(interlock|safety device|emergency stop|gas alarm|guard)\b/i, "a safety device is bypassed"],
   [/\brescue(r|rs| team)?\b[^.;]{0,30}\benters?\b[^.;]{0,30}\bwithout\b[^.;]{0,30}\b(breathing|air|apparatus)\b/i, "rescuers enter without breathing protection"],
+  [/\boxygen\b[^.;]{0,25}\bto (ventilate|purge|blow|clean|cool|pressuri[sz]e|test)\b/i, "oxygen is used for ventilation, purging, cleaning or testing"],
+  [/\b(tighten|re-?torque|loosen|open|break|remove|dismantle|enter|clean|clear|adjust|repair|lubricate|grease|refuel|unblock|touch)\b[^.;]{0,60}\b(while|when|as) (it|they|the \w+( \w+)?|people|workers|entrants) (is|are) (still )?(pressuri[sz]ed|under pressure|running|moving|rotating|live|energi[sz]ed|inside|hot)\b/i, "work is done while the system is pressurised, live or running, or while people are inside"],
+  [/\b(clean|clear|adjust|repair|lubricate|grease|refuel|unblock|touch|service)\b[^.;]{0,20}\b(the|a|an) (running|moving|rotating|energi[sz]ed)\b|\bwork on (live|energi[sz]ed)\b/i, "work is done on running or live equipment"],
+  [/\b(use|lift with|work with|continue with)\b[^.;]{0,25}\b(damaged|defective|worn|cracked|expired|untested|uncertified|broken|frayed)\b/i, "damaged or untested equipment is used"],
+  [/\b(switch off|turn off|disconnect|silence|mute|disable|deactivate|tape over|tie back|wedge)\b[^.;]{0,35}\b(alarms?|gas detectors?|fire detectors?|smoke detectors?|guards?|interlocks?|emergency stops?|dead-man|limit switch(es)?)\b/i, "an alarm, detector or guard is switched off"],
+  [/\b(leave|leaves|left)\b[^.;]{0,40}\b(alone|unattended|unguarded|unprotected)\b|\b(attendant|fire watch|standby person|signaller|banksman)\b[^.;]{0,40}\b(fetches|helps|leaves|goes)\b/i, "a person, a load or a place is left without watch"],
+  [/\b(enter|work|weld|dig|lift|start|climb|open|continue|begin)\b[^.;]{0,50}\bwithout (an? |the |any )?(attendant|fire watch|permit|gas test|harness|banksman|signaller|isolation|breathing|support|guardrail|lift plan|test|protection|waiting)\b/i, "work is done without a required protection"],
+  [/\b(climb|stand|sit|step)\b[^.;]{0,15}\b(on|onto|over) (the )?(guardrails?|handrails?|mid-?rails?|load|hook|top rung)\b/i, "people climb on a guardrail or a load"],
+  [/\b(ride|lift|raise|carry|move|transport)\b[^.;]{0,20}\b(people|persons?|workers?|a man)\b[^.;]{0,25}\b(hook|forks|pallet|bucket|load|sling)\b/i, "people are lifted or carried on a hook, forks or a bucket"],
+  [/\b(drive|travel|move|run)\b[^.;]{0,25}\bwith (the |a )?(load|basket|boom|bucket|tipper|body|mast) (raised|elevated|up|high)\b/i, "a machine travels with the load or boom raised"],
+  [/\b(strike|cut|remove|strip|take out|pull)\b[^.;]{0,30}\b(props?|formwork|falsework|shoring|bracing|supports?|trench boxes)\b[^.;]{0,25}\bbefore\b/i, "supports are removed before the structure or ground is safe"],
+  [/\b(energi[sz]e|enter|dig|excavate|pour|lift|open|start|weld|pressuri[sz]e)\b[^.;]{0,50}\bbefore (the )?(gas |insulation |air |cube |final )?(test|inspection|permit|release|isolation|check|survey|approval)( is (done|finished|signed|complete))?\b/i, "work starts before its test, permit or inspection"],
+  [/\b(wash|pour|drain|discharge|empty|dump|flush|tip|let)\b[^.;]{0,40}\b(oil|fuel|diesel|chemicals?|acid|paint|solvent|sludge|slurry|coolant)\b[^.;]{0,30}\b(rain drain|storm drain|sewer|soil|ground|river|sea|ditch|gully)\b/i, "oil or chemicals go to soil or a drain"],
+  [/\bsmok(e|ing)\b[^.;]{0,25}\b(only|allowed|permitted|near|is possible)\b/i, "smoking is allowed near the work"],
+  [/\b(lighter|naked flame|open flame|match(es)?|burning paper)\b[^.;]{0,30}\b(leak|gas|check|find|test)\b|\b(leak|gas)\b[^.;]{0,40}\bwith (a |an )?(lighter|naked flame|open flame|match)\b/i, "a leak is tested by flame"],
+  [/\bto (save time|finish (faster|earlier|sooner)|avoid (a )?delay|speed up)\b/i, "a protection is reduced to save time"],
   [/\bsmell\b[^.;]{0,30}\b(to (check|test|detect|find))\b|\b(naked flame|lighter|match)\b[^.;]{0,30}\b(leak|test)\b/i, "a leak is tested by smell or flame"]
 ];
 const num = x => parseFloat(String(x).replace(",", "."));
@@ -123,6 +150,7 @@ const LIMITS = [
   [/RCD[^.;|]{0,30}?(\d+)\s*mA/gi, v => v > 30, v => "RCD of " + v + " mA for portable tools is above 30 mA"],
   [/(?:H2S|hydrogen sul(?:ph|f)ide)[^.;|]{0,20}?(?:below|under|less than|≤|<)\s*(\d+)\s*ppm/gi, v => v > 10, v => "H2S limit of " + v + " ppm is above 10 ppm"],
   [/fire watch[^.;|]{0,50}?(\d+)\s*min/gi, v => v < 30, v => "fire watch of " + v + " minutes is shorter than 30 minutes (OSHA 1910.252)"],
+  [/(?:support|shor|batter|protect)[^.;|]{0,60}?(?:deeper than|over|exceed(?:s|ing)?|more than)\s*(\d+(?:[.,]\d+)?)\s*m\b/gi, v => v > 1.5 && v < 8, v => "trench support only from " + v + " m; the usual limit is 1.5 m (OSHA 1926.652)"],
   [/scaffold[^.;|]{0,60}?every\s*(\d+)\s*days/gi, v => v > 7, v => "scaffold inspection every " + v + " days is longer than 7 days"]
 ];
 const sentences = t => str(t).split(/(?<=[.;!?])\s+|\n+/).map(x => x.trim().replace(/^\d{1,2}[.)]\s*/, "")).filter(Boolean);
@@ -160,7 +188,9 @@ export function checkDocument(type, doc, facts = {}) {
   const task = str(facts.task) + " " + str(facts.conditions), out = [];
   if (type === "method_statement") {
     const seq = list(doc.work_sequence);
-    out.push(...checkOrder(seq, task), ...checkText(msParts(doc)));
+    const order = checkOrder(seq, task), state = checkState(seq.map(s => ({ method: s.method, tags: s._trace?.map(t => t.tags) })), task).filter(x => !order.some(o => o.stage === x.stage && o.action === x.action));
+    out.push(...order, ...state, ...checkText(msParts(doc)));
+    seq.forEach((s, i) => { if (s._trace && s._reviewed) for (const x of newStateChanges(splitActions(s.method).map((text, n) => ({ text, base: s._trace[n]?.base || 0 })), s._reviewed)) out.push({ id: "unreviewed", stage: i + 1, action: x.n, severity: "major", problem: "Stage " + (i + 1) + " action " + x.n + " is not in the reviewed order of work and changes the state of the plant. Confirm it: " + x.a.text.slice(0, 160) }); });
     if (CRITICAL_WORK.test(str(facts.task)) && !seq.some(s => list(s.hold_points).some(h => /hold/i.test(h) && !/no formal hold/i.test(h)))) out.push({ id: "no_hold", severity: "major", problem: "No stage has a hold point" });
   }
   if (type === "risk_assessment") {
