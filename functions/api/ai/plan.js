@@ -13,6 +13,6 @@ export async function onRequestGet({ request, env }) {
     const u = await fetch(base + "/auth/v1/user", { headers: { apikey: env.SUPABASE_ANON_KEY, authorization: "Bearer " + token } });
     if (!u.ok) return reply({ error: "Session expired." }, 401);
     const p = await planUsage(base, token, env.SUPABASE_ANON_KEY, org);
-    return reply({ plan: p.plan, label: p.label, engine: p.engine, used: p.used, limit: p.limit, period: p.period, premium: p.premium, premium_ready: p.premium && !!env.ANTHROPIC_API_KEY });
+    return reply({ plan: p.plan, label: p.label, engine: p.engine, used: p.used, limit: p.limit, period: p.period, premium: p.premium, unlimited: p.unlimited, premium_ready: p.premium && !!env.ANTHROPIC_API_KEY });
   } catch (e) { return reply({ error: e.message || "Error" }, 500); }
 }

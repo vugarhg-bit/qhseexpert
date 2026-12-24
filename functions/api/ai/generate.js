@@ -123,15 +123,19 @@ export const AI_PLANS = {
   pro50: { limit: 50, period: "month", premium: true, label: "Pro 50", engine: "QHSE Expert AI Pro \u00b7 Claude" },
   pro100: { limit: 100, period: "month", premium: true, label: "Pro 100", engine: "QHSE Expert AI Pro \u00b7 Claude" }
 };
+// The site owner's own organisation: no monthly, daily or hourly limit on the template plans. Paid-engine plans keep their limits.
+// Membership of the organisation is checked before this is used.
+const UNLIMITED_ORGS = new Set(["a0565ca8-eba2-4589-a8eb-06567e6babb4"]);
 export async function planUsage(base, token, anon, orgId) {
   const rows = await supabase(base + "/rest/v1/ai_org_plans?select=plan,extra_documents&organization_id=eq." + encodeURIComponent(orgId), token, anon);
   const plan = AI_PLANS[rows?.[0]?.plan] ? rows[0].plan : "free";
   const cfg = AI_PLANS[plan];
-  const limit = cfg.limit + (rows?.[0]?.extra_documents || 0);
+  const unlimited = !cfg.premium && UNLIMITED_ORGS.has(String(orgId).toLowerCase());
+  const limit = unlimited ? 100000 : cfg.limit + (rows?.[0]?.extra_documents || 0);
   const now = new Date();
   const since = cfg.period === "month" ? "&created_at=gte." + encodeURIComponent(new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1)).toISOString()) : "";
   const used = await supabase(base + "/rest/v1/ai_document_audit_events?select=id&event_type=eq.ai_draft_generated&organization_id=eq." + encodeURIComponent(orgId) + since + "&limit=" + (limit + 1), token, anon);
-  return { plan, limit, used: Array.isArray(used) ? used.length : 0, period: cfg.period, label: cfg.label, engine: cfg.engine, premium: cfg.premium };
+  return { plan, limit, used: Array.isArray(used) ? used.length : 0, period: cfg.period, label: cfg.label, engine: cfg.engine, premium: cfg.premium, unlimited };
 }
 async function supabase(path, token, anon, method = "GET", body) {
   const r = await fetch(path, { method, headers: {
@@ -177,8 +181,8 @@ export async function onRequestPost({ request, env }) {
     if (writable !== true) return json({ error: "This organisation's workspace is read-only or its subscription is inactive. Update the subscription before generating documents." }, 402);
     const useClaude = planInfo.premium && !!env.ANTHROPIC_API_KEY;
     // Usage limits (cost and abuse protection): per organisation per day and per user per hour.
-    const dayLimit = Math.max(1, parseInt(env.AI_DAILY_ORG_LIMIT, 10) || 30);
-    const hourLimit = Math.max(1, parseInt(env.AI_HOURLY_USER_LIMIT, 10) || 8);
+    const dayLimit = planInfo.unlimited ? 100000 : Math.max(1, parseInt(env.AI_DAILY_ORG_LIMIT, 10) || 30);
+    const hourLimit = planInfo.unlimited ? 100000 : Math.max(1, parseInt(env.AI_HOURLY_USER_LIMIT, 10) || 8);
     const since = h => encodeURIComponent(new Date(Date.now() - h * 3600e3).toISOString());
     const evt = "/rest/v1/ai_document_audit_events?select=id&event_type=eq.ai_draft_generated&organization_id=eq." + encodeURIComponent(orgId);
     const orgUsed = await supabase(base + evt + "&created_at=gte." + since(24) + "&limit=" + (dayLimit + 1), token, env.SUPABASE_ANON_KEY);
