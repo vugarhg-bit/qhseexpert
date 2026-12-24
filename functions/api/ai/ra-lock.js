@@ -152,15 +152,25 @@ const NEAR = [["hot_work", "explosion", "fire"], ["trapped", "pressure_test", "t
 const looksLike = (r, f) => !!f && f[1].test(textOf(r));
 
 // Reviewed fatal hazards for the user's own steps. outside: hazards of stages that the user's steps do not show.
+const COMMON = /\b(set(ting)?( ?up)?|in place|carry(ing)? out|work(ing|s)?|area|site|equipment|plan(ning)?|prepar(e|ing|ation)|complete|clear|make|and|the|for|with)\b/gi;
+// 2 for the same text, otherwise the share of common words without the general ones.
+export const stepMatch = (step, name) => { if (step === name) return 2; const x = str(step).replace(COMMON, " "), y = str(name).replace(COMMON, " "); return Math.max(covers(x, y), covers(y, x)) * 0.5 + covers(x, y) * 0.5; };
+// Which of the user's steps carries each step of the library; -1 when the user's steps do not show that stage.
+export function mapSteps(own, steps) {
+  const M = own.length, n = steps.length, map = new Map();
+  own.forEach((name, j) => {
+    // "Set up" does not match "set members in place". Between equal matches the nearer place in the sequence wins.
+    const near = i => 0.1 * (1 - Math.abs(i / Math.max(n - 1, 1) - j / Math.max(M - 1, 1)));
+    const score = steps.map((s, i) => { const v = stepMatch(s, name); return v && v < 2 ? v + near(i) : v; }), best = score.indexOf(Math.max(...score));
+    map.set(name, score[best] >= 0.38 ? best : n >= Math.ceil(M * 0.7) ? Math.round(j * (n - 1) / Math.max(M - 1, 1)) : -1);
+  });
+  return map;
+}
 export function fatalHazards(master, steps) {
   const all = list(master?.hazards).filter(h => (Number(h.S) >= 5 || DEADLY.test(list(h.consequences).join(" "))) && !NOT_A_ROW.test(str(h.category)));
-  const own = list(master?.steps), M = own.length, n = steps.length, map = new Map();
-  own.forEach((name, j) => {
-    const score = steps.map(s => s === name ? 2 : Math.max(covers(s, name), covers(name, s)) * 0.5 + covers(s, name) * 0.5), best = score.indexOf(Math.max(...score));
-    map.set(name, score[best] >= 0.34 ? best : n >= Math.ceil(M * 0.7) ? Math.round(j * (n - 1) / Math.max(M - 1, 1)) : -1);
-  });
+  const map = mapSteps(list(master?.steps), steps);
   const rows = [], outside = [];
-  for (const h of all) { const i = map.has(h.work_step) ? map.get(h.work_step) : -1; if (i >= 0) rows.push({ ...h, step: steps[i] }); else outside.push(h); }
+  for (const h of all) { const i = map.has(h.work_step) ? map.get(h.work_step) : -1; if (i >= 0) rows.push({ ...h, rS: Number(h.S) >= 4 ? Math.max(Number(h.S), Number(h.rS) || 0) : h.rS, step: steps[i] }); else outside.push(h); }
   return { rows, outside };
 }
 // Text for the step prompt: the model gets the numbers of the hazards it has to keep.

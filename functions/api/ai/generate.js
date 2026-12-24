@@ -391,8 +391,8 @@ export async function onRequestPost({ request, env }) {
     const matrixSize = /^Simple 3x3/i.test(str(safeIntake.risk_matrix)) ? 3 : !str(safeIntake.risk_matrix) || /^Standard 5x5/i.test(str(safeIntake.risk_matrix)) ? 5 : 0;
     // Code-only path: when the library covers every step, the whole document is assembled without a model call.
     if (master && type === "risk_assessment" && !useClaude && stepList.length >= 2 && stepList.length <= 20) {
-      const usedHz = new Set(); const libRows = stepList.map((st, i) => assembleStep(master, st, usedHz, { i, n: stepList.length }));
-      if (libRows.every(r => r && r.length >= 3)) {
+      const libRows = stepList.map((st, i) => assembleStep(master, st, stepList, i));
+      if (libRows.every(r => r && r.length)) {
         const draft = { hazard_scenarios: libRows.flat() };
         lockRegister(draft, fatal.rows, stepList, { size: matrixSize });
         const rows = unmark(draft).hazard_scenarios;
@@ -408,7 +408,7 @@ export async function onRequestPost({ request, env }) {
     const msTemplate = type === "method_statement" && str(safeIntake.library_id) ? pickMsTemplate(await getMsLibrary(env), safeIntake) || templateFromMaster(master) : null;
     let msDraft = null;
     if (msTemplate && stepList.length >= 2 && stepList.length <= 20) {
-      const used = new Set(), notes = master ? stepList.map((st, i) => (assembleStep(master, st, used, { i, n: stepList.length }) || []).slice(0, 3).map(r => String(r.hazard_category || "").replace(/^[^-]*-\s*/, "") + ": " + (r.additional_controls || []).slice(0, 2).map(c => String(c).replace(/^(Elimination|Substitution|Engineering|Administrative|PPE):\s*/i, "")).join("; "))) : null;
+      const notes = master ? stepList.map((st, i) => (assembleStep(master, st, stepList, i) || []).slice(0, 3).map(r => String(r.hazard_category || "").replace(/^[^-]*-\s*/, "") + ": " + (r.additional_controls || []).slice(0, 2).map(c => String(c).replace(/^(Elimination|Substitution|Engineering|Administrative|PPE):\s*/i, "")).join("; "))) : null;
       msDraft = buildMsDocument(msTemplate, safeIntake, stepList, { ppe: master ? buildGeneral(master, safeIntake, stepList).ppe_schedule : ["Hard hat, safety boots, eye protection, gloves and high-visibility clothing", "Task-specific protection as the risk assessment requires"], hazards: notes, format: templateId });
       if (!useClaude) { first = { outputText: JSON.stringify(msDraft), model: "QHSE Expert library (rule-based)" }; generationMode = "library_ms_" + stepList.length + "_steps"; }
     }
@@ -421,10 +421,10 @@ export async function onRequestPost({ request, env }) {
       const PRO_LEAD = " PAID-TIER STANDARD: you are the lead QHSE professional on this document. Write at the level of a chartered safety practitioner with 20+ years of oil, gas, construction and industrial experience, clearly beyond a generic template: make every hazard, control, owner and hold point specific to this step, equipment, location, crew and conditions supplied; use measurable controls (distances, limits, ratings, frequencies, acceptance criteria) where the facts allow, name the governing standards or regulations where you are sure of them (e.g. ISO 45001, IOGP, OSHA, relevant EN/IEC/API), identify credible interfaces and failure modes a checklist would miss, and ensure the hierarchy of controls is applied honestly (elimination and engineering before administrative and PPE). Never invent client facts; mark unknowns as Proposed or to be confirmed.";
       const REF_NOTE = " REFERENCE ONLY: the expert base below is a baseline of reviewed content. Learn from it where useful, but do not copy it or limit yourself to it: your own judgement leads, improve on it, and omit anything that does not fit.";
       const stepSystem = systemPrompt + " STEP TASK: you are given ONE work step. Return 5 to 7 distinct, credible hazard rows for that step only. Set work_step to the exact step text. Cover different hazard categories relevant to the supplied facts (energy, physical, chemical, ergonomic, environmental, human factors, interfaces), apply the hierarchy of controls, give integer likelihood and severity values from 1 to 5 for initial and residual risk, keep the residual severity equal to the initial severity unless the hazard itself is removed or replaced (controls lower the likelihood), and follow every rule above on existing versus proposed controls." + PRO_LEAD + (master ? REF_NOTE + " Reference hazards for this type of work: " + masterForSteps(master) : "");
-      const usedPro = new Set(), plan = await agreePlan("risk assessment", str(safeIntake.library_id) ? pickMsTemplate(await getMsLibrary(env), safeIntake) : null);
+      const plan = await agreePlan("risk assessment", str(safeIntake.library_id) ? pickMsTemplate(await getMsLibrary(env), safeIntake) : null);
       const [g, ...parts] = await Promise.all([
         callModel(genSystem + planNote(plan), userInput, genSchema, { claudeMax: 9000, wMax: 9000 }).catch(e => ({ outputText: "" })),
-        ...stepList.map((st, i) => { const rows = assembleStep(master, st, usedPro, { i, n: stepList.length }); const libFallback = () => { if (rows && rows.length >= 3) { codeSteps++; return { outputText: JSON.stringify({ hazard_scenarios: rows }) }; } return { outputText: "" }; }; return callModel(stepSystem + (fatal ? lockRaPrompt(fatal.rows.filter(h => h.step === st)) : "") + planNote(plan, i), JSON.stringify({ work_step: st, all_steps: stepList, confirmed_project_facts: safeIntake, selected_template_contract: templateContract }), hazSchema, { claudeMax: 6000, wMax: 7000 }).then(r => (r && r.outputText) ? r : libFallback()).catch(() => libFallback()); })
+        ...stepList.map((st, i) => { const rows = assembleStep(master, st, stepList, i); const libFallback = () => { if (rows && rows.length) { codeSteps++; return { outputText: JSON.stringify({ hazard_scenarios: rows }) }; } return { outputText: "" }; }; return callModel(stepSystem + (fatal ? lockRaPrompt(fatal.rows.filter(h => h.step === st)) : "") + planNote(plan, i), JSON.stringify({ work_step: st, all_steps: stepList, confirmed_project_facts: safeIntake, selected_template_contract: templateContract }), hazSchema, { claudeMax: 6000, wMax: 7000 }).then(r => (r && r.outputText) ? r : libFallback()).catch(() => libFallback()); })
       ]);
       if (g && g.outputText) {
         try {
@@ -704,7 +704,8 @@ export async function onRequestPost({ request, env }) {
     let document; try { document=JSON.parse(outputText); } catch { return json({ error:"The AI output could not be validated as a document." }, 502); }
     cleanDocument(document);
     let expansion = "not_needed";
-    if (type === "risk_assessment" && Array.isArray(document.work_steps) && Array.isArray(document.hazard_scenarios) && Date.now() - t0 < 110000) {
+    // A register from the library is complete with one fitting hazard in a step; a model never pads it.
+    if (type === "risk_assessment" && !String(generationMode).startsWith("library_") && Array.isArray(document.work_steps) && Array.isArray(document.hazard_scenarios) && Date.now() - t0 < 110000) {
       const MIN_PER_STEP = 3;
       const stepNames = document.work_steps.map(x => String(x.step || "")).filter(Boolean);
       const thin = stepNames.filter(st => document.hazard_scenarios.filter(x => x.work_step === st).length < MIN_PER_STEP);

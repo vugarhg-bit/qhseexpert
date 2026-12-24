@@ -1,4 +1,5 @@
 // Expert Risk Assessment library: encrypted at rest in the repo, decrypted in memory with a Worker secret.
+import { mapSteps, stepMatch } from "./ra-lock.js";
 import { LIBRARY_ENC } from "./library-data.js";
 import { RA_EXTRA_ENC } from "./ra-extra-data.js";
 let cache = null, extra = null;
@@ -136,46 +137,42 @@ export function masterForSteps(m) {
 export function masterForGeneral(m) {
   return JSON.stringify({ ppe: m.ppe, competence: m.competence, emergency: m.emergency, stop_work: m.stop_work, life_saving_rules: m.life_saving_rules, process_safety: m.process_safety, simops: m.simops, environmental: m.environmental });
 }
-// Code-first assembly: map a user work step to the closest master step and copy its hazard rows (no model call).
+// Code-first assembly (no model call): every library hazard stands once, at the user's step where it really arises.
 const stem = s => new Set((String(s || "").toLowerCase().match(/[a-z]{4,}/g) || []).map(w => w.slice(0, 5)));
-export function assembleStep(m, stepText, used = new Set(), pos = null) {
+// Rows that are true for any stage of any work: they may move to a step that has no hazard of its own.
+const ANY_STAGE = /^(Long shifts, noise, unclear signals|Remote location, congested work area|Cables, hoses, offcuts and tools left|Work differs from the plan or the area changes)/i;
+export function placeHazards(m, steps) {
+  if (!m || !Array.isArray(m.hazards) || !steps.length) return null;
+  const own = [...new Set([...(m.steps || []), ...m.hazards.map(h => h.work_step)])], map = mapSteps(own, steps), M = own.length, n = steps.length, out = steps.map(() => []), words = steps.map(stem);
+  m.hazards.forEach(h => { let i = map.get(h.work_step); if (!(i >= 0)) i = Math.round(own.indexOf(h.work_step) * (n - 1) / Math.max(M - 1, 1)); out[i].push(h); });
+  const fits = (h, i) => { const t = stem([h.category, h.source, h.mechanism, h.work_step].join(" ")); let k = 0; for (const w of words[i]) if (t.has(w)) k++; return k; };
+  out.forEach((rows, i) => {
+    if (rows.length) return;
+    // Two steps of the user can be one stage of the library ("Lift columns", "Lift beams"): the second one gets the main hazards of that stage too.
+    const twin = own.map(name => [stepMatch(steps[i], name), name]).sort((a, b) => b[0] - a[0])[0];
+    if (twin && twin[0] >= 0.38) { rows.push(...m.hazards.filter(h => h.work_step === twin[1] && !ANY_STAGE.test(h.source)).sort((x, y) => y.L * y.S - x.L * x.S).slice(0, 3)); if (rows.length) return; }
+    // A step without a hazard: first a row whose words belong to this step, then one that is true for any stage.
+    let best = null;
+    out.forEach((from, k) => { if (k !== i && from.length > 1) for (const h of from) { const f = fits(h, i) - fits(h, k); if (f > 0 && (!best || f > best.f)) best = { f, h, k }; } });
+    if (!best) out.forEach((from, k) => { if (!best && from.length > 1) { const h = from.find(x => ANY_STAGE.test(x.source)); if (h) best = { h, k }; } });
+    if (best) { out[best.k].splice(out[best.k].indexOf(best.h), 1); rows.push(best.h); return; }
+    const any = m.hazards.filter(x => ANY_STAGE.test(x.source)), h = any[i % Math.max(any.length, 1)] || out[Math.max(i - 1, 0)][0] || m.hazards[0];
+    if (h) rows.push(h);
+  });
+  return out.map(r => r.sort((x, y) => y.L * y.S - x.L * x.S));
+}
+const plans = new WeakMap();
+export function assembleStep(m, stepText, steps, i) {
   if (!m || !Array.isArray(m.hazards)) return null;
-  const a = stem(stepText);
-  const groups = new Map();
-  for (const h of m.hazards) { if (!groups.has(h.work_step)) groups.set(h.work_step, []); groups.get(h.work_step).push(h); }
-  const scored = [];
-  for (const [name, rows] of groups) {
-    const b = stem(name); let inter = 0; for (const t of a) if (b.has(t)) inter++;
-    const score = inter / Math.min(a.size, b.size || 1) * 0.6 + inter / Math.max(a.size, b.size || 1) * 0.4;
-    if (inter >= 1) scored.push({ rows, score });
-  }
-  scored.sort((x, y) => y.score - x.score);
-  const lexical = scored.length && scored[0].score >= 0.25;
-  let pool = [];
-  if (lexical) { pool = [...scored[0].rows]; if (scored[1] && scored[1].score >= scored[0].score * 0.5) pool.push(...scored[1].rows); }
-  // Positional fallback: map step i of n onto the master's own step sequence when words do not match well enough.
-  if (pool.length < 3 && pos && Array.isArray(m.steps) && m.steps.length) {
-    const M = m.steps.length, j = Math.round(pos.i * (M - 1) / Math.max(pos.n - 1, 1));
-    const key0 = h => h.source + "|" + h.mechanism;
-    const order = [...Array(M).keys()].sort((p, q) => Math.abs(p - j) - Math.abs(q - j) || p - q);
-    const fresh0 = pool.filter(h => !used.has(key0(h)));
-    const cand = [], reuse = [];
-    for (const k of order) for (const h of (groups.get(m.steps[k]) || [])) { if (pool.includes(h)) continue; (used.has(key0(h)) ? reuse : cand).push(h); }
-    pool = [...fresh0];
-    for (const h of cand) { if (pool.length >= 4) break; pool.push(h); }
-    for (const h of reuse) { if (pool.length >= 3) break; pool.push(h); }
-  }
-  if (!pool.length) return null;
-  const key = h => h.source + "|" + h.mechanism;
-  const fresh = pool.filter(h => !used.has(key(h)));
-  if (fresh.length >= 3) pool = fresh;
-  const pick = [...pool].sort((x, y) => y.L * y.S - x.L * x.S).slice(0, 6);
-  pick.forEach(h => used.add(key(h)));
+  let by = plans.get(m); if (!by) plans.set(m, by = new Map());
+  const key = steps.join("\n"); if (!by.has(key)) { if (by.size > 20) by.clear(); by.set(key, placeHazards(m, steps)); }
+  const pick = by.get(key)?.[i]; if (!pick || !pick.length) return null;
   return pick.map(h => ({
     work_step: stepText, hazard_category: h.category, hazard_source: h.source, exposure_mechanism: h.mechanism,
     persons_exposed: Array.isArray(h.persons) ? h.persons : [h.persons].filter(Boolean),
     potential_consequences: h.consequences || [], existing_controls: h.existing && h.existing.some(x => !/^\(to be confirmed\)$/i.test(x)) ? h.existing : ["Site permit-to-work and safe-system-of-work arrangements (to be confirmed on site)"],
-    initial_likelihood: h.L, initial_severity: h.S, residual_likelihood: h.rL, residual_severity: h.rS,
+    // Controls make a deadly event less likely; they do not make it harmless. A severity of 4 or 5 stays.
+    initial_likelihood: h.L, initial_severity: h.S, residual_likelihood: h.rL, residual_severity: h.S >= 4 ? Math.max(h.S, h.rS) : h.rS,
     initial_risk: "PENDING", additional_controls: h.controls || [], control_owner: h.owner || "Performing Authority",
     action_due: h.due || "Before work starts", verification: h.verify || "Supervisor check and sign-off", residual_risk: "PENDING"
   }));
@@ -235,10 +232,13 @@ export function buildGeneral(m, intake, stepList) {
   const task = String(intake.task || m.title || "Work activity").trim(), loc = String(intake.location || "").trim();
   const ppe = [...(m.ppe || [])];
   for (const c of COND) if (c.ppe && has(cond, c.re) && !ppe.some(p => p.toLowerCase().includes(c.ppe.slice(0, 12).toLowerCase()))) ppe.push(c.ppe);
-  const emergencyList = [...(m.emergency || [])];
+  const emergencyList = (m.emergency || []).map(x => /offshore|\bsea\b|vessel (crane|transfer)/i.test(loc + " " + task + " " + m.title) ? x : x.replace(/medevac route/i, "route to the nearest hospital"));
   const missing = [];
-  const offshore = has([loc, cond, task, m.title].join(" "), /offshore|platform|vessel|rig\b|\bsea\b|marine/);
-  const unconfirmed = EMERG.filter(([re, label]) => !has(emergency, re) && (offshore || !/offshore/.test(label))).map(([, label]) => label.replace(/ \(offshore\)/, ""));
+  const offshore = has([loc, task, m.title, cond.replace(/rough sea/g, "")].join(" "), /offshore|(oil|gas|production|drilling|fixed) platform|(supply|support|lay|crane) vessel|vessel (crane|transfer|deck)|drilling rig|jack-?up|fpso|\bsea\b|marine/);
+  // Showers and spill kits are proposed only where the work or its conditions need them.
+  const about = [cond, task, intake.equipment, m.title, ...m.hazards.map(h => h.category + " " + h.source + " " + h.mechanism)].join(" ");
+  const wet = has(about, /chemical|\bacids?\b|caustic|alkal|solvent|corrosive|cement|wet concrete|epoxy|electrolyte|splash/), spill = has(about, /spill|\boils?\b|fuel|diesel|chemical|solvent|paint|hydrocarbon|bitumen|coolant/);
+  const unconfirmed = EMERG.filter(([re, label]) => !has(emergency, re) && (offshore || !/offshore/.test(label)) && (wet || !/shower/.test(label)) && (spill || !/^Spill/.test(label))).map(([, label]) => label.replace(/ \(offshore\)/, ""));
   if (unconfirmed.length) {
     // An arrangement the client did not confirm must not also appear as a statement of fact.
     for (let i = emergencyList.length - 1; i >= 0; i--) if (unconfirmed.some(u => emergencyList[i].toLowerCase().startsWith(u.toLowerCase()) || u.toLowerCase().startsWith(emergencyList[i].toLowerCase()))) emergencyList.splice(i, 1);
@@ -255,13 +255,13 @@ export function buildGeneral(m, intake, stepList) {
   return {
     title: "Risk Assessment - " + task,
     scope: task + (loc ? " at " + loc : "") + ". Covers: " + stepList.join("; ") + ".",
-    activity_summary: "This assessment covers " + (/^[A-Z][a-z]/.test(task) ? task[0].toLowerCase() + task.slice(1) : task) + (loc ? " at " + loc : "") + ", carried out in " + stepList.length + " steps by " + (intake.people && intake.people.trim() ? intake.people.trim() : "the work crew") + (intake.equipment && intake.equipment.trim() ? " using " + intake.equipment.trim() : "") + ". Conditions identified: " + (intake.conditions && intake.conditions.trim() ? intake.conditions.trim() : "none declared") + ". Permits: " + (permits.trim() || "to be confirmed") + ". " + (pr.method ? pr.method + " " : "") + "Controls follow the hierarchy of controls and every proposed rating is to be confirmed by the assessment team.",
+    activity_summary: "This assessment covers " + (/^[A-Z][a-z]/.test(task) ? task[0].toLowerCase() + task.slice(1) : task) + (loc ? " at " + loc : "") + ", carried out in " + stepList.length + " steps by " + (intake.people && intake.people.trim() ? intake.people.trim() : "the work crew") + (intake.equipment && intake.equipment.trim() ? " using " + intake.equipment.trim() : "") + ". Conditions identified: " + (intake.conditions && intake.conditions.trim() ? intake.conditions.trim() : "none declared") + ". Permits: " + (permits.trim() || "to be confirmed") + ". " + (pr.method ? pr.method + " " : "") + (/hierarchy of controls/i.test(pr.method || "") ? "Every" : "Controls follow the hierarchy of controls and every") + " proposed rating is to be confirmed by the assessment team.",
     work_steps: stepList.map(s => ({ step: s })),
     competence_and_training: m.competence || [],
     ppe_schedule: ppe,
     emergency_arrangements: emergencyList,
     monitoring_and_review: [...(pr.monitoring || ["Supervisor monitors controls throughout the task and records deviations"]), ...(pr.hold_points ? ["Hold points: " + pr.hold_points.join("; ")] : []), "Stop work and re-assess if conditions, crew or scope change", "Review this assessment after completion, after any incident or near miss, and at the next scheduled revision", "Lessons learned shared at the next toolbox talk"],
-    assumptions: ["Ratings and controls are proposed from an expert-reviewed base and adapted to the information supplied", ...(pr.assumptions || []), "Equipment, crew and permits are as stated in the intake; anything marked 'to be confirmed' must be verified before issue"],
+    assumptions: ["Ratings and controls are proposed from an expert-reviewed base and adapted to the information supplied", ...(pr.assumptions || []).filter(a => !/^(equipment, crew and permits|anything marked)/i.test(a)), "Equipment, crew and permits are as stated in the intake; anything marked 'to be confirmed' must be verified before issue"],
     missing_information: missing,
     risk_matrix: mtx,
     review_checks: [...new Set(["Competent person has reviewed every hazard and control against actual site conditions", ...(pr.review_checks || ["Isolation and permit details confirmed on site"]), "Crew briefed and signed on to the assessment", "Emergency arrangements verified at the work location"])],
