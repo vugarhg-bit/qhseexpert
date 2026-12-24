@@ -18,7 +18,7 @@ const KIT_BUY = { k9001: "https://buy.polar.sh/polar_cl_RFKkN4Ou24O24gVZ2zkuI1kF
 const kitSlug = k => k.cls === "k9" ? "iso-9001-2015" : slug(k.name);
 const kitBuy = k => /QAQC/.test(k.name) ? KIT_BUY.qaqc : /^ISO 9001/.test(k.name) ? KIT_BUY.k9001 : /^ISO 45001/.test(k.name) ? KIT_BUY.k45001 : /Integrated/.test(k.name) ? KIT_BUY.full : "";
 const KITBUNDLE = { en: "Buy ISO 9001 + 45001 bundle · $300", az: "ISO 9001 + 45001 dəstini al · $300", ru: "Купить комплект ISO 9001 + 45001 · $300" };
-const KITFULL = { en: "Buy the complete kit · $1,500", az: "Tam dəsti al · $1,500", ru: "Купить полный комплект · $1 500" };
+const KITFULL = { en: "Buy the complete kit · $400", az: "Tam dəsti al · $400", ru: "Купить полный комплект · $400" };
 const KITBUYT = { en: "Buy now · pay by card", az: "İndi al · kartla ödə", ru: "Купить · оплата картой" };
 const KITMAIL = { en: "Order by e-mail", az: "E-poçtla sifariş", ru: "Заказать по e-mail" };
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -221,9 +221,9 @@ const KM = {
   kqa: { en: ["QA/QC Documents for EN 1090 & IEC 61439: ITP, Records", "QA/QC kit for steel fabrication and electrical panels: ITPs, quality plans, work instructions, weld/NDT and panel test records. 41 documents."],
          az: ["EN 1090 və IEC 61439 üçün QA/QC sənədləri: ITP, qeydlər", "Metal konstruksiya və elektrik panelləri üçün QA/QC dəsti: ITP, keyfiyyət planları, iş təlimatları, qaynaq/NDT və panel sınaq qeydləri. 41 sənəd."],
          ru: ["Документы QA/QC для EN 1090 и IEC 61439: ITP, записи", "Комплект QA/QC для металлоконструкций и электрощитов: ITP, планы качества, рабочие инструкции, записи по сварке, НК и испытаниям щитов. 41 документ."] },
-  kims: { en: ["Integrated IMS Kit: ISO 9001, 14001, 45001 Documents", "Complete kit for ISO 9001, 14001, 45001 and QA/QC: 274 editable files, 32 procedures of 40+ pages for any sector. $1,500, instant download."],
-          az: ["İnteqrasiya olunmuş IMS dəsti: ISO 9001, 14001, 45001", "ISO 9001, 14001, 45001 və QA/QC üçün tam dəst: 274 redaktə edilə bilən fayl, istənilən sahə üçün 40+ səhifəlik 32 prosedur. $1,500, dərhal yükləmə."],
-          ru: ["Комплект ИСМ: документы ISO 9001, 14001, 45001", "Полный комплект ISO 9001, 14001, 45001 и QA/QC: 274 редактируемых файла, 32 процедуры от 40 страниц для любой отрасли. $1 500, скачивание сразу."] },
+  kims: { en: ["Integrated IMS Kit: ISO 9001, 14001, 45001 Documents", "Complete kit for ISO 9001, 14001, 45001 and QA/QC: 274 editable files, 32 procedures of 40+ pages for any sector. $400, instant download."],
+          az: ["İnteqrasiya olunmuş IMS dəsti: ISO 9001, 14001, 45001", "ISO 9001, 14001, 45001 və QA/QC üçün tam dəst: 274 redaktə edilə bilən fayl, istənilən sahə üçün 40+ səhifəlik 32 prosedur. $400, dərhal yükləmə."],
+          ru: ["Комплект ИСМ: документы ISO 9001, 14001, 45001", "Полный комплект ISO 9001, 14001, 45001 и QA/QC: 274 редактируемых файла, 32 процедуры от 40 страниц для любой отрасли. $400, скачивание сразу."] },
 };
   for (const k of KITS) {
     const dpx0 = DP[lang];
