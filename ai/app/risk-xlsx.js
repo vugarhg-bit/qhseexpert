@@ -1,5 +1,5 @@
 // Risk assessment as an Excel workbook: dashboard, live risk matrix (heat map) and a register with formulas.
-import { doughnut, bars, withCharts } from "./training-xlsx.js?v=2";
+import { doughnut, bars, withCharts } from "./training-xlsx.js?v=3";
 
 const list = v => (Array.isArray(v) ? v : v ? [v] : []).map(String).filter(Boolean);
 const lines = v => list(v).map(x => "- " + x).join("\n");

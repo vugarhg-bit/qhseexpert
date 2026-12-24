@@ -126,12 +126,12 @@ export async function buildTrainingXlsx(ExcelJS, PizZip, o, sampleDate) {
 }
 
 // Shared by every workbook with a dashboard: adds the native charts to the first sheet.
-export async function withCharts(wb, PizZip, charts) {
+export async function withCharts(wb, PizZip, charts, sheetId = 1) {
   const zip = new PizZip(await wb.xlsx.writeBuffer());
   charts.forEach((c, i) => zip.file(`xl/charts/chart${i + 1}.xml`, c.xml));
   zip.file("xl/drawings/drawing1.xml", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><xdr:wsDr xmlns:xdr="http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">${charts.map((c, i) => anchor(i + 1, c.from, c.to)).join("")}</xdr:wsDr>`);
   zip.file("xl/drawings/_rels/drawing1.xml.rels", rels(charts.map((c, i) => ["rId" + (i + 1), "chart", `../charts/chart${i + 1}.xml`])));
-  const sheetPath = "xl/worksheets/sheet1.xml", relPath = "xl/worksheets/_rels/sheet1.xml.rels";
+  const sheetPath = `xl/worksheets/sheet${sheetId}.xml`, relPath = `xl/worksheets/_rels/sheet${sheetId}.xml.rels`;
   const oldRels = zip.file(relPath)?.asText(), rel = `<Relationship Id="rIdCharts" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/drawing" Target="../drawings/drawing1.xml"/>`;
   zip.file(relPath, oldRels ? oldRels.replace("</Relationships>", rel + "</Relationships>") : rels([["rIdCharts", "drawing", "../drawings/drawing1.xml"]]));
   let sheet = zip.file(sheetPath).asText();
