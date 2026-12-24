@@ -1,6 +1,7 @@
 // Method statement engine: writes the document from the encrypted template library (no model call).
 // A method statement explains the work: method, stages, plant, materials, control points and records. Hazards stay in the risk assessment.
 import { MS_LIBRARY_ENC } from "./ms-library-data.js";
+import { fixMsLibrary } from "./ms-library-fixes.js";
 import { activitiesFor, ACCEPTANCE } from "./method-actions.js";
 import { equipmentInfo, equipmentSchedule, isEquipment, siteSetup, standardsIn } from "./method-equipment.js";
 let cache = null;
@@ -10,7 +11,7 @@ export async function getMsLibrary(env) {
   if (!env.AI_MS_LIBRARY_KEY) return null;
   try {
     const raw = b64(MS_LIBRARY_ENC), key = await crypto.subtle.importKey("raw", b64(env.AI_MS_LIBRARY_KEY), "AES-GCM", false, ["decrypt"]);
-    cache = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: raw.slice(0, 12) }, key, raw.slice(12))));
+    cache = fixMsLibrary(JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: raw.slice(0, 12) }, key, raw.slice(12)))));
     return cache;
   } catch (e) { console.error("ms library decrypt failed", String(e).slice(0, 200)); return null; }
 }
