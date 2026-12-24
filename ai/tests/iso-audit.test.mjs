@@ -38,3 +38,8 @@ test("the plan has no overlaps and keeps the lunch break", () => {
   const big = { ...lib, core: Array.from({ length: 60 }, (_, i) => r([["Q", "5.2"]], ["TM", "MR", "PU"][i % 3], "policy", "t" + i)) }, p = buildAudit(big, { project: "C", au_standards: "9001", library_id: "x" }, "AU-02").doc.audit_plan;
   const m = t => t.split(":").reduce((a, b) => a * 60 + +b, 0); p.forEach((s, i) => { const [a, b] = s.time.split("-").map(m); assert.ok(b > a && b <= 1020 && !(a < 810 && b > 750)); if (i && p[i - 1].day === s.day) assert.ok(a >= m(p[i - 1].time.split("-")[1])); });
 });
+test("a topic that is new in 2026 is not asked for the 2015 edition", () => {
+  const l = { ...lib, core: [...lib.core, { ...r([["Q", "9.2"]], "MR", "audit", "audit objective", 1), o: 1 }] }, run = e => buildAudit(l, { project: "Co", au_standards: "9001", au_edition: e }, "AU-01").doc;
+  assert.ok(run("current").checklist_rows.some(x => x.topic.startsWith("audit objective"))); const d = run("2015");
+  assert.ok(!d.checklist_rows.some(x => x.topic.startsWith("audit objective"))); assert.ok(d.missing_information.some(x => x.includes("ISO 9001:2026 has replaced it"))); assert.ok(!run("current").missing_information.some(x => x.includes("replaced it")));
+});

@@ -31,7 +31,7 @@ const INDUSTRY_STANDARD_PROFILE = {
   profile_id: "international_oil_gas_western_hse_v1",
   basis: [
     "NEBOSH suitable-and-sufficient risk assessment principles: hazard/category, persons harmed and how, existing controls, further actions, accountable role, timescale and review.",
-    "ISO 45001:2018 occupational health and safety; ISO 14001:2015 environmental management; ISO 9001:2015 quality principles, including documented-information control (clause 7.5) where applicable; ISO 31000:2018 risk management.",
+    "ISO 45001:2018 occupational health and safety; ISO 14001:2026 environmental management; ISO 9001:2026 quality principles, including documented-information control (clause 7.5) where applicable; ISO 31000:2018 risk management.",
     "ILO-OSH 2001 and applicable UK HSE guidance as good-practice references where relevant; local law and client/operator requirements take precedence when verified for the actual work location.",
     "IOGP Life-Saving Rules and Process Safety Fundamentals, screened for applicability to the actual task.",
     "BP publicly described safety foundations: Operating Management System (OMS), Safety Leadership Principles, IOGP Life-Saving Rules and Process Safety Fundamentals. Use as publicly described alignment principles only; do not claim access to BP internal OMS procedures or official BP approval.",
