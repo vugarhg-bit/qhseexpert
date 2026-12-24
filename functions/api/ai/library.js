@@ -1,5 +1,6 @@
 // Expert Risk Assessment library: encrypted at rest in the repo, decrypted in memory with a Worker secret.
-import { mapSteps, stepMatch, stageView } from "./ra-lock.js";
+import { mapSteps, stepMatch, stageView, workSteps } from "./ra-lock.js";
+import { english, isAdminStep } from "./step-words.js";
 import { LIBRARY_ENC } from "./library-data.js";
 import { RA_EXTRA_ENC } from "./ra-extra-data.js";
 let cache = null, extra = null;
@@ -141,10 +142,17 @@ export function masterForGeneral(m) {
 const stem = s => new Set((String(s || "").toLowerCase().match(/[a-z]{4,}/g) || []).map(w => w.slice(0, 5)));
 // Rows that are true for any stage of any work: they may move to a step that has no hazard of its own.
 const ANY_STAGE = /^(Long shifts, noise, unclear signals|Remote location, congested work area|Cables, hoses, offcuts and tools left|Work differs from the plan or the area changes)/i;
+// General rows of the library format, for a step that is only paperwork and for a step that would stand with one hazard.
+const row = (category, source, mechanism, consequences, L, S, controls) => ({ category, source, mechanism, persons: ["Work crew"], consequences, L, S, controls, owner: "Work Supervisor", due: "Before the step starts", verify: "Supervisor check", rL: 1, rS: S });
+const PAPERWORK = row("Physical - slips, trips and returning to the work area", "Walking back into the work area to photograph or record", "Attention on the camera or form instead of the ground, barriers, open edges and moving plant", ["Slip, trip or fall", "Entry into an area that is still unsafe"], 2, 2, ["Elimination: take photographs and readings for the record from a safe position, not from inside a barricaded or live area", "Administrative: enter only after the supervisor confirms the area is safe; stop walking while using a camera, phone or form", "Engineering: in a classified hazardous area use only a camera or device approved for that zone, or work under a permit for it"]);
+const INFORMATION = row("Organisational - wrong or incomplete information", "Drawings, permit, isolation or site condition not checked at the work point", "The work is planned on information that does not match the plant or site", ["Wrong item or area worked on", "Uncontrolled hazard in later steps", "Rework and delay"], 3, 3, ["Administrative: walk the work area and compare it with the drawings, tags and permit before the next step", "Administrative: brief the crew on any difference; stop and revise the assessment when the plan no longer fits", "Administrative: the supervisor confirms the checks in the permit or briefing record"]);
+const HANDLING = row("Ergonomic - handling, slips and trips", "Tools, materials and waste moved by hand in the work area", "Awkward lifting, uneven or wet ground, items left in walkways", ["Back or hand injury", "Slip, trip or fall"], 3, 2, ["Engineering: use trolleys or mechanical aids and share heavy or awkward loads", "Administrative: keep access and escape routes clear and clear waste as the work goes on", "PPE: cut-resistant gloves and safety footwear with slip-resistant soles"]);
 export function placeHazards(m, steps) {
+  const work = workSteps(m, steps);
+  if (work.length < steps.length) { const placed = placeHazards(m, work); return placed && steps.map(s => work.includes(s) ? placed[work.indexOf(s)] : [PAPERWORK]); }
   m = stageView(m, steps);
   if (!m || !Array.isArray(m.hazards) || !steps.length) return null;
-  const own = [...new Set([...(m.steps || []), ...m.hazards.map(h => h.work_step)])], map = mapSteps(own, steps), M = own.length, n = steps.length, out = steps.map(() => []), words = steps.map(stem);
+  const own = [...new Set([...(m.steps || []), ...m.hazards.map(h => h.work_step)])], map = mapSteps(own, steps), M = own.length, n = steps.length, out = steps.map(() => []), words = steps.map(s => stem(english(s)));
   m.hazards.forEach(h => { let i = map.get(h.work_step); if (!(i >= 0)) i = Math.round(own.indexOf(h.work_step) * (n - 1) / Math.max(M - 1, 1)); out[i].push(h); });
   const fits = (h, i) => { const t = stem([h.category, h.source, h.mechanism, h.work_step].join(" ")); let k = 0; for (const w of words[i]) if (t.has(w)) k++; return k; };
   // A row never travels far along the job, and what must be done before the work is never moved to a later step.
@@ -152,7 +160,7 @@ export function placeHazards(m, steps) {
   out.forEach((rows, i) => {
     if (rows.length) return;
     // Two steps of the user can be one stage of the library ("Lift columns", "Lift beams"): the second one gets the main hazards of that stage too.
-    const twin = own.filter((_, j) => near(j / Math.max(M - 1, 1), i / Math.max(n - 1, 1))).map(name => [stepMatch(steps[i], name), name]).sort((a, b) => b[0] - a[0])[0];
+    const twin = own.filter((_, j) => near(j / Math.max(M - 1, 1), i / Math.max(n - 1, 1))).map(name => [stepMatch(english(steps[i]), name), name]).sort((a, b) => b[0] - a[0])[0];
     if (twin && twin[0] >= 0.38) { rows.push(...m.hazards.filter(h => h.work_step === twin[1] && !ANY_STAGE.test(h.source)).sort((x, y) => y.L * y.S - x.L * x.S).slice(0, 3)); if (rows.length) return; }
     // A step without a hazard: first a row whose words belong to this step, then one that is true for any stage.
     let best = null;
@@ -162,6 +170,7 @@ export function placeHazards(m, steps) {
     const any = m.hazards.filter(x => ANY_STAGE.test(x.source)), h = any[i % Math.max(any.length, 1)] || out[Math.max(i - 1, 0)][0] || m.hazards[0];
     if (h) rows.push(h);
   });
+  out.forEach((rows, i) => { if (rows.length === 1) rows.push(/^(plan|prepare|survey|review|brief|identify|classify|select|arrange|notify|check|pre-?use|inspect)/i.test(english(steps[i])) ? INFORMATION : HANDLING); });
   return out.map(r => r.sort((x, y) => y.L * y.S - x.L * x.S));
 }
 const plans = new WeakMap();
@@ -219,10 +228,10 @@ const EMERG = [
 ];
 export function conditionRows(m, intake, stepList, rows) {
   const out = [], cond = String(intake.conditions || "").toLowerCase();
-  const fallbackStep = () => stepList.find(s => /break|open|install|execute|carry|remove|replace/i.test(s)) || stepList[Math.floor(stepList.length / 2)] || stepList[0];
+  const work = workSteps(m, stepList), fallbackStep = () => work.find(s => /break|open|install|execute|carry|remove|replace/i.test(english(s))) || work[Math.floor(work.length / 2)] || work[0];
   // Put each condition hazard on the step it most plausibly belongs to (by words in the step text).
   const STEP_HINT = { "Physical - work at height": /height|scaffold|roof|ladder|erect|dismantl|strip|install|cladding/, "Health - confined space": /confined|enter|entry|tank|vessel|clean/, "Fire and explosion - ignition source": /weld|cut|burn|hot|grind|flame|torch/, "Energy - electrical": /electric|isolat|energi|connect|test|cable|wiring/, "Physical - lifting operations": /lift|crane|hoist|rig|position|erect|install|dismantl/, "Chemical - hazardous substances": /clean|paint|coat|wash|chemical|solvent|dispos|treat|blast/, "Health - noise": /cut|break|grind|drill|strip|dismantl|demoli|blast|machin|hammer/, "Physical - vehicles and mobile plant": /access|deliver|transport|load|mobilis|exclusion|traffic|haul|remove|site/, "Environmental - weather": /outdoor|roof|height|lift|erect|excavat/, "Physical - poor visibility": /night|access|set up|mobilis/, "Ergonomic - manual handling": /handl|carry|load|install|strip|remove|assembl|fit/, "Health - thermal stress": /outdoor|roof|weld|blast|erect|strip/, "Physical - limited access or escape": /access|enter|entry|confined|tank|vessel/ };
-  const pickStep = (cat) => { const re = STEP_HINT[cat]; return (re && stepList.find(st => re.test(st.toLowerCase()))) || fallbackStep(); };
+  const pickStep = (cat) => { const re = STEP_HINT[cat]; return (re && work.find(st => re.test(english(st).toLowerCase()))) || fallbackStep(); };
   for (const c of COND) {
     if (!has(cond, c.re)) continue;
     if (rows.some(r => c.key.test((r.hazard_category + " " + r.hazard_source + " " + r.exposure_mechanism).toLowerCase()))) continue;

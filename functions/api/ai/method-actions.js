@@ -1,4 +1,5 @@
 // Ordered good-practice actions by kind of operation. Used to write the step-by-step method for any step wording.
+import { english } from "./step-words.js";
 // Values that depend on the site, product or design are left to the approved document, never invented.
 export const ACTIVITIES = [
   ["isolate", /\bisolat|lock[ -]?out|\bloto\b|lock and tag|depressur|drain|make safe|prove dead|\block off/i, [
@@ -231,7 +232,7 @@ export const ACTIVITIES = [
     "Place extinguishers, first-aid and spill equipment where the crew can reach them",
     "Check the lighting, power supply, weather exposure and ground conditions",
     "Ask the supervisor to accept the set-up before the work starts"]],
-  ["plan", /\bplan|review|brief|toolbox|permit|scope|identify|schedule|notif|agree/i, [
+  ["plan", /\bplan(?!t)|review|brief|toolbox|permit|scope|identify|schedule|notif|agree/i, [
     "Review the scope, drawings and risk assessment and visit the work location",
     "Confirm that the crew, equipment and materials match this method statement",
     "Obtain the permits and certificates and check their dates, limits and work location",
@@ -275,13 +276,14 @@ const SUPPORT = new Set(["plan", "setup", "inspect", "closeout"]);
 export function activitiesFor(stepText, methodText = "") {
   const tidy = t => String(t || "").replace(/\b(hot work|confined space( entry)?|work[- ]at[- ]height|excavation|lifting|electrical( work)?|entry)\s+(permit|certificate)/gi, "permit").replace(/\b(welding|lifting|cutting|test|access|electrical|blasting|painting|handling) (equipment|gear|set|kit|aids?|plan|procedure|zone|area)/gi, "$2");
   const find = t => ACTIVITIES.map(([id, re, acts]) => { const m = re.exec(t); return m ? { id, at: m.index, acts } : null; }).filter(Boolean).sort((a, b) => a.at - b.at);
-  const text = tidy(stepText);
+  const text = tidy(english(stepText));
   let own = find(text);
   if (own.some(k => k.id === "weld")) own = own.filter(k => k.id !== "cutgrind");
   if (own.some(k => k.id === "breakopen")) own = own.filter(k => k.id !== "repair");
   // A step that opens with planning, set-up, inspection or close-out words describes that, whatever else it mentions.
   if (/^\s*(plan|review|prepare|obtain|brief|identify|agree|schedule|notify|survey|set[ -]?up)\b/i.test(text)) own = own.filter(k => SUPPORT.has(k.id) || k.id === "isolate" || k.id === "gastest");
   else if (/^\s*(inspect|check|examine|close|complete|hand|clear|remove (equipment|tools|barriers|containment))\b/i.test(text)) own = own.filter(k => SUPPORT.has(k.id) || ["clean", "test", "repair"].includes(k.id));
+  if (/^\s*return\b.*\breview\b/i.test(text)) own = find("close records").slice(0, 1);
   if (/^\s*prepare the surface/i.test(text)) own = find("paint preparation").slice(0, 1);
   if (own[0]?.id === "closeout") own = own.filter(k => k.id !== "plan" && k.id !== "setup");
   if (!own.length) own = find(tidy(methodText)).slice(0, 1);

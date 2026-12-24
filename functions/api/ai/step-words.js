@@ -1,0 +1,215 @@
+// Work steps typed in Russian or Azerbaijani: their key words in English, so that the step finds its template stage,
+// its operation and its hazards. Used for matching only; the document keeps the step as the user wrote it.
+const rows = s => s.trim().split("\n").map(l => { const k = l.indexOf("="); return [new RegExp("^(?:" + l.slice(0, k).trim() + ")", "u"), l.slice(k + 1).trim()]; });
+// Word groups that mean something else than their single words.
+const PHRASES = [
+  [/изоляц\p{L}* (?:источник|энерг|оборудован|лини|участк|насос)\p{L}*/gu, "отключить "],
+  [/сн(?:ять|ятие|имите) напряжени\p{L}*|сброс\p{L}* напряжени\p{L}*/gu, "отключить "],
+  [/(?:сброс\p{L}*|сброс\p{L}*ть|страв\p{L}*) давлени\p{L}*/gu, "разгерметиз "],
+  [/прокладк\p{L}* (?=труб|кабел)/gu, "укладка "],
+  [/(?:запорн\p{L}*|трубопроводн\p{L}*) арматур\p{L}*/gu, "задвижка "],
+  [/(?:замер\p{L}*|измерени\p{L}*|анализ\p{L}*) (?:газ\p{L}*|воздух\p{L}*|(?:газо)?воздушн\p{L}* сред\p{L}*)/gu, "газоанализ "],
+  [/подать напряжени\p{L}*|подач\p{L}* напряжени\p{L}*/gu, "включить "],
+  [/зачистк\p{L}* (?=резервуар|емкост|танк)/gu, "очистка "],
+  [/enerji(?:dən)? (?:ayır|kəs|açıl)\p{L}*/gu, "söndür "],
+  [/(?:qaz|hava)(?:ın)? (?:analiz|ölç|yoxla)\p{L}*/gu, "qazanaliz "],
+  [/işə sal\p{L}*/gu, "işəsalma "],
+  [/təhvil ver\p{L}*/gu, "təhvil "],
+];
+const RU = rows(`
+газоанализ = gas test
+разгерметиз|стравит = depressurise
+отключ|обесточ|заблокир|блокиров|изолир = isolate
+подготов|подготав = prepare
+планир|план = plan
+инструктаж|совещан = brief
+оформ|получ = obtain
+наряд|допуск|разрешен = permit
+осмотр|осмотреть|обследов = inspect
+провер|контрол = check
+испыт|опрессов = test
+гидроиспыт|гидравлическ = hydrostatic pressure test
+замер|измер = measure
+наладк|пусконалад|ввод = commission
+запуск|пуск|включ = start-up
+дренир|дренаж|слить|слив|опорожн = drain
+вентиляц|проветр|вентилир = ventilate
+огражд|оград|огород|барьер = set up barriers
+демонтаж|демонтир = dismantle remove
+разбор|разобрать = dismantle
+вскры|открыт|открыть|разболт|раскрут|разъедин = open the flange
+отсоедин = disconnect
+подключ|присоедин|соедин = connect
+монтаж|смонтир|монтир|установ = install
+сборк|собрать|сборка = assemble
+укладк|проложить|уложить = lay
+замен = replace
+ремонт|отремонт = repair
+обслужив|техобслуж = maintenance service
+очист|очищ|чистк|почист|мойк|промыв|помыть = clean
+покрас|окрас|окраш|грунтов|покрыти = paint coating
+пескостру|дробестру = abrasive blast
+свар|приварить|варить = weld
+резк|резат|разрез|порезк|обрезк = cut
+шлифов|зачист = grind
+сверл|бурен|бурить = drill
+затяж|затянуть|протяж|затягив = torque tighten
+подъем|поднят|подним = lift
+опустит|опускан = lower
+строп = rigging sling
+кран = crane
+погруз|загруз = load
+разгруз = unload
+перевоз|транспортир = transport
+перенос|перемещ|перемест|доставк|достав|подвоз = carry deliver
+копать|выкоп|раскоп|землян|разработк = excavate
+засыпк|засыпат = backfill
+уплотн|трамбов = compact
+бетонир|залив|залит = concrete pour
+бетон = concrete
+опалубк = formwork
+арматур|армирован = rebar reinforcement
+уборк|убрать|прибрать|убираем = clear up
+вывоз|вывез|утилиз = remove waste
+сдач|сдат|передач|передат = hand over
+восстанов = reinstate
+заверш|закрыт|закрыть|окончани = close
+фото|сфотограф = photo
+отчет = report
+акт|запис|документ|оформление = record
+отход|мусор = waste
+резервуар|емкост|танк = tank
+сосуд|аппарат|колонн = vessel
+трубопровод = pipeline
+труб = pipe
+насос = pump
+задвиж|клапан|вентил = valve
+компрессор = compressor
+двигател|электродвигат|электромотор = motor
+фланц = flange
+прокладк = gasket
+болт|шпильк = bolt
+кабел = cable
+щит|шкаф = electrical panel
+напряжен|электрич|электро = electrical
+заземл = earthing
+леса|лесов|подмост = scaffold
+крыш|кровл = roof
+высот = height
+лестниц|стремянк = ladder
+люльк|вышк|подъемник = mewp
+замкнут|колодец|колодц|люк = confined space
+металлоконструк|балк|ферм = steel
+панел = panel
+груз = load
+газ = gas
+огнев|горяч = hot work
+давлен = pressure
+площадк|зон|участк|участок|мест = area
+оборудован = equipment
+`);
+const AZ = rows(`
+qazanaliz = gas test
+işəsalma = start-up
+təzyiqsizləşdir = depressurise
+söndür|ayır|kilidlə|bloklan|blokla = isolate
+hazırl = prepare
+planlaşdır|plan = plan
+təlimat = brief
+naryad|icazə = permit
+yoxla|baxış|müayinə = inspect
+sına|sınaq|sınan = test
+ölç = measure
+boşaldıl|boşalt|drenaj = drain
+havalandır|ventilyasiya = ventilate
+hasar|maneə|bariyer = set up barriers
+sök = dismantle remove
+açıl|açmaq = open the flange
+qoş|birləşdir = connect
+quraşdır|montaj = install
+yığışdır|səliqə = clear up
+yığ = assemble
+döşən|çəkil = lay
+dəyiş = replace
+təmir = repair
+xidmət = maintenance service
+təmizl|yuyul|yuma = clean
+rənglə|boya|örtük = paint coating
+qumlama = abrasive blast
+qaynaq|qaynaqla = weld
+kəs = cut
+cilala|pardaqla = grind
+deşil|deşmə|burğu = drill
+sıxıl|sıxma|dartıl|dartma|bərkid = torque tighten
+qaldır = lift
+endir = lower
+kran = crane
+yüklə = load
+boşaltma = unload
+daşı|nəql|gətir = carry transport
+qazıntı|qazılma|qazmaq|xəndək = excavate trench
+doldur = backfill
+sıxlaşdır = compact
+tökül|tökmə|betonlama = concrete pour
+beton = concrete
+qəlib = formwork
+armatur = rebar reinforcement
+təhvil = hand over
+bərpa = reinstate
+tamamla|bağlanma|bağlamaq|yekun = close
+foto|şəkil = photo
+hesabat = report
+akt|sənəd|qeyd = record
+tullantı|zibil = waste
+çən|rezervuar = tank
+qab|aparat = vessel
+borukəmər|boru kəməri = pipeline
+boru = pipe
+nasos = pump
+klapan|siyirtmə|ventil = valve
+kompressor = compressor
+mühərrik = motor
+flans = flange
+kipgəc|aralıq|prokladka = gasket
+bolt = bolt
+kabel = cable
+lövhə|şkaf = electrical panel
+gərginlik|elektrik = electrical
+torpaqla = earthing
+iskele|taxtabənd = scaffold
+dam = roof
+hündürlü = height
+nərdivan = ladder
+qapalı = confined space
+metal|tir = steel
+panel = panel
+yük = load
+qaz = gas
+odlu = hot work
+təzyiq = pressure
+sahə|ərazi|zona|yer = area
+avadanlı = equipment
+`);
+const VERB = /^(gas test|depressurise|start-up|isolate|prepare|plan|brief|obtain|inspect|check|test|measure|commission|drain|ventilate|set up|dismantle|open|disconnect|connect|install|assemble|lay|replace|repair|clean|abrasive|weld|cut|grind|drill|torque|lift|lower|load|unload|transport|carry|excavate|backfill|compact|clear|remove|hand over|reinstate|close)\b/;
+const AZ_MARK = /[əğışçöü]|(?:^|\s)(?:nasos|boru|qaynaq|yoxla|klapan|kabel|qazma|montaj|hesabat|avadanl|kran|flans|beton|boya|foto|akt)\p{L}*/u;
+export function english(step) {
+  let text = String(step || "").replace(/İ/g, "i").toLowerCase().replace(/ё/g, "е");
+  const ru = /[а-я]/.test(text);
+  if (!ru && !AZ_MARK.test(text)) return String(step || "");
+  for (const [re, to] of PHRASES) text = text.replace(re, to);
+  const out = [];
+  for (const w of text.match(/[\p{L}\p{N}][\p{L}\p{N}-]*/gu) || []) {
+    const list = /[а-я]/.test(w) ? RU : ru ? null : AZ, hit = list && list.find(([re]) => re.test(w));
+    if (hit) out.push(hit[1]); else if (/^[a-z]+-?\d[a-z0-9-]*$/.test(w)) out.push(w.toUpperCase());
+  }
+  if (!out.length) return String(step || "");
+  // Azerbaijani puts the verb last; the matching rules read it first.
+  if (!ru && out.length > 1 && VERB.test(out[out.length - 1])) out.unshift(out.pop());
+  return out.join(" ");
+}
+// A step that is only paperwork or photographs: the hazards of the work do not belong to it.
+export function isAdminStep(step) {
+  const t = english(step).toLowerCase().replace(/\b(test|inspection|survey|lift|lifting|work|daily|weekly|permit|installation|completion|welding|cleaning) (reports?|records?|certificates?|sheets?|log)\b/g, "report");
+  return /\b(photos?|photograph\w*|reports?|reporting|records?|recording|documents?|documentation|paperwork|log ?book|register|as-built)\b/.test(t)
+    && !/\b(test(?:ing)?|inspect\w*|examin\w*|check\w*|measur\w*|isolat\w*|remov\w*|install\w*|clean\w*|weld\w*|cut\w*|lift\w*|dig|excavat\w*|open\w*|return\w*|restor\w*|hand ?(?:over|back)|demobil\w*|clear\w*|backfill\w*|reinstat\w*|drain\w*|\w*connect\w*|start\w*|run|protect\w*|monitor\w*|sampl\w*|stor(?:e|ing)|load\w*|survey\w*|plan\w*|review\w*|brief\w*|prepar\w* (?:the )?(?:area|surface|site)|dismantl\w*|paint\w*|repair\w*|replace\w*|service|secure\w*|make safe)\b/.test(t);
+}

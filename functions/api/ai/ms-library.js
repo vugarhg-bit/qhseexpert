@@ -3,6 +3,7 @@
 import { MS_LIBRARY_ENC } from "./ms-library-data.js";
 import { fixMsLibrary } from "./ms-library-fixes.js";
 import { activitiesFor, ACCEPTANCE } from "./method-actions.js";
+import { english } from "./step-words.js";
 import { equipmentInfo, equipmentSchedule, isEquipment, siteSetup, standardsIn } from "./method-equipment.js";
 let cache = null;
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
@@ -40,7 +41,7 @@ function matchStages(tpl, stepList) {
   const used = new Set(), exact = stepList.map(st => { const i = tpl.stages.findIndex((s, k) => !used.has(k) && norm(s.title) === norm(st)); if (i >= 0) used.add(i); return i; });
   return stepList.map((st, i) => {
     if (exact[i] >= 0) return tpl.stages[exact[i]];
-    const a = stems(st); let best = -1, top = 0;
+    const a = stems(english(st)); let best = -1, top = 0;
     tpl.stages.forEach((s, k) => { if (used.has(k)) return; const title = overlap(a, stems(s.title)), body = overlap(a, stems(shortOf(s).join(" "))); const pos = 1 - Math.abs(k / Math.max(tpl.stages.length - 1, 1) - i / Math.max(stepList.length - 1, 1)); const own = [...a].some(w => !COMMON.has(w) && stems(s.title).has(w)) || title >= 2 || body >= 3; const score = own ? title * 1.0 + body * 0.35 + pos * 0.6 : 0; if (score > top) { top = score; best = k; } });
     if (best >= 0 && top >= 1.2) { used.add(best); return tpl.stages[best]; }
     return null;
@@ -65,8 +66,8 @@ export function buildMsDocument(tpl, intake, stepList, { ppe = [], hazards = nul
   const equip = [...supplied, ...tpl.equipment.filter(e => !supplied.some(x => norm(x) === norm(e)))];
   const seq = stepList.map((st, i) => {
     const s = matched[i], ops = activitiesFor(st), own = s ? null : ops[0];
-    const actions = s ? (format === "MS-02" && s.key ? [...(s.key.length > 2 ? s.key : [0, 1, 2]).map(k => shortOf(s)[k]), ...(s.short ? s.short.slice(-1) : [])] : s.actions) : own ? own.acts : ["Confirm the scope of this step with the supervisor and the drawing", "Carry out the step in the agreed order with the equipment listed", "Check the result against the drawing or specification and record it"];
-    const role = s ? s.role : crewLead, text = stems(st + " " + (s ? shortOf(s) : actions).join(" ")), kinds = new Set(ops.map(k => k.id)), at = s ? tpl.stages.indexOf(s) + 1 : 0;
+    const actions = s ? (format === "MS-02" && s.key ? [...(s.key.length > 2 ? s.key : [0, 1, 2]).map(k => shortOf(s)[k]), ...(s.short ? s.short.slice(-1) : [])] : s.actions) : own ? own.acts : ["Confirm the scope of \u201c" + st + "\u201d with the supervisor and the drawing", "Carry out the step in the agreed order with the equipment listed", "Check the result against the drawing or specification and record it"];
+    const role = s ? s.role : crewLead, text = stems(english(st) + " " + (s ? shortOf(s) : actions).join(" ")), kinds = new Set(ops.map(k => k.id)), at = s ? tpl.stages.indexOf(s) + 1 : 0;
     (leads[role] = leads[role] || []).push(i + 1);
     const need = equip.map(e => ({ e, n: at && tpl.uses?.[e] ? (tpl.uses[e].includes(at) ? 50 : 0) : overlap(stems(e), text) * 2 + ((equipmentInfo(e)?.kinds || []).some(k => kinds.has(k)) ? 1 : 0) })).filter(x => x.n > 0).sort((a, b) => b.n - a.n).slice(0, 8).map(x => x.e);
     const hz = hazards && hazards[i] ? hazards[i] : [];
@@ -83,7 +84,7 @@ export function buildMsDocument(tpl, intake, stepList, { ppe = [], hazards = nul
   // Every listed item belongs to at least one stage: leftovers go where their purpose fits best.
   for (const e of tpl.equipment) if (!seq.some(s => s.resources.some(x => norm(x) === norm(e)))) {
     const w = stems(equipmentInfo(e)?.use || e); let best = -1, top = 0;
-    seq.forEach((s, i) => { const n = overlap(w, stems(s.step + " " + s.method)); if (n > top) { top = n; best = i; } });
+    seq.forEach((s, i) => { const n = overlap(w, stems(english(s.step) + " " + s.method)); if (n > top) { top = n; best = i; } });
     if (best >= 0) { if (/^Drawings, checklist/.test(seq[best].resources[0])) seq[best].resources = []; seq[best].resources.push(e); }
   }
   const useOf = name => seq.map((s, i) => s.resources.some(x => norm(x) === norm(name)) ? i + 1 : 0).filter(Boolean);
@@ -92,6 +93,7 @@ export function buildMsDocument(tpl, intake, stepList, { ppe = [], hazards = nul
   const named = standardsIn([...schedule.map(x => x.requirement), ...seq.map(s => s.method + " " + s.acceptance), ...site].join(" ")).filter(x => !tpl.standards.some(y => y.includes(x)));
   const dropped = tpl.stages.filter(s => !matched.includes(s)).map(s => s.title);
   const lift = /crane|hoist|lift/i.test(tpl.equipment.join(" "));
+  const general = stepList.filter((st, i) => !matched[i] && !activitiesFor(st)[0]);
   return {
     title: "Method Statement - " + task,
     purpose_scope: "This method statement describes how the following work will be carried out: " + task + (loc ? ", at " + loc : "") + ". It covers " + stepList.length + " stages, from \u201c" + stepList[0] + "\u201d to \u201c" + stepList[stepList.length - 1] + "\u201d. Work outside this scope needs a revised method statement.",
@@ -113,7 +115,7 @@ export function buildMsDocument(tpl, intake, stepList, { ppe = [], hazards = nul
     attachments: ["Drawing or sketch with work area, plant positions, access and storage", "Risk assessment", ...(lift ? ["Lift plan"] : []), "Permits and certificates", "Equipment certificates and operator licences", "Inspection and test records for the hold and witness points"],
     references_and_basis: [...tpl.standards, ...named.slice(0, 14)],
     assumptions: ["Method, crew, equipment and materials are proposed from an expert template and must be checked against the actual job", "Standards apply in the edition and with the national rules in force at the site; the client's specification takes priority", ...(cond ? ["Site conditions as supplied: " + cond] : [])],
-    missing_information: ["Job data in section 2: enter the values before issue", ...(supplied.length ? [] : ["Actual equipment, capacities and certificate numbers"]), ...(loc ? [] : ["Site and work area"]), "Names of the crew and hold point owners", ...(dropped.length ? ["Template stages left out of your step list; confirm that they are not needed: " + dropped.join("; ")] : [])],
+    missing_information: ["Job data in section 2: enter the values before issue", ...(supplied.length ? [] : ["Actual equipment, capacities and certificate numbers"]), ...(loc ? [] : ["Site and work area"]), "Names of the crew and hold point owners", ...(general.length ? ["Stages with general actions only; write their method before issue: " + general.join("; ")] : []), ...(dropped.length ? ["Template stages left out of your step list; confirm that they are not needed: " + dropped.join("; ")] : [])],
     review_checks: ["Competent person has walked the stages at the work location", "Equipment, materials and job data checked against drawings and certificates", "Hold and witness points agreed with the client", "Risk assessment covers every stage"]
   };
 }

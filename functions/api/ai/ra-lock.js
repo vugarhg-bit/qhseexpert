@@ -3,6 +3,7 @@
 // lockRegister adds what is missing, replaces a weakened control and keeps the reviewed severity; it never removes a hazard.
 import { covers, stems } from "./work-state.js";
 import { FAMILY_MAP } from "./ra-lock-map.js";
+import { english, isAdminStep } from "./step-words.js";
 const str = v => typeof v === "string" ? v.trim() : "", list = v => Array.isArray(v) ? v : [];
 const E = "Engineering: ", A = "Administrative: ", X = "Elimination: ", P = "PPE: ";
 // [id, hazard text, [[what counts as this control, the control to add]]]. The first family that fits is used, special cases stand first.
@@ -159,7 +160,7 @@ export const stepMatch = (step, name) => { if (step === name) return 2; const x 
 // The sequence is kept: "inspect the area and set up fire precautions" can not land on "fire watch, inspect and hand back".
 export function mapSteps(own, steps) {
   const M = own.length, n = steps.length, map = new Map(); if (!M || !n) return map;
-  const match = own.map(name => steps.map(s => stepMatch(s, name))), gain = (j, i) => (match[j][i] >= 2 ? 5 : match[j][i]) + 0.25 * (1 - Math.abs(i / Math.max(n - 1, 1) - j / Math.max(M - 1, 1)));
+  const match = own.map(name => steps.map(s => stepMatch(english(s), name))), gain = (j, i) => (match[j][i] >= 2 ? 5 : match[j][i]) + 0.25 * (1 - Math.abs(i / Math.max(n - 1, 1) - j / Math.max(M - 1, 1)));
   // best[j][i]: the best total for library steps 0..j when step j stands at the user's step i or before the next ones.
   const best = [], from = [];
   for (let j = 0; j < M; j++) {
@@ -200,7 +201,14 @@ export function stageView(m, steps) {
   }
   seen.set(key, view); return view;
 }
+// Steps where the work is done. A step of the client that is only paperwork or photographs takes no hazards of the work.
+export function workSteps(master, steps) {
+  const known = new Set([...list(master?.steps), ...list(master?.step_lists).flat(), ...list(master?.hazards).map(h => h.work_step)]);
+  const work = steps.filter(s => known.has(s) || !isAdminStep(s));
+  return work.length ? work : steps;
+}
 export function fatalHazards(master, steps) {
+  steps = workSteps(master, steps);
   master = stageView(master, steps);
   const all = list(master?.hazards).filter(h => (Number(h.S) >= 5 || DEADLY.test(list(h.consequences).join(" "))) && !NOT_A_ROW.test(str(h.category)));
   const map = mapSteps(list(master?.steps), steps);
