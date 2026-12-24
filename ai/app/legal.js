@@ -1,11 +1,11 @@
 // Register of legal and other requirements: form, Word and PDF export (A4 landscape).
-const COUNTRIES = [["uk", "United Kingdom"], ["us", "United States"], ["eu", "European Union"], ["other", "Another country"]];
+const COUNTRIES = [["az", "Azerbaijan (register in Azerbaijani)"], ["uk", "United Kingdom"], ["us", "United States"], ["eu", "European Union"], ["other", "Another country"]];
 const ACTIVITIES = [["construction", "Construction work"], ["height", "Work at height"], ["lifting", "Lifting"], ["excavation", "Excavation"], ["confined", "Confined spaces"], ["hot", "Hot work"], ["electrical", "Electrical work"], ["chemicals", "Chemicals"], ["asbestos", "Asbestos"], ["noise", "Noise"], ["vehicles", "Vehicles and mobile plant"], ["manual", "Manual handling"], ["environment", "Waste and environment"]];
 const field = (label, inner) => `<div class="field"><label>${label}</label>${inner}</div>`;
 
 export function initLegalForm(root) {
   root.innerHTML = field("Country *", `<select data-lr="lr_country">${COUNTRIES.map(([v, t]) => `<option value="${v}">${t}</option>`).join("")}</select>`)
-    + field("Country name (only for another country)", `<input data-lr="lr_country_name" placeholder="Azerbaijan">`)
+    + field("Country name (only for another country)", `<input data-lr="lr_country_name" placeholder="Turkey">`)
     + field("Company or project", `<input data-lr="lr_company">`)
     + field("Who keeps this register?", `<input data-lr="lr_owner" placeholder="HSE Manager">`)
     + field("What work do you do? *", `<div>${ACTIVITIES.map(([v, t]) => `<label style="display:inline-flex;gap:6px;margin:4px 12px 4px 0"><input type="checkbox" data-lr-act="${v}" style="width:auto"> ${t}</label>`).join("")}</div>`)
