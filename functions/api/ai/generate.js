@@ -2,6 +2,7 @@ import { buildToolbox } from "./toolbox.js";
 import { buildIncident } from "./incident.js";
 import { buildLegalRegister } from "./legal.js";
 import { buildGap } from "./gap.js";
+import { buildTrainingMatrix } from "./training.js";
 import { getMaster, masterForSteps, masterForGeneral, assembleStep, conditionRows, tidyRows, buildGeneral } from "./library.js";
 import { checkWork, SPECIALIST } from "./work-match.js";
 import { getMsLibrary, pickMsTemplate, templateFromMaster, buildMsDocument, finaliseMs, stageOf } from "./ms-library.js";
@@ -18,7 +19,7 @@ import { getDcLibrary, buildRegister, finaliseRegister, registerChunks, complete
 const JSON_HEADERS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
 const MAX_BODY = 96_000;
-const TYPES = new Set(["risk_assessment", "method_statement", "document_control", "iso_audit", "document_review", "toolbox_talk", "incident_report", "legal_register", "gap_analysis"]);
+const TYPES = new Set(["risk_assessment", "method_statement", "document_control", "iso_audit", "document_review", "toolbox_talk", "incident_report", "legal_register", "gap_analysis", "training_matrix"]);
 const REQUIRED = {
   risk_assessment: ["task", "location", "work_steps"],
   method_statement: ["task", "location", "work_steps"],
@@ -225,6 +226,16 @@ export async function onRequestPost({ request, env }) {
         await supabase(base + "/rest/v1/ai_document_audit_events", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, document_id:row.id, actor_id:profile.id, event_type:"ai_draft_generated", details:{ document_type:type, model:lr.model } });
       }
       return json({ status:"draft_ready", plan:{ ...planInfo, used:planInfo.used + 1 }, document_id:row?.id, revision:0, document:lr.doc, open_items:lr.doc.missing_information.length, quality_issues:[], message:"The register draft is ready." });
+    }
+    if (type === "training_matrix") {
+      const tm = buildTrainingMatrix({ intake });
+      if (tm.fail) return json(tm.fail, tm.code);
+      const row = (await supabase(base + "/rest/v1/ai_documents", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, project_id:input.project_id || null, document_type:type, title:safeText(tm.doc.title, 240), status:"draft", intake:tm.facts, missing_information:tm.doc.missing_information, generated_content:tm.doc, rendered_text:JSON.stringify(tm.doc, null, 2), created_by:profile.id, model_metadata:{ model:tm.model, generation_mode:"library_training" } }))?.[0];
+      if (row) {
+        await supabase(base + "/rest/v1/ai_document_versions", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, document_id:row.id, revision:0, content:tm.doc, created_by:profile.id, change_note:"Training matrix" });
+        await supabase(base + "/rest/v1/ai_document_audit_events", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, document_id:row.id, actor_id:profile.id, event_type:"ai_draft_generated", details:{ document_type:type, model:tm.model } });
+      }
+      return json({ status:"draft_ready", plan:{ ...planInfo, used:planInfo.used + 1 }, document_id:row?.id, revision:0, document:tm.doc, open_items:tm.doc.missing_information.length, quality_issues:[], message:"The matrix draft is ready." });
     }
     if (type === "gap_analysis") {
       const ga = buildGap({ intake });
