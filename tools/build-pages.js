@@ -295,6 +295,9 @@ for (const u of urls) if (!all.some(a => a.loc === u.loc)) all.push(u);
 // pages that were merged or removed must not stay in the sitemap
 const GONE = /^https:\/\/qhseexpert\.com(\/az|\/ru)?\/(documents(\/.*)?|tenders\/|experience\/|hse-consultancy-baku\/|iso-consultant-azerbaijan\/|hse-inspection-baku\/|qaqc-inspection-baku\/|inspection\/|hse-staffing-azerbaijan\/)$/;
 for (let i = all.length - 1; i >= 0; i--) if (GONE.test(all[i].loc)) all.splice(i, 1);
+// hand-edited pages: the date of the last real change
+const EDITED = { "": "2026-12-24", "az/": "2026-12-24", "ru/": "2026-12-24" };
+for (const [p, d] of Object.entries(EDITED)) { const u = all.find(a => a.loc === "https://qhseexpert.com/" + p); if (u) u.lastmod = d; }
 fs.writeFileSync(path.join(ROOT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` + all.map(u => `<url><loc>${u.loc}</loc>${u.lastmod ? `<lastmod>${u.lastmod}</lastmod>` : ""}</url>`).join("\n") + `\n</urlset>\n`);
 fs.writeFileSync(path.join(ROOT, "urls.txt"), all.map(u => u.loc).join("\n") + "\n");
 console.log("pages:", urls.length);
