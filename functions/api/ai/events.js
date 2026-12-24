@@ -38,7 +38,7 @@ const EVENTS = [
   ["slip|trip|stumbl",
     ["Surface wet, uneven or obstructed", "Cables, hoses or materials left in the walkway", "Lighting not sufficient to see the hazard"],
     [["Repair or clean the surface and reroute cables and hoses off walkways", "Engineering"], ["Improve lighting on access routes", "Engineering"], ["Set walkway housekeeping checks with a named owner", "Administrative"]]],
-  ["electric|shock|arc flash|live cable",
+  ["electric|shock(?! absorb)|arc flash|live cable",
     ["Circuit not isolated or isolation not proven", "Damaged cable, tool or enclosure", "Live parts accessible without a barrier"],
     [["Isolate, lock off and prove dead before any further work", "Engineering"], ["Remove damaged equipment and fit residual-current protection", "Engineering"], ["Audit electrical isolation and temporary supply inspection records", "Administrative"]]],
   ["vehicle|truck|forklift|cars?\\b|revers|excavator|collision",
