@@ -1,12 +1,12 @@
 {
  "slug": "iso-9001-awareness",
- "code": "QE-ISO-01",
- "title": "ISO 9001:2015 Awareness",
+ "code": "QE-QMS-01",
+ "title": "ISO 9001:2026 Awareness",
  "subtitle": "What the standard requires and what it means for your daily work",
- "summary": "Quality management principles, process approach, risk-based thinking, context and leadership, support and operation, performance evaluation, improvement and certification.",
- "duration": "1 h 40 min",
+ "summary": "The 2026 edition of ISO 9001: quality management principles, process approach, context and leadership, quality culture, risks and opportunities, support and operation, performance evaluation, improvement and transition from the 2015 edition.",
+ "duration": "1 h 50 min",
  "status": "Approved",
- "date": "2026-12-15",
+ "date": "2026-12-24",
  "plan": {
   "1": 4,
   "2": 4,
@@ -18,9 +18,9 @@
   {
    "id": "cover",
    "layout": "cover",
-   "title": "ISO 9001:2015 Awareness",
+   "title": "ISO 9001:2026 Awareness",
    "sub": "What the standard requires and what it means for your daily work",
-   "meta": "QHSE Expert · Course QE-ISO-01",
+   "meta": "QHSE Expert · Course QE-QMS-01",
    "notes": "Welcome the group, explain the course length, the knowledge checks and the 20-question exam. Stress that the course is for everyone in the company, not only the quality team."
   },
   {
@@ -30,7 +30,7 @@
    "items": [
     "Explain what a quality management system is and why the company has one",
     "Name the seven quality management principles and the PDCA cycle",
-    "Describe the requirements of clauses 4 to 10 in plain language",
+    "Describe the requirements of clauses 4 to 10 and what changed in 2026",
     "Explain your own role: policy, objectives, records, nonconformities",
     "Prepare for an internal or certification audit"
    ],
@@ -49,12 +49,12 @@
     [
      "1",
      "Quality, ISO 9001 and the basic ideas",
-     "15 min"
+     "20 min"
     ],
     [
      "2",
      "Context, leadership and planning (clauses 4-6)",
-     "20 min"
+     "25 min"
     ],
     [
      "3",
@@ -69,7 +69,7 @@
     [
      "5",
      "Your role, audits and certification",
-     "15 min"
+     "20 min"
     ],
     [
      "Exam",
@@ -77,7 +77,7 @@
      "30 min"
     ]
    ],
-   "notes": "Explain that parts 2 to 4 follow the order of the standard. Source for structure: ISO 9001:2015, clauses 4-10."
+   "notes": "Explain that parts 2 to 4 follow the order of the standard. Source for structure: ISO 9001:2026, clauses 4-10."
   },
   {
    "id": "p1",
@@ -126,9 +126,33 @@
     "ISO 9001: the requirements, the only one that is certified",
     "ISO 9004: guidance for sustained success and wider improvement",
     "ISO 19011: guidelines for auditing management systems",
-    "ISO 9001:2015 is the current edition of the requirements"
+    "ISO 9001:2026 is the current edition, published on 16 September 2026"
    ],
    "notes": "Source: ISO. Mention that other ISO management standards (14001, 45001) share the same high level structure."
+  },
+  {
+   "id": "new-2026",
+   "layout": "cards",
+   "title": "What is new in the 2026 edition",
+   "cards": [
+    [
+     "Culture and ethics",
+     "Top management promotes quality culture and ethical behaviour (5.1.1); people are aware of it (7.3)"
+    ],
+    [
+     "Risks and opportunities",
+     "Handled in two separate subclauses, 6.1.2 and 6.1.3"
+    ],
+    [
+     "Changes",
+     "Planning of changes now includes communication, monitoring and review (6.3)"
+    ],
+    [
+     "What stays",
+     "Ten clauses, process approach, PDCA and risk-based thinking"
+    ]
+   ],
+   "notes": "Most companies with a working system already do much of this. Sources: ISO page \"ISO 9001:2026: what businesses need to know\" and published clause comparisons. Check details in your own copy of the standard."
   },
   {
    "id": "principles-a",
@@ -229,7 +253,7 @@
   {
    "id": "clauses",
    "layout": "table",
-   "title": "Structure of ISO 9001:2015",
+   "title": "Structure of ISO 9001:2026",
    "head": [
     "Clause",
     "Title"
@@ -264,7 +288,7 @@
      "Improvement"
     ]
    ],
-   "notes": "Clauses 1 to 3 (scope, references, terms) contain no requirements to audit. Source: ISO 9001:2015."
+   "notes": "Clauses 1 to 3 (scope, references, terms) contain no requirements to audit. The ten-clause structure is the same as in 2015. In clause 10 continual improvement is now 10.1 and there is no 10.3."
   },
   {
    "id": "check1",
@@ -288,7 +312,7 @@
    "cards": [
     [
      "External issues",
-     "Market, customers, competitors, law, technology, economy"
+     "Market, customers, competitors, law, technology, economy, climate change"
     ],
     [
      "Internal issues",
@@ -303,7 +327,7 @@
      "Monitor and review these issues; they change"
     ]
    ],
-   "notes": "Ask for two external and two internal issues that affect your company right now."
+   "notes": "Since the 2024 amendment, and now in the 2026 text, the organization must determine whether climate change is a relevant issue. Ask for two external and two internal issues that affect your company right now."
   },
   {
    "id": "interested",
@@ -311,10 +335,10 @@
    "title": "Clauses 4.2 and 4.3 — Interested parties and scope",
    "items": [
     "Interested parties: customers, owners, employees, suppliers, regulators",
-    "Determine their relevant needs and expectations",
+    "Determine their relevant requirements and which ones the QMS will address",
     "Scope defines the products, services, sites and activities covered",
     "The scope is documented information and must be available",
-    "Exclusions are allowed only if they do not affect conformity of products and services"
+    "A requirement may be left out only with a justification and no effect on conformity"
    ],
    "notes": "Requirement 4.3: scope is maintained as documented information. Do not claim an exclusion that the company cannot justify."
   },
@@ -356,6 +380,30 @@
    "notes": "Top management cannot delegate accountability, although tasks can be delegated. Clause 5.1.2 covers customer focus."
   },
   {
+   "id": "quality-culture",
+   "layout": "cards",
+   "title": "Clause 5.1.1 — Quality culture and ethical behaviour",
+   "cards": [
+    [
+     "What it is",
+     "Shared values, attitudes and habits that show in how people really work"
+    ],
+    [
+     "Leaders",
+     "Managers act as they ask others to act, also under time pressure"
+    ],
+    [
+     "Speaking up",
+     "People can report a mistake or pressure without fear"
+    ],
+    [
+     "At work",
+     "Nobody signs for a check that was not done"
+    ]
+   ],
+   "notes": "New requirement for top management in the 2026 edition. Ask: what would you do if your supervisor asked you to sign a check that was not done?"
+  },
+  {
    "id": "policy",
    "layout": "bullets",
    "title": "Clause 5.2 — Quality policy",
@@ -364,9 +412,9 @@
     "Provides a framework for quality objectives",
     "Includes a commitment to satisfy applicable requirements",
     "Includes a commitment to continual improvement of the QMS",
-    "Documented, communicated, understood and available to interested parties"
+    "Documented, communicated, understood, applied and available to interested parties"
    ],
-   "notes": "Ask participants to say the policy in their own words, not to recite it. Source: ISO 9001:2015 clause 5.2."
+   "notes": "Ask participants to say the policy in their own words, not to recite it. Source: ISO 9001:2026 clause 5.2."
   },
   {
    "id": "roles",
@@ -395,26 +443,50 @@
   {
    "id": "risks",
    "layout": "steps",
-   "title": "Clause 6.1 — Risks and opportunities",
+   "title": "Clause 6.1.2 — Actions to address risks",
    "steps": [
     [
-     "Identify",
-     "What could affect the QMS results, positively or negatively"
+     "Determine",
+     "What could stop the QMS from giving the intended results"
     ],
     [
-     "Plan",
-     "Decide actions that address the risks and opportunities"
+     "Analyse",
+     "Analyse and evaluate each risk; do not stop at a list"
     ],
     [
-     "Integrate",
-     "Build actions into the processes and evaluate their effectiveness"
+     "Act",
+     "Plan actions and build them into the processes"
     ],
     [
-     "Proportion",
-     "Actions are proportionate to the effect on conformity"
+     "Check",
+     "Evaluate whether the actions worked; keep them proportionate"
     ]
    ],
-   "notes": "Risk-based thinking replaces the old idea of preventive action. A formal risk register is not mandatory, but the thinking must be shown."
+   "notes": "A formal risk register is not mandatory, but the analysis must be shown. In the 2026 edition risks (6.1.2) and opportunities (6.1.3) have separate subclauses."
+  },
+  {
+   "id": "opportunities",
+   "layout": "cards",
+   "title": "Clause 6.1.3 — Actions to address opportunities",
+   "cards": [
+    [
+     "Example",
+     "A new tool, supplier, market or a simpler way to do a process"
+    ],
+    [
+     "Evaluate",
+     "Is it worth it, and what does it need?"
+    ],
+    [
+     "Act",
+     "Plan the action, name an owner and a date"
+    ],
+    [
+     "Check",
+     "See whether it brought the expected result"
+    ]
+   ],
+   "notes": "In 2015 opportunities were handled together with risks. In 2026 they have their own subclause, so show at least one opportunity with an action and a result."
   },
   {
    "id": "objectives6",
@@ -424,10 +496,10 @@
     "Quality objectives are consistent with the policy and measurable",
     "They consider requirements, are monitored, communicated and updated",
     "Plan what will be done, by whom, with which resources, by when, how evaluated",
-    "Changes to the QMS are carried out in a planned way",
-    "Consider purpose, consequences, resources and responsibilities"
+    "Changes to the QMS are planned: purpose, consequences, resources, responsibilities",
+    "New in 2026: communicate the change, monitor its effect and review the result"
    ],
-   "notes": "Show an example of a good objective, for example on-time delivery measured monthly with a target."
+   "notes": "Show an example of a good objective, for example on-time delivery measured monthly with a target. For changes, take a recent change and ask how its result was reviewed."
   },
   {
    "id": "check2",
@@ -475,7 +547,7 @@
    "items": [
     "Determine the knowledge needed to run processes and achieve conformity",
     "Sources: experience, lessons learned, standards, customers, suppliers",
-    "Keep it available to the extent necessary",
+    "Keep this knowledge, apply it and share it",
     "Consider how to capture new knowledge when needs change",
     "Plan for risk of knowledge loss, for example staff turnover"
    ],
@@ -503,7 +575,7 @@
      "Keep documented evidence of competence"
     ]
    ],
-   "notes": "Awareness (7.3): people know the policy, relevant objectives, their contribution and the implications of not conforming."
+   "notes": "Awareness (7.3): people know the policy, relevant objectives, their contribution and the implications of not conforming. New in 2026: they are also aware of quality culture and ethical behaviour."
   },
   {
    "id": "communication",
@@ -529,7 +601,7 @@
     ],
     [
      "Records",
-     "Evidence of results: retained, not changed"
+     "Evidence of results: kept available, not changed"
     ],
     [
      "Control",
@@ -537,10 +609,10 @@
     ],
     [
      "No fixed list",
-     "The standard no longer requires a quality manual or set procedures"
+     "The standard does not require a quality manual or a set of procedures"
     ]
    ],
-   "notes": "ISO 9001:2015 uses the term documented information. The organization decides the extent based on size, complexity and competence."
+   "notes": "The 2026 edition says \"available as documented information\" and \"available as evidence\" instead of \"maintain\" and \"retain\". The organization decides the extent based on size, complexity and competence."
   },
   {
    "id": "customer-req",
@@ -553,7 +625,7 @@
     ],
     [
      "Communicate",
-     "Give and obtain customer information, handle enquiries, orders and complaints"
+     "Handle enquiries, orders and complaints; tell customers what happens if supply is disrupted"
     ],
     [
      "Determine",
@@ -601,7 +673,7 @@
      "Keep evidence of evaluations and actions arising"
     ]
    ],
-   "notes": "Subcontractors and outsourced processes are included. Source: ISO 9001:2015 clause 8.4."
+   "notes": "Subcontractors and outsourced processes are included. Source: ISO 9001:2026 clause 8.4."
   },
   {
    "id": "production",
@@ -655,8 +727,8 @@
    "id": "check3",
    "layout": "quiz",
    "title": "Knowledge check — Part 3",
-   "q": "Does ISO 9001:2015 require a documented quality manual?",
-   "a": "No. The 2015 edition requires documented information, but not a quality manual as such. The organization decides what it needs.",
+   "q": "Does ISO 9001:2026 require a documented quality manual?",
+   "a": "No. It requires documented information, but not a quality manual as such. The organization decides what it needs.",
    "notes": "Ask the group first, then reveal the answer."
   },
   {
@@ -711,7 +783,7 @@
     "Analyse the data from monitoring and measurement",
     "Conformity of products and services",
     "Degree of customer satisfaction and process performance",
-    "Effectiveness of actions taken on risks and opportunities",
+    "Effectiveness of actions on risks and, separately, on opportunities",
     "Performance of external providers and need for improvement"
    ],
    "notes": "Link back to evidence-based decision making, one of the seven principles."
@@ -723,10 +795,10 @@
    "steps": [
     [
      "Plan",
-     "Audit programme at planned intervals with criteria and scope"
+     "Audit programme at planned intervals; objective, criteria and scope for each audit"
     ],
     [
-     "Objective",
+     "Impartial",
      "Auditors are objective and impartial; they do not audit their own work"
     ],
     [
@@ -751,7 +823,7 @@
     ],
     [
      "Inputs",
-     "Status of actions, changes, performance, audits, customer feedback, risks, improvement"
+     "Earlier actions, changes in the context and in interested parties' needs, performance, audits, risks, opportunities"
     ],
     [
      "Outputs",
@@ -763,6 +835,19 @@
     ]
    ],
    "notes": "Top management should do the review itself; a quality manager's report alone is not enough."
+  },
+  {
+   "id": "improvement",
+   "layout": "bullets",
+   "title": "Clause 10.1 — Continual improvement",
+   "items": [
+    "Continually improve the suitability, adequacy and effectiveness of the QMS",
+    "Use results of analysis, evaluation and management review",
+    "Decide whether there are needs or opportunities to address",
+    "Improvement can be small and everyday, or a large project",
+    "Everyone can raise improvement ideas"
+   ],
+   "notes": "In the 2015 edition this was clause 10.3. Encourage participants to raise one improvement idea after this course."
   },
   {
    "id": "nc",
@@ -787,19 +872,6 @@
     ]
    ],
    "notes": "A correction fixes the problem; a corrective action removes the cause so it does not return."
-  },
-  {
-   "id": "improvement",
-   "layout": "bullets",
-   "title": "Clause 10.3 — Continual improvement",
-   "items": [
-    "Continually improve the suitability, adequacy and effectiveness of the QMS",
-    "Use results of analysis, evaluation and management review",
-    "Decide whether there are needs or opportunities to address",
-    "Improvement can be small and everyday, or a large project",
-    "Everyone can raise improvement ideas"
-   ],
-   "notes": "Encourage participants to raise one improvement idea after this course."
   },
   {
    "id": "check4",
@@ -926,6 +998,30 @@
    "notes": "Certificates are normally issued for a three-year cycle with surveillance audits in between. Check the rules of your certification body."
   },
   {
+   "id": "transition",
+   "layout": "table",
+   "title": "Moving from the 2015 to the 2026 edition",
+   "head": [
+    "Date",
+    "What it means"
+   ],
+   "rows": [
+    [
+     "16 September 2026",
+     "ISO 9001:2026 published"
+    ],
+    [
+     "31 March 2028",
+     "From this date, first certificates only to the 2026 edition"
+    ],
+    [
+     "30 September 2029",
+     "Last day for companies certified to the 2015 edition"
+    ]
+   ],
+   "notes": "Companies can move at a surveillance audit, at recertification or in a separate transition audit. Source: ISO/TC 176 news, 23 September 2026. Agree the date with your certification body."
+  },
+  {
    "id": "findings",
    "layout": "table",
    "title": "Audit results and what they mean",
@@ -1026,7 +1122,7 @@
  "questions": [
   {
    "part": 1,
-   "q": "What is ISO 9001:2015?",
+   "q": "What is ISO 9001:2026?",
    "o": [
     "A standard with requirements for a quality management system",
     "A product standard that sets limits for materials",
@@ -1133,6 +1229,18 @@
    "why": "Certification is carried out by an independent body and is normally voluntary."
   },
   {
+   "part": 1,
+   "q": "What stayed the same in the 2026 edition of ISO 9001?",
+   "o": [
+    "The rule that every company needs a quality manual",
+    "The structure of ten clauses and the process approach",
+    "The publication date of the standard",
+    "The list of mandatory procedures"
+   ],
+   "a": 1,
+   "why": "The 2026 edition keeps the ten-clause structure, the process approach and PDCA."
+  },
+  {
    "part": 2,
    "q": "Clause 4.1 requires the organization to determine:",
    "o": [
@@ -1194,7 +1302,7 @@
   },
   {
    "part": 2,
-   "q": "Risk-based thinking in ISO 9001:2015 mainly means:",
+   "q": "Risk-based thinking in ISO 9001:2026 mainly means:",
    "o": [
     "Writing a risk register for everything",
     "Avoiding all risk",
@@ -1202,7 +1310,7 @@
     "Insuring every product"
    ],
    "a": 2,
-   "why": "Clause 6.1 asks for actions on risks and opportunities, proportionate to their effect."
+   "why": "Clauses 6.1.2 and 6.1.3 ask for actions on risks and on opportunities, proportionate to their effect."
   },
   {
    "part": 2,
@@ -1239,6 +1347,42 @@
    ],
    "a": 1,
    "why": "Legal, market and technology changes are external; equipment and people are internal."
+  },
+  {
+   "part": 2,
+   "q": "What does the 2026 edition ask top management to promote?",
+   "o": [
+    "Overtime and faster delivery",
+    "Paper records only",
+    "Quality culture and ethical behaviour",
+    "A smaller number of audits"
+   ],
+   "a": 2,
+   "why": "This is a new requirement in clause 5.1.1."
+  },
+  {
+   "part": 2,
+   "q": "How does ISO 9001:2026 treat risks and opportunities?",
+   "o": [
+    "It removes both from the standard",
+    "It asks only for a list of risks",
+    "It leaves opportunities to the certification body",
+    "In two separate subclauses, 6.1.2 and 6.1.3"
+   ],
+   "a": 3,
+   "why": "In 2015 they were handled together; in 2026 each has its own subclause."
+  },
+  {
+   "part": 2,
+   "q": "What was added to the planning of changes (clause 6.3) in 2026?",
+   "o": [
+    "Communicating the change, monitoring it and reviewing the result",
+    "Approval of each change by ISO",
+    "A ban on changes between audits",
+    "A fee for each change"
+   ],
+   "a": 0,
+   "why": "Purpose, consequences, resources and responsibilities were already there; communication, monitoring and review are new."
   },
   {
    "part": 3,
@@ -1278,7 +1422,7 @@
   },
   {
    "part": 3,
-   "q": "ISO 9001:2015 requires a quality manual:",
+   "q": "ISO 9001:2026 requires a quality manual:",
    "o": [
     "Yes, always",
     "No, the organization decides what documented information it needs",
@@ -1286,7 +1430,7 @@
     "Yes, for companies over 50 people"
    ],
    "a": 1,
-   "why": "The 2015 edition removed the mandatory quality manual and documented procedures."
+   "why": "The standard asks for documented information, not for a manual or a fixed set of procedures."
   },
   {
    "part": 3,
@@ -1306,7 +1450,7 @@
    "o": [
     "8.2",
     "9.2",
-    "10.3",
+    "10.2",
     "8.4"
    ],
    "a": 3,
@@ -1442,7 +1586,7 @@
     "Replace the customer"
    ],
    "a": 2,
-   "why": "Clause 10.2.1 requires a review of the effectiveness of corrective action."
+   "why": "Clause 10.2 requires a review of the effectiveness of corrective action."
   },
   {
    "part": 4,
@@ -1455,6 +1599,18 @@
    ],
    "a": 3,
    "why": "Outputs of management review, including improvement decisions, are retained as documented information."
+  },
+  {
+   "part": 4,
+   "q": "What must be defined for each internal audit under the 2026 edition?",
+   "o": [
+    "The names of all employees",
+    "Its objective, criteria and scope",
+    "The price of the audit",
+    "The number of findings expected"
+   ],
+   "a": 1,
+   "why": "Criteria and scope were already required; the objective of each audit was added in clause 9.2.2."
   },
   {
    "part": 5,
@@ -1563,6 +1719,19 @@
    ],
    "a": 0,
    "why": "Records show that the work was done as planned and the results."
+  },
+  {
+   "part": 5,
+   "q": "Until when can a company certified to ISO 9001:2015 move to the 2026 edition?",
+   "o": [
+    "31 December 2026",
+    "31 March 2028",
+    "30 September 2029",
+    "There is no date"
+   ],
+   "a": 2,
+   "why": "The transition ends on 30 September 2029. From 31 March 2028 first certificates are issued only to the 2026 edition."
   }
- ]
+ ],
+ "attempts": "iso-9001-2026"
 }

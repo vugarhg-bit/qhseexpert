@@ -1,12 +1,12 @@
 {
  "slug": "iso-9001-awareness",
- "code": "QE-ISO-01",
- "title": "ISO 9001:2015 — əsaslar",
+ "code": "QE-QMS-01",
+ "title": "ISO 9001:2026 — əsaslar",
  "subtitle": "Standart nə tələb edir və bu, gündəlik işiniz üçün nə deməkdir",
- "summary": "Keyfiyyət idarəetmə prinsipləri, proses yanaşması, risk əsaslı təfəkkür, kontekst və liderlik, dəstək və əməliyyat, nəticələrin qiymətləndirilməsi, təkmilləşdirmə və sertifikatlaşdırma.",
- "duration": "1 saat 40 dəq",
+ "summary": "ISO 9001-in 2026-cı il nəşri: keyfiyyət idarəetmə prinsipləri, proses yanaşması, kontekst və liderlik, keyfiyyət mədəniyyəti, risklər və imkanlar, dəstək və əməliyyat, nəticələrin qiymətləndirilməsi, təkmilləşdirmə və 2015-ci il nəşrindən keçid.",
+ "duration": "1 saat 50 dəq",
  "status": "Approved",
- "date": "2026-12-15",
+ "date": "2026-12-24",
  "plan": {
   "1": 4,
   "2": 4,
@@ -18,9 +18,9 @@
   {
    "id": "cover",
    "layout": "cover",
-   "title": "ISO 9001:2015 — əsaslar",
+   "title": "ISO 9001:2026 — əsaslar",
    "sub": "Standart nə tələb edir və bu, gündəlik işiniz üçün nə deməkdir",
-   "meta": "QHSE Expert · Kurs QE-ISO-01",
+   "meta": "QHSE Expert · Kurs QE-QMS-01",
    "notes": "Qrupu salamlayın, kursun müddətini, biliyin yoxlanmasını və 20 suallıq imtahanı izah edin. Vurğulayın ki, kurs yalnız keyfiyyət qrupu üçün deyil, şirkətin hər kəsi üçündür."
   },
   {
@@ -30,7 +30,7 @@
    "items": [
     "Keyfiyyət idarəetmə sisteminin nə olduğunu və şirkətin niyə ona sahib olduğunu izah etmək",
     "Keyfiyyət idarəetməsinin yeddi prinsipini və PDCA dövrünü sadalamaq",
-    "4–10-cu bəndlərin tələblərini sadə dillə təsvir etmək",
+    "4–10-cu bəndlərin tələblərini və 2026-cı ildə nəyin dəyişdiyini izah etmək",
     "Öz rolunuzu izah etmək: siyasət, məqsədlər, qeydlər, uyğunsuzluqlar",
     "Daxili və ya sertifikatlaşdırma auditinə hazırlaşmaq"
    ],
@@ -49,12 +49,12 @@
     [
      "1",
      "Keyfiyyət, ISO 9001 və əsas ideyalar",
-     "15 dəq"
+     "20 dəq"
     ],
     [
      "2",
      "Kontekst, liderlik və planlaşdırma (4–6-cı bəndlər)",
-     "20 dəq"
+     "25 dəq"
     ],
     [
      "3",
@@ -69,7 +69,7 @@
     [
      "5",
      "Sizin rolunuz, auditlər və sertifikatlaşdırma",
-     "15 dəq"
+     "20 dəq"
     ],
     [
      "İmtahan",
@@ -77,7 +77,7 @@
      "30 dəq"
     ]
    ],
-   "notes": "İzah edin ki, 2–4-cü hissələr standartın ardıcıllığı ilə gedir. Quruluşun mənbəyi: ISO 9001:2015, bənd 4–10."
+   "notes": "İzah edin ki, 2–4-cü hissələr standartın ardıcıllığı ilə gedir. Quruluşun mənbəyi: ISO 9001:2026, bənd 4–10."
   },
   {
    "id": "p1",
@@ -126,9 +126,33 @@
     "ISO 9001: tələblər, ailədə sertifikatlaşdırılan yeganə standart",
     "ISO 9004: dayanıqlı uğur və geniş təkmilləşdirmə üzrə rəhbər göstəriş",
     "ISO 19011: idarəetmə sistemlərinin auditi üzrə təlimat",
-    "ISO 9001:2015 tələblərin hazırkı nəşridir"
+    "ISO 9001:2026 hazırkı nəşrdir, 16 sentyabr 2026-cı ildə dərc olunub"
    ],
    "notes": "Mənbə: ISO. Qeyd edin ki, digər idarəetmə standartları (14001, 45001) eyni yüksək səviyyəli quruluşa malikdir."
+  },
+  {
+   "id": "new-2026",
+   "layout": "cards",
+   "title": "2026-cı il nəşrində yeni nə var",
+   "cards": [
+    [
+     "Mədəniyyət və etika",
+     "Rəhbərlik keyfiyyət mədəniyyətini və etik davranışı təşviq edir (5.1.1); insanlar bundan xəbərdardır (7.3)"
+    ],
+    [
+     "Risklər və imkanlar",
+     "İki ayrı yarımbənddə baxılır: 6.1.2 və 6.1.3"
+    ],
+    [
+     "Dəyişikliklər",
+     "Dəyişikliklərin planlaşdırılmasına məlumatlandırma, izləmə və nəticənin təhlili əlavə olunub (6.3)"
+    ],
+    [
+     "Nə qalır",
+     "On bənd, proses yanaşması, PDCA və risk əsaslı təfəkkür"
+    ]
+   ],
+   "notes": "İşlək sistemi olan şirkətlər bunun çoxunu artıq edir. Mənbələr: ISO-nun ISO 9001:2026 səhifəsi və nəşrlərin dərc olunmuş müqayisələri. Təfərrüatları standartın öz nüsxənizdə yoxlayın."
   },
   {
    "id": "principles-a",
@@ -229,7 +253,7 @@
   {
    "id": "clauses",
    "layout": "table",
-   "title": "ISO 9001:2015-in quruluşu",
+   "title": "ISO 9001:2026-nın quruluşu",
    "head": [
     "Bənd",
     "Ad"
@@ -264,7 +288,7 @@
      "Təkmilləşdirmə"
     ]
    ],
-   "notes": "1–3-cü bəndlərdə (tətbiq sahəsi, istinadlar, terminlər) audit olunacaq tələb yoxdur. Mənbə: ISO 9001:2015."
+   "notes": "1–3-cü bəndlərdə (tətbiq sahəsi, istinadlar, terminlər) audit olunacaq tələb yoxdur. On bənddən ibarət quruluş 2015-ci ildəki kimidir. 10-cu bənddə daimi təkmilləşdirmə indi 10.1-dir, 10.3 artıq yoxdur."
   },
   {
    "id": "check1",
@@ -288,7 +312,7 @@
    "cards": [
     [
      "Xarici məsələlər",
-     "Bazar, müştərilər, rəqiblər, qanunvericilik, texnologiya, iqtisadiyyat"
+     "Bazar, müştərilər, rəqiblər, qanunvericilik, texnologiya, iqtisadiyyat, iqlim dəyişikliyi"
     ],
     [
      "Daxili məsələlər",
@@ -303,7 +327,7 @@
      "Bu məsələləri izləyin və yenidən baxın; onlar dəyişir"
     ]
    ],
-   "notes": "Şirkətinizə hazırda təsir edən ikisi xarici, ikisi daxili məsələni soruşun."
+   "notes": "2024-cü il düzəlişindən bəri, indi isə 2026-cı il mətnində də təşkilat iqlim dəyişikliyinin onun üçün əhəmiyyətli olub-olmadığını müəyyən etməlidir. Şirkətinizə hazırda təsir edən ikisi xarici, ikisi daxili məsələni soruşun."
   },
   {
    "id": "interested",
@@ -311,10 +335,10 @@
    "title": "Bəndlər 4.2 və 4.3 — Maraqlı tərəflər və tətbiq sahəsi",
    "items": [
     "Maraqlı tərəflər: müştərilər, sahiblər, işçilər, təchizatçılar, tənzimləyicilər",
-    "Onların müvafiq ehtiyac və gözləntilərini müəyyən edin",
+    "Onların müvafiq tələblərini və KİS-in hansılarını nəzərə alacağını müəyyən edin",
     "Tətbiq sahəsi əhatə olunan məhsul, xidmət, sahə və fəaliyyətləri müəyyən edir",
     "Tətbiq sahəsi sənədləşdirilmiş informasiyadır və əlçatan olmalıdır",
-    "İstisnalara yalnız məhsul və xidmətlərin uyğunluğuna təsir etmədikdə icazə verilir"
+    "Tələb yalnız əsaslandırma ilə və uyğunluğa təsir etmədikdə tətbiq olunmaya bilər"
    ],
    "notes": "Tələb 4.3: tətbiq sahəsi sənədləşdirilmiş informasiya kimi saxlanılır. Şirkətin əsaslandıra bilmədiyi istisna iddia etməyin."
   },
@@ -356,6 +380,30 @@
    "notes": "Yuxarı rəhbərlik tapşırıqları həvalə edə bilər, məsuliyyəti yox. Bənd 5.1.2 müştəriyə yönəlməni əhatə edir."
   },
   {
+   "id": "quality-culture",
+   "layout": "cards",
+   "title": "Bənd 5.1.1 — Keyfiyyət mədəniyyəti və etik davranış",
+   "cards": [
+    [
+     "Bu nədir",
+     "İnsanların real işində görünən ortaq dəyərlər, münasibət və vərdişlər"
+    ],
+    [
+     "Rəhbərlər",
+     "Vaxt az olanda da başqalarından tələb etdikləri kimi davranırlar"
+    ],
+    [
+     "Açıq danışmaq",
+     "Səhv və ya təzyiq barədə qorxmadan məlumat vermək olur"
+    ],
+    [
+     "İş yerində",
+     "Heç kim aparılmamış yoxlamaya imza atmır"
+    ]
+   ],
+   "notes": "2026-cı il nəşrində yuxarı rəhbərlik üçün yeni tələb. Soruşun: rəhbəriniz aparılmamış yoxlamaya imza atmağı xahiş etsə, nə edərsiniz?"
+  },
+  {
    "id": "policy",
    "layout": "bullets",
    "title": "Bənd 5.2 — Keyfiyyət siyasəti",
@@ -364,9 +412,9 @@
     "Keyfiyyət məqsədləri üçün çərçivə yaradır",
     "Tətbiq olunan tələbləri ödəmək öhdəliyini daxil edir",
     "KİS-in daim təkmilləşdirilməsi öhdəliyini daxil edir",
-    "Sənədləşdirilib, çatdırılıb, başa düşülür və maraqlı tərəflərə əlçatandır"
+    "Sənədləşdirilib, çatdırılıb, başa düşülür, tətbiq edilir və maraqlı tərəflərə əlçatandır"
    ],
-   "notes": "İştirakçılardan siyasəti əzbərləməyi yox, öz sözləri ilə demələrini xahiş edin. Mənbə: ISO 9001:2015, bənd 5.2."
+   "notes": "İştirakçılardan siyasəti əzbərləməyi yox, öz sözləri ilə demələrini xahiş edin. Mənbə: ISO 9001:2026, bənd 5.2."
   },
   {
    "id": "roles",
@@ -395,26 +443,50 @@
   {
    "id": "risks",
    "layout": "steps",
-   "title": "Bənd 6.1 — Risklər və imkanlar",
+   "title": "Bənd 6.1.2 — Risklər üzrə tədbirlər",
    "steps": [
     [
-     "Aşkarla",
-     "KİS nəticələrinə müsbət və ya mənfi təsir edə biləcək amillər"
+     "Müəyyən et",
+     "KİS-in nəzərdə tutulan nəticəni verməsinə nə mane ola bilər"
     ],
     [
-     "Planlaşdır",
-     "Risk və imkanları nəzərə alan tədbirləri qərara alın"
+     "Təhlil et",
+     "Hər riski təhlil edin və qiymətləndirin; siyahı ilə kifayətlənməyin"
     ],
     [
-     "İnteqrasiya et",
-     "Tədbirləri proseslərə daxil edin və səmərəliliyini qiymətləndirin"
+     "Tədbir gör",
+     "Tədbirləri planlaşdırın və proseslərə daxil edin"
     ],
     [
-     "Mütənasiblik",
-     "Tədbirlər uyğunluğa təsirə mütənasibdir"
+     "Yoxla",
+     "Tədbirlərin kömək edib-etmədiyini qiymətləndirin; onlar riskə mütənasib olmalıdır"
     ]
    ],
-   "notes": "Risk əsaslı təfəkkür əvvəlki qabaqlayıcı tədbir anlayışını əvəz edir. Rəsmi risk reyestri məcburi deyil, lakin təfəkkür göstərilməlidir."
+   "notes": "Rəsmi risk reyestri məcburi deyil, lakin təhlil göstərilməlidir. 2026-cı il nəşrində risklər (6.1.2) və imkanlar (6.1.3) ayrı-ayrı yarımbəndlərdədir."
+  },
+  {
+   "id": "opportunities",
+   "layout": "cards",
+   "title": "Bənd 6.1.3 — İmkanlar üzrə tədbirlər",
+   "cards": [
+    [
+     "Nümunə",
+     "Yeni alət, təchizatçı, bazar və ya işi görməyin daha sadə yolu"
+    ],
+    [
+     "Qiymətləndir",
+     "Buna dəyərmi və nə lazımdır?"
+    ],
+    [
+     "Tədbir gör",
+     "Tədbiri planlaşdırın, məsul şəxs və tarix təyin edin"
+    ],
+    [
+     "Yoxla",
+     "Gözlənilən nəticəni verib-vermədiyinə baxın"
+    ]
+   ],
+   "notes": "2015-də imkanlara risklərlə birlikdə baxılırdı. 2026-da onların öz yarımbəndi var, ona görə ən azı bir imkanı tədbiri və nəticəsi ilə göstərin."
   },
   {
    "id": "objectives6",
@@ -424,10 +496,10 @@
     "Keyfiyyət məqsədləri siyasətə uyğun və ölçüləbilən olmalıdır",
     "Onlar tələbləri nəzərə alır, izlənir, çatdırılır və yenilənir",
     "Nə ediləcəyini, kim, hansı resurslarla, nə vaxta qədər, necə qiymətləndiriləcəyini planlaşdırın",
-    "KİS-də dəyişikliklər planlı şəkildə aparılır",
-    "Məqsəd, nəticə, resurs və məsuliyyətləri nəzərə alın"
+    "KİS-də dəyişikliklər planlaşdırılır: məqsəd, nəticə, resurs, məsuliyyət",
+    "2026-da yeni: dəyişikliyi çatdırın, təsirini izləyin və nəticəsini təhlil edin"
    ],
-   "notes": "Yaxşı məqsəd nümunəsi göstərin, məsələn hədəfi olan və aylıq ölçülən vaxtında çatdırılma."
+   "notes": "Yaxşı məqsəd nümunəsi göstərin, məsələn hədəfi olan və aylıq ölçülən vaxtında çatdırılma. Dəyişikliklər üçün son dəyişikliklərdən birini götürün və nəticəsinin necə təhlil edildiyini soruşun."
   },
   {
    "id": "check2",
@@ -475,7 +547,7 @@
    "items": [
     "Proseslərin işləməsi və uyğunluğa nail olmaq üçün lazım olan bilikləri müəyyən edin",
     "Mənbələr: təcrübə, öyrənilmiş dərslər, standartlar, müştərilər, təchizatçılar",
-    "Lazımi həddə əlçatan saxlayın",
+    "Bu bilikləri saxlayın, tətbiq edin və bölüşün",
     "Ehtiyaclar dəyişdikdə yeni biliyi necə əldə etməyi düşünün",
     "Bilik itkisi riskini planlaşdırın, məsələn kadr dəyişkənliyi"
    ],
@@ -503,7 +575,7 @@
      "Səriştənin sənədləşdirilmiş sübutunu saxlayın"
     ]
    ],
-   "notes": "Məlumatlılıq (7.3): insanlar siyasəti, müvafiq məqsədləri, öz töhfəsini və uyğunsuzluğun nəticələrini bilir."
+   "notes": "Məlumatlılıq (7.3): insanlar siyasəti, müvafiq məqsədləri, öz töhfəsini və uyğunsuzluğun nəticələrini bilir. 2026-da yeni: onlar keyfiyyət mədəniyyəti və etik davranış barədə də məlumatlıdır."
   },
   {
    "id": "communication",
@@ -529,7 +601,7 @@
     ],
     [
      "Qeydlər",
-     "Nəticələrin sübutu: saxlanılır, dəyişdirilmir"
+     "Nəticələrin sübutu: əlçatan saxlanılır, dəyişdirilmir"
     ],
     [
      "Nəzarət",
@@ -537,10 +609,10 @@
     ],
     [
      "Sabit siyahı yoxdur",
-     "Standart artıq keyfiyyət təlimatı və müəyyən prosedurlar tələb etmir"
+     "Standart keyfiyyət təlimatı və ya prosedurlar toplusu tələb etmir"
     ]
    ],
-   "notes": "ISO 9001:2015 'sənədləşdirilmiş informasiya' terminindən istifadə edir. Həcmi təşkilat ölçüsünə, mürəkkəbliyinə və səriştəyə görə müəyyən edir."
+   "notes": "2026-cı il nəşrində informasiyanın sənədləşdirilmiş şəkildə və ya sübut kimi əlçatan olmasından danışılır. Həcmi təşkilat ölçüsünə, mürəkkəbliyinə və səriştəyə görə müəyyən edir."
   },
   {
    "id": "customer-req",
@@ -553,7 +625,7 @@
     ],
     [
      "Ünsiyyət",
-     "Müştəri məlumatını verin və alın, sorğu, sifariş və şikayətlərlə işləyin"
+     "Sorğu, sifariş və şikayətlərlə işləyin; təchizat pozularsa nə olacağını müştəriyə bildirin"
     ],
     [
      "Müəyyən et",
@@ -601,7 +673,7 @@
      "Qiymətləndirmələrin və nəticə tədbirlərinin sübutunu saxlayın"
     ]
    ],
-   "notes": "Podratçılar və kənara verilmiş proseslər daxildir. Mənbə: ISO 9001:2015, bənd 8.4."
+   "notes": "Podratçılar və kənara verilmiş proseslər daxildir. Mənbə: ISO 9001:2026, bənd 8.4."
   },
   {
    "id": "production",
@@ -655,8 +727,8 @@
    "id": "check3",
    "layout": "quiz",
    "title": "Biliyin yoxlanması — Hissə 3",
-   "q": "ISO 9001:2015 sənədləşdirilmiş keyfiyyət təlimatı tələb edirmi?",
-   "a": "Xeyr. 2015 nəşri sənədləşdirilmiş informasiya tələb edir, keyfiyyət təlimatının özünü yox. Təşkilat nəyə ehtiyacı olduğunu özü qərara alır.",
+   "q": "ISO 9001:2026 sənədləşdirilmiş keyfiyyət təlimatı tələb edirmi?",
+   "a": "Xeyr. Standart sənədləşdirilmiş informasiya tələb edir, keyfiyyət təlimatının özünü yox. Təşkilat nəyə ehtiyacı olduğunu özü qərara alır.",
    "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
   },
   {
@@ -711,7 +783,7 @@
     "Monitorinq və ölçmə məlumatlarını təhlil edin",
     "Məhsul və xidmətlərin uyğunluğu",
     "Müştəri məmnuniyyət dərəcəsi və proses nəticələri",
-    "Risk və imkanlar üzrə tədbirlərin səmərəliliyi",
+    "Risklər üzrə və ayrıca imkanlar üzrə tədbirlərin səmərəliliyi",
     "Xarici təchizatçıların nəticələri və təkmilləşdirmə ehtiyacı"
    ],
    "notes": "Yeddi prinsipdən biri olan faktlara əsaslanan qərar qəbuluna bağlayın."
@@ -723,7 +795,7 @@
    "steps": [
     [
      "Planlaşdır",
-     "Meyar və əhatə ilə planlı fasilələrlə audit proqramı"
+     "Planlı fasilələrlə audit proqramı; hər auditin məqsədi, meyarları və əhatəsi"
     ],
     [
      "Obyektivlik",
@@ -751,7 +823,7 @@
     ],
     [
      "Girişlər",
-     "Tədbirlərin vəziyyəti, dəyişikliklər, nəticələr, auditlər, rəy, risklər, təkmilləşdirmə"
+     "Əvvəlki tədbirlər, kontekstdə və maraqlı tərəflərin ehtiyaclarında dəyişikliklər, nəticələr, auditlər, risklər, imkanlar"
     ],
     [
      "Çıxışlar",
@@ -763,6 +835,19 @@
     ]
    ],
    "notes": "Təhlili yuxarı rəhbərlik özü aparmalıdır; yalnız keyfiyyət menecerinin hesabatı kifayət deyil."
+  },
+  {
+   "id": "improvement",
+   "layout": "bullets",
+   "title": "Bənd 10.1 — Daimi təkmilləşdirmə",
+   "items": [
+    "KİS-in uyğunluğunu, kifayətliyini və səmərəliliyini daim təkmilləşdirin",
+    "Təhlil, qiymətləndirmə və rəhbərlik təhlilinin nəticələrindən istifadə edin",
+    "Həll olunmalı ehtiyac və ya imkanların olub-olmadığına qərar verin",
+    "Təkmilləşdirmə kiçik və gündəlik və ya böyük layihə ola bilər",
+    "Hər kəs təkmilləşdirmə ideyası irəli sürə bilər"
+   ],
+   "notes": "2015-ci il nəşrində bu, 10.3 bəndi idi. İştirakçıları kursdan sonra bir təkmilləşdirmə ideyası irəli sürməyə təşviq edin."
   },
   {
    "id": "nc",
@@ -787,19 +872,6 @@
     ]
    ],
    "notes": "Düzəliş problemi aradan qaldırır; düzəldici tədbir səbəbi aradan qaldırır ki, təkrarlanmasın."
-  },
-  {
-   "id": "improvement",
-   "layout": "bullets",
-   "title": "Bənd 10.3 — Daimi təkmilləşdirmə",
-   "items": [
-    "KİS-in uyğunluğunu, kifayətliyini və səmərəliliyini daim təkmilləşdirin",
-    "Təhlil, qiymətləndirmə və rəhbərlik təhlilinin nəticələrindən istifadə edin",
-    "Həll olunmalı ehtiyac və ya imkanların olub-olmadığına qərar verin",
-    "Təkmilləşdirmə kiçik və gündəlik və ya böyük layihə ola bilər",
-    "Hər kəs təkmilləşdirmə ideyası irəli sürə bilər"
-   ],
-   "notes": "İştirakçıları kursdan sonra bir təkmilləşdirmə ideyası irəli sürməyə təşviq edin."
   },
   {
    "id": "check4",
@@ -926,6 +998,30 @@
    "notes": "Sertifikatlar adətən aralarında nəzarət auditləri ilə üç illik dövr üçün verilir. Sertifikatlaşdırma orqanınızın qaydalarını yoxlayın."
   },
   {
+   "id": "transition",
+   "layout": "table",
+   "title": "2015-ci il nəşrindən 2026-ya keçid",
+   "head": [
+    "Tarix",
+    "Mənası"
+   ],
+   "rows": [
+    [
+     "16 sentyabr 2026",
+     "ISO 9001:2026 dərc olundu"
+    ],
+    [
+     "31 mart 2028",
+     "İlk sertifikatlar yalnız 2026-cı il nəşri üzrə verilir"
+    ],
+    [
+     "30 sentyabr 2029",
+     "2015-ci il nəşri üzrə sertifikatlı şirkətlər üçün son gün"
+    ]
+   ],
+   "notes": "Keçid nəzarət auditində, yenidən sertifikatlaşdırmada və ya ayrıca keçid auditində mümkündür. Mənbə: ISO/TC 176 xəbərləri, 23 sentyabr 2026. Tarixi sertifikatlaşdırma orqanınızla razılaşdırın."
+  },
+  {
    "id": "findings",
    "layout": "table",
    "title": "Audit nəticələri və onların mənası",
@@ -1026,7 +1122,7 @@
  "questions": [
   {
    "part": 1,
-   "q": "ISO 9001:2015 nədir?",
+   "q": "ISO 9001:2026 nədir?",
    "o": [
     "Keyfiyyət idarəetmə sisteminə tələbləri olan standart",
     "Materiallar üçün həddlər təyin edən məhsul standartı",
@@ -1133,6 +1229,18 @@
    "why": "Sertifikatlaşdırmanı müstəqil orqan aparır və adətən könüllüdür."
   },
   {
+   "part": 1,
+   "q": "ISO 9001-in 2026-cı il nəşrində nə dəyişməyib?",
+   "o": [
+    "Hər şirkətə keyfiyyət təlimatı lazım olması qaydası",
+    "On bənddən ibarət quruluş və proses yanaşması",
+    "Standartın dərc tarixi",
+    "Məcburi prosedurların siyahısı"
+   ],
+   "a": 1,
+   "why": "2026-cı il nəşri on bəndi, proses yanaşmasını və PDCA-nı saxlayır."
+  },
+  {
    "part": 2,
    "q": "Bənd 4.1 təşkilatdan nəyi müəyyən etməyi tələb edir?",
    "o": [
@@ -1194,7 +1302,7 @@
   },
   {
    "part": 2,
-   "q": "ISO 9001:2015-də risk əsaslı təfəkkür əsasən nə deməkdir?",
+   "q": "ISO 9001:2026-da risk əsaslı təfəkkür əsasən nə deməkdir?",
    "o": [
     "Hər şey üçün risk reyestri yazmaq",
     "Bütün risklərdən qaçmaq",
@@ -1202,7 +1310,7 @@
     "Hər məhsulu sığortalamaq"
    ],
    "a": 2,
-   "why": "Bənd 6.1 risk və imkanlara təsirinə mütənasib tədbirlər tələb edir."
+   "why": "Bənd 6.1.2 və 6.1.3 risklər və imkanlar üzrə təsirinə mütənasib tədbirlər tələb edir."
   },
   {
    "part": 2,
@@ -1239,6 +1347,42 @@
    ],
    "a": 1,
    "why": "Hüquqi, bazar və texnoloji dəyişikliklər xaricidir; avadanlıq və insanlar daxilidir."
+  },
+  {
+   "part": 2,
+   "q": "2026-cı il nəşrinə görə yuxarı rəhbərlik nəyi təşviq etməlidir?",
+   "o": [
+    "İş vaxtından artıq işi və daha sürətli çatdırılmanı",
+    "Yalnız kağız qeydləri",
+    "Keyfiyyət mədəniyyətini və etik davranışı",
+    "Auditlərin sayının azaldılmasını"
+   ],
+   "a": 2,
+   "why": "Bu, 5.1.1 bəndinin yeni tələbidir."
+  },
+  {
+   "part": 2,
+   "q": "ISO 9001:2026 risklərə və imkanlara necə yanaşır?",
+   "o": [
+    "Hər ikisini standartdan çıxarır",
+    "Yalnız risklərin siyahısını tələb edir",
+    "İmkanları sertifikatlaşdırma orqanına həvalə edir",
+    "İki ayrı yarımbənddə: 6.1.2 və 6.1.3"
+   ],
+   "a": 3,
+   "why": "2015-də onlara birlikdə baxılırdı, 2026-da hər birinin öz yarımbəndi var."
+  },
+  {
+   "part": 2,
+   "q": "2026-da dəyişikliklərin planlaşdırılmasına (bənd 6.3) nə əlavə olunub?",
+   "o": [
+    "Dəyişikliyin çatdırılması, izlənməsi və nəticəsinin təhlili",
+    "Hər dəyişikliyin ISO tərəfindən təsdiqi",
+    "Auditlər arasında dəyişikliklərə qadağa",
+    "Hər dəyişiklik üçün ödəniş"
+   ],
+   "a": 0,
+   "why": "Məqsəd, nəticə, resurs və məsuliyyət əvvəl də var idi; çatdırma, izləmə və təhlil əlavə olunub."
   },
   {
    "part": 3,
@@ -1278,7 +1422,7 @@
   },
   {
    "part": 3,
-   "q": "ISO 9001:2015 keyfiyyət təlimatı tələb edirmi?",
+   "q": "ISO 9001:2026 keyfiyyət təlimatı tələb edirmi?",
    "o": [
     "Bəli, həmişə",
     "Xeyr, təşkilat hansı sənədləşdirilmiş informasiyaya ehtiyacı olduğunu özü qərara alır",
@@ -1286,7 +1430,7 @@
     "Bəli, 50-dən çox işçisi olan şirkətlər üçün"
    ],
    "a": 1,
-   "why": "2015 nəşri məcburi keyfiyyət təlimatını və sənədləşdirilmiş prosedurları ləğv etdi."
+   "why": "Standart sənədləşdirilmiş informasiya tələb edir, təlimat və ya sabit prosedurlar toplusu yox."
   },
   {
    "part": 3,
@@ -1306,7 +1450,7 @@
    "o": [
     "8.2",
     "9.2",
-    "10.3",
+    "10.2",
     "8.4"
    ],
    "a": 3,
@@ -1442,7 +1586,7 @@
     "Müştərini əvəz etməlidir"
    ],
    "a": 2,
-   "why": "Bənd 10.2.1 düzəldici tədbirin səmərəliliyinin təhlilini tələb edir."
+   "why": "Bənd 10.2 düzəldici tədbirin səmərəliliyinin təhlilini tələb edir."
   },
   {
    "part": 4,
@@ -1455,6 +1599,18 @@
    ],
    "a": 3,
    "why": "Rəhbərliyin təhlilinin çıxışları, o cümlədən təkmilləşdirmə qərarları sənədləşdirilmiş informasiya kimi saxlanılır."
+  },
+  {
+   "part": 4,
+   "q": "2026-cı il nəşrinə görə hər daxili audit üçün nə müəyyən edilməlidir?",
+   "o": [
+    "Bütün işçilərin adları",
+    "Onun məqsədi, meyarları və əhatəsi",
+    "Auditin qiyməti",
+    "Gözlənilən uyğunsuzluqların sayı"
+   ],
+   "a": 1,
+   "why": "Meyar və əhatə əvvəl də tələb olunurdu; hər auditin məqsədi 9.2.2 bəndinə əlavə edilib."
   },
   {
    "part": 5,
@@ -1563,6 +1719,19 @@
    ],
    "a": 0,
    "why": "Qeydlər işin plana uyğun görüldüyünü və nəticələri göstərir."
+  },
+  {
+   "part": 5,
+   "q": "ISO 9001:2015 üzrə sertifikatlı şirkət 2026-cı il nəşrinə nə vaxta qədər keçə bilər?",
+   "o": [
+    "31 dekabr 2026",
+    "31 mart 2028",
+    "30 sentyabr 2029",
+    "Son tarix yoxdur"
+   ],
+   "a": 2,
+   "why": "Keçid 30 sentyabr 2029-da başa çatır. 31 mart 2028-dən ilk sertifikatlar yalnız 2026-cı il nəşri üzrə verilir."
   }
- ]
+ ],
+ "attempts": "iso-9001-2026"
 }
