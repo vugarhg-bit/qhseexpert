@@ -192,7 +192,7 @@ export function stageView(m, steps) {
     // Own steps of the client: every list says where the hazard stands, by words and by place in the job. The step with the most support wins.
     const pos = (i, n) => i / Math.max(n - 1, 1), ready = x => /^(set(ting)? ?up|prepar|mobilis|plan|review|check|obtain|inspect|brief)/i.test(x), all = [list(m.steps), ...lists];
     // "Set up welding equipment" is preparation, not welding.
-    const fit = all.map(names => names.map((name, j) => steps.map((x, i) => Math.min(1, stepMatch(x, name)) - (ready(x) !== ready(name) ? 0.4 : 0) + 0.6 * (1 - Math.abs(pos(i, steps.length) - pos(j, names.length))))));
+    const fit = all.map(names => names.map((name, j) => steps.map(english).map((x, i) => Math.min(1, stepMatch(x, name)) - (ready(x) !== ready(name) ? 0.4 : 0) + 0.6 * (1 - Math.abs(pos(i, steps.length) - pos(j, names.length))))));
     const sums = m.hazards.map(h => { const from = [[list(m.steps).indexOf(h.work_step)], ...lists.map((_, k) => list(h.at?.[k]))]; return steps.map((_, i) => from.reduce((t, js, k) => t + Math.max(-1, ...js.filter(j => j >= 0).map(j => fit[k][j][i])), 0)); });
     const home = sums.map(v => v.indexOf(Math.max(...v))), rows = m.hazards.map((h, n) => ({ ...h, work_step: steps[home[n]] }));
     // Two steps of the client can be one stage of the list ("cut the old supports", "weld the new ones"): an empty step gets the hazards that fit it almost as well.

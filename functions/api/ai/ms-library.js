@@ -3,7 +3,7 @@
 import { MS_LIBRARY_ENC } from "./ms-library-data.js";
 import { fixMsLibrary } from "./ms-library-fixes.js";
 import { activitiesFor, ACCEPTANCE } from "./method-actions.js";
-import { english } from "./step-words.js";
+import { english, isAdminStep } from "./step-words.js";
 import { equipmentInfo, equipmentSchedule, isEquipment, siteSetup, standardsIn } from "./method-equipment.js";
 let cache = null;
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
@@ -58,6 +58,8 @@ export function templateFromMaster(m) {
     stages: titles.map((t, i) => { const x = ms.steps[i] || {}, op = activitiesFor(t, x.method)[0]; return { title: t, role: x.role || roles[0] || "Work Supervisor", actions: [...String(x.method || "").split(/(?<=[.!?])\s+/).filter(Boolean), ...(op ? op.acts.slice(1, 6) : [])], accept: (op && ACCEPTANCE[op.id]) || "Result accepted by the supervisor", record: x.check || "Supervisor inspection recorded", point: x.hold ? "H " + (x.role || "Work Supervisor") : "S" }; })
   };
 }
+// A step of the client that is only paperwork or photographs, without a stage in the template.
+const PAPERWORK = ["Take photographs and readings only from a safe position, after the supervisor confirms that the area is safe; in a classified area use an approved camera", "Record what was done, what was found, the materials used and the test results on the job forms", "Mark each photograph with the date, place and equipment tag and attach it to the record", "List open items, defects and near misses with an owner and a date", "Hand the signed records to the supervisor for the job file"];
 const POINT = { H: r => "HOLD POINT: work stops until released in writing by the " + r, W: r => "WITNESS POINT: " + r + " is invited; work continues if the witness does not attend after notice", S: () => "Surveillance by the supervisor; no formal hold" };
 export function buildMsDocument(tpl, intake, stepList, { ppe = [], hazards = null, format = "MS-01" } = {}) {
   const str = v => String(v || "").trim(), task = str(intake.task) || cap(tpl.id.replace(/_/g, " ")), loc = str(intake.location), cond = str(intake.conditions);
@@ -65,8 +67,8 @@ export function buildMsDocument(tpl, intake, stepList, { ppe = [], hazards = nul
   const matched = matchStages(tpl, stepList), crewLead = tpl.crew[0][0], leads = {};
   const equip = [...supplied, ...tpl.equipment.filter(e => !supplied.some(x => norm(x) === norm(e)))];
   const seq = stepList.map((st, i) => {
-    const s = matched[i], ops = activitiesFor(st), own = s ? null : ops[0];
-    const actions = s ? (format === "MS-02" && s.key ? [...(s.key.length > 2 ? s.key : [0, 1, 2]).map(k => shortOf(s)[k]), ...(s.short ? s.short.slice(-1) : [])] : s.actions) : own ? own.acts : ["Confirm the scope of \u201c" + st + "\u201d with the supervisor and the drawing", "Carry out the step in the agreed order with the equipment listed", "Check the result against the drawing or specification and record it"];
+    const s = matched[i], ops = activitiesFor(st), paper = !s && isAdminStep(st), own = s || paper ? null : ops[0];
+    const actions = s ? (format === "MS-02" && s.key ? [...(s.key.length > 2 ? s.key : [0, 1, 2]).map(k => shortOf(s)[k]), ...(s.short ? s.short.slice(-1) : [])] : s.actions) : own ? own.acts : paper ? PAPERWORK : ["Confirm the scope of \u201c" + st + "\u201d with the supervisor and the drawing", "Carry out the step in the agreed order with the equipment listed", "Check the result against the drawing or specification and record it"];
     const role = s ? s.role : crewLead, text = stems(english(st) + " " + (s ? shortOf(s) : actions).join(" ")), kinds = new Set(ops.map(k => k.id)), at = s ? tpl.stages.indexOf(s) + 1 : 0;
     (leads[role] = leads[role] || []).push(i + 1);
     const need = equip.map(e => ({ e, n: at && tpl.uses?.[e] ? (tpl.uses[e].includes(at) ? 50 : 0) : overlap(stems(e), text) * 2 + ((equipmentInfo(e)?.kinds || []).some(k => kinds.has(k)) ? 1 : 0) })).filter(x => x.n > 0).sort((a, b) => b.n - a.n).slice(0, 8).map(x => x.e);
@@ -74,7 +76,7 @@ export function buildMsDocument(tpl, intake, stepList, { ppe = [], hazards = nul
     const [, code, who] = /^([HWS])\s*(.*)$/.exec(s ? s.point : "S") || [, "S", ""];
     return {
       step: st, method: actions.map((a, n) => (n + 1) + ". " + dot(a)).join("\n"), responsible_role: role, resources: need.length ? need : ["Drawings, checklist and measuring tools for this stage"],
-      acceptance: dot(s ? s.accept : own ? ACCEPTANCE[own.id] || "Result accepted by the supervisor" : "Result accepted by the supervisor"),
+      acceptance: dot(paper ? "Records complete, signed and filed" : s ? s.accept : own ? ACCEPTANCE[own.id] || "Result accepted by the supervisor" : "Result accepted by the supervisor"),
       hold_points: [POINT[code](who || crewLead)], verification: s ? s.record : "Supervisor inspection recorded",
       prerequisites: [i ? "Stage " + i + " accepted" : "Documents, permits and crew briefing complete"],
       permits_isolations: permits.length ? permits : ["To be confirmed with the area authority"],
@@ -93,7 +95,7 @@ export function buildMsDocument(tpl, intake, stepList, { ppe = [], hazards = nul
   const named = standardsIn([...schedule.map(x => x.requirement), ...seq.map(s => s.method + " " + s.acceptance), ...site].join(" ")).filter(x => !tpl.standards.some(y => y.includes(x)));
   const dropped = tpl.stages.filter(s => !matched.includes(s)).map(s => s.title);
   const lift = /crane|hoist|lift/i.test(tpl.equipment.join(" "));
-  const general = stepList.filter((st, i) => !matched[i] && !activitiesFor(st)[0]);
+  const general = stepList.filter((st, i) => !matched[i] && !activitiesFor(st)[0] && !isAdminStep(st));
   return {
     title: "Method Statement - " + task,
     purpose_scope: "This method statement describes how the following work will be carried out: " + task + (loc ? ", at " + loc : "") + ". It covers " + stepList.length + " stages, from \u201c" + stepList[0] + "\u201d to \u201c" + stepList[stepList.length - 1] + "\u201d. Work outside this scope needs a revised method statement.",

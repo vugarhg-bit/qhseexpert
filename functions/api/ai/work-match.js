@@ -1,3 +1,4 @@
+import { english } from "./step-words.js";
 // Checks that the written task belongs to the chosen type of work, so that a template is never used for a different job.
 // Keywords per type in English, Russian and Azerbaijani; "+" means that both parts must be present.
 const K = {
@@ -172,7 +173,7 @@ export function checkWork({ task, steps, id, confirmed, defaultTask, known }) {
   const same = defaultTask && lower(defaultTask) === lower(task);
   if (!own && !same) return { reason: "other_work", options: others, message: "The task does not look like the selected type of work. A document from the wrong template would be misleading, so please choose." };
   // Most steps have nothing in common with the template: its text would not belong to them.
-  if (known && list.length >= 2) { const base = stem(known), foreign = list.filter(s => { const w = stem(s); return w.size ? ![...w].some(x => base.has(x)) : !lower(known).includes(lower(s).trim()); }); if (foreign.length > list.length / 2) return { reason: "other_steps", options: [id, ...others].slice(0, 3), message: "The work steps do not match the selected type of work. Take the standard steps and edit them, or continue without a template." }; }
+  if (known && list.length >= 2) { const base = stem(known), foreign = list.filter(s => { if (english(s) !== s || /[а-яёəğışçöü]/i.test(s)) return false; const w = stem(s); return w.size ? ![...w].some(x => base.has(x)) : !lower(known).includes(lower(s).trim()); }); if (foreign.length > list.length / 2) return { reason: "other_steps", options: [id, ...others].slice(0, 3), message: "The work steps do not match the selected type of work. Take the standard steps and edit them, or continue without a template." }; }
   return null;
 }
 // Works that need a licensed specialist and are not in the library.
