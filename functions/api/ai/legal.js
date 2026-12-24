@@ -3,7 +3,7 @@
 // reference is left for the client to fill in: a law is never guessed.
 const str = (v, n = 1500) => String(v ?? "").trim().slice(0, n);
 const FILL = "To be identified for this country";
-const COUNTRY = { uk: "United Kingdom (Great Britain)", us: "United States (federal OSHA)", eu: "European Union", other: "" };
+const COUNTRY = { az: "Azerbaijan", uk: "United Kingdom (Great Britain)", us: "United States (federal OSHA)", eu: "European Union", other: "" };
 
 // id: [activity (null = applies to every employer), topic, what has to be done, evidence, UK, US, EU]
 const ROWS = [
@@ -30,38 +30,121 @@ const ROWS = [
 ];
 const ACTIVITIES = new Set(ROWS.map(r => r[0]).filter(Boolean));
 
-export function buildLegalRegister({ intake = {} }) {
+// Columns of the register, the same order as the owner's compliance register.
+const KEYS = ["no", "requirement", "edition_or_update_period", "subject_of_requirement", "applicable_department", "applicable_activity", "how_compliance_is_checked", "evidence_or_record", "compliance_status", "identified_gap", "action", "responsible_person", "due_date", "official_source", "status"];
+const row = values => Object.fromEntries(KEYS.map((k, i) => [k, values[i] ?? ""]));
+const PLACE = { construction: ["Projects / Production", "Construction work"], height: ["Production / HSE", "Work at height"], lifting: ["Production / Maintenance", "Lifting"], excavation: ["Projects", "Excavation"], confined: ["Production / HSE", "Confined space entry"], hot: ["Production", "Welding and cutting"], electrical: ["Electrical / Maintenance", "Electrical work"], chemicals: ["Stores / Production", "Use and storage of chemicals"], asbestos: ["Projects / HSE", "Work that may disturb asbestos"], noise: ["Production / HSE", "Noisy work"], vehicles: ["Logistics", "Transport and mobile plant"], manual: ["All departments", "Handling of loads"], environment: ["Production / Stores", "Waste and discharges"] };
+const SOURCE = { uk: "https://www.legislation.gov.uk/", us: "https://www.osha.gov/laws-regs", eu: "https://eur-lex.europa.eu/", other: "To be identified" };
+
+// Azerbaijan: [activity, requirement, edition, subject, department, activities, check, action, responsible, source]
+// Checked by web search on AZ_CHECKED. Numbers and dates are only those seen in the sources; the rest is marked to be confirmed.
+const AZ_CHECKED = "24.12.2026";
+const CONFIRM = "Qüvvədə olan redaksiya (dəqiqləşdirilməli)";
+const AZ = [
+  [null, "Azərbaycan Respublikasının Əmək Məcəlləsi", "01.02.1999 (qüvvədə 02.07.1999); son dəyişikliklər 2026 (354-VIIQD, 367-VIIQD)", "Əməyin mühafizəsi, iş vaxtı, təlimatlandırma, işəgötürənin vəzifələri", "Bütün şöbələr", "Bütün işlər", "Maddələr üzrə tələblərin tətbiqi yoxlanılır", "Əmək qanunvericiliyi üzrə tələbləri nəzərdən keçirmək; vəzifə və əməyin mühafizəsi təlimatlarını yeniləmək", "Direktor / SƏTƏM", "https://e-qanun.az/framework/46943"],
+  [null, "Əmək Məcəlləsi, maddə 223: əməyin mühafizəsi xidmətləri", "Rəsmi mətn (e-qanun.az, 24.12.2026)", "İşçi sayı 50-dən çox olduqda xidmət və əməyin mühafizəsi mühəndisi; 500-dən çox olduqda rəhbərin əməyin mühafizəsi üzrə müavini; 50-dən az olduqda biliyi olan işçiyə həvalə edilir", "Direktorluq / HR", "Bütün işlər", "Ştat cədvəli və əmrlər yoxlanılır", "Ştat vahidini və ya məsul işçini əmrlə təyin etmək", "Direktor / HR", "https://e-qanun.az/framework/46943"],
+  [null, "Əmək Məcəlləsi, maddə 219: əməyin mühafizəsi üzrə təlim və təlimat", "Rəsmi mətn (e-qanun.az, 24.12.2026)", "Zərərli, ağır və yüksək təhlükəli işlərdə ən azı 3 ayda bir, digərlərində ildə bir təlimat; ilkin təlimatsız işə buraxılmır; rəhbərlər 3 ildə bir ixtisasartırma keçir", "HR / SƏTƏM", "Bütün işlər", "Təlimat qeydləri və sertifikatlar yoxlanılır", "Təlim və təlimat qrafikini hazırlamaq, qeydiyyatı aparmaq", "SƏTƏM / HR", "https://e-qanun.az/framework/46943"],
+  [null, "Əmək Məcəlləsi, maddə 217: istehsalatda bədbəxt hadisələrin araşdırılması", "Rəsmi mətn (e-qanun.az, 24.12.2026)", "Ağırlıq dərəcəsindən asılı olmayaraq hadisə günü dövlət nəzarəti orqanına dərhal məlumat verilməsi və araşdırma", "SƏTƏM / HR", "Bütün fəaliyyətlər", "Hadisə jurnalı və bildirişlər yoxlanılır", "Dərhal bildiriş qaydasını və məsul şəxsi müəyyən etmək", "SƏTƏM", "https://e-qanun.az/framework/46943"],
+  [null, "Əmək Məcəlləsi, maddə 226: icbari tibbi müayinələr", "Rəsmi mətn (e-qanun.az, 24.12.2026)", "Ağır, zərərli və təhlükəli istehsalatlarda ilkin və vaxtaşırı müayinə işəgötürənin hesabına", "HR / SƏTƏM", "Zərərli və təhlükəli işlər", "Müayinə arayışları və siyahı yoxlanılır", "Müayinə olunacaq vəzifələrin siyahısını və qrafiki hazırlamaq", "HR", "https://e-qanun.az/framework/46943"],
+  [null, "Azərbaycan Respublikasının İnzibati Xətalar Məcəlləsi", "29.12.2015 (qüvvədə 01.03.2016)", "Əməyin mühafizəsi və sığorta tələblərinin pozulmasına görə məsuliyyət", "Direktorluq / HR / SƏTƏM", "Bütün fəaliyyətlər", "Pozuntu riskləri qiymətləndirilir", "Pozuntuların qarşısını almaq üçün məsul şəxsləri təyin etmək", "Direktor / SƏTƏM", "https://e-qanun.az/framework/46960"],
+  [null, "İstehsalatda bədbəxt hadisələr və peşə xəstəliklərindən icbari sığorta haqqında Qanun (999-IIIQ, 2010)", "Son dəyişiklik 14.07.2026 (463-VIIQD); NK qərarı 256, 03.08.2026", "Hər işçinin icbari sığortası; əmək qabiliyyətinin itirilməsi dərəcəsi", "HR / Maliyyə", "Bütün fəaliyyətlər", "Sığorta müqaviləsi və işçi siyahısı yoxlanılır", "Bütün işçilərin sığortalandığını təmin etmək", "HR", "https://e-qanun.az/framework/19789"],
+  [null, "İstehsalatda baş verən bədbəxt hadisələrin təhqiqi və uçota alınması Qaydaları", "NK qərarı 27, 28.02.2000 (sonrakı dəyişikliklər dəqiqləşdirilməli); Əmək Məcəlləsi, maddə 217", "Hadisələrin bildirilməsi, təhqiqi, aktlaşdırılması və uçotu", "SƏTƏM / HR", "Bütün fəaliyyətlər", "Hadisə jurnalı və təhqiqat aktları yoxlanılır", "Hadisə barədə məlumat və təhqiqat proseduru hazırlamaq", "SƏTƏM", "https://nk.gov.az/"],
+  [null, "İcbari tibbi müayinələr və narkoloji arayış tələbləri (\"Narkoloji xidmət və nəzarət haqqında\" Qanun ilə bağlı dəyişikliklər)", "2026 (DOST, 19.05.2026)", "Ağır, zərərli və təhlükəli işlərdə tibbi arayışsız işə qəbulun qadağası; işəgötürənin hesabına dövri müayinə", "HR / SƏTƏM", "Zərərli və təhlükəli işlər", "Vəzifələr üzrə müayinə siyahısı yoxlanılır", "İşçilərin siyahısını hazırlamaq; ilkin və dövri müayinələri planlaşdırmaq", "HR / SƏTƏM", "https://dost.gov.az/en/news/1515"],
+  [null, "Yanğın təhlükəsizliyi haqqında Qanun (313-IQ)", "1997; sonrakı dəyişikliklərlə (dəqiqləşdirilməli)", "Yanğın təhlükəsizliyi tədbirləri, yanğınsöndürənlər, təxliyə, təlim", "Bütün şöbələr", "Bütün fəaliyyətlər", "Yanğın planı və avadanlıq yoxlanılır", "Yanğın risklərini qiymətləndirmək; yanğınsöndürənlərin sayını və yerləşməsini yoxlamaq", "SƏTƏM / İnzibati şöbə", "https://fhn.gov.az/"],
+  [null, "Texniki təhlükəsizlik haqqında Qanun", "Son dəyişiklik 14.02.2025 (139-VIIQD)", "Təhlükə potensiallı obyektlər, texniki qurğular və maşınların təhlükəsizliyi, ekspertiza", "Texniki xidmət / SƏTƏM", "İstehsalat və avadanlıqla işlər", "Obyektin təsnifatı və ekspertiza sənədləri yoxlanılır", "Obyektin təhlükə potensiallı olub-olmadığını müəyyən etmək", "Texniki rəhbər", "https://fhn.gov.az/storage/pages/51541/1706114081.pdf"],
+  [null, "BƏT-in 187 saylı Konvensiyası (əməyin mühafizəsinin təşviqi çərçivəsi)", "Ratifikasiya sənədi 03.06.2026-da təqdim edilib", "Milli əməyin mühafizəsi siyasəti və təbliğedici mədəniyyət", "Direktorluq / SƏTƏM", "Bütün fəaliyyətlər", "SƏTƏM siyasəti ilə uyğunluq yoxlanılır", "Siyasəti nəzərdən keçirmək", "SƏTƏM", "https://www.ilo.org/resource/news/azerbaijan-ratifies-all-fundamental-conventions"],
+  ["electrical", "Elektroenergetika haqqında Qanun (858-VIQ, 11.04.2023)", "01.01.2024-dən qüvvədə", "Elektrik təsərrüfatı subyektləri və istehlakçıların öhdəlikləri", "Elektrik şöbəsi / Texniki xidmət", "Elektrik quraşdırılması, sınaq, təmir", "Elektrik təsərrüfatı sənədləri yoxlanılır", "Səlahiyyətli işçiləri təyin etmək; enerji təcridi qaydasını tətbiq etmək", "Texniki rəhbər / SƏTƏM", "https://meclis.gov.az/documents/858-VIQ.pdf"],
+  ["electrical", "Elektrik qurğularının istismarında təhlükəsizlik qaydaları", CONFIRM, "Elektrik qurğuları, torpaqlama, sınaq və buraxılış qrupları", "Elektrik şöbəsi", "Elektrik işləri", "İşçilərin səriştəsi və avadanlıq yoxlanılır", "Tətbiq olunan qaydanı rəsmi mənbədə müəyyən etmək", "Texniki rəhbər", "https://e-qanun.az/"],
+  ["lifting", "Qaldırıcı qurğuların təhlükəsiz istismarı qaydaları (Texniki təhlükəsizlik qanunvericiliyi)", CONFIRM, "Kranlar, yükqaldırma vasitələri, operator və sapançı səriştəsi", "İstehsalat / Anbar", "Qaldırma və yükləmə işləri", "Texniki baxış, pasport və operator sənədləri yoxlanılır", "Baxış və sınaq sənədlərini yoxlamaq; səriştəli heyət təyin etmək", "Texniki rəhbər", "https://fhn.gov.az/"],
+  ["environment", "Ətraf mühitin mühafizəsi haqqında Qanun", "Dəyişikliklər, o cümlədən 24.06.2023 (928-VIQD)", "Ətraf mühitin mühafizəsinin hüquqi, iqtisadi və sosial əsasları", "İstehsalat / SƏTƏM", "Ətraf mühitə təsir edən işlər", "İcazələr və monitorinq qeydləri yoxlanılır", "Ətraf mühit aspektlərini müəyyən etmək", "SƏTƏM", "https://e-qanun.az/"],
+  ["environment", "Tullantılar haqqında Qanun (istehsalat və məişət tullantıları)", "Dəyişikliklər, o cümlədən 24.06.2023 (928-VIQD)", "Tullantıların toplanması, saxlanması, daşınması və utilizasiyası", "İstehsalat / Anbar", "Tullantı yaradan işlər", "Tullantıların ayrılması və təhvil sənədləri yoxlanılır", "Tullantıları növlər üzrə ayırmaq və təhvil sənədlərini saxlamaq", "İstehsalat / SƏTƏM", "https://faolex.fao.org/docs/pdf/aze47723.pdf"],
+  ["vehicles", "Yol hərəkəti haqqında Qanun", "Son dəyişiklik 14.07.2026 (471-VIIQD)", "Nəqliyyat vasitələri, sürücülər və yol hərəkətinin təhlükəsizliyi", "Logistika", "Daşıma və sahə işləri", "Sürücü və nəqliyyat sənədləri yoxlanılır", "Sürücü və nəqliyyat sənədlərini yoxlamaq; hərəkət sxemi hazırlamaq", "Logistika rəhbəri", "https://meclis.gov.az/documents/471-VIIQD.pdf"],
+  ["construction", "Şəhərsalma və Tikinti Məcəlləsi, tikinti təhlükəsizliyi normaları (AzDTN)", "Son dəyişiklik 14.02.2025 (139-VIIQD); normalar dəqiqləşdirilməli", "Tikinti işlərinin təşkili və təhlükəsizliyi", "Layihə / SƏTƏM", "Tikinti işləri", "İcazələr və sahə yoxlamaları yoxlanılır", "Tikinti icazəsi və təhlükəsizlik planını hazırlamaq", "Layihə rəhbəri", "https://arxkom.gov.az/"],
+  ...[["height", "Hündürlükdə işlər üzrə"], ["excavation", "Qazıntı işləri üzrə"], ["confined", "Qapalı məkanlarda işlər üzrə"], ["hot", "Odlu işlər üzrə"], ["chemicals", "Kimyəvi maddələrlə işlər üzrə"], ["asbestos", "Asbestlə işlər üzrə"], ["noise", "Səs-küy üzrə"], ["manual", "Yüklərin əl ilə daşınması üzrə"]]
+    .map(([k, t]) => [k, t + " təhlükəsizlik tələbləri", CONFIRM, t + " risklərin idarə edilməsi, təlim və icazələr", "İstehsalat / SƏTƏM", t.replace(/ üzrə$/, ""), "Sahə yoxlaması və qeydlər yoxlanılır", "Tətbiq olunan normativ aktı müəyyən etmək; risk qiymətləndirməsi və təlimat hazırlamaq", "SƏTƏM", "https://e-qanun.az/"]),
+  [null, "ISO 45001:2018", "2018; Dəyişiklik 1:2024", "Risklər, işçi iştirakı, təlim, audit, rəhbərliyin icmalı və davamlı təkmilləşdirmə", "Bütün şöbələr", "Bütün fəaliyyətlər", "Sistem tələbləri üzrə daxili audit aparılır", "SƏTƏM siyasətini, məqsədləri və proqramları təsdiq etmək", "SƏTƏM / Direktor", "https://www.iso.org/standard/63787.html"],
+  [null, "Müştəri, layihə və sahə tələbləri", "Hər layihə üzrə", "Müştəri qaydaları, texniki şərtlər, sahə təlimatları və müqavilə öhdəlikləri", "Layihə / SƏTƏM", "Layihə işləri", "Müqavilə və sahə tələbləri yoxlanılır", "Müştəri və layihə tələblərini reyestrə daxil etmək", "Layihə rəhbəri / SƏTƏM", "Müqavilə və layihə sənədləri"],
+  [null, "İstehsalçı təlimatları və avadanlıq pasportları", "Hər avadanlıq üzrə", "İstismar, texniki xidmət, yoxlama və təhlükəsizlik tələbləri", "Texniki xidmət", "Avadanlıqla işlər", "Pasport və təlimatlar mövcud olmalıdır", "Avadanlıq pasportlarını və təlimatlarını reyestrə daxil etmək", "Texniki rəhbər", "İstehsalçının rəsmi sənədləri"]
+];
+const AZ_EVIDENCE = "Müvafiq prosedurlar; təlimatlandırma və təlim qeydləri; yoxlama siyahıları; aktlar; sertifikatlar";
+const AZ_GAP = "Faktiki sənədlər və sahə yoxlamaları əsasında qiymətləndirilməli";
+
+const ISO_LINK = "https://www.iso.org/standard/63787.html", AMD_LINK = "https://www.iso.org/standard/88409.html", OHSAS_LINK = "https://www.iso.org/home/insights-news/resources/iso-45001-explained-what-it-is.html", ILO_LINK = "https://www.ilo.org/global/topics/safety-and-health-at-work/lang--en/index.htm";
+function standards(az) {
+  const list = az ? [
+    ["ISO 45001:2018", "Əsas istinad standartı", "SƏTƏM idarəetmə sisteminin əsas çərçivəsi", ISO_LINK, "4–10", "Kontekst, rəhbərlik, planlaşdırma, dəstək, əməliyyat, qiymətləndirmə, təkmilləşdirmə"],
+    ["ISO 45001:2018/Amd 1:2024", "Dəyişiklik", "İqlim dəyişikliyi kontekst və maraqlı tərəflər üzrə nəzərə alınmalıdır", AMD_LINK, "4.1 və 4.2", "İqlim amillərinin nəzərə alınması"],
+    ["OHSAS 18001:2007", "Geri götürülüb / tarixi", "Yalnız əvvəlki sənədlərin və keçid boşluqlarının təhlili üçün", OHSAS_LINK, "4.1–4.6", "Əvvəlki sistem tələbləri"],
+    ["ILO-OSH 2001", "Rəhbər sənəd", "SƏTƏM sisteminin qurulması və təkmilləşdirilməsi üçün", ILO_LINK, "Bütün bölmələr", "Siyasət, təşkilat, planlaşdırma, tətbiq, qiymətləndirmə"],
+    ["BƏT konvensiyaları və tövsiyələri", "Beynəlxalq mənbə", "Ratifikasiya milli qanunvericiliklə ayrıca yoxlanılmalıdır", ILO_LINK, "Müvafiq sənədlər", "Təhlükəsiz iş şəraiti və işçilərin sağlamlığı"]
+  ] : [
+    ["ISO 45001:2018", "Main reference standard", "Framework of the OH&S management system", ISO_LINK, "4–10", "Context, leadership, planning, support, operation, evaluation, improvement"],
+    ["ISO 45001:2018/Amd 1:2024", "Amendment", "Climate change to be considered in context and interested parties", AMD_LINK, "4.1 and 4.2", "Consider climate-related factors"],
+    ["OHSAS 18001:2007", "Withdrawn / historical", "Only for reviewing earlier documents and transition gaps", OHSAS_LINK, "4.1–4.6", "Former system requirements"],
+    ["ILO-OSH 2001", "Guidance", "Guidance to set up and improve the OH&S system", ILO_LINK, "All sections", "Policy, organising, planning, implementation, evaluation"],
+    ["ILO conventions and recommendations", "International source", "Check ratification against national law", ILO_LINK, "Relevant instruments", "Safe working conditions and workers' health"]
+  ];
+  return {
+    international_standards: list.map(s => ({ document: s[0], standing: s[1], application: s[2], official_source: s[3] })),
+    standards_and_ilo: list.map((s, i) => ({ no: i + 1, standard_or_document: s[0], standing: s[1], clause: s[4], requirement: s[5], application: s[2], compliance_status: az ? "Qiymətləndirmə tələb olunur" : "Assessment required", identified_gap: "", action: "", responsible_person: az ? "SƏTƏM" : "HSE", due_date: "", official_source: s[3] }))
+  };
+}
+
+export function buildLegalRegister({ intake = {}, found = null }) {
   const code = Object.hasOwn(COUNTRY, intake.lr_country) ? intake.lr_country : "other";
   const name = code === "other" ? str(intake.lr_country_name, 120) : COUNTRY[code];
   if (!name) return { code: 200, fail: { status: "needs_clarification", missing_fields: ["lr_country_name"], questions: [{ field: "lr_country_name", question: "Which country is the work in?" }], message: "Please write the country." } };
+  const az = code === "az";
   const picked = new Set(str(intake.lr_activities, 600).split(/\s*[;,]\s*/).filter(k => ACTIVITIES.has(k)));
   const col = { uk: 4, us: 5, eu: 6 }[code];
-  const company = str(intake.lr_company, 200), owner = str(intake.lr_owner, 120);
-  const register = ROWS.filter(r => r[0] === null || picked.has(r[0])).map((r, i) => ({
-    no: i + 1, topic: r[1], legal_reference: col ? r[col] : FILL, what_we_must_do: r[2], evidence_of_compliance: r[3],
-    owner: owner || "To be named", compliance: "Not yet evaluated", action_or_gap: "", next_review: ""
-  }));
-  const other = [
-    ["ISO 45001:2018, clauses 6.1.3 and 9.1.2", "Identify these requirements, keep them current and evaluate compliance"],
-    ...(picked.has("environment") ? [["ISO 14001, clauses 6.1.3 and 9.1.2", "The same for environmental compliance obligations"]] : []),
-    ["Client and contract requirements", "To be listed from the contract: " + (str(intake.lr_client, 600) || "not supplied")],
-    ["Permits, licences and authority conditions", "To be listed with their expiry dates"]
-  ].map(([source, requirement]) => ({ source, requirement, owner: owner || "To be named", compliance: "Not yet evaluated" }));
+  const company = str(intake.lr_company, 200), owner = str(intake.lr_owner, 120), client = str(intake.lr_client, 600);
+  let register;
+  if (az) {
+    register = AZ.filter(r => r[0] === null || picked.has(r[0])).map((r, i) => row([i + 1, r[1], r[2], r[1] === "Müştəri, layihə və sahə tələbləri" && client ? r[3] + ": " + client : r[3], r[4], r[5], r[6], AZ_EVIDENCE, "Qiymətləndirmə tələb olunur", AZ_GAP, r[7], r[8], "", r[9], "Açıq"]));
+  } else {
+    register = ROWS.filter(r => r[0] === null || picked.has(r[0])).map((r, i) => {
+      const [department, activity] = PLACE[r[0]] || ["All departments", "All activities"];
+      return row([i + 1, col ? r[col] : FILL, "Current consolidated version (verify)", r[1] + ": " + r[2], department, activity, "Compare documents and site practice with each requirement", r[3], "Assessment required", "To be evaluated from documents and site inspections", r[2], owner || "HSE Manager", "", SOURCE[code], "Open"]);
+    });
+    const extra = [["ISO 45001:2018, clauses 6.1.3 and 9.1.2", "2018", "Identify requirements, keep them current and evaluate compliance", "HSE", "All activities", "Internal audit against the standard", "Audit reports, evaluation records", SOURCE.other === "" ? "" : ISO_LINK],
+      ["Client and contract requirements", "Each project", "Client rules, specifications and site instructions" + (client ? ": " + client : ""), "Projects / HSE", "Project work", "Check the contract and site requirements", "Contract, site rules, permits", "Contract documents"]];
+    for (const e of extra) register.push(row([register.length + 1, e[0], e[1], e[2], e[3], e[4], e[5], e[6], "Assessment required", "To be evaluated", "List the requirements and check them", owner || "HSE Manager", "", e[7], "Open"]));
+  }
+  if (found?.length) {
+    // Rows found by the live search replace the library rows; client and standard rows stay.
+    const tail = register.filter(r => /^(ISO 45001|Client and contract|Müştəri, layihə|İstehsalçı)/.test(r.requirement));
+    const rows = found.map(x => row([0, x.requirement, x.edition_or_update_period, x.subject_of_requirement, x.applicable_department, x.applicable_activity, x.how_compliance_is_checked, x.evidence_or_record,
+      az ? "Qiymətləndirmə tələb olunur" : "Assessment required", az ? AZ_GAP : "To be evaluated from documents and site inspections", x.action, x.responsible_person, "",
+      x.official_source + (x.link_confirmed ? "" : az ? " (link yoxlanılmalıdır)" : " (link to be confirmed)"), az ? "Açıq" : "Open"]));
+    register = [...rows, ...tail.filter(t => !rows.some(r => r.requirement.startsWith(t.requirement.slice(0, 9))))].map((r, i) => ({ ...r, no: i + 1 }));
+  }
   const missing = [];
+  if (found?.length) missing.push("The requirements were found by an automatic search on " + new Date().toISOString().slice(0, 10) + ": check every row against the official text before use; the list may be incomplete");
+  if (az && !found?.length) missing.push("Azerbaijan library checked on " + AZ_CHECKED + ": confirm each row against the official text on e-qanun.az, especially rows marked dəqiqləşdirilməli");
   if (!company) missing.push("Company or project the register covers");
   if (!owner) missing.push("Person responsible for the register");
-  if (!col) missing.push("Legal reference for every row: the national law of " + name);
+  if (!col && !az && !found?.length) missing.push("Legal reference for every row: the national law of " + name);
   if (!picked.size) missing.push("Activities of the company: only the general requirements are listed");
-  if (!str(intake.lr_client)) missing.push("Client, contract and permit requirements");
+  if (!client) missing.push("Client, contract and permit requirements");
   const doc = {
-    title: "Register of Legal and Other Requirements - " + (company ? company + " - " : "") + name,
-    register_number: str(intake.document_no, 80) || "To be allocated",
-    scope: "Company or project: " + (company || "to be confirmed") + ". Country: " + name + ". Health, safety" + (picked.has("environment") ? " and environment." : "."),
+    title: (company ? company + " - " : "") + (az ? "Qanuna uyğunluq reyestri (Legal compliance register)" : "Legal Compliance Register - " + name),
+    register_number: str(intake.document_no, 80) || "REG-001",
     legal_register: register,
-    other_requirements: other,
-    how_to_use: ["Check every reference against the current official text: laws are amended and local or industry rules may also apply", "Record the evidence and mark each row Compliant, Partly or Not compliant", "Raise a corrective action with an owner and a date for every gap", "Review at least every 12 months, and when the law, the activities or the sites change"],
+    ...standards(az),
+    how_to_use: az ? [
+      "Məqsəd: bu reyestr ilkin hüquqi və digər tələblərin müəyyən edilməsi və uyğunluğun qiymətləndirilməsi üçündür",
+      "Vacib: rəsmi mənbələrin qüvvədə olan redaksiyası hər yeniləmə zamanı yoxlanılmalıdır",
+      "Status: boşluqlar faktiki sənədlər və sahə yoxlamaları əsasında doldurulmalıdır",
+      "Yenilənmə: ən azı ildə bir dəfə və qanunvericilik, fəaliyyət və ya avadanlıq dəyişdikdə"
+    ] : ["Purpose: identify the legal and other requirements and evaluate compliance", "Important: check the current official text at every review", "Status: fill in the gaps from real documents and site inspections", "Review: at least once a year and when the law, activities or equipment change"],
     missing_information: missing
   };
   const facts = Object.fromEntries(Object.entries(intake).filter(([k, v]) => /^(lr_|document_no$)/.test(k) && typeof v === "string").map(([k, v]) => [k, str(v, 1500)]));
-  return { doc, facts, model: "QHSE Expert library (rule-based)" };
+  return { doc, facts, model: found?.length ? "Claude with web search" : "QHSE Expert library (rule-based)" };
+}
+
+// What the live search needs: country, language and the kinds of work.
+export function legalSearchRequest(intake = {}) {
+  const code = Object.hasOwn(COUNTRY, intake.lr_country) ? intake.lr_country : "other";
+  return { country: code === "other" ? str(intake.lr_country_name, 120) : COUNTRY[code], language: code === "az" ? "Azerbaijani" : "English", activities: str(intake.lr_activities, 600).split(/\s*[;,]\s*/).filter(k => ACTIVITIES.has(k)) };
 }

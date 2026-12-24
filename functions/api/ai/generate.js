@@ -1,6 +1,7 @@
 import { buildToolbox } from "./toolbox.js";
 import { buildIncident } from "./incident.js";
-import { buildLegalRegister } from "./legal.js";
+import { buildLegalRegister, legalSearchRequest } from "./legal.js";
+import { searchLegal } from "./legal-search.js";
 import { buildGap } from "./gap.js";
 import { buildTrainingMatrix } from "./training.js";
 import { getMaster, masterForSteps, masterForGeneral, assembleStep, conditionRows, tidyRows, buildGeneral } from "./library.js";
@@ -179,6 +180,7 @@ export async function onRequestPost({ request, env }) {
     const planInfo = await planUsage(base, token, env.SUPABASE_ANON_KEY, orgId);
     // Paid service: refused here for Free and Standard, whatever the page sends.
     if (type === "gap_analysis" && planInfo.plan === "free") return json({ status: "error", plan: planInfo, error: "Gap analysis is available on the paid plans (Standard and Pro). It is not part of the Free plan." }, 403);
+    if (type === "legal_register" && planInfo.plan === "free" && !planInfo.unlimited) return json({ status: "error", plan: planInfo, error: "The Legal Register is available on the paid plans (Standard and Pro). It is not part of the Free plan." }, 403);
     if (type === "document_review" && !planInfo.premium) return json({ status: "error", pro_only: true, plan: planInfo, error: PRO_ONLY }, 403);
     if (planInfo.used >= planInfo.limit)
       return json({ status: "error", plan: planInfo, error: planInfo.plan === "free" ? "The free plan includes 1 document. Choose Standard (20 documents/month) or Pro (30 documents/month, advanced engine) to continue." : "The " + planInfo.label + " plan allows " + planInfo.limit + " documents " + (planInfo.period === "month" ? "per month" : "in total") + " and the limit has been reached. Upgrade your plan or contact QHSE Expert for an extra document pack." }, 402);
@@ -218,7 +220,8 @@ export async function onRequestPost({ request, env }) {
       return json({ status:"draft_ready", plan:{ ...planInfo, used:planInfo.used + 1 }, document_id:row?.id, revision:0, document:ir.doc, open_items:ir.doc.missing_information.length, quality_issues:[], message:"The report draft is ready." });
     }
     if (type === "legal_register") {
-      const lr = buildLegalRegister({ intake });
+      const found = (planInfo.premium || planInfo.unlimited) ? await searchLegal(env, legalSearchRequest(intake)) : null;
+      const lr = buildLegalRegister({ intake, found });
       if (lr.fail) return json(lr.fail, lr.code);
       const row = (await supabase(base + "/rest/v1/ai_documents", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, project_id:input.project_id || null, document_type:type, title:safeText(lr.doc.title, 240), status:"draft", intake:lr.facts, missing_information:lr.doc.missing_information, generated_content:lr.doc, rendered_text:JSON.stringify(lr.doc, null, 2), created_by:profile.id, model_metadata:{ model:lr.model, generation_mode:"library_legal" } }))?.[0];
       if (row) {
