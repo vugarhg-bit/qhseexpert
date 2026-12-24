@@ -476,7 +476,7 @@ export async function onRequestPost({ request, env }) {
         rows.sort((a, b) => stepList.indexOf(a.work_step) - stepList.indexOf(b.work_step));
         const doc = buildGeneral(master, safeIntake, stepList);
         doc.hazard_scenarios = rows;
-        for (const [st, b] of borrowed) doc.missing_information = [...(doc.missing_information || []), "Hazards for the step \"" + st + "\" come from another work in our library (" + b.work.replace(/_/g, " ") + "): check that they fit"];
+        for (const [st, b] of borrowed) doc.missing_information = [...(doc.missing_information || []), b.work ? "Hazards for the step \"" + st + "\" come from another work in our library (" + b.work.replace(/_/g, " ") + "): check that they fit" : "Our library has no detailed entry for the step \"" + st + "\": the usual hazards of this kind of operation are given, add what is special to it"];
         first = { outputText: JSON.stringify(doc), model: "QHSE Expert library (rule-based)" };
         generationMode = "library_" + stepList.length + "_steps";
       }

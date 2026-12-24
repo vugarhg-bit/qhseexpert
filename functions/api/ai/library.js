@@ -1,6 +1,7 @@
 // Expert Risk Assessment library: encrypted at rest in the repo, decrypted in memory with a Worker secret.
 import { mapSteps, stepMatch, stageView, workSteps } from "./ra-lock.js";
 import { english, isAdminStep } from "./step-words.js";
+import { activityHazards } from "./activities.js";
 import { LIBRARY_ENC } from "./library-data.js";
 import { RA_EXTRA_ENC } from "./ra-extra-data.js";
 let cache = null, extra = null;
@@ -195,7 +196,12 @@ export async function borrowSteps(env, steps) {
       const shared = [...stem(name)].filter(w => words.has(w)).length, score = stepMatch(en, name);
       if (shared >= 2 && score >= 0.6 && (!best || score > best.score)) best = { score, id, m, name };
     }
-    if (!best) continue;
+    if (!best) {
+      // No work in the library has this step: the hazards of its kind of operation.
+      const kind = activityHazards(en);
+      if (kind) out.set(step, { work: null, rows: kind.map(h => asRow(h, step)) });
+      continue;
+    }
     const hazards = best.m.hazards.filter(h => h.work_step === best.name).sort((a, b) => b.L * b.S - a.L * a.S).slice(0, 4);
     if (hazards.length >= 2) out.set(step, { work: best.id, rows: hazards.map(h => asRow(h, step)) });
   }
