@@ -8,7 +8,7 @@ import { buildGap } from "./gap.js";
 import { buildTrainingMatrix } from "./training.js";
 import { getMaster, masterForSteps, masterForGeneral, assembleStep, knowsSteps, borrowSteps, conditionRows, tidyRows, buildGeneral } from "./library.js";
 import { checkWork, SPECIALIST } from "./work-match.js";
-import { getMsLibrary, pickMsTemplate, templateFromMaster, buildMsDocument, finaliseMs, stageOf } from "./ms-library.js";
+import { getMsLibrary, pickMsTemplate, templateFromMaster, buildMsDocument, borrowStages, finaliseMs, stageOf } from "./ms-library.js";
 import { standardsInEquipment } from "./method-equipment.js";
 import { lockStage, lockLimits, newValues } from "./work-state.js";
 import { LOCKED_ACTIONS, lockPrompt, actionsOf, methodOf, lockHold, PLAN_SCHEMA, planPrompt, readPlan, planNote, WRITING, REVIEW_MS_SCHEMA, reviewMsPrompt, reviewMsInput, applyMsReview, reviewRaSchema, reviewRaPrompt, reviewRaInput, applyRaReview, checkDocument, checkFacts, tidyDocument, fixRatings, standardsBase } from "./doc-guard.js";
@@ -486,8 +486,10 @@ export async function onRequestPost({ request, env }) {
     let msDraft = null;
     if (msTemplate && stepList.length >= 2 && stepList.length <= 20) {
       const notes = master ? stepList.map((st, i) => (assembleStep(master, st, stepList, i) || []).slice(0, 3).map(r => String(r.hazard_category || "").replace(/^[^-]*-\s*/, "") + ": " + (r.additional_controls || []).slice(0, 2).map(c => String(c).replace(/^(Elimination|Substitution|Engineering|Administrative|PPE):\s*/i, "")).join("; "))) : null;
-      msDraft = buildMsDocument(msTemplate, safeIntake, stepList, { ppe: master ? buildGeneral(master, safeIntake, stepList).ppe_schedule : ["Hard hat, safety boots, eye protection, gloves and high-visibility clothing", "Task-specific protection as the risk assessment requires"], hazards: notes, format: templateId });
-      if (useClaude && !ownForm && msDraft.work_sequence.every(s => stageOf(msTemplate, s.method) >= 0)) useClaude = false;
+      const lent = borrowStages(await getMsLibrary(env), msTemplate, stepList);
+      msDraft = buildMsDocument(msTemplate, safeIntake, stepList, { borrowed: lent, ppe: master ? buildGeneral(master, safeIntake, stepList).ppe_schedule : ["Hard hat, safety boots, eye protection, gloves and high-visibility clothing", "Task-specific protection as the risk assessment requires"], hazards: notes, format: templateId });
+      if (useClaude && !ownForm && msDraft.work_sequence.every(s => !s.method.startsWith("1. Confirm the scope of "))) useClaude = false;
+      for (const [st, b] of lent) msDraft.missing_information = [...(msDraft.missing_information || []), "The method for \"" + st + "\" comes from another work in our library (" + b.work.replace(/_/g, " ") + "): check that it fits"];
       if (!useClaude) { first = { outputText: JSON.stringify(msDraft), model: "QHSE Expert library (rule-based)" }; generationMode = "library_ms_" + stepList.length + "_steps"; }
     }
     if (!first && type === "risk_assessment" && stepList.length >= 2 && stepList.length <= 12) {

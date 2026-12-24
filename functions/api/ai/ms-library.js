@@ -1,3 +1,4 @@
+import { stepMatch } from "./ra-lock.js";
 // Method statement engine: writes the document from the encrypted template library (no model call).
 // A method statement explains the work: method, stages, plant, materials, control points and records. Hazards stay in the risk assessment.
 import { MS_LIBRARY_ENC } from "./ms-library-data.js";
@@ -47,6 +48,23 @@ function matchStages(tpl, stepList) {
     return null;
   });
 }
+// A step the chosen template does not have may be a stage of another work's template. Only a close match counts.
+export function borrowStages(lib, tpl, stepList) {
+  const out = new Map();
+  if (!lib || !tpl) return out;
+  const matched = matchStages(tpl, stepList);
+  stepList.forEach((st, i) => {
+    if (matched[i] || isAdminStep(st)) return;
+    const en = english(st), words = stems(en);
+    let best = null;
+    for (const [work, other] of Object.entries(lib)) for (const stage of other.stages || []) {
+      const shared = overlap(words, stems(stage.title)), score = stepMatch(en, stage.title);
+      if (shared >= 2 && score >= 0.6 && (!best || score > best.score)) best = { score, work, stage };
+    }
+    if (best) out.set(st, best);
+  });
+  return out;
+}
 // Types of work without their own template: the reviewed step notes of the risk library plus the operation bank.
 export function templateFromMaster(m) {
   if (!m) return null;
@@ -61,13 +79,13 @@ export function templateFromMaster(m) {
 // A step of the client that is only paperwork or photographs, without a stage in the template.
 const PAPERWORK = ["Take photographs and readings only from a safe position, after the supervisor confirms that the area is safe; in a classified area use an approved camera", "Record what was done, what was found, the materials used and the test results on the job forms", "Mark each photograph with the date, place and equipment tag and attach it to the record", "List open items, defects and near misses with an owner and a date", "Hand the signed records to the supervisor for the job file"];
 const POINT = { H: r => "HOLD POINT: work stops until released in writing by the " + r, W: r => "WITNESS POINT: " + r + " is invited; work continues if the witness does not attend after notice", S: () => "Surveillance by the supervisor; no formal hold" };
-export function buildMsDocument(tpl, intake, stepList, { ppe = [], hazards = null, format = "MS-01" } = {}) {
+export function buildMsDocument(tpl, intake, stepList, { ppe = [], hazards = null, format = "MS-01", borrowed = new Map() } = {}) {
   const str = v => String(v || "").trim(), task = str(intake.task) || cap(tpl.id.replace(/_/g, " ")), loc = str(intake.location), cond = str(intake.conditions);
   const permits = str(intake.permits).split(/\s*[;\n]\s*/).filter(Boolean), supplied = str(intake.equipment).split(/\s*[;,\n]\s*/).filter(x => x.length > 2);
   const matched = matchStages(tpl, stepList), crewLead = tpl.crew[0][0], leads = {};
   const equip = [...supplied, ...tpl.equipment.filter(e => !supplied.some(x => norm(x) === norm(e)))];
   const seq = stepList.map((st, i) => {
-    const s = matched[i], ops = activitiesFor(st), paper = !s && isAdminStep(st), own = s || paper ? null : ops[0];
+    const s = matched[i] || borrowed.get(st)?.stage, ops = activitiesFor(st), paper = !s && isAdminStep(st), own = s || paper ? null : ops[0];
     const actions = s ? (format === "MS-02" && s.key ? [...(s.key.length > 2 ? s.key : [0, 1, 2]).map(k => shortOf(s)[k]), ...(s.short ? s.short.slice(-1) : [])] : s.actions) : own ? own.acts : paper ? PAPERWORK : ["Confirm the scope of \u201c" + st + "\u201d with the supervisor and the drawing", "Carry out the step in the agreed order with the equipment listed", "Check the result against the drawing or specification and record it"];
     const role = s ? s.role : crewLead, text = stems(english(st) + " " + (s ? shortOf(s) : actions).join(" ")), kinds = new Set(ops.map(k => k.id)), at = s ? tpl.stages.indexOf(s) + 1 : 0;
     (leads[role] = leads[role] || []).push(i + 1);
