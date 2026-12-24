@@ -60,7 +60,7 @@ module.exports = { WA, BUY, PAGES: [
   en: {
     title: "ISO 45001 and 14001 HSE Templates | QHSE Expert",
     desc: "Editable ISO 45001 and 14001 HSE kit: manual, policies, 15 procedures, 14 work instructions, permits to work, JSA, checklists, registers.",
-    kick: "ISO 45001:2018 · ISO 14001:2015", h1: "ISO 45001 and ISO 14001 HSE documentation templates",
+    kick: "ISO 45001:2018 · ISO 14001:2026", h1: "ISO 45001 and ISO 14001 HSE documentation templates",
     lead: "127 editable HSE documents written for any sector, with 15 procedures of 40+ pages, prepared by an ISO 45001 Lead Auditor. English, with Azerbaijani versions of key forms.",
     buy: "Buy the ISO 45001 HSE kit · $200", note: "Pay by Visa / Mastercard · instant download",
     secs: [
@@ -75,7 +75,7 @@ module.exports = { WA, BUY, PAGES: [
   az: {
     title: "ISO 45001 və 14001 SƏTƏM sənədləri | QHSE Expert",
     desc: "Redaktə edilə bilən ISO 45001 və 14001 SƏTƏM dəsti: təlimat, siyasətlər, 15 prosedur, 14 iş təlimatı, iş icazələri, JSA, reyestrlər.",
-    kick: "ISO 45001:2018 · ISO 14001:2015", h1: "ISO 45001 və ISO 14001 SƏTƏM sənədləri",
+    kick: "ISO 45001:2018 · ISO 14001:2026", h1: "ISO 45001 və ISO 14001 SƏTƏM sənədləri",
     lead: "İstənilən sahə üçün 127 redaktə edilə bilən SƏTƏM sənədi, hər biri 40+ səhifəlik 15 prosedur, ISO 45001 Baş Auditoru tərəfindən hazırlanıb. Əsas formalar Azərbaycan dilində də var.",
     buy: "ISO 45001 SƏTƏM dəstini al · $200", note: "Visa / Mastercard ilə ödəniş · dərhal yükləmə",
     secs: [
@@ -90,7 +90,7 @@ module.exports = { WA, BUY, PAGES: [
   ru: {
     title: "Документы ISO 45001 и 14001 по охране труда | QHSE Expert",
     desc: "Редактируемый комплект ISO 45001 и 14001 по охране труда: руководство, политики, 15 процедур, 14 инструкций, наряды-допуски, JSA, реестры.",
-    kick: "ISO 45001:2018 · ISO 14001:2015", h1: "Документы по охране труда ISO 45001 и ISO 14001",
+    kick: "ISO 45001:2018 · ISO 14001:2026", h1: "Документы по охране труда ISO 45001 и ISO 14001",
     lead: "127 редактируемых документов HSE для любой отрасли, 15 процедур от 40 страниц, подготовлено ведущим аудитором ISO 45001. На английском, ключевые формы — также на азербайджанском.",
     buy: "Купить комплект ISO 45001 · $200", note: "Оплата картой Visa / Mastercard · скачивание сразу",
     secs: [
