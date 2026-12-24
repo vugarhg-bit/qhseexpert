@@ -1,6 +1,9 @@
 // Shared layout for the Word and PDF exports (risk assessment and method statement).
 // Everything the reader needs comes before the register; only the sign-off follows it.
 // Column widths follow the amount of text in each column.
+// The same note at the end of every line is written once, as the last line of the cell.
+const NOTE = /\s*\(to be confirmed( on site)?\)$/i;
+export const sayOnce = list => list.length > 1 && list.every(x => NOTE.test(x)) ? [...list.map(x => x.replace(NOTE, "")), "All of these to be confirmed on site"] : list;
 const arr = v => Array.isArray(v) ? v : v === undefined || v === null || v === "" ? [] : [v];
 const lines = v => arr(v).flatMap(x => String(typeof x === "object" && x ? Object.entries(x).filter(([, z]) => z !== "" && z != null).map(([k, z]) => k.replace(/_/g, " ") + ": " + (Array.isArray(z) ? z.join(", ") : z)).join("; ") : x).split(/\n+/)).map(x => x.trim()).filter(Boolean);
 const TBC = "To be confirmed before issue";
@@ -44,10 +47,10 @@ export function register(type, obj, tpl = "") {
     const rows = arr(obj.hazard_scenarios).map(s => {
       const st = String(s.work_step || ""); if (!order.includes(st)) order.push(st);
       const n = order.indexOf(st) + 1; seen[n] = (seen[n] || 0) + 1;
-      return [[n + "." + seen[n]], [st], lines([[s.hazard_category, s.hazard_source].filter(Boolean).join(": "), s.exposure_mechanism]), lines(s.persons_exposed), lines(s.potential_consequences), lines(s.existing_controls), [shortRisk(s.initial_risk)], lines(s.additional_controls), lines(s.control_owner), lines(s.action_due), lines(s.verification), [shortRisk(s.residual_risk)]];
+      return [[n + "." + seen[n]], [st], lines([[s.hazard_category, s.hazard_source].filter(Boolean).join(": "), s.exposure_mechanism]), lines(s.persons_exposed), lines(s.potential_consequences), sayOnce(lines(s.existing_controls)), [shortRisk(s.initial_risk)], lines(s.additional_controls), lines(s.control_owner), lines(s.action_due), lines(s.verification), [shortRisk(s.residual_risk)]];
     });
     const pick = f => rows.map(f), hazard = r => r[2], harm = r => [...r[3], ...(r[4].length ? ["May cause: " + r[4].join("; ")] : [])];
-    if (tpl === "RA-00") return { title: "Hazards, controls and actions", headers: ["No.", "Activity / step", "Hazard", "Who may be harmed and how", "Controls already in place", "Risk now", "What else is needed", "By whom", "By when", "Risk after", "Done"], bullets: [4, 6], riskCols: [5, 9], widths: [0.035, 0.09, 0.115, 0.09, 0.12, 0.072, 0.216, 0.075, 0.075, 0.072, 0.04], rows: pick(r => [r[0], r[1], hazard(r), harm(r), r[5], r[6], r[7], r[8], r[9], r[11], [""]]) };
+    if (tpl === "RA-00") return { title: "Hazards, controls and actions", headers: ["No.", "Activity / step", "Hazard", "Who may be harmed and how", "Controls already in place", "Risk now", "What else is needed", "By whom", "By when", "Risk after", "Done"], bullets: [4, 6], riskCols: [5, 9], widths: [0.035, 0.09, 0.105, 0.09, 0.14, 0.072, 0.206, 0.075, 0.075, 0.072, 0.04], rows: pick(r => [r[0], r[1], hazard(r), harm(r), r[5], r[6], r[7], r[8], r[9], r[11], [""]]) };
     if (tpl === "RA-02") return { title: "Job steps, hazards and precautions", headers: ["No.", "Job step", "Hazard", "Harm", "Precautions in place", "Further precautions", "Responsible", "Risk after"], bullets: [4, 5], riskCols: [7], widths: [0.04, 0.11, 0.15, 0.12, 0.2, 0.23, 0.08, 0.07], rows: pick(r => [r[0], r[1], hazard(r), harm(r), r[5], r[7], r[8], r[11]]) };
     return { title: "Hazard and control register", headers: ["No.", "Work step", "Hazard", "Who may be harmed", "Consequences", "Existing controls", "Initial risk", "Further controls", "Owner", "Due / hold point", "Verification", "Residual risk"], bullets: [4, 5, 7], riskCols: [6, 11], rows };
   }

@@ -15,3 +15,5 @@ test("the detailed format lists the high risks and a table for simultaneous work
   assert.ok(t.every(x => Math.abs(x.widths.reduce((a, b) => a + b) - 1) < 0.001 && x.rows.every(r => r.length === x.headers.length)));
 });
 test("older documents without a format keep the full register", () => { assert.equal(raFormat("risk_assessment", {}), "RA-01"); assert.equal(raFormat("method_statement", { document_template_id: "RA-00" }), ""); assert.ok(basisRows("risk_assessment", obj, "RA-01").length > basisRows("risk_assessment", obj, "RA-02").length); });
+import { sayOnce } from "../app/export-layout.js";
+test("the note 'to be confirmed on site' is written once per cell and never lost", () => { const r = sayOnce(["Permit system (to be confirmed on site)", "Trained crew (to be confirmed on site)"]); assert.deepEqual(r, ["Permit system", "Trained crew", "All of these to be confirmed on site"]); const mixed = ["Permit system", "Trained crew (to be confirmed on site)"]; assert.equal(sayOnce(mixed), mixed); });
