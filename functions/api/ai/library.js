@@ -226,15 +226,115 @@ const EMERG = [
   [/extinguisher/, "Fire extinguishers at the work area"], [/spill/, "Spill kit available"], [/radio|phone/, "Radio or phone communication"],
   [/shower|eyewash/, "Emergency shower and eyewash"], [/medevac|standby vessel/, "Medevac or standby vessel route (offshore)"]
 ];
+// A step of the client can name an operation that the selected type of work does not cover: pipes lowered by a machine inside an
+// excavation job, welding inside an inspection job. These rows are added from the words of the step, unless it already has them.
+const STEP_OPERATIONS = [
+  { when: x => /\b(lower|lay|place|lift|sling|hoist|position|offload|unload)\w*\b/.test(x) && /\b(excavator|crane|hiab|forklift|telehandler|machine|sling|hoist)\w*\b/.test(x), has: /suspended|slung|under (a |the )?load/,
+    cat: "Physical - lifting operations", rows: [
+    ["Load slung from the machine while it is lowered into place", "Load swings, slips out of the slings or falls on a person below or beside it", ["Fatal crush injury", "Fractures", "Damage to services or the installed work"], 4, 5, 2, 5,
+      ["Engineering: certified lifting point on the machine and certified slings, checked before use", "Administrative: lifting plan with one trained signaller; nobody under or next to the suspended load", "Administrative: tag lines used; hands kept off the load until it rests on its bed"], "Appointed person for lifting"],
+    ["Person between the moving load or machine and the side of the excavation or a fixed object", "Caught or crushed while guiding the load", ["Crush injury to hands, legs or body"], 3, 4, 2, 4,
+      ["Engineering: exclusion zone around the machine and a planned position for the person receiving the load", "Administrative: the operator moves only on the signaller's signal and stops when sight is lost"], "Supervisor"]] },
+  { when: x => /\bweld(s|ed|ing)?\b/.test(x) && !/inspect|test|examin|ndt|radiograph|check|record|review/.test(x), has: /fume|arc (flash|eye|radiation)|welding spark|hot work/,
+    cat: "Health - welding fumes and arc radiation", rows: [
+    ["Welding fumes, gases and arc radiation", "Fumes inhaled; arc seen by the welder or people nearby", ["Lung irritation and disease", "Arc eye and skin burns"], 3, 4, 2, 3,
+      ["Engineering: local extraction or forced ventilation; welding screens around the job", "PPE: welding helmet, flame-resistant clothing and suitable respiratory protection"], "Welding supervisor"],
+    ["Sparks, hot metal and electric current from welding", "Ignition of nearby material; electric shock from damaged leads or a poor return clamp", ["Fire", "Burns", "Electric shock"], 3, 5, 2, 4,
+      ["Administrative: hot work permit, combustibles removed or covered, fire watch and extinguisher", "Engineering: inspected welding set and leads; return clamp fixed close to the weld"], "Permit holder"]] },
+  { when: x => /confined space|enter inside|\b(enter|entry|inside|go into)\b.{0,40}\b(tank|vessel|manhole|pit|sewer|silo|chamber|duct)\b|\b(tank|vessel|manhole|pit|sewer|silo|chamber)\b.{0,30}\b(entry|inside)\b/.test(x), has: /confined|oxygen|toxic (gas|atmosphere)/,
+    cat: "Health - confined space", rows: [
+    ["Entry into a confined space", "Oxygen deficiency, toxic or flammable gas, or engulfment inside the space", ["Fatal asphyxiation or poisoning", "Fire or explosion"], 4, 5, 2, 5,
+      ["Elimination: do the work from outside where possible", "Engineering: positive isolation, ventilation and continuous gas monitoring", "Administrative: entry permit, trained entrant and standby person, rescue plan ready before entry"], "Entry supervisor"]] },
+  { when: x => /\b(ladder|scaffold\w*|roof\w*|mewp|cherry picker|scissor lift|at height|work platform)\b/.test(x), has: /fall|height|ladder|scaffold|roof edge/,
+    cat: "Physical - work at height", rows: [
+    ["Work at height from a ladder, scaffold, platform or roof", "Person falls; tools or materials fall on people below", ["Fatal injury", "Fractures", "Head injury"], 4, 5, 2, 4,
+      ["Elimination: assemble or do the work at ground level where possible", "Engineering: inspected scaffold or platform with guard rails and toe boards; barriers below", "PPE: full-body harness clipped to a rated anchor where a fall can still occur"], "Supervisor"]] },
+  { when: x => /\b(grind\w*|angle grinder|disc cut\w*)\b|\bcut\w*\b.{0,30}\b(steel|metal|bracket|pipe|concrete|beam|rebar)\b/.test(x), has: /grind|disc|spark|cut(ting)? (tool|equipment|blade)/,
+    cat: "Mechanical - cutting and grinding", rows: [
+    ["Cutting and grinding with power tools", "Disc breaks or tool kicks back; sparks and fragments thrown; noise and dust", ["Cuts and amputation", "Eye injury", "Fire"], 4, 4, 2, 4,
+      ["Engineering: guard fitted, correct disc for the material and speed, work clamped", "Administrative: hot work permit where sparks can ignite anything; combustibles removed", "PPE: full face shield over safety glasses, gloves and hearing protection"], "Supervisor"]] },
+  { when: x => /\b(dig|digging|excavat(e|es|ing|ion of))\b/.test(x), has: /collapse|buried|underground (service|cable)|excavat|trench|unsupported/,
+    cat: "Physical - excavation", rows: [
+    ["Buried cables and pipes where the ground is dug", "Service struck by tool or machine bucket", ["Electrocution", "Explosion or fire", "Flooding and loss of supply"], 4, 5, 2, 5,
+      ["Administrative: permit to dig, service drawings and locator survey; hand dig near marked services"], "Permit holder"],
+    ["Unsupported sides and open edge of the excavation", "Side collapses; person or vehicle falls in", ["Fatal burial", "Fractures"], 4, 5, 2, 5,
+      ["Engineering: shoring, benching or battering suited to the ground and depth; edge barriers and safe access", "Administrative: competent person inspects before each shift"], "Competent person"]] },
+  { when: x => /\b(connect\w*|disconnect\w*|terminat\w*|wire|wiring|replace\w*|install\w*|energi[sz]\w*)\b.{0,50}\b(power cable|electrical|distribution board|switchboard|switchgear|breaker|wiring|mcc)\b|\b(electrical|power) (connection|termination)\b/.test(x), has: /electric|live (part|conductor)|shock|arc flash|energi[sz]/,
+    cat: "Energy - electrical", rows: [
+    ["Electrical parts that are live or can be re-energised", "Contact with a live part or an arc during the work", ["Electrocution", "Arc burns", "Fire"], 4, 5, 2, 5,
+      ["Elimination: isolate, lock out, tag and prove dead before touching", "Administrative: electrical permit; only authorised electricians do the work", "PPE: insulated tools, and arc-rated clothing and gloves for testing"], "Authorised electrical person"]] },
+  { when: x => /\b(spray\w*|paint|paints|painting)\b/.test(x) && !/inspect|check|mark/.test(x), has: /paint|solvent|vapour|spray|isocyanate/,
+    cat: "Chemical - paint and solvents", rows: [
+    ["Paint, thinner and their vapour or spray mist", "Inhalation, skin and eye contact; vapour ignites", ["Respiratory harm", "Skin and eye injury", "Fire"], 3, 4, 2, 3,
+      ["Engineering: ventilation; no ignition source in the spray area", "Administrative: safety data sheets read and containers closed when not in use", "PPE: respirator suited to the product, chemical gloves and eye protection"], "Supervisor"]] },
+  { when: x => /\b(drive|drives|driving|transport\w*|deliver\w*)\b.{0,50}\b(truck|vehicle|lorry|pickup|van|trailer|road|to site)\b/.test(x), has: /vehicle|driv|traffic|road/,
+    cat: "Physical - vehicles and mobile plant", rows: [
+    ["Driving and moving vehicles with the load", "Collision, overturning, load shifting or a person struck while reversing", ["Fatal injury", "Fractures", "Property damage"], 3, 5, 2, 4,
+      ["Engineering: load secured and within the vehicle rating", "Administrative: licensed and rested driver, journey plan and speed limits; banksman when reversing", "PPE: high-visibility clothing when out of the vehicle"], "Transport supervisor"]] },
+  { when: x => /\bradiograph|\bx-?ray/.test(x) && !/review|report|film/.test(x), has: /radiation|radiograph|ionising/,
+    cat: "Health - ionising radiation", rows: [
+    ["Radiation source or X-ray set used for weld inspection", "Person inside the controlled area during an exposure, or source not retracted", ["Radiation injury", "Long-term cancer risk"], 3, 5, 1, 5,
+      ["Administrative: radiation permit, licensed radiographer, controlled area barriered and cleared; work out of hours where possible", "Engineering: dose-rate meter and personal dosimeters; source accounted for after each exposure"], "Radiation safety officer"]] },
+  { when: x => /\b(insert|remove|fit|swing|turn) (the )?(spade|blind|spectacle)\b|break\w* (the )?flange|flange break|de-?blind/.test(x), has: /line break|trapped|residual (pressure|product)|stored pressure|released/,
+    cat: "Chemical - breaking containment", rows: [
+    ["Pressure, gas or product left in the line when the joint is opened", "Release into the face and body as the bolts are slackened", ["Burns or poisoning", "Fire", "Eye injury"], 4, 4, 2, 4,
+      ["Engineering: isolate, depressurise, drain, vent and prove zero before breaking", "Administrative: line-breaking permit and isolation register", "PPE: face shield, chemical clothing and breathing protection as the contents require"], "Permit holder"]] },
+  { when: x => /\bpig(ging)?\b|\bhot tap|\btie[- ]?in\b/.test(x), has: /pig|hot tap|live line|trapped|stored pressure/,
+    cat: "Energy - stored pressure", rows: [
+    ["Pressurised line or trap during pigging, tie-in or hot tap", "Sudden release of pressure, product or the pig at an opening", ["Fatal injury", "Fire or explosion", "Environmental release"], 3, 5, 2, 5,
+      ["Engineering: rated equipment with interlocks; pressure proven zero before opening", "Administrative: approved procedure and permit; nobody in line with the door or connection"], "Operations supervisor"]] },
+  { when: x => /\bfumigat|pest control/.test(x), has: /pesticide|fumiga|toxic/,
+    cat: "Health - hazardous substances", rows: [
+    ["Pesticide or fumigant", "Inhalation or skin contact by the applicator or occupants who return early", ["Poisoning", "Skin and eye injury"], 3, 4, 1, 4,
+      ["Administrative: licensed applicator, area sealed, signed and re-entry time enforced", "PPE: respirator and protective clothing stated on the label"], "Licensed applicator"]] },
+  { when: x => /\brefrigerant\b|\bre-?gas/.test(x), has: /refrigerant|frost|cold burn/,
+    cat: "Chemical - refrigerant", rows: [
+    ["Refrigerant under pressure", "Liquid release on skin or gas collecting at low level", ["Frost burns", "Asphyxiation"], 3, 4, 2, 3,
+      ["Engineering: rated hoses and recovery unit; ventilation and no flames nearby", "PPE: cold-resistant gloves and eye protection"], "Certified technician"]] },
+  { when: x => /\bjack(ing)? up\b|change (the )?(tyre|tire|wheel)/.test(x), has: /jack|vehicle (falls|drops)|chock/,
+    cat: "Mechanical - raised vehicle", rows: [
+    ["Vehicle or load raised on a jack", "Jack slips or vehicle rolls onto a person", ["Fatal crush injury", "Fractures"], 3, 5, 2, 4,
+      ["Engineering: firm level ground, wheels chocked, rated jack and axle stands", "Administrative: never go under a load held only by a jack"], "Supervisor"]] },
+  { when: x => /\bpurg\w*\b|\binert(ing)?\b|nitrogen/.test(x), has: /nitrogen|asphyxia|oxygen/,
+    cat: "Health - asphyxiation", rows: [
+    ["Nitrogen or other inert gas released or collecting", "Oxygen is pushed out of a vent area or enclosed space without any warning smell", ["Fatal asphyxiation"], 3, 5, 2, 5,
+      ["Engineering: vent to a safe open place; fixed or personal oxygen monitors", "Administrative: vent point and nearby spaces barriered and signed; permit states the purge boundary"], "Permit holder"]] },
+  { when: x => /\bprun(e|ing)\b|\bfell(ing)?\b.{0,20}tree|\btrees?\b.{0,20}(cut|trim|prune)/.test(x), has: /tree|branch|chainsaw/,
+    cat: "Physical - tree work", rows: [
+    ["Falling branches, chainsaw and overhead lines during tree work", "Struck by a branch, cut by the saw or contact with a power line", ["Fatal injury", "Severe cuts", "Electrocution"], 4, 5, 2, 4,
+      ["Administrative: drop zone barriered; distance from power lines confirmed or lines isolated", "PPE: chainsaw protective clothing, helmet with face shield and hearing protection"], "Competent tree worker"]] },
+  { when: x => /\basphalt|bitumen (surfac|pav|lay)/.test(x), has: /asphalt|bitumen|hot (material|mix)/,
+    cat: "Physical - hot material", rows: [
+    ["Hot asphalt or bitumen and paving machines", "Contact with hot material, fumes, or a person struck by the paver or roller", ["Severe burns", "Crush injury", "Respiratory irritation"], 3, 4, 2, 3,
+      ["Administrative: walkways separated from plant; signaller for reversing vehicles", "PPE: heat-resistant gloves and boots, long sleeves and high-visibility clothing"], "Supervisor"]] },
+  { when: x => /\b(drill\w*|core drill\w*|chas(e|ing))\b.{0,30}\b(hole|wall|floor|slab|concrete|ceiling)/.test(x), has: /hidden|buried|service|drill/,
+    cat: "Energy - hidden services", rows: [
+    ["Cables or pipes hidden in the wall, floor or ceiling", "Drill strikes a live cable or a pressurised pipe", ["Electrocution", "Release of gas or water"], 3, 5, 2, 4,
+      ["Administrative: drawings checked and the point scanned and marked before drilling", "Engineering: isolate nearby services where possible; use a residual current device"], "Supervisor"]] }
+];
+function operationRows(master, work, rows) {
+  // Steps of the reviewed template already carry their hazards; only the client's own steps are read.
+  const out = [], own = new Set([...(master?.steps || []), ...(master?.step_lists || []).flat()].map(s => typeof s === "object" ? s.step : s));
+  for (const step of work.filter(s => !own.has(s))) for (const o of STEP_OPERATIONS) {
+    const said = english(step).toLowerCase();
+    // Paperwork and planning steps do not expose anyone to the work itself.
+    if (/^(plan|review|record|report|sign|attend|brief)\b/.test(said) || !o.when(said)) continue;
+    if (rows.some(r => r.work_step === step && o.has.test((r.hazard_category + " " + r.hazard_source + " " + r.exposure_mechanism).toLowerCase()))) continue;
+    for (const [src, mech, cons, L, S, rL, rS, ctl, owner] of o.rows) out.push({ work_step: step, hazard_category: o.cat, hazard_source: src, exposure_mechanism: mech, persons_exposed: ["Work crew", "Persons nearby"], potential_consequences: cons, existing_controls: ["Site safe system of work and permit arrangements (to be confirmed on site)"], initial_likelihood: L, initial_severity: S, residual_likelihood: rL, residual_severity: rS, initial_risk: "PENDING", additional_controls: ctl, control_owner: owner, action_due: "Before work starts (hold point)", verification: "Supervisor check and permit sign-off", residual_risk: "PENDING" });
+  }
+  return out;
+}
 export function conditionRows(m, intake, stepList, rows) {
   const out = [], cond = String(intake.conditions || "").toLowerCase();
-  const work = workSteps(m, stepList), fallbackStep = () => work.find(s => /break|open|install|execute|carry|remove|replace/i.test(english(s))) || work[Math.floor(work.length / 2)] || work[0];
+  const work = workSteps(m, stepList);
+  out.push(...operationRows(m, work, rows));
+  const fallbackStep = () => work.find(s => /break|open|install|execute|carry|remove|replace/i.test(english(s))) || work[Math.floor(work.length / 2)] || work[0];
   // Put each condition hazard on the step it most plausibly belongs to (by words in the step text).
   const STEP_HINT = { "Physical - work at height": /height|scaffold|roof|ladder|erect|dismantl|strip|install|cladding/, "Health - confined space": /confined|enter|entry|tank|vessel|clean/, "Fire and explosion - ignition source": /weld|cut|burn|hot|grind|flame|torch/, "Energy - electrical": /electric|isolat|energi|connect|test|cable|wiring/, "Physical - lifting operations": /lift|crane|hoist|rig|position|erect|install|dismantl/, "Chemical - hazardous substances": /clean|paint|coat|wash|chemical|solvent|dispos|treat|blast/, "Health - noise": /cut|break|grind|drill|strip|dismantl|demoli|blast|machin|hammer/, "Physical - vehicles and mobile plant": /access|deliver|transport|load|mobilis|exclusion|traffic|haul|remove|site/, "Environmental - weather": /outdoor|roof|height|lift|erect|excavat/, "Physical - poor visibility": /night|access|set up|mobilis/, "Ergonomic - manual handling": /handl|carry|load|install|strip|remove|assembl|fit/, "Health - thermal stress": /outdoor|roof|weld|blast|erect|strip/, "Physical - limited access or escape": /access|enter|entry|confined|tank|vessel/ };
   const pickStep = (cat) => { const re = STEP_HINT[cat]; return (re && work.find(st => re.test(english(st).toLowerCase()))) || fallbackStep(); };
   for (const c of COND) {
     if (!has(cond, c.re)) continue;
-    if (rows.some(r => c.key.test((r.hazard_category + " " + r.hazard_source + " " + r.exposure_mechanism).toLowerCase()))) continue;
+    if ([...rows, ...out].some(r => c.key.test((r.hazard_category + " " + r.hazard_source + " " + r.exposure_mechanism).toLowerCase()))) continue;
     out.push({ work_step: pickStep(c.cat), hazard_category: c.cat, hazard_source: c.src, exposure_mechanism: c.mech, persons_exposed: ["Work crew"], potential_consequences: c.cons, existing_controls: (COND_EXISTING[c.cat] || ["Site safe system of work and permit arrangements"]).map(x => x + " (to be confirmed on site)"), initial_likelihood: c.L, initial_severity: c.S, residual_likelihood: c.rL, residual_severity: c.rS, initial_risk: "PENDING", additional_controls: c.ctl, control_owner: c.owner, action_due: "Before work starts (hold point)", verification: "Supervisor check and permit sign-off", residual_risk: "PENDING" });
   }
   return out;

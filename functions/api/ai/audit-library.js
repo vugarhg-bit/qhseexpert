@@ -2,13 +2,15 @@
 import { AUDIT_LIBRARY_ENC } from "./audit-library-data.js";
 import { refreshAudit } from "../../../ai/app/audit-core.js";
 let cache = null;
+// Wording of the question library that assumed a man.
+export const neutral = text => text.replace(/\bbefore he opened\b/g, "before they opened").replace(/\bask of him\b/g, "ask of them").replace(/\bat his site\b/g, "at their site");
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 export async function getAuditLibrary(env) {
   if (cache) return cache;
   if (!env.AI_DC_LIBRARY_KEY) return null;
   try {
     const raw = b64(AUDIT_LIBRARY_ENC), key = await crypto.subtle.importKey("raw", b64(env.AI_DC_LIBRARY_KEY), "AES-GCM", false, ["decrypt"]);
-    return cache = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: raw.slice(0, 12) }, key, raw.slice(12))));
+    return cache = JSON.parse(neutral(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: raw.slice(0, 12) }, key, raw.slice(12)))));
   } catch (e) { console.error("audit library decrypt failed", String(e).slice(0, 200)); return null; }
 }
 const str = v => typeof v === "string" ? v.trim() : "";

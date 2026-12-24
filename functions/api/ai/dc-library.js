@@ -161,7 +161,7 @@ export function finaliseRegister(doc, intake, lib, kind) {
   if (late) (doc.missing_information ||= []).unshift(late + (late === 1 ? " document has" : " documents have") + " a \"submit by\" date that has already passed. Agree new dates or a shorter review time with the client before the register is issued");
   Object.assign(doc, summarise(doc.register_rows));
   doc.discipline_codes = [...dc].map(([k, v]) => k + " - " + v); doc.type_codes = [...tc].map(([k, v]) => k + " - " + v);
-  doc.document_numbering_rule = rule + (pat ? ". Example: " + (doc.register_rows.find(r => r.document_number)?.document_number || "") : ". Numbers are allocated by the Document Controller because this rule needs project data that was not supplied.") + (own(intake.document_numbering) ? "" : " (standard proposal, used because no approved convention was supplied)");
+  doc.document_numbering_rule = rule + (pat ? ". Example: " + (doc.register_rows.find(r => r.document_number)?.document_number || "") : ". Numbers are allocated by the Document Controller, because this rule cannot be filled in automatically from the information supplied.") + (own(intake.document_numbering) ? "" : " (standard proposal, used because no approved convention was supplied)");
   return doc;
 }
 
