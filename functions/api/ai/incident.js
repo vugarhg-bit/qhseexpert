@@ -64,7 +64,7 @@ export function buildIncident({ intake = {} }) {
     classification: [{ type_of_event: kindName, actual_severity: SEVERITY[actual] || OPEN, potential_severity: SEVERITY[potential] || OPEN, investigation_level: level }],
     facts: [{ date_and_time: when || OPEN, place: where || OPEN, people_involved: people || OPEN, injury_or_damage: injury || (kind === "near_miss" ? "None reported" : OPEN) }],
     what_happened: what,
-    immediate_actions: done.length ? done : [OPEN],
+    immediate_actions: done.length ? done : ["To be confirmed: the work was stopped and the area made safe and barriered", "To be confirmed: people were checked and first aid given where needed", "To be confirmed: the scene and evidence were preserved and the event was reported"],
     timeline: [{ time: when || "", event: "Work before the event: task, permit, people and conditions" }, { time: "", event: "The event" }, { time: "", event: "Response, first aid and making the area safe" }, { time: "", event: "Reporting and preservation of evidence" }],
     evidence_to_collect: [...evidence, "Permit, risk assessment and method statement in force at the time", "Training and competence records of the people involved"],
     immediate_causes: verify,

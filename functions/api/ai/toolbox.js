@@ -78,7 +78,7 @@ export function fromKnowledge(own, ctx) {
     stop_work: ["Something changes or is not as planned", "A protection named in the talk is missing or damaged", "Somebody enters the work area without being briefed"],
     emergency: ["Stop the work and warn the others", "Raise the alarm and call the first aider", "Do not become the second casualty"]
   }, { ...ctx, general: new Set() });
-  d.before_start = uniq(["Walk the area and point to the dangers", "Check that the protections named in the talk are in place", "Everybody knows who can stop the work", ...d.before_start]);
+  d.before_start = uniq(["Walk the area and point to the dangers", "Check that the protections named in the talk are in place", "Everybody knows who can stop the work", ...ctx.today.map(k => TB_TODAY[k][2])]);
   d.missing_information = ["This talk is built from general hazard knowledge for your topic: add what is special to your site", "Alarm, muster point, first aider and emergency number for this site"];
   return d;
 }

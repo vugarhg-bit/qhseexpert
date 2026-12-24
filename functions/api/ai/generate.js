@@ -463,10 +463,12 @@ export async function onRequestPost({ request, env }) {
     // A client's own uploaded form is something the library cannot follow.
     const ownForm = !!str(templateText);
     const borrowed = master && type === "risk_assessment" ? await borrowSteps(env, stepList.filter(st => !knowsSteps(master, [st]))) : new Map();
-    if (useClaude && !ownForm && type === "risk_assessment" && master && matrixSize && stepList.length >= 2 && stepList.length <= 20 && knowsSteps(master, stepList.filter(st => !borrowed.has(st))) && stepList.every((st, i) => assembleStep(master, st, stepList, i)?.length)) useClaude = false;
+    // The library spreads its hazards over its own steps only, so that they never land on a step borrowed from elsewhere.
+    const ownSteps = stepList.filter(st => !borrowed.has(st)), libStep = st => borrowed.get(st)?.rows || assembleStep(master, st, ownSteps, ownSteps.indexOf(st));
+    if (useClaude && !ownForm && type === "risk_assessment" && master && matrixSize && stepList.length >= 2 && stepList.length <= 20 && knowsSteps(master, stepList.filter(st => !borrowed.has(st))) && stepList.every(st => libStep(st)?.length)) useClaude = false;
     // Code-only path: when the library covers every step, the whole document is assembled without a model call.
     if (master && type === "risk_assessment" && !useClaude && stepList.length >= 2 && stepList.length <= 20) {
-      const libRows = stepList.map((st, i) => borrowed.get(st)?.rows || assembleStep(master, st, stepList, i));
+      const libRows = stepList.map(libStep);
       if (libRows.every(r => r && r.length)) {
         const draft = { hazard_scenarios: libRows.flat() };
         lockRegister(draft, fatal.rows, stepList, { size: matrixSize });
@@ -485,7 +487,8 @@ export async function onRequestPost({ request, env }) {
     const msTemplate = type === "method_statement" && str(safeIntake.library_id) ? pickMsTemplate(await getMsLibrary(env), safeIntake) || templateFromMaster(master) : null;
     let msDraft = null;
     if (msTemplate && stepList.length >= 2 && stepList.length <= 20) {
-      const notes = master ? stepList.map((st, i) => (assembleStep(master, st, stepList, i) || []).slice(0, 3).map(r => String(r.hazard_category || "").replace(/^[^-]*-\s*/, "") + ": " + (r.additional_controls || []).slice(0, 2).map(c => String(c).replace(/^(Elimination|Substitution|Engineering|Administrative|PPE):\s*/i, "")).join("; "))) : null;
+      const other = master ? await borrowSteps(env, stepList.filter(st => !knowsSteps(master, [st]))) : new Map(), mine = stepList.filter(st => !other.has(st));
+      const notes = master ? stepList.map(st => (other.get(st)?.rows.map(r => ({ ...r, hazard_category: r.hazard_category })) || assembleStep(master, st, mine, mine.indexOf(st)) || []).slice(0, 3).map(r => String(r.hazard_category || "").replace(/^[^-]*-\s*/, "") + ": " + (r.additional_controls || []).slice(0, 2).map(c => String(c).replace(/^(Elimination|Substitution|Engineering|Administrative|PPE):\s*/i, "")).join("; "))) : null;
       const lent = borrowStages(await getMsLibrary(env), msTemplate, stepList);
       msDraft = buildMsDocument(msTemplate, safeIntake, stepList, { borrowed: lent, ppe: master ? buildGeneral(master, safeIntake, stepList).ppe_schedule : ["Hard hat, safety boots, eye protection, gloves and high-visibility clothing", "Task-specific protection as the risk assessment requires"], hazards: notes, format: templateId });
       if (useClaude && !ownForm && msDraft.work_sequence.every(s => !s.method.startsWith("1. Confirm the scope of "))) useClaude = false;
