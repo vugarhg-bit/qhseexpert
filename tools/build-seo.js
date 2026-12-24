@@ -4,9 +4,9 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), SITE = "https://qhseexpert.com";
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const HOME_META = {
-  en: { t: "QHSE Expert: HSE, ISO Systems & Tender Documents, Baku", d: "ISO 9001, 14001 and 45001 systems and templates, tender documentation, audits and training. Baku, Azerbaijan." },
-  az: { t: "QHSE Expert: SƏTƏM, ISO və tender sənədləri, Bakı", d: "ISO 9001, 14001, 45001 sistemləri və şablonları, tender sənədləri, audit və təlim. Bakı, Azərbaycan." },
-  ru: { t: "QHSE Expert: HSE, ISO и тендерная документация, Баку", d: "Системы и шаблоны ISO 9001, 14001, 45001, тендерная документация, аудит и обучение. Баку, Азербайджан." },
+  en: { t: "QHSE Expert: AI Documents, QHSE Platform, Online Training", d: "Digital HSE and quality solutions: AI Document Builder, QHSE Platform and online training with certificates." },
+  az: { t: "QHSE Expert: AI sənədlər, QHSE Platforma, onlayn təlim", d: "SƏTƏM və keyfiyyət üçün rəqəmsal həllər: AI sənəd generatoru, QHSE Platforma və sertifikatlı onlayn təlimlər." },
+  ru: { t: "QHSE Expert: AI-документы, QHSE-платформа, онлайн-обучение", d: "Цифровые решения для HSE и качества: AI-генератор документов, QHSE-платформа и онлайн-обучение с сертификатами." },
 };
 const LP = { en: "/", az: "/az/", ru: "/ru/" };
 const hre = rel => ["en", "az", "ru"].map(l => `<link rel="alternate" hreflang="${l}" href="${SITE}${l === "en" ? "" : "/" + l}${rel}">`).join("") + `<link rel="alternate" hreflang="x-default" href="${SITE}${rel}">`;
@@ -23,7 +23,6 @@ function homes() {
   src = src.replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(HOME_META.en.t)}</title>`)
            .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${esc(HOME_META.en.d)}">`)
            .replace('<link rel="canonical" href="https://qhseexpert.com/">', '<link rel="canonical" href="https://qhseexpert.com/">' + hre("/"));
-  if (!src.includes('href="/iso-9001-documents/"')) src = src.replace('<div class="foot-links seo">', '<div class="foot-links seo"><a href="/iso-9001-documents/">ISO 9001 documentation templates</a><a href="/iso-45001-documents/">ISO 45001 and ISO 14001 HSE documents</a>');
   fs.writeFileSync(p, src);
   const dataSource = fs.readFileSync(path.join(ROOT, "assets", "home.js"), "utf8");
   const m = dataSource.match(/const UI = (\{[\s\S]*?\n\});/);
