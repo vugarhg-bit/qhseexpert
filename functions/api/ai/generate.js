@@ -1,6 +1,7 @@
 import { buildToolbox } from "./toolbox.js";
 import { buildIncident } from "./incident.js";
 import { buildLegalRegister } from "./legal.js";
+import { buildGap } from "./gap.js";
 import { getMaster, masterForSteps, masterForGeneral, assembleStep, conditionRows, tidyRows, buildGeneral } from "./library.js";
 import { checkWork, SPECIALIST } from "./work-match.js";
 import { getMsLibrary, pickMsTemplate, templateFromMaster, buildMsDocument, finaliseMs, stageOf } from "./ms-library.js";
@@ -17,7 +18,7 @@ import { getDcLibrary, buildRegister, finaliseRegister, registerChunks, complete
 const JSON_HEADERS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
 const MAX_BODY = 96_000;
-const TYPES = new Set(["risk_assessment", "method_statement", "document_control", "iso_audit", "document_review", "toolbox_talk", "incident_report", "legal_register"]);
+const TYPES = new Set(["risk_assessment", "method_statement", "document_control", "iso_audit", "document_review", "toolbox_talk", "incident_report", "legal_register", "gap_analysis"]);
 const REQUIRED = {
   risk_assessment: ["task", "location", "work_steps"],
   method_statement: ["task", "location", "work_steps"],
@@ -158,7 +159,7 @@ export async function onRequestPost({ request, env }) {
   const token = auth.startsWith("Bearer ") ? auth.slice(7) : "";
   if (!token) return json({ error: "Sign in is required." }, 401);
   const raw = await request.text();
-  if (raw.length > (/"document_type"\s*:\s*"document_review"/.test(raw.slice(0, 200)) ? REVIEW_MAX_BODY : MAX_BODY)) return json({ error: "Request is too large." }, 413);
+  if (raw.length > (/"document_type"\s*:\s*"(document_review|gap_analysis)"/.test(raw.slice(0, 200)) ? REVIEW_MAX_BODY : MAX_BODY)) return json({ error: "Request is too large." }, 413);
   let input; try { input = JSON.parse(raw); } catch { return json({ error: "Invalid JSON request." }, 400); }
   const type = input.document_type;
   if (!TYPES.has(type)) return json({ error: "Unsupported document type." }, 400);
@@ -176,7 +177,7 @@ export async function onRequestPost({ request, env }) {
       return json({ error: "Only organisation administrators and QHSE specialists can generate documents." }, 403);
     const planInfo = await planUsage(base, token, env.SUPABASE_ANON_KEY, orgId);
     // Paid service: refused here for Free and Standard, whatever the page sends.
-    if (type === "document_review" && !planInfo.premium) return json({ status: "error", pro_only: true, plan: planInfo, error: PRO_ONLY }, 403);
+    if (type === "gap_analysis" && planInfo.plan === "free") return json({ status: "error", plan: planInfo, error: "Gap analysis is available on the paid plans (Standard and Pro). It is not part of the Free plan." }, 403); return json({ status: "error", pro_only: true, plan: planInfo, error: PRO_ONLY }, 403);
     if (planInfo.used >= planInfo.limit)
       return json({ status: "error", plan: planInfo, error: planInfo.plan === "free" ? "The free plan includes 1 document. Choose Standard (20 documents/month) or Pro (30 documents/month, advanced engine) to continue." : "The " + planInfo.label + " plan allows " + planInfo.limit + " documents " + (planInfo.period === "month" ? "per month" : "in total") + " and the limit has been reached. Upgrade your plan or contact QHSE Expert for an extra document pack." }, 402);
     const writable = await supabase(base + "/rest/v1/rpc/ai_org_is_writable", token, env.SUPABASE_ANON_KEY, "POST", { org: orgId });
@@ -223,6 +224,16 @@ export async function onRequestPost({ request, env }) {
         await supabase(base + "/rest/v1/ai_document_audit_events", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, document_id:row.id, actor_id:profile.id, event_type:"ai_draft_generated", details:{ document_type:type, model:lr.model } });
       }
       return json({ status:"draft_ready", plan:{ ...planInfo, used:planInfo.used + 1 }, document_id:row?.id, revision:0, document:lr.doc, open_items:lr.doc.missing_information.length, quality_issues:[], message:"The register draft is ready." });
+    }
+    if (type === "gap_analysis") {
+      const ga = buildGap({ intake });
+      if (ga.fail) return json(ga.fail, ga.code);
+      const row = (await supabase(base + "/rest/v1/ai_documents", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, project_id:input.project_id || null, document_type:type, title:safeText(ga.doc.title, 240), status:"draft", intake:ga.facts, missing_information:ga.doc.missing_information, generated_content:ga.doc, rendered_text:JSON.stringify(ga.doc, null, 2), created_by:profile.id, model_metadata:{ model:ga.model, generation_mode:"rules_gap" } }))?.[0];
+      if (row) {
+        await supabase(base + "/rest/v1/ai_document_versions", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, document_id:row.id, revision:0, content:ga.doc, created_by:profile.id, change_note:"Gap analysis" });
+        await supabase(base + "/rest/v1/ai_document_audit_events", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, document_id:row.id, actor_id:profile.id, event_type:"ai_draft_generated", details:{ document_type:type, model:ga.model } });
+      }
+      return json({ status:"draft_ready", plan:{ ...planInfo, used:planInfo.used + 1 }, document_id:row?.id, revision:0, document:ga.doc, open_items:ga.doc.missing_information.length, quality_issues:[], message:"The gap analysis is ready." });
     }
     if (type === "toolbox_talk") {
       const tb = await buildToolbox({ env, intake, planInfo });
