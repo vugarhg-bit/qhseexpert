@@ -1,5 +1,5 @@
 // Register of legal and other requirements: form, Word and PDF export (A4 landscape).
-const COUNTRIES = [["az", "Azerbaijan (register in Azerbaijani)"], ["uk", "United Kingdom"], ["us", "United States"], ["eu", "European Union"], ["other", "Another country"]];
+const COUNTRIES = [["az", "Azerbaijan (register in Azerbaijani)"], ["uk", "United Kingdom"], ["us", "United States"], ["ru", "Russia (register in Russian)"], ["kz", "Kazakhstan (register in Russian)"], ["uz", "Uzbekistan (register in Russian)"], ["by", "Belarus (register in Russian)"], ["tr", "Turkey"], ["de", "Germany"], ["sa", "Saudi Arabia"], ["ae", "United Arab Emirates"],["eu", "European Union"], ["other", "Another country"]];
 const ACTIVITIES = [["construction", "Construction work"], ["height", "Work at height"], ["lifting", "Lifting"], ["excavation", "Excavation"], ["confined", "Confined spaces"], ["hot", "Hot work"], ["electrical", "Electrical work"], ["chemicals", "Chemicals"], ["asbestos", "Asbestos"], ["noise", "Noise"], ["vehicles", "Vehicles and mobile plant"], ["manual", "Manual handling"], ["environment", "Waste and environment"]];
 const field = (label, inner) => `<div class="field"><label>${label}</label>${inner}</div>`;
 
