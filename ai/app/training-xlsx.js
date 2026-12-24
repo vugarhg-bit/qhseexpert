@@ -25,14 +25,14 @@ const glow = (from, to) => `<c:spPr><a:gradFill rotWithShape="1"><a:gsLst><a:gs 
 const title = t => `<c:title><c:tx><c:rich><a:bodyPr/><a:p><a:pPr><a:defRPr sz="1400" b="1"/></a:pPr><a:r><a:rPr lang="en-US" sz="1400" b="1"><a:solidFill><a:srgbClr val="7DF9FF"/></a:solidFill></a:rPr><a:t>${esc(t)}</a:t></a:r></a:p></c:rich></c:tx><c:layout/><c:overlay val="0"/></c:title>`;
 const none = `<c:spPr><a:noFill/><a:ln><a:noFill/></a:ln></c:spPr>`;
 const chartDoc = (heading, view, plot) => `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><c:chartSpace xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><c:roundedCorners val="1"/><c:chart>${title(heading)}<c:autoTitleDeleted val="0"/>${view}<c:floor><c:thickness val="0"/>${none}</c:floor><c:sideWall><c:thickness val="0"/>${none}</c:sideWall><c:backWall><c:thickness val="0"/>${none}</c:backWall><c:plotArea><c:layout/>${plot}${none}</c:plotArea><c:legend><c:legendPos val="b"/><c:layout/><c:overlay val="0"/>${text(1000, "E6F1FF")}</c:legend><c:plotVisOnly val="1"/></c:chart><c:spPr><a:gradFill><a:gsLst><a:gs pos="0"><a:srgbClr val="101C3A"/></a:gs><a:gs pos="100000"><a:srgbClr val="070B18"/></a:gs></a:gsLst><a:lin ang="5400000" scaled="0"/></a:gradFill><a:ln w="19050"><a:solidFill><a:srgbClr val="2BD9FE"/></a:solidFill></a:ln></c:spPr>${text(1000, "C9D8F0")}</c:chartSpace>`;
-function doughnut(s, colors) {
+export function doughnut(s, colors, heading = "Training status") {
   const points = colors.map((c, i) => `<c:dPt><c:idx val="${i}"/><c:bubble3D val="0"/><c:explosion val="${i === colors.length - 1 ? 0 : 12}"/>${glow(c[0], c[1])}</c:dPt>`).join("");
   const labels = `<c:dLbls><c:numFmt formatCode="0%;;;" sourceLinked="0"/>${text(1200, "FFFFFF", true)}<c:dLblPos val="bestFit"/><c:showLegendKey val="0"/><c:showVal val="0"/><c:showCatName val="0"/><c:showSerName val="0"/><c:showPercent val="1"/><c:showBubbleSize val="0"/><c:showLeaderLines val="1"/></c:dLbls>`;
-  return chartDoc("Training status", '<c:view3D><c:rotX val="35"/><c:rotY val="40"/><c:perspective val="30"/></c:view3D>', `<c:pie3DChart><c:varyColors val="1"/>${series(0, s, points + labels)}</c:pie3DChart>`);
+  return chartDoc(heading,'<c:view3D><c:rotX val="35"/><c:rotY val="40"/><c:perspective val="30"/></c:view3D>', `<c:pie3DChart><c:varyColors val="1"/>${series(0, s, points + labels)}</c:pie3DChart>`);
 }
-function bars(list) {
+export function bars(list, heading = "Each training: valid against missing", grouping = "stacked") {
   const axis = (tag, id, cross, pos, grid) => `<c:${tag}><c:axId val="${id}"/><c:scaling><c:orientation val="${tag === "catAx" ? "maxMin" : "minMax"}"/></c:scaling><c:delete val="0"/><c:axPos val="${pos}"/>${grid}<c:numFmt formatCode="General" sourceLinked="1"/><c:majorTickMark val="none"/><c:minorTickMark val="none"/><c:tickLblPos val="nextTo"/><c:spPr><a:ln><a:solidFill><a:srgbClr val="2A3B66"/></a:solidFill></a:ln></c:spPr>${text(1000, "C9D8F0")}<c:crossAx val="${cross}"/><c:crosses val="${tag === "catAx" ? "autoZero" : "max"}"/>${tag === "catAx" ? '<c:auto val="1"/><c:lblAlgn val="ctr"/><c:lblOffset val="100"/>' : '<c:crossBetween val="between"/>'}</c:${tag}>`;
-  return chartDoc("Each training: valid against missing", '<c:view3D><c:rotX val="12"/><c:rotY val="18"/><c:rAngAx val="1"/></c:view3D>', `<c:bar3DChart><c:barDir val="bar"/><c:grouping val="stacked"/><c:varyColors val="0"/>${list.map((s, i) => series(i, s)).join("")}<c:gapWidth val="55"/><c:shape val="cylinder"/><c:axId val="501"/><c:axId val="502"/></c:bar3DChart>${axis("catAx", 501, 502, "l", "")}${axis("valAx", 502, 501, "b", '<c:majorGridlines><c:spPr><a:ln><a:solidFill><a:srgbClr val="1D2A4D"/></a:solidFill></a:ln></c:spPr></c:majorGridlines>')}`);
+  return chartDoc(heading, '<c:view3D><c:rotX val="12"/><c:rotY val="18"/><c:rAngAx val="1"/></c:view3D>', `<c:bar3DChart><c:barDir val="bar"/><c:grouping val="${grouping}"/><c:varyColors val="0"/>${list.map((s, i) => series(i, s)).join("")}<c:gapWidth val="55"/><c:shape val="cylinder"/><c:axId val="501"/><c:axId val="502"/></c:bar3DChart>${axis("catAx", 501, 502, "l", "")}${axis("valAx", 502, 501, "b", '<c:majorGridlines><c:spPr><a:ln><a:solidFill><a:srgbClr val="1D2A4D"/></a:solidFill></a:ln></c:spPr></c:majorGridlines>')}`);
 }
 const anchor = (n, from, to) => `<xdr:twoCellAnchor><xdr:from><xdr:col>${from[0]}</xdr:col><xdr:colOff>0</xdr:colOff><xdr:row>${from[1]}</xdr:row><xdr:rowOff>0</xdr:rowOff></xdr:from><xdr:to><xdr:col>${to[0]}</xdr:col><xdr:colOff>0</xdr:colOff><xdr:row>${to[1]}</xdr:row><xdr:rowOff>0</xdr:rowOff></xdr:to><xdr:graphicFrame macro=""><xdr:nvGraphicFramePr><xdr:cNvPr id="${n + 1}" name="Chart ${n}"/><xdr:cNvGraphicFramePr/></xdr:nvGraphicFramePr><xdr:xfrm><a:off x="0" y="0"/><a:ext cx="0" cy="0"/></xdr:xfrm><a:graphic><a:graphicData uri="http://schemas.openxmlformats.org/drawingml/2006/chart"><c:chart xmlns:c="http://schemas.openxmlformats.org/drawingml/2006/chart" r:id="rId${n}"/></a:graphicData></a:graphic></xdr:graphicFrame><xdr:clientData/></xdr:twoCellAnchor>`;
 const rels = list => `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">${list.map(([id, type, target]) => `<Relationship Id="${id}" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/${type}" Target="${target}"/>`).join("")}</Relationships>`;
@@ -117,14 +117,20 @@ export async function buildTrainingXlsx(ExcelJS, PizZip, o, sampleDate) {
     top.border = { top: edge, left: edge, right: edge }; big.border = { bottom: edge, left: edge, right: edge };
   });
   // Add the two charts to the Dashboard sheet.
-  const zip = new PizZip(await wb.xlsx.writeBuffer());
   const labels = status.map(s => s[0]), cat = `Dashboard!$A$16:$A$${end}`;
-  zip.file("xl/charts/chart1.xml", doughnut({ name: "Trainings", cat: "Dashboard!$A$10:$A$13", val: "Dashboard!$B$10:$B$13", labels, values: [0, 0, 0, total] }, [["5CFFB1", "0B8F5A"], ["FFE66D", "C98A00"], ["FF7A9C", "B0123F"], ["9FB4FF", "3A4A8C"]]));
-  zip.file("xl/charts/chart2.xml", bars([
+  const first = (doughnut({ name: "Trainings", cat: "Dashboard!$A$10:$A$13", val: "Dashboard!$B$10:$B$13", labels, values: [0, 0, 0, total] }, [["5CFFB1", "0B8F5A"], ["FFE66D", "C98A00"], ["FF7A9C", "B0123F"], ["9FB4FF", "3A4A8C"]]));
+  const second = (bars([
     { name: "Valid", color: ["5CFFB1", "0B8F5A"], cat, val: `Dashboard!$C$16:$C$${end}`, labels: trainings, values: trainings.map(() => 0) },
     { name: "Missing or expired", color: ["FF7A9C", "B0123F"], cat, val: `Dashboard!$D$16:$D$${end}`, labels: trainings, values: trainings.map(t => rows.filter(r => r.training === t).length) }]));
-  zip.file("xl/drawings/drawing1.xml", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><xdr:wsDr xmlns:xdr="http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">${anchor(1, [6, 8], [15, 27])}${anchor(2, [6, 28], [18, 28 + Math.max(20, trainings.length * 2)])}</xdr:wsDr>`);
-  zip.file("xl/drawings/_rels/drawing1.xml.rels", rels([["rId1", "chart", "../charts/chart1.xml"], ["rId2", "chart", "../charts/chart2.xml"]]));
+  return withCharts(wb, PizZip, [{ xml: first, from: [6, 8], to: [15, 27] }, { xml: second, from: [6, 28], to: [18, 28 + Math.max(20, trainings.length * 2)] }]);
+}
+
+// Shared by every workbook with a dashboard: adds the native charts to the first sheet.
+export async function withCharts(wb, PizZip, charts) {
+  const zip = new PizZip(await wb.xlsx.writeBuffer());
+  charts.forEach((c, i) => zip.file(`xl/charts/chart${i + 1}.xml`, c.xml));
+  zip.file("xl/drawings/drawing1.xml", `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><xdr:wsDr xmlns:xdr="http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing" xmlns:a="http://schemas.openxmlformats.org/drawingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">${charts.map((c, i) => anchor(i + 1, c.from, c.to)).join("")}</xdr:wsDr>`);
+  zip.file("xl/drawings/_rels/drawing1.xml.rels", rels(charts.map((c, i) => ["rId" + (i + 1), "chart", `../charts/chart${i + 1}.xml`])));
   const sheetPath = "xl/worksheets/sheet1.xml", relPath = "xl/worksheets/_rels/sheet1.xml.rels";
   const oldRels = zip.file(relPath)?.asText(), rel = `<Relationship Id="rIdCharts" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/drawing" Target="../drawings/drawing1.xml"/>`;
   zip.file(relPath, oldRels ? oldRels.replace("</Relationships>", rel + "</Relationships>") : rels([["rIdCharts", "drawing", "../drawings/drawing1.xml"]]));
@@ -135,6 +141,6 @@ export async function buildTrainingXlsx(ExcelJS, PizZip, o, sampleDate) {
   zip.file(sheetPath, sheet.slice(0, at) + '<drawing r:id="rIdCharts"/>' + sheet.slice(at));
   const type = (part, kind) => `<Override PartName="/${part}" ContentType="application/vnd.openxmlformats-officedocument.${kind}+xml"/>`;
   zip.file("[Content_Types].xml", zip.file("[Content_Types].xml").asText().replace("</Types>",
-    type("xl/charts/chart1.xml", "drawingml.chart") + type("xl/charts/chart2.xml", "drawingml.chart") + type("xl/drawings/drawing1.xml", "drawing") + "</Types>"));
+    charts.map((c, i) => type(`xl/charts/chart${i + 1}.xml`, "drawingml.chart")).join("") + type("xl/drawings/drawing1.xml", "drawing") + "</Types>"));
   return zip.generate({ type: "uint8array", compression: "DEFLATE" });
 }
