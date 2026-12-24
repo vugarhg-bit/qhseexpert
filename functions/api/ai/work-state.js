@@ -116,7 +116,13 @@ export const newValues = (text, known) => { const k = new Set(valuesIn(known).ma
 export function lockLimits(rows, limits) {
   const out = [...list(rows)], done = [];
   for (const [parameter, requirement, source] of list(limits)) {
-    const i = out.findIndex(r => covers(r.parameter, parameter) >= 0.6), n = valuesIn(requirement);
+    // The closest row wins, and a row that belongs to another limit is never taken ("High-pressure" is not "Low-pressure").
+    const n = valuesIn(requirement), same = r => flat(r.parameter || "") === flat(parameter);
+    let i = out.findIndex(same), best = 0;
+    if (i < 0) out.forEach((r, k) => {
+      const c = covers(r.parameter, parameter);
+      if (c >= 0.6 && c > best && !list(limits).some(l => l[0] !== parameter && (flat(l[0]) === flat(r.parameter || "") || covers(r.parameter, l[0]) > c))) { best = c; i = k; }
+    });
     if (i < 0) { out.push({ parameter, requirement, source }); done.push("added: " + parameter); }
     else if (n.length && n.some(v => !flat(out[i].requirement || "").includes(flat(v)))) { out[i] = { parameter, requirement, source }; done.push("restored: " + parameter); }
   }

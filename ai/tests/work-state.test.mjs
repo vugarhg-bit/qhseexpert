@@ -32,3 +32,8 @@ test("a missing action comes back with its full text when the lock works on the 
   const full = R.map(x => x + " and write the reading with time and name"), l = lockStage(R.slice(0, -1).map((text, i) => ({ base: i + 1, text })), R, full);
   assert.deepEqual(l.missing, [R.length]); assert.equal(l.actions.at(-1).text, full.at(-1));
 });
+test("similar limits do not overwrite each other", () => {
+  const lim = [["High-pressure seat test", "1.1 times the cold working pressure", "API 598"], ["Low-pressure seat test", "Air or gas at 4 to 7 bar", "API 598"]], row = ([parameter, requirement, source]) => ({ parameter, requirement, source });
+  assert.deepEqual(lockLimits(lim.map(row), lim).done, []);
+  const l = lockLimits([row(lim[0])], lim); assert.equal(l.rows.length, 2); assert.match(l.rows[0].requirement, /1\.1/); assert.match(l.rows[1].requirement, /4 to 7/);
+});
