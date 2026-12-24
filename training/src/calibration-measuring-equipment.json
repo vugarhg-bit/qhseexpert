@@ -198,7 +198,7 @@
      "Impact assessment and action"
     ]
    ],
-   "notes": "ISO 9001:2015 clause 7.1.5.2. ISO 9001 was revised in 2026; check the clause number in the edition your certificate uses."
+   "notes": "ISO 9001:2026 clause 7.1.5.2. The clause number is the same as in the 2015 edition."
   },
   {
    "id": "iso9001-a",
@@ -211,7 +211,7 @@
     "Traceability applies when required, or when essential for confidence",
     "The organisation decides which instruments need calibration"
    ],
-   "notes": "ISO 9001:2015 clause 7.1.5.1 and the opening of 7.1.5.2."
+   "notes": "ISO 9001:2026 clause 7.1.5.1 and the opening of 7.1.5.2."
   },
   {
    "id": "other-iso",
@@ -450,7 +450,7 @@
     ]
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Calibration status labels: valid, out of service and limited use\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"80\" width=\"300\" height=\"130\" rx=\"18\" fill=\"#22B38F\"/><path d=\"M110 145 l30 30 l60 -60\" stroke=\"#FFFFFF\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"230\" y=\"120\" width=\"100\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\" opacity=\".8\"/><rect x=\"230\" y=\"150\" width=\"70\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\" opacity=\".8\"/><rect x=\"160\" y=\"240\" width=\"300\" height=\"130\" rx=\"18\" fill=\"#D64545\"/><path d=\"M210 270 l70 70 M280 270 l-70 70\" stroke=\"#FFFFFF\" stroke-width=\"16\" stroke-linecap=\"round\"/><rect x=\"330\" y=\"280\" width=\"100\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\" opacity=\".8\"/><rect x=\"260\" y=\"400\" width=\"300\" height=\"130\" rx=\"18\" fill=\"#F5A623\"/><path d=\"M330 430 l0 50 M330 505 l0 4\" stroke=\"#081B33\" stroke-width=\"16\" stroke-linecap=\"round\"/><rect x=\"400\" y=\"450\" width=\"120\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\" opacity=\".8\"/></svg>",
-   "notes": "ISO 9001 7.1.5.2 b) requires equipment to be identified to determine its status. Label colours vary by company — follow your procedure."
+   "notes": "ISO 9001 7.1.5.2 requires equipment to be identified to determine its status. Label colours vary by company — follow your procedure."
   },
   {
    "id": "confirmation",
@@ -487,7 +487,7 @@
     "Report any drop, overload or damage at once",
     "Never lend instruments outside the control system"
    ],
-   "notes": "ISO 9001 7.1.5.2 c): safeguard from adjustments, damage or deterioration that would invalidate the calibration status."
+   "notes": "ISO 9001 7.1.5.2: safeguard from adjustments, damage or deterioration that would invalidate the calibration status."
   },
   {
    "id": "personal",
@@ -671,7 +671,7 @@
    "layout": "statement",
    "title": "Instrument found unfit? Ask what you accepted with it",
    "sub": "ISO 9001 requires the organisation to determine whether earlier measurement results are affected and to take appropriate action.",
-   "notes": "ISO 9001:2015 clause 7.1.5.2, final paragraph."
+   "notes": "ISO 9001:2026 clause 7.1.5.2, final paragraph."
   },
   {
    "id": "oot-steps",
@@ -992,19 +992,19 @@
     "International or national measurement standards"
    ],
    "a": 3,
-   "why": "Clause 7.1.5.2 a) requires traceability to international or national measurement standards."
+   "why": "Clause 7.1.5.2 requires traceability to international or national measurement standards."
   },
   {
    "part": 1,
    "q": "What does ISO 9001 require when no international or national standard exists?",
    "o": [
     "Calibration is not needed",
-    "Retain the basis used for calibration or verification as documented information",
+    "Keep evidence of the basis used for calibration or verification",
     "Use any similar instrument",
     "Ask the certification body to calibrate it"
    ],
    "a": 1,
-   "why": "Clause 7.1.5.2 a) requires the basis used to be retained as documented information."
+   "why": "Clause 7.1.5.2 requires evidence of the basis that was used."
   },
   {
    "part": 1,
@@ -1016,7 +1016,7 @@
     "To determine its calibration status"
    ],
    "a": 3,
-   "why": "Clause 7.1.5.2 b) requires equipment to be identified in order to determine its status."
+   "why": "Clause 7.1.5.2 requires equipment to be identified in order to determine its status."
   },
   {
    "part": 1,
@@ -1208,7 +1208,7 @@
     "Because the law requires red paint"
    ],
    "a": 0,
-   "why": "ISO 9001 7.1.5.2 c) requires safeguarding from adjustments that would invalidate the calibration status."
+   "why": "ISO 9001 7.1.5.2 requires safeguarding from adjustments that would invalidate the calibration status."
   },
   {
    "part": 3,
@@ -1467,9 +1467,9 @@
    "q": "Which standard specifies the calibration method for hand torque tools?",
    "o": [
     "ISO 6789-2:2017",
-    "ISO 9001:2015",
-    "ISO 14001:2015",
-    "ISO 19011:2018"
+    "ISO 9001:2026",
+    "ISO 14001:2026",
+    "ISO 19011:2026"
    ],
    "a": 0,
    "why": "ISO 6789-2:2017 covers calibration of hand torque tools; ISO 6789-1 covers conformance."

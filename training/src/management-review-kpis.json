@@ -29,7 +29,7 @@
    "layout": "bullets",
    "title": "What you will be able to do after this course",
    "items": [
-    "Explain what clauses 9.1 and 9.3 of ISO 9001:2015 require",
+    "Explain what clauses 9.1 and 9.3 of ISO 9001:2026 require",
     "Choose and define useful KPIs for processes and objectives",
     "Collect data and present it with simple charts",
     "Prepare the inputs and run a management review meeting",
@@ -97,7 +97,7 @@
    "layout": "statement",
    "title": "What is not measured is hard to manage and hard to improve",
    "sub": "Clause 9.1 requires the organization to determine what to monitor and measure, how, when, and how to analyse and evaluate the results.",
-   "notes": "Source: ISO 9001:2015 clause 9.1.1."
+   "notes": "Source: ISO 9001:2026 clause 9.1.1."
   },
   {
    "id": "c2",
@@ -594,7 +594,7 @@
    "layout": "statement",
    "title": "Management review is where top management decides on the future of the QMS",
    "sub": "ISO 9001 clause 9.3 requires top management to review the QMS at planned intervals to ensure its continuing suitability, adequacy, effectiveness and alignment with strategy.",
-   "notes": "Source: ISO 9001:2015 clause 9.3.1."
+   "notes": "Source: ISO 9001:2026 clause 9.3.1."
   },
   {
    "id": "c23",
@@ -625,11 +625,11 @@
    "layout": "bullets",
    "title": "Inputs (9.3.2), part 1",
    "items": [
-    "a) status of actions from previous management reviews",
-    "b) changes in external and internal issues relevant to the QMS",
-    "c) information on performance and effectiveness, including customer satisfaction and feedback",
-    "c) the extent to which quality objectives are met",
-    "c) process performance and conformity of products and services"
+    "status of actions from previous management reviews",
+    "changes in external and internal issues, and in the needs of interested parties (new in 2026)",
+    "information on performance and effectiveness, including customer satisfaction and feedback",
+    "the extent to which quality objectives are met",
+    "process performance and conformity of products and services"
    ],
    "notes": "The inputs are listed in clause 9.3.2. Check the full text of the standard when preparing."
   },
@@ -638,11 +638,11 @@
    "layout": "bullets",
    "title": "Inputs (9.3.2), part 2",
    "items": [
-    "c) nonconformities and corrective actions",
-    "c) monitoring and measurement results and audit results",
-    "c) performance of external providers",
-    "d) adequacy of resources",
-    "e) effectiveness of actions taken to address risks and opportunities, and f) opportunities for improvement"
+    "nonconformities and corrective actions",
+    "monitoring and measurement results and audit results",
+    "performance of external providers",
+    "adequacy of resources",
+    "effectiveness of actions on risks and, separately, on opportunities; opportunities for improvement"
    ],
    "notes": "All inputs must be considered. Some will be brief if there is little to report."
   },
@@ -1119,7 +1119,7 @@
     "9.3",
     "7.5",
     "8.4",
-    "10.3"
+    "10.2"
    ],
    "a": 0,
    "why": "Clause 9.3 covers management review."

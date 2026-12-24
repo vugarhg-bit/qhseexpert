@@ -104,38 +104,38 @@
   {
    "id": "terms",
    "layout": "table",
-   "title": "Key terms from ISO 9000:2015",
+   "title": "Key terms from ISO 9000",
    "head": [
     "Term",
     "Meaning"
    ],
    "rows": [
     [
-     "Requirement (3.6.4)",
+     "Requirement",
      "Need or expectation: stated, implied or obligatory"
     ],
     [
-     "Nonconformity (3.6.9)",
+     "Nonconformity",
      "Non-fulfilment of a requirement"
     ],
     [
-     "Defect (3.6.10)",
+     "Defect",
      "Nonconformity related to intended or specified use"
     ],
     [
-     "Correction (3.12.3)",
+     "Correction",
      "Action to eliminate a detected nonconformity"
     ],
     [
-     "Corrective action (3.12.2)",
+     "Corrective action",
      "Eliminate the cause and prevent recurrence"
     ],
     [
-     "Preventive action (3.12.1)",
+     "Preventive action",
      "Eliminate the cause of a potential nonconformity"
     ]
    ],
-   "notes": "Definitions paraphrased from ISO 9000:2015 clauses 3.6 and 3.12."
+   "notes": "Definitions paraphrased from ISO 9000. In the 2026 edition nonconformity is in clause 3.5 and the actions are in clause 3.6."
   },
   {
    "id": "correction-vs",
@@ -159,7 +159,7 @@
      "Acts before a problem occurs, based on risk or trends"
     ]
    ],
-   "notes": "Correction fixes the product; corrective action fixes the system. Source: ISO 9000:2015 Quality management systems — Fundamentals and vocabulary, clause 3.12."
+   "notes": "Correction fixes the product; corrective action fixes the system. Source: ISO 9000:2026, clause 3.6."
   },
   {
    "id": "sources",
@@ -241,17 +241,17 @@
     ],
     [
      "7.5",
-     "Documented information: NCRs and records must be controlled and retained"
+     "Documented information: NCRs and records must be controlled and kept available"
     ]
    ],
-   "notes": "Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026). Certificates to ISO 9001:2015 remain valid until the end of the transition period set by the accreditation bodies (DNV reports 30 September 2029)."
+   "notes": "Source: ISO 9001:2026, published 16 September 2026. Clause numbers 8.7 and 10.2 are the same as in the 2015 edition. Certificates to the 2015 edition can be used until 30 September 2029 at the latest."
   },
   {
    "id": "preventive",
    "layout": "statement",
-   "title": "ISO 9001:2015 has no separate clause for preventive action",
+   "title": "ISO 9001 has no separate clause for preventive action",
    "sub": "Prevention is built into risk-based thinking: planning, risk assessment and trend analysis are meant to stop problems before they happen.",
-   "notes": "ISO 9001:2015 Annex A.4 explains that the concept of preventive action is expressed through risk-based thinking. Many companies still use the term CAPA."
+   "notes": "Since the 2015 edition prevention is part of risk-based thinking; in the 2026 edition actions on risks are in clause 6.1.2. Many companies still use the term CAPA."
   },
   {
    "id": "quiz1",
@@ -357,7 +357,7 @@
      "Look for the same problem in other items or batches"
     ]
    ],
-   "notes": "ISO 9001:2015 clause 8.7.1 b) lists segregation, containment, return or suspension of provision as ways to deal with nonconforming outputs. Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026)."
+   "notes": "ISO 9001:2026 clause 8.7.1 lists segregation, containment, return or suspension of provision as ways to deal with nonconforming outputs. Source: ISO 9001:2026."
   },
   {
    "id": "extent",
@@ -371,7 +371,7 @@
     "Already installed or delivered items?",
     "Record the extent in the NCR"
    ],
-   "notes": "Clause 10.2.1 b) asks whether similar nonconformities exist or could occur. The extent check often turns one NCR into a wider recall."
+   "notes": "Clause 10.2.1 asks whether similar nonconformities exist or could occur. The extent check often turns one NCR into a wider recall."
   },
   {
    "id": "customer",
@@ -395,7 +395,7 @@
      "Hiding an NCR destroys trust and can create safety risks later"
     ]
    ],
-   "notes": "Check the contract quality requirements and the project quality plan. Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026)."
+   "notes": "Check the contract quality requirements and the project quality plan. Source: ISO 9001:2026."
   },
   {
    "id": "raise-steps",
@@ -443,30 +443,30 @@
   {
    "id": "dispositions",
    "layout": "table",
-   "title": "Disposition options (ISO 9000:2015 terms)",
+   "title": "Disposition options (ISO 9000 terms)",
    "head": [
     "Option",
     "Meaning"
    ],
    "rows": [
     [
-     "Rework (3.12.8)",
+     "Rework",
      "Make it conform to the requirements"
     ],
     [
-     "Repair (3.12.9)",
+     "Repair",
      "Make it acceptable for intended use, not conforming"
     ],
     [
-     "Regrade (3.12.4)",
+     "Regrade",
      "Change grade to meet other requirements"
     ],
     [
-     "Concession (3.12.5)",
+     "Concession",
      "Permission to use or release as it is"
     ],
     [
-     "Scrap (3.12.10)",
+     "Scrap",
      "Prevent its originally intended use"
     ],
     [
@@ -474,7 +474,7 @@
      "Reject and send back for replacement"
     ]
    ],
-   "notes": "\"Use as is\" in many companies is a concession. Source: ISO 9000:2015 Quality management systems — Fundamentals and vocabulary, clause 3.12."
+   "notes": "\"Use as is\" in many companies is a concession. Source: ISO 9000:2026, clause 3.6."
   },
   {
    "id": "rework-repair",
@@ -499,7 +499,7 @@
      "Both need a procedure and re-inspection with results recorded"
     ]
    ],
-   "notes": "Repair is close to a concession: the item remains nonconforming but acceptable. Source: ISO 9000:2015 Quality management systems — Fundamentals and vocabulary, clause 3.12."
+   "notes": "Repair is close to a concession: the item remains nonconforming but acceptable. Source: ISO 9000:2026, clause 3.6."
   },
   {
    "id": "concession",
@@ -523,7 +523,7 @@
      "Usually limited to a stated quantity or time and recorded"
     ]
    ],
-   "notes": "ISO 9000:2015 3.12.5 and 3.12.6; ISO 9001:2015 8.7.1 d) obtaining authorization for acceptance under concession."
+   "notes": "Terms from ISO 9000. ISO 9001:2026 clause 8.7.1 includes authorization for acceptance under concession."
   },
   {
    "id": "authority",
@@ -536,7 +536,7 @@
     "Never the person whose work is nonconforming alone",
     "The NCR records who decided and when"
    ],
-   "notes": "ISO 9001:2015 clause 8.7.2 requires documented information identifying the authority deciding the action. Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026)."
+   "notes": "ISO 9001:2026 clause 8.7.2 requires documented information identifying the authority deciding the action. Source: ISO 9001:2026."
   },
   {
    "id": "reinspect",
@@ -561,7 +561,7 @@
      "Keep traceability of the item and its records"
     ]
    ],
-   "notes": "ISO 9001:2015 clause 8.7.1 requires conformity to be verified when nonconforming outputs are corrected. Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026)."
+   "notes": "ISO 9001:2026 clause 8.7.1 requires conformity to be verified when nonconforming outputs are corrected. Source: ISO 9001:2026."
   },
   {
    "id": "records-87",
@@ -573,7 +573,7 @@
     "Concessions obtained",
     "The authority that decided the action"
    ],
-   "notes": "Paraphrase of ISO 9001:2015 clause 8.7.2. A well-designed NCR form covers all four."
+   "notes": "Paraphrase of ISO 9001:2026 clause 8.7.2. A well-designed NCR form covers all four."
   },
   {
    "id": "safety",
@@ -620,7 +620,7 @@
      "Check effectiveness; update risks and the QMS"
     ]
    ],
-   "notes": "Paraphrase of ISO 9001:2015 clause 10.2.1 a) to f). Corrective actions must be appropriate to the effects of the nonconformity. Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026)."
+   "notes": "Paraphrase of ISO 9001:2026 clause 10.2.1. Corrective actions must be appropriate to the effects of the nonconformity. Source: ISO 9001:2026."
   },
   {
    "id": "need",
@@ -632,7 +632,7 @@
     "Repeat, serious or safety-related NCRs need full analysis",
     "Record the decision and reason when no further action is taken"
    ],
-   "notes": "Clause 10.2.1 b) and 10.2.1 last paragraph. Proportionate effort, but always a recorded decision. Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026)."
+   "notes": "Clause 10.2.1. Proportionate effort, but always a recorded decision. Source: ISO 9001:2026."
   },
   {
    "id": "rca-tools",
@@ -802,7 +802,7 @@
    "layout": "statement",
    "title": "\"Done\" is not the same as \"effective\"",
    "sub": "A revised procedure proves the action was done. No repeat of the problem over the following inspections proves it was effective.",
-   "notes": "ISO 9001:2015 clause 10.2.1 d) requires reviewing the effectiveness of corrective action taken. Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026)."
+   "notes": "ISO 9001:2026 clause 10.2.1 requires reviewing the effectiveness of corrective action taken. Source: ISO 9001:2026."
   },
   {
    "id": "effectiveness",
@@ -840,7 +840,7 @@
      "Closed by the authorised person; client where needed"
     ]
    ],
-   "notes": "ISO 9001:2015 clause 10.2.2 requires documented information on the nature of nonconformities, actions taken and results of corrective action. Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026)."
+   "notes": "ISO 9001:2026 clause 10.2.2 requires documented information on the nature of nonconformities, actions taken and results of corrective action. Source: ISO 9001:2026."
   },
   {
    "id": "update",
@@ -864,7 +864,7 @@
      "Apply the fix to similar processes elsewhere"
     ]
    ],
-   "notes": "ISO 9001:2015 clause 10.2.1 e) and f): update risks and opportunities and make changes to the QMS if necessary. Source: ISO 9001:2015 (clause numbers 8.7 and 10.2 are kept in ISO 9001:2026, published 16 September 2026)."
+   "notes": "ISO 9001:2026 clause 10.2.1: update risks and opportunities and make changes to the QMS if necessary. Source: ISO 9001:2026."
   },
   {
    "id": "ageing",
@@ -976,7 +976,7 @@
     "Feed results into supplier evaluation",
     "Use trends to plan audits and training"
    ],
-   "notes": "ISO 9001:2015 clauses 9.1.3 and 9.3.2. In the 2026 edition these remain in clause 9; check the exact wording in the edition your certificate uses."
+   "notes": "ISO 9001:2026 clauses 9.1.3 and 9.3.2."
   },
   {
    "id": "culture",
@@ -1058,7 +1058,7 @@
  "questions": [
   {
    "part": 1,
-   "q": "In ISO 9000:2015, a nonconformity is:",
+   "q": "In ISO 9000, a nonconformity is:",
    "o": [
     "Any customer complaint",
     "Non-fulfilment of a requirement",
@@ -1070,7 +1070,7 @@
   },
   {
    "part": 1,
-   "q": "In ISO 9000:2015, correction is:",
+   "q": "In ISO 9000, correction is:",
    "o": [
     "Action to eliminate a detected nonconformity",
     "Action to eliminate the cause of a nonconformity",
@@ -1082,7 +1082,7 @@
   },
   {
    "part": 1,
-   "q": "In ISO 9000:2015, corrective action is:",
+   "q": "In ISO 9000, corrective action is:",
    "o": [
     "Action to eliminate a detected nonconformity",
     "Repair of a defective item",
@@ -1142,7 +1142,7 @@
   },
   {
    "part": 1,
-   "q": "How does ISO 9001:2015 address preventive action?",
+   "q": "How does ISO 9001 address preventive action?",
    "o": [
     "In a dedicated clause 8.5.3",
     "It is not mentioned in any way",
@@ -1150,7 +1150,7 @@
     "Only in the annex for suppliers"
    ],
    "a": 2,
-   "why": "Annex A.4 explains preventive action is expressed through risk-based thinking."
+   "why": "There is no separate clause: prevention is part of risk-based thinking."
   },
   {
    "part": 1,
@@ -1210,7 +1210,7 @@
     "Reducing the inspection frequency"
    ],
    "a": 1,
-   "why": "Clause 8.7.1 b) lists these containment options."
+   "why": "Clause 8.7.1 lists these containment options."
   },
   {
    "part": 2,
@@ -1274,7 +1274,7 @@
   },
   {
    "part": 3,
-   "q": "In ISO 9000:2015, rework is action on a nonconforming product to:",
+   "q": "In ISO 9000, rework is action on a nonconforming product to:",
    "o": [
     "Make it acceptable for intended use without conforming",
     "Preclude its originally intended use",
@@ -1286,7 +1286,7 @@
   },
   {
    "part": 3,
-   "q": "In ISO 9000:2015, repair is action on a nonconforming product to:",
+   "q": "In ISO 9000, repair is action on a nonconforming product to:",
    "o": [
     "Make it fully conform to requirements",
     "Destroy it",
@@ -1306,7 +1306,7 @@
     "Rework order"
    ],
    "a": 1,
-   "why": "ISO 9000:2015 3.12.5 defines concession."
+   "why": "ISO 9000 defines this permission as a concession."
   },
   {
    "part": 3,
@@ -1330,7 +1330,7 @@
     "Scrap"
    ],
    "a": 3,
-   "why": "ISO 9000:2015 3.12.10 defines scrap."
+   "why": "This is how ISO 9000 defines scrap."
   },
   {
    "part": 3,
@@ -1402,7 +1402,7 @@
     "Update the quality policy"
    ],
    "a": 1,
-   "why": "Clause 10.2.1 a) starts with reacting to the nonconformity."
+   "why": "Clause 10.2.1 starts with reacting to the nonconformity."
   },
   {
    "part": 4,
@@ -1594,7 +1594,7 @@
     "Stop internal audits"
    ],
    "a": 1,
-   "why": "Clause 10.2.1 e) and f)."
+   "why": "Clause 10.2.1."
   },
   {
    "part": 5,

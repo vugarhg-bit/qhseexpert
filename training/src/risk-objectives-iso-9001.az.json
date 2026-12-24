@@ -2,7 +2,7 @@
  "slug": "risk-objectives-iso-9001",
  "code": "QE-RBT-01",
  "title": "Risklər və keyfiyyət məqsədləri",
- "subtitle": "ISO 9001:2015 üzrə risk və imkanları necə müəyyən etmək və ölçülə bilən məqsədlər qoymaq olar",
+ "subtitle": "ISO 9001:2026 üzrə risk və imkanları necə müəyyən etmək və ölçülə bilən məqsədlər qoymaq olar",
  "summary": "Riskə əsaslanan düşüncə, kontekst və maraqlı tərəflər, risklərin müəyyən edilməsi və qiymətləndirilməsi, işlənmə və inteqrasiya, imkanlar, keyfiyyət məqsədləri, KPİ, nailiyyətin planlaşdırılması və təhlil.",
  "duration": "2 saat 00 dəq",
  "status": "Approved",
@@ -20,7 +20,7 @@
    "id": "cover",
    "layout": "cover",
    "title": "Risklər və keyfiyyət məqsədləri",
-   "sub": "ISO 9001:2015 üzrə risk və imkanları necə müəyyən etmək və ölçülə bilən məqsədlər qoymaq olar",
+   "sub": "ISO 9001:2026 üzrə risk və imkanları necə müəyyən etmək və ölçülə bilən məqsədlər qoymaq olar",
    "meta": "QHSE Expert · Kurs QE-RBT-01",
    "notes": "Qrupu salamlayın. Gündəlik işdə «risk» sözünün onlar üçün nə demək olduğunu soruşun."
   },
@@ -29,7 +29,7 @@
    "layout": "bullets",
    "title": "Bu kursdan sonra nə edə biləcəksiniz",
    "items": [
-    "Riskə əsaslanan düşüncəni və onun ISO 9001:2015-də harada olduğunu izah etmək",
+    "Riskə əsaslanan düşüncəni və onun ISO 9001:2026-da harada olduğunu izah etmək",
     "Kontekst və proseslərlə bağlı risk və imkanları müəyyən etmək",
     "Riskləri qiymətləndirmək və mütənasib tədbirlər seçmək",
     "Siyasətə uyğun, ölçülə bilən keyfiyyət məqsədləri yazmaq",
@@ -97,12 +97,12 @@
    "layout": "statement",
    "title": "Risk qeyri-müəyyənliyin istənilən nəticələrə təsiridir",
    "sub": "ISO 9000-də risk qeyri-müəyyənliyin təsiri deməkdir. O, mənfi və ya müsbət ola bilər; müsbət təsir imkanlar yaradır.",
-   "notes": "Tərif ISO 9000:2015-ə əsaslanır. Çoxları riski yalnız təhlükə kimi qəbul edir, bu isə çox dardır."
+   "notes": "Tərif ISO 9000-ə əsaslanır. Çoxları riski yalnız təhlükə kimi qəbul edir, bu isə çox dardır."
   },
   {
    "id": "c2",
    "layout": "cards",
-   "title": "Risk ISO 9001:2015-də harada görünür",
+   "title": "Risk ISO 9001:2026-da harada görünür",
    "cards": [
     [
      "Bölmə 4",
@@ -114,27 +114,27 @@
     ],
     [
      "Bənd 6.1",
-     "Risk və imkanlara qarşı tədbirlər"
+     "6.1.2 — risklər üzrə, 6.1.3 — imkanlar üzrə tədbirlər"
     ],
     [
      "Bölmələr 8–10",
      "Əməliyyat nəzarəti, qiymətləndirmə və təkmilləşdirmə"
     ]
    ],
-   "notes": "2015-ci il nəşri ayrıca qabaqlayıcı tədbir tələbini bütün sistemdə riskə əsaslanan düşüncə ilə əvəz etdi."
+   "notes": "2015-ci il nəşrindən bəri riskə əsaslanan düşüncə ayrıca qabaqlayıcı tədbir tələbini əvəz edir. 2026-da risklər və imkanlar iki yarımbəndə ayrılıb."
   },
   {
    "id": "b3",
    "layout": "bullets",
    "title": "Standart nəyi tələb edir, nəyi etmir",
    "items": [
-    "Risk və imkanlara qarşı tədbirlərin planlaşdırılmasını tələb edir",
+    "Risklər üzrə və ayrıca imkanlar üzrə tədbirlərin planlaşdırılmasını tələb edir",
     "Rəsmi risk idarəetmə prosesini tələb etmir",
     "Sənədləşdirilmiş risk reyestrini tələb etmir",
     "Tədbirlər uyğunluğa təsirə mütənasib olmalıdır",
     "Metodu təşkilat özü seçir"
    ],
-   "notes": "6.1 bəndinin qeydi: variantlar riskdən yayınmaq, imkan üçün risk götürmək, mənbəni aradan qaldırmaq, ehtimal və ya nəticəni dəyişmək, riski bölüşmək və ya saxlamaqdır."
+   "notes": "Variantlar riskdən yayınmaq, imkan üçün risk götürmək, mənbəni aradan qaldırmaq, ehtimal və ya nəticəni dəyişmək, riski bölüşmək və ya saxlamaqdır."
   },
   {
    "id": "c4",
@@ -234,7 +234,7 @@
    "id": "check1",
    "layout": "quiz",
    "title": "Biliyin yoxlanması — Hissə 1",
-   "q": "ISO 9001:2015 sənədləşdirilmiş risk reyestri tələb edirmi?",
+   "q": "ISO 9001:2026 sənədləşdirilmiş risk reyestri tələb edirmi?",
    "a": "Xeyr. Risk və imkanlara qarşı tədbirlər tələb olunur, lakin metod və sənədləşdirmə təşkilatın ixtiyarındadır.",
    "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
   },
@@ -707,7 +707,7 @@
      "Xidmətlər əlavə etmək və loyallığı artırmaq"
     ]
    ],
-   "notes": "6.1-ci bənd yalnız riskləri deyil, imkanları da nəzərdən keçirməyi tələb edir."
+   "notes": "Bənd 6.1.3 (2026-da yeni) imkanlara risklərdən ayrı baxır."
   },
   {
    "id": "b27",
@@ -970,7 +970,7 @@
     "Əvvəlki təhlillərdən tədbirlərin statusu",
     "Kontekst və maraqlı tərəflərdə dəyişikliklər",
     "KİS-in performansı və səmərəliliyi",
-    "Risk və imkanlara qarşı görülən tədbirlərin səmərəliliyi",
+    "Risklər üzrə və ayrıca imkanlar üzrə tədbirlərin səmərəliliyi",
     "Təkmilləşdirmə imkanları"
    ],
    "notes": "9.3.2-ci bənd risk və imkanlara qarşı tədbirlərin səmərəliliyini əhatə edir."
@@ -1120,15 +1120,15 @@
   },
   {
    "part": 1,
-   "q": "ISO 9001:2015-in hansı bəndi risk və imkanlara qarşı tədbirləri tələb edir?",
+   "q": "ISO 9001:2026-nın hansı bəndi risk və imkanlara qarşı tədbirləri tələb edir?",
    "o": [
     "7.5",
     "6.1",
     "9.2",
-    "10.3"
+    "10.2"
    ],
    "a": 1,
-   "why": "6.1-ci bənd risk və imkanlara qarşı tədbirləri əhatə edir."
+   "why": "6.1-ci bənd hər ikisini əhatə edir: 6.1.2 riskləri, 6.1.3 imkanları."
   },
   {
    "part": 1,
@@ -1144,7 +1144,7 @@
   },
   {
    "part": 1,
-   "q": "ISO 9001:2015-də qabaqlayıcı tədbiri nə əvəz etdi?",
+   "q": "ISO 9001-də qabaqlayıcı tədbiri nə əvəz etdi?",
    "o": [
     "Yalnız düzəldici tədbir",
     "Keyfiyyət təlimat kitabçası",
@@ -1404,7 +1404,7 @@
     "Heç birinə"
    ],
    "a": 0,
-   "why": "Hər ikisi əhatə olunub."
+   "why": "Hər ikisi əhatə olunub: risklər 6.1.2-də, imkanlar 6.1.3-də."
   },
   {
    "part": 4,

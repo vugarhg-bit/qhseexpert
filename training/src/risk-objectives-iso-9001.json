@@ -2,7 +2,7 @@
  "slug": "risk-objectives-iso-9001",
  "code": "QE-RBT-01",
  "title": "Risk and Quality Objectives",
- "subtitle": "How to identify risks and opportunities and set measurable objectives under ISO 9001:2015",
+ "subtitle": "How to identify risks and opportunities and set measurable objectives under ISO 9001:2026",
  "summary": "Risk-based thinking, context and interested parties, identifying and rating risks, treatment and integration, opportunities, quality objectives, KPIs, planning to achieve them and review.",
  "duration": "2 h 00 min",
  "status": "Approved",
@@ -20,7 +20,7 @@
    "id": "cover",
    "layout": "cover",
    "title": "Risk and Quality Objectives",
-   "sub": "How to identify risks and opportunities and set measurable objectives under ISO 9001:2015",
+   "sub": "How to identify risks and opportunities and set measurable objectives under ISO 9001:2026",
    "meta": "QHSE Expert · Course QE-RBT-01",
    "notes": "Welcome the group. Ask what 'risk' means to them in their daily work."
   },
@@ -29,7 +29,7 @@
    "layout": "bullets",
    "title": "What you will be able to do after this course",
    "items": [
-    "Explain risk-based thinking and where it appears in ISO 9001:2015",
+    "Explain risk-based thinking and where it appears in ISO 9001:2026",
     "Identify risks and opportunities linked to context and processes",
     "Rate risks and choose proportionate actions",
     "Write quality objectives that are measurable and consistent with the policy",
@@ -97,12 +97,12 @@
    "layout": "statement",
    "title": "Risk is the effect of uncertainty on the results you want",
    "sub": "In ISO 9000, risk means the effect of uncertainty. It can be negative or positive; positive effects create opportunities.",
-   "notes": "Definition follows ISO 9000:2015. Many people think of risk only as danger, which is too narrow."
+   "notes": "Definition follows ISO 9000. Many people think of risk only as danger, which is too narrow."
   },
   {
    "id": "c2",
    "layout": "cards",
-   "title": "Where risk appears in ISO 9001:2015",
+   "title": "Where risk appears in ISO 9001:2026",
    "cards": [
     [
      "Clause 4",
@@ -114,27 +114,27 @@
     ],
     [
      "Clause 6.1",
-     "Actions to address risks and opportunities"
+     "6.1.2 actions on risks, 6.1.3 actions on opportunities"
     ],
     [
      "Clauses 8 to 10",
      "Operational control, evaluation and improvement"
     ]
    ],
-   "notes": "The 2015 edition replaced the separate preventive action requirement with risk-based thinking across the system."
+   "notes": "Since the 2015 edition risk-based thinking replaces the separate preventive action requirement. In 2026 risks and opportunities were split into two subclauses."
   },
   {
    "id": "b3",
    "layout": "bullets",
    "title": "What the standard does and does not require",
    "items": [
-    "It requires planning actions to address risks and opportunities",
+    "It requires planned actions on risks and, separately, on opportunities",
     "It does not require a formal risk management process",
     "It does not require a documented risk register",
     "Actions must be proportionate to the effect on conformity",
     "The organization decides the method"
    ],
-   "notes": "Clause 6.1 note: options can include avoiding risk, taking risk to pursue an opportunity, removing the source, changing likelihood or consequences, sharing or retaining risk."
+   "notes": "Options can include avoiding risk, taking risk to pursue an opportunity, removing the source, changing likelihood or consequences, sharing or retaining risk."
   },
   {
    "id": "c4",
@@ -234,7 +234,7 @@
    "id": "check1",
    "layout": "quiz",
    "title": "Knowledge check — Part 1",
-   "q": "Does ISO 9001:2015 require a documented risk register?",
+   "q": "Does ISO 9001:2026 require a documented risk register?",
    "a": "No. It requires actions to address risks and opportunities, but the method and documentation are up to the organization.",
    "notes": "Ask the group first, then reveal the answer."
   },
@@ -707,7 +707,7 @@
      "Add services and improve loyalty"
     ]
    ],
-   "notes": "Clause 6.1 requires addressing opportunities as well as risks."
+   "notes": "Clause 6.1.3 (new in 2026) covers opportunities separately from risks."
   },
   {
    "id": "b27",
@@ -970,7 +970,7 @@
     "Status of actions from previous reviews",
     "Changes in context and interested parties",
     "Performance and QMS effectiveness",
-    "Effectiveness of actions taken on risks and opportunities",
+    "Effectiveness of actions on risks and, separately, on opportunities",
     "Opportunities for improvement"
    ],
    "notes": "Clause 9.3.2 includes the effectiveness of actions taken to address risks and opportunities."
@@ -1120,15 +1120,15 @@
   },
   {
    "part": 1,
-   "q": "Which clause of ISO 9001:2015 requires actions to address risks and opportunities?",
+   "q": "Which clause of ISO 9001:2026 requires actions to address risks and opportunities?",
    "o": [
     "7.5",
     "6.1",
     "9.2",
-    "10.3"
+    "10.2"
    ],
    "a": 1,
-   "why": "Clause 6.1 covers actions to address risks and opportunities."
+   "why": "Clause 6.1 covers both: 6.1.2 for risks and 6.1.3 for opportunities."
   },
   {
    "part": 1,
@@ -1144,7 +1144,7 @@
   },
   {
    "part": 1,
-   "q": "What replaced preventive action in ISO 9001:2015?",
+   "q": "What replaced preventive action in ISO 9001?",
    "o": [
     "Corrective action only",
     "Quality manual",
@@ -1404,7 +1404,7 @@
     "Neither"
    ],
    "a": 0,
-   "why": "Both are covered."
+   "why": "Both are covered: risks in 6.1.2 and opportunities in 6.1.3."
   },
   {
    "part": 4,

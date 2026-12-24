@@ -29,7 +29,7 @@
    "layout": "bullets",
    "title": "What you will be able to do after this course",
    "items": [
-    "Explain what documented information means in ISO 9001:2015 clause 7.5",
+    "Explain what documented information means in ISO 9001:2026 clause 7.5",
     "Tell documents from records and apply the right control to each",
     "Create, approve, revise and withdraw documents in a controlled way",
     "Keep records legible, retrievable and protected for the required period",
@@ -96,8 +96,8 @@
    "id": "m1",
    "layout": "statement",
    "title": "Documented information is the evidence that the system exists and works",
-   "sub": "ISO 9001:2015 uses one term for documents and records: documented information that the organization must control and maintain.",
-   "notes": "Clause 7.5 covers general, creating and updating, and control of documented information."
+   "sub": "ISO 9001:2026 uses one term for documents and records: documented information that the organization must control and keep available.",
+   "notes": "Clause 7.5 covers general, creating and updating, and control of documented information. The 2026 edition says \"available as documented information\" and \"available as evidence\" instead of \"maintain\" and \"retain\"."
   },
   {
    "id": "c2",
@@ -1095,7 +1095,7 @@
  "questions": [
   {
    "part": 1,
-   "q": "Which term does ISO 9001:2015 use for documents and records together?",
+   "q": "Which term does ISO 9001:2026 use for documents and records together?",
    "o": [
     "Documented information",
     "Quality files",
@@ -1103,7 +1103,7 @@
     "Manuals"
    ],
    "a": 0,
-   "why": "The 2015 edition uses documented information for both."
+   "why": "The standard uses documented information for both."
   },
   {
    "part": 1,
@@ -1112,7 +1112,7 @@
     "4.1",
     "7.5",
     "9.2",
-    "10.3"
+    "10.2"
    ],
    "a": 1,
    "why": "Clause 7.5 sets requirements for general, creating and updating, and control."
@@ -1179,7 +1179,7 @@
   },
   {
    "part": 2,
-   "q": "Does ISO 9001:2015 require a quality manual?",
+   "q": "Does ISO 9001:2026 require a quality manual?",
    "o": [
     "Yes, always",
     "Yes, for companies above 50 staff",
@@ -1187,7 +1187,7 @@
     "No, the organization decides which documented information it needs"
    ],
    "a": 3,
-   "why": "The 2015 edition no longer requires a manual or listed procedures."
+   "why": "The standard does not require a manual or a fixed list of procedures."
   },
   {
    "part": 2,
