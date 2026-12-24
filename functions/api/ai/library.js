@@ -233,7 +233,7 @@ const STEP_OPERATIONS = [
     cat: "Physical - lifting operations", rows: [
     ["Load slung from the machine while it is lowered into place", "Load swings, slips out of the slings or falls on a person below or beside it", ["Fatal crush injury", "Fractures", "Damage to services or the installed work"], 4, 5, 2, 5,
       ["Engineering: certified lifting point on the machine and certified slings, checked before use", "Administrative: lifting plan with one trained signaller; nobody under or next to the suspended load", "Administrative: tag lines used; hands kept off the load until it rests on its bed"], "Appointed person for lifting"],
-    ["Person between the moving load or machine and the side of the excavation or a fixed object", "Caught or crushed while guiding the load", ["Crush injury to hands, legs or body"], 3, 4, 2, 4,
+    ["Person between the moving load or machine and a fixed object or edge", "Caught or crushed while guiding the load", ["Crush injury to hands, legs or body"], 3, 4, 2, 4,
       ["Engineering: exclusion zone around the machine and a planned position for the person receiving the load", "Administrative: the operator moves only on the signaller's signal and stops when sight is lost"], "Supervisor"]] },
   { when: x => /\bweld(s|ed|ing)?\b/.test(x) && !/inspect|test|examin|ndt|radiograph|check|record|review/.test(x), has: /fume|arc (flash|eye|radiation)|welding spark|hot work/,
     cat: "Health - welding fumes and arc radiation", rows: [
@@ -295,6 +295,12 @@ const STEP_OPERATIONS = [
     cat: "Mechanical - raised vehicle", rows: [
     ["Vehicle or load raised on a jack", "Jack slips or vehicle rolls onto a person", ["Fatal crush injury", "Fractures"], 3, 5, 2, 4,
       ["Engineering: firm level ground, wheels chocked, rated jack and axle stands", "Administrative: never go under a load held only by a jack"], "Supervisor"]] },
+  { when: x => /\bhand ?(over|back)\b|^(clear|clean) up\b|\b(remove|clear) (the )?(rubbish|waste|debris)\b|\bdemobili/.test(x), has: /hand.?back|left behind|work area is returned/,
+    cat: "Human factors - close-out and hand-back", rows: [
+    ["Area and plant handed back with work, isolations or guards in an unclear state", "Others start or use the plant believing it is complete and safe", ["Injury on restart", "Release of product", "Property damage"], 2, 4, 1, 4,
+      ["Administrative: joint walk-down, isolations removed in the agreed order, permit closed and the condition recorded"], "Permit holder"],
+    ["Waste, offcuts and tools left after the work", "Slip, trip, cut or fire from materials left behind", ["Slip, trip or fall", "Cuts", "Fire"], 3, 2, 2, 2,
+      ["Administrative: housekeeping as the work goes; waste segregated and removed, area checked before leaving", "PPE: cut-resistant gloves"], "Supervisor"]] },
   { when: x => /\bpurg\w*\b|\binert(ing)?\b|nitrogen/.test(x), has: /nitrogen|asphyxia|oxygen/,
     cat: "Health - asphyxiation", rows: [
     ["Nitrogen or other inert gas released or collecting", "Oxygen is pushed out of a vent area or enclosed space without any warning smell", ["Fatal asphyxiation"], 3, 5, 2, 5,
@@ -323,6 +329,32 @@ function operationRows(master, work, rows) {
     for (const [src, mech, cons, L, S, rL, rS, ctl, owner] of o.rows) out.push({ work_step: step, hazard_category: o.cat, hazard_source: src, exposure_mechanism: mech, persons_exposed: ["Work crew", "Persons nearby"], potential_consequences: cons, existing_controls: ["Site safe system of work and permit arrangements (to be confirmed on site)"], initial_likelihood: L, initial_severity: S, residual_likelihood: rL, residual_severity: rS, initial_risk: "PENDING", additional_controls: ctl, control_owner: owner, action_due: "Before work starts (hold point)", verification: "Supervisor check and permit sign-off", residual_risk: "PENDING" });
   }
   return out;
+}
+// A step typed by the client can receive copies of the hazards of its neighbours, picked only by its place in the job.
+// Where the step has hazards of its own operation, a copy that says nothing about the step is taken out.
+export function tidyRows(master, stepList, rows) {
+  const known = new Set([...(master?.steps || []), ...(master?.step_lists || []).flat()].map(s => typeof s === "object" ? s.step : s));
+  // "Hand over", "clear up", "base": words that would tie any hazard to the step.
+  const words = new Map(stepList.map(s => [s, stem(english(s).replace(/\b(hand|over|up|clear|base|work|new|start)\b/gi, " "))]));
+  const fits = (r, s) => { const t = stem([r.hazard_category, r.hazard_source, r.exposure_mechanism].join(" ")); let k = 0; for (const w of words.get(s) || []) if (t.has(w)) k++; return k; };
+  for (const step of stepList) {
+    if (known.has(step)) continue;
+    const said = english(step).toLowerCase(), specific = new Set(STEP_OPERATIONS.filter(o => o.when(said)).map(o => o.cat));
+    if (!specific.size) continue;
+    for (let i = rows.length - 1; i >= 0; i--) {
+      const r = rows[i]; if (r.work_step !== step || specific.has(r.hazard_category) || fits(r, step) > 0) continue;
+      const elsewhere = rows.some(x => x !== r && x.work_step !== step && x.hazard_source === r.hazard_source);
+      if (rows.filter(x => x.work_step === step).length <= 2) {
+        // Too few to lose one: the general handling row takes its place.
+        if (rows.some(x => x.work_step === step && x.hazard_source === HANDLING.source)) continue;
+        rows.splice(i + 1, 0, assembleStep({ steps: [step], hazards: [{ ...HANDLING, work_step: step }] }, step, [step], 0).find(x => x.hazard_source === HANDLING.source));
+      }
+      // A copy is dropped. The only row of a hazard is never lost: it moves to the step that its words belong to.
+      if (elsewhere) rows.splice(i, 1);
+      else { const best = stepList.map(s => [fits(r, s), s]).filter(o => o[1] !== step && o[0] > 0).sort((a, b) => b[0] - a[0])[0] || stepList.map((s, j) => [j, s]).filter(o => o[1] !== step && !STEP_OPERATIONS.some(x => x.when(english(o[1]).toLowerCase()))).sort((a, b) => Math.abs(a[0] - stepList.indexOf(step)) - Math.abs(b[0] - stepList.indexOf(step)))[0]; if (best) r.work_step = best[1]; }
+    }
+  }
+  return rows;
 }
 export function conditionRows(m, intake, stepList, rows) {
   const out = [], cond = String(intake.conditions || "").toLowerCase();

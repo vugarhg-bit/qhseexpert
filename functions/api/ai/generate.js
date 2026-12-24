@@ -1,5 +1,5 @@
 import { buildToolbox } from "./toolbox.js";
-import { getMaster, masterForSteps, masterForGeneral, assembleStep, conditionRows, buildGeneral } from "./library.js";
+import { getMaster, masterForSteps, masterForGeneral, assembleStep, conditionRows, tidyRows, buildGeneral } from "./library.js";
 import { checkWork, SPECIALIST } from "./work-match.js";
 import { getMsLibrary, pickMsTemplate, templateFromMaster, buildMsDocument, finaliseMs, stageOf } from "./ms-library.js";
 import { standardsInEquipment } from "./method-equipment.js";
@@ -401,6 +401,7 @@ export async function onRequestPost({ request, env }) {
         lockRegister(draft, fatal.rows, stepList, { size: matrixSize });
         const rows = unmark(draft).hazard_scenarios;
         rows.push(...conditionRows(master, safeIntake, stepList, rows));
+        tidyRows(master, stepList, rows);
         rows.sort((a, b) => stepList.indexOf(a.work_step) - stepList.indexOf(b.work_step));
         const doc = buildGeneral(master, safeIntake, stepList);
         doc.hazard_scenarios = rows;
