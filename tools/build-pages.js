@@ -21,7 +21,6 @@ const KITBUNDLE = { en: "Buy ISO 9001 + 45001 bundle · $300", az: "ISO 9001 + 4
 const KITFULL = { en: "Buy the complete kit · $1,500", az: "Tam dəsti al · $1,500", ru: "Купить полный комплект · $1 500" };
 const KITBUYT = { en: "Buy now · pay by card", az: "İndi al · kartla ödə", ru: "Купить · оплата картой" };
 const KITMAIL = { en: "Order by e-mail", az: "E-poçtla sifariş", ru: "Заказать по e-mail" };
-const BUY5 = { en: "Buy full file · $5 · pay by card", az: "Tam faylı al · $5 · kartla ödə", ru: "Купить полный файл · $5 · оплата картой" };
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const slug = s => String(s).toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "").replace(/ı/g, "i").replace(/ə/g, "e").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 70);
 const tr = (o, l) => (o && typeof o === "object") ? (o[l] || o.en || "") : (o || "");
