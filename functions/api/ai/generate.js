@@ -177,7 +177,8 @@ export async function onRequestPost({ request, env }) {
       return json({ error: "Only organisation administrators and QHSE specialists can generate documents." }, 403);
     const planInfo = await planUsage(base, token, env.SUPABASE_ANON_KEY, orgId);
     // Paid service: refused here for Free and Standard, whatever the page sends.
-    if (type === "gap_analysis" && planInfo.plan === "free") return json({ status: "error", plan: planInfo, error: "Gap analysis is available on the paid plans (Standard and Pro). It is not part of the Free plan." }, 403); return json({ status: "error", pro_only: true, plan: planInfo, error: PRO_ONLY }, 403);
+    if (type === "gap_analysis" && planInfo.plan === "free") return json({ status: "error", plan: planInfo, error: "Gap analysis is available on the paid plans (Standard and Pro). It is not part of the Free plan." }, 403);
+    if (type === "document_review" && !planInfo.premium) return json({ status: "error", pro_only: true, plan: planInfo, error: PRO_ONLY }, 403);
     if (planInfo.used >= planInfo.limit)
       return json({ status: "error", plan: planInfo, error: planInfo.plan === "free" ? "The free plan includes 1 document. Choose Standard (20 documents/month) or Pro (30 documents/month, advanced engine) to continue." : "The " + planInfo.label + " plan allows " + planInfo.limit + " documents " + (planInfo.period === "month" ? "per month" : "in total") + " and the limit has been reached. Upgrade your plan or contact QHSE Expert for an extra document pack." }, 402);
     const writable = await supabase(base + "/rest/v1/rpc/ai_org_is_writable", token, env.SUPABASE_ANON_KEY, "POST", { org: orgId });
