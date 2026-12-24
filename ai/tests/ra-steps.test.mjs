@@ -15,3 +15,9 @@ test("the sequence is kept: preparation never lands on the last step because of 
   const map = mapSteps(lib, own); assert.equal(map.get(lib[0]), 0); assert.equal(map.get(lib[3]), 4); assert.equal(map.get(lib[4]), 4);
   const p = placeHazards({ id: "w", title: "Welding", steps: lib, hazards: [{ ...hz(lib[0], "Combustible material near the work"), due: "Before permit issue" }, hz(lib[2], "Welding arc"), hz(lib[3], "Smouldering material")] }, own); assert.ok(names(p, 0).includes("Combustible material near the work")); assert.ok(!names(p, 4).includes("Combustible material near the work"));
 });
+test("the form's own steps carry the hazards that the library assigns to them", () => {
+  const form = ["Prepare the area", "Set up welding equipment and fire watch", "Carry out welding", "Post-work fire watch"], lib = ["Review the permit", "Set up equipment and weld", "Fire watch and cool-down"];
+  const w = { id: "w", title: "Welding", steps: lib, step_lists: [form], hazards: [{ ...hz(lib[0], "Combustible material"), at: [[0]] }, { ...hz(lib[1], "Cylinders"), at: [[1]] }, { ...hz(lib[1], "Welding arc"), at: [[2]] }, { ...hz(lib[2], "Smouldering"), at: [[2, 3]] }] };
+  const p = placeHazards(w, form); assert.deepEqual(form.map((_, i) => names(p, i)), [["Combustible material"], ["Cylinders"], ["Welding arc", "Smouldering"], ["Smouldering"]]);
+  assert.deepEqual(placeHazards(w, lib).map(r => r.length), [1, 2, 1]); assert.equal(fatalHazards(w, form).rows.find(h => h.source === "Welding arc").step, form[2]);
+});

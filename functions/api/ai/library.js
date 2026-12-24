@@ -1,5 +1,5 @@
 // Expert Risk Assessment library: encrypted at rest in the repo, decrypted in memory with a Worker secret.
-import { mapSteps, stepMatch } from "./ra-lock.js";
+import { mapSteps, stepMatch, stageView } from "./ra-lock.js";
 import { LIBRARY_ENC } from "./library-data.js";
 import { RA_EXTRA_ENC } from "./ra-extra-data.js";
 let cache = null, extra = null;
@@ -142,6 +142,7 @@ const stem = s => new Set((String(s || "").toLowerCase().match(/[a-z]{4,}/g) || 
 // Rows that are true for any stage of any work: they may move to a step that has no hazard of its own.
 const ANY_STAGE = /^(Long shifts, noise, unclear signals|Remote location, congested work area|Cables, hoses, offcuts and tools left|Work differs from the plan or the area changes)/i;
 export function placeHazards(m, steps) {
+  m = stageView(m, steps);
   if (!m || !Array.isArray(m.hazards) || !steps.length) return null;
   const own = [...new Set([...(m.steps || []), ...m.hazards.map(h => h.work_step)])], map = mapSteps(own, steps), M = own.length, n = steps.length, out = steps.map(() => []), words = steps.map(stem);
   m.hazards.forEach(h => { let i = map.get(h.work_step); if (!(i >= 0)) i = Math.round(own.indexOf(h.work_step) * (n - 1) / Math.max(M - 1, 1)); out[i].push(h); });

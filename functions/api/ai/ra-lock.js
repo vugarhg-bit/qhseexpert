@@ -173,7 +173,19 @@ export function mapSteps(own, steps) {
   }
   return map;
 }
+// The form and the method statement can name the steps of a work differently from the library. For the most used works the library
+// holds the step of every hazard for each of these lists. The list that is closest to the user's own steps is used.
+const views = new WeakMap();
+export function stageView(m, steps) {
+  const lists = list(m?.step_lists); if (!lists.length) return m;
+  const near = names => steps.reduce((sum, s) => sum + Math.max(0, ...names.map(n => stepMatch(s, n))), 0);
+  let best = near(list(m.steps)), at = -1; lists.forEach((names, k) => { const v = near(names); if (v > best) { best = v; at = k; } });
+  if (at < 0) return m;
+  if (!views.has(m)) views.set(m, []);
+  return views.get(m)[at] ??= { ...m, steps: lists[at], hazards: m.hazards.flatMap(h => list(h.at?.[at]).map(i => ({ ...h, work_step: lists[at][i] }))) };
+}
 export function fatalHazards(master, steps) {
+  master = stageView(master, steps);
   const all = list(master?.hazards).filter(h => (Number(h.S) >= 5 || DEADLY.test(list(h.consequences).join(" "))) && !NOT_A_ROW.test(str(h.category)));
   const map = mapSteps(list(master?.steps), steps);
   const rows = [], outside = [];
