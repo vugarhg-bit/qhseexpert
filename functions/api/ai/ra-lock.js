@@ -156,14 +156,21 @@ const COMMON = /\b(set(ting)?( ?up)?|in place|carry(ing)? out|work(ing|s)?|area|
 // 2 for the same text, otherwise the share of common words without the general ones.
 export const stepMatch = (step, name) => { if (step === name) return 2; const x = str(step).replace(COMMON, " "), y = str(name).replace(COMMON, " "); return Math.max(covers(x, y), covers(y, x)) * 0.5 + covers(x, y) * 0.5; };
 // Which of the user's steps carries each step of the library; -1 when the user's steps do not show that stage.
+// The sequence is kept: "inspect the area and set up fire precautions" can not land on "fire watch, inspect and hand back".
 export function mapSteps(own, steps) {
-  const M = own.length, n = steps.length, map = new Map();
-  own.forEach((name, j) => {
-    // "Set up" does not match "set members in place". Between equal matches the nearer place in the sequence wins.
-    const near = i => 0.1 * (1 - Math.abs(i / Math.max(n - 1, 1) - j / Math.max(M - 1, 1)));
-    const score = steps.map((s, i) => { const v = stepMatch(s, name); return v && v < 2 ? v + near(i) : v; }), best = score.indexOf(Math.max(...score));
-    map.set(name, score[best] >= 0.38 ? best : n >= Math.ceil(M * 0.7) ? Math.round(j * (n - 1) / Math.max(M - 1, 1)) : -1);
-  });
+  const M = own.length, n = steps.length, map = new Map(); if (!M || !n) return map;
+  const match = own.map(name => steps.map(s => stepMatch(s, name))), gain = (j, i) => (match[j][i] >= 2 ? 5 : match[j][i]) + 0.25 * (1 - Math.abs(i / Math.max(n - 1, 1) - j / Math.max(M - 1, 1)));
+  // best[j][i]: the best total for library steps 0..j when step j stands at the user's step i or before the next ones.
+  const best = [], from = [];
+  for (let j = 0; j < M; j++) {
+    best.push([]); from.push([]); let top = -Infinity, at = 0;
+    for (let i = 0; i < n; i++) { if (j && best[j - 1][i] > top) { top = best[j - 1][i]; at = i; } best[j].push((j ? top : 0) + gain(j, i)); from[j].push(at); }
+  }
+  let i = best[M - 1].indexOf(Math.max(...best[M - 1]));
+  for (let j = M - 1; j >= 0; j--) {
+    const same = match[j].findIndex(v => v >= 2);
+    map.set(own[j], same >= 0 ? same : match[j][i] >= 0.38 || n >= Math.ceil(M * 0.7) ? i : -1); i = from[j][i];
+  }
   return map;
 }
 export function fatalHazards(master, steps) {

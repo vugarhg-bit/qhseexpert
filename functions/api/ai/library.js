@@ -146,14 +146,16 @@ export function placeHazards(m, steps) {
   const own = [...new Set([...(m.steps || []), ...m.hazards.map(h => h.work_step)])], map = mapSteps(own, steps), M = own.length, n = steps.length, out = steps.map(() => []), words = steps.map(stem);
   m.hazards.forEach(h => { let i = map.get(h.work_step); if (!(i >= 0)) i = Math.round(own.indexOf(h.work_step) * (n - 1) / Math.max(M - 1, 1)); out[i].push(h); });
   const fits = (h, i) => { const t = stem([h.category, h.source, h.mechanism, h.work_step].join(" ")); let k = 0; for (const w of words[i]) if (t.has(w)) k++; return k; };
+  // A row never travels far along the job, and what must be done before the work is never moved to a later step.
+  const near = (a, b) => Math.abs(a - b) <= 0.5, may = (h, from, to) => Math.abs(from - to) <= Math.max(1, Math.floor(n / 3)) && !(to > from && /before (the )?(permit|mobilis|any work|work|stage)/i.test(h.due || ""));
   out.forEach((rows, i) => {
     if (rows.length) return;
     // Two steps of the user can be one stage of the library ("Lift columns", "Lift beams"): the second one gets the main hazards of that stage too.
-    const twin = own.map(name => [stepMatch(steps[i], name), name]).sort((a, b) => b[0] - a[0])[0];
+    const twin = own.filter((_, j) => near(j / Math.max(M - 1, 1), i / Math.max(n - 1, 1))).map(name => [stepMatch(steps[i], name), name]).sort((a, b) => b[0] - a[0])[0];
     if (twin && twin[0] >= 0.38) { rows.push(...m.hazards.filter(h => h.work_step === twin[1] && !ANY_STAGE.test(h.source)).sort((x, y) => y.L * y.S - x.L * x.S).slice(0, 3)); if (rows.length) return; }
     // A step without a hazard: first a row whose words belong to this step, then one that is true for any stage.
     let best = null;
-    out.forEach((from, k) => { if (k !== i && from.length > 1) for (const h of from) { const f = fits(h, i) - fits(h, k); if (f > 0 && (!best || f > best.f)) best = { f, h, k }; } });
+    out.forEach((from, k) => { if (k !== i && from.length > 1) for (const h of from) { if (!may(h, k, i)) continue; const f = fits(h, i) - fits(h, k); if (f > 0 && (!best || f > best.f)) best = { f, h, k }; } });
     if (!best) out.forEach((from, k) => { if (!best && from.length > 1) { const h = from.find(x => ANY_STAGE.test(x.source)); if (h) best = { h, k }; } });
     if (best) { out[best.k].splice(out[best.k].indexOf(best.h), 1); rows.push(best.h); return; }
     const any = m.hazards.filter(x => ANY_STAGE.test(x.source)), h = any[i % Math.max(any.length, 1)] || out[Math.max(i - 1, 0)][0] || m.hazards[0];
