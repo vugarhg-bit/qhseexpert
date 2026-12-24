@@ -26,7 +26,16 @@ const THEMES = [
   [/tools?\b.*\b(left|material)|loose (bolt|tool)|materials? (stored|remaining|left)|deck space/i, "tool lanyards, a counted tool list and marked laydown areas, so that nothing is left or stacked in the work area"],
   [/leak|gasket|breaker|cable position/i, "isolation with a proven zero state and barriers at the leak or switching point before anyone approaches"],
   [/radiation|cumulative dose/i, "shielding, increased distance and personal dose meters with alarms"],
-  [/organisational|planning|handover|information|document|records?|permit|review|survey|identification|safety by|false sense/i, "physical hold: barriers, lock-off or a tag at the work point stay in place until the check is completed and signed"]
+  [/snakes?|insects?|livestock|animals?|wildlife/i, "clear vegetation and hiding places before the crew arrives; fence livestock out; keep a snake-bite and sting kit with transport ready"],
+  [/illness|alcohol|medication|bullying|reporting lines/i, "access control at shift start so that only people confirmed fit and named in the line of command enter the work area"],
+  [/pig not matched/i, "pig passport checked against the line data; trap isolated, depressurised and interlocked before loading"],
+  [/assessment copied/i, "physical hold point: the work area stays locked or barriered until the assessment is checked against the real job"],
+  [/boards?\b|fittings?\b|remaining materials|plant movement/i, "barrier off the incomplete area and tag it out of use; repair with rated parts before anyone goes on it"],
+  [/sludge|benzene|deposits/i, "clean by closed, remote or wet methods with continuous ventilation and exposure monitoring"],
+  [/lash|cargo/i, "rated lashings and stoppers fitted to a lashing plan; nobody between cargo and fixed structure"],
+  [/night travel|long drives|time zones/i, "vehicles with in-vehicle monitoring and arranged lodging, so that nobody drives long distances tired at night"],
+  [/companies work in one job|immediate danger/i, "barriered exclusion zones with one controlled entry, so that work of one party cannot reach another"],
+  [/organisational|planning|handover|information|document|records?|permit|review|survey|identification|safety by|false sense/i, "physical hold: barriers, lock-off or a tag at the work point stay in place until the check is completed and signed"],
 ];
 // A key word counts only at the start of a word: "rain" is not in "untrained".
 const WORDS = THEMES.map(([re, control]) => [new RegExp("\\b(?:" + re.source + ")", "i"), control]);
