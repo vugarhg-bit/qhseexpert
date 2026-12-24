@@ -186,7 +186,7 @@ export function lockControls(row, family, siblings = [row]) {
 const newRow = (h, k) => ({
   work_step: h.step, hazard_category: h.category, hazard_source: h.source, exposure_mechanism: h.mechanism, persons_exposed: list(h.persons).length ? list(h.persons) : ["Work crew"], potential_consequences: list(h.consequences),
   existing_controls: list(h.existing).some(x => !/^\(to be confirmed\)$/i.test(x)) ? h.existing : ["Site permit-to-work and safe-system-of-work arrangements (to be confirmed on site)"],
-  initial_likelihood: Math.min(k, h.L), initial_severity: Math.min(k, h.S), residual_likelihood: Math.min(k, h.rL), residual_severity: Math.min(k, h.rS), initial_risk: "PENDING", additional_controls: list(h.controls).slice(),
+  initial_likelihood: Math.min(k, h.L), initial_severity: Math.min(k, h.S), residual_likelihood: Math.min(k, h.rL), residual_severity: Math.min(k, h.S >= 5 ? h.S : h.rS), initial_risk: "PENDING", additional_controls: list(h.controls).slice(),
   control_owner: h.owner || "Performing Authority", action_due: h.due || "Before work starts", verification: h.verify || "Supervisor check and sign-off", residual_risk: "PENDING"
 });
 // size: 5 or 3 for the standard matrices, 0 for the client's own matrix (its text is not recalculated).
@@ -205,8 +205,8 @@ export function lockRegister(doc, hazards, steps, { size = 5, band = null } = {}
     }
     if (!row) { row = newRow(h, k); rows.push(row); log.added.push(h.source); }
     row._fatal = true; if (!claim.has(row)) claim.set(row, fam?.[0]);
-    // Severity follows the reviewed hazard and is lowered only by a physical control, never below the reviewed residual value.
-    const S = Math.min(k, Number(h.S)), rS = Math.min(k, Number(h.rS) || S); let up = false;
+    // Severity follows the reviewed hazard. A hazard that can kill keeps it after the controls too: they lower the likelihood.
+    const S = Math.min(k, Number(h.S)), rS = Number(h.S) >= 5 ? S : Math.min(k, Number(h.rS) || S); let up = false;
     if (Number(row.initial_severity) < S) { row.initial_severity = S; up = true; }
     if (Number(row.residual_severity) < rS) { row.residual_severity = rS; up = true; }
     if (up) { log.severity++; row._rated = true; }

@@ -45,7 +45,7 @@ test("risk register: corrections, fatal hazards from the library and honest seve
   const d = { work_steps: [{ step: "Lift" }], hazard_scenarios: [row(), row(), row(), row()] };
   applyRaReview(d, { findings: [{ row: 1, severity: "major", problem: "p", change: "replace_controls", controls: ["Engineering: load cell on the hook", "Administrative: closed area"] }, { row: 2, severity: "minor", problem: "duplicate", change: "delete_row", controls: [] }, { row: 3, severity: "minor", problem: "duplicate", change: "delete_row", controls: [] }], missing_hazards: [] });
   assert.equal(d.hazard_scenarios.length, 3); assert.match(d.hazard_scenarios[0].additional_controls[0], /load cell/);
-  assert.equal(fixRatings(d, v => v > 4 ? "Medium" : "Low"), 2); assert.equal(d.hazard_scenarios[1].residual_risk, "L1 x S5 = 5 (Medium) — proposed");
+  assert.equal(fixRatings(d, v => v > 4 ? "Medium" : "Low"), 3); assert.equal(d.hazard_scenarios[1].residual_risk, "L1 x S5 = 5 (Medium) — proposed");
 });
 test("text for the client has no field names, disclaimers or doubled words", () => {
   assert.equal(cleanText("Values are in job_data and the the limit limit stays"), "Values are in the job data table and the limit stays");
@@ -64,3 +64,9 @@ test("the frame is read when a list comes as text, a stage is missing or a name 
   assert.equal(readPlan(JSON.stringify({ chosen_method: "m", stages: [st("Paint the wall")] }), steps), null); assert.equal(readPlan("", steps), null);
 });
 test("a lowered severity goes back when the second reading objects", () => { const d = { work_steps: [{ step: "Lift" }], hazard_scenarios: [{ work_step: "Lift", hazard_source: "a", initial_severity: 5, residual_severity: 4, additional_controls: [] }] }; applyRaReview(d, { findings: [{ row: 1, severity: "major", problem: "Severity is lowered from 5 to 4 with no reason", change: "replace_controls", controls: ["Engineering: relief valve on the test set", "Administrative: closed area"] }], missing_hazards: [] }); assert.equal(d.hazard_scenarios[0].residual_severity, 5); });
+test("a hazard that can kill keeps its severity after the controls, a smaller one may fall with a physical control", () => {
+  const row = (is, rs, c) => ({ initial_severity: is, residual_severity: rs, residual_likelihood: 1, residual_risk: "L1 x S" + rs + " = " + rs + " (Low) — proposed", additional_controls: c }), band = v => v > 4 ? "Medium" : "Low";
+  const d = { hazard_scenarios: [row(5, 4, ["Engineering: guardrail"]), row(4, 3, ["Engineering: guardrail"]), row(4, 3, ["PPE: gloves"])] };
+  assert.equal(fixRatings(d, band), 2); assert.deepEqual(d.hazard_scenarios.map(r => r.residual_severity), [5, 3, 4]); assert.match(d.hazard_scenarios[0].residual_risk, /^L1 x S5 = 5 \(Medium\)/);
+  const small = { hazard_scenarios: [row(3, 2, ["Engineering: guardrail"])] }; assert.equal(fixRatings(small, band, 3), 1);
+});

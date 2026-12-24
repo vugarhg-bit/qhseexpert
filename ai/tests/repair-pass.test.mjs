@@ -94,7 +94,7 @@ test("risk ratings are computed from numeric likelihood and severity", async () 
   const req = new Request("https://qhseexpert.com/api/ai/generate", { method: "POST", headers: { authorization: "Bearer t", origin: "https://qhseexpert.com" }, body: JSON.stringify({ document_type: "risk_assessment", organization_id: "o1", intake }) });
   const body = await (await onRequestPost({ request: req, env })).json();
   assert.match(body.document.hazard_scenarios[0].initial_risk, /^L4 x S5 = 20 \(Intolerable\)/);
-  assert.match(body.document.hazard_scenarios[0].residual_risk, /^L2 x S3 = 6 \(Medium\)/);
+  assert.match(body.document.hazard_scenarios[0].residual_risk, /^L2 x S5 = 10 \(High\)/);
 });
 
 test("steps with fewer than three hazards are expanded by a focused pass", async () => {

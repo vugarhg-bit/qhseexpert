@@ -218,12 +218,13 @@ export function checkDocument(type, doc, facts = {}) {
   }
   return [...new Map(out.map(x => [x.problem, x])).values()];
 }
-// Severity stays the same unless something physical limits the harm. Only ratings in the "L3 x S4 = 12" form are recalculated.
-export function fixRatings(doc, band) {
+// Severity stays the same unless something physical limits the harm. A hazard that can kill (the top of the matrix) keeps its
+// severity in every case: a barrier or a permit makes death less likely, not less serious. Only ratings in the "L3 x S4 = 12" form are recalculated.
+export function fixRatings(doc, band, top = 5) {
   let n = 0;
   for (const r of list(doc.hazard_scenarios)) {
     const is = Number(r.initial_severity), rs = Number(r.residual_severity), rl = Number(r.residual_likelihood);
-    if (!(rs < is) || /(eliminat|substitut|engineering)/i.test(list(r.additional_controls).join(" ")) || !/^L\d x S\d/.test(str(r.residual_risk))) continue;
+    if (!(rs < is) || is < top && /(eliminat|substitut|engineering)/i.test(list(r.additional_controls).join(" ")) || !/^L\d x S\d/.test(str(r.residual_risk))) continue;
     r.residual_severity = is; r.residual_risk = r.residual_risk.replace(/^L\d x S\d = \d+ \([^)]*\)/, "L" + rl + " x S" + is + " = " + rl * is + " (" + band(rl * is) + ")"); n++;
   }
   return n;
