@@ -1,6 +1,8 @@
 // Toolbox Talk. Free and Standard: built here from the reviewed libraries, no model call. Pro: the same library, and Claude only for what the library does not have.
 import { TOOLBOX_LIBRARY_ENC } from "./toolbox-library-data.js";
 import { getMaster, generalControls } from "./library.js";
+import { hazardFor } from "./equipment.js";
+import { activityHazards } from "./activities.js";
 import { stopLine, readyLines, emergencyLines, checkPoint, harmLine, GENERAL } from "./toolbox-words.js";
 import { newValues } from "./work-state.js";
 import { TB_FOCUS, TB_REASON, TB_TODAY, TB_SIZE, TB_LANG } from "../../../ai/app/toolbox-core.js";
@@ -60,6 +62,26 @@ export function fromWork(m, ctx) {
   d.references_and_basis = uniq([...(m.references || []).filter(r => !/to be confirmed/i.test(r)).slice(0, 4)]);
   return d;
 }
+const GENERAL_DANGERS = [
+  { category: "Physical - slips and trips", source: "Untidy work area, hoses and leads", mechanism: "Slip or trip while carrying or walking", consequences: ["Sprain or fracture"], L: 3, S: 3, controls: ["Engineering: clear marked walkways and good lighting", "Administrative: clean as you go"] },
+  { category: "Organisational - other people nearby", source: "Other people and work close to the job", mechanism: "Somebody walks into the work area without knowing the dangers", consequences: ["Injury to a person not in the crew"], L: 3, S: 3, controls: ["Engineering: barriers and signs around the work area", "Administrative: tell neighbouring crews before the work starts"] }
+];
+// The client's own topic, built from what the program knows about the plant and the kind of operation it names.
+export function fromKnowledge(own, ctx) {
+  const plant = hazardFor(own), hazards = [...(plant ? [plant] : []), ...(activityHazards(own) || [])];
+  if (!hazards.length) return null;
+  // Two dangers that are present in any job fill a short list.
+  for (const g of GENERAL_DANGERS) if (hazards.length < 3) hazards.push(g);
+  const d = fromWork({
+    title: own, steps: [own], hazards: hazards.map(h => ({ ...h, work_step: own })), profile: {},
+    ppe: [...new Set(hazards.flatMap(h => h.controls.filter(c => /^PPE/.test(c))))],
+    stop_work: ["Something changes or is not as planned", "A protection named in the talk is missing or damaged", "Somebody enters the work area without being briefed"],
+    emergency: ["Stop the work and warn the others", "Raise the alarm and call the first aider", "Do not become the second casualty"]
+  }, { ...ctx, general: new Set() });
+  d.before_start = uniq(["Walk the area and point to the dangers", "Check that the protections named in the talk are in place", "Everybody knows who can stop the work", ...d.before_start]);
+  d.missing_information = ["This talk is built from general hazard knowledge for your topic: add what is special to your site", "Alarm, muster point, first aider and emergency number for this site"];
+  return d;
+}
 export function fromTopic(t, ctx) {
   const d = base({ ...ctx, title: t.title });
   d.opening = (ctx.reason === "incident" ? "We talk today because something happened. We look at the cause, not for a guilty person. " : "") + t.why;
@@ -100,10 +122,12 @@ export async function buildToolbox({ env, intake, planInfo }) {
   let doc = null;
   if (topicId) { const t = (await getTopics(env))?.[topicId]; if (t) doc = fromTopic(t, ctx); } else if (workId) { const m = await getMaster(env, workId); if (m) doc = fromWork(m, { ...ctx, general: await generalControls(env) }); }
   if (!doc && !own) return fail("Choose a type of work or a topic.");
+  const built = pro && own && langKey === "en" && !doc ? fromKnowledge(own, ctx) : null;
+  if (built) doc = built;
   const facts = { work_or_topic: own || doc.topic, topic_only: !!topicId || undefined, site: str(intake.location), project: str(intake.project), reason: TB_REASON[reason], what_happened: reason === "incident" ? str(intake.tb_event, 1500) : "", focus: focus.map(k => TB_FOCUS[k][0]), different_today: today.map(k => TB_TODAY[k][0]), notes: str(intake.tb_notes, 1000) };
   let model = "library", usage = { calls: 0 }, note = "";
   // Pro: our library first. Claude is called only for what the library does not have.
-  const lacking = own || langKey !== "en" || !doc || !!facts.notes || reason === "incident" || (doc.missing_information || []).some(x => x.startsWith("Our library has no"));
+  const lacking = (own && !built) || langKey !== "en" || !doc || !!facts.notes || reason === "incident" || (doc.missing_information || []).some(x => x.startsWith("Our library has no"));
   if (pro && lacking) {
     const res = await claude(env, doc || { note: "No reference in the library. Use general good practice and be careful." }, facts, TB_LANG[langKey], minutes);
     if (res) {
