@@ -27,6 +27,7 @@ const THEMES = [
   [/leak|gasket|breaker|cable position/i, "isolation with a proven zero state and barriers at the leak or switching point before anyone approaches"],
   [/radiation|cumulative dose/i, "shielding, increased distance and personal dose meters with alarms"],
   [/snakes?|insects?|livestock|animals?|wildlife/i, "clear vegetation and hiding places before the crew arrives; fence livestock out; keep a snake-bite and sting kit with transport ready"],
+  [/fewer supervisors|night shift/i, "task lighting and a fixed radio check-in; critical steps held at a barrier until the supervisor is at the point"],
   [/illness|alcohol|medication|bullying|reporting lines/i, "access control at shift start so that only people confirmed fit and named in the line of command enter the work area"],
   [/pig not matched/i, "pig passport checked against the line data; trap isolated, depressurised and interlocked before loading"],
   [/assessment copied/i, "physical hold point: the work area stays locked or barriered until the assessment is checked against the real job"],

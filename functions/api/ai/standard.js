@@ -71,6 +71,10 @@ function repairText(doc) {
   for (const [k, v] of Object.entries(doc)) if (Array.isArray(v) && v.every(x => typeof x === "string")) doc[k] = [...new Map(v.map(x => [x.trim().toLowerCase(), x])).values()];
 }
 
+const AT_ANY_STEP = [
+  { category: "Physical - access and housekeeping", source: "Access to the work point and items left in walkways", mechanism: "Slip, trip or strike while moving around the area", consequences: ["Sprain, cut or bruise"], persons: ["Work crew"], L: 3, S: 3, controls: ["Engineering: clear, lit access with leads and materials kept off walkways", "Administrative: walk the area before the step starts"], owner: "Work Supervisor", due: "Before the step starts", verify: "Supervisor check", rL: 1, rS: 3 },
+  { category: "Organisational - people not briefed", source: "Other people entering the work area", mechanism: "A person who does not know the dangers walks into the step", consequences: ["Injury to a person not in the crew"], persons: ["Others nearby"], L: 2, S: 3, controls: ["Engineering: barriers and signs at every approach", "Administrative: brief neighbouring crews before the step"], owner: "Work Supervisor", due: "Before the step starts", verify: "Supervisor check", rL: 1, rS: 3 }
+];
 function repairRegister(doc, master, facts) {
   const clamp = v => Math.min(5, Math.max(1, Math.round(Number(v) || 3)));
   const seen = new Set();
@@ -82,8 +86,11 @@ function repairRegister(doc, master, facts) {
     const words = new Set(stems(step).filter(w => !PLAIN.has(w)));
     const near = (master.hazards || []).map(h => [stems([h.work_step, h.source, h.mechanism].join(" ")).filter(w => words.has(w)).length, h])
       .filter(([n, h]) => n > 0 && !own.some(r => r.hazard_source === h.source)).sort((a, b) => b[0] - a[0]).slice(0, 2 - real);
+    // Nothing close in the library: what is true at the start of any step fills the gap.
+    const more = near.map(([, h]) => h);
+    for (const g of AT_ANY_STEP) if (real + more.length < 2 && !own.some(r => r.hazard_source === g.source)) more.push(g);
     const at = rows.indexOf(own.at(-1)) + 1;
-    rows.splice(at, 0, ...near.map(([, h]) => asRow(h, step)));
+    rows.splice(at, 0, ...more.map(h => asRow(h, step)));
   }
   // What the client named and the register does not mention gets its own hazard, at the step it belongs to best.
   const steps = [...new Set(rows.map(r => r.work_step))];
@@ -96,6 +103,8 @@ function repairRegister(doc, master, facts) {
     if (!rows.some(r => r.hazard_source === row.hazard_source)) rows.splice(rows.map(r => r.work_step).lastIndexOf(step) + 1, 0, row);
   }
   for (const r of rows) {
+    const source = String(r.hazard_source || "").trim();
+    if (source && source.length < 5) r.hazard_source = source + " at the work point";
     r.initial_likelihood = clamp(r.initial_likelihood); r.initial_severity = clamp(r.initial_severity);
     r.residual_likelihood = Math.min(clamp(r.residual_likelihood), r.initial_likelihood);
     r.residual_severity = r.initial_severity >= 4 ? r.initial_severity : Math.min(clamp(r.residual_severity), r.initial_severity);
