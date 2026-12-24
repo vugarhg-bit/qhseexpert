@@ -164,7 +164,7 @@ export const ACTIVITIES = [
     "Stop the tool fully before putting it down, and disconnect it before a disc or bit is changed",
     "Check the size and position against the drawing",
     "Deburr, clean up and collect the slurry, dust or offcuts"]],
-  ["transfer", /transfer|decant|dosing|\bdose\b|unload(ing)? (the )?(chem|tank|fuel)|refuel|\bfill/i, [
+  ["transfer", /transfer|decant|dosing|\bdose\b|unload(ing)? (the )?(chem|tank|fuel)|refuel|\bfill(?!(s|ing|ed)? (in|out)\b)/i, [
     "Confirm the product, quantity and receiving container or tank from the label and the paperwork",
     "Check the free capacity, hoses, couplings, valves and secondary containment",
     "Bond and earth the equipment where the product is flammable",
@@ -217,7 +217,7 @@ export const ACTIVITIES = [
     "Fit the approved replacement to the manufacturer's instructions, with new seals and the specified lubricant",
     "Align, tighten and set clearances to the values in the manual",
     "Turn by hand or function-check, then refit the guards before the equipment is returned"]],
-  ["closeout", /clos(e|ing)|hand[ -]?(over|back)|reinstat|clear (up|away|the)|complete|\bfinish|demobil|restor|return to|records?\b|remove (barriers|containment|signs|equipment|locks|waste|debris|the traffic)|de-isolat/i, [
+  ["closeout", /clos(e|ing)|hand[ -]?(over|back)|reinstat|clear (up|away|the)|complete|\bfinish|demobil|restor|return to|records?\b|report|photo|remove (barriers|containment|signs|equipment|locks|waste|debris|the traffic)|de-isolat/i, [
     "Inspect the finished work against the scope and clear any open item or record it with an owner",
     "Count tools, materials and people out of the work area",
     "Refit guards, covers, gratings and labels",

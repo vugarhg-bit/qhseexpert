@@ -21,6 +21,8 @@ const norm = s => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim
 const STOP = new Set("the and for with from into out of to a an in on or at by work works area equipment prepare plan complete close".split(" "));
 const stems = s => new Set(norm(s).split(" ").filter(w => w.length > 2 && !STOP.has(w)).map(w => w.replace(/(ations?|ings?|ion|ed|es|s)$/, "").slice(0, 7)));
 const overlap = (a, b) => { let n = 0; for (const x of a) if (b.has(x)) n++; return n; };
+// Everyday words of any job: alone they do not link a written step to a stage of the template.
+const COMMON = stems("clean prepare check inspect remove final complete site work area team equipment client daily close");
 // Template by the chosen type of work, or by the wording of the task when the user typed their own.
 export function pickMsTemplate(lib, intake) {
   if (!lib) return null;
@@ -39,7 +41,7 @@ function matchStages(tpl, stepList) {
   return stepList.map((st, i) => {
     if (exact[i] >= 0) return tpl.stages[exact[i]];
     const a = stems(st); let best = -1, top = 0;
-    tpl.stages.forEach((s, k) => { if (used.has(k)) return; const title = overlap(a, stems(s.title)), body = overlap(a, stems(shortOf(s).join(" "))); const pos = 1 - Math.abs(k / Math.max(tpl.stages.length - 1, 1) - i / Math.max(stepList.length - 1, 1)); const score = title * 1.0 + body * 0.35 + (title || body >= 2 ? pos * 0.6 : 0); if (score > top) { top = score; best = k; } });
+    tpl.stages.forEach((s, k) => { if (used.has(k)) return; const title = overlap(a, stems(s.title)), body = overlap(a, stems(shortOf(s).join(" "))); const pos = 1 - Math.abs(k / Math.max(tpl.stages.length - 1, 1) - i / Math.max(stepList.length - 1, 1)); const own = [...a].some(w => !COMMON.has(w) && stems(s.title).has(w)) || title >= 2 || body >= 3; const score = own ? title * 1.0 + body * 0.35 + pos * 0.6 : 0; if (score > top) { top = score; best = k; } });
     if (best >= 0 && top >= 1.2) { used.add(best); return tpl.stages[best]; }
     return null;
   });
