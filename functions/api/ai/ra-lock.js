@@ -174,15 +174,31 @@ export function mapSteps(own, steps) {
   return map;
 }
 // The form and the method statement can name the steps of a work differently from the library. For the most used works the library
-// holds the step of every hazard for each of these lists. The list that is closest to the user's own steps is used.
+// holds the step of every hazard for each of these lists. A list is used when the user's steps come from it.
 const views = new WeakMap();
 export function stageView(m, steps) {
   const lists = list(m?.step_lists); if (!lists.length) return m;
-  const near = names => steps.reduce((sum, s) => sum + Math.max(0, ...names.map(n => stepMatch(s, n))), 0);
-  let best = near(list(m.steps)), at = -1; lists.forEach((names, k) => { const v = near(names); if (v > best) { best = v; at = k; } });
-  if (at < 0) return m;
-  if (!views.has(m)) views.set(m, []);
-  return views.get(m)[at] ??= { ...m, steps: lists[at], hazards: m.hazards.flatMap(h => list(h.at?.[at]).map(i => ({ ...h, work_step: lists[at][i] }))) };
+  // At least half of the steps must stand in the list word for word; own steps of the client are matched with the library's list.
+  const same = names => steps.filter(s => names.includes(s)).length;
+  let best = Math.max(same(list(m.steps)), Math.ceil(steps.length / 2) - 1), at = -1; lists.forEach((names, k) => { const v = same(names); if (v > best) { best = v; at = k; } });
+  if (at < 0 && same(list(m.steps)) >= Math.ceil(steps.length / 2)) return m;
+  if (!views.has(m)) views.set(m, new Map());
+  const seen = views.get(m), key = at < 0 ? steps.join("\n") : at; if (seen.size > 20) seen.clear();
+  if (seen.has(key)) return seen.get(key);
+  let view;
+  if (at >= 0) view = { ...m, steps: lists[at], hazards: m.hazards.flatMap(h => list(h.at?.[at]).map(i => ({ ...h, work_step: lists[at][i] }))) };
+  else {
+    // Own steps of the client: every list says where the hazard stands, by words and by place in the job. The step with the most support wins.
+    const pos = (i, n) => i / Math.max(n - 1, 1), ready = x => /^(set(ting)? ?up|prepar|mobilis|plan|review|check|obtain|inspect|brief)/i.test(x), all = [list(m.steps), ...lists];
+    // "Set up welding equipment" is preparation, not welding.
+    const fit = all.map(names => names.map((name, j) => steps.map((x, i) => Math.min(1, stepMatch(x, name)) - (ready(x) !== ready(name) ? 0.4 : 0) + 0.6 * (1 - Math.abs(pos(i, steps.length) - pos(j, names.length))))));
+    const sums = m.hazards.map(h => { const from = [[list(m.steps).indexOf(h.work_step)], ...lists.map((_, k) => list(h.at?.[k]))]; return steps.map((_, i) => from.reduce((t, js, k) => t + Math.max(-1, ...js.filter(j => j >= 0).map(j => fit[k][j][i])), 0)); });
+    const home = sums.map(v => v.indexOf(Math.max(...v))), rows = m.hazards.map((h, n) => ({ ...h, work_step: steps[home[n]] }));
+    // Two steps of the client can be one stage of the list ("cut the old supports", "weld the new ones"): an empty step gets the hazards that fit it almost as well.
+    steps.forEach((x, i) => { if (home.includes(i)) return; m.hazards.map((h, n) => ({ h, n, v: sums[n][i] / sums[n][home[n]] })).filter(o => o.v >= 0.75 && !(i > home[o.n] && /before (the )?(permit|mobilis|any work|work|stage|hot work|ignition)/i.test(str(o.h.due)))).sort((p, q) => q.v - p.v || q.h.L * q.h.S - p.h.L * p.h.S).slice(0, 4).forEach(o => rows.push({ ...o.h, work_step: x })); });
+    view = { ...m, steps: [...steps], hazards: rows };
+  }
+  seen.set(key, view); return view;
 }
 export function fatalHazards(master, steps) {
   master = stageView(master, steps);

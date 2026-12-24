@@ -21,3 +21,7 @@ test("the form's own steps carry the hazards that the library assigns to them", 
   const p = placeHazards(w, form); assert.deepEqual(form.map((_, i) => names(p, i)), [["Combustible material"], ["Cylinders"], ["Welding arc", "Smouldering"], ["Smouldering"]]);
   assert.deepEqual(placeHazards(w, lib).map(r => r.length), [1, 2, 1]); assert.equal(fatalHazards(w, form).rows.find(h => h.source === "Welding arc").step, form[2]);
 });
+test("own steps of the client use the library's list, not a similar one", () => {
+  const form = ["Test gas and set up equipment", "Weld or cut"], w = { id: "w", title: "Welding", steps: ["Prepare the area", "Weld or cut the parts"], step_lists: [form], hazards: [{ ...hz("Prepare the area", "Combustible material"), at: [[0]] }, { ...hz("Weld or cut the parts", "Welding arc"), at: [[1]] }] };
+  const p = placeHazards(w, ["Prepare the area well", "Set up welding equipment", "Weld the supports"]); assert.ok(names(p, 0).includes("Combustible material")); assert.ok(names(p, 2).includes("Welding arc"));
+});
