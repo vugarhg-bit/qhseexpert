@@ -24,6 +24,16 @@ const AZ = {
   cards: ["TƏLƏBLƏR", "UYĞUNLUQ", "BOŞLUQLAR", "GECİKƏN TƏDBİRLƏR"], pie: "Uyğunluq statusu", bar: "Məsul şəxslər üzrə: uyğun və qalan", cols: ["Məsul şəxs", "Sayı", "Uyğundur", "Qalan"],
   hint: "Reyestr vərəqində uyğunluq statusunu seçin və son tarixi yazın: bu səhifə avtomatik hesablanır."
 };
+const RU = {
+  status: ["Соответствует", "Соответствует частично", "Не соответствует", "Требуется оценка", "Не применимо"], open: ["Открыто", "Закрыто"],
+  flags: ["Выполнено", "ПРОСРОЧЕНО", "Срок в течение 30 дней", "В работе", "Нет даты"], index: "ИНДЕКС СООТВЕТСТВИЯ (соответствует + половина частичных, из применимых)",
+  register: "Реестр соответствия", use: "Как пользоваться", intl: "Международные стандарты", ilo: "Стандарты и МОТ", title: "Реестр законодательных требований",
+  heads: ["№", "Законодательное / иное требование", "Принят / обновление", "Предмет требования", "Подразделение", "Вид деятельности", "Как проверяется соответствие", "Подтверждающие записи", "Статус соответствия", "Выявленный пробел", "Действие", "Ответственный", "Срок", "Официальный источник / ссылка", "Статус", "Осталось дней", "Контроль"],
+  iso: ["№", "Стандарт / документ", "Положение", "Пункт", "Требование", "Применение", "Статус соответствия", "Выявленный пробел", "Действие", "Ответственный", "Срок", "Официальный источник / ссылка"],
+  intlHeads: ["Документ", "Положение", "Применение", "Официальный источник"], note: ["Примечание", "Пояснение"],
+  cards: ["ТРЕБОВАНИЯ", "СООТВЕТСТВИЕ", "ПРОБЕЛЫ", "ПРОСРОЧЕННЫЕ ДЕЙСТВИЯ"], pie: "Статус соответствия", bar: "По ответственным: соответствует и остальное", cols: ["Ответственный", "Всего", "Соответствует", "Остаётся"],
+  hint: "Выберите статус соответствия и укажите срок на листе реестра: эта страница пересчитается."
+};
 const COLORS = [["FF0B8F5A", ["5CFFB1", "0B8F5A"]], ["FF9A6A00", ["FFE66D", "C98A00"]], ["FF8E1235", ["FF7A9C", "B0123F"]], ["FF3A4A8C", ["9FB4FF", "3A4A8C"]], ["FF5B6B8C", ["C9D3E8", "5B6B8C"]]];
 const WIDTHS = [5, 36, 18, 36, 20, 24, 28, 34, 20, 30, 40, 20, 13, 34, 9, 10, 18];
 const link = v => /^https?:\/\/\S+$/.test(v) ? { text: v, hyperlink: v } : v;
@@ -40,7 +50,7 @@ function sheet(wb, name, heads, rows, widths, headRow = 1, views) {
 export async function buildLegalXlsx(ExcelJS, PizZip, o) {
   const rows = o.legal_register || [];
   if (!rows.length) throw Error("This register has no rows to export.");
-  const L = rows.some(r => AZ.status.includes(r.compliance_status)) || /Qanuna/.test(o.title || "") ? AZ : EN;
+  const L = rows.some(r => AZ.status.includes(r.compliance_status)) || /Qanuna/.test(o.title || "") ? AZ : rows.some(r => RU.status.includes(r.compliance_status)) || /Реестр/.test(o.title || "") ? RU : EN;
   const wb = new ExcelJS.Workbook();
   wb.calcProperties.fullCalcOnLoad = true;
   const dash = wb.addWorksheet("Dashboard", { views: [{ showGridLines: false }], pageSetup: { orientation: "landscape", paperSize: 9, fitToPage: true, fitToWidth: 1, fitToHeight: 0 } });
