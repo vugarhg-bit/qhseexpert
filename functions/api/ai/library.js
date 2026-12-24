@@ -173,13 +173,44 @@ export function placeHazards(m, steps) {
   out.forEach((rows, i) => { if (rows.length === 1) rows.push(/^(plan|prepare|survey|review|brief|identify|classify|select|arrange|notify|check|pre-?use|inspect)/i.test(english(steps[i])) ? INFORMATION : HANDLING); });
   return out.map(r => r.sort((x, y) => y.L * y.S - x.L * x.S));
 }
+// Does the library really know every step? A step it does not recognise still gets rows from assembleStep, but only general or borrowed ones.
+export function knowsSteps(m, steps) {
+  if (!m || !Array.isArray(m.hazards)) return false;
+  const work = workSteps(m, steps), view = stageView(m, work);
+  const own = [...new Set([...(view.steps || []).map(x => typeof x === "object" ? x.step : x), ...view.hazards.map(h => h.work_step)])];
+  return work.every(s => {
+    const en = english(s), words = stem(en);
+    return own.some(name => stepMatch(en, name) >= 0.38) || view.hazards.some(h => [...stem(h.source + " " + h.mechanism)].filter(w => words.has(w)).length >= 2);
+  });
+}
+// A step the chosen work does not know may stand in the library of another work. Only a close match counts.
+export async function borrowSteps(env, steps) {
+  const out = new Map();
+  if (!steps.length) return out;
+  const all = [await load(env), await loadExtra(env)].flatMap(lib => Object.entries(lib || {}));
+  for (const step of steps) {
+    const en = english(step), words = stem(en);
+    let best = null;
+    for (const [id, m] of all) for (const name of new Set((m.hazards || []).map(h => h.work_step))) {
+      const shared = [...stem(name)].filter(w => words.has(w)).length, score = stepMatch(en, name);
+      if (shared >= 2 && score >= 0.6 && (!best || score > best.score)) best = { score, id, m, name };
+    }
+    if (!best) continue;
+    const hazards = best.m.hazards.filter(h => h.work_step === best.name).sort((a, b) => b.L * b.S - a.L * a.S).slice(0, 4);
+    if (hazards.length >= 2) out.set(step, { work: best.id, rows: hazards.map(h => asRow(h, step)) });
+  }
+  return out;
+}
 const plans = new WeakMap();
 export function assembleStep(m, stepText, steps, i) {
   if (!m || !Array.isArray(m.hazards)) return null;
   let by = plans.get(m); if (!by) plans.set(m, by = new Map());
   const key = steps.join("\n"); if (!by.has(key)) { if (by.size > 20) by.clear(); by.set(key, placeHazards(m, steps)); }
   const pick = by.get(key)?.[i]; if (!pick || !pick.length) return null;
-  return pick.map(h => ({
+  return pick.map(h => asRow(h, stepText));
+}
+export function asRow(h, stepText) {
+  return {
     work_step: stepText, hazard_category: h.category, hazard_source: h.source, exposure_mechanism: h.mechanism,
     persons_exposed: Array.isArray(h.persons) ? h.persons : [h.persons].filter(Boolean),
     potential_consequences: h.consequences || [], existing_controls: h.existing && h.existing.some(x => !/^\(to be confirmed\)$/i.test(x)) ? h.existing : ["Site permit-to-work and safe-system-of-work arrangements (to be confirmed on site)"],
@@ -187,7 +218,7 @@ export function assembleStep(m, stepText, steps, i) {
     initial_likelihood: h.L, initial_severity: h.S, residual_likelihood: h.rL, residual_severity: h.S >= 4 ? Math.max(h.S, h.rS) : h.rS,
     initial_risk: "PENDING", additional_controls: h.controls || [], control_owner: h.owner || "Performing Authority",
     action_due: h.due || "Before work starts", verification: h.verify || "Supervisor check and sign-off", residual_risk: "PENDING"
-  }));
+  };
 }
 // ---- Input-driven general sections and condition hazards (no model call) ----
 const has = (txt, re) => re.test(String(txt || "").toLowerCase());

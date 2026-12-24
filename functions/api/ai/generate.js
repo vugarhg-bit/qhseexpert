@@ -2,9 +2,11 @@ import { buildToolbox } from "./toolbox.js";
 import { buildIncident } from "./incident.js";
 import { buildLegalRegister, legalSearchRequest } from "./legal.js";
 import { searchLegal } from "./legal-search.js";
+import { reviewLibraryDoc } from "./quality.js";
+import { repair } from "./standard.js";
 import { buildGap } from "./gap.js";
 import { buildTrainingMatrix } from "./training.js";
-import { getMaster, masterForSteps, masterForGeneral, assembleStep, conditionRows, tidyRows, buildGeneral } from "./library.js";
+import { getMaster, masterForSteps, masterForGeneral, assembleStep, knowsSteps, borrowSteps, conditionRows, tidyRows, buildGeneral } from "./library.js";
 import { checkWork, SPECIALIST } from "./work-match.js";
 import { getMsLibrary, pickMsTemplate, templateFromMaster, buildMsDocument, finaliseMs, stageOf } from "./ms-library.js";
 import { standardsInEquipment } from "./method-equipment.js";
@@ -186,7 +188,17 @@ export async function onRequestPost({ request, env }) {
       return json({ status: "error", plan: planInfo, error: planInfo.plan === "free" ? "The free plan includes 1 document. Choose Standard (20 documents/month) or Pro (30 documents/month, advanced engine) to continue." : "The " + planInfo.label + " plan allows " + planInfo.limit + " documents " + (planInfo.period === "month" ? "per month" : "in total") + " and the limit has been reached. Upgrade your plan or contact QHSE Expert for an extra document pack." }, 402);
     const writable = await supabase(base + "/rest/v1/rpc/ai_org_is_writable", token, env.SUPABASE_ANON_KEY, "POST", { org: orgId });
     if (writable !== true) return json({ error: "This organisation's workspace is read-only or its subscription is inactive. Update the subscription before generating documents." }, 402);
-    const useClaude = planInfo.premium && !!env.ANTHROPIC_API_KEY;
+    let useClaude = planInfo.premium && !!env.ANTHROPIC_API_KEY; // switched off below when our library already covers the request
+    // Pro: a document built from the library is judged for quality and its weak parts are reworked.
+    const paid = useClaude;
+    let quality = null;
+    const polish = async (res, facts, master = null) => {
+      repair(type, res.doc, { master, facts }); // every plan: the program puts right what it can
+      if (!paid) return;
+      const r = await reviewLibraryDoc(env, { type, doc: res.doc, facts });
+      quality = { verdict: r.verdict, reasons: r.reasons, edits: r.edits };
+      if (r.verdict === "improved") { res.doc = r.doc; res.model = "QHSE Expert library + Claude review"; }
+    };
     // Usage limits (cost and abuse protection): per organisation per day and per user per hour.
     const dayLimit = planInfo.unlimited ? 100000 : Math.max(1, parseInt(env.AI_DAILY_ORG_LIMIT, 10) || 30);
     const hourLimit = planInfo.unlimited ? 100000 : Math.max(1, parseInt(env.AI_HOURLY_USER_LIMIT, 10) || 8);
@@ -212,6 +224,7 @@ export async function onRequestPost({ request, env }) {
     if (type === "incident_report") {
       const ir = buildIncident({ intake });
       if (ir.fail) return json(ir.fail, ir.code);
+      await polish(ir, ir.facts);
       const row = (await supabase(base + "/rest/v1/ai_documents", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, project_id:input.project_id || null, document_type:type, title:safeText(ir.doc.title, 240), status:"draft", intake:ir.facts, missing_information:ir.doc.missing_information, generated_content:ir.doc, rendered_text:JSON.stringify(ir.doc, null, 2), created_by:profile.id, model_metadata:{ model:ir.model, generation_mode:"library_incident" } }))?.[0];
       if (row) {
         await supabase(base + "/rest/v1/ai_document_versions", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, document_id:row.id, revision:0, content:ir.doc, created_by:profile.id, change_note:"Incident report" });
@@ -220,7 +233,9 @@ export async function onRequestPost({ request, env }) {
       return json({ status:"draft_ready", plan:{ ...planInfo, used:planInfo.used + 1 }, document_id:row?.id, revision:0, document:ir.doc, open_items:ir.doc.missing_information.length, quality_issues:[], message:"The report draft is ready." });
     }
     if (type === "legal_register") {
-      const found = (planInfo.premium || planInfo.unlimited) ? await searchLegal(env, legalSearchRequest(intake)) : null;
+      // Pro (and the owner): our library first; Claude searches only what the library lacks, so it often costs nothing.
+      const need = (planInfo.premium || planInfo.unlimited) ? legalSearchRequest(intake) : null;
+      const found = need ? await searchLegal(env, need) : null;
       const lr = buildLegalRegister({ intake, found });
       if (lr.fail) return json(lr.fail, lr.code);
       const row = (await supabase(base + "/rest/v1/ai_documents", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, project_id:input.project_id || null, document_type:type, title:safeText(lr.doc.title, 240), status:"draft", intake:lr.facts, missing_information:lr.doc.missing_information, generated_content:lr.doc, rendered_text:JSON.stringify(lr.doc, null, 2), created_by:profile.id, model_metadata:{ model:lr.model, generation_mode:"library_legal" } }))?.[0];
@@ -233,6 +248,7 @@ export async function onRequestPost({ request, env }) {
     if (type === "training_matrix") {
       const tm = buildTrainingMatrix({ intake });
       if (tm.fail) return json(tm.fail, tm.code);
+      await polish(tm, tm.facts);
       const row = (await supabase(base + "/rest/v1/ai_documents", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, project_id:input.project_id || null, document_type:type, title:safeText(tm.doc.title, 240), status:"draft", intake:tm.facts, missing_information:tm.doc.missing_information, generated_content:tm.doc, rendered_text:JSON.stringify(tm.doc, null, 2), created_by:profile.id, model_metadata:{ model:tm.model, generation_mode:"library_training" } }))?.[0];
       if (row) {
         await supabase(base + "/rest/v1/ai_document_versions", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, document_id:row.id, revision:0, content:tm.doc, created_by:profile.id, change_note:"Training matrix" });
@@ -243,6 +259,7 @@ export async function onRequestPost({ request, env }) {
     if (type === "gap_analysis") {
       const ga = buildGap({ intake });
       if (ga.fail) return json(ga.fail, ga.code);
+      await polish(ga, ga.facts);
       const row = (await supabase(base + "/rest/v1/ai_documents", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, project_id:input.project_id || null, document_type:type, title:safeText(ga.doc.title, 240), status:"draft", intake:ga.facts, missing_information:ga.doc.missing_information, generated_content:ga.doc, rendered_text:JSON.stringify(ga.doc, null, 2), created_by:profile.id, model_metadata:{ model:ga.model, generation_mode:"rules_gap" } }))?.[0];
       if (row) {
         await supabase(base + "/rest/v1/ai_document_versions", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, document_id:row.id, revision:0, content:ga.doc, created_by:profile.id, change_note:"Gap analysis" });
@@ -254,6 +271,7 @@ export async function onRequestPost({ request, env }) {
       const tb = await buildToolbox({ env, intake, planInfo });
       if (tb.fail) return json(tb.fail, tb.code);
       const facts = Object.fromEntries(Object.entries(intake).filter(([k, v]) => /^(tb_|library_id$|project$|location$|task$|document_format$)/.test(k) && typeof v === "string").map(([k, v]) => [k, safeText(v, 1500)]));
+      if (tb.model === "library") await polish(tb, facts);
       const row = (await supabase(base + "/rest/v1/ai_documents", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, project_id:input.project_id || null, document_type:type, title:safeText(tb.doc.title, 240), status:"draft", intake:facts, missing_information:tb.doc.missing_information, generated_content:tb.doc, rendered_text:JSON.stringify(tb.doc, null, 2), created_by:profile.id, model_metadata:{ model:tb.model, generation_mode:tb.usage.calls ? "pro_toolbox" : "library", schema_version:"1.9", token_usage:tb.usage, generated_at:new Date().toISOString() } }))?.[0];
       if (row) {
         await supabase(base + "/rest/v1/ai_document_versions", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, document_id:row.id, revision:0, content:tb.doc, created_by:profile.id, change_note:"Toolbox talk" });
@@ -441,9 +459,14 @@ export async function onRequestPost({ request, env }) {
     // Fatal hazards of this work from the reviewed library; they and their main controls stay in every register.
     const fatal = type === "risk_assessment" && master && stepList.length >= 2 ? fatalHazards(master, stepList) : null, ratingBand = (v, k = 5) => k === 3 ? (v <= 2 ? "Low" : v <= 4 ? "Medium" : "High") : v <= 4 ? "Low" : v <= 9 ? "Medium" : v <= 16 ? "High" : "Intolerable";
     const matrixSize = /^Simple 3x3/i.test(str(safeIntake.risk_matrix)) ? 3 : !str(safeIntake.risk_matrix) || /^Standard 5x5/i.test(str(safeIntake.risk_matrix)) ? 5 : 0;
+    // Owner, 24.12.2026: Pro works from our library first; Claude is called only where the library lacks the content.
+    // A client's own uploaded form is something the library cannot follow.
+    const ownForm = !!str(templateText);
+    const borrowed = master && type === "risk_assessment" ? await borrowSteps(env, stepList.filter(st => !knowsSteps(master, [st]))) : new Map();
+    if (useClaude && !ownForm && type === "risk_assessment" && master && matrixSize && stepList.length >= 2 && stepList.length <= 20 && knowsSteps(master, stepList.filter(st => !borrowed.has(st))) && stepList.every((st, i) => assembleStep(master, st, stepList, i)?.length)) useClaude = false;
     // Code-only path: when the library covers every step, the whole document is assembled without a model call.
     if (master && type === "risk_assessment" && !useClaude && stepList.length >= 2 && stepList.length <= 20) {
-      const libRows = stepList.map((st, i) => assembleStep(master, st, stepList, i));
+      const libRows = stepList.map((st, i) => borrowed.get(st)?.rows || assembleStep(master, st, stepList, i));
       if (libRows.every(r => r && r.length)) {
         const draft = { hazard_scenarios: libRows.flat() };
         lockRegister(draft, fatal.rows, stepList, { size: matrixSize });
@@ -453,6 +476,7 @@ export async function onRequestPost({ request, env }) {
         rows.sort((a, b) => stepList.indexOf(a.work_step) - stepList.indexOf(b.work_step));
         const doc = buildGeneral(master, safeIntake, stepList);
         doc.hazard_scenarios = rows;
+        for (const [st, b] of borrowed) doc.missing_information = [...(doc.missing_information || []), "Hazards for the step \"" + st + "\" come from another work in our library (" + b.work.replace(/_/g, " ") + "): check that they fit"];
         first = { outputText: JSON.stringify(doc), model: "QHSE Expert library (rule-based)" };
         generationMode = "library_" + stepList.length + "_steps";
       }
@@ -463,6 +487,7 @@ export async function onRequestPost({ request, env }) {
     if (msTemplate && stepList.length >= 2 && stepList.length <= 20) {
       const notes = master ? stepList.map((st, i) => (assembleStep(master, st, stepList, i) || []).slice(0, 3).map(r => String(r.hazard_category || "").replace(/^[^-]*-\s*/, "") + ": " + (r.additional_controls || []).slice(0, 2).map(c => String(c).replace(/^(Elimination|Substitution|Engineering|Administrative|PPE):\s*/i, "")).join("; "))) : null;
       msDraft = buildMsDocument(msTemplate, safeIntake, stepList, { ppe: master ? buildGeneral(master, safeIntake, stepList).ppe_schedule : ["Hard hat, safety boots, eye protection, gloves and high-visibility clothing", "Task-specific protection as the risk assessment requires"], hazards: notes, format: templateId });
+      if (useClaude && !ownForm && msDraft.work_sequence.every(s => stageOf(msTemplate, s.method) >= 0)) useClaude = false;
       if (!useClaude) { first = { outputText: JSON.stringify(msDraft), model: "QHSE Expert library (rule-based)" }; generationMode = "library_ms_" + stepList.length + "_steps"; }
     }
     if (!first && type === "risk_assessment" && stepList.length >= 2 && stepList.length <= 12) {
@@ -533,6 +558,7 @@ export async function onRequestPost({ request, env }) {
       } else if (g?.errResp && !msDraft) first = g;
     }
     const dcLib = type === "document_control" ? await getDcLibrary(env) : null;
+    if (useClaude && !ownForm && dcLib && buildRegister(dcLib, safeIntake, templateId)) useClaude = false;
     if (dcLib && !useClaude) {
       const b = buildRegister(dcLib, safeIntake, templateId);
       if (b) { first = { outputText: JSON.stringify(b.doc), model: "QHSE Expert library (rule-based)" }; generationMode = "library_dc_" + b.doc.register_rows.length + "_rows"; }
@@ -563,6 +589,7 @@ export async function onRequestPost({ request, env }) {
     if (isAssess && !auLib) return json({ error:"The assessment library is not available right now. Please try again later." }, 503);
     if (isAssess && !assess) return json({ status:"needs_clarification", missing_fields:["au_answers"], questions:[{ field:"au_answers", question:"Please say what you have today for at least a few elements." }], message:"A result needs some answers." });
     if (type === "iso_audit" && auLib && !audit && !isAssess) return json({ status:"needs_clarification", missing_fields:["au_standards"], questions:[{ field:"au_standards", question:"This combination has nothing to check. The transition analysis needs ISO 9001 or ISO 14001." }], message:"Please change the selection." });
+    if (useClaude && !ownForm && (assess || audit)) useClaude = false;
     if (assess && !useClaude) { first = { outputText: JSON.stringify(assess.doc), model: "QHSE Expert library (rule-based)" }; generationMode = "library_assess_" + assess.doc.assessment_rows.length + "_rows"; }
     if (assess && useClaude) {
       // Paid engine: Claude explains and tailors; the result group, order and dates stay rule-based and follow the client's answers.
@@ -605,6 +632,10 @@ export async function onRequestPost({ request, env }) {
       for (const [k, v] of Object.entries({ document_numbering: DC_DEFAULTS[dcKind].numbering, revision_scheme: DC_DEFAULTS[dcKind].revision, document_statuses: DC_DEFAULTS[dcKind].statuses.join("; ") })) if (!str(safeIntake[k])) safeIntake[k] = "Standard proposal: " + v;
     }
     if (!first) first = await callModel(systemPrompt, userInput);
+    if (!useClaude && first && String(generationMode).startsWith("library_")) {
+      let draft = null; try { draft = JSON.parse(first.outputText); } catch { draft = null; }
+      if (draft) { const res = { doc: draft, model: first.model }; await polish(res, safeIntake, master); first = { outputText: JSON.stringify(res.doc), model: res.model }; }
+    }
     const firstMs = Date.now() - t0;
     if (first.errResp) return first.errResp;
     let { outputText, model } = first;
@@ -786,7 +817,10 @@ export async function onRequestPost({ request, env }) {
       repair_pass = "attempted";
       const reviewSystem = systemPrompt + " REVIEW PASS: you are the senior reviewer. Revise the previous draft so that every listed quality issue is resolved. Keep correct content, add the missing specific content, keep the same JSON schema, and never invent facts that were not supplied; use pending or not supplied where information is missing.";
       const reviewInput = JSON.stringify({ confirmed_project_facts: safeIntake, selected_document_template: templateId, quality_issues: issues, previous_draft: document });
+      // Pro: a rewrite of a library document is Claude's job too, never the free model's.
+      const own = useClaude; useClaude = paid;
       const second = await callModel(reviewSystem, reviewInput);
+      useClaude = own;
       if (!second.errResp && second.outputText) {
         try {
           const revised = cleanDocument(JSON.parse(second.outputText));
@@ -866,7 +900,7 @@ export async function onRequestPost({ request, env }) {
       status: "draft",
       intake:{...safeIntake, ...(templateText ? {custom_template_file:templateName, custom_template_reference:templateText} : {})}, missing_information:document.missing_information,
       generated_content:document, rendered_text:JSON.stringify(document,null,2), created_by:profile.id,
-      model_metadata:{model, expert_library: master ? master.id : dcLib && dcLib.packs[str(safeIntake.library_id)] ? safeIntake.library_id : audit?.profile ? audit.profile.id : null, schema_version:"1.9", industry_standard_profile:INDUSTRY_STANDARD_PROFILE.profile_id, document_format:safeIntake.document_format || "international", document_template_id:templateId, custom_template_file:templateName || null, generated_at:new Date().toISOString(), quality_issues:issues, repair_pass, hazard_expansion:expansion, generation_mode:generationMode, guard: guarded ? { ...guard, seconds: Math.round((Date.now() - t0) / 1000) } : null, claude_fallback_reason:claudeNote, token_usage:usageTotals.calls ? usageTotals : null}
+      model_metadata:{model, quality, expert_library: master ? master.id : dcLib && dcLib.packs[str(safeIntake.library_id)] ? safeIntake.library_id : audit?.profile ? audit.profile.id : null, schema_version:"1.9", industry_standard_profile:INDUSTRY_STANDARD_PROFILE.profile_id, document_format:safeIntake.document_format || "international", document_template_id:templateId, custom_template_file:templateName || null, generated_at:new Date().toISOString(), quality_issues:issues, repair_pass, hazard_expansion:expansion, generation_mode:generationMode, guard: guarded ? { ...guard, seconds: Math.round((Date.now() - t0) / 1000) } : null, claude_fallback_reason:claudeNote, token_usage:usageTotals.calls ? usageTotals : null}
     });
     const savedDoc = saved?.[0];
     if (savedDoc) {

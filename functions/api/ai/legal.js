@@ -91,6 +91,22 @@ function standards(az) {
   };
 }
 
+// What makes a library row weak: it only names the topic and leaves the act to be identified.
+const weakRow = {
+  az: r => r[2] === CONFIRM,
+  lib: r => /применимые правила|applicable regulations and standards/i.test(r[1]),
+  generic: col => r => !col || !r[col] || r[col] === FILL
+};
+// Claude is asked only for what the library lacks. Fewer named general acts than this counts as too little.
+const ENOUGH_GENERAL = 6, MAX_AGE_DAYS = 180;
+const notAnAct = /^(ISO 45001|Client and contract|Müştəri, layihə|İstehsalçı|Требования заказчика)/;
+function coverage(code) {
+  const col = { uk: 4, us: 5, eu: 6 }[code];
+  if (code === "az") return { rows: AZ, weak: weakRow.az, checked: AZ_CHECKED };
+  if (LIB[code]) return { rows: LIB[code].rows, weak: weakRow.lib, checked: LIB[code].checked };
+  return { rows: ROWS, weak: weakRow.generic(col), checked: "", title: col ? col : 0 };
+}
+
 export function buildLegalRegister({ intake = {}, found = null }) {
   const code = Object.hasOwn(COUNTRY, intake.lr_country) ? intake.lr_country : "other";
   const name = code === "other" ? str(intake.lr_country_name, 120) : COUNTRY[code];
@@ -101,12 +117,15 @@ export function buildLegalRegister({ intake = {}, found = null }) {
   const col = { uk: 4, us: 5, eu: 6 }[code];
   const company = str(intake.lr_company, 200), owner = str(intake.lr_owner, 120), client = str(intake.lr_client, 600);
   let register;
+  const weak = coverage(code).weak;
+  const replaced = found?.length && !found.failed?.length;
+  const use = r => (r[0] === null || picked.has(r[0])) && !(replaced && weak(r));
   if (az) {
-    register = AZ.filter(r => r[0] === null || picked.has(r[0])).map((r, i) => row([i + 1, r[1], r[2], r[1] === "Müştəri, layihə və sahə tələbləri" && client ? r[3] + ": " + client : r[3], r[4], r[5], r[6], AZ_EVIDENCE, "Qiymətləndirmə tələb olunur", AZ_GAP, r[7], r[8], "", r[9], "Açıq"]));
+    register = AZ.filter(use).map((r, i) => row([i + 1, r[1], r[2], r[1] === "Müştəri, layihə və sahə tələbləri" && client ? r[3] + ": " + client : r[3], r[4], r[5], r[6], AZ_EVIDENCE, "Qiymətləndirmə tələb olunur", AZ_GAP, r[7], r[8], "", r[9], "Açıq"]));
   } else if (lib) {
-    register = lib.rows.filter(r => r[0] === null || picked.has(r[0])).map((r, i) => row([i + 1, r[1], r[2], r[1] === lib.client && client ? r[3] + ": " + client : r[3], r[4], r[5], r[6], lib.evidence, lib.status, lib.gap, r[7], r[8], "", r[9], lib.open]));
+    register = lib.rows.filter(use).map((r, i) => row([i + 1, r[1], r[2], r[1] === lib.client && client ? r[3] + ": " + client : r[3], r[4], r[5], r[6], lib.evidence, lib.status, lib.gap, r[7], r[8], "", r[9], lib.open]));
   } else {
-    register = ROWS.filter(r => r[0] === null || picked.has(r[0])).map((r, i) => {
+    register = ROWS.filter(use).map((r, i) => {
       const [department, activity] = PLACE[r[0]] || ["All departments", "All activities"];
       return row([i + 1, col ? r[col] : FILL, "Current consolidated version (verify)", r[1] + ": " + r[2], department, activity, "Compare documents and site practice with each requirement", r[3], "Assessment required", "To be evaluated from documents and site inspections", r[2], owner || "HSE Manager", "", SOURCE[code], "Open"]);
     });
@@ -115,20 +134,21 @@ export function buildLegalRegister({ intake = {}, found = null }) {
     for (const e of extra) register.push(row([register.length + 1, e[0], e[1], e[2], e[3], e[4], e[5], e[6], "Assessment required", "To be evaluated", "List the requirements and check them", owner || "HSE Manager", "", e[7], "Open"]));
   }
   if (found?.length) {
-    // Rows found by the live search replace the library rows; client and standard rows stay.
-    const tail = register.filter(r => /^(ISO 45001|Client and contract|Müştəri, layihə|İstehsalçı|Требования заказчика)/.test(r.requirement));
+    // Library rows stay first; rows found by the search are added; client and standard rows close the register.
+    const tail = register.filter(r => notAnAct.test(r.requirement)), own = register.filter(r => !notAnAct.test(r.requirement));
+    const same = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ""), have = new Set(register.map(r => same(r.requirement)));
     const rows = found.map(x => row([0, x.requirement, x.edition_or_update_period, x.subject_of_requirement, x.applicable_department, x.applicable_activity, x.how_compliance_is_checked, x.evidence_or_record,
       az ? "Qiymətləndirmə tələb olunur" : lib ? lib.status : "Assessment required", az ? AZ_GAP : lib ? lib.gap : "To be evaluated from documents and site inspections", x.action, x.responsible_person, "",
       x.official_source + (x.link_confirmed ? "" : az ? " (link yoxlanılmalıdır)" : " (link to be confirmed)"), az ? "Açıq" : lib ? lib.open : "Open"]));
-    register = [...rows, ...tail.filter(t => !rows.some(r => r.requirement.startsWith(t.requirement.slice(0, 9))))].map((r, i) => ({ ...r, no: i + 1 }));
+    register = [...own, ...rows.filter(r => !have.has(same(r.requirement)) && !notAnAct.test(r.requirement)), ...tail].map((r, i) => ({ ...r, no: i + 1 }));
   }
   const missing = [];
-  if (found?.length) missing.push("The requirements were found by an automatic search on " + new Date().toISOString().slice(0, 10) + ": check every row against the official text before use; the list may be incomplete");
+  if (found?.length) missing.push("Part of the register was added by an automatic search on " + new Date().toISOString().slice(0, 10) + ": check those rows against the official text before use; the list may be incomplete");
   if (found?.failed?.length) missing.push("The search did not finish for: " + found.failed.join("; ") + ". Create the register again or check these areas separately");
-  if (az && !found?.length) missing.push("Azerbaijan library checked on " + AZ_CHECKED + ": confirm each row against the official text on e-qanun.az, especially rows marked dəqiqləşdirilməli");
+  if (az) missing.push("Azerbaijan library checked on " + AZ_CHECKED + ": confirm each row against the official text on e-qanun.az, especially rows marked dəqiqləşdirilməli");
   if (!company) missing.push("Company or project the register covers");
   if (!owner) missing.push("Person responsible for the register");
-  if (lib && !found?.length) missing.push(lib.missing);
+  if (lib) missing.push(lib.missing);
   if (!col && !az && !lib && !found?.length) missing.push("Legal reference for every row: the national law of " + name);
   if (!picked.size) missing.push("Activities of the company: only the general requirements are listed");
   if (!client) missing.push("Client, contract and permit requirements");
@@ -146,11 +166,22 @@ export function buildLegalRegister({ intake = {}, found = null }) {
     missing_information: missing
   };
   const facts = Object.fromEntries(Object.entries(intake).filter(([k, v]) => /^(lr_|document_no$)/.test(k) && typeof v === "string").map(([k, v]) => [k, str(v, 1500)]));
-  return { doc, facts, model: found?.length ? "Claude with web search" : "QHSE Expert library (rule-based)" };
+  return { doc, facts, model: found?.length ? "QHSE Expert library + Claude search" : "QHSE Expert library (rule-based)" };
 }
 
-// What the live search needs: country, language and the kinds of work.
+// What the live search has to add, or null when the library is enough.
 export function legalSearchRequest(intake = {}) {
   const code = Object.hasOwn(COUNTRY, intake.lr_country) ? intake.lr_country : "other";
-  return { country: code === "other" ? str(intake.lr_country_name, 120) : COUNTRY[code], language: code === "az" ? "Azerbaijani" : LIB[code]?.language || "English", activities: str(intake.lr_activities, 600).split(/\s*[;,]\s*/).filter(k => ACTIVITIES.has(k)) };
+  const country = code === "other" ? str(intake.lr_country_name, 120) : COUNTRY[code];
+  if (!country) return null;
+  const picked = str(intake.lr_activities, 600).split(/\s*[;,]\s*/).filter(k => ACTIVITIES.has(k));
+  const { rows, weak, checked, title } = coverage(code);
+  const named = rows.filter(r => !weak(r) && !notAnAct.test(r[1]));
+  const [d, m, y] = String(checked || "").split(".").map(Number);
+  const stale = !!y && Date.now() - Date.UTC(y, m - 1, d) > MAX_AGE_DAYS * 864e5;
+  const core = stale || named.filter(r => r[0] === null).length < ENOUGH_GENERAL;
+  const activities = stale ? picked : picked.filter(a => !named.some(r => r[0] === a));
+  if (!core && !activities.length) return null;
+  const known = stale ? [] : named.filter(r => r[0] === null || picked.includes(r[0])).map(r => rows === ROWS ? r[title] : r[1]);
+  return { country, language: code === "az" ? "Azerbaijani" : LIB[code]?.language || "English", activities, core, known };
 }

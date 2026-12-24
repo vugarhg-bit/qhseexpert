@@ -1,4 +1,4 @@
-// Toolbox Talk. Free and Standard: built here from the reviewed libraries, no model call. Pro: written by Claude with the same library as the reference.
+// Toolbox Talk. Free and Standard: built here from the reviewed libraries, no model call. Pro: the same library, and Claude only for what the library does not have.
 import { TOOLBOX_LIBRARY_ENC } from "./toolbox-library-data.js";
 import { getMaster, generalControls } from "./library.js";
 import { stopLine, readyLines, emergencyLines, checkPoint, harmLine, GENERAL } from "./toolbox-words.js";
@@ -102,7 +102,9 @@ export async function buildToolbox({ env, intake, planInfo }) {
   if (!doc && !own) return fail("Choose a type of work or a topic.");
   const facts = { work_or_topic: own || doc.topic, topic_only: !!topicId || undefined, site: str(intake.location), project: str(intake.project), reason: TB_REASON[reason], what_happened: reason === "incident" ? str(intake.tb_event, 1500) : "", focus: focus.map(k => TB_FOCUS[k][0]), different_today: today.map(k => TB_TODAY[k][0]), notes: str(intake.tb_notes, 1000) };
   let model = "library", usage = { calls: 0 }, note = "";
-  if (pro) {
+  // Pro: our library first. Claude is called only for what the library does not have.
+  const lacking = own || langKey !== "en" || !doc || !!facts.notes || reason === "incident" || (doc.missing_information || []).some(x => x.startsWith("Our library has no"));
+  if (pro && lacking) {
     const res = await claude(env, doc || { note: "No reference in the library. Use general good practice and be careful." }, facts, TB_LANG[langKey], minutes);
     if (res) {
       const o = res.out, d = doc || base({ ...ctx, title: own });
@@ -114,7 +116,7 @@ export async function buildToolbox({ env, intake, planInfo }) {
       doc = d; model = res.model; usage = res.usage;
     } else if (own || langKey !== "en") return fail("The talk could not be written at the moment. Nothing was counted from your plan. Please try again in a few minutes.", 502);
     else note = "Claude did not answer, so this talk was built from our library.";
-  } else if (own || langKey !== "en") return fail("This service is not available at the moment. Nothing was counted from your plan.", 503);
+  } else if (!pro && (own || langKey !== "en")) return fail("This service is not available at the moment. Nothing was counted from your plan.", 503);
   doc.crew_size = { "10": 10, "20": 20, "30": 30 }[str(intake.tb_crew)] || 10;
   delete doc.work_steps;
   return { doc, model, usage, note };

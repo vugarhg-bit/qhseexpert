@@ -1,4 +1,5 @@
 // Incident investigation report (ISO 45001 10.2), assembled from the client's answers without a model call.
+import { eventFor } from "./events.js";
 // Nothing about the event is invented: what the client did not say is listed as still to be confirmed.
 const str = (v, n = 1500) => String(v ?? "").trim().slice(0, n);
 const lines = v => str(v, 3000).split(/\n+|\s*;\s*/).map(x => x.replace(/^\s*\d+[.)]\s*/, "").trim()).filter(Boolean);
@@ -48,7 +49,14 @@ export function buildIncident({ intake = {} }) {
   if (kind === "injury" && !injury) missing.push("Nature of the injury and treatment given");
   if (!causes.length) missing.push("Causes: choose them after the facts are collected");
   if (RANK.indexOf(actual) >= 3 || RANK.indexOf(potential) >= 4) missing.push("Whether the event must be reported to the authority or the client, and by when");
-  const actions = (causes.length ? causes : ["planning"]).map((k, i) => ({ no: i + 1, action: causes.length ? CAUSES[k][2] : "Define the corrective actions after the causes are confirmed", control_level: causes.length ? CAUSES[k][3] : OPEN, owner: "To be named", due_date: "To be set", how_effectiveness_is_checked: "Site check 30 days after closing: the condition has not returned", status: "Open" }));
+  // The kind of event suggests what to verify and what usually answers it; the client's own causes come first.
+  const event = eventFor(what);
+  const planned = [...causes.map(k => [CAUSES[k][2], CAUSES[k][3]]), ...(event?.actions || [])];
+  if (planned.length < 3) planned.push(...["planning", "supervision", "communication"].filter(k => !causes.includes(k)).slice(0, 3 - planned.length).map(k => [CAUSES[k][2], CAUSES[k][3]]));
+  const verify = [...causes.map(k => CAUSES[k][0]), ...(event?.causes || []).map(c => "To be verified: " + c)];
+  if (verify.length < 2) verify.push(...["planning", "supervision"].filter(k => !causes.includes(k)).map(k => "To be verified: " + CAUSES[k][0]));
+  const areas = [...causes.map(k => CAUSES[k][1]), ...["planning", "supervision", "training"].filter(k => !causes.includes(k)).map(k => CAUSES[k][1])].slice(0, Math.max(3, causes.length));
+  const actions = planned.map(([action, level], i) => ({ no: i + 1, action, control_level: level, owner: "To be named", due_date: "To be set", how_effectiveness_is_checked: "Site check 30 days after closing: the condition has not returned", status: "Open" }));
   const doc = {
     title: "Incident Investigation Report - " + kindName + (where ? " - " + where : ""),
     report_number: str(intake.document_no, 80) || "To be allocated",
@@ -59,9 +67,9 @@ export function buildIncident({ intake = {} }) {
     immediate_actions: done.length ? done : [OPEN],
     timeline: [{ time: when || "", event: "Work before the event: task, permit, people and conditions" }, { time: "", event: "The event" }, { time: "", event: "Response, first aid and making the area safe" }, { time: "", event: "Reporting and preservation of evidence" }],
     evidence_to_collect: [...evidence, "Permit, risk assessment and method statement in force at the time", "Training and competence records of the people involved"],
-    immediate_causes: causes.length ? causes.map(k => CAUSES[k][0]) : [OPEN],
+    immediate_causes: verify,
     why_analysis: [1, 2, 3, 4, 5].map(n => ({ why: "Why " + n, answer: n === 1 ? "" : "" })),
-    root_causes: causes.length ? causes.map(k => ({ area_to_examine: CAUSES[k][1], finding: OPEN })) : [{ area_to_examine: "Planning, competence, supervision, equipment and work area", finding: OPEN }],
+    root_causes: areas.map(area_to_examine => ({ area_to_examine, finding: OPEN })),
     corrective_actions: actions,
     risk_assessment_update: ["Review the risk assessment for this and similar work and record what was changed", "Brief the findings to everyone who does this work"],
     close_out: "The report is closed when every action is complete, its effectiveness is checked and the findings are shared (ISO 45001 clause 10.2).",
