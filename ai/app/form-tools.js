@@ -24,7 +24,7 @@ export function initWorkSearch(input, host, { works, choose }) {
 }
 
 // ---- document library ----
-export const TYPE_LABEL = { risk_assessment: "Risk Assessment / JSA", method_statement: "Method Statement", document_control: "Document Control Register", iso_audit: "ISO Compliance Assistant", document_review: "Document Review", toolbox_talk: "Toolbox Talk", incident_report: "Incident Report", legal_register: "Legal Register", gap_analysis: "Gap Analysis", hse_plan: "HSE Plan", emergency_plan: "Emergency Response Plan" };
+export const TYPE_LABEL = { risk_assessment: "Risk Assessment / JSA", method_statement: "Method Statement", document_control: "Document Control Register", iso_audit: "ISO Compliance Assistant", document_review: "Document Review", toolbox_talk: "Toolbox Talk", incident_report: "Incident Report", legal_register: "Legal Register", gap_analysis: "Gap Analysis", training_matrix: "Training Matrix", hse_plan: "HSE Plan", emergency_plan: "Emergency Response Plan" };
 export const matchDoc = (d, text, type) => { if (type && d.document_type !== type) return false; const t = low([d.title, TYPE_LABEL[d.document_type], d.intake?.project, d.intake?.location, d.intake?.task].join(" ")); return words(text).every(w => t.includes(w)); };
 // api: request function; open(doc): show a document; status(doc): text; removed(id): the open document was deleted.
 export function initLibrary(host, { api, org, open, status, removed }) {
