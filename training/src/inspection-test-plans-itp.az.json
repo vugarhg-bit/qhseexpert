@@ -1,0 +1,1113 @@
+{
+ "slug": "inspection-test-plans-itp",
+ "code": "QE-ITP-01",
+ "title": "Yoxlama və sınaq planları (ITP)",
+ "subtitle": "QA/QC yoxlamalarının planlaşdırılması, aparılması və bağlanması — QA/QC mühəndisləri, müfəttişlər və rəhbərlər üçün kurs",
+ "summary": "QA və QC əsasları, ITP sütunları və qəbul meyarları, saxlama, şahidlik, baxış və müşahidə nöqtələri, ITP-nin təsdiqi, kalibrlənmiş avadanlıq, EN 10204 sertifikatları, NCR, buraxılış və sənəd qovluqları.",
+ "duration": "1 saat 05 dəq",
+ "status": "Approved",
+ "date": "2026-12-05",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 4,
+  "4": 3,
+  "5": 4,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Yoxlama və sınaq planları (ITP)",
+   "sub": "QA/QC yoxlamalarının planlaşdırılması, aparılması və bağlanması",
+   "meta": "QHSE Expert · QE-ITP-01 kursu",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Inspection and test plan table with inspection point columns for each party\"><rect x=\"60\" y=\"80\" width=\"480\" height=\"440\" rx=\"18\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"60\" y=\"80\" width=\"480\" height=\"56\" rx=\"18\" fill=\"#0E2F56\"/><line x1=\"200\" y1=\"136\" x2=\"200\" y2=\"520\" stroke=\"#C9D3DE\" stroke-width=\"4\"/><line x1=\"330\" y1=\"136\" x2=\"330\" y2=\"520\" stroke=\"#C9D3DE\" stroke-width=\"4\"/><line x1=\"410\" y1=\"136\" x2=\"410\" y2=\"520\" stroke=\"#C9D3DE\" stroke-width=\"4\"/><line x1=\"475\" y1=\"136\" x2=\"475\" y2=\"520\" stroke=\"#C9D3DE\" stroke-width=\"4\"/><rect x=\"80\" y=\"160\" width=\"100\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"182\" width=\"70\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"220\" y=\"160\" width=\"90\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><circle cx=\"370\" cy=\"176\" r=\"15\" fill=\"#F5A623\"/><circle cx=\"442\" cy=\"176\" r=\"15\" fill=\"#D64545\"/><circle cx=\"507\" cy=\"176\" r=\"15\" fill=\"#22B38F\"/><rect x=\"80\" y=\"232\" width=\"100\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"254\" width=\"70\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"220\" y=\"232\" width=\"90\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><circle cx=\"370\" cy=\"248\" r=\"15\" fill=\"#22B38F\"/><circle cx=\"442\" cy=\"248\" r=\"15\" fill=\"#F5A623\"/><circle cx=\"507\" cy=\"248\" r=\"15\" fill=\"#22B38F\"/><rect x=\"80\" y=\"304\" width=\"100\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"326\" width=\"70\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"220\" y=\"304\" width=\"90\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><circle cx=\"370\" cy=\"320\" r=\"15\" fill=\"#D64545\"/><circle cx=\"442\" cy=\"320\" r=\"15\" fill=\"#22B38F\"/><circle cx=\"507\" cy=\"320\" r=\"15\" fill=\"#F5A623\"/><rect x=\"80\" y=\"376\" width=\"100\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"398\" width=\"70\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"220\" y=\"376\" width=\"90\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><circle cx=\"370\" cy=\"392\" r=\"15\" fill=\"#22B38F\"/><circle cx=\"442\" cy=\"392\" r=\"15\" fill=\"#22B38F\"/><circle cx=\"507\" cy=\"392\" r=\"15\" fill=\"#F5A623\"/><rect x=\"80\" y=\"448\" width=\"100\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"470\" width=\"70\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"220\" y=\"448\" width=\"90\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><circle cx=\"370\" cy=\"464\" r=\"15\" fill=\"#F5A623\"/><circle cx=\"442\" cy=\"464\" r=\"15\" fill=\"#D64545\"/><circle cx=\"507\" cy=\"464\" r=\"15\" fill=\"#22B38F\"/></svg>",
+   "notes": "Bu kursu müstəqil öyrənirsiniz. O, yoxlama və sınaq planının nəyin, nə vaxt, kim tərəfindən və hansı sübutla yoxlanacağını necə göstərdiyini izah edir. Hər slaydın altındakı izahı oxuyun.\n\nSonda 20 suallıq imtahan var."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə bacaracaqsınız",
+   "items": [
+    "ITP-nin nə olduğunu və layihənin keyfiyyət sistemində yerini izah etmək",
+    "ITP-nin hər sütununu və yoxlama nöqtəsi kodlarını oxumaq",
+    "Saxlama, şahidlik, baxış və müşahidə nöqtələri arasındakı fərqi bilmək",
+    "Spesifikasiyalar, kodlar və müqavilə tələbləri əsasında ITP hazırlamaq",
+    "Yoxlamaları aparmaq: bildirişlər, hesabatlar, kalibrlənmiş avadanlıq, sertifikatlar",
+    "ITP-ləri bağlamaq və təhvil üçün keyfiyyət qeydlərini toplamaq"
+   ],
+   "notes": "Kursdan sonra ITP oxuya, yoxlama nöqtəsi kodlarından istifadə edə, plan hazırlayıb yerinə yetirə və qeydlərlə bağlaya biləcəksiniz."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Keyfiyyətə nəzarətin əsasları və ITP-nin rolu",
+     "5 dəq"
+    ],
+    [
+     "2",
+     "ITP-nin quruluşu",
+     "5 dəq"
+    ],
+    [
+     "3",
+     "Yoxlama nöqtələri: saxlama, şahidlik, baxış",
+     "5 dəq"
+    ],
+    [
+     "4",
+     "ITP-nin hazırlanması və təsdiqi",
+     "5 dəq"
+    ],
+    [
+     "5",
+     "Yoxlamaların aparılması və nəticələrlə iş",
+     "5 dəq"
+    ],
+    [
+     "6",
+     "Qeydlər, bağlama və təhvil",
+     "5 dəq"
+    ],
+    [
+     "—",
+     "Yekun imtahan: 20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Kurs keyfiyyət əsaslarını, planın hissələrini, yoxlama nöqtələrini, hazırlıq və təsdiqi, yoxlamaların aparılmasını və bağlanmasını əhatə edir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Keyfiyyətə nəzarətin əsasları və ITP-nin rolu",
+   "num": "01",
+   "notes": "Əvvəlcə planın işə başlamazdan qabaq niyə lazım olduğuna baxaq."
+  },
+  {
+   "id": "definition",
+   "layout": "statement",
+   "title": "ITP — iş həcmi üzrə bütün yoxlama və sınaqların razılaşdırılmış planıdır",
+   "sub": "O, hər əməliyyatı ardıcıllıqla, onu tənzimləyən sənədi, qəbul meyarlarını, yaradılan qeydi və kimin yoxlamalı, şahidlik etməli və ya baxmalı olduğunu işdən əvvəl göstərir.",
+   "notes": "Onu yoxlamaların xəritəsi kimi düşünün: hər əməliyyatın qaydası, meyarı, qeydi və icraçısı var. Əvvəlcədən razılaşdırıldığı üçün sonradan mübahisənin qarşısını alır.\n\nBir sətir nümunəsi: \"Boru birləşməsinin yığılması, qaynaq proseduruna görə, aralıq və uyğunluq hədd daxilində, yığma hesabatında qeyd, podratçı yoxlayır, sifarişçi şahidlik edir.\" Hər hissə ayrı suala cavab verir."
+  },
+  {
+   "id": "qa-qc",
+   "layout": "cards",
+   "title": "QA və QC — eyni şey deyil",
+   "cards": [
+    [
+     "Keyfiyyətin təminatı",
+     "Tələblərin yerinə yetiriləcəyinə əminlik verən planlı fəaliyyətlər: prosedurlar, auditlər, planlar"
+    ],
+    [
+     "Keyfiyyətə nəzarət",
+     "Məhsulu yoxlayan fəaliyyətlər: yoxlama, sınaq, meyarlara görə ölçmə"
+    ],
+    [
+     "ITP",
+     "İş həcmi üzrə QC fəaliyyətlərini planlaşdıran QA sənədi"
+    ],
+    [
+     "Hər ikisi lazımdır",
+     "Yaxşı QC qüsurları tapır; yaxşı QA onların təkrarlanmasının qarşısını alır"
+    ]
+   ],
+   "notes": "Təminat planlaşdırma və sistemlərlə inam yaradır; nəzarət isə faktiki məhsulu yoxlayır.\n\nSadə sınaq: səhvin baş verməsinə mane olursa, əsasən təminatdır; baş vermiş səhvi tapırsa, nəzarətdir. Layihəyə hər ikisi lazımdır."
+  },
+  {
+   "id": "inspection-test",
+   "layout": "cards",
+   "title": "Yoxlama, sınaq, təsdiqetmə",
+   "cards": [
+    [
+     "Yoxlama",
+     "Müəyyən tələblərə uyğunluğun yoxlanması, məsələn vizual və ölçü yoxlamaları"
+    ],
+    [
+     "Sınaq",
+     "Xarakteristikanın prosedur üzrə müəyyən edilməsi, məsələn təzyiq və ya yük sınağı"
+    ],
+    [
+     "Verifikasiya",
+     "Müəyyən edilmiş tələblərin yerinə yetirildiyinə dair obyektiv sübut"
+    ],
+    [
+     "Validasiya",
+     "Konkret nəzərdə tutulan istifadə üçün tələblərin yerinə yetirildiyinə dair obyektiv sübut"
+    ]
+   ],
+   "notes": "Baxıb ölçmək yoxlamadır, nəticə almaq üçün prosedur yerinə yetirmək sınaqdır, sübutla təsdiqləmək isə verifikasiyadır.\n\nCihazla divar qalınlığının ölçülməsi, hidrostatik təzyiq sınağı və sertifikatların imzalanmış baxışı bu üçünə nümunədir."
+  },
+  {
+   "id": "iso",
+   "layout": "table",
+   "title": "ITP ISO 9001 tələbləri ilə harada kəsişir",
+   "head": [
+    "Bənd",
+    "Nə tələb edir"
+   ],
+   "rows": [
+    [
+     "8.1",
+     "Qəbul meyarları daxil olmaqla əməliyyatları planlaşdırmaq və idarə etmək"
+    ],
+    [
+     "8.5.1",
+     "Müvafiq mərhələlərdə monitorinq və ölçmə"
+    ],
+    [
+     "7.1.5",
+     "Uyğun, kalibrlənmiş və ya yoxlanmış ölçmə resursları"
+    ],
+    [
+     "8.6",
+     "Buraxılışdan əvvəl planlaşdırılmış tədbirlərin yerinə yetirilməsi"
+    ],
+    [
+     "8.7",
+     "Uyğun olmayan nəticələrin idarə edilməsi"
+    ],
+    [
+     "8.6 / 7.5",
+     "Yoxlamaların və buraxılışa kimin icazə verdiyinin sübutunu saxlamaq"
+    ]
+   ],
+   "notes": "Standart əməliyyatları planlaşdırmağı, uyğun mərhələlərdə yoxlamağı, saz cihazlardan istifadəni və qeyd aparmağı tələb edir. Plan bunu bir iş həcmi üçün edir.\n\nAuditor planınızın bir sətrini seçib meyarları, istifadə olunan cihazı və imzalanmış qeydi soruşa bilər. Üçü də tez tapılırsa, sistem işləyir."
+  },
+  {
+   "id": "document-tree",
+   "layout": "cards",
+   "title": "ITP-nin sənədlər iyerarxiyasında yeri",
+   "cards": [
+    [
+     "Müqavilə və spesifikasiyalar",
+     "Sifarişçi tələbləri, kodlar və standartlar, cizgilər"
+    ],
+    [
+     "Layihənin keyfiyyət planı",
+     "Layihənin keyfiyyət tələblərini necə yerinə yetirəcəyi; ISO 10005 təlimat verir"
+    ],
+    [
+     "ITP-lər və prosedurlar",
+     "Nəyin, nə vaxt, kim tərəfindən, hansı meyarlarla yoxlandığı"
+    ],
+    [
+     "Yoxlama siyahıları və hesabatlar",
+     "Hər ITP əməliyyatının yerinə yetirildiyini sübut edən qeydlər"
+    ]
+   ],
+   "notes": "Yuxarıda müqavilə, sonra keyfiyyət planı, sonra planlar və prosedurlar, sonra qeydlər. Aşağı səviyyələr yuxarıdakılara zidd olmamalıdır.\n\nİki sənəd uyğun gəlmirsə, əlverişlisini seçməyin. Sorğu verin və müqavilədə yazılmış üstünlük sırasına əməl edin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Hierarchy of quality documents from contract to inspection records\"><rect x=\"240\" y=\"70\" width=\"120\" height=\"100\" rx=\"14\" fill=\"#0E2F56\"/><rect x=\"180\" y=\"190\" width=\"240\" height=\"100\" rx=\"14\" fill=\"#22B38F\"/><rect x=\"120\" y=\"310\" width=\"360\" height=\"100\" rx=\"14\" fill=\"#F5A623\"/><rect x=\"60\" y=\"430\" width=\"480\" height=\"100\" rx=\"14\" fill=\"#9AA9B8\"/></svg>"
+  },
+  {
+   "id": "parties",
+   "layout": "cards",
+   "title": "Kim iştirak edir",
+   "cards": [
+    [
+     "Podratçı və ya təchizatçı",
+     "İşi görür və öz yoxlamalarını aparır; ITP hazırlayır"
+    ],
+    [
+     "Baş podratçı",
+     "Subpodratçıların ITP-lərinə baxır və öz nöqtələrini əlavə edir"
+    ],
+    [
+     "Sifarişçi",
+     "ITP-ni təsdiq edir, saxlama və şahidlik nöqtələrini seçir"
+    ],
+    [
+     "Üçüncü tərəf",
+     "Tələb olunan yerdə müstəqil müfəttiş, sertifikatlaşdırma və ya səlahiyyətli qurum"
+    ]
+   ],
+   "notes": "Hər tərəf öz yoxlamasını əlavə edə bilər. Kimin təsdiq etdiyini və kimin buraxa biləcəyini bilin.\n\nAd və ya vəzifələri titul səhifəsinə yazın. Bir çox gecikmə buraxılışı kimin imzalaya biləcəyini bilməməkdən yaranır."
+  },
+  {
+   "id": "benefits",
+   "layout": "bullets",
+   "title": "Yaxşı ITP layihəyə nə verir",
+   "items": [
+    "Nəyin və necə yoxlanacağı ilə bağlı hamı əvvəlcədən razılaşır",
+    "Yoxlamalar qüsurlar örtülməzdən əvvəl, düzgün mərhələdə aparılır",
+    "Sifarişçinin iştirakı təsadüfi deyil, planlaşdırılıb",
+    "Təhvil zamanı qeydlər tam və izlənəndir",
+    "Daha az mübahisə, təkrar iş və gecikmə"
+   ],
+   "notes": "Daha az gözlənilməzlik, qüsur gizlənməzdən əvvəl yoxlama, planlaşdırılmış sifarişçi ziyarəti və tam qeydlər.\n\nƏn böyük qənaət səhvi növbəti qatdan əvvəl tutmaqdan gəlir: qaynaqdan əvvəl tapılan yığma səhvi dəqiqələr, izolyasiyadan sonra isə günlər tələb edə bilər."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 1",
+   "q": "ITP keyfiyyətin təminatı, yoxsa keyfiyyətə nəzarət sənədidir?",
+   "a": "O, iş həcmi üzrə QC fəaliyyətlərini (yoxlama və sınaqları) idarə edən QA sənədidir (plan).",
+   "notes": "O plandır, yəni nəzarət fəaliyyətlərini istiqamətləndirən təminatdır."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — ITP-nin quruluşu",
+   "num": "02",
+   "notes": "Bu hissə ITP-nin hissələrini göstərir."
+  },
+  {
+   "id": "header",
+   "layout": "bullets",
+   "title": "ITP-nin başlığı",
+   "items": [
+    "Layihə, müqavilə və reviziya və tarixli ITP nömrəsi",
+    "Əhatə: fənn, sistem, məmulat və ya iş paketi",
+    "Podratçı, subpodratçı və ya təchizatçının adı",
+    "Yoxlama kodlarının (H, W, R, S, I) açarı və mənası",
+    "Təsdiq imzaları və baxış statusu"
+   ],
+   "notes": "Başlıq hansı iş və hansı versiya olduğunu göstərir. Vərəqdən istifadə etməzdən əvvəl onu yoxlayın.\n\nNüsxənizdəki reviziya təsdiq edilmiş reyestrdən fərqlidirsə, dayanın və nəsə imzalamazdan əvvəl düzgününü alın."
+  },
+  {
+   "id": "columns",
+   "layout": "table",
+   "title": "ITP-nin tipik sütunları",
+   "head": [
+    "Sütun",
+    "Məzmunu"
+   ],
+   "rows": [
+    [
+     "Bənd nömrəsi və əməliyyat",
+     "İş ardıcıllığı ilə hər yoxlama addımı"
+    ],
+    [
+     "İstinad sənədi",
+     "Spesifikasiya, kod bəndi, cizgi və ya prosedur"
+    ],
+    [
+     "Qəbul meyarları",
+     "Ölçülə bilən hədlər və ya onları müəyyən edən bənd"
+    ],
+    [
+     "Tezlik / həcm",
+     "Hər vahid, seçmə faizi, hər partiya və ya lot"
+    ],
+    [
+     "Təsdiqedici sənəd",
+     "Hazırlanan yoxlama siyahısı, hesabat və ya sertifikat"
+    ],
+    [
+     "Yoxlama nöqtələri",
+     "Hər tərəf üçün sütun: H, W, R, S və ya I"
+    ]
+   ],
+   "notes": "Bir sətri boydan-boya oxuyun: nə, hansı sənədə görə, nə qəbul ediləndir, hansı qeyd, hansı nöqtə.\n\nBoş xana boşluqdur: qeyd göstərilməyibsə, heç kim hansı sübutu saxlayacağını bilmir; nöqtə kodu yoxdursa, gözləmək lazım olub-olmadığını bilmir."
+  },
+  {
+   "id": "criteria",
+   "layout": "cards",
+   "title": "Qəbul meyarları ölçülə bilən olmalıdır",
+   "cards": [
+    [
+     "Zəif",
+     "Bəndi göstərilməyən \"yaxşı ustalıq\" və ya \"spesifikasiyaya uyğun\""
+    ],
+    [
+     "Daha yaxşı",
+     "Hədləri müəyyən edən kodun və ya spesifikasiyanın dəqiq bəndi"
+    ],
+    [
+     "Ən yaxşı",
+     "Praktik olduqda həddin özü, üstəgəl götürüldüyü bənd"
+    ],
+    [
+     "Kim müəyyən edir",
+     "Meyarlar müfəttişdən deyil, müqavilə, kodlar və layihədən gəlir"
+    ]
+   ],
+   "notes": "Meyar iki müfəttişi eyni cavaba gətirməlidir. Sənədi və bəndi göstərin.\n\nYaxşı yazı nümunəsi: \"quru örtük qalınlığı minimum 250 mikrometr, spesifikasiyanın 7-ci bölməsi\". Hər kəs onu ölçüb eyni cavabı ala bilər."
+  },
+  {
+   "id": "sequence",
+   "layout": "steps",
+   "title": "İstehsal işləri üçün tipik ITP ardıcıllığı",
+   "steps": [
+    [
+     "İşdən əvvəl",
+     "Sənədlərin təsdiqi, materialın qəbulu və sertifikatlar, ixtisaslaşdırılmış prosedurlar və heyət"
+    ],
+    [
+     "İş zamanı",
+     "Yığma, proses daxili yoxlamalar, vizual və ölçü yoxlaması"
+    ],
+    [
+     "Sınaq",
+     "Dağıdıcı olmayan nəzarət, təzyiq və ya funksional sınaqlar"
+    ],
+    [
+     "Yekun",
+     "Örtük, markalama, son yoxlama, buraxılış və sənəd qovluğu"
+    ]
+   ],
+   "notes": "Sətirləri işin görülmə ardıcıllığı ilə düzün ki, hər yoxlama öz vaxtında mümkün olsun.\n\nHər sətir üçün soruşun: bu addımdan sonra əvvəlkini hələ görmək olurmu? Olmursa, onun yoxlaması daha əvvəl, çox vaxt saxlama nöqtəsi ilə olmalıdır."
+  },
+  {
+   "id": "frequency",
+   "layout": "bullets",
+   "title": "Tezlik və həcm",
+   "items": [
+    "100%: hər vahid, məsələn hər tikişin yekun vizual yoxlaması",
+    "Seçmə: spesifikasiyaya görə hər partiyadan göstərilən faiz və ya say",
+    "Partiya üzrə: məsələn hər əritmə və ya partiya üçün material sınaq sertifikatları",
+    "Dövri: məsələn avadanlığın və ya mühit şəraitinin gündəlik yoxlanması",
+    "Həcmi həmişə göstərin; sütunu heç vaxt boş qoymayın"
+   ],
+   "notes": "Nə qədər yoxlandığını yazın. Seçmə üçün müəyyən nisbət və uğursuzluq qaydası lazımdır.\n\nSeçmədə uğursuzluqdan sonra nə olacağını da yazın: bir çox spesifikasiya partiya qəbul edilməzdən əvvəl əlavə vahidlərin sınanmasını tələb edir."
+  },
+  {
+   "id": "examples",
+   "layout": "table",
+   "title": "ITP sətirlərinin nümunələri (şərti)",
+   "head": [
+    "Fəaliyyət",
+    "Təsdiqedici sənəd"
+   ],
+   "rows": [
+    [
+     "Materialın qəbulu",
+     "Qəbul hesabatı və zavod sertifikatı"
+    ],
+    [
+     "Qaynaqçının ixtisaslaşdırılması",
+     "Qaynaqçıların ixtisas qeydləri"
+    ],
+    [
+     "Qaynağın vizual yoxlaması",
+     "Vizual yoxlama hesabatı"
+    ],
+    [
+     "Beton tökülməsi",
+     "Tökmədən əvvəlki yoxlama siyahısı və sınaq nəticələri"
+    ],
+    [
+     "Təzyiq sınağı",
+     "Sınaq qeydi və kalibrlənmiş manometrin sertifikatı"
+    ],
+    [
+     "Son yoxlama",
+     "Tərəflərin imzaladığı buraxılış qeydi"
+    ]
+   ],
+   "notes": "Bunlar nümunədir; sizin kod və meyarlarınız müqavilənizdən gəlir.\n\nTanış bir tapşırıq üçün bir sətir yazaraq məşq edin: fəaliyyət, sənəd, meyar, həcm, qeyd və nöqtə."
+  },
+  {
+   "id": "revisions",
+   "layout": "bullets",
+   "title": "ITP-nin sənəd nəzarəti",
+   "items": [
+    "Hər ITP-nin nömrəsi, reviziyası və təsdiq statusu var",
+    "Sahədə yalnız son təsdiq edilmiş reviziya istifadə olunur",
+    "Dəyişikliklərə ilkin sənədi təsdiq edən tərəflər baxır və təsdiq edir",
+    "Əvəz olunmuş nüsxələr yığılır və ya aydın işarələnir",
+    "Yoxlama qeydləri ITP nömrəsinə və reviziyasına istinad edir"
+   ],
+   "notes": "Cizgi və ya kodlardakı dəyişikliklər planı dəyişə bilər. Yalnız təsdiq edilmiş reviziya istifadə olunur.\n\nSadə reyestr aparın: nömrə, reviziya, tarix və status. Hər növbənin əvvəlində briqadir hansı reviziyanın qüvvədə olduğunu bilməlidir."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 2",
+   "q": "ITP sətrində yazılıb: \"Qaynağın vizual yoxlaması — qəbul: yaxşı ustalıq\". Səhv nədir?",
+   "a": "Meyar ölçülə bilən deyil. Qəbul hədlərini müəyyən edən kod və ya spesifikasiya bəndinə istinad edin.",
+   "notes": "Ölçülə bilən hədd yoxdur. Qəbul və ya rəddi müəyyən edən bəndi və ya qiyməti əlavə edin."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Yoxlama nöqtələri: saxlama, şahidlik, baxış",
+   "num": "03",
+   "notes": "Kodlar işin davam edib-edə bilməyəcəyini müəyyən edir."
+  },
+  {
+   "id": "codes",
+   "layout": "table",
+   "title": "Geniş yayılmış yoxlama nöqtəsi kodları",
+   "head": [
+    "Kod",
+    "Mənası (adətən)"
+   ],
+   "rows": [
+    [
+     "H — Saxlama",
+     "Tərəf yoxlayana və ya yazılı buraxana qədər iş dayanır"
+    ],
+    [
+     "W — Şahidlik",
+     "Tərəfə xəbər verilir və o iştirak edə bilər; gəlməsə, iş davam edə bilər"
+    ],
+    [
+     "R — Baxış",
+     "Tərəf qeydlərə və ya sənədlərə baxır"
+    ],
+    [
+     "S — Müşahidə",
+     "Tərəf rəsmi bildiriş olmadan təsadüfi nəzarət edir"
+    ],
+    [
+     "I — Yoxlama",
+     "Tərəf yoxlamanı özü aparır (adətən podratçı)"
+    ]
+   ],
+   "notes": "Bu hərfləri öyrənin və açara baxın, çünki şirkətlərdə fərqlənə bilər.\n\nBəzi şirkətlər müşahidə üçün S, yoxlama üçün I kimi hərflərdən istifadə edir. Həmin layihədə hər hərfin mənasını plandakı açar müəyyən edir."
+  },
+  {
+   "id": "hold",
+   "layout": "cards",
+   "title": "Saxlama nöqtələri",
+   "cards": [
+    [
+     "Məcburi dayanma",
+     "Buraxılış olmadan saxlama nöqtəsindən sonrakı iş davam edə bilməz"
+    ],
+    [
+     "Nə vaxt istifadə olunur",
+     "Yoxlamanı gizlədəcək və ya mümkünsüz edəcək işdən əvvəl və ya kritik sınaqlar üçün"
+    ],
+    [
+     "Buraxılış",
+     "Səlahiyyətli tərəfin hesabatda qeyd edilmiş yazılı buraxılışı"
+    ],
+    [
+     "Qənaətlə istifadə edin",
+     "Həddən çox saxlama nöqtəsi işi gecikdirir; kritik olanları seçin"
+    ]
+   ],
+   "notes": "Yazılı buraxılışa qədər heç nə davam etmir. Adətən nəsə işi örtməzdən əvvəl və ya təkrarlana bilməyən işlərdə.\n\nMüfəttiş gələ bilmirsə, iş gözləyir; müqavilə bu yolla yazılı təsdiqə icazə vermirsə, telefonla buraxılmır.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Stop sign: work may not pass a hold point until it is released\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><path d=\"M230 120 h140 l100 100 v140 l-100 100 h-140 l-100 -100 v-140 z\" fill=\"#D64545\"/><rect x=\"245\" y=\"260\" width=\"110\" height=\"40\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"292\" y=\"470\" width=\"16\" height=\"70\" fill=\"#9AA9B8\"/></svg>"
+  },
+  {
+   "id": "witness",
+   "layout": "cards",
+   "title": "Şahidlik nöqtələri",
+   "cards": [
+    [
+     "Xəbər verilir",
+     "Tərəf tarix, vaxt və yer barədə əvvəlcədən bildiriş alır"
+    ],
+    [
+     "İştirak və ya imtina",
+     "Tərəf iştirak edir və ya yazılı imtina edir"
+    ],
+    [
+     "Gəlməsə",
+     "İş müqavilənin icazə verdiyi qaydada davam edə bilər; nəticələr yenə qeyd olunur"
+    ],
+    [
+     "Qeydlər",
+     "Hesabat kimin şahidlik etdiyini və ya imtina edildiyini göstərir"
+    ]
+   ],
+   "notes": "Tərəf dəvət edilir. Gəlməsə, iş adətən davam edir və nəticə qeyd olunur.\n\nDəvəti və verdiyiniz vaxtı saxlayın. Bu qeyd tərəfin iştirak imkanı olduğunu göstərir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Client inspector witnessing a test on a fabricated spool\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"250\" y=\"380\" width=\"300\" height=\"70\" rx=\"35\" fill=\"#9AA9B8\"/><ellipse cx=\"250\" cy=\"415\" rx=\"16\" ry=\"35\" fill=\"#081B33\"/><rect x=\"395\" y=\"370\" width=\"10\" height=\"90\" fill=\"#F5A623\"/><g transform=\"translate(130,540) scale(2.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(330,540) scale(1.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"400\" y=\"60\" width=\"170\" height=\"200\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"420\" y=\"82\" width=\"93.50000000000001\" height=\"18\" rx=\"9\" fill=\"#22B38F\"/><rect x=\"420\" y=\"120.0\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#F5A623\"/><rect x=\"450\" y=\"124.0\" width=\"90\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"420\" y=\"142.0\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#22B38F\"/><rect x=\"450\" y=\"146.0\" width=\"60\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"420\" y=\"164.0\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#22B38F\"/><rect x=\"450\" y=\"168.0\" width=\"30\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"420\" y=\"186.0\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#F5A623\"/><rect x=\"450\" y=\"190.0\" width=\"90\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"420\" y=\"208.0\" width=\"18\" height=\"18\" rx=\"4\" fill=\"#22B38F\"/><rect x=\"450\" y=\"212.0\" width=\"60\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/></svg>"
+  },
+  {
+   "id": "review",
+   "layout": "bullets",
+   "title": "Baxış və müşahidə nöqtələri",
+   "items": [
+    "Baxış: sənədlər yoxlanılır — sertifikatlar, prosedurlar, sınaq nəticələri",
+    "Baxış tərəfin sahədə olmasını tələb etmir, amma qeydə alınmalıdır",
+    "Müşahidə: tərəf işi izləmək üçün istənilən vaxt gələ bilər",
+    "Müşahidə nəticələri də digərləri kimi qeyd edilib izlənir",
+    "Heç biri podratçının öz yoxlamasını əvəz etmir"
+   ],
+   "notes": "Baxış sənədlərin yoxlanması, müşahidə isə xəbərsiz ziyarətdir.\n\nBaxış sətirləri də tamamlanmaya mane olur: sertifikat qəbul edilməyibsə, qovluq bitməyib."
+  },
+  {
+   "id": "choose-points",
+   "layout": "cards",
+   "title": "Sifarişçi saxlama və şahidlik nöqtələrini necə seçir",
+   "cards": [
+    [
+     "Kritiklik",
+     "Təhlükəsizlik və ya bütövlük üçün kritik məmulat və əməliyyatlar"
+    ],
+    [
+     "Sonra yoxlamaq olmur",
+     "Geri doldurma, beton tökmə, örtük, izolyasiya və ya bağlamadan əvvəl"
+    ],
+    [
+     "İlk dəfə olan",
+     "İlk məmulat, ilk tikiş, ilk tökmə, prosedur ixtisaslaşdırması"
+    ],
+    [
+     "İcra tarixçəsi",
+     "Təchizatçının tarixçəsi, əvvəlki uyğunsuzluqlar və audit nəticələri"
+    ]
+   ],
+   "notes": "Səhvin ciddi olacağı və ya sonra tapılmayacağı yerlərdə saxlama qoyun.\n\nHəddən çox saxlama işi ləngidir və adamları onları saya salmamağa aparır. Yalnız həqiqətən ehtiyacı olan bir neçə addımda saxlayın."
+  },
+  {
+   "id": "notification",
+   "layout": "steps",
+   "title": "Yoxlama barədə bildiriş",
+   "steps": [
+    [
+     "Sorğu",
+     "Podratçı ITP sətri və yeri göstərilən yoxlama sorğusu göndərir"
+    ],
+    [
+     "Əvvəlcədən müddət",
+     "Müqavilədə və ya ITP-də göstərilən bildiriş müddəti daxilində göndərilir"
+    ],
+    [
+     "Təsdiq",
+     "Tərəf iştirakını təsdiq edir və ya yazılı imtina edir"
+    ],
+    [
+     "Yoxlamaq və imzalamaq",
+     "Yoxlama aparılıb, hesabat imzalanıb, nəticə qeyd olunub"
+    ]
+   ],
+   "notes": "Yazılı, vaxtında və düzgün şəxsə dəvət göndərin və sübutu saxlayın.\n\nNümunə: müqavilə 48 saat əvvəl bildiriş tələb edə bilər. Elə həmin səhər göndərilən sorğu sifarişçiyə imtina üçün əsas verir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Notification, inspection and release in sequence\"><rect x=\"40\" y=\"230\" width=\"150\" height=\"140\" rx=\"22\" fill=\"#0E2F56\"/><path d=\"M195 300 H220\" stroke=\"#081B33\" stroke-width=\"10\"/><path d=\"M220 285 l18 15 l-18 15 z\" fill=\"#081B33\"/><rect x=\"225\" y=\"230\" width=\"150\" height=\"140\" rx=\"22\" fill=\"#F5A623\"/><path d=\"M380 300 H405\" stroke=\"#081B33\" stroke-width=\"10\"/><path d=\"M405 285 l18 15 l-18 15 z\" fill=\"#081B33\"/><rect x=\"410\" y=\"230\" width=\"150\" height=\"140\" rx=\"22\" fill=\"#22B38F\"/><rect x=\"70\" y=\"255\" width=\"90\" height=\"90\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"90\" y=\"277\" width=\"49.50000000000001\" height=\"18\" rx=\"9\" fill=\"#FFFFFF\"/><rect x=\"90\" y=\"319.0\" width=\"50\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"319.0\" width=\"20\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><circle cx=\"300\" cy=\"300\" r=\"40\" fill=\"#FFFFFF\"/><path d=\"M300 275 v30 l18 10\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\"/><path d=\"M455 300 l18 18 l36 -40\" stroke=\"#FFFFFF\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "hold-breach",
+   "layout": "statement",
+   "title": "Buraxılışsız saxlama nöqtəsini keçmək uyğunsuzluqdur",
+   "sub": "İşin açılması, yenidən sınanması və ya podratçının hesabına sökülməsi tələb oluna bilər. Məlumat verin, NCR açın və bərpanı sifarişçi ilə razılaşdırın.",
+   "notes": "Saxlama nöqtəsini keçmək ciddi uyğunsuzluqdur və sökmə tələb edə bilər.\n\nBu barədə açıq olun. Keçilmiş saxlama nöqtəsini gizlətməyə çalışmaq keyfiyyət problemini etimad probleminə çevirir."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 3",
+   "q": "Sifarişçiyə şahidlik nöqtəsi barədə lazımi qaydada xəbər verilib, amma gəlməyib. İş davam edə bilərmi?",
+   "a": "Müqavilə icazə verirsə, adətən bəli: podratçı davam edir, nəticəni yazır və iştirak etməməsini qeyd edir. Saxlama nöqtəsi isə yazılı buraxılış tələb edərdi.",
+   "notes": "Müqavilə icazə verirsə, adətən bəli, gəlməməsi qeyd edilməklə."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — ITP-nin hazırlanması və təsdiqi",
+   "num": "04",
+   "notes": "Yaxşı plan işdən əvvəl müqavilə əsasında qurulur."
+  },
+  {
+   "id": "inputs",
+   "layout": "cards",
+   "title": "ITP üçün ilkin məlumatlar",
+   "cards": [
+    [
+     "Müqavilə",
+     "Həcm, keyfiyyət tələbləri, yoxlama və sertifikatlaşdırma bəndləri"
+    ],
+    [
+     "Kodlar və standartlar",
+     "Spesifikasiyada göstərilən layihə və tikinti kodları"
+    ],
+    [
+     "Layihə",
+     "Cizgilər, texniki vərəqlər və təsdiq edilmiş təchizatçı sənədləri"
+    ],
+    [
+     "Prosedurlar",
+     "İstinad ediləcək iş, qaynaq, NDT və sınaq prosedurları"
+    ]
+   ],
+   "notes": "Müqavilə, kodlar, cizgilər və prosedurları toplayın; çatışmayan məlumat zəif plan deməkdir.\n\nSpesifikasiyanı bölmə-bölmə oxuyun və sübut tələb edən hər \"-malıdır\"ı işarələyin. Hər biri sətir namizədidir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Material inspection certificate with a seal\"><rect x=\"110\" y=\"70\" width=\"340\" height=\"440\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"130\" y=\"92\" width=\"187.00000000000003\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"130\" y=\"134.0\" width=\"300\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"172.88888888888889\" width=\"270\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"211.77777777777777\" width=\"240\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"250.66666666666666\" width=\"300\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"289.55555555555554\" width=\"270\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"328.44444444444446\" width=\"240\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"367.3333333333333\" width=\"300\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"406.2222222222222\" width=\"270\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"445.1111111111111\" width=\"240\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><circle cx=\"400\" cy=\"450\" r=\"62\" fill=\"#F5A623\"/><circle cx=\"400\" cy=\"450\" r=\"40\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"8\"/><path d=\"M370 505 l-12 70 l42 -22 l42 22 l-12 -70\" fill=\"#F5A623\"/></svg>"
+  },
+  {
+   "id": "prepare",
+   "layout": "steps",
+   "title": "ITP-nin hazırlanması",
+   "steps": [
+    [
+     "Hissələrə bölmək",
+     "Hər əməliyyatı görülmə ardıcıllığı ilə yazın"
+    ],
+    [
+     "Müəyyənləşdirmək",
+     "Hər sətrə istinad, meyar, həcm və qeyd əlavə edin"
+    ],
+    [
+     "Nöqtə təklif etmək",
+     "Podratçının öz QC-si üçün yoxlama nöqtələri təklif edin"
+    ],
+    [
+     "Yenidən baxış",
+     "QA/QC və məsul mühəndisin daxili baxışı"
+    ]
+   ],
+   "notes": "Mərhələləri yazın, qayda və qeydləri əlavə edin, nöqtə təklif edin və müqavilə ilə tutuşdurun.\n\nİşi usta ilə birlikdə addım-addım keçin. Praktik ardıcıllıq çox vaxt spesifikasiyadakından fərqlənir."
+  },
+  {
+   "id": "approval",
+   "layout": "bullets",
+   "title": "Baxış və təsdiq",
+   "items": [
+    "Baxış üçün baş podratçıya və ya sifarişçiyə təqdim edilir",
+    "Sifarişçi saxlama və şahidlik nöqtələrini əlavə edir və ya dəyişir",
+    "Qeydlər həll olunur və ITP yenidən buraxılır",
+    "Əlaqəli iş başlamazdan əvvəl ITP təsdiqlənir",
+    "Qaydalar tələb edən yerdə üçüncü tərəf və ya orqan nöqtələri əlavə edilir"
+   ],
+   "notes": "Qeydlər həll olunur və təsdiq edilmiş versiya istifadə olunur. İş təsdiqi gözləyir.\n\nQeyd vərəqini saxlayın: sifarişçinin hər iradına necə cavab verildiyini göstərir."
+  },
+  {
+   "id": "mistakes",
+   "layout": "cards",
+   "title": "ITP-nin tipik zəif cəhətləri",
+   "cards": [
+    [
+     "Ümumi",
+     "Başqa layihədən köçürülüb; səhv kodlar və meyarlar"
+    ],
+    [
+     "Boşluqlar",
+     "Materialın qəbulu və ya son yoxlama kimi addımlar yoxdur"
+    ],
+    [
+     "Qeyri-müəyyən",
+     "Qəbul meyarı və ya həcm göstərilməyib"
+    ],
+    [
+     "Həddən çox saxlama",
+     "Adi addımlardakı saxlamalar dəyər vermədən işi gecikdirir"
+    ]
+   ],
+   "notes": "Köçürülmüş, natamam, qeyri-müəyyən və ya həddən yüklənmiş planlar adi problemlərdir.\n\nTəqdim etməzdən əvvəl soruşun: yeni müfəttiş məndən heç nə soruşmadan bu plandan istifadə edə bilərmi? Edə bilmirsə, təfərrüat əlavə edin."
+  },
+  {
+   "id": "subcontract",
+   "layout": "bullets",
+   "title": "Təchizatçı və subpodratçı ITP-ləri",
+   "items": [
+    "ITP-ni satınalma sifarişində və ya subpodrat müqaviləsində tələb edin",
+    "İstehsal başlamazdan əvvəl onları spesifikasiya ilə yoxlayın",
+    "Təchizatçının ITP-sində öz saxlama və şahidlik nöqtələrinizi işarələyin",
+    "Göstərilən yerdə zavod qəbul sınaqlarını (FAT) daxil edin",
+    "Alt təchizatçıların da əhatə olunduğunu yoxlayın"
+   ],
+   "notes": "Planı sifarişdə tələb edin ki, iş başladıqdan sonra gəlməsin.\n\nZavod yoxlamaları qüsuru sahəyə daşınmazdan əvvəl, düzəltmək ucuz ikən tapmaq üçün ən yaxşı imkandır."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 4",
+   "q": "Subpodratçı ITP-si hələ \"baxışda\" ikən boru istehsalına başlamaq istəyir. Nə edirsiniz?",
+   "a": "Müqaviləyə əməl edin: adətən ITP iş başlamazdan əvvəl təsdiq edilməlidir. Qeydləri tez həll etmək üçün məsələni yuxarı qaldırın.",
+   "notes": "Müqaviləyə əməl edin: adətən əvvəlcə təsdiq gəlir. Gecikməni yuxarıya bildirin."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Yoxlamaların aparılması və nəticələrlə iş",
+   "num": "05",
+   "notes": "İndi yoxlamanı düzgün aparın və dürüst qeyd edin."
+  },
+  {
+   "id": "before-insp",
+   "layout": "bullets",
+   "title": "Yoxlamadan əvvəl",
+   "items": [
+    "Son təsdiq edilmiş ITP, cizgi və prosedur reviziyasını yoxlayın",
+    "Əvvəlki addımların və saxlama nöqtələrinin buraxıldığını təsdiq edin",
+    "Yoxlama siyahısını və ölçmə avadanlığını hazırlayın",
+    "Yoxlama üçün girişi, işıqlandırmanı və təhlükəsizlik icazələrini təsdiq edin",
+    "Tərəflərə xəbər verildiyini təsdiq edin"
+   ],
+   "notes": "Getməzdən əvvəl reviziyanı, əvvəlki buraxılışları, avadanlığı və girişi yoxlayın.\n\nCizgisiz və ya səhv şablonla gəlmək hamının vaxtını aparır və tələsik, zəif yoxlamaya səbəb ola bilər."
+  },
+  {
+   "id": "measuring",
+   "layout": "cards",
+   "title": "Ölçmə və sınaq avadanlığı",
+   "cards": [
+    [
+     "Kalibrlənmiş",
+     "İzlənən etalonlarla müəyyən aralıqlarda kalibrlənir və ya yoxlanılır"
+    ],
+    [
+     "İdentifikasiya edilmiş",
+     "Unikal nömrə və kalibrləmə statusunu göstərən etiket"
+    ],
+    [
+     "Qorunan",
+     "Tənzimləmədən, zədədən və korlanmadan mühafizə olunur"
+    ],
+    [
+     "Kalibrləmə vaxtı keçib",
+     "Əvvəlki nəticələrin hələ etibarlı olub-olmadığını qiymətləndirin; deyilsə, tədbir görün"
+    ]
+   ],
+   "notes": "Kalibrlənməmiş cihaz heç kimin inana bilməyəcəyi nəticələr verir.\n\nHesabatda cihazın nömrəsini yazın. Cihaz sonradan kalibrləmədən keçməsə, təsirlənən məmulatları tapa bilərsiniz.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pressure gauge with a valid calibration label\"><circle cx=\"300\" cy=\"270\" r=\"190\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"22\"/><line x1=\"170.1\" y1=\"345.0\" x2=\"151.0\" y2=\"356.0\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"150.8\" y1=\"285.7\" x2=\"128.9\" y2=\"288.0\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"157.3\" y1=\"223.6\" x2=\"136.4\" y2=\"216.8\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"188.5\" y1=\"169.6\" x2=\"172.2\" y2=\"154.9\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"239.0\" y1=\"133.0\" x2=\"230.0\" y2=\"112.9\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"300.0\" y1=\"120.0\" x2=\"300.0\" y2=\"98.0\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"361.0\" y1=\"133.0\" x2=\"370.0\" y2=\"112.9\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"411.5\" y1=\"169.6\" x2=\"427.8\" y2=\"154.9\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"442.7\" y1=\"223.6\" x2=\"463.6\" y2=\"216.8\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"449.2\" y1=\"285.7\" x2=\"471.1\" y2=\"288.0\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><line x1=\"429.9\" y1=\"345.0\" x2=\"449.0\" y2=\"356.0\" stroke=\"#081B33\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M300 270 L400 170\" stroke=\"#D64545\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"300\" cy=\"270\" r=\"20\" fill=\"#081B33\"/><rect x=\"270\" y=\"460\" width=\"60\" height=\"70\" fill=\"#9AA9B8\"/><rect x=\"230\" y=\"520\" width=\"140\" height=\"30\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"400\" y=\"380\" width=\"140\" height=\"70\" rx=\"10\" fill=\"#22B38F\"/><path d=\"M430 415 l20 20 l40 -40\" stroke=\"#FFFFFF\" stroke-width=\"10\" fill=\"none\"/></svg>"
+  },
+  {
+   "id": "certificates",
+   "layout": "table",
+   "title": "EN 10204 material yoxlama sənədləri",
+   "head": [
+    "Tip",
+    "Sənəd və təsdiqləyən"
+   ],
+   "rows": [
+    [
+     "2.1",
+     "Uyğunluq bəyannaməsi; sınaq nəticəsi yoxdur; istehsalçı"
+    ],
+    [
+     "2.2",
+     "Sınaq hesabatı; qeyri-spesifik yoxlama nəticələri; istehsalçı"
+    ],
+    [
+     "3.1",
+     "Yoxlama sertifikatı; spesifik; müstəqil müfəttiş"
+    ],
+    [
+     "3.2",
+     "3.1 kimi, üstəgəl alıcının və ya rəsmi müfəttiş"
+    ]
+   ],
+   "notes": "Dörd tip kimin təsdiq etdiyi və nəyin göstərildiyi ilə fərqlənir. Hansının tələb olunduğunu müqavilə göstərir.\n\nSertifikatdakı əritmə və ya partiya nömrəsinin materialın üzərindəki markalanmaya uyğunluğunu yoxlayın. Bağlana bilməyən sertifikat heç nəyi sübut etmir."
+  },
+  {
+   "id": "visual",
+   "layout": "bullets",
+   "title": "Yoxlama zamanı",
+   "items": [
+    "Şəxsi zövqə görə deyil, göstərilən meyarlara görə yoxlayın",
+    "Yalnız \"OK\" deyil, faktiki qiymətləri ölçüb yazın",
+    "İdentifikasiya və izlənmə işarələrini yoxlayın",
+    "İstifadə olunan avadanlığı və kalibrləmə statusunu yazın",
+    "Kənarlaşmaları dərhal qeyd edin və məsul şəxsə bildirin"
+   ],
+   "notes": "Meyarlara görə qiymətləndirin, real qiymətləri yazın və məmulatı göstərin.\n\n\"6,2 mm, tələb 6 mm\" yazmaq \"OK\"-dan güclüdür: yoxlamaq olur və ehtiyat görünür.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Visual inspection of a weld with a magnifier\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"400\" width=\"480\" height=\"60\" rx=\"10\" fill=\"#9AA9B8\"/><rect x=\"290\" y=\"400\" width=\"24\" height=\"60\" fill=\"#081B33\" opacity=\".6\"/><circle cx=\"300\" cy=\"250\" r=\"110\" fill=\"#F3F6F9\" stroke=\"#0E2F56\" stroke-width=\"22\"/><path d=\"M290 190 q20 30 0 60 q-20 30 0 60\" stroke=\"#081B33\" stroke-width=\"12\" fill=\"none\"/><path d=\"M380 330 L470 400\" stroke=\"#0E2F56\" stroke-width=\"30\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "report",
+   "layout": "cards",
+   "title": "Yaxşı yoxlama hesabatı",
+   "cards": [
+    [
+     "İdentifikasiya",
+     "ITP nömrəsi və sətri, məmulat, yer, cizgi reviziyası"
+    ],
+    [
+     "Nəticələr",
+     "Meyarlarla müqayisədə faktiki ölçmələr və müşahidələr"
+    ],
+    [
+     "Qərar",
+     "Qəbul edildi, rədd edildi və ya qeydlərlə qəbul edildi"
+    ],
+    [
+     "İmzalar",
+     "Müfəttiş və şahidlər tarixlə; və ya imtina qeydi"
+    ]
+   ],
+   "notes": "Yaxşı hesabat yad adama nəyin, harada, nəyə qarşı və hansı nəticə ilə yoxlandığını göstərir.\n\nOnu yoxlama zamanı, məmulatın yanında doldurun. Günlər sonra yaddaşdan yazılan hesabatlar çox vaxt səhv olur."
+  },
+  {
+   "id": "nonconform",
+   "layout": "steps",
+   "title": "Nəticə uyğun olmadıqda",
+   "steps": [
+    [
+     "Müəyyən etmək və ayırmaq",
+     "Məmulatı işarələyin; növbəti mərhələyə keçməsinə mane olun"
+    ],
+    [
+     "Məlumat vermək",
+     "Uyğunsuzluq hesabatı (NCR) açın"
+    ],
+    [
+     "Qərar vermək",
+     "Səlahiyyətli tərəfin qərarı ilə təmir, yenidən emal, rədd və ya güzəşt"
+    ],
+    [
+     "Təkrar yoxlamaq",
+     "Düzəldilmiş məmulatı ilkin meyarlarla yoxlayın"
+    ]
+   ],
+   "notes": "İşarələyin, dayandırın, bildirin, qərar verin, yenidən yoxlayın. Səssizcə təmir etməyin.\n\nNövbəti növbə səhvən istifadə etməsin deyə məmulata birka asın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Nonconformance report and a quarantined item\"><rect x=\"70\" y=\"80\" width=\"280\" height=\"400\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"90\" y=\"102\" width=\"154.0\" height=\"18\" rx=\"9\" fill=\"#D64545\"/><rect x=\"90\" y=\"144.0\" width=\"240\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"188.28571428571428\" width=\"210\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"232.57142857142856\" width=\"180\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"276.8571428571429\" width=\"240\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"321.1428571428571\" width=\"210\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"365.42857142857144\" width=\"180\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"409.7142857142857\" width=\"240\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"380\" y=\"300\" width=\"160\" height=\"200\" rx=\"14\" fill=\"#9AA9B8\"/><rect x=\"380\" y=\"300\" width=\"160\" height=\"44\" rx=\"14\" fill=\"#D64545\"/><path d=\"M420 380 l80 80 M500 380 l-80 80\" stroke=\"#FFFFFF\" stroke-width=\"14\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "release",
+   "layout": "statement",
+   "title": "Yalnız bütün planlaşdırılmış yoxlamalar tamamlanıb qəbul edildikdə buraxın",
+   "sub": "Açıq ITP sətirləri, buraxılmamış saxlama nöqtələri və ya açıq NCR-ləri olan məmulat, səlahiyyətli tərəflər yazılı icazə verməyibsə, növbəti mərhələyə və ya daşınmaya hazır deyil.",
+   "notes": "Sətirlər, saxlamalar və ya hesabatlar açıq ikən məmulatı irəli buraxmayın.\n\nTez yola salmaq təzyiqi geniş yayılıb. Açıq bəndlər göstərilməklə yazılı buraxılış yalnız səlahiyyətli tərəflər qəbul edərsə mümkündür."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 5",
+   "q": "Ölçü yoxlaması zamanı ştangenpərgarın kalibrləmə vaxtının keçən ay bitdiyini gördünüz. Nə edirsiniz?",
+   "a": "İstifadəni dayandırın, ayrıca saxlayın, məlumat verin və son etibarlı kalibrləmədən sonra ölçülən nəticələrin hələ etibarlı olub-olmadığını qiymətləndirin.",
+   "notes": "İstifadəni dayandırın, bildirin və hansı əvvəlki nəticələrə təsir etdiyini yoxlayın."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Qeydlər, bağlama və təhvil",
+   "num": "06",
+   "notes": "Plan yalnız qeydlər tam olduqda bağlanır."
+  },
+  {
+   "id": "closeout",
+   "layout": "bullets",
+   "title": "ITP-nin bağlanması",
+   "items": [
+    "Hər sətir təsdiqedici sənədlə imzalanıb",
+    "Bütün saxlama nöqtələri buraxılıb, şahidlik nöqtələrində iştirak və ya imtina var",
+    "Bütün NCR-lər bağlanıb və ya rəsmi qəbul edilib",
+    "Nöqsan siyahısının bəndləri aradan qaldırılıb və ya razılaşdırılıb",
+    "Yekun ITP bütün tərəflərcə imzalanıb"
+   ],
+   "notes": "Hər sətir imzalanıb, hər saxlama buraxılıb, hər hesabat bağlanıb.\n\nSona bir neçə həftə qalmış planı sətir-sətir keçin, işi görən adamlar hələ sahədə ikən."
+  },
+  {
+   "id": "dossier",
+   "layout": "cards",
+   "title": "Keyfiyyət qovluğu",
+   "cards": [
+    [
+     "İndeks",
+     "Qeydlərin indeksi kimi imzalanmış ITP"
+    ],
+    [
+     "Sertifikatlar",
+     "Material sertifikatları, kalibrləmə və sınaq sertifikatları"
+    ],
+    [
+     "Hesabatlar",
+     "Yoxlama, NDT və sınaq hesabatları, bağlanmış NCR-lər"
+    ],
+    [
+     "İcra sənədləri",
+     "İcra cizgiləri və istifadə olunmuş ixtisaslaşdırılmış prosedurlar"
+    ]
+   ],
+   "notes": "Qovluq sifarişçiyə verilən sübutdur. Onu sonda deyil, iş boyu toplayın.\n\nİndeksi sifarişçi ilə erkən razılaşdırın. Təhvildə tapılmayan sənədlər ödənişi gecikdirə bilər.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Quality dossier binders for handover\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"200\" width=\"72\" height=\"340\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"104\" y=\"240\" width=\"44\" height=\"60\" rx=\"4\" fill=\"#FFFFFF\" opacity=\".85\"/><circle cx=\"126\" cy=\"480\" r=\"10\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"175\" y=\"220\" width=\"72\" height=\"320\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"189\" y=\"260\" width=\"44\" height=\"60\" rx=\"4\" fill=\"#FFFFFF\" opacity=\".85\"/><circle cx=\"211\" cy=\"480\" r=\"10\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"260\" y=\"200\" width=\"72\" height=\"340\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"274\" y=\"240\" width=\"44\" height=\"60\" rx=\"4\" fill=\"#FFFFFF\" opacity=\".85\"/><circle cx=\"296\" cy=\"480\" r=\"10\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"345\" y=\"220\" width=\"72\" height=\"320\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"359\" y=\"260\" width=\"44\" height=\"60\" rx=\"4\" fill=\"#FFFFFF\" opacity=\".85\"/><circle cx=\"381\" cy=\"480\" r=\"10\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"430\" y=\"200\" width=\"72\" height=\"340\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"444\" y=\"240\" width=\"44\" height=\"60\" rx=\"4\" fill=\"#FFFFFF\" opacity=\".85\"/><circle cx=\"466\" cy=\"480\" r=\"10\" fill=\"#FFFFFF\" opacity=\".85\"/></svg>"
+  },
+  {
+   "id": "traceability",
+   "layout": "bullets",
+   "title": "İzlənmə",
+   "items": [
+    "Hər məmulatı material sertifikatı, əritmə və ya partiya nömrəsi ilə əlaqələndirin",
+    "Hər tikişi və ya birləşməni qaynaqçı, prosedur və yoxlama hesabatı ilə əlaqələndirin",
+    "Hər sınağı istifadə olunan kalibrlənmiş avadanlıqla əlaqələndirin",
+    "Qeydləri oxunaqlı, tapıla bilən və itkidən qorunan saxlayın"
+   ],
+   "notes": "İstənilən məmulatı materialına, adamlarına və avadanlığına qədər izləyə bilməlisiniz.\n\nÖzünüzü sınayın: bir tikiş seçib onun cizgisini, material sertifikatını, qaynaqçısını, prosedurunu və sınaq hesabatını tapmağa çalışın."
+  },
+  {
+   "id": "lessons",
+   "layout": "cards",
+   "title": "ITP nəticələrindən öyrənmək",
+   "cards": [
+    [
+     "Rədd faizi",
+     "Hansı ITP sətirləri ən çox uğursuz olur və niyə"
+    ],
+    [
+     "Gec bildirişlər",
+     "Bildiriş səbəbindən rədd edilən və ya gecikən yoxlamalar"
+    ],
+    [
+     "Təkrar NCR-lər",
+     "Bir neçə məmulatda eyni qüsur sistem səbəbini göstərir"
+    ],
+    [
+     "Yaxşılaşdırmaq",
+     "Prosedurları, təlimi və növbəti layihənin ITP-lərini yeniləyin"
+    ]
+   ],
+   "notes": "Hansı sətirlərin və niyə uğursuz olduğuna baxıb yaxşılaşdırın.\n\nNəticələri növbəti oxşar işə aparın: səhv çıxan yerə yoxlama əlavə edin, sifarişçi razıdırsa, heç nə tapmayan yoxlamaları çıxarın."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 6",
+   "q": "Təhvil zamanı sifarişçi yoxlama hesabatı olmayan bir tikiş tapır. Bu, ITP prosesi haqqında nə deyir?",
+   "a": "İzlənmə pozulub: ITP sətri təsdiqedici sənədlə bağlanmayıb. Araşdırın, qeydi bərpa edin və ya yenidən yoxlayın və prosesi düzəldin.",
+   "notes": "İmzalamayın. Sübutu tapın və ya tikişi yoxlayın, lazım gələrsə uyğunsuzluq qeyd edin."
+  },
+  {
+   "id": "deep-1",
+   "title": "ITP-ni faydalı edən nədir",
+   "notes": "Faydalı plan real ardıcıllığı izləyir, ölçülə bilən meyarları və aydın buraxılışı var.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Ardıcıllıq",
+     "Sətirlər işin real ardıcıllığı ilədir, ona görə heç nə gec yoxlanılmır."
+    ],
+    [
+     "Ölçülə bilən meyarlar",
+     "\"Cizgi hədlərinə görə\" yoxlanıla bilər; \"yaxşı keyfiyyət\" isə yox."
+    ],
+    [
+     "Aydın buraxılış",
+     "Saxlama nöqtəsini kimin buraxa biləcəyini hər kəs bilir."
+    ],
+    [
+     "Qeydlər",
+     "Hər sətir sonradan mövcud olacaq sübutu göstərir."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: örtülmüş tikişlər (şərti)",
+   "notes": "Bu şərti hal göstərir ki, briqadanın bilmədiyi saxlama nöqtəsi keçilir. Saxlamaları gündəlik plana salın.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Boru təzyiq sınağından əvvəl izolyasiya edilib"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Saxlama nöqtəsi gündəlik planda göstərilməyib"
+    ],
+    [
+     "Nəticə",
+     "İzolyasiya sökülüb, təkrar iş və gecikmə"
+    ],
+    [
+     "Dərs",
+     "Saxlamaları yalnız ITP-yə deyil, iş qrafikinə salmaq"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: köçürülmüş ITP (şərti)",
+   "notes": "Başqa layihənin meyarları tələb olunandan zəif və ya güclü ola bilər. Mənbələri yoxlayın.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Başqa layihənin ITP-si fərqli kodlara istinad edir"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Bu müqavilə üzrə baxılmayıb"
+    ],
+    [
+     "Düzgün hərəkət",
+     "İşdən əvvəl yenidən işləmək, təsdiq etmək və buraxmaq"
+    ],
+    [
+     "Dərs",
+     "ITP bir iş həcmi üçün yazılır"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: ITP sətirləri",
+   "notes": "Sətirlər fəaliyyəti, meyarları, qeydi və nöqtəni göstərir.",
+   "layout": "table",
+   "head": [
+    "Fəaliyyət",
+    "Meyarlar",
+    "Qeyd etmək",
+    "Bənd"
+   ],
+   "rows": [
+    [
+     "Materialın qəbulu",
+     "Sertifikatlar əritmə nömrələrinə uyğundur",
+     "Qəbul hesabatı",
+     "R"
+    ],
+    [
+     "Yığma",
+     "WPS üzrə aralıq və uyğunluq",
+     "Yığma hesabatı",
+     "W"
+    ],
+    [
+     "Qaynağın vizual yoxlaması",
+     "Layihənin qəbul səviyyəsi",
+     "VT hesabatı",
+     "S"
+    ],
+    [
+     "Təzyiq sınağı",
+     "Sınaq proseduru",
+     "İmzalanmış diaqram",
+     "H"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "ISO 9001 və ISO 10005 keyfiyyətin planlaşdırılması üçün əsas verir.",
+   "layout": "bullets",
+   "items": [
+    "ISO 9001:2026, 8.5 və 8.6 bəndləri",
+    "ISO 10005:2018, keyfiyyət planları üzrə təlimat",
+    "EN 10204, metal məmulatlar: yoxlama sənədləri",
+    "Müqavilə və spesifikasiya tələbləri üstünlük təşkil edir"
+   ]
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "ITP-nin qızıl qaydaları",
+   "items": [
+    "Təsdiq edilmiş ITP yoxdursa, iş başlamır",
+    "Hər sətirdə ölçülə bilən meyar",
+    "Hər saxlama nöqtəsinə əməl edin",
+    "Vaxtında və yazılı xəbər verin",
+    "Yalnız kalibrlənmiş avadanlıqdan istifadə edin",
+    "Yalnız \"OK\" deyil, faktiki nəticələri yazın",
+    "Uyğunsuzluq? Dayandırın, işarələyin, bildirin",
+    "Buraxılışdan əvvəl hər sətri bağlayın"
+   ],
+   "notes": "Hər qaydanı oxuyub gördüyünüz son ITP ilə müqayisə edin."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "ITP keyfiyyət tələblərini insanların imzalaya biləcəyi yoxlamalara çevirir",
+   "sub": "Diqqətlə planlaşdırın, işdən əvvəl razılaşdırın, ardıcıllıqla yerinə yetirin və tam qeydlərlə bağlayın.",
+   "notes": "Planlaşdırın, razılaşdırın, ardıcıllıqla icra edin və qeydlərlə bağlayın."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik — yoxlayın, qeyd edin, buraxın",
+   "sub": "20 suallıq yekun imtahana başlamaq üçün İmtahan bölməsini açın.",
+   "notes": "Hazır olduqda \"İmtahan\" bölməsini açın."
+  }
+ ]
+}
