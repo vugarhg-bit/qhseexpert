@@ -41,7 +41,11 @@ def counts():
             if not m: continue
             n = len(json.loads(m.group(1))['slides']) + live.get(slug, 0)
             pat = r'(<p>[^<]{0,40}QE-[A-Z]+-\d\d · \d+ hissədə )\d+( )' if lang == 'az' else r'(<p>[^<]{0,40}QE-[A-Z]+-\d\d · )\d+( )'
-            page.write_text(re.sub(pat, lambda x: x[1] + str(n) + x[2], h), encoding='utf-8')
+            h = re.sub(pat, lambda x: x[1] + str(n) + x[2], h)
+            if lang == 'ru':   # 1 слайд, 2 слайда, 5 слайдов
+                word = 'слайд' if n % 10 == 1 and n % 100 != 11 else 'слайда' if n % 10 in (2, 3, 4) and n % 100 not in (12, 13, 14) else 'слайдов'
+                h = re.sub(rf'(<p>[^<]{{0,40}}QE-[A-Z]+-\d\d · {n} )слайд(?:а|ов)?', lambda x: x[1] + word, h)
+            page.write_text(h, encoding='utf-8')
 
 def main():
     for lang in ('en', 'ru', 'az'):
