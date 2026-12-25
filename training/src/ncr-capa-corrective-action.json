@@ -99,7 +99,7 @@
    "layout": "statement",
    "title": "Found early, a nonconformity costs less than one the client finds",
    "sub": "The NCR process turns quality problems into controlled decisions and lasting fixes, instead of hidden rework and repeat failures.",
-   "notes": "A problem found at your own bench is cheap; found by the client, it costs money and trust."
+   "notes": "A problem found at your own bench is cheap; found by the client, it costs money and trust.\n\nExample: a wrong gasket found at receiving costs a phone call. Found after pressure testing, it costs a shutdown, new test, paperwork and an unhappy client."
   },
   {
    "id": "terms",
@@ -135,7 +135,7 @@
      "Eliminate the cause of a potential nonconformity"
     ]
    ],
-   "notes": "A nonconformity is a requirement not met. A defect is one that affects use. Correction removes the problem you see."
+   "notes": "A nonconformity is a requirement not met. A defect is one that affects use. Correction removes the problem you see.\n\nSay it in one sentence: a paint film below the minimum is a nonconformity; if it will let the steel corrode in service it is also a defect."
   },
   {
    "id": "correction-vs",
@@ -159,7 +159,7 @@
      "Acts before a problem occurs, based on risk or trends"
     ]
    ],
-   "notes": "Correction fixes this weld; corrective action stops the next bad weld. You usually need both."
+   "notes": "Correction fixes this weld; corrective action stops the next bad weld. You usually need both.\n\nA quick test: after your action, could the same thing happen tomorrow? If yes, you have only corrected, not prevented."
   },
   {
    "id": "sources",
@@ -184,7 +184,7 @@
      "Client complaints, field failures, commissioning problems"
     ]
    ],
-   "notes": "Problems appear in inspection, deliveries, audits, complaints and site walks. Anyone who sees one should report it."
+   "notes": "Problems appear in inspection, deliveries, audits, complaints and site walks. Anyone who sees one should report it.\n\nWorkers often see problems first. Make it easy for them to tell someone without filling in a long form themselves."
   },
   {
    "id": "types",
@@ -220,7 +220,7 @@
      "Calibration overdue for a measuring device"
     ]
    ],
-   "notes": "Product, process, material and documents can all fail. Name the category to find trends later."
+   "notes": "Product, process, material and documents can all fail. Name the category to find trends later.\n\nChoose categories before the project starts and keep them stable, otherwise counts from different months cannot be compared."
   },
   {
    "id": "iso-clauses",
@@ -244,14 +244,14 @@
      "Documented information: NCRs and records must be controlled and kept available"
     ]
    ],
-   "notes": "The standard asks first to control the wrong output and then to act on causes and check the result."
+   "notes": "The standard asks first to control the wrong output and then to act on causes and check the result.\n\nIn short, clause 8.7 deals with the product in your hand, and clause 10.2 with the system that produced it."
   },
   {
    "id": "preventive",
    "layout": "statement",
    "title": "ISO 9001 has no separate clause for preventive action",
    "sub": "Prevention is built into risk-based thinking: planning, risk assessment and trend analysis are meant to stop problems before they happen.",
-   "notes": "Prevention is not a separate form now; it is planning and risk thinking before problems occur."
+   "notes": "Prevention is not a separate form now; it is planning and risk thinking before problems occur.\n\nBefore starting a new activity, ask what went wrong last time and plan a check for it. That is prevention in daily practice."
   },
   {
    "id": "quiz1",
@@ -279,7 +279,7 @@
     "A supplier delivers nonconforming goods",
     "A minor issue fixed at once may be logged per your procedure"
    ],
-   "notes": "Raise a report when a requirement is not met, a hold point was passed or evidence is missing."
+   "notes": "Raise a report when a requirement is not met, a hold point was passed or evidence is missing.\n\nIf unsure, raise it. A report closed as \"not a nonconformity\" costs little; a hidden problem can cost much more."
   },
   {
    "id": "content",
@@ -304,7 +304,7 @@
      "Who raised it, who must respond and by when"
     ]
    ],
-   "notes": "Say which item, which requirement and what you found, with evidence."
+   "notes": "Say which item, which requirement and what you found, with evidence.\n\nWrite it so that a person who has never seen the job can understand it from the report alone, with drawing number, tag and photo."
   },
   {
    "id": "statement",
@@ -332,7 +332,7 @@
      "12 bolts grade 8.8 fitted; drawing needs 10.9"
     ]
    ],
-   "notes": "Compare weak and strong: numbers, location and the requirement make it checkable."
+   "notes": "Compare weak and strong: numbers, location and the requirement make it checkable.\n\nA useful pattern is: requirement, what was found, where, how many. Avoid opinions and names of persons to blame."
   },
   {
    "id": "containment",
@@ -357,7 +357,7 @@
      "Look for the same problem in other items or batches"
     ]
    ],
-   "notes": "Stop use, tag, separate and look for more. Containment comes before analysis."
+   "notes": "Stop use, tag, separate and look for more. Containment comes before analysis.\n\nA tag alone may be removed or ignored. Moving the item to a marked quarantine area is safer where possible."
   },
   {
    "id": "extent",
@@ -371,7 +371,7 @@
     "Already installed or delivered items?",
     "Record the extent in the NCR"
    ],
-   "notes": "The same cause may have touched other items. Check batch, supplier, worker and drawing."
+   "notes": "The same cause may have touched other items. Check batch, supplier, worker and drawing.\n\nExample: one bolt batch is wrong. Ask where else that batch was installed before closing the question."
   },
   {
    "id": "customer",
@@ -395,7 +395,7 @@
      "Hiding an NCR destroys trust and can create safety risks later"
     ]
    ],
-   "notes": "Check the contract: some require notice and approval before you act."
+   "notes": "Check the contract: some require notice and approval before you act.\n\nRecord when and how the client was told and what they answered. Verbal approval should be confirmed in writing."
   },
   {
    "id": "raise-steps",
@@ -423,7 +423,7 @@
      "Verify effectiveness, sign off and file"
     ]
    ],
-   "notes": "Raise, decide what to do, correct, find cause, act, verify and close."
+   "notes": "Raise, decide what to do, correct, find cause, act, verify and close.\n\nEach step needs a name and date. Reports usually stall where nobody owns the next step."
   },
   {
    "id": "quiz2",
@@ -474,7 +474,7 @@
      "Reject and send back for replacement"
     ]
    ],
-   "notes": "Rework, repair, regrade, concession, reject or return. Each has different consequences."
+   "notes": "Rework, repair, regrade, concession, reject or return. Each has different consequences.\n\nScrapping may look expensive, but it can be cheaper and safer than a doubtful repair with tests and approvals."
   },
   {
    "id": "rework-repair",
@@ -499,7 +499,7 @@
      "Both need a procedure and re-inspection with results recorded"
     ]
    ],
-   "notes": "Rework restores full conformity; repair gets it usable but still different, so it needs design approval."
+   "notes": "Rework restores full conformity; repair gets it usable but still different, so it needs design approval.\n\nExample: grinding out a weld and welding again to the procedure is rework. Adding a reinforcing plate over a cracked area is repair."
   },
   {
    "id": "concession",
@@ -523,7 +523,7 @@
      "Usually limited to a stated quantity or time and recorded"
     ]
    ],
-   "notes": "A concession accepts something already made; a deviation permit is agreed before making. Both need authority."
+   "notes": "A concession accepts something already made; a deviation permit is agreed before making. Both need authority.\n\nA concession applies to the named items only. It is not permission to keep producing the same error."
   },
   {
    "id": "authority",
@@ -536,7 +536,7 @@
     "Never the person whose work is nonconforming alone",
     "The NCR records who decided and when"
    ],
-   "notes": "The person who made the mistake does not approve alone. Follow the quality plan."
+   "notes": "The person who made the mistake does not approve alone. Follow the quality plan.\n\nKeep the signed decision with the report; an email from an unnamed \"engineering\" is not enough evidence."
   },
   {
    "id": "reinspect",
@@ -561,7 +561,7 @@
      "Keep traceability of the item and its records"
     ]
    ],
-   "notes": "Prove the result with the original checks and keep the records attached."
+   "notes": "Prove the result with the original checks and keep the records attached.\n\nRework can create new faults, such as distortion or damaged coating, so check the surrounding area too."
   },
   {
    "id": "records-87",
@@ -573,14 +573,14 @@
     "Concessions obtained",
     "The authority that decided the action"
    ],
-   "notes": "Record what was wrong, what was done, any permission and who decided."
+   "notes": "Record what was wrong, what was done, any permission and who decided.\n\nAn auditor will pick a closed report and look for these four. Make them easy to find on one page."
   },
   {
    "id": "safety",
    "layout": "statement",
    "title": "No safety-related concession without engineering approval",
    "sub": "Pressure parts, lifting equipment, structural steel and safety systems need a documented technical justification before any concession.",
-   "notes": "Where safety depends on the part, a concession needs documented engineering justification."
+   "notes": "Where safety depends on the part, a concession needs documented engineering justification.\n\nDo not let schedule pressure decide. If the engineer cannot justify it on paper, it is not accepted."
   },
   {
    "id": "quiz3",
@@ -620,7 +620,7 @@
      "Check effectiveness; update risks and the QMS"
     ]
    ],
-   "notes": "React, evaluate, act and review. The last step is the one most often skipped."
+   "notes": "React, evaluate, act and review. The last step is the one most often skipped.\n\nAlso look for similar cases: if one crew used an old drawing, check what other crews are using."
   },
   {
    "id": "need",
@@ -632,7 +632,7 @@
     "Repeat, serious or safety-related NCRs need full analysis",
     "Record the decision and reason when no further action is taken"
    ],
-   "notes": "The effort matches the risk. A small one-off may need only correction, but write why."
+   "notes": "The effort matches the risk. A small one-off may need only correction, but write why.\n\nExample: a single scratched label can be replaced and recorded. The third scratched label this month deserves a look at handling."
   },
   {
    "id": "rca-tools",
@@ -656,7 +656,7 @@
      "Check records, batches and trends to confirm the cause"
     ]
    ],
-   "notes": "Ask why several times, group possible causes or compare where it happens and where not."
+   "notes": "Ask why several times, group possible causes or compare where it happens and where not.\n\nStop asking why when you reach something you can change: a missing check, an unclear instruction, a poor tool."
   },
   {
    "id": "eightd",
@@ -696,7 +696,7 @@
      "Congratulate the team"
     ]
    ],
-   "notes": "This method is useful for serious problems with a team: contain, find causes, verify and prevent recurrence."
+   "notes": "This method is useful for serious problems with a team: contain, find causes, verify and prevent recurrence.\n\nContainment comes early so the client is protected while the team is still looking for the cause."
   },
   {
    "id": "retrain",
@@ -720,7 +720,7 @@
      "Also ask how our receiving inspection and supplier control missed it"
     ]
    ],
-   "notes": "\"Human error\" is a starting point. Ask what made the error easy."
+   "notes": "\"Human error\" is a starting point. Ask what made the error easy.\n\nStronger actions change the work: a gauge that only fits the right part, a checklist step, a system that blocks old drawings."
   },
   {
    "id": "example",
@@ -756,7 +756,7 @@
      "Revise procedure; add WFT checks to the ITP"
     ]
    ],
-   "notes": "In this illustration painters checked only wet thickness. The cause is in the method, so the action changes the method."
+   "notes": "In this illustration painters checked only wet thickness. The cause is in the method, so the action changes the method.\n\nThe action would include measuring dry film after each coat and giving painters the gauge and limits."
   },
   {
    "id": "quiz4",
@@ -795,14 +795,14 @@
      "What will prove the action is done and working"
     ]
    ],
-   "notes": "A good plan names the change, owner, date and the evidence that will prove it."
+   "notes": "A good plan names the change, owner, date and the evidence that will prove it.\n\n\"Improve awareness\" cannot be checked. \"Add a dew point reading to the coating record from Monday, owner: coating supervisor\" can."
   },
   {
    "id": "done-vs-effective",
    "layout": "statement",
    "title": "\"Done\" is not the same as \"effective\"",
    "sub": "A revised procedure proves the action was done. No repeat of the problem over the following inspections proves it was effective.",
-   "notes": "A new procedure shows action; no repeat shows effect."
+   "notes": "A new procedure shows action; no repeat shows effect.\n\nSet the date of the effectiveness check when you write the action, so it is not forgotten."
   },
   {
    "id": "effectiveness",
@@ -815,7 +815,7 @@
     "Interviews: do people know and use the new method?",
     "Supplier performance after the supplier CAPA"
    ],
-   "notes": "Look for results: follow-up checks, fewer repeats, people using the new method."
+   "notes": "Look for results: follow-up checks, fewer repeats, people using the new method.\n\nDecide the measure in advance, for example no further rejection for this reason in the next twenty lots."
   },
   {
    "id": "closure",
@@ -840,7 +840,7 @@
      "Closed by the authorised person; client where needed"
     ]
    ],
-   "notes": "Close only when item, actions and proof are complete."
+   "notes": "Close only when item, actions and proof are complete.\n\nA report closed with missing evidence will reopen at the next audit."
   },
   {
    "id": "update",
@@ -864,7 +864,7 @@
      "Apply the fix to similar processes elsewhere"
     ]
    ],
-   "notes": "Feed the lesson back into procedures, plans, training and other sites."
+   "notes": "Feed the lesson back into procedures, plans, training and other sites.\n\nOne lesson applied at three sites is worth more than three separate reports about the same fault."
   },
   {
    "id": "ageing",
@@ -876,7 +876,7 @@
     "Do not close NCRs just to improve the statistics",
     "Agree revised dates only with a documented reason"
    ],
-   "notes": "Old open reports hide problems. Track age and escalate honestly."
+   "notes": "Old open reports hide problems. Track age and escalate honestly.\n\nReview the list weekly. An action two months late is often one that nobody believes in; change it or push it."
   },
   {
    "id": "quiz5",
@@ -927,7 +927,7 @@
      "Ageing and effectiveness"
     ]
    ],
-   "notes": "A register with the same fields lets you sort and count."
+   "notes": "A register with the same fields lets you sort and count.\n\nEnter the data when the report is raised, not at the end of the project when details are forgotten."
   },
   {
    "id": "pareto",
@@ -940,7 +940,7 @@
     "Tackle the few biggest categories first",
     "Repeat after actions to see the change"
    ],
-   "notes": "Most problems usually come from a few categories. Work on those first."
+   "notes": "Most problems usually come from a few categories. Work on those first.\n\nExample: if 40 of 100 reports concern missing certificates, one change in receiving inspection removes most of the problem."
   },
   {
    "id": "kpis",
@@ -964,7 +964,7 @@
      "Rework, scrap and delay costs where they can be measured"
     ]
    ],
-   "notes": "Watch age, closure time, repeats and cost. Do not reward closing without fixing."
+   "notes": "Watch age, closure time, repeats and cost. Do not reward closing without fixing.\n\nFew numbers, watched regularly, are better than many that nobody reads."
   },
   {
    "id": "review",
@@ -976,7 +976,7 @@
     "Feed results into supplier evaluation",
     "Use trends to plan audits and training"
    ],
-   "notes": "Trends go to management review, supplier evaluation and audit planning."
+   "notes": "Trends go to management review, supplier evaluation and audit planning.\n\nBring the top causes and what was done about them, so managers can give resources."
   },
   {
    "id": "culture",
@@ -1000,7 +1000,7 @@
      "Lessons from NCRs reach other crews, projects and suppliers"
     ]
    ],
-   "notes": "Blame stops reporting. Deal with problems, not people, and show that reports lead to changes."
+   "notes": "Blame stops reporting. Deal with problems, not people, and show that reports lead to changes.\n\nThank the person who reports. A project with zero reports is usually not perfect; people are just silent."
   },
   {
    "id": "quiz6",

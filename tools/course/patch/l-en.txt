@@ -1180,54 +1180,54 @@ cover|You study this course on your own. It shows how to record a quality proble
 objectives|After the course you should be able to use the right terms, write a clear report, contain a problem, choose a disposition and check that action worked.
 agenda|The course follows one problem from discovery to closure and then looks at trends.
 p1|Start with the words. Using them correctly avoids half the arguments.
-why|A problem found at your own bench is cheap; found by the client, it costs money and trust.
-terms|A nonconformity is a requirement not met. A defect is one that affects use. Correction removes the problem you see.
-correction-vs|Correction fixes this weld; corrective action stops the next bad weld. You usually need both.
-sources|Problems appear in inspection, deliveries, audits, complaints and site walks. Anyone who sees one should report it.
-types|Product, process, material and documents can all fail. Name the category to find trends later.
-iso-clauses|The standard asks first to control the wrong output and then to act on causes and check the result.
-preventive|Prevention is not a separate form now; it is planning and risk thinking before problems occur.
+why|A problem found at your own bench is cheap; found by the client, it costs money and trust.//Example: a wrong gasket found at receiving costs a phone call. Found after pressure testing, it costs a shutdown, new test, paperwork and an unhappy client.
+terms|A nonconformity is a requirement not met. A defect is one that affects use. Correction removes the problem you see.//Say it in one sentence: a paint film below the minimum is a nonconformity; if it will let the steel corrode in service it is also a defect.
+correction-vs|Correction fixes this weld; corrective action stops the next bad weld. You usually need both.//A quick test: after your action, could the same thing happen tomorrow? If yes, you have only corrected, not prevented.
+sources|Problems appear in inspection, deliveries, audits, complaints and site walks. Anyone who sees one should report it.//Workers often see problems first. Make it easy for them to tell someone without filling in a long form themselves.
+types|Product, process, material and documents can all fail. Name the category to find trends later.//Choose categories before the project starts and keep them stable, otherwise counts from different months cannot be compared.
+iso-clauses|The standard asks first to control the wrong output and then to act on causes and check the result.//In short, clause 8.7 deals with the product in your hand, and clause 10.2 with the system that produced it.
+preventive|Prevention is not a separate form now; it is planning and risk thinking before problems occur.//Before starting a new activity, ask what went wrong last time and plan a check for it. That is prevention in daily practice.
 quiz1|Replacing the flange is correction. Finding why the wrong rating was fitted and changing that is corrective action.
 p2|Good reports and fast containment stop a small problem spreading.
-when|Raise a report when a requirement is not met, a hold point was passed or evidence is missing.
-content|Say which item, which requirement and what you found, with evidence.
-statement|Compare weak and strong: numbers, location and the requirement make it checkable.
-containment|Stop use, tag, separate and look for more. Containment comes before analysis.
-extent|The same cause may have touched other items. Check batch, supplier, worker and drawing.
-customer|Check the contract: some require notice and approval before you act.
-raise-steps|Raise, decide what to do, correct, find cause, act, verify and close.
+when|Raise a report when a requirement is not met, a hold point was passed or evidence is missing.//If unsure, raise it. A report closed as "not a nonconformity" costs little; a hidden problem can cost much more.
+content|Say which item, which requirement and what you found, with evidence.//Write it so that a person who has never seen the job can understand it from the report alone, with drawing number, tag and photo.
+statement|Compare weak and strong: numbers, location and the requirement make it checkable.//A useful pattern is: requirement, what was found, where, how many. Avoid opinions and names of persons to blame.
+containment|Stop use, tag, separate and look for more. Containment comes before analysis.//A tag alone may be removed or ignored. Moving the item to a marked quarantine area is safer where possible.
+extent|The same cause may have touched other items. Check batch, supplier, worker and drawing.//Example: one bolt batch is wrong. Ask where else that batch was installed before closing the question.
+customer|Check the contract: some require notice and approval before you act.//Record when and how the client was told and what they answered. Verbal approval should be confirmed in writing.
+raise-steps|Raise, decide what to do, correct, find cause, act, verify and close.//Each step needs a name and date. Reports usually stall where nobody owns the next step.
 quiz2|Stop use, tag and separate, check the rest of the delivery and raise the report.
 p3|Now decide what happens to the item.
-dispositions|Rework, repair, regrade, concession, reject or return. Each has different consequences.
-rework-repair|Rework restores full conformity; repair gets it usable but still different, so it needs design approval.
-concession|A concession accepts something already made; a deviation permit is agreed before making. Both need authority.
-authority|The person who made the mistake does not approve alone. Follow the quality plan.
-reinspect|Prove the result with the original checks and keep the records attached.
-records-87|Record what was wrong, what was done, any permission and who decided.
-safety|Where safety depends on the part, a concession needs documented engineering justification.
+dispositions|Rework, repair, regrade, concession, reject or return. Each has different consequences.//Scrapping may look expensive, but it can be cheaper and safer than a doubtful repair with tests and approvals.
+rework-repair|Rework restores full conformity; repair gets it usable but still different, so it needs design approval.//Example: grinding out a weld and welding again to the procedure is rework. Adding a reinforcing plate over a cracked area is repair.
+concession|A concession accepts something already made; a deviation permit is agreed before making. Both need authority.//A concession applies to the named items only. It is not permission to keep producing the same error.
+authority|The person who made the mistake does not approve alone. Follow the quality plan.//Keep the signed decision with the report; an email from an unnamed "engineering" is not enough evidence.
+reinspect|Prove the result with the original checks and keep the records attached.//Rework can create new faults, such as distortion or damaged coating, so check the surrounding area too.
+records-87|Record what was wrong, what was done, any permission and who decided.//An auditor will pick a closed report and look for these four. Make them easy to find on one page.
+safety|Where safety depends on the part, a concession needs documented engineering justification.//Do not let schedule pressure decide. If the engineer cannot justify it on paper, it is not accepted.
 quiz3|It is rework: the item now meets the original requirement.
 p4|Fixing the cause is where quality really improves.
-clause102|React, evaluate, act and review. The last step is the one most often skipped.
-need|The effort matches the risk. A small one-off may need only correction, but write why.
-rca-tools|Ask why several times, group possible causes or compare where it happens and where not.
-eightd|This method is useful for serious problems with a team: contain, find causes, verify and prevent recurrence.
-retrain|"Human error" is a starting point. Ask what made the error easy.
-example|In this illustration painters checked only wet thickness. The cause is in the method, so the action changes the method.
+clause102|React, evaluate, act and review. The last step is the one most often skipped.//Also look for similar cases: if one crew used an old drawing, check what other crews are using.
+need|The effort matches the risk. A small one-off may need only correction, but write why.//Example: a single scratched label can be replaced and recorded. The third scratched label this month deserves a look at handling.
+rca-tools|Ask why several times, group possible causes or compare where it happens and where not.//Stop asking why when you reach something you can change: a missing check, an unclear instruction, a poor tool.
+eightd|This method is useful for serious problems with a team: contain, find causes, verify and prevent recurrence.//Containment comes early so the client is protected while the team is still looking for the cause.
+retrain|"Human error" is a starting point. Ask what made the error easy.//Stronger actions change the work: a gauge that only fits the right part, a checklist step, a system that blocks old drawings.
+example|In this illustration painters checked only wet thickness. The cause is in the method, so the action changes the method.//The action would include measuring dry film after each coat and giving painters the gauge and limits.
 quiz4|Warning a person does not remove what made the error possible, so it is likely to return.
 p5|Action is not finished when it is done; it is finished when it works.
-plan|A good plan names the change, owner, date and the evidence that will prove it.
-done-vs-effective|A new procedure shows action; no repeat shows effect.
-effectiveness|Look for results: follow-up checks, fewer repeats, people using the new method.
-closure|Close only when item, actions and proof are complete.
-update|Feed the lesson back into procedures, plans, training and other sites.
-ageing|Old open reports hide problems. Track age and escalate honestly.
+plan|A good plan names the change, owner, date and the evidence that will prove it.//"Improve awareness" cannot be checked. "Add a dew point reading to the coating record from Monday, owner: coating supervisor" can.
+done-vs-effective|A new procedure shows action; no repeat shows effect.//Set the date of the effectiveness check when you write the action, so it is not forgotten.
+effectiveness|Look for results: follow-up checks, fewer repeats, people using the new method.//Decide the measure in advance, for example no further rejection for this reason in the next twenty lots.
+closure|Close only when item, actions and proof are complete.//A report closed with missing evidence will reopen at the next audit.
+update|Feed the lesson back into procedures, plans, training and other sites.//One lesson applied at three sites is worth more than three separate reports about the same fault.
+ageing|Old open reports hide problems. Track age and escalate honestly.//Review the list weekly. An action two months late is often one that nobody believes in; change it or push it.
 quiz5|The action was closed before its effect could be seen, and apparently did not remove the cause. Reopen it.
 p6|Many reports together show where the system is weak.
-register|A register with the same fields lets you sort and count.
-pareto|Most problems usually come from a few categories. Work on those first.
-kpis|Watch age, closure time, repeats and cost. Do not reward closing without fixing.
-review|Trends go to management review, supplier evaluation and audit planning.
-culture|Blame stops reporting. Deal with problems, not people, and show that reports lead to changes.
+register|A register with the same fields lets you sort and count.//Enter the data when the report is raised, not at the end of the project when details are forgotten.
+pareto|Most problems usually come from a few categories. Work on those first.//Example: if 40 of 100 reports concern missing certificates, one change in receiving inspection removes most of the problem.
+kpis|Watch age, closure time, repeats and cost. Do not reward closing without fixing.//Few numbers, watched regularly, are better than many that nobody reads.
+review|Trends go to management review, supplier evaluation and audit planning.//Bring the top causes and what was done about them, so managers can give resources.
+culture|Blame stops reporting. Deal with problems, not people, and show that reports lead to changes.//Thank the person who reports. A project with zero reports is usually not perfect; people are just silent.
 quiz6|Treat it as a trend: find the common cause, change the system and report it.
 deep-1|Problems return when only the item is fixed, the cause is guessed or the action is weak and unchecked.
 deep-2|Replace the bolts, then find how lower-grade bolts reached the joint: ordering, storage or issue.
@@ -1244,49 +1244,49 @@ cover|You study this course on your own. It shows what to check before, during a
 objectives|After the course you should know the inspector's role, the main documents and standards, the three stages of checking and the common imperfections.
 agenda|The course follows the job: documents first, then before, during and after welding, then acceptance, records and repair.
 p1|Know the rules before you look at a weld.
-why-vt|Looking at a finished weld cannot show everything inside it. So you control joint, procedure, welder and materials all the way.
-role|The inspector verifies, witnesses, records and reports. The inspector does not change the requirements.
-standards|Each standard answers a different question: how to manage welding quality, how to look, how to name defects and what size is allowed.
-welding-docs|Ask for these before welding starts. A missing or expired one means stop.
-coordination|Coordination, welding, inspection and testing are different jobs. Know whom to call for each.
-competence|Good eyes, knowledge of the criteria and the required qualification matter. An untrained eye misses small defects.
-tools|A few gauges and a good light do most of the work. Keep gauges in good condition.
-conditions|Poor light hides cracks. Bring a lamp, get close enough and look at an angle that shows shadows.
+why-vt|Looking at a finished weld cannot show everything inside it. So you control joint, procedure, welder and materials all the way.//Heat, moisture or a skipped run can leave a fault hidden under a smooth surface. Controlling each step is how that risk is reduced.
+role|The inspector verifies, witnesses, records and reports. The inspector does not change the requirements.//If something looks wrong but you are not sure of the rule, hold the item and ask the coordinator or engineer.
+standards|Each standard answers a different question: how to manage welding quality, how to look, how to name defects and what size is allowed.//Never quote a limit from memory. Open the standard or the project specification and check the edition.
+welding-docs|Ask for these before welding starts. A missing or expired one means stop.//Example: the procedure covers 6 to 20 mm plate. A 25 mm joint is outside it, even if the welder and material look right.
+coordination|Coordination, welding, inspection and testing are different jobs. Know whom to call for each.//Raise problems through the coordinator; instructing the welder to change settings yourself confuses responsibility.
+competence|Good eyes, knowledge of the criteria and the required qualification matter. An untrained eye misses small defects.//Many schemes require an eyesight check every year. Keep your certificates ready for the client.
+tools|A few gauges and a good light do most of the work. Keep gauges in good condition.//Practise with the gauges on a sample joint; a gauge held at the wrong angle gives a wrong size.
+conditions|Poor light hides cracks. Bring a lamp, get close enough and look at an angle that shows shadows.//A torch held low across the surface throws shadows that show undercut and cracks which overhead light hides.
 check1|The WPQR proves the procedure was qualified by testing; the WPS is what the welder follows.
 p2|Most defects start before the arc: in documents, material, preparation or weather.
-before-steps|Follow the sequence so nothing is missed. It is far cheaper to fix fit-up now than a finished weld.
-material|Match grade and marking to the certificate and look for damage near the joint. Unknown material is not welded.
-prep|A clean, correct bevel and gap make sound fusion possible. Paint, oil and water make pores.
-fitup|Check gap and offset against the allowed values. Cracked or poor tacks become part of the weld.
-welder|The welder's approval must cover this process, material, thickness and position, and still be valid.
-consumables|Damp electrodes add hydrogen and cause cracks. Store them dry and match the type to the WPS.
-preheat|Preheat slows cooling in some steels. Wind and rain disturb gas and temperature.
+before-steps|Follow the sequence so nothing is missed. It is far cheaper to fix fit-up now than a finished weld.//Ten minutes of checking before welding can save a day of grinding and repair.
+material|Match grade and marking to the certificate and look for damage near the joint. Unknown material is not welded.//Heat numbers are often lost when plates are cut. Make sure the number is transferred to each piece.
+prep|A clean, correct bevel and gap make sound fusion possible. Paint, oil and water make pores.//Too small a gap leaves the root unfused; too large a gap invites burn-through. Both can be seen before the arc.
+fitup|Check gap and offset against the allowed values. Cracked or poor tacks become part of the weld.//Misalignment reduces the effective thickness of the joint and raises stress. It is very hard to correct after welding.
+welder|The welder's approval must cover this process, material, thickness and position, and still be valid.//Look at the certificate, not just the welder's word; position is often forgotten, for example overhead.
+consumables|Damp electrodes add hydrogen and cause cracks. Store them dry and match the type to the WPS.//Opened packets of low-hydrogen electrodes take up moisture within hours. Follow the maker's holding rules.
+preheat|Preheat slows cooling in some steels. Wind and rain disturb gas and temperature.//Measure some distance from the edge, as the procedure states, and on both plates; a warm surface near the torch is not enough.
 check2|Hold the work until the joint is clean and dry. Welding over it hides the problem.
 p3|During welding you can still correct; afterwards you can only repair.
-during|Watch that settings, sequence and temperature between passes follow the WPS.
-root|The first run is soon covered. Look at it, grind out defects and record.
-interpass|Clean, inspect, repair and measure temperature between runs. Slag left now becomes an inclusion.
-tack-seq|Tacks and order of welding affect cracking and distortion. Follow the planned sequence.
-deviations|If the procedure is not followed, stop, record and tell the coordinator. Decide about the part already welded.
-record-during|Records link each joint to welder, procedure and consumable. Without them nobody can trace a problem.
+during|Watch that settings, sequence and temperature between passes follow the WPS.//Spot checks with a clamp meter and thermometer show whether real settings match the procedure.
+root|The first run is soon covered. Look at it, grind out defects and record.//Look for complete fusion and an even bead. A torch and mirror help where the back side is accessible.
+interpass|Clean, inspect, repair and measure temperature between runs. Slag left now becomes an inclusion.//Too high a temperature between runs can weaken some steels; too low can cause cracking.
+tack-seq|Tacks and order of welding affect cracking and distortion. Follow the planned sequence.//Welding alternately on each side, or from the middle outward, is a common way to limit distortion.
+deviations|If the procedure is not followed, stop, record and tell the coordinator. Decide about the part already welded.//Record facts: joint, time, setting used and setting required. This makes the later decision possible.
+record-during|Records link each joint to welder, procedure and consumable. Without them nobody can trace a problem.//Mark the joint number on the steel as well as on the report so that they can always be matched.
 check3|Because it is covered later and cannot then be seen or easily repaired.
 p4|Now learn the faces of the common imperfections.
-after-steps|Clean first, then look along both toes and measure. Do not judge a dirty weld.
-groups|Grouping gives a shared language. Use the code or name consistently in reports.
-cracks|A crack can grow under load and break a structure. It is the most serious finding.
-porosity|Pores come from gas trapped in the metal; slag is trapped waste. Cleanliness and dry consumables prevent most.
-fusion|The weld may look fine yet not be joined inside. Poor technique and low heat are typical causes and testing may be needed.
-shape|Undercut thins the parent metal; overlap hides unfused metal; too much cap concentrates stress.
-fillet|Measure size with a gauge, look at the toes and check length and position against the drawing.
-other|Arc strikes and spatter are not harmless. Report them and follow the specification.
+after-steps|Clean first, then look along both toes and measure. Do not judge a dirty weld.//Some steels can crack hours after welding, so the specification may require a waiting time before final inspection.
+groups|Grouping gives a shared language. Use the code or name consistently in reports.//Use the reference numbers in reports where your client asks for them; they avoid language misunderstandings.
+cracks|A crack can grow under load and break a structure. It is the most serious finding.//Never weld over a crack. Remove it completely, confirm removal by testing and repair by procedure.
+porosity|Pores come from gas trapped in the metal; slag is trapped waste. Cleanliness and dry consumables prevent most.//A single small pore may be acceptable at some levels; a cluster or line of pores points to a process problem.
+fusion|The weld may look fine yet not be joined inside. Poor technique and low heat are typical causes and testing may be needed.//Signs that may point to it include a cold-looking bead sitting on the surface with a sharp toe.
+shape|Undercut thins the parent metal; overlap hides unfused metal; too much cap concentrates stress.//Measure undercut depth with a gauge and record length; the limit depends on the quality level and thickness.
+fillet|Measure size with a gauge, look at the toes and check length and position against the drawing.//An oversize fillet is not free: it adds cost, heat and distortion. Undersize is a strength problem.
+other|Arc strikes and spatter are not harmless. Report them and follow the specification.//Grind arc strikes smooth only if allowed, then check the area for cracks as the specification says.
 check4|Cracks, at every quality level.
 p5|Deciding and recording are what make inspection useful.
-levels|The designer chooses the level. B is strictest. Never change it to make a weld pass.
-accept|Find, measure, compare with the limit and decide. Refer unclear cases to the engineer.
-report|A report should let another person find the weld and understand the decision.
-ncr|Mark, report, repair by an approved method and re-inspect. Never repair quietly.
-ndt|Visual testing sees only the surface. Other methods find surface cracks or internal defects when required.
-itp|Hold and witness points set the order. Do not pass a hold point without release.
+levels|The designer chooses the level. B is strictest. Never change it to make a weld pass.//Always read which level the drawing states before judging. The same pore may pass at D and fail at B.
+accept|Find, measure, compare with the limit and decide. Refer unclear cases to the engineer.//Decide from the measured value, not from how neat the weld looks.
+report|A report should let another person find the weld and understand the decision.//Attach photos with a scale or gauge in view; they settle later disagreements quickly.
+ncr|Mark, report, repair by an approved method and re-inspect. Never repair quietly.//After repair, inspect the whole repaired length and the surrounding metal, not only the spot.
+ndt|Visual testing sees only the surface. Other methods find surface cracks or internal defects when required.//A clean visual result does not remove the need for required testing; the plan states which welds get which method.
+itp|Hold and witness points set the order. Do not pass a hold point without release.//Give notice for hold and witness points early, so welding does not stop while waiting.
 deep-1|Early looking saves cost: fit-up and root problems become hidden later.
 deep-2|This illustrative joint shows how rain and damp consumables produce porosity.
 deep-3|A high cap is not "extra strength"; it can raise stress at the toe. Compare with the limit.
@@ -1301,50 +1301,50 @@ cover|You study this course on your own. It explains why tanks, pits and vessels
 objectives|After the course you should be able to recognise a confined space, understand its hazards, the permit and the air tests, know each person's duties and plan rescue.
 agenda|The course covers what a confined space is, its hazards, planning and permit, testing and ventilation, the three roles and rescue.
 p1|Many confined spaces do not look dangerous. This part teaches you to recognise them.
-definition|The British definition has two parts: the space is enclosed and there is a real risk inside it. Both a small pit and a large tank can qualify.
-osha-def|The American definition asks whether a person can get in, whether the way in or out is restricted and whether people are meant to stay there.
-prcs|If any one of these four hazards applies, a written permit is required. Treat doubt as a reason to require it.
-examples|Look around your site and name the ones you have. A shallow chamber can be as deadly as a reactor.
-why-kills|Bad air cannot be seen and acts fast. Small openings slow escape, and helpers who rush in become casualties.
-valero|Read the story: nitrogen removed the oxygen and both a worker and a would-be rescuer died near the opening. Danger can reach outside the space.
+definition|The British definition has two parts: the space is enclosed and there is a real risk inside it. Both a small pit and a large tank can qualify.//Example: a trench with a gas leak nearby, a half-closed room with a generator or a tank open at the top can all meet this definition.
+osha-def|The American definition asks whether a person can get in, whether the way in or out is restricted and whether people are meant to stay there.//Note the words "not designed for continuous occupancy": people visit these spaces, they do not work there every day.
+prcs|If any one of these four hazards applies, a written permit is required. Treat doubt as a reason to require it.//A space can change class during the job: painting inside a clean dry tank creates a hazardous atmosphere.
+examples|Look around your site and name the ones you have. A shallow chamber can be as deadly as a reactor.//Keep a site list of spaces with a number and warning sign at each, so nobody enters by mistake.
+why-kills|Bad air cannot be seen and acts fast. Small openings slow escape, and helpers who rush in become casualties.//One breath of pure nitrogen can cause collapse. There may be no warning and no time to turn back.
+valero|Read the story: nitrogen removed the oxygen and both a worker and a would-be rescuer died near the opening. Danger can reach outside the space.//The lesson for today: treat the area around an open inert vessel as dangerous too, barrier it and tell every crew.
 quiz1|Do not go in. Raise the alarm and use the planned rescue. A second casualty helps nobody.
 p2|Now the dangers themselves: the air first, then physical hazards.
-atmos|These limits show when air is unacceptable. Too little oxygen, too much, flammable gas, dust or poison each stop entry.
-oxygen|Low oxygen comes from inert gas, rust, rot or other gases pushing air out. You do not feel short of breath in time to escape.
-enrichment|Too much oxygen makes fires fierce. Residues, solvents and fuel gas can fill the space with flammable vapour. Never blow oxygen into a space.
-toxic|Poison can be left from the process, released when sludge is disturbed, produced by your own work or come in from connected lines.
-layers|Gases gather at different heights. A good reading at the entrance does not describe the bottom or behind plates.
-physical|The air is not the only danger: flowing material, moving parts, heat, falls and poor light can also trap or injure.
+atmos|These limits show when air is unacceptable. Too little oxygen, too much, flammable gas, dust or poison each stop entry.//Normal air has about 20.9 percent oxygen. A reading even slightly lower needs an explanation before anyone enters.
+oxygen|Low oxygen comes from inert gas, rust, rot or other gases pushing air out. You do not feel short of breath in time to escape.//Example: a rusty closed tank left for weeks can lose much of its oxygen with nothing added to it.
+enrichment|Too much oxygen makes fires fierce. Residues, solvents and fuel gas can fill the space with flammable vapour. Never blow oxygen into a space.//Clothes and hair soaked in oxygen burn violently from a small spark. Remove cutting hoses from the space during breaks.
+toxic|Poison can be left from the process, released when sludge is disturbed, produced by your own work or come in from connected lines.//Read the safety data sheets of what was stored there and of what you bring in.
+layers|Gases gather at different heights. A good reading at the entrance does not describe the bottom or behind plates.//Lower the sampling line slowly and wait at each level; the reading takes time to travel up the tube.
+physical|The air is not the only danger: flowing material, moving parts, heat, falls and poor light can also trap or injure.//A space may have good air and still be deadly: a mixer started by someone outside is a typical example, so lock it off.
 quiz2|No. Nitrogen has no smell and can fill the air at the opening. Keep your head out, test and ventilate first.
 p3|Most safety is decided before anyone enters.
-avoid|The best entry is none. If the work can be done from outside, choose that. If not, work by a safe system and have rescue ready.
-no-entry|Cameras, jetting and better design remove the need to go in. Ask for them when planning.
-plan|Assess, isolate, clean, ventilate, then test and permit. The order matters: there is no point testing before the space is isolated.
-isolation|A closed valve can leak or be opened. Blind or disconnect every line, lock off motors and stop drains and vents that feed the space.
-permit|The permit is the written agreement for this entry. It names the people, hazards, limits, results and rescue.
-permit-rules|A permit is valid only for its job, time and conditions. When anything changes, stop and get a new one.
+avoid|The best entry is none. If the work can be done from outside, choose that. If not, work by a safe system and have rescue ready.//Ask this at planning stage. A port or camera added in design can remove dozens of entries during the life of a plant.
+no-entry|Cameras, jetting and better design remove the need to go in. Ask for them when planning.//Even a mirror and a torch on a pole can answer a simple question without anyone going in.
+plan|Assess, isolate, clean, ventilate, then test and permit. The order matters: there is no point testing before the space is isolated.//If any step cannot be done, stop and reassess. Do not continue with a weaker version of the plan.
+isolation|A closed valve can leak or be opened. Blind or disconnect every line, lock off motors and stop drains and vents that feed the space.//Walk the lines with the drawing; an unrecorded drain or instrument line can still feed the space.
+permit|The permit is the written agreement for this entry. It names the people, hazards, limits, results and rescue.//Read the permit before you sign on. If the description does not match what you see, do not enter.
+permit-rules|A permit is valid only for its job, time and conditions. When anything changes, stop and get a new one.//A change of shift, weather, work method or an alarm all call for a fresh check.
 quiz3|Usually not. A single closed valve is not positive isolation. Use a blind, spade or removed section, lock it and record it.
 p4|Air cannot be judged by senses. This part explains testing and ventilation.
-order|Oxygen first, because some flammable gas sensors read wrongly without it. Then flammable gas, then poisons.
-how-test|Test from outside at different heights with a checked instrument and write the result. A tester who leans in to sample is already entering.
-continuous|Air changes while work goes on. Keep monitoring, wear a monitor and leave on alarm. Re-test after breaks.
-ventilation|Bring clean air to where people work and take fumes away. Never use oxygen or nitrogen.
-ventilation-limits|A blower can hide a problem only while it runs. If it stops, leave and test again. If air cannot be made safe, use breathing apparatus by trained people or do not enter.
-instrument|A detector that is flat, uncalibrated or not bump tested gives false comfort. Check it every day.
+order|Oxygen first, because some flammable gas sensors read wrongly without it. Then flammable gas, then poisons.//Record all three each time. A good oxygen reading does not mean the air is free of poison.
+how-test|Test from outside at different heights with a checked instrument and write the result. A tester who leans in to sample is already entering.//Allow for the response time of the pump and sensor before accepting a zero.
+continuous|Air changes while work goes on. Keep monitoring, wear a monitor and leave on alarm. Re-test after breaks.//If the monitor alarms, everyone leaves first and investigates afterwards from outside.
+ventilation|Bring clean air to where people work and take fumes away. Never use oxygen or nitrogen.//Check that air moves through the space, not only in and straight out of the same opening.
+ventilation-limits|A blower can hide a problem only while it runs. If it stops, leave and test again. If air cannot be made safe, use breathing apparatus by trained people or do not enter.//Agree what happens if power fails: an immediate evacuation signal known to all.
+instrument|A detector that is flat, uncalibrated or not bump tested gives false comfort. Check it every day.//Do a quick fresh-air check in clean air away from the space before you start.
 quiz4|Because low oxygen is deadly itself and can make flammable gas readings wrong.
 p5|Three roles keep the entry under control. Each has clear duties.
-entrant|The entrant knows the hazards, keeps in contact and leaves at the first order, alarm or symptom.
-attendant|The attendant stays outside, counts who is in, watches and calls for help. They never leave and never go in to rescue unless relieved and trained for it.
-supervisor|The entry supervisor checks everything, signs and ends the permit. They also make sure rescue can be called.
-communication|Agree how to talk and what signals mean before entry, and keep a board showing who is inside.
+entrant|The entrant knows the hazards, keeps in contact and leaves at the first order, alarm or symptom.//If you feel dizzy, tired or notice a smell, say so and get out. Do not wait to be sure.
+attendant|The attendant stays outside, counts who is in, watches and calls for help. They never leave and never go in to rescue unless relieved and trained for it.//Keep written count of who is inside. In a fire or evacuation this list tells rescuers who to look for.
+supervisor|The entry supervisor checks everything, signs and ends the permit. They also make sure rescue can be called.//Check at the site, not from the office. A signature without looking gives false safety.
+communication|Agree how to talk and what signals mean before entry, and keep a board showing who is inside.//Test the radio from inside the space: steel walls can block it.
 quiz5|Refuse. The attendant cannot leave the entry. Someone else fetches the tool.
 p6|Rescue must be planned before entry, because there is no time to invent it.
-rescue-first|No plan, no entry. Waiting for public services may take too long, so know who will rescue and how.
-rescue-types|Best is leaving by yourself. Next is pulling the person out from outside. Entry by a trained team is the last and most dangerous option.
-retrieval|A harness and line allow rescue without entering. In deep vertical spaces a winch is needed because a person cannot lift another by hand.
-rescue-steps|Alarm, evacuate, rescue by trained team, care. The order stops the second casualty.
-drills|A plan never practised may fail. Practise at least yearly with real equipment and keep it ready at the entry.
-valero-lessons|Mark and barrier inert openings, train everyone on nitrogen, keep rescue under control and check permits at the job.
+rescue-first|No plan, no entry. Waiting for public services may take too long, so know who will rescue and how.//Ask: who will come, with what equipment, and how many minutes will it take? If there is no clear answer, do not start.
+rescue-types|Best is leaving by yourself. Next is pulling the person out from outside. Entry by a trained team is the last and most dangerous option.//Choose the entry hole and equipment so that an unconscious person with a harness can actually pass through.
+retrieval|A harness and line allow rescue without entering. In deep vertical spaces a winch is needed because a person cannot lift another by hand.//Do not use a retrieval line if it would create a greater risk, such as catching on internals; then plan another method.
+rescue-steps|Alarm, evacuate, rescue by trained team, care. The order stops the second casualty.//Practise saying the alarm message: place, number of people, what happened.
+drills|A plan never practised may fail. Practise at least yearly with real equipment and keep it ready at the entry.//A drill often shows that the opening is too small for a stretcher or that radios fail. Better to learn it then.
+valero-lessons|Mark and barrier inert openings, train everyone on nitrogen, keep rescue under control and check permits at the job.//Ask on your next permit: where can inert gas be, and how are openings marked?
 quiz6|Raise the alarm, call rescue and start the winch from outside. Do not enter.
 deep-1|Common sense fails here because the air looks normal, changes, pushes us to rescue and paper is not proof.
 deep-2|This illustrative crew trusted an old test after the blower stopped. Every break needs a new test.
@@ -1361,52 +1361,52 @@ cover|You study this course on your own. It shows why things fall, how to find t
 objectives|After the course you should be able to recognise static and dynamic drops, survey an area, secure fixtures and tools and set up drop zones.
 agenda|The course goes from what drops are, to finding them, securing fixtures and tools, zones and lifting, and inspection and reporting.
 p1|A small object falling a long way can kill. This part explains why.
-definition|Anything that leaves its place and falls counts. A helmet helps with small things but not with heavy ones from height.
-static-dynamic|One falls by itself after failure; the other is knocked or pulled. They need different checks.
-where|Look up in your own workplace and name the things above people. Fittings, scaffolds and tools are common.
-energy|Energy grows with both mass and height, so a light item from very high can be as dangerous as a heavy one from low.
-wrench-chart|Read the figures: the same spanner hits far harder from greater height. These figures come from a manufacturer and are illustrative.
-consequences|The cost is injury first, then damage, leaks, stopped work and legal action. Near misses are warnings of all of these.
-law|The British duty is to prevent falls of objects and, where that is not possible, to stop people being hit. Never throw material.
+definition|Anything that leaves its place and falls counts. A helmet helps with small things but not with heavy ones from height.//The risk exists wherever people are below something: a single forgotten spanner on a beam is enough.
+static-dynamic|One falls by itself after failure; the other is knocked or pulled. They need different checks.//A vibration survey finds static risks; watching lifting and pipe handling finds dynamic ones.
+where|Look up in your own workplace and name the things above people. Fittings, scaffolds and tools are common.//Items added after construction, such as temporary lights and cable ties, are often the weakest.
+energy|Energy grows with both mass and height, so a light item from very high can be as dangerous as a heavy one from low.//Sharp or thin objects concentrate the force on a small area and can injure even at modest energy.
+wrench-chart|Read the figures: the same spanner hits far harder from greater height. These figures come from a manufacturer and are illustrative.//Ask what is under your feet when you climb with a tool: a walkway, a door or a control panel.
+consequences|The cost is injury first, then damage, leaks, stopped work and legal action. Near misses are warnings of all of these.//Treat a near miss with the same seriousness as an injury: only luck made the difference.
+law|The British duty is to prevent falls of objects and, where that is not possible, to stop people being hit. Never throw material.//Local rules often say the same: secure, or barrier off the area. Check which apply on your project.
 check1|It is a static dropped object: it fell without anyone moving it.
 p2|Find the hazards before they fall.
-hierarchy|Removing the item or the work at height is best. Then fix and retain it, then control the area, then protect people.
-survey|Walk the area on purpose, looking up, and record every weak point with a place and action.
-look-for|Look for missing or loose fixings, things left behind and added items nobody planned.
-task-risk|Ask what goes up, what could knock it, who is under it and how bad it would be.
-drops-calc|Mass and height give an idea of how serious a fall would be. Use it to set priorities, not to prove a fall is harmless.
-red-zone|The zone must allow for bounce, wind and deflection, so make it wider than the spot directly below.
-wind-weather|Loose sheets fly in wind, vibration loosens bolts and ice falls. Check after bad weather.
+hierarchy|Removing the item or the work at height is best. Then fix and retain it, then control the area, then protect people.//Example: assemble lights on a pole on the ground and raise the finished unit instead of fitting parts at height.
+survey|Walk the area on purpose, looking up, and record every weak point with a place and action.//Fresh eyes help: swap areas between teams, because people stop seeing what they pass daily.
+look-for|Look for missing or loose fixings, things left behind and added items nobody planned.//Gently check by hand where safe and allowed; corrosion behind a bracket is easy to miss by sight.
+task-risk|Ask what goes up, what could knock it, who is under it and how bad it would be.//Ask also about the nearby crews and the time of day; more people walk below at shift change.
+drops-calc|Mass and height give an idea of how serious a fall would be. Use it to set priorities, not to prove a fall is harmless.//Always rate the highest credible result, not the most likely one.
+red-zone|The zone must allow for bounce, wind and deflection, so make it wider than the spot directly below.//Put the barrier up before the first tool goes up and remove it only after the last one comes down.
+wind-weather|Loose sheets fly in wind, vibration loosens bolts and ice falls. Check after bad weather.//Set a wind limit for sheet materials and agree who watches the weather.
 check2|Make the area safe, then remove the bracket if it is not needed.
 p3|This part is about keeping fixtures where they belong.
-layers|A main fixing holds the item, a secondary one stops loosening and a safety line catches it if both fail.
-primary|The main fixing must be the right one, tightened as specified and in good condition.
-secondary|Lock nuts, split pins and wire stop vibration from undoing the fixing. Choose the method that suits the joint.
-safety-securing|A wire to a separate point catches the item if everything else fails. It must be strong enough for the shock.
-fitted-items|Lights, cameras and signs added later are often forgotten. Check them in every survey.
-mod-control|Any new item at height is a change and needs design, securing and a place on the register.
+layers|A main fixing holds the item, a secondary one stops loosening and a safety line catches it if both fail.//Ask of every item above people: if the first fixing fails, what stops it?
+primary|The main fixing must be the right one, tightened as specified and in good condition.//Over-tightening damages threads and can make a bolt fail just as surely as under-tightening.
+secondary|Lock nuts, split pins and wire stop vibration from undoing the fixing. Choose the method that suits the joint.//A lock nut reused many times may lose its grip; follow the maker's advice.
+safety-securing|A wire to a separate point catches the item if everything else fails. It must be strong enough for the shock.//A very long safety wire lets the item gain speed before it stops. Keep it as short as practicable.
+fitted-items|Lights, cameras and signs added later are often forgotten. Check them in every survey.//Keep a register with photo, location and last check date for each.
+mod-control|Any new item at height is a change and needs design, securing and a place on the register.//Contractors who fit antennas or cameras must be told these rules before they start.
 check3|Check that secondary retention is present as required and in good condition; lock nuts alone may not be enough.
 p4|Tools and materials are handled all day, so they need their own care.
-tools-risk|A tool set down on a beam is easy to kick off. Workers below cannot see it coming.
-tethering|A tether has three parts: the point on the tool, the lanyard and the anchor. Each must suit the weight.
-tether-rules|Heavy tools go on the structure. Do not use your fall harness as a tool anchor unless it is made for that.
-containers|Closed bags and buckets stop small parts falling. Lift them with a line; never throw.
-tool-register|Count tools up and count them back. A missing spanner above a walkway is a hazard until found.
-materials|Bring only what you need, keep it back from edges and clear waste as you go.
+tools-risk|A tool set down on a beam is easy to kick off. Workers below cannot see it coming.//A habit helps: a tool is either in your hand, on its tether or in the bag, never on a ledge.
+tethering|A tether has three parts: the point on the tool, the lanyard and the anchor. Each must suit the weight.//Inspect tethers like lifting gear; a cut or stretched lanyard is replaced.
+tether-rules|Heavy tools go on the structure. Do not use your fall harness as a tool anchor unless it is made for that.//A shock-absorbing tether reduces the force on the anchor when a tool drops.
+containers|Closed bags and buckets stop small parts falling. Lift them with a line; never throw.//Do not overfill bags; items on top fall out when the bag swings.
+tool-register|Count tools up and count them back. A missing spanner above a walkway is a hazard until found.//A shadow board shows a gap at a glance, without reading a list.
+materials|Bring only what you need, keep it back from edges and clear waste as you go.//Tie down or weigh light sheets immediately; do not leave it until the wind rises.
 check4|Do not clip it there unless the maker allows; use a suitable anchor, because a falling tool could load the harness.
 p5|When prevention fails, the area below must be controlled.
-edge|Toeboards, mesh and nets stop objects reaching the edge or falling further.
-osha-options|A hard hat is always required, plus one of the listed protections against falling objects.
-barriers|Barriers, signs, a person controlling entry and briefing crews below make the zone real.
-lifting|A load can carry forgotten tools. Check before lifting and keep everyone out from under it.
-mewp-scaffold|Platforms and scaffolds need tidy decks and a controlled area below when they move or change.
-simops|Best is not to work above others. If you must, separate the levels physically and keep talking.
+edge|Toeboards, mesh and nets stop objects reaching the edge or falling further.//Gaps around pipes and gratings let small parts through; cover them with mats or plates.
+osha-options|A hard hat is always required, plus one of the listed protections against falling objects.//A hard hat alone does not meet the requirement when objects can fall from above.
+barriers|Barriers, signs, a person controlling entry and briefing crews below make the zone real.//A tape on one side only is not a barrier; check every way into the area, including doors and stairs.
+lifting|A load can carry forgotten tools. Check before lifting and keep everyone out from under it.//Look inside and on top of containers, pipe ends and skids before the lift.
+mewp-scaffold|Platforms and scaffolds need tidy decks and a controlled area below when they move or change.//Before moving a platform, look for tools resting on rails or the floor edge.
+simops|Best is not to work above others. If you must, separate the levels physically and keep talking.//Agree a start and finish call between the crews so that nobody assumes the other has finished.
 check5|Barricade and sign the area, and lower items in a controlled way.
 p6|Finally, inspect, report and lead.
-inspection-regime|Frequent small checks and periodic independent ones catch different things.
-reporting|Report every drop, even with no injury. It shows a weakness that may hit someone next time.
-investigate|Look at why it fell and why it was there. Fix the system, not only the item.
-supervisor|Plan, provide equipment, walk the area and stop work when controls are missing.
+inspection-regime|Frequent small checks and periodic independent ones catch different things.//Record the findings and the fix, not only a tick; this shows patterns.
+reporting|Report every drop, even with no injury. It shows a weakness that may hit someone next time.//Make reporting easy and thank the reporter; otherwise small drops are kicked aside and forgotten.
+investigate|Look at why it fell and why it was there. Fix the system, not only the item.//Check whether the same fitting is used elsewhere and inspect all of them.
+supervisor|Plan, provide equipment, walk the area and stop work when controls are missing.//Workers copy what the supervisor accepts. Walking past an unsecured tool teaches that it is allowed.
 check6|Yes. A small bolt from that height can injure badly.
 deep-1|Vibration, corrosion, modification and handling are the usual causes.
 deep-2|The illustrative storm left a lamp on one bolt. Inspect after severe weather and add secondary retention.

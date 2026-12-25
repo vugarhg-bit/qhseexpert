@@ -99,7 +99,7 @@
    "layout": "statement",
    "title": "A confined space is enclosed and has a foreseeable serious risk",
    "sub": "UK HSE: a space that is enclosed or largely enclosed and has a reasonably foreseeable specified risk of fire, explosion, loss of consciousness, asphyxiation or drowning.",
-   "notes": "The British definition has two parts: the space is enclosed and there is a real risk inside it. Both a small pit and a large tank can qualify."
+   "notes": "The British definition has two parts: the space is enclosed and there is a real risk inside it. Both a small pit and a large tank can qualify.\n\nExample: a trench with a gas leak nearby, a half-closed room with a generator or a tank open at the top can all meet this definition."
   },
   {
    "id": "osha-def",
@@ -123,7 +123,7 @@
      "A confined space with serious hazards needs a written entry permit (next slide)"
     ]
    ],
-   "notes": "The American definition asks whether a person can get in, whether the way in or out is restricted and whether people are meant to stay there."
+   "notes": "The American definition asks whether a person can get in, whether the way in or out is restricted and whether people are meant to stay there.\n\nNote the words \"not designed for continuous occupancy\": people visit these spaces, they do not work there every day."
   },
   {
    "id": "prcs",
@@ -147,7 +147,7 @@
      "Any other recognised serious safety or health hazard"
     ]
    ],
-   "notes": "If any one of these four hazards applies, a written permit is required. Treat doubt as a reason to require it."
+   "notes": "If any one of these four hazards applies, a written permit is required. Treat doubt as a reason to require it.\n\nA space can change class during the job: painting inside a clean dry tank creates a hazardous atmosphere."
   },
   {
    "id": "examples",
@@ -171,7 +171,7 @@
      "Pipe ducts, ship holds, box girders, bunded areas"
     ]
    ],
-   "notes": "Look around your site and name the ones you have. A shallow chamber can be as deadly as a reactor.",
+   "notes": "Look around your site and name the ones you have. A shallow chamber can be as deadly as a reactor.\n\nKeep a site list of spaces with a number and warning sign at each, so nobody enters by mistake.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"50\" y=\"230\" width=\"200\" height=\"310\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"70\" y=\"250\" width=\"160\" height=\"270\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><ellipse cx=\"150.0\" cy=\"230\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><rect x=\"80.0\" y=\"216\" width=\"140\" height=\"14\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"300\" y=\"430\" width=\"250\" height=\"110\" rx=\"10\" fill=\"#9AA9B8\"/><ellipse cx=\"425\" cy=\"430\" rx=\"50\" ry=\"14\" fill=\"#081B33\"/><path d=\"M290 140 H560 M290 200 H560\" stroke=\"#0E2F56\" stroke-width=\"40\"/><circle cx=\"420\" cy=\"170\" r=\"34\" fill=\"#081B33\"/></svg>"
   },
   {
@@ -185,7 +185,7 @@
     "Untrained colleagues enter to help and become victims too",
     "More than 60% of confined space deaths are would-be rescuers (NIOSH)"
    ],
-   "notes": "Bad air cannot be seen and acts fast. Small openings slow escape, and helpers who rush in become casualties."
+   "notes": "Bad air cannot be seen and acts fast. Small openings slow escape, and helpers who rush in become casualties.\n\nOne breath of pure nitrogen can cause collapse. There may be no warning and no time to turn back."
   },
   {
    "id": "valero",
@@ -198,7 +198,7 @@
     "Oxygen-deficient air can exist outside a confined space opening",
     "CSB: rescuers must strictly follow safe rescue procedures"
    ],
-   "notes": "Read the story: nitrogen removed the oxygen and both a worker and a would-be rescuer died near the opening. Danger can reach outside the space.",
+   "notes": "Read the story: nitrogen removed the oxygen and both a worker and a would-be rescuer died near the opening. Danger can reach outside the space.\n\nThe lesson for today: treat the area around an open inert vessel as dangerous too, barrier it and tell every crew.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"260\" y=\"200\" width=\"300\" height=\"340\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"280\" y=\"220\" width=\"260\" height=\"300\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><ellipse cx=\"410.0\" cy=\"200\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><rect x=\"340.0\" y=\"186\" width=\"140\" height=\"14\" rx=\"6\" fill=\"#0E2F56\"/><path d=\"M40 470 H200 Q240 470 240 430 V250 Q240 220 270 220 H300\" stroke=\"#0E2F56\" stroke-width=\"18\" fill=\"none\"/><rect x=\"30\" y=\"300\" width=\"70\" height=\"230\" rx=\"30\" fill=\"#9AA9B8\"/><rect x=\"50\" y=\"280\" width=\"30\" height=\"28\" fill=\"#081B33\"/><circle cx=\"410\" cy=\"320\" r=\"60\" fill=\"#FFFFFF\" opacity=\".7\"/><path d=\"M380 290 L440 350 M440 290 L380 350\" stroke=\"#D64545\" stroke-width=\"12\" stroke-linecap=\"round\"/></svg>"
   },
   {
@@ -246,7 +246,7 @@
      "Above the permissible exposure limit"
     ]
    ],
-   "notes": "These limits show when air is unacceptable. Too little oxygen, too much, flammable gas, dust or poison each stop entry."
+   "notes": "These limits show when air is unacceptable. Too little oxygen, too much, flammable gas, dust or poison each stop entry.\n\nNormal air has about 20.9 percent oxygen. A reading even slightly lower needs an explanation before anyone enters."
   },
   {
    "id": "oxygen",
@@ -270,7 +270,7 @@
      "You cannot see, smell or feel low oxygen before you collapse"
     ]
    ],
-   "notes": "Low oxygen comes from inert gas, rust, rot or other gases pushing air out. You do not feel short of breath in time to escape."
+   "notes": "Low oxygen comes from inert gas, rust, rot or other gases pushing air out. You do not feel short of breath in time to escape.\n\nExample: a rusty closed tank left for weeks can lose much of its oxygen with nothing added to it."
   },
   {
    "id": "enrichment",
@@ -294,7 +294,7 @@
      "Hot work, static, non-rated electrical equipment and tools can ignite them"
     ]
    ],
-   "notes": "Too much oxygen makes fires fierce. Residues, solvents and fuel gas can fill the space with flammable vapour. Never blow oxygen into a space."
+   "notes": "Too much oxygen makes fires fierce. Residues, solvents and fuel gas can fill the space with flammable vapour. Never blow oxygen into a space.\n\nClothes and hair soaked in oxygen burn violently from a small spark. Remove cutting hoses from the space during breaks."
   },
   {
    "id": "toxic",
@@ -318,7 +318,7 @@
      "Gas from connected lines, drains, sewers or neighbouring plant"
     ]
    ],
-   "notes": "Poison can be left from the process, released when sludge is disturbed, produced by your own work or come in from connected lines."
+   "notes": "Poison can be left from the process, released when sludge is disturbed, produced by your own work or come in from connected lines.\n\nRead the safety data sheets of what was stored there and of what you bring in."
   },
   {
    "id": "layers",
@@ -330,7 +330,7 @@
     "Pockets form behind baffles, trays and internal structures",
     "Test at the top, middle and bottom of the space"
    ],
-   "notes": "Gases gather at different heights. A good reading at the entrance does not describe the bottom or behind plates.",
+   "notes": "Gases gather at different heights. A good reading at the entrance does not describe the bottom or behind plates.\n\nLower the sampling line slowly and wait at each level; the reading takes time to travel up the tube.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"120\" y=\"80\" width=\"360\" height=\"460\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"140\" y=\"100\" width=\"320\" height=\"420\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><rect x=\"140\" y=\"100\" width=\"320\" height=\"120\" rx=\"20\" fill=\"#F5A623\" opacity=\".55\"/><rect x=\"140\" y=\"230\" width=\"320\" height=\"140\" fill=\"#22B38F\" opacity=\".45\"/><rect x=\"140\" y=\"380\" width=\"320\" height=\"140\" rx=\"20\" fill=\"#D64545\" opacity=\".5\"/><circle cx=\"200\" cy=\"150\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"300\" cy=\"170\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"400\" cy=\"140\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"220\" cy=\"300\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"380\" cy=\"310\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"250\" cy=\"450\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"330\" cy=\"470\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"410\" cy=\"440\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/></svg>"
   },
   {
@@ -355,7 +355,7 @@
      "Ladders, wet surfaces, poor lighting and tight openings"
     ]
    ],
-   "notes": "The air is not the only danger: flowing material, moving parts, heat, falls and poor light can also trap or injure."
+   "notes": "The air is not the only danger: flowing material, moving parts, heat, falls and poor light can also trap or injure.\n\nA space may have good air and still be deadly: a mixer started by someone outside is a typical example, so lock it off."
   },
   {
    "id": "quiz2",
@@ -377,7 +377,7 @@
    "layout": "statement",
    "title": "First question: can the work be done without entering?",
    "sub": "HSE key duties: avoid entry where possible; if entry is unavoidable, follow a safe system of work; put adequate emergency arrangements in place before work starts.",
-   "notes": "The best entry is none. If the work can be done from outside, choose that. If not, work by a safe system and have rescue ready."
+   "notes": "The best entry is none. If the work can be done from outside, choose that. If not, work by a safe system and have rescue ready.\n\nAsk this at planning stage. A port or camera added in design can remove dozens of entries during the life of a plant."
   },
   {
    "id": "no-entry",
@@ -401,7 +401,7 @@
      "Do maintenance from outside through openings, or remove the item"
     ]
    ],
-   "notes": "Cameras, jetting and better design remove the need to go in. Ask for them when planning."
+   "notes": "Cameras, jetting and better design remove the need to go in. Ask for them when planning.\n\nEven a mirror and a torch on a pole can answer a simple question without anyone going in."
   },
   {
    "id": "plan",
@@ -429,7 +429,7 @@
      "Test the atmosphere; issue the permit"
     ]
    ],
-   "notes": "Assess, isolate, clean, ventilate, then test and permit. The order matters: there is no point testing before the space is isolated."
+   "notes": "Assess, isolate, clean, ventilate, then test and permit. The order matters: there is no point testing before the space is isolated.\n\nIf any step cannot be done, stop and reassess. Do not continue with a weaker version of the plan."
   },
   {
    "id": "isolation",
@@ -453,7 +453,7 @@
      "Block drains, sewers and vents that could bring in gas or liquid"
     ]
    ],
-   "notes": "A closed valve can leak or be opened. Blind or disconnect every line, lock off motors and stop drains and vents that feed the space.",
+   "notes": "A closed valve can leak or be opened. Blind or disconnect every line, lock off motors and stop drains and vents that feed the space.\n\nWalk the lines with the drawing; an unrecorded drain or instrument line can still feed the space.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"270\" width=\"230\" height=\"60\" fill=\"#9AA9B8\"/><rect x=\"350\" y=\"270\" width=\"230\" height=\"60\" fill=\"#9AA9B8\"/><rect x=\"240\" y=\"240\" width=\"30\" height=\"120\" fill=\"#0E2F56\"/><rect x=\"330\" y=\"240\" width=\"30\" height=\"120\" fill=\"#0E2F56\"/><rect x=\"276\" y=\"200\" width=\"48\" height=\"200\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"286\" y=\"170\" width=\"28\" height=\"40\" fill=\"#F5A623\"/><path d=\"M300 120 l0 30\" stroke=\"#081B33\" stroke-width=\"4\"/><rect x=\"270\" y=\"150\" width=\"60\" height=\"90\" rx=\"8\" fill=\"#D64545\"/><rect x=\"280\" y=\"190\" width=\"40\" height=\"8\" rx=\"4\" fill=\"#FFFFFF\"/><rect x=\"280\" y=\"208\" width=\"30\" height=\"8\" rx=\"4\" fill=\"#FFFFFF\"/><circle cx=\"300\" cy=\"164\" r=\"6\" fill=\"#FFFFFF\"/><path d=\"M100 300 H200\" stroke=\"#D64545\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M180 285 l22 15 l-22 15\" stroke=\"#D64545\" stroke-width=\"10\" fill=\"none\"/><g transform=\"translate(470,460) scale(0.9)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g></svg>"
   },
   {
@@ -494,7 +494,7 @@
      "PPE, gas monitors, hot work permit"
     ]
    ],
-   "notes": "The permit is the written agreement for this entry. It names the people, hazards, limits, results and rescue."
+   "notes": "The permit is the written agreement for this entry. It names the people, hazards, limits, results and rescue.\n\nRead the permit before you sign on. If the description does not match what you see, do not enter."
   },
   {
    "id": "permit-rules",
@@ -507,7 +507,7 @@
     "The permit is cancelled when the work is done or conditions change",
     "Cancelled permits are kept at least 1 year and reviewed"
    ],
-   "notes": "A permit is valid only for its job, time and conditions. When anything changes, stop and get a new one.",
+   "notes": "A permit is valid only for its job, time and conditions. When anything changes, stop and get a new one.\n\nA change of shift, weather, work method or an alarm all call for a fresh check.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(330,290) scale(0.95)\"><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"300\" rx=\"18\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"-50\" y=\"-168\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"-80\" y=\"-100\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -85 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-92\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"-44\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -29 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-36\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"12\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 27 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"20\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"68\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 83 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"76\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"124\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 139 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"132\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/></g><g transform=\"translate(120,420) scale(0.5)\"><rect x=\"-80\" y=\"-130\" width=\"160\" height=\"260\" rx=\"28\" fill=\"#F5A623\"/><rect x=\"-60\" y=\"-104\" width=\"120\" height=\"120\" rx=\"12\" fill=\"#081B33\"/><rect x=\"-46\" y=\"-92\" width=\"70\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-66\" width=\"62\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-40\" width=\"54\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-14\" width=\"46\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><circle cx=\"-30\" cy=\"70\" r=\"16\" fill=\"#0E2F56\"/><circle cx=\"30\" cy=\"70\" r=\"16\" fill=\"#0E2F56\"/><rect x=\"-20\" y=\"-160\" width=\"40\" height=\"34\" rx=\"8\" fill=\"#9AA9B8\"/></g><g transform=\"translate(500,470) scale(0.7)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g></svg>"
   },
   {
@@ -543,7 +543,7 @@
      "H2S, CO and other gases identified in the assessment"
     ]
    ],
-   "notes": "Oxygen first, because some flammable gas sensors read wrongly without it. Then flammable gas, then poisons."
+   "notes": "Oxygen first, because some flammable gas sensors read wrongly without it. Then flammable gas, then poisons.\n\nRecord all three each time. A good oxygen reading does not mean the air is free of poison."
   },
   {
    "id": "how-test",
@@ -567,7 +567,7 @@
      "Results, time, instrument and tester written on the permit"
     ]
    ],
-   "notes": "Test from outside at different heights with a checked instrument and write the result. A tester who leans in to sample is already entering.",
+   "notes": "Test from outside at different heights with a checked instrument and write the result. A tester who leans in to sample is already entering.\n\nAllow for the response time of the pump and sensor before accepting a zero.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"300\" y=\"160\" width=\"260\" height=\"380\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"320\" y=\"180\" width=\"220\" height=\"340\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><ellipse cx=\"430.0\" cy=\"160\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><rect x=\"360.0\" y=\"146\" width=\"140\" height=\"14\" rx=\"6\" fill=\"#0E2F56\"/><g transform=\"translate(150,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(220,360) scale(0.42)\"><rect x=\"-80\" y=\"-130\" width=\"160\" height=\"260\" rx=\"28\" fill=\"#F5A623\"/><rect x=\"-60\" y=\"-104\" width=\"120\" height=\"120\" rx=\"12\" fill=\"#081B33\"/><rect x=\"-46\" y=\"-92\" width=\"70\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-66\" width=\"62\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-40\" width=\"54\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-14\" width=\"46\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><circle cx=\"-30\" cy=\"70\" r=\"16\" fill=\"#0E2F56\"/><circle cx=\"30\" cy=\"70\" r=\"16\" fill=\"#0E2F56\"/><rect x=\"-20\" y=\"-160\" width=\"40\" height=\"34\" rx=\"8\" fill=\"#9AA9B8\"/></g><path d=\"M240 330 Q330 150 430 160 V250 M430 250 V500\" stroke=\"#081B33\" stroke-width=\"6\" fill=\"none\" stroke-dasharray=\"14 8\"/><circle cx=\"430\" cy=\"220\" r=\"16\" fill=\"#22B38F\"/><circle cx=\"430\" cy=\"360\" r=\"16\" fill=\"#22B38F\"/><circle cx=\"430\" cy=\"500\" r=\"16\" fill=\"#22B38F\"/></svg>"
   },
   {
@@ -581,7 +581,7 @@
     "Evacuate at once if an alarm sounds or conditions change",
     "Re-test after every break before re-entry"
    ],
-   "notes": "Air changes while work goes on. Keep monitoring, wear a monitor and leave on alarm. Re-test after breaks."
+   "notes": "Air changes while work goes on. Keep monitoring, wear a monitor and leave on alarm. Re-test after breaks.\n\nIf the monitor alarms, everyone leaves first and investigates afterwards from outside."
   },
   {
    "id": "ventilation",
@@ -605,7 +605,7 @@
      "Keep blower intakes away from exhausts, vents and gas sources"
     ]
    ],
-   "notes": "Bring clean air to where people work and take fumes away. Never use oxygen or nitrogen.",
+   "notes": "Bring clean air to where people work and take fumes away. Never use oxygen or nitrogen.\n\nCheck that air moves through the space, not only in and straight out of the same opening.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"300\" y=\"200\" width=\"260\" height=\"340\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"320\" y=\"220\" width=\"220\" height=\"300\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><ellipse cx=\"430.0\" cy=\"200\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><rect x=\"360.0\" y=\"186\" width=\"140\" height=\"14\" rx=\"6\" fill=\"#0E2F56\"/><circle cx=\"120\" cy=\"420\" r=\"80\" fill=\"#0E2F56\"/><circle cx=\"120\" cy=\"420\" r=\"50\" fill=\"#9AA9B8\"/><path d=\"M120 370 L136 420 L120 470 L104 420 Z\" fill=\"#081B33\"/><path d=\"M190 380 Q240 260 330 200 Q430 160 430 230 V470\" stroke=\"#F5A623\" stroke-width=\"30\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M470 300 q20 -14 40 0\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\"/><path d=\"M470 360 q20 -14 40 0\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\"/><path d=\"M470 420 q20 -14 40 0\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\"/></svg>"
   },
   {
@@ -618,7 +618,7 @@
     "Test again after ventilating and before every entry",
     "If acceptable conditions cannot be reached, use breathing apparatus or do not enter"
    ],
-   "notes": "A blower can hide a problem only while it runs. If it stops, leave and test again. If air cannot be made safe, use breathing apparatus by trained people or do not enter."
+   "notes": "A blower can hide a problem only while it runs. If it stops, leave and test again. If air cannot be made safe, use breathing apparatus by trained people or do not enter.\n\nAgree what happens if power fails: an immediate evacuation signal known to all."
   },
   {
    "id": "instrument",
@@ -631,7 +631,7 @@
     "Sampling pump and line checked for leaks and blockages",
     "Users trained on that model and its alarm settings"
    ],
-   "notes": "A detector that is flat, uncalibrated or not bump tested gives false comfort. Check it every day."
+   "notes": "A detector that is flat, uncalibrated or not bump tested gives false comfort. Check it every day.\n\nDo a quick fresh-air check in clean air away from the space before you start."
   },
   {
    "id": "quiz4",
@@ -670,7 +670,7 @@
      "Leave at once on order, alarm, symptoms or any prohibited condition"
     ]
    ],
-   "notes": "The entrant knows the hazards, keeps in contact and leaves at the first order, alarm or symptom."
+   "notes": "The entrant knows the hazards, keeps in contact and leaves at the first order, alarm or symptom.\n\nIf you feel dizzy, tired or notice a smell, say so and get out. Do not wait to be sure."
   },
   {
    "id": "attendant",
@@ -694,7 +694,7 @@
      "Order evacuation, summon rescue, keep others out; no other duties"
     ]
    ],
-   "notes": "The attendant stays outside, counts who is in, watches and calls for help. They never leave and never go in to rescue unless relieved and trained for it.",
+   "notes": "The attendant stays outside, counts who is in, watches and calls for help. They never leave and never go in to rescue unless relieved and trained for it.\n\nKeep written count of who is inside. In a fire or evacuation this list tells rescuers who to look for.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"300\" y=\"460\" width=\"260\" height=\"80\" fill=\"#9AA9B8\"/><ellipse cx=\"430\" cy=\"460\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><g transform=\"translate(200,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(110,380) scale(0.3)\"><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"300\" rx=\"18\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"-50\" y=\"-168\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"-80\" y=\"-100\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -85 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-92\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"-44\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -29 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-36\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"12\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 27 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"20\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"68\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 83 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"76\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/></g><path d=\"M240 380 Q330 300 430 470\" stroke=\"#F5A623\" stroke-width=\"6\" fill=\"none\"/><path d=\"M250 200 q30 -30 60 0 M240 180 q40 -45 80 0\" stroke=\"#22B38F\" stroke-width=\"7\" fill=\"none\"/></svg>"
   },
   {
@@ -719,7 +719,7 @@
      "Terminate entry and cancel the permit when work ends or conditions change"
     ]
    ],
-   "notes": "The entry supervisor checks everything, signs and ends the permit. They also make sure rescue can be called."
+   "notes": "The entry supervisor checks everything, signs and ends the permit. They also make sure rescue can be called.\n\nCheck at the site, not from the office. A signature without looking gives false safety."
   },
   {
    "id": "communication",
@@ -731,7 +731,7 @@
     "Use an entry log or tag board at the entry point",
     "Barrier the entry point and post a warning sign"
    ],
-   "notes": "Agree how to talk and what signals mean before entry, and keep a board showing who is inside."
+   "notes": "Agree how to talk and what signals mean before entry, and keep a board showing who is inside.\n\nTest the radio from inside the space: steel walls can block it."
   },
   {
    "id": "quiz5",
@@ -753,7 +753,7 @@
    "layout": "statement",
    "title": "No rescue plan, no entry",
    "sub": "Rescue arrangements must be in place and tested before anyone enters. Calling public emergency services is not a rescue plan on its own.",
-   "notes": "No plan, no entry. Waiting for public services may take too long, so know who will rescue and how."
+   "notes": "No plan, no entry. Waiting for public services may take too long, so know who will rescue and how.\n\nAsk: who will come, with what equipment, and how many minutes will it take? If there is no clear answer, do not start."
   },
   {
    "id": "rescue-types",
@@ -777,7 +777,7 @@
      "First aid, oxygen resuscitation and transport arranged"
     ]
    ],
-   "notes": "Best is leaving by yourself. Next is pulling the person out from outside. Entry by a trained team is the last and most dangerous option.",
+   "notes": "Best is leaving by yourself. Next is pulling the person out from outside. Entry by a trained team is the last and most dangerous option.\n\nChoose the entry hole and equipment so that an unconscious person with a harness can actually pass through.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><path d=\"M300 70 L430 130 L490 260 L430 390 L300 450 L170 390 L110 260 L170 130 Z\" fill=\"#D64545\"/><path d=\"M230 260 H370\" stroke=\"#FFFFFF\" stroke-width=\"40\" stroke-linecap=\"round\"/><g transform=\"translate(100,540) scale(0.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"420\" y=\"490\" width=\"160\" height=\"50\" fill=\"#9AA9B8\"/><ellipse cx=\"500\" cy=\"490\" rx=\"40\" ry=\"10\" fill=\"#081B33\"/></svg>"
   },
   {
@@ -802,7 +802,7 @@
      "Device and line set up and checked before entry begins"
     ]
    ],
-   "notes": "A harness and line allow rescue without entering. In deep vertical spaces a winch is needed because a person cannot lift another by hand.",
+   "notes": "A harness and line allow rescue without entering. In deep vertical spaces a winch is needed because a person cannot lift another by hand.\n\nDo not use a retrieval line if it would create a greater risk, such as catching on internals; then plan another method.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"220\" y=\"480\" width=\"300\" height=\"60\" fill=\"#9AA9B8\"/><ellipse cx=\"370\" cy=\"480\" rx=\"60\" ry=\"14\" fill=\"#081B33\"/><path d=\"M370 90 L250 480 M370 90 L490 480 M370 90 L380 470\" stroke=\"#0E2F56\" stroke-width=\"14\" stroke-linecap=\"round\"/><rect x=\"282\" y=\"280\" width=\"50\" height=\"60\" rx=\"10\" fill=\"#F5A623\"/><circle cx=\"307\" cy=\"310\" r=\"14\" fill=\"#081B33\"/><path d=\"M370 96 V500\" stroke=\"#F5A623\" stroke-width=\"5\"/><g transform=\"translate(130,530) scale(0.95)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
   },
   {
@@ -827,7 +827,7 @@
      "First aid, then medical evacuation"
     ]
    ],
-   "notes": "Alarm, evacuate, rescue by trained team, care. The order stops the second casualty."
+   "notes": "Alarm, evacuate, rescue by trained team, care. The order stops the second casualty.\n\nPractise saying the alarm message: place, number of people, what happened."
   },
   {
    "id": "drills",
@@ -840,7 +840,7 @@
     "Rescue equipment inspected and kept at the entry point",
     "Hospitals informed of hazards; safety data sheets ready"
    ],
-   "notes": "A plan never practised may fail. Practise at least yearly with real equipment and keep it ready at the entry."
+   "notes": "A plan never practised may fail. Practise at least yearly with real equipment and keep it ready at the entry.\n\nA drill often shows that the opening is too small for a stretcher or that radios fail. Better to learn it then."
   },
   {
    "id": "valero-lessons",
@@ -864,7 +864,7 @@
      "Permit issuers visit the job and audit permit practice"
     ]
    ],
-   "notes": "Mark and barrier inert openings, train everyone on nitrogen, keep rescue under control and check permits at the job."
+   "notes": "Mark and barrier inert openings, train everyone on nitrogen, keep rescue under control and check permits at the job.\n\nAsk on your next permit: where can inert gas be, and how are openings marked?"
   },
   {
    "id": "quiz6",

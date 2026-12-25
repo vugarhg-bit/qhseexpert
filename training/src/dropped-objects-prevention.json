@@ -99,7 +99,7 @@
    "layout": "statement",
    "title": "A dropped object is any object that falls from its previous position",
    "sub": "It can fall because something hit it, or simply because its fixing failed. Either way, anyone underneath can be struck — and a hard hat is not designed to stop a heavy object falling a long way.",
-   "notes": "Anything that leaves its place and falls counts. A helmet helps with small things but not with heavy ones from height."
+   "notes": "Anything that leaves its place and falls counts. A helmet helps with small things but not with heavy ones from height.\n\nThe risk exists wherever people are below something: a single forgotten spanner on a beam is enough."
   },
   {
    "id": "static-dynamic",
@@ -124,7 +124,7 @@
     ]
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A corroded light fitting falling under its own weight and a pipe knocked off by a moving load\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"60\" width=\"200\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"110\" y=\"80\" width=\"10\" height=\"40\" fill=\"#9AA9B8\"/><rect x=\"200\" y=\"80\" width=\"10\" height=\"20\" fill=\"#F28C28\"/><rect x=\"90\" y=\"140\" width=\"140\" height=\"40\" rx=\"10\" fill=\"#9AA9B8\" transform=\"rotate(18 160 160)\"/><path d=\"M160 220 l0 60 M140 260 l20 20 l20 -20\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"350\" y=\"60\" width=\"16\" height=\"140\" fill=\"#9AA9B8\"/><rect x=\"320\" y=\"200\" width=\"90\" height=\"70\" rx=\"8\" fill=\"#0E2F56\"/><path d=\"M300 235 l-40 0 M280 220 l-20 15 l20 15\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"420\" y=\"300\" width=\"140\" height=\"18\" fill=\"#0E2F56\"/><rect x=\"440\" y=\"250\" width=\"110\" height=\"22\" rx=\"11\" fill=\"#22B38F\" transform=\"rotate(-25 495 260)\"/><path d=\"M500 340 l0 60 M480 380 l20 20 l20 -20\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
-   "notes": "One falls by itself after failure; the other is knocked or pulled. They need different checks."
+   "notes": "One falls by itself after failure; the other is knocked or pulled. They need different checks.\n\nA vibration survey finds static risks; watching lifting and pipe handling finds dynamic ones."
   },
   {
    "id": "where",
@@ -148,7 +148,7 @@
      "Racking, overhead cranes, shelves, stacked materials and loads on forklifts"
     ]
    ],
-   "notes": "Look up in your own workplace and name the things above people. Fittings, scaffolds and tools are common."
+   "notes": "Look up in your own workplace and name the things above people. Fittings, scaffolds and tools are common.\n\nItems added after construction, such as temporary lights and cable ties, are often the weakest."
   },
   {
    "id": "energy",
@@ -162,7 +162,7 @@
     "Sharp or pointed items cause harm at lower energy than blunt ones"
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Bars showing impact energy growing with drop height\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"460\" width=\"70\" height=\"60\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"200\" y=\"390\" width=\"70\" height=\"130\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"320\" y=\"270\" width=\"70\" height=\"250\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"440\" y=\"100\" width=\"70\" height=\"420\" rx=\"8\" fill=\"#F28C28\"/><g transform=\"translate(110,400) rotate(20) scale(0.50)\"><rect x=\"-8\" y=\"-60\" width=\"16\" height=\"100\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M-22 -86 a24 24 0 1 0 44 0 l-10 0 l0 14 l-24 0 l0 -14 z\" fill=\"#9AA9B8\"/></g><g transform=\"translate(230,330) rotate(20) scale(0.50)\"><rect x=\"-8\" y=\"-60\" width=\"16\" height=\"100\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M-22 -86 a24 24 0 1 0 44 0 l-10 0 l0 14 l-24 0 l0 -14 z\" fill=\"#9AA9B8\"/></g><g transform=\"translate(350,210) rotate(20) scale(0.50)\"><rect x=\"-8\" y=\"-60\" width=\"16\" height=\"100\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M-22 -86 a24 24 0 1 0 44 0 l-10 0 l0 14 l-24 0 l0 -14 z\" fill=\"#9AA9B8\"/></g><g transform=\"translate(470,60) rotate(20) scale(0.50)\"><rect x=\"-8\" y=\"-60\" width=\"16\" height=\"100\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M-22 -86 a24 24 0 1 0 44 0 l-10 0 l0 14 l-24 0 l0 -14 z\" fill=\"#9AA9B8\"/></g></svg>",
-   "notes": "Energy grows with both mass and height, so a light item from very high can be as dangerous as a heavy one from low."
+   "notes": "Energy grows with both mass and height, so a light item from very high can be as dangerous as a heavy one from low.\n\nSharp or thin objects concentrate the force on a small area and can injure even at modest energy."
   },
   {
    "id": "wrench-chart",
@@ -200,7 +200,7 @@
      "about 14,770 N"
     ]
    ],
-   "notes": "Read the figures: the same spanner hits far harder from greater height. These figures come from a manufacturer and are illustrative."
+   "notes": "Read the figures: the same spanner hits far harder from greater height. These figures come from a manufacturer and are illustrative.\n\nAsk what is under your feet when you climb with a tool: a walkway, a door or a control panel."
   },
   {
    "id": "consequences",
@@ -213,7 +213,7 @@
     "Work stoppage, investigation, prosecution and loss of contracts",
     "Near misses that signal the next event could be fatal"
    ],
-   "notes": "The cost is injury first, then damage, leaks, stopped work and legal action. Near misses are warnings of all of these."
+   "notes": "The cost is injury first, then damage, leaks, stopped work and legal action. Near misses are warnings of all of these.\n\nTreat a near miss with the same seriousness as an injury: only luck made the difference."
   },
   {
    "id": "law",
@@ -249,7 +249,7 @@
      "Hard hat plus toeboards, screens, canopy or barricade"
     ]
    ],
-   "notes": "The British duty is to prevent falls of objects and, where that is not possible, to stop people being hit. Never throw material."
+   "notes": "The British duty is to prevent falls of objects and, where that is not possible, to stop people being hit. Never throw material.\n\nLocal rules often say the same: secure, or barrier off the area. Check which apply on your project."
   },
   {
    "id": "check1",
@@ -288,7 +288,7 @@
      "Hard hats with chin straps for those who must be near — the last line of defence"
     ]
    ],
-   "notes": "Removing the item or the work at height is best. Then fix and retain it, then control the area, then protect people."
+   "notes": "Removing the item or the work at height is best. Then fix and retain it, then control the area, then protect people.\n\nExample: assemble lights on a pole on the ground and raise the finished unit instead of fitting parts at height."
   },
   {
    "id": "survey",
@@ -302,7 +302,7 @@
     "Remove redundant items rather than securing them"
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Magnifying glass over a fixture on a structure during a dropped object survey\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"80\" width=\"30\" height=\"460\" fill=\"#0E2F56\"/><rect x=\"80\" y=\"160\" width=\"300\" height=\"22\" fill=\"#0E2F56\"/><rect x=\"250\" y=\"182\" width=\"16\" height=\"70\" fill=\"#9AA9B8\"/><rect x=\"220\" y=\"252\" width=\"76\" height=\"50\" rx=\"8\" fill=\"#9AA9B8\"/><circle cx=\"330\" cy=\"300\" r=\"110\" fill=\"#FFFFFF\" opacity=\".55\" stroke=\"#22B38F\" stroke-width=\"18\"/><rect x=\"400\" y=\"380\" width=\"40\" height=\"150\" rx=\"18\" fill=\"#22B38F\" transform=\"rotate(-40 420 455)\"/><path d=\"M300 300 l22 22 l44 -50\" stroke=\"#22B38F\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
-   "notes": "Walk the area on purpose, looking up, and record every weak point with a place and action."
+   "notes": "Walk the area on purpose, looking up, and record every weak point with a place and action.\n\nFresh eyes help: swap areas between teams, because people stop seeing what they pass daily."
   },
   {
    "id": "look-for",
@@ -326,7 +326,7 @@
      "Damaged gratings, missing kick plates, unsecured hatches and gates"
     ]
    ],
-   "notes": "Look for missing or loose fixings, things left behind and added items nobody planned."
+   "notes": "Look for missing or loose fixings, things left behind and added items nobody planned.\n\nGently check by hand where safe and allowed; corrosion behind a bracket is easy to miss by sight."
   },
   {
    "id": "task-risk",
@@ -339,7 +339,7 @@
     "What happens if the item falls: mass, height, shape, what it hits?",
     "Which controls will prevent the fall, and which will protect people?"
    ],
-   "notes": "Ask what goes up, what could knock it, who is under it and how bad it would be."
+   "notes": "Ask what goes up, what could knock it, who is under it and how bad it would be.\n\nAsk also about the nearby crews and the time of day; more people walk below at shift change."
   },
   {
    "id": "drops-calc",
@@ -363,7 +363,7 @@
      "It is a guide only — shape, sharp edges and what is struck change the result"
     ]
    ],
-   "notes": "Mass and height give an idea of how serious a fall would be. Use it to set priorities, not to prove a fall is harmless."
+   "notes": "Mass and height give an idea of how serious a fall would be. Use it to set priorities, not to prove a fall is harmless.\n\nAlways rate the highest credible result, not the most likely one."
   },
   {
    "id": "red-zone",
@@ -377,7 +377,7 @@
     "Review the zone when the task, height or equipment changes"
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Barricaded drop zone under overhead work with workers kept outside\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"60\" width=\"300\" height=\"20\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"170\" y=\"80\" width=\"14\" height=\"80\" fill=\"#9AA9B8\"/><rect x=\"416\" y=\"80\" width=\"14\" height=\"80\" fill=\"#9AA9B8\"/><path d=\"M120 520 L480 520\" stroke=\"#F28C28\" stroke-width=\"10\" stroke-dasharray=\"30 18\"/><rect x=\"110\" y=\"440\" width=\"20\" height=\"100\" fill=\"#0E2F56\"/><rect x=\"470\" y=\"440\" width=\"20\" height=\"100\" fill=\"#0E2F56\"/><rect x=\"110\" y=\"440\" width=\"380\" height=\"18\" fill=\"#F5A623\"/><path d=\"M140 440 l24 18 M200 440 l24 18 M260 440 l24 18 M320 440 l24 18 M380 440 l24 18 M440 440 l24 18\" stroke=\"#081B33\" stroke-width=\"7\"/><path d=\"M300 180 l0 220 M270 370 l30 30 l30 -30\" stroke=\"#9AA9B8\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"20 14\" stroke-linecap=\"round\"/><g transform=\"translate(60,540) scale(1.40)\"><rect x=\"-20\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"5\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"76\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-26\" y=\"-104\" width=\"52\" height=\"8\" fill=\"#FFFFFF\" opacity=\".8\"/><circle cx=\"0\" cy=\"-150\" r=\"18\" fill=\"#E8B996\"/><path d=\"M-22 -154 a22 20 0 0 1 44 0 z\" fill=\"#F5A623\"/><rect x=\"-26\" y=\"-157\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#F5A623\"/></g><g transform=\"translate(545,540) scale(1.40)\"><rect x=\"-20\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"5\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"76\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-26\" y=\"-104\" width=\"52\" height=\"8\" fill=\"#FFFFFF\" opacity=\".8\"/><circle cx=\"0\" cy=\"-150\" r=\"18\" fill=\"#E8B996\"/><path d=\"M-22 -154 a22 20 0 0 1 44 0 z\" fill=\"#F5A623\"/><rect x=\"-26\" y=\"-157\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#F5A623\"/></g></svg>",
-   "notes": "The zone must allow for bounce, wind and deflection, so make it wider than the spot directly below."
+   "notes": "The zone must allow for bounce, wind and deflection, so make it wider than the spot directly below.\n\nPut the barrier up before the first tool goes up and remove it only after the last one comes down."
   },
   {
    "id": "wind-weather",
@@ -391,7 +391,7 @@
     "Stop work at height when limits in the task plan are reached"
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Wind blowing loose sheets and a light board off an elevated deck\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"40\" y=\"260\" width=\"300\" height=\"22\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"60\" y=\"282\" width=\"16\" height=\"258\" fill=\"#9AA9B8\"/><rect x=\"300\" y=\"282\" width=\"16\" height=\"258\" fill=\"#9AA9B8\"/><path d=\"M40 80 q60 -30 120 0 t120 0\" stroke=\"#9AA9B8\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M40 140 q60 -30 120 0 t120 0\" stroke=\"#9AA9B8\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M40 200 q60 -30 120 0 t120 0\" stroke=\"#9AA9B8\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"380\" y=\"200\" width=\"120\" height=\"16\" rx=\"4\" fill=\"#F28C28\" transform=\"rotate(-20 440 208)\"/><rect x=\"420\" y=\"300\" width=\"90\" height=\"70\" rx=\"6\" fill=\"#FFFFFF\" transform=\"rotate(25 465 335)\"/><rect x=\"120\" y=\"230\" width=\"90\" height=\"30\" rx=\"4\" fill=\"#F5A623\"/></svg>",
-   "notes": "Loose sheets fly in wind, vibration loosens bolts and ice falls. Check after bad weather."
+   "notes": "Loose sheets fly in wind, vibration loosens bolts and ice falls. Check after bad weather.\n\nSet a wind limit for sheet materials and agree who watches the weather."
   },
   {
    "id": "check2",
@@ -431,7 +431,7 @@
     ]
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Bolt with nut and split pin, and a lamp fitted with a safety wire\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"120\" width=\"220\" height=\"40\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"150\" y=\"70\" width=\"40\" height=\"230\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"120\" y=\"50\" width=\"100\" height=\"40\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"125\" y=\"190\" width=\"90\" height=\"44\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"110\" y=\"258\" width=\"120\" height=\"12\" rx=\"6\" fill=\"#F5A623\"/><circle cx=\"230\" cy=\"264\" r=\"12\" fill=\"none\" stroke=\"#F5A623\" stroke-width=\"6\"/><rect x=\"330\" y=\"80\" width=\"230\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"420\" y=\"100\" width=\"18\" height=\"90\" fill=\"#9AA9B8\"/><rect x=\"370\" y=\"190\" width=\"120\" height=\"70\" rx=\"12\" fill=\"#0E2F56\"/><rect x=\"390\" y=\"260\" width=\"80\" height=\"24\" rx=\"6\" fill=\"#FFE7A3\"/><path d=\"M370 225 C330 200 330 120 360 100\" stroke=\"#22B38F\" stroke-width=\"7\" fill=\"none\"/><circle cx=\"360\" cy=\"100\" r=\"9\" fill=\"#22B38F\"/><circle cx=\"372\" cy=\"228\" r=\"9\" fill=\"#22B38F\"/></svg>",
-   "notes": "A main fixing holds the item, a secondary one stops loosening and a safety line catches it if both fail."
+   "notes": "A main fixing holds the item, a secondary one stops loosening and a safety line catches it if both fail.\n\nAsk of every item above people: if the first fixing fails, what stops it?"
   },
   {
    "id": "primary",
@@ -444,7 +444,7 @@
     "Check full thread engagement through the nut",
     "Never use cable ties as the primary fixing for equipment at height"
    ],
-   "notes": "The main fixing must be the right one, tightened as specified and in good condition."
+   "notes": "The main fixing must be the right one, tightened as specified and in good condition.\n\nOver-tightening damages threads and can make a bolt fail just as surely as under-tightening."
   },
   {
    "id": "secondary",
@@ -476,7 +476,7 @@
      "Where specified by the design"
     ]
    ],
-   "notes": "Lock nuts, split pins and wire stop vibration from undoing the fixing. Choose the method that suits the joint."
+   "notes": "Lock nuts, split pins and wire stop vibration from undoing the fixing. Choose the method that suits the joint.\n\nA lock nut reused many times may lose its grip; follow the maker's advice."
   },
   {
    "id": "safety-securing",
@@ -489,7 +489,7 @@
     "Rated for the shock load of the item falling, as the supplier states",
     "Kept as short as practical so the item cannot swing far"
    ],
-   "notes": "A wire to a separate point catches the item if everything else fails. It must be strong enough for the shock."
+   "notes": "A wire to a separate point catches the item if everything else fails. It must be strong enough for the shock.\n\nA very long safety wire lets the item gain speed before it stops. Keep it as short as practicable."
   },
   {
    "id": "fitted-items",
@@ -513,7 +513,7 @@
      "Hoses, cables, cable ties, wedges and blocks left after a job"
     ]
    ],
-   "notes": "Lights, cameras and signs added later are often forgotten. Check them in every survey."
+   "notes": "Lights, cameras and signs added later are often forgotten. Check them in every survey.\n\nKeep a register with photo, location and last check date for each."
   },
   {
    "id": "mod-control",
@@ -526,7 +526,7 @@
     "Remove the old item fully; do not leave redundant brackets behind",
     "Inspect the installation before returning the area to use"
    ],
-   "notes": "Any new item at height is a change and needs design, securing and a place on the register."
+   "notes": "Any new item at height is a change and needs design, securing and a place on the register.\n\nContractors who fit antennas or cameras must be told these rules before they start."
   },
   {
    "id": "check3",
@@ -554,7 +554,7 @@
     "Workers below often do not know tools are being used above",
     "Tools of all sizes are carried up ladders and structures"
    ],
-   "notes": "A tool set down on a beam is easy to kick off. Workers below cannot see it coming."
+   "notes": "A tool set down on a beam is easy to kick off. Workers below cannot see it coming.\n\nA habit helps: a tool is either in your hand, on its tether or in the bag, never on a ledge."
   },
   {
    "id": "tethering",
@@ -579,7 +579,7 @@
     ]
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Spanner attached by a coiled tether to a wrist strap\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"70\" y=\"250\" width=\"210\" height=\"80\" rx=\"38\" fill=\"#E8B996\"/><rect x=\"230\" y=\"245\" width=\"60\" height=\"90\" rx=\"12\" fill=\"#22B38F\"/><path d=\"M290 290 c20 -30 40 30 60 0 c20 -30 40 30 60 0 c20 -30 40 30 60 0\" stroke=\"#F28C28\" stroke-width=\"8\" fill=\"none\"/><circle cx=\"470\" cy=\"290\" r=\"14\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"8\"/><g transform=\"translate(480,400) rotate(0) scale(1.00)\"><rect x=\"-8\" y=\"-60\" width=\"16\" height=\"100\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M-22 -86 a24 24 0 1 0 44 0 l-10 0 l0 14 l-24 0 l0 -14 z\" fill=\"#9AA9B8\"/></g></svg>",
-   "notes": "A tether has three parts: the point on the tool, the lanyard and the anchor. Each must suit the weight."
+   "notes": "A tether has three parts: the point on the tool, the lanyard and the anchor. Each must suit the weight.\n\nInspect tethers like lifting gear; a cut or stretched lanyard is replaced."
   },
   {
    "id": "tether-rules",
@@ -592,7 +592,7 @@
     "Do not modify tools or tethers; use proper attachment points",
     "Make sure the tether cannot swing the tool into people or equipment"
    ],
-   "notes": "Heavy tools go on the structure. Do not use your fall harness as a tool anchor unless it is made for that."
+   "notes": "Heavy tools go on the structure. Do not use your fall harness as a tool anchor unless it is made for that.\n\nA shock-absorbing tether reduces the force on the anchor when a tool drops."
   },
   {
    "id": "containers",
@@ -617,7 +617,7 @@
     ]
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tools lowered in a closed bag on a rope from a platform\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"40\" y=\"80\" width=\"300\" height=\"22\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"40\" y=\"30\" width=\"10\" height=\"50\" fill=\"#F5A623\"/><rect x=\"40\" y=\"30\" width=\"300\" height=\"10\" fill=\"#F5A623\"/><rect x=\"40\" y=\"66\" width=\"300\" height=\"14\" fill=\"#22B38F\"/><rect x=\"370\" y=\"20\" width=\"14\" height=\"80\" fill=\"#9AA9B8\"/><rect x=\"310\" y=\"20\" width=\"200\" height=\"14\" fill=\"#9AA9B8\"/><circle cx=\"480\" cy=\"48\" r=\"20\" fill=\"#0E2F56\"/><rect x=\"478\" y=\"68\" width=\"4\" height=\"250\" fill=\"#081B33\"/><path d=\"M430 330 l100 0 l-10 110 l-80 0 z\" fill=\"#F28C28\"/><rect x=\"425\" y=\"318\" width=\"110\" height=\"18\" rx=\"6\" fill=\"#0E2F56\"/><path d=\"M440 320 L480 300 L520 320\" stroke=\"#081B33\" stroke-width=\"6\" fill=\"none\"/><g transform=\"translate(150,540) scale(1.80)\"><rect x=\"-20\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"5\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"76\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-26\" y=\"-104\" width=\"52\" height=\"8\" fill=\"#FFFFFF\" opacity=\".8\"/><circle cx=\"0\" cy=\"-150\" r=\"18\" fill=\"#E8B996\"/><path d=\"M-22 -154 a22 20 0 0 1 44 0 z\" fill=\"#F5A623\"/><rect x=\"-26\" y=\"-157\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#F5A623\"/></g></svg>",
-   "notes": "Closed bags and buckets stop small parts falling. Lift them with a line; never throw."
+   "notes": "Closed bags and buckets stop small parts falling. Lift them with a line; never throw.\n\nDo not overfill bags; items on top fall out when the bag swings."
   },
   {
    "id": "tool-register",
@@ -630,7 +630,7 @@
     "Keep a clean, clear work area — one job, the tools for that job",
     "Never leave tools on handrails, beams or the top of equipment"
    ],
-   "notes": "Count tools up and count them back. A missing spanner above a walkway is a hazard until found."
+   "notes": "Count tools up and count them back. A missing spanner above a walkway is a hazard until found.\n\nA shadow board shows a gap at a glance, without reading a list."
   },
   {
    "id": "materials",
@@ -644,7 +644,7 @@
     "Lower waste in closed containers or chutes, never throw it"
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tools stored in a closed box and materials secured on a platform\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"40\" y=\"380\" width=\"520\" height=\"24\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"60\" y=\"404\" width=\"16\" height=\"136\" fill=\"#9AA9B8\"/><rect x=\"524\" y=\"404\" width=\"16\" height=\"136\" fill=\"#9AA9B8\"/><rect x=\"80\" y=\"290\" width=\"170\" height=\"90\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"80\" y=\"280\" width=\"170\" height=\"20\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"150\" y=\"320\" width=\"30\" height=\"12\" rx=\"4\" fill=\"#081B33\"/><rect x=\"300\" y=\"300\" width=\"220\" height=\"80\" rx=\"4\" fill=\"#9AA9B8\"/><rect x=\"300\" y=\"330\" width=\"220\" height=\"8\" fill=\"#9AA9B8\"/><rect x=\"350\" y=\"296\" width=\"14\" height=\"88\" fill=\"#F28C28\"/><rect x=\"460\" y=\"296\" width=\"14\" height=\"88\" fill=\"#F28C28\"/></svg>",
-   "notes": "Bring only what you need, keep it back from edges and clear waste as you go."
+   "notes": "Bring only what you need, keep it back from edges and clear waste as you go.\n\nTie down or weigh light sheets immediately; do not leave it until the wind rises."
   },
   {
    "id": "check4",
@@ -673,7 +673,7 @@
     "Close and secure hatches and gates after use"
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Platform edge with guardrails, toeboard and mesh brick guard\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"400\" width=\"480\" height=\"24\" rx=\"4\" fill=\"#0E2F56\"/><rect x=\"80\" y=\"160\" width=\"16\" height=\"240\" fill=\"#9AA9B8\"/><rect x=\"500\" y=\"160\" width=\"16\" height=\"240\" fill=\"#9AA9B8\"/><rect x=\"70\" y=\"160\" width=\"460\" height=\"14\" fill=\"#F5A623\"/><rect x=\"70\" y=\"270\" width=\"460\" height=\"14\" fill=\"#F5A623\"/><rect x=\"70\" y=\"350\" width=\"460\" height=\"50\" fill=\"#22B38F\"/><path d=\"M110 174 L110 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M140 174 L140 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M170 174 L170 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M200 174 L200 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M230 174 L230 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M260 174 L260 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M290 174 L290 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M320 174 L320 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M350 174 L350 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M380 174 L380 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M410 174 L410 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M440 174 L440 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M470 174 L470 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M96 200 L500 200\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M96 230 L500 230\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M96 260 L500 260\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M96 290 L500 290\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M96 320 L500 320\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><rect x=\"140\" y=\"370\" width=\"60\" height=\"30\" rx=\"4\" fill=\"#F28C28\"/><rect x=\"60\" y=\"424\" width=\"16\" height=\"116\" fill=\"#9AA9B8\"/><rect x=\"524\" y=\"424\" width=\"16\" height=\"116\" fill=\"#9AA9B8\"/></svg>",
-   "notes": "Toeboards, mesh and nets stop objects reaching the edge or falling further."
+   "notes": "Toeboards, mesh and nets stop objects reaching the edge or falling further.\n\nGaps around pipes and gratings let small parts through; cover them with mats or plates."
   },
   {
    "id": "osha-options",
@@ -701,7 +701,7 @@
      "Barricade the area, prohibit entry, keep objects back"
     ]
    ],
-   "notes": "A hard hat is always required, plus one of the listed protections against falling objects."
+   "notes": "A hard hat is always required, plus one of the listed protections against falling objects.\n\nA hard hat alone does not meet the requirement when objects can fall from above."
   },
   {
    "id": "barriers",
@@ -726,7 +726,7 @@
     ]
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Drop zone barrier and signs below work at height\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"60\" width=\"300\" height=\"20\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"170\" y=\"80\" width=\"14\" height=\"80\" fill=\"#9AA9B8\"/><rect x=\"416\" y=\"80\" width=\"14\" height=\"80\" fill=\"#9AA9B8\"/><path d=\"M120 520 L480 520\" stroke=\"#F28C28\" stroke-width=\"10\" stroke-dasharray=\"30 18\"/><rect x=\"110\" y=\"440\" width=\"20\" height=\"100\" fill=\"#0E2F56\"/><rect x=\"470\" y=\"440\" width=\"20\" height=\"100\" fill=\"#0E2F56\"/><rect x=\"110\" y=\"440\" width=\"380\" height=\"18\" fill=\"#F5A623\"/><path d=\"M140 440 l24 18 M200 440 l24 18 M260 440 l24 18 M320 440 l24 18 M380 440 l24 18 M440 440 l24 18\" stroke=\"#081B33\" stroke-width=\"7\"/><path d=\"M300 180 l0 220 M270 370 l30 30 l30 -30\" stroke=\"#9AA9B8\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"20 14\" stroke-linecap=\"round\"/><g transform=\"translate(60,540) scale(1.40)\"><rect x=\"-20\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"5\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"76\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-26\" y=\"-104\" width=\"52\" height=\"8\" fill=\"#FFFFFF\" opacity=\".8\"/><circle cx=\"0\" cy=\"-150\" r=\"18\" fill=\"#E8B996\"/><path d=\"M-22 -154 a22 20 0 0 1 44 0 z\" fill=\"#F5A623\"/><rect x=\"-26\" y=\"-157\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#F5A623\"/></g><g transform=\"translate(545,540) scale(1.40)\"><rect x=\"-20\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"5\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"76\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-26\" y=\"-104\" width=\"52\" height=\"8\" fill=\"#FFFFFF\" opacity=\".8\"/><circle cx=\"0\" cy=\"-150\" r=\"18\" fill=\"#E8B996\"/><path d=\"M-22 -154 a22 20 0 0 1 44 0 z\" fill=\"#F5A623\"/><rect x=\"-26\" y=\"-157\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#F5A623\"/></g></svg>",
-   "notes": "Barriers, signs, a person controlling entry and briefing crews below make the zone real."
+   "notes": "Barriers, signs, a person controlling entry and briefing crews below make the zone real.\n\nA tape on one side only is not a barrier; check every way into the area, including doors and stairs."
   },
   {
    "id": "lifting",
@@ -740,7 +740,7 @@
     "Plan the route so loads do not pass over people or live plant"
    ],
    "img": "falling",
-   "notes": "A load can carry forgotten tools. Check before lifting and keep everyone out from under it."
+   "notes": "A load can carry forgotten tools. Check before lifting and keep everyone out from under it.\n\nLook inside and on top of containers, pipe ends and skids before the lift."
   },
   {
    "id": "mewp-scaffold",
@@ -754,7 +754,7 @@
     "Pass scaffold fittings by hand or lower them; never drop them"
    ],
    "img": "mewp",
-   "notes": "Platforms and scaffolds need tidy decks and a controlled area below when they move or change."
+   "notes": "Platforms and scaffolds need tidy decks and a controlled area below when they move or change.\n\nBefore moving a platform, look for tools resting on rails or the floor edge."
   },
   {
    "id": "simops",
@@ -767,7 +767,7 @@
     "Tell the crews below before starting, and when you finish",
     "Stop work if people enter the zone below"
    ],
-   "notes": "Best is not to work above others. If you must, separate the levels physically and keep talking."
+   "notes": "Best is not to work above others. If you must, separate the levels physically and keep talking.\n\nAgree a start and finish call between the crews so that nobody assumes the other has finished."
   },
   {
    "id": "check5",
@@ -820,7 +820,7 @@
      "After storms, impacts, heavy lifts"
     ]
    ],
-   "notes": "Frequent small checks and periodic independent ones catch different things."
+   "notes": "Frequent small checks and periodic independent ones catch different things.\n\nRecord the findings and the fix, not only a tick; this shows patterns."
   },
   {
    "id": "reporting",
@@ -833,7 +833,7 @@
     "Make the area safe and secure similar items at once",
     "Share the learning with other crews and shifts"
    ],
-   "notes": "Report every drop, even with no injury. It shows a weakness that may hit someone next time."
+   "notes": "Report every drop, even with no injury. It shows a weakness that may hit someone next time.\n\nMake reporting easy and thank the reporter; otherwise small drops are kicked aside and forgotten."
   },
   {
    "id": "investigate",
@@ -857,7 +857,7 @@
      "Fix the system: design, inspection, task planning and training"
     ]
    ],
-   "notes": "Look at why it fell and why it was there. Fix the system, not only the item."
+   "notes": "Look at why it fell and why it was there. Fix the system, not only the item.\n\nCheck whether the same fitting is used elsewhere and inspect all of them."
   },
   {
    "id": "supervisor",
@@ -870,7 +870,7 @@
     "Stop work when people enter the zone or controls are missing",
     "Recognise crews who report potential dropped objects"
    ],
-   "notes": "Plan, provide equipment, walk the area and stop work when controls are missing."
+   "notes": "Plan, provide equipment, walk the area and stop work when controls are missing.\n\nWorkers copy what the supervisor accepts. Walking past an unsecured tool teaches that it is allowed."
   },
   {
    "id": "check6",
