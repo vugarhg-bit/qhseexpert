@@ -88,11 +88,13 @@ const SKIP = new Set("working only awareness and the for with our your work safe
 const words = s => new Set((str(s, 600).toLowerCase().match(/[a-z0-9]+/g) || []).filter(w => w.length > 1 && !SKIP.has(w)).map(w => w.length > 3 ? w.replace(/(ings|ing|es|s)$/, "").slice(0, 6) : w));
 export function findTopic(topics, own) {
   const asked = words(english(str(own, 300))); let best = null;
-  for (const t of Object.values(topics || {})) {
+  for (const [id, t] of Object.entries(topics || {})) {
+    // The short name of the topic ("manual_handling", "h2s_awareness") counts when all of it is in the client's words.
+    const key = [...words(id.replace(/_/g, " "))], named = key.length > 0 && key.every(w => asked.has(w)) && key.length * 2 >= asked.size;
     const title = words(t.title), shared = [...title].filter(w => asked.has(w)).length;
     // Two shared words, or one word when it is all that the client wrote and the main word of the title.
-    if (!(shared >= 2 || (shared === 1 && asked.size === 1 && asked.has([...title][0])))) continue;
-    const score = shared / title.size + shared / asked.size;
+    if (!(named || shared >= 2 || (shared === 1 && asked.size === 1 && asked.has([...title][0])))) continue;
+    const score = (named ? 1 : 0) + shared / title.size + shared / asked.size;
     if (score >= 0.8 && (!best || score > best.score)) best = { t, score };
   }
   return best?.t || null;
