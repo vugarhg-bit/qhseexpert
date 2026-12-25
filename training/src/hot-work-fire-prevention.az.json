@@ -1,0 +1,1009 @@
+{
+ "slug": "hot-work-fire-prevention",
+ "code": "QE-HOT-01",
+ "title": "İsti işlər və yanğının qarşısının alınması",
+ "subtitle": "İcazələr, hazırlıq, qaz testi, yanğın müşahidəsi və qaz avadanlığı — rəhbərlər və işçilər üçün tanışlıq kursu",
+ "summary": "İsti iş təhlükələri və CSB dərsləri, alternativlər və isti iş icazəsi, 35 fut qaydası, rezervuar və tara, qaz testi, yanğın müşahidəsi, qazla qaynaq avadanlığı və geri alov tutucuları, podratçı nəzarəti.",
+ "duration": "1 saat 10 dəq",
+ "status": "Approved",
+ "date": "2026-12-04",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 4,
+  "4": 3,
+  "5": 4,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "İsti işlər və yanğının qarşısının alınması",
+   "sub": "İcazələr, hazırlıq, qaz testi, yanğın müşahidəsi və qaz avadanlığı",
+   "meta": "QHSE Expert · QE-HOT-01 kursu",
+   "notes": "Bu kursu müstəqil öyrənirsiniz. O, qaynaq, kəsmə və daşlamanın yanğın və partlayışa necə səbəb olduğunu və belə işdən əvvəl, işdə və sonra nə edilməli olduğunu izah edir. Hər slaydın altındakı izahı oxuyun.\n\nKurs obyekt təlimini, icazəni və ya praktik yanğınsöndürmə məşqini əvəz etmir. Sonda 20 suallıq imtahan var.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"300\" y=\"380\" width=\"250\" height=\"40\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"330\" y=\"420\" width=\"20\" height=\"120\" fill=\"#9AA9B8\"/><rect x=\"500\" y=\"420\" width=\"20\" height=\"120\" fill=\"#9AA9B8\"/><g transform=\"translate(240,540) scale(1.3,1.3)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#6B4E2E\"/><rect x=\"20\" y=\"-128\" width=\"60\" height=\"14\" rx=\"7\" fill=\"#6B4E2E\"/><rect x=\"74\" y=\"-132\" width=\"20\" height=\"22\" rx=\"6\" fill=\"#081B33\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#6B4E2E\"/><rect x=\"-24\" y=\"-182\" width=\"48\" height=\"52\" rx=\"12\" fill=\"#081B33\"/><rect x=\"-14\" y=\"-166\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#22B38F\"/></g><circle cx=\"260\" cy=\"412\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"282\" cy=\"442\" r=\"8\" fill=\"#F5A623\"/><circle cx=\"304\" cy=\"472\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"326\" cy=\"412\" r=\"8\" fill=\"#F5A623\"/><circle cx=\"348\" cy=\"442\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"370\" cy=\"472\" r=\"8\" fill=\"#F5A623\"/><circle cx=\"392\" cy=\"412\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"414\" cy=\"442\" r=\"8\" fill=\"#F5A623\"/><circle cx=\"436\" cy=\"472\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"458\" cy=\"412\" r=\"8\" fill=\"#F5A623\"/><circle cx=\"480\" cy=\"442\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"370\" cy=\"372\" r=\"16\" fill=\"#FFFFFF\"/><circle cx=\"370\" cy=\"372\" r=\"30\" fill=\"#F5A623\" opacity=\".45\"/><g transform=\"translate(90,540) scale(0.9)\"><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"130\" rx=\"20\" fill=\"#D64545\"/><rect x=\"-10\" y=\"-152\" width=\"20\" height=\"24\" fill=\"#081B33\"/><path d=\"M10 -146 h26 v10\" stroke=\"#081B33\" stroke-width=\"8\" fill=\"none\"/><path d=\"M-10 -146 C-50 -140 -50 -80 -30 -60\" stroke=\"#081B33\" stroke-width=\"7\" fill=\"none\"/><rect x=\"-26\" y=\"-90\" width=\"52\" height=\"30\" fill=\"#FFFFFF\" opacity=\".85\"/></g></svg>"
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə bacaracaqsınız",
+   "items": [
+    "İsti işi və onun yaratdığı yanğın və partlayış təhlükəsini tanımaq",
+    "İsti işin alternativlər, təhlükə təhlili və yazılı icazə tələb etməsinin səbəbini izah etmək",
+    "İş sahəsini hazırlamaq: alışanları köçürmək, ekranlamaq və qorumaq",
+    "Alışan atmosferin nə vaxt və necə test ediləcəyini izah etmək",
+    "Yanğın müşahidəçisi vəzifələrini yerinə yetirmək və yanğın avadanlığından istifadə etmək",
+    "Qazla qaynaq və kəsmə avadanlığından təhlükəsiz istifadə etmək"
+   ],
+   "notes": "Kursdan sonra isti işi tanıya, sahəni hazırlaya, icazəni və qaz testini anlaya, yanğın müşahidəsi apara və qaz avadanlığını yoxlaya bilməlisiniz.\n\nQaynaq gördüyünüz bir yeri təsəvvür edib orada nəyin yana biləcəyini soruşun."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "İsti iş nədir və niyə öldürür",
+     "5 dəq"
+    ],
+    [
+     "2",
+     "Planlaşdırma, alternativlər və isti iş icazəsi",
+     "10 dəq"
+    ],
+    [
+     "3",
+     "Sahənin hazırlanması, rezervuarlar və qaz testi",
+     "10 dəq"
+    ],
+    [
+     "4",
+     "Yanğın müşahidəsi və yanğınsöndürmə avadanlığı",
+     "5 dəq"
+    ],
+    [
+     "5",
+     "Qazla qaynaq və kəsmə avadanlığı",
+     "5 dəq"
+    ],
+    [
+     "6",
+     "Rollar, podratçılar və hadisələrdən dərslər",
+     "5 dəq"
+    ],
+    [
+     "—",
+     "Yekun imtahan: 20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Ardıcıllıq real işdəki kimidir: təhlükəni anlayın, planlaşdırıb icazə alın, sahəni hazırlayın, yanğını müşahidə edin, sonra avadanlıq və rollar."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — İsti iş nədir və niyə öldürür",
+   "num": "01",
+   "notes": "İsti iş o qədər adidir ki, insanlar onu görməməyə başlayır. Bu hissə niyə hörmət tələb etdiyini göstərir."
+  },
+  {
+   "id": "definition",
+   "layout": "statement",
+   "title": "İsti iş: alışdıra bilən alov, qığılcım və ya istilik yaradan hər iş",
+   "sub": "Qaynaq, alovla kəsmə, lehimləmə, daşlama və qığılcım yaradan digər əməliyyatlar isti işdir. Təhlükə yalnız iş yerində deyil — qığılcım və istilik yol gedir.",
+   "notes": "İsti iş alov, qığılcım və ya nəyisə alışdıracaq qədər istilik yaradan hər şeydir. Məşəl aydındır; qığılcım verən daşlama maşını və ya drel də sayılır.\n\nYanğın metrlərlə uzaqda və ya divarın arxasında başlaya bilər.\n\nBir işin isti iş olub-olmadığına əmin deyilsinizsə, soruşun: cır-cındırı alışdıra bilərmi? Bəli isə, isti iş sayın."
+  },
+  {
+   "id": "examples",
+   "layout": "cards",
+   "title": "Obyektlərimizdə tipik isti işlər",
+   "cards": [
+    [
+     "Qaynaq",
+     "Boru qovşaqları, polad konstruksiyalar, rezervuar təmiri, mövcud xətlərə birləşmə"
+    ],
+    [
+     "Kəsmə",
+     "Texniki xidmət və sökmədə oksi-yanacaq və plazma kəsmə"
+    ],
+    [
+     "Daşlama",
+     "Abraziv dairələr isti hissəcikləri uzağa atır"
+    ],
+    [
+     "Qızdırma",
+     "Əymək, ön qızdırma, isti oturtma və donu açmaq üçün məşəllər"
+    ]
+   ],
+   "notes": "Bunlardan hansının sahənizdə baş verdiyini yoxlayın. İlişib qalmış boltu məşəllə qızdırmaq heç kim qaynaq demirsə də isti işdir.\n\nDaşlama çox vaxt unudulur, çünki alov görünmür, amma qığılcımları uzağa gedir."
+  },
+  {
+   "id": "csb-why",
+   "layout": "bullets",
+   "title": "ABŞ Kimyəvi Təhlükəsizlik Şurası (CSB) nə tapdı",
+   "items": [
+    "CSB araşdırmalarında isti iş işçi ölümlərinin ən geniş yayılmış səbəblərindən biridir",
+    "1990-cı ildən rezervuar yanında isti iş yanğın və partlayışlarında 60-dan çox ölüm",
+    "Bülleten 11 hadisəni nəzərdən keçirir; 7-si 2008-ci ilin iyulundan baş verib",
+    "11-in 7-sində qaz testi yox idi; 4-ündə test düzgün deyildi"
+   ],
+   "notes": "Amerika araşdırma şurası rezervuar ətrafındakı bir çox ölümün arxasında isti işi aşkar etdi. Ən tez-tez boşluq qaz testi idi: ya yox, ya da pis aparılıb.\n\nDərs: alışan buxar görünmür və iş başladıqdan sonra gələ bilər.\n\nBu hadisələrin çoxunda kağızda icazə var idi. Zəiflik təhlükələrin işdə real yoxlanılmaması idi."
+  },
+  {
+   "id": "how",
+   "layout": "cards",
+   "title": "İsti iş yanğın və partlayışa necə səbəb olur",
+   "cards": [
+    [
+     "Qığılcım və şlak",
+     "Açıqlıq, barmaqlıq və çatlardan aşağıdakı alışanların üstünə düşür"
+    ],
+    [
+     "Alışan buxar",
+     "Rezervuar, çəllək, boru və kanalizasiyanın içində və ya yanında; iş ilə alışır"
+    ],
+    [
+     "Keçirilən istilik",
+     "Metal divar, boru və arakəsmələrdən o biri tərəfdəki materiala"
+    ],
+    [
+     "Közərmə",
+     "Yavaş başlayan və iş bitdikdən sonra alovlanan yanğınlar"
+    ]
+   ],
+   "notes": "Dörd yol var: başqa yerlərə düşən qığılcım, avadanlığın yanında və ya içində buxar, metaldan keçən istilik və sonradan alovlanan yavaş közərmə.\n\nBaşlamazdan əvvəl dörd istiqamətə baxın: yuxarı, aşağı, arxa və iç.\n\nQığılcım izolyasiya və ya toz içində qala bilər və iş çoxdan davam etdikdən sonra alov verə bilər.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"300\" width=\"560\" height=\"24\" fill=\"#9AA9B8\"/><rect x=\"20\" y=\"560\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"300\" y=\"300\" width=\"70\" height=\"24\" fill=\"#F3F6F9\"/><g transform=\"translate(170,300) scale(0.9,0.9)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#6B4E2E\"/><rect x=\"20\" y=\"-128\" width=\"60\" height=\"14\" rx=\"7\" fill=\"#6B4E2E\"/><rect x=\"74\" y=\"-132\" width=\"20\" height=\"22\" rx=\"6\" fill=\"#081B33\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#6B4E2E\"/><rect x=\"-24\" y=\"-182\" width=\"48\" height=\"52\" rx=\"12\" fill=\"#081B33\"/><rect x=\"-14\" y=\"-166\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#22B38F\"/></g><circle cx=\"230\" cy=\"310\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"245\" cy=\"340\" r=\"8\" fill=\"#F5A623\"/><circle cx=\"260\" cy=\"370\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"275\" cy=\"310\" r=\"8\" fill=\"#F5A623\"/><circle cx=\"290\" cy=\"340\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"260\" cy=\"270\" r=\"16\" fill=\"#FFFFFF\"/><circle cx=\"260\" cy=\"270\" r=\"30\" fill=\"#F5A623\" opacity=\".45\"/><circle cx=\"300\" cy=\"330\" r=\"7\" fill=\"#F5A623\"/><circle cx=\"320\" cy=\"380\" r=\"7\" fill=\"#F5A623\"/><circle cx=\"335\" cy=\"430\" r=\"7\" fill=\"#F5A623\"/><circle cx=\"345\" cy=\"480\" r=\"7\" fill=\"#F5A623\"/><rect x=\"340\" y=\"480\" width=\"150\" height=\"80\" rx=\"6\" fill=\"#C9A26B\"/><path d=\"M360 500 h110 M360 530 h110\" stroke=\"#8B6A3E\" stroke-width=\"6\"/><path d=\"M420 470 q-10 -30 10 -50 q8 25 -10 50\" fill=\"#D64545\" opacity=\".85\"/></svg>"
+  },
+  {
+   "id": "incidents",
+   "layout": "table",
+   "title": "CSB isti iş bülletenindən nümunələr",
+   "head": [
+    "Hadisə",
+    "İl",
+    "Nəticə"
+   ],
+   "rows": [
+    [
+     "Motiva NEZ, Delaware City, Delaware",
+     "2001",
+     "1 ölü, 8 xəsarət"
+    ],
+    [
+     "Partridge-Raleigh neft yatağı, Mississippi",
+     "2006",
+     "3 ölü, 1 xəsarət"
+    ],
+    [
+     "Packaging Corp. of America, Tomahawk, Wisconsin",
+     "2008",
+     "3 ölü, 1 xəsarət"
+    ],
+    [
+     "TEPPCO Partners, Garner, Arkansas",
+     "2009",
+     "3 ölü"
+    ]
+   ],
+   "notes": "Bunlar müxtəlif sahələrdən real hallardır. Diqqət edin: hər dəfə bir neçə adam zərər görüb, çox vaxt rezervuar yanında adi təmir zamanı.\n\nHər halı oxuyub zənciri hansı bir yoxlamanın qıracağını soruşun."
+  },
+  {
+   "id": "law",
+   "layout": "table",
+   "title": "Əsas istinadlar",
+   "head": [
+    "İstinad",
+    "Nəyi əhatə edir"
+   ],
+   "rows": [
+    [
+     "OSHA 29 CFR 1910.252(a)",
+     "Qaynaq və kəsmədə yanğının qarşısının alınması və mühafizə"
+    ],
+    [
+     "NFPA 51B",
+     "İsti iş zamanı yanğının qarşısının alınması (OSHA istinad edir)"
+    ],
+    [
+     "HSE INDG297",
+     "Qazla qaynaq və kəsmə avadanlığının təhlükəsiz istifadəsi"
+    ],
+    [
+     "Sifarişçinin icazə sistemi",
+     "İsti iş icazəsi, qaz testi və səlahiyyətləndirmə qaydaları"
+    ]
+   ],
+   "notes": "Bu istinadlar qarşısının alınması və qaz avadanlığı üzrə qaydaları verir. Sifarişçinin icazə sistemi onları sahə qaydalarına çevirir.\n\nMüqavilənizdə göstərilən istinadın cari mətnindən istifadə edin."
+  },
+  {
+   "id": "law-local",
+   "layout": "statement",
+   "title": "Yerli qanun və sifarişçinin qaydaları birinci yerdədir",
+   "sub": "Milli yanğın təhlükəsizliyi qanunvericiliyini, sifarişçinin iş icazəsi standartını və layihənin SƏTƏM planını yoxlayın. Fərqlənəndə ən sərtini tətbiq edin. [Ölkənizə aid istinadları əlavə edin]",
+   "notes": "Milli qanun və sifarişçi daha sərt məsafə, vaxt və ya təsdiq təyin edə bilər. Fərqlənəndə daha sərtini izləyib başlamazdan əvvəl soruşun.\n\nBəzi sifarişçilər qanun tələb etməsə də öz icazə formasını tələb edir. Başlamazdan əvvəl soruşun."
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Drenaj yanında boru dayağında iki dəqiqə daşlama aparılır. Bu isti işdirmi?",
+   "a": "Bəli. Daşlama drenajdan buxarı alışdıra bilən isti hissəciklər atır. Müddət fərq etmir — isti iş tədbirləri lazımdır.",
+   "notes": "Bəli. Qısa daşlama belə isti hissəciklər atır, drenajda isə buxar ola bilər. İşin müddəti qığılcımın nə edə biləcəyini dəyişmir."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Planlaşdırma, alternativlər və isti iş icazəsi",
+   "num": "02",
+   "notes": "Ən yaxşı yanğın profilaktikası məşəl yanmazdan əvvəl baş verir: isti işin lazım olub-olmadığına qərar verib onu planlaşdırmaq."
+  },
+  {
+   "id": "alternatives",
+   "layout": "statement",
+   "title": "Birinci sual: iş isti işsiz görülə bilərmi?",
+   "sub": "Mümkün olduqda soyuq üsullar: mexaniki kəsmə, boltlu birləşmə və ya əşyanı təhlükəsiz emalatxanaya köçürmək. Qarşısı alınan hər isti iş riski götürür.",
+   "notes": "Boltlu hissə, mexaniki kəsici və ya əşyanı emalatxanaya aparmaq alışma mənbəyini təhlükəli yerdən götürür.\n\nBu sualı qaynaqçı gəldikdən sonra yox, əvvəlcə verin.\n\nBoltlu xamutlar, soyuq kəsmə mişarları və qurğudan kənarda hazırlama alışma mənbəyini tamamilə aradan qaldıra bilər."
+  },
+  {
+   "id": "hierarchy",
+   "layout": "steps",
+   "title": "OSHA 1910.252(a)(1) — bu ardıcıllıqla",
+   "steps": [
+    [
+     "İşi köçürün",
+     "Əşyanı təhlükəsiz yerə aparın, və ya"
+    ],
+    [
+     "Təhlükələri köçürün",
+     "Daşına bilən yanğın təhlükələrini təhlükəsiz yerə aparın, və ya"
+    ],
+    [
+     "Qoruyun",
+     "İstilik, qığılcım və şlakı ekranlarla saxlayın"
+    ],
+    [
+     "Əks halda — dayanın",
+     "Bunlardan heç biri mümkün deyilsə, qaynaq və kəsmə olmaz"
+    ]
+   ],
+   "notes": "Ardıcıllığa əməl edin: işi köçürün; olmursa, yana biləni köçürün; olmursa, qoruyun. Heç biri mümkün deyilsə, iş görülmür.\n\n\"Ehtiyatlı olacağıq\" variant deyil.\n\nYuxarıdan başlayın: işi köçürmək qorumaqdan təhlükəsizdir."
+  },
+  {
+   "id": "analyze",
+   "layout": "bullets",
+   "title": "İşdən əvvəl təhlükələri təhlil edin",
+   "items": [
+    "İşdə və ətrafında hansı alışan və yanan materiallar var?",
+    "Rezervuar, çəllək, kanalizasiya, boru və ya yaxın avadanlıqda buxar ola bilərmi?",
+    "Qığılcım və istilik başqa sahələrə və ya divarın o biri tərəfinə çata bilərmi?",
+    "Sprinkler, detektor və digər yanğın sistemləri təsirlənirmi?",
+    "Yaxında daha kim işləyir və təsirlənə bilər?"
+   ],
+   "notes": "Sahəni bu suallarla gəzin. Gizli şeyləri düşünün: drenaj ağzı, kabel kanalı, divar arxasındakı rezervuar, bir mərtəbə aşağıda işləyənlər, söndürülmüş detektor.\n\nDivarların o biri tərəfinə və döşəmənin altına, iş yerindən görünməyən yerlərə baxın."
+  },
+  {
+   "id": "prohibited",
+   "layout": "cards",
+   "title": "İsti işə harada icazə verilmir",
+   "cards": [
+    [
+     "İcazə verilməyib",
+     "Rəhbərliyin isti işə icazə vermədiyi sahələr"
+    ],
+    [
+     "Sprinklerlər işləmir",
+     "Sprinklerli binalar, mühafizə istismardan çıxarılmış halda"
+    ],
+    [
+     "Partlayış təhlükəli atmosfer",
+     "Düzgün hazırlanmamış rezervuar və avadanlıq daxil"
+    ],
+    [
+     "Kütləvi alışan material",
+     "Açıq, asan alışan materialların böyük miqdarı yaxınlığında"
+    ]
+   ],
+   "notes": "Bəzi şərtlər isti işi istisna edir: icazə yoxdur, sprinklerlər sıradan çıxıb, partlayış təhlükəli atmosfer mümkündür və ya çoxlu asan alışan material var.\n\nŞərt bu siyahıdadırsa, dayanıb yuxarıya bildirin. Heç bir qrafik başlamağa haqq vermir."
+  },
+  {
+   "id": "permit",
+   "layout": "bullets",
+   "title": "Yazılı isti iş icazəsi",
+   "items": [
+    "İşi səlahiyyətləndirən adam sahəni yoxlayır",
+    "Ehtiyat tədbirləri yazılı, yaxşısı icazədə göstərilib",
+    "Yalnız göstərilən yer, iş və vaxt üçün etibarlıdır",
+    "Qaz testi nəticələri və ayırmalarla bağlıdır",
+    "Yalnız yanğın müşahidəsi müddəti bitdikdən sonra bağlanır"
+   ],
+   "notes": "İcazə kiminsə sahəni yoxlayıb tədbirləri təyin etdiyini qeyd edir. Bir yer, iş və vaxtı əhatə edir, yalnız yanğın müşahidəsi bitdikdə bağlanır.\n\nİmzalayan adam ofisdə imzalamalı yox, iş yerində durub baxmalıdır.",
+   "img": "permit"
+  },
+  {
+   "id": "permit-content",
+   "layout": "table",
+   "title": "İcazədə nə olmalıdır — HSE INDG297",
+   "head": [
+    "Bənd",
+    "Cavab verdiyi sual"
+   ],
+   "rows": [
+    [
+     "İş",
+     "Hansı iş, necə və nə vaxt görüləcək?"
+    ],
+    [
+     "Tədbirlər",
+     "Hansı ehtiyat tədbirləri görülməlidir?"
+    ],
+    [
+     "Başlanğıc yoxlaması",
+     "Başlamağın təhlükəsizliyini kim yoxlayır?"
+    ],
+    [
+     "İş yoxlaması",
+     "İş gedərkən kim yoxlayır?"
+    ],
+    [
+     "Tamamlanma",
+     "İşin tam və təhlükəsiz olduğunu kim təsdiqləyir?"
+    ]
+   ],
+   "notes": "Yaxşı icazə beş suala cavab verir: hansı iş, hansı tədbirlər, əvvəl kim yoxlayır, iş zamanı kim yoxlayır və sonunu kim təsdiqləyir.\n\nBir sualın qarşısında ad yoxdursa, yoxlama yəqin baş verməyəcək.\n\nİcazə bir yer və dövr üçündür. Başqa nöqtəyə keçmək yeni yoxlama tələb edir."
+  },
+  {
+   "id": "pha",
+   "layout": "cards",
+   "title": "Proses qurğularında isti iş",
+   "cards": [
+    [
+     "Proses təhlükəsizliyi",
+     "OSHA 1910.119 əhatə olunan proseslərdə və yaxınında isti iş icazəsi tələb edir"
+    ],
+    [
+     "Ayırma",
+     "Əvvəlcə bağlı avadanlığı boşaldın, üfləyin və müsbət ayırın"
+    ],
+    [
+     "Dəyişiklik",
+     "Qurğu şəraiti dəyişsə, dayanıb icazəni yenidən qiymətləndirin"
+    ],
+    [
+     "Saxlama nöqtələri",
+     "Operatorun şəraiti təsdiqləməli olduğu aydın dayanma nöqtələri"
+    ]
+   ],
+   "notes": "Proses qurğularında kiçik sızma böyük yanğını qidalandıra bilər. Bağlı avadanlıq boşaldılır, üflənir və ayrılır, operatorlar razılaşdırılmış nöqtələrdə şəraiti təsdiqləyir. Qurğu pozulması isti işi dayandırır.\n\nBoş hesab edilən xətt yanğının klassik səbəbidir. Ayırmanı yoxlayıb test edin."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Çatlamış dayaq yerindəcə qaynaqla təmir edilə və ya boltlu hissə ilə əvəz edilə bilər. Üstün seçim hansıdır?",
+   "a": "Boltlu əvəz — mümkün olan yerdə isti işə alternativ istifadə edin. İsti iş yenə lazımdırsa, əşyanı təhlükəsiz emalatxanaya aparın.",
+   "notes": "Boltlu hissə ilə əvəz təhlükəni tamam aradan qaldırır. Yerində qaynaq vərdiş yox, son seçimdir."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Sahənin hazırlanması, rezervuarlar və qaz testi",
+   "num": "03",
+   "notes": "İsti iş qaçılmaz olanda sahə ona təhlükəsiz edilir. Bu hissə məsafə, açıqlıqlar, taralar, rezervuarlar və qaz testini əhatə edir."
+  },
+  {
+   "id": "35ft",
+   "layout": "bullets",
+   "title": "Alışanları uzaqlaşdırın — 35 fut qaydası",
+   "items": [
+    "Mümkün olduqda alışanları işdən ən azı 35 fut (10,7 m) uzağa köçürün",
+    "Əks halda onları odadavamlı örtük, qoruyucu və ya pərdələrlə qoruyun",
+    "35 fut radiusda döşəməni süpürün",
+    "Alışan döşəmələri isladın və ya örtün, ya da odadavamlı qalxan istifadə edin"
+   ],
+   "notes": "Slayd Amerika istinad məsafəsini verir. Qığılcım, xüsusən hündürlükdən, bu qədər və daha uzağa gedə bilər.\n\nYana biləni götürün, döşəməni süpürün, köçürülməyəni odadavamlı materialla örtün.\n\nKöçürülə bilməyəni tam odadavamlı materialla örtün və yanğın müşahidəçisi əlavə edin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><circle cx=\"300\" cy=\"300\" r=\"230\" fill=\"#22B38F\" opacity=\".12\" stroke=\"#22B38F\" stroke-width=\"8\" stroke-dasharray=\"20 12\"/><path d=\"M300 300 L530 300\" stroke=\"#0E2F56\" stroke-width=\"6\"/><path d=\"M515 288 l15 12 l-15 12\" stroke=\"#0E2F56\" stroke-width=\"6\" fill=\"none\"/><circle cx=\"270\" cy=\"310\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"285\" cy=\"340\" r=\"8\" fill=\"#F5A623\"/><circle cx=\"300\" cy=\"370\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"315\" cy=\"310\" r=\"8\" fill=\"#F5A623\"/><circle cx=\"330\" cy=\"340\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"300\" cy=\"270\" r=\"16\" fill=\"#FFFFFF\"/><circle cx=\"300\" cy=\"270\" r=\"30\" fill=\"#F5A623\" opacity=\".45\"/><g transform=\"translate(300,330) scale(0.6,0.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#6B4E2E\"/><rect x=\"20\" y=\"-128\" width=\"60\" height=\"14\" rx=\"7\" fill=\"#6B4E2E\"/><rect x=\"74\" y=\"-132\" width=\"20\" height=\"22\" rx=\"6\" fill=\"#081B33\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#6B4E2E\"/><rect x=\"-24\" y=\"-182\" width=\"48\" height=\"52\" rx=\"12\" fill=\"#081B33\"/><rect x=\"-14\" y=\"-166\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#22B38F\"/></g><rect x=\"540\" y=\"70\" width=\"40\" height=\"40\" rx=\"4\" fill=\"#C9A26B\"/><rect x=\"40\" y=\"500\" width=\"40\" height=\"40\" rx=\"4\" fill=\"#C9A26B\"/><rect x=\"20\" y=\"100\" width=\"40\" height=\"40\" rx=\"4\" fill=\"#C9A26B\"/></svg>"
+  },
+  {
+   "id": "openings",
+   "layout": "cards",
+   "title": "Açıqlıqlar, divarlar və kanallar",
+   "cards": [
+    [
+     "Açıqlıq və çatlar",
+     "Qığılcım keçməsin deyə döşəmə, divar, qapı və pəncərə açıqlıqlarını örtün"
+    ],
+    [
+     "Kanal və konveyerlər",
+     "Qığılcım daşıya biləcəkləri qoruyun və ya dayandırın"
+    ],
+    [
+     "Divarın o biri tərəfi",
+     "Metal divarların arxasındakı alışanları götürün və ya orada müşahidəçi qoyun"
+    ],
+    [
+     "Borular",
+     "Alışa biləcək materiala toxunan boruları qızdırmayın"
+    ]
+   ],
+   "notes": "Qığılcım boşluq tapır: barmaqlıq, kabel dəliyi, qapı çatı, hava kanalı. Onları örtün.\n\nMetal divar istilik ötürür, o biri tərəfdə nəyin toxunduğuna baxın.\n\nKanal və kabel yollarını yoxlayın: qığılcımı heç kimin baxmadığı otaqlara aparır."
+  },
+  {
+   "id": "shield",
+   "layout": "bullets",
+   "title": "İşin ekranlanması",
+   "items": [
+    "Qaynaq pərdələri, ekranlar və odadavamlı yorğanlar istifadə edin",
+    "Qaz şlanqlarını alov, istilik, qığılcım və sıçrantıdan qoruyun",
+    "Ekranlar digər işçiləri qövs işığı və isti hissəciklərdən də qoruyur",
+    "İş zamanı ekranları yoxlayın — onlar yerindən oynayır və yanıb deşilir"
+   ],
+   "notes": "Ekran və yorğanlar qığılcımı saxlayır və başqalarının gözünü qoruyur. Onlar yerindən oynayır və yanır, ona görə iş zamanı baxın.\n\nŞlanqları qığılcım yolundan kənarda saxlayın.\n\nDeşikli və ya yağlı yorğan mühafizə deyil; istifadədən əvvəl yoxlayın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"300\" y=\"200\" width=\"16\" height=\"340\" fill=\"#9AA9B8\"/><rect x=\"520\" y=\"200\" width=\"16\" height=\"340\" fill=\"#9AA9B8\"/><path d=\"M308 210 H528\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><rect x=\"316\" y=\"214\" width=\"40\" height=\"300\" fill=\"#F5A623\" opacity=\".85\"/><rect x=\"358\" y=\"214\" width=\"40\" height=\"300\" fill=\"#F5A623\" opacity=\".85\"/><rect x=\"400\" y=\"214\" width=\"40\" height=\"300\" fill=\"#F5A623\" opacity=\".85\"/><rect x=\"442\" y=\"214\" width=\"40\" height=\"300\" fill=\"#F5A623\" opacity=\".85\"/><rect x=\"484\" y=\"214\" width=\"40\" height=\"300\" fill=\"#F5A623\" opacity=\".85\"/><g transform=\"translate(170,540) scale(1.1,1.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#6B4E2E\"/><rect x=\"20\" y=\"-128\" width=\"60\" height=\"14\" rx=\"7\" fill=\"#6B4E2E\"/><rect x=\"74\" y=\"-132\" width=\"20\" height=\"22\" rx=\"6\" fill=\"#081B33\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#6B4E2E\"/><rect x=\"-24\" y=\"-182\" width=\"48\" height=\"52\" rx=\"12\" fill=\"#081B33\"/><rect x=\"-14\" y=\"-166\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#22B38F\"/></g><circle cx=\"275\" cy=\"420\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"288\" cy=\"450\" r=\"8\" fill=\"#F5A623\"/><circle cx=\"300\" cy=\"480\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"312\" cy=\"420\" r=\"8\" fill=\"#F5A623\"/><circle cx=\"325\" cy=\"450\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"300\" cy=\"380\" r=\"16\" fill=\"#FFFFFF\"/><circle cx=\"300\" cy=\"380\" r=\"30\" fill=\"#F5A623\" opacity=\".45\"/><rect x=\"80\" y=\"520\" width=\"200\" height=\"16\" rx=\"5\" fill=\"#22B38F\" opacity=\".7\"/></svg>"
+  },
+  {
+   "id": "containers",
+   "layout": "statement",
+   "title": "Alışan maddə saxlamış tara təhlükəsizliyi sübut olunana qədər heç vaxt qızdırılmır və kəsilmir",
+   "sub": "Çəllək, rezervuar və borular heç bir alışan material və qalıq qalmayacaq dərəcədə təmizlənməli, birləşmələr ayrılmalı və ya kor edilməli, boşluqlar havalandırılmalıdır.",
+   "notes": "\"Boş\" çəllək çox vaxt ən təhlükəlidir: nazik qalıq təbəqəsi qızdırılanda partlamağa kifayət qədər buxar yaradır.\n\nTəmiz və havalandırılmış olduğuna sübut olmadan qızdırmayın və kəsməyin.\n\nBoş çəllək buxar saxladığı üçün doludan təhlükəli ola bilər."
+  },
+  {
+   "id": "tanks",
+   "layout": "cards",
+   "title": "Rezervuarlarda və ətrafında isti iş — CSB-nin diqqəti",
+   "cards": [
+    [
+     "Yaxın rezervuarlar",
+     "İşə yaxın rezervuarların ventillərindən və açıqlıqlarından buxar"
+    ],
+    [
+     "Bağlı rezervuarlar",
+     "Boru xətləri digər aparatlardan buxarı işə gətirə bilər"
+    ],
+    [
+     "Qalıqlar",
+     "Lil və ərp qızdırılanda buxar buraxa bilər"
+    ],
+    [
+     "Ayırma",
+     "İşə başlamazdan əvvəl ayırın, boşaldın, təmizləyin və havalandırın"
+    ]
+   ],
+   "notes": "Buxar yanındakı rezervuardan ventillər və ya boru ilə, ya da işdən qızan lildən gələ bilər. Ayırın, boşaldın, təmizləyin, havalandırın, sonra test edin.\n\nBuxar doldurma zamanı və ya isti havada ventildən çıxa bilər, ona görə şərait gün ərzində dəyişir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"220\" width=\"300\" height=\"320\" rx=\"20\" fill=\"#9AA9B8\"/><ellipse cx=\"240\" cy=\"220\" rx=\"150\" ry=\"30\" fill=\"#7E8D9C\"/><path d=\"M150 200 q-15 -40 0 -80 q15 -40 0 -80\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\" opacity=\".6\"/><path d=\"M195 200 q-15 -40 0 -80 q15 -40 0 -80\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\" opacity=\".6\"/><path d=\"M240 200 q-15 -40 0 -80 q15 -40 0 -80\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\" opacity=\".6\"/><path d=\"M285 200 q-15 -40 0 -80 q15 -40 0 -80\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\" opacity=\".6\"/><path d=\"M330 200 q-15 -40 0 -80 q15 -40 0 -80\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\" opacity=\".6\"/><rect x=\"250\" y=\"140\" width=\"40\" height=\"80\" fill=\"#9AA9B8\"/><g transform=\"translate(500,540) scale(-1.0,1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#6B4E2E\"/><rect x=\"20\" y=\"-128\" width=\"60\" height=\"14\" rx=\"7\" fill=\"#6B4E2E\"/><rect x=\"74\" y=\"-132\" width=\"20\" height=\"22\" rx=\"6\" fill=\"#081B33\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#6B4E2E\"/><rect x=\"-24\" y=\"-182\" width=\"48\" height=\"52\" rx=\"12\" fill=\"#081B33\"/><rect x=\"-14\" y=\"-166\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#22B38F\"/></g><circle cx=\"375\" cy=\"452\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"388\" cy=\"482\" r=\"8\" fill=\"#F5A623\"/><circle cx=\"400\" cy=\"512\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"412\" cy=\"452\" r=\"8\" fill=\"#F5A623\"/><circle cx=\"425\" cy=\"482\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"400\" cy=\"412\" r=\"16\" fill=\"#FFFFFF\"/><circle cx=\"400\" cy=\"412\" r=\"30\" fill=\"#F5A623\" opacity=\".45\"/><circle cx=\"300\" cy=\"90\" r=\"40\" fill=\"none\" stroke=\"#D64545\" stroke-width=\"10\"/><path d=\"M272 118 L328 62\" stroke=\"#D64545\" stroke-width=\"10\"/></svg>"
+  },
+  {
+   "id": "gas-test",
+   "layout": "bullets",
+   "title": "Atmosferi izləyin",
+   "items": [
+    "Düzgün kalibrlənmiş alışan qaz detektoru ilə test edin",
+    "İsti işdən əvvəl və iş zamanı test edin",
+    "Avadanlığın içində, açıqlıqlarda və yaxın sahələrdə test edin",
+    "İcazə haradan, nə qədər tez-tez və qəbul həddini göstərir",
+    "Siqnal çalarsa və ya şərait dəyişərsə işi dayandırın"
+   ],
+   "notes": "İşdən əvvəl və iş zamanı kalibrlənmiş detektorla içəridə, açıqlıqlarda və yaxında test edin. İcazə həddi göstərir. Siqnal dayanıb çıxmaq deməkdir.\n\nSəhər nəticəsi günorta barədə heç nə demir.\n\nBuxarın toplanacağı və qığılcımın gedəcəyi yerdə test edin, yalnız sinə hündürlüyündə yox.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"260\" width=\"200\" height=\"280\" rx=\"16\" fill=\"#9AA9B8\"/><rect x=\"140\" y=\"230\" width=\"40\" height=\"40\" fill=\"#9AA9B8\"/><g transform=\"translate(380,540) scale(1.2)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"300\" y=\"300\" width=\"70\" height=\"100\" rx=\"12\" fill=\"#F5A623\"/><rect x=\"312\" y=\"315\" width=\"46\" height=\"34\" rx=\"4\" fill=\"#081B33\"/><circle cx=\"335\" cy=\"375\" r=\"9\" fill=\"#22B38F\"/><path d=\"M300 360 C240 330 200 280 165 255\" stroke=\"#081B33\" stroke-width=\"6\" fill=\"none\"/></svg>"
+  },
+  {
+   "id": "hazardous-area",
+   "layout": "cards",
+   "title": "Təhlükəli sahədə isti iş",
+   "cards": [
+    [
+     "Qaz testi",
+     "Başlamazdan əvvəl qaz testinin aparıldığını təsdiqləyin"
+    ],
+    [
+     "Fasiləsiz monitorinq",
+     "İş zamanı qaz daim izlənilir"
+    ],
+    [
+     "Alışma mənbələri",
+     "Hər alışma mənbəyini müəyyən edib nəzarətdə saxlayın"
+    ],
+    [
+     "Səlahiyyətləndirmə",
+     "Hər isti işdən əvvəl icazə alın"
+    ]
+   ],
+   "notes": "Alışan qazın ola biləcəyi sahələrdə isti iş icazə, aparılmış test, fasiləsiz monitorinq və hər alışma mənbəyinə nəzarət tələb edir.\n\nMonitor siqnal verirsə, dayanın, alışmanı götürün və çıxın; yalnız yeni yoxlamadan sonra davam edin."
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Saat 08:00-da rezervuar daxilində qaz testi təmiz idi. Qaynaq bütün günü davam edir. Bir test kifayətdirmi?",
+   "a": "Xeyr. İcazədə göstərildiyi kimi işdən əvvəl və iş zamanı, iş nöqtəsində və yaxında atmosferi izləyin.",
+   "notes": "Xeyr. Qurğu işlədikcə, temperatur artdıqca və iş davam etdikcə şərait dəyişir. İcazənin tələb etdiyi kimi iş nöqtəsində və ətrafında izləməyə davam edin."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Yanğın müşahidəsi və yanğınsöndürmə avadanlığı",
+   "num": "04",
+   "notes": "Tədbirlər uğursuz ola bilər. Müşahidə edən adam kiçik yanğını böyüməzdən əvvəl dayandıra bilər."
+  },
+  {
+   "id": "when-watch",
+   "layout": "cards",
+   "title": "OSHA nə vaxt yanğın müşahidəçisi tələb edir",
+   "cards": [
+    [
+     "Yaxın alışanlar",
+     "İşə 35 futdan (10,7 m) yaxın əhəmiyyətli alışanlar"
+    ],
+    [
+     "Asan alışan",
+     "35 futdan uzaqda, qığılcımla asan alışan materiallar"
+    ],
+    [
+     "Açıqlıqlar",
+     "35 fut daxilində alışanları açan divar və döşəmə açıqlıqları"
+    ],
+    [
+     "O biri tərəf",
+     "Metal divar, tavan və damın o biri tərəfindəki alışanlar"
+    ]
+   ],
+   "notes": "Yanğın müşahidəçisi alışanlar yaxın, asan alışan, açıqlıqdan əlçatan və ya səthin o biri tərəfinə toxunan olduqda lazımdır. Bir çox obyekt sadəcə bütün isti işlərdə tələb edir.\n\nŞübhə varsa, müşahidəçi qoyun: yanğınla müqayisədə xərc kiçikdir."
+  },
+  {
+   "id": "watch-duties",
+   "layout": "bullets",
+   "title": "Yanğın müşahidəçisinin vəzifələri",
+   "items": [
+    "İşi, qığılcım yolunu, aşağı və arxa sahələri izləmək",
+    "Uyğun odsöndürənləri hazır saxlayıb istifadəni bilmək",
+    "Həyəcan verməyi və işi dayandırmağı bilmək",
+    "Müşahidədən diqqəti yayındıran başqa iş görməmək",
+    "Getməzdən əvvəl işdən sonra sahəni yoxlamaq"
+   ],
+   "notes": "Müşahidəçinin bir işi var: baxmaq. Ona odsöndürən, siqnalı bilmək və işi dayandırmaq səlahiyyəti lazımdır.\n\nDetalı tutmaq və ya alət gətirmək heç kimin baxmaması deməkdir.\n\nMüşahidəçi başqa iş görmür və həmin nöqtədən həyəcan verməyi bilir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"40\" y=\"200\" width=\"300\" height=\"20\" fill=\"#9AA9B8\"/><rect x=\"40\" y=\"220\" width=\"20\" height=\"320\" fill=\"#9AA9B8\"/><g transform=\"translate(170,200) scale(0.8,0.8)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#6B4E2E\"/><rect x=\"20\" y=\"-128\" width=\"60\" height=\"14\" rx=\"7\" fill=\"#6B4E2E\"/><rect x=\"74\" y=\"-132\" width=\"20\" height=\"22\" rx=\"6\" fill=\"#081B33\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#6B4E2E\"/><rect x=\"-24\" y=\"-182\" width=\"48\" height=\"52\" rx=\"12\" fill=\"#081B33\"/><rect x=\"-14\" y=\"-166\" width=\"28\" height=\"12\" rx=\"3\" fill=\"#22B38F\"/></g><circle cx=\"210\" cy=\"220\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"225\" cy=\"250\" r=\"8\" fill=\"#F5A623\"/><circle cx=\"240\" cy=\"280\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"255\" cy=\"220\" r=\"8\" fill=\"#F5A623\"/><circle cx=\"270\" cy=\"250\" r=\"5\" fill=\"#F5A623\"/><circle cx=\"240\" cy=\"180\" r=\"16\" fill=\"#FFFFFF\"/><circle cx=\"240\" cy=\"180\" r=\"30\" fill=\"#F5A623\" opacity=\".45\"/><g transform=\"translate(430,540) scale(1.2)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(520,540) scale(0.8)\"><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"130\" rx=\"20\" fill=\"#D64545\"/><rect x=\"-10\" y=\"-152\" width=\"20\" height=\"24\" fill=\"#081B33\"/><path d=\"M10 -146 h26 v10\" stroke=\"#081B33\" stroke-width=\"8\" fill=\"none\"/><path d=\"M-10 -146 C-50 -140 -50 -80 -30 -60\" stroke=\"#081B33\" stroke-width=\"7\" fill=\"none\"/><rect x=\"-26\" y=\"-90\" width=\"52\" height=\"30\" fill=\"#FFFFFF\" opacity=\".85\"/></g><circle cx=\"460\" cy=\"130\" r=\"56\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"8\"/><path d=\"M460 130 V92 M460 130 L490 146\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "after",
+   "layout": "statement",
+   "title": "İş bitdikdən sonra ən azı 30 dəqiqə müşahidəni davam etdirin",
+   "sub": "Qaynaqçı getdikdən sonra közərən yanğın alovlana bilər. OSHA ən azı yarım saat tələb edir; HSE ən azı 30 dəqiqə, alışma gec inkişaf edən və ya çətin aşkar olan yerdə 60 dəqiqə tövsiyə edir.",
+   "notes": "Briqada getdikdən sonra közərən material alovlana bilər. Ən azı slayddakı vaxtı, gizli yerlər və yavaş yanan materiallar üçün daha çox qalın.\n\nNövbə sonunda heç kim tez getməsin deyə müşahidə vaxtını işə daxil edin."
+  },
+  {
+   "id": "extinguishers",
+   "layout": "bullets",
+   "title": "İş yerində yanğınsöndürmə avadanlığı",
+   "items": [
+    "İş yerində dərhal istifadəyə hazır uyğun odsöndürənlər",
+    "Yana biləcək materiallara görə növünü seçin",
+    "İşdən əvvəl manometri, möhürü və yoxlama etiketini yoxlayın",
+    "Ən yaxın siqnal nöqtəsini və şlanq barabanını bilin",
+    "Qaynaq avadanlığı ilə yanğın avadanlığının qarşısını heç vaxt kəsməyin"
+   ],
+   "notes": "Odsöndürəni yanğın başlayanda yox, işdən əvvəl yoxlayın. Növü materiala uyğun seçin, yolu açıq saxlayın.\n\nBaşlamazdan əvvəl manometr və möhürü yoxlayıb istifadəni bildiyinizə əmin olun.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(160,540) scale(1.5)\"><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"130\" rx=\"20\" fill=\"#D64545\"/><rect x=\"-10\" y=\"-152\" width=\"20\" height=\"24\" fill=\"#081B33\"/><path d=\"M10 -146 h26 v10\" stroke=\"#081B33\" stroke-width=\"8\" fill=\"none\"/><path d=\"M-10 -146 C-50 -140 -50 -80 -30 -60\" stroke=\"#081B33\" stroke-width=\"7\" fill=\"none\"/><rect x=\"-26\" y=\"-90\" width=\"52\" height=\"30\" fill=\"#FFFFFF\" opacity=\".85\"/></g><g transform=\"translate(330,540) scale(1.2)\"><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"130\" rx=\"20\" fill=\"#D64545\"/><rect x=\"-10\" y=\"-152\" width=\"20\" height=\"24\" fill=\"#081B33\"/><path d=\"M10 -146 h26 v10\" stroke=\"#081B33\" stroke-width=\"8\" fill=\"none\"/><path d=\"M-10 -146 C-50 -140 -50 -80 -30 -60\" stroke=\"#081B33\" stroke-width=\"7\" fill=\"none\"/><rect x=\"-26\" y=\"-90\" width=\"52\" height=\"30\" fill=\"#FFFFFF\" opacity=\".85\"/></g><rect x=\"430\" y=\"300\" width=\"120\" height=\"160\" rx=\"10\" fill=\"#D64545\"/><rect x=\"446\" y=\"320\" width=\"88\" height=\"60\" rx=\"6\" fill=\"#FFFFFF\"/><path d=\"M470 400 v40 M510 400 v40\" stroke=\"#FFFFFF\" stroke-width=\"8\"/></svg>"
+  },
+  {
+   "id": "if-fire",
+   "layout": "steps",
+   "title": "Yanğın başlayarsa",
+   "steps": [
+    [
+     "Dayandırmaq",
+     "İsti işi dayandırıb qazı və ya gücü kəsin"
+    ],
+    [
+     "Həyəcan",
+     "Həyəcan verib başqalarını xəbərdar edin"
+    ],
+    [
+     "Təhlükəsizdirsə söndürün",
+     "Kiçik yanğını yalnız təlimli və təhlükəsiz olduqda söndürün"
+    ],
+    [
+     "Təxliyə etmək",
+     "Təhlükəsiz yolla çıxıb toplanma nöqtəsinə bildirin"
+    ]
+   ],
+   "notes": "İşi və qazı kəsin, həyəcan verin, yalnız təlimli olub çıxış arxanızda olanda kiçik yanğını söndürün, sonra çıxıb bildirin.\n\nYanğınla yalnız kiçik olduqda, təlimli olduqda və çıxış açıq qaldıqda mübarizə aparın."
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Qaynaqçı 16:55-də bitirir. Yanğın müşahidəçisi onunla 17:00-da gedə bilərmi?",
+   "a": "Xeyr. Yanğın müşahidəsi iş bitdikdən sonra ən azı 30 dəqiqə, alışma yavaş inkişaf edə biləndə daha uzun davam edir.",
+   "notes": "Xeyr. Müşahidə 16:55-dən sonra ən azı 30 dəqiqə, icazə və ya risk tələb edirsə daha uzun davam edir."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Qazla qaynaq və kəsmə avadanlığı",
+   "num": "05",
+   "notes": "Qazla kəsmə və qaynaq avadanlığı yanacaq və oksigeni təzyiq altında saxlayır. Bu hissə sızma, geri alov və balonları əhatə edir."
+  },
+  {
+   "id": "equipment",
+   "layout": "bullets",
+   "title": "Oksi-yanacaq avadanlığı: əsas hissələr",
+   "items": [
+    "Oksigen və yanacaq qaz balonları, şaquli bərkidilmiş",
+    "Balon ventillərinə taxılmış reduktorlar",
+    "Reduktorların yanında hər iki şlanqda geri alov tutucuları",
+    "Saz vəziyyətdə şlanqlar, istilikdən və hərəkətdən kənarda",
+    "Düzgün ucluqlu məşəl"
+   ],
+   "notes": "Hissələri öyrənin və qazın balondan məşələ yolunu izləyin. Hər hissənin işi var; çatışmayan tutucu və ya zədəli şlanq bir mühafizəni götürür.\n\nŞlanq və birləşmələri sızma mayesi ilə yoxlayın, heç vaxt alovla.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"105\" y=\"180\" width=\"90\" height=\"360\" rx=\"40\" fill=\"#7A1F7A\"/><rect x=\"138\" y=\"150\" width=\"24\" height=\"34\" fill=\"#9AA9B8\"/><circle cx=\"150\" cy=\"135\" r=\"24\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"6\"/><rect x=\"170\" y=\"128\" width=\"40\" height=\"18\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"245\" y=\"180\" width=\"90\" height=\"360\" rx=\"40\" fill=\"#3A6EA5\"/><rect x=\"278\" y=\"150\" width=\"24\" height=\"34\" fill=\"#9AA9B8\"/><circle cx=\"290\" cy=\"135\" r=\"24\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"6\"/><rect x=\"310\" y=\"128\" width=\"40\" height=\"18\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"80\" y=\"330\" width=\"300\" height=\"16\" rx=\"6\" fill=\"#0E2F56\"/><path d=\"M210 137 C300 80 400 140 430 260 M350 137 C420 110 470 180 450 260\" stroke=\"#081B33\" stroke-width=\"8\" fill=\"none\"/><path d=\"M210 137 C300 80 400 140 430 260\" stroke=\"#D64545\" stroke-width=\"3\" fill=\"none\"/><rect x=\"420\" y=\"250\" width=\"44\" height=\"120\" rx=\"10\" fill=\"#9AA9B8\"/><rect x=\"430\" y=\"370\" width=\"24\" height=\"60\" fill=\"#F5A623\"/></svg>"
+  },
+  {
+   "id": "leaks",
+   "layout": "cards",
+   "title": "Qaz sızmasının qarşısını almaq",
+   "cards": [
+    [
+     "Səbəblər",
+     "Zədəli və ya pis saxlanılan avadanlıq, zəif birləşmələr, açıq qalan ventillər"
+    ],
+    [
+     "Bağlayın",
+     "İş bitəndə və ya balonları daşımazdan əvvəl balon ventillərini bağlayın"
+    ],
+    [
+     "Sızma testi",
+     "Sızma aşkarlama mayesi istifadə edin — heç vaxt açıq alov"
+    ],
+    [
+     "Zədəli şlanq",
+     "Təmir etməyin; qısaldıb düzgün sıxılmış fitinqlərlə yenidən taxın"
+    ]
+   ],
+   "notes": "Sızma zədəli hissə, boş birləşmə və açıq ventildən gəlir. Onları sızma mayesi ilə tapın, istifadədən sonra ventilləri bağlayın, pis şlanqları düzgün dəyişin.\n\nQaz qoxusu gəlirsə, axtarmazdan əvvəl dayanın, ventilləri bağlayın və havalandırın."
+  },
+  {
+   "id": "flashback",
+   "layout": "cards",
+   "title": "Geri alışma və geri alov",
+   "cards": [
+    [
+     "Geri alışma (backfire)",
+     "Alov bir partlayış səsi ilə ucluğa geri yanır; nasazlığı göstərə bilər"
+    ],
+    [
+     "Geri alov (flashback)",
+     "Alov şlanqa və ya reduktora qayıdır — partlaya bilər"
+    ],
+    [
+     "Səbəb",
+     "Çox vaxt oksigenin yanacaq qazı şlanqına əks axını"
+    ],
+    [
+     "Geri alov tutucuları",
+     "Hər iki şlanqa taxın; tək əks klapan geri alovu dayandırmır"
+    ]
+   ],
+   "notes": "Geri alışma ucluqda bir partlayış səsidir. Geri alov isə avadanlığın içinə gedib partlayışa səbəb ola bilər. Hər iki şlanqa tutucu taxın və yenidən başlamazdan əvvəl səbəbini soruşun.\n\nTutucular riski azaldır, amma düzgün yandırma və söndürmə addımlarını əvəz etmir."
+  },
+  {
+   "id": "acetylene",
+   "layout": "statement",
+   "title": "Asetilen balonu qızır və ya titrəyirsə: təxliyə edin",
+   "sub": "Hər kəsi dərhal uzaqlaşdırıb yanğın xidmətini çağırın. Təlim keçməmisinizsə, onu tərpətməyə və soyutmağa cəhd etməyin.",
+   "notes": "Isti və ya titrəyən asetilen balonu daxildə parçalana və sonradan partlaya bilər. Sahəni boşaldıb yanğın xidmətini çağırın.\n\nTəlimsiz və xidmətin göstərişi olmadan balonu tərpətməyin və soyutmayın."
+  },
+  {
+   "id": "storage",
+   "layout": "bullets",
+   "title": "Balonlardan istifadə və saxlama",
+   "items": [
+    "Avadanlıq istifadə olunmayanda balon ventillərini bağlayın",
+    "Balonları zəif havalandırılan otaqlara və qapalı məkanlara aparmayın",
+    "Ventil bağlı ikən sızan balonu təhlükəsizdirsə çölə çıxarın, təchizatçıya bildirin",
+    "Qapalı məkanda uzun fasilələrdə məşəl qazını kənardan bağlayın"
+   ],
+   "notes": "İstifadə olunmayanda ventilləri bağlayıb balonları qapalı və zəif havalandırılan yerlərdən kənarda saxlayın, çünki sızan qaz orada toplanır.\n\nOksigeni yanacaq qazı və yağdan uzaq saxlayın; oksigen fitinqlərinə yağlı əlcəklə toxunmayın."
+  },
+  {
+   "id": "special",
+   "layout": "cards",
+   "title": "Xüsusi təhlükələr",
+   "cards": [
+    [
+     "Şinli təkərlər",
+     "Havası buraxılmış olsa da, şinli təkərlərdə qaynaq və kəsmədən çəkinin"
+    ],
+    [
+     "Örtüklü panellər",
+     "Alışan örtüklü metalda və sendviç panellərdə qaynaq olmaz"
+    ],
+    [
+     "Alışan divarlar",
+     "Alışan divar, arakəsmə, tavan və döşəmələri qoruyun"
+    ],
+    [
+     "Şlanqlar",
+     "Şlanqları qığılcım yolundan və isti şlakdan uzaq saxlayın"
+    ]
+   ],
+   "notes": "Bəzi əşyalar özü təhlükəlidir: təkər qızdırılanda şin partlaya, sendviç panel isə içəridə görünmədən yana bilər.\n\nÖrtüyün və ya materialın nə olduğunu bilmirsinizsə, qızdırmazdan əvvəl öyrənin: tüstü zəhərli ola bilər."
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Şlanq birləşməsi yanında yanacaq qazı qoxusu gəlir. Sızmanı necə tapırsınız?",
+   "a": "Balon ventillərini bağlayın, sonra sızma aşkarlama məhlulu istifadə edin. Qaz sızmasını axtarmaq üçün heç vaxt açıq alovdan istifadə etməyin.",
+   "notes": "Ventilləri bağlayıb birləşməni sızma mayesi ilə yoxlayın. Alov məhz axtardığınızı alışdırar."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Rollar, podratçılar və hadisələrdən dərslər",
+   "num": "06",
+   "notes": "Təhlükəsiz isti iş rəhbər, nəzarətçi və podratçıların öz rolunu oynamasını tələb edir."
+  },
+  {
+   "id": "management",
+   "layout": "cards",
+   "title": "Rəhbərliyin vəzifələri — OSHA 1910.252(a)(2)(xiii)",
+   "cards": [
+    [
+     "Təyin olunmuş sahələr",
+     "Yanğın potensialına görə kəsmə və qaynaq sahələri təyin edin"
+    ],
+    [
+     "Səlahiyyətləndirən şəxs",
+     "Həmin sahələrdən kənarda isti işə kimin icazə verəcəyini təyin edin"
+    ],
+    [
+     "Təlim",
+     "Kəsicilər, qaynaqçılar və nəzarətçilərin öyrədilməsini təmin edin"
+    ],
+    [
+     "Podratçılar",
+     "Podratçılara sahədəki alışan materiallar və təhlükələr barədə deyin"
+    ]
+   ],
+   "notes": "Rəhbərlik isti işə harada icazə verildiyinə və başqa yerdə kimin icazə verə biləcəyinə qərar verir, adamların öyrədilməsini və podratçıların məlumatlandırılmasını təmin edir.\n\nİşarələnmiş daimi isti iş postu müvəqqəti icazələrin sayını azaldır."
+  },
+  {
+   "id": "supervisor",
+   "layout": "bullets",
+   "title": "Nəzarətçinin vəzifələri — OSHA 1910.252(a)(2)(xiv)",
+   "items": [
+    "İş yerindəki alışanları və təhlükəli sahələri müəyyən edin",
+    "Alışanları qoruyun: işi köçürün, onları götürün və ya ekranlayın",
+    "İş zamanı alışanları açan qurğu əməliyyatları getməsin deyə cədvəl qurun",
+    "İcazə alın, yanğın avadanlığı və müşahidəçilərin yerində olduğunu yoxlayın"
+   ],
+   "notes": "Nəzarətçi qaydaları gündəlik işə çevirir: nəyin yana biləcəyini müəyyən edir, qoruyur, toqquşan əməliyyatlardan çəkinir, icazə və müşahidəçini təsdiqləyir.\n\nNəzarətçi yalnız başlanğıcda yox, iş zamanı da gəlir."
+  },
+  {
+   "id": "contractors",
+   "layout": "cards",
+   "title": "Öyrədin və nəzarət edin",
+   "cards": [
+    [
+     "Hərtərəfli öyrədin",
+     "İşçilər və podratçılar isti iş təhlükələrini və icazəni anlayır"
+    ],
+    [
+     "Podratçılara nəzarət",
+     "Sahə sahibi podratçının isti işinə və tədbirlərinə nəzarət edir"
+    ],
+    [
+     "Təhlükələri paylaşın",
+     "Podratçılara yaxın rezervuar və xətlərdə nə olduğu deyilir"
+    ],
+    [
+     "Danışın",
+     "Şərait təhlükəlidirsə, hər kəs isti işi dayandıra bilər"
+    ]
+   ],
+   "notes": "Podratçı rezervuarlarınızda nə olduğunu bilməyə bilər. Sahə sahibi təhlükələri paylaşır, işə nəzarət edir və hər kəsin təhlükəli olanda dayandırmasını gözləyir.\n\nYandırmazdan əvvəl podratçıdan icazəni sizə izah etməsini xahiş edin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"200\" y=\"150\" width=\"200\" height=\"140\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"225\" y=\"175\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"225\" y=\"201\" width=\"110\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"225\" y=\"227\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"225\" y=\"253\" width=\"110\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><g transform=\"translate(150,540) scale(1.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(300,540) scale(1.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"20\" y=\"-176\" width=\"14\" height=\"60\" rx=\"7\" fill=\"#F28C28\" transform=\"rotate(20 27 -120)\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(450,540) scale(1.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "deep-1",
+   "title": "İsti iş yanğını necə başladır",
+   "notes": "Dörd xüsusiyyət isti işi aldadıcı edir: qığılcım yol gedir, istilik keçir, buxar toplanır və yanğın gec başlayır.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Qığılcım yol gedir",
+     "Diyirlənir, boşluqlardan düşür və işdən uzaqda ilişir."
+    ],
+    [
+     "İstilik keçir",
+     "Metal istiliyi divar və borulardan görmədiyiniz materiala aparır."
+    ],
+    [
+     "Buxar toplanır",
+     "Təmiz görünən məkan qızdırılanda buxar buraxa bilər."
+    ],
+    [
+     "Yanğın gec başlayır",
+     "Közərmə briqada yığışdıqdan xeyli sonra davam edə bilər."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: barmaqlıqdan (şərti)",
+   "notes": "Bu şərti halda yoxlama qaynaqçının səviyyəsində dayanıb. İşi təsdiqləməzdən əvvəl qığılcımın aşağı yolunu izləyin.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Yuxarı göyərtədə qaynaq; bir səviyyə aşağıda cındır saxlanılır"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Yalnız qaynaq səviyyəsi yoxlanılıb"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Açıqlıqları örtün, aşağını təmizləyin, ikinci müşahidəçi qoyun"
+    ],
+    [
+     "Dərs",
+     "İş kartını yox, qığılcımı izləyin"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: təmiz çəllək (şərti)",
+   "notes": "Bu şərti çəllək boş görünürdü. İçindəki qalıq buxar yarada bilər. Yazılı təmizləmə üsulu və test olmadan kəsməyin.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "İşçi \"boş\" həlledici çəlləyini kəsmək istəyir"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "İçində qalıq və buxar"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Kəsməyin; yazılı üsulla təmizləyib test edin və ya dəyişin"
+    ],
+    [
+     "Dərs",
+     "Boş təhlükəsiz demək deyil"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: yanğın müşahidəsi jurnalı",
+   "notes": "Jurnal müşahidənin işdən sonra davam etdiyini və aşağı, arxa yerlərin yoxlandığını göstərir. Yaxşı qeyd bunu sübut edir.",
+   "layout": "table",
+   "head": [
+    "Vaxt",
+    "Yoxlamaq",
+    "Nəticə"
+   ],
+   "rows": [
+    [
+     "13:00",
+     "Sahə təmizlənib, odsöndürən hazırdır",
+     "Yaxşı"
+    ],
+    [
+     "14:10",
+     "İş bitib, müşahidə davam edir",
+     "Tüstü yoxdur"
+    ],
+    [
+     "14:40",
+     "Aşağı səviyyə və divar tərəfi yoxlanılıb",
+     "İstilik tapılmayıb"
+    ],
+    [
+     "14:45",
+     "Müşahidə bağlanıb, icazə qaytarılıb",
+     "İmzalanıb"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "Bu mənbələr daha ətraflı məlumat verir. Cari nəşrlərdən istifadə edin və unutmayın: sahə icazəsi birincidir.",
+   "layout": "bullets",
+   "items": [
+    "OSHA 29 CFR 1910.252, qaynaq, kəsmə və lehimləmə",
+    "UK HSE INDG297, qazla qaynaq və kəsmədə təhlükəsizlik",
+    "US CSB alışan maddələr yaxınlığında isti iş üzrə təhlükəsizlik bülleteni",
+    "NFPA 51B (2024), isti iş zamanı yanğının qarşısının alınması"
+   ]
+  },
+  {
+   "id": "lessons",
+   "layout": "rules",
+   "title": "CSB: isti iş üçün yeddi əsas dərs",
+   "items": [
+    "Alternativlərdən istifadə edin",
+    "Təhlükələri təhlil edin",
+    "Atmosferi izləyin",
+    "Sahəni test edin",
+    "Yazılı icazələrdən istifadə edin",
+    "Hərtərəfli öyrədin",
+    "Podratçılara nəzarət"
+   ],
+   "notes": "Çoxsaylı araşdırmalardan yeddi dərs. Növbəti işiniz birinə uyğun deyilsə, başlamayın.\n\nHələ tətbiq etmədiyiniz bir dərsi seçib bu həftə icra edin."
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Podratçı briqada rezervuar parkının keçidində qaynaq etməyə gəlir. Heç kim onlara yaxın rezervuarlarda nə olduğunu deməyib. Nə çatışmır?",
+   "a": "Sahə sahibinin təhlükə məlumatı və nəzarəti. Podratçılara alışan materiallar və təhlükələr deyilməli, isti işlərinə nəzarət edilməlidir.",
+   "notes": "Sahə sahibi podratçıya rezervuarlarda nə olduğunu deməyib və nəzarət etmir. İş başlamazdan əvvəl dayandırın, məlumatı paylaşın və icazəni tamamlayın."
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "İsti iş üçün qızıl qaydalar",
+   "items": [
+    "Başqa yol varsa isti işdən çəkinin",
+    "İcazə yoxdursa isti iş yoxdur",
+    "Alışanları 35 fut uzağa köçürün və ya ekranlayın",
+    "Qığılcım keçə biləcək açıqlıqları örtün",
+    "Təhlükəsizliyi sübut olunana qədər tarani qızdırmayın",
+    "İşdən əvvəl və iş zamanı qaz testi",
+    "Odsöndürənli yanğın müşahidəçisi",
+    "İşdən sonra ən azı 30 dəqiqə müşahidə",
+    "Hər iki şlanqda geri alov tutucuları",
+    "Şərait dəyişəndə işi dayandırın"
+   ],
+   "notes": "Qaydaları hər isti işdən əvvəl yoxlama siyahısı kimi oxuyun. Bir bənd çatışmırsa, gözləməyə kifayət səbəbdir."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Qığılcım yol gedir, buxar gizlənir, yanğın gözləyir",
+   "sub": "İşi planlaşdırın, sahəni təmizləyib test edin, iş zamanı və sonra müşahidə edin. Bir neçə dəqiqəlik yoxlama yanğın və partlayışın qarşısını alır.",
+   "notes": "Mümkün olduqda isti işdən çəkinin. Olmursa, planlaşdırın, təmizləyin, test edin və işdə, sonra müşahidə edin."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Yekun imtahan",
+   "items": [
+    "Kursun sual bankından təsadüfi seçilmiş 20 sual",
+    "Test: hər sualda bir düzgün cavab",
+    "30 dəqiqə; keçid balı 80% (20-dən 16)",
+    "İki cəhd; ikinci cəhddən əvvəl kursu təkrar edin",
+    "Uğur qazanan namizədlər nömrələnmiş bitirmə sertifikatı alır"
+   ],
+   "notes": "İmtahanda təsadüfi seçilmiş 20 sual, 30 dəqiqə və 80 faiz keçid balı var. İki cəhdiniz var."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik — hər qığılcıma nəzarət edin",
+   "sub": "20 suallıq yekun imtahana başlamaq üçün İmtahan bölməsini açın.",
+   "notes": "Hazır olduqda \"İmtahan\" bölməsini açın."
+  }
+ ]
+}
