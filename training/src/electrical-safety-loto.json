@@ -22,7 +22,7 @@
    "title": "Electrical Safety and Lockout/Tagout (LOTO)",
    "sub": "Electrical hazards, safe isolation and control of hazardous energy",
    "meta": "QHSE Expert · Course QE-LOTO-01",
-   "notes": "You study this course on your own. It explains electrical danger and lockout/tagout. Read the explanation under each slide.\n\nIt does not authorise you to do electrical work; only competent, authorised people may. A 20-question exam comes at the end.",
+   "notes": "You study this course on your own. It explains electrical danger and lockout/tagout, the way to make sure equipment cannot start or become live while people work on it. Read the explanation under each slide.\n\nIt does not authorise electrical work; only competent, authorised people may do it. A 20-question exam comes at the end.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"70\" y=\"120\" width=\"240\" height=\"400\" rx=\"12\" fill=\"#9AA9B8\"/><rect x=\"84\" y=\"134\" width=\"212\" height=\"372\" rx=\"8\" fill=\"#0E2F56\"/><path d=\"M172.0 170 l24 0 l-14 34 l22 0 l-36 50 l10 -36 l-20 0 z\" fill=\"#F5A623\"/><rect x=\"320\" y=\"300\" width=\"40\" height=\"110\" rx=\"8\" fill=\"#081B33\"/><rect x=\"324\" y=\"300\" width=\"32\" height=\"40\" rx=\"5\" fill=\"#D64545\"/><g transform=\"translate(340,440) scale(0.9)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><g transform=\"translate(400,430) scale(0.9)\"><rect x=\"-30\" y=\"0\" width=\"60\" height=\"100\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"5\"/><rect x=\"-30\" y=\"0\" width=\"60\" height=\"28\" rx=\"6\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"14\" r=\"6\" fill=\"#FFFFFF\"/><rect x=\"-20\" y=\"42\" width=\"40\" height=\"7\" fill=\"#C9D3DE\"/><rect x=\"-20\" y=\"58\" width=\"30\" height=\"7\" fill=\"#C9D3DE\"/><rect x=\"-20\" y=\"74\" width=\"36\" height=\"7\" fill=\"#C9D3DE\"/></g><g transform=\"translate(500,540) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
   },
   {
@@ -37,7 +37,7 @@
     "Handle group lockout, shift change, contractors and lock removal",
     "Release equipment safely and respond to an electrical accident"
    ],
-   "notes": "After the course you should be able to recognise hazards, check portable equipment and understand how energy is isolated and proved dead."
+   "notes": "After the course you should be able to recognise electrical hazards, check portable equipment, follow the isolation sequence and prove that energy is gone.\n\nThink of one machine at your work and imagine isolating it."
   },
   {
    "id": "agenda",
@@ -85,14 +85,14 @@
      "30 min"
     ]
    ],
-   "notes": "The course covers hazards, daily safety, energy isolation, the sequence, group work and restoring power."
+   "notes": "The course goes from hazards and law to daily safety, lockout principles, the sequence, group work and restoring power."
   },
   {
    "id": "p1",
    "layout": "divider",
    "title": "Part 1 — Electrical hazards and what the law expects",
    "num": "01",
-   "notes": "Electricity gives little warning."
+   "notes": "Electricity cannot be seen or heard before it hurts. This part shows how it harms and what the law expects."
   },
   {
    "id": "hazards",
@@ -116,7 +116,7 @@
      "Fires from faults; falls or contact with machinery after a shock"
     ]
    ],
-   "notes": "It can shock, burn, cause arc flash, fire and falls."
+   "notes": "Shock is not the only danger: burns, arc flash, fire and falls after a shock also injure and kill."
   },
   {
    "id": "shock",
@@ -128,7 +128,7 @@
     "Muscles can lock, so the victim cannot let go",
     "Current across the chest can cause cardiac arrest"
    ],
-   "notes": "Current passes when you connect two points of different voltage. Water and metal make it easier.",
+   "notes": "You are shocked when your body joins a live part to earth or to another voltage. Water and metal make it easier and locked muscles can stop you letting go.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"100\" width=\"20\" height=\"440\" fill=\"#9AA9B8\"/><path d=\"M90 120 Q250 80 580 140\" stroke=\"#081B33\" stroke-width=\"5\" fill=\"none\"/><rect x=\"150\" y=\"200\" width=\"160\" height=\"200\" rx=\"12\" fill=\"#9AA9B8\"/><rect x=\"164\" y=\"214\" width=\"132\" height=\"172\" rx=\"8\" fill=\"#0E2F56\"/><g transform=\"translate(380,540) scale(1.3)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M300 300 L350 360 L395 330 L380 420 L400 470 L380 540\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"14 8\"/><path d=\"M280 280 l20 -20 l10 30 l20 -16\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\"/></svg>"
   },
   {
@@ -161,7 +161,7 @@
      "Ventricular fibrillation — likely fatal"
     ]
    ],
-   "notes": "Very small currents can be felt and somewhat larger ones can stop breathing or the heart. Treat the figures as approximate."
+   "notes": "The figures are approximate and depend on time and path. The point: currents far smaller than a household appliance uses can kill."
   },
   {
    "id": "arc",
@@ -173,7 +173,7 @@
     "Ordinary clothing can ignite and keep burning",
     "Best control: work dead; otherwise assessed arc-rated PPE"
    ],
-   "notes": "A fault can release intense heat in an instant. Distance and de-energising are the protection.",
+   "notes": "An arc flash releases heat and pressure in an instant, from a slip of a tool or a fault. No reaction is fast enough, so work dead.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"140\" width=\"220\" height=\"380\" rx=\"12\" fill=\"#9AA9B8\"/><rect x=\"74\" y=\"154\" width=\"192\" height=\"352\" rx=\"8\" fill=\"#0E2F56\"/><path d=\"M152.0 190 l24 0 l-14 34 l22 0 l-36 50 l10 -36 l-20 0 z\" fill=\"#F5A623\"/><circle cx=\"290\" cy=\"290\" r=\"90\" fill=\"#F5A623\" opacity=\".35\"/><circle cx=\"290\" cy=\"290\" r=\"50\" fill=\"#F5A623\" opacity=\".7\"/><circle cx=\"290\" cy=\"290\" r=\"22\" fill=\"#FFFFFF\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(0 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(45 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(90 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(135 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(180 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(225 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(270 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(315 290 290)\" opacity=\".6\"/><g transform=\"translate(470,540) scale(1.2)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-30\" y=\"-134\" width=\"60\" height=\"82\" rx=\"16\" fill=\"#0E2F56\"/><rect x=\"-40\" y=\"-130\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"26\" y=\"-130\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-186\" width=\"52\" height=\"58\" rx=\"18\" fill=\"#0E2F56\"/><rect x=\"-18\" y=\"-174\" width=\"36\" height=\"20\" rx=\"6\" fill=\"#22B38F\"/></g></svg>"
   },
   {
@@ -206,7 +206,7 @@
      "Competent, or under suitable supervision"
     ]
    ],
-   "notes": "The UK regulations are a model: systems must be safe and work planned."
+   "notes": "The British regulations are a clear model: systems safe, means to isolate, made-dead equipment kept dead, live work only exceptionally, competent people."
   },
   {
    "id": "reg14",
@@ -230,7 +230,7 @@
      "If any one is not met, the work must be done dead"
     ]
    ],
-   "notes": "Live work needs all conditions: dead work unreasonable, live work justified and suitable precautions."
+   "notes": "Live work needs all three conditions at once. Convenience or saving time does not meet them."
   },
   {
    "id": "osha-lsr",
@@ -254,14 +254,14 @@
      "Eliminate hazards and reduce risks using the hierarchy of controls"
     ]
    ],
-   "notes": "International projects often use these references."
+   "notes": "International sites often use these references. They agree on the main idea: isolate and verify before work."
   },
   {
    "id": "law-local",
    "layout": "statement",
    "title": "Local law and the client's isolation standard come first",
    "sub": "Check national electrical safety legislation, the client's permit-to-work and isolation procedures and the project HSE plan. Where they differ, apply the most stringent. [Add your country-specific references here]",
-   "notes": "Your national law and client standard decide."
+   "notes": "National law and the client's isolation standard come first. Follow the stricter rule where they differ."
   },
   {
    "id": "quiz1",
@@ -269,14 +269,14 @@
    "title": "Check your understanding",
    "q": "An electrician says a fault is quicker to find with the panel live. Is that enough reason to work live?",
    "a": "No. Live work is allowed only if it is unreasonable to work dead, reasonable to work live and suitable precautions are taken — all three.",
-   "notes": "Speed is not a justification. Isolate and prove dead unless the strict conditions for live work are met."
+   "notes": "No. Speed is not enough. It must be unreasonable to work dead, reasonable to work live and safe precautions must be in place."
   },
   {
    "id": "p2",
    "layout": "divider",
    "title": "Part 2 — Everyday electrical safety",
    "num": "02",
-   "notes": "Most electrical accidents start with ordinary equipment."
+   "notes": "Most electrical injuries involve ordinary tools and leads."
   },
   {
    "id": "portable",
@@ -289,7 +289,7 @@
     "Press the RCD test button before use — never bypass an RCD",
     "Only competent persons repair or modify electrical equipment"
    ],
-   "notes": "Choose equipment made for site conditions and keep it in good order.",
+   "notes": "Choose equipment for the conditions, use battery or low voltage where possible, protect with a residual current device and leave repairs to competent people.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"150\" width=\"170\" height=\"230\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"95\" y=\"190\" width=\"100\" height=\"60\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"120\" y=\"205\" width=\"50\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><circle cx=\"145\" cy=\"300\" r=\"20\" fill=\"#F5A623\"/><path d=\"M145 380 C145 460 260 460 300 430\" stroke=\"#081B33\" stroke-width=\"10\" fill=\"none\"/><rect x=\"290\" y=\"380\" width=\"180\" height=\"70\" rx=\"20\" fill=\"#F5A623\"/><rect x=\"430\" y=\"395\" width=\"110\" height=\"40\" rx=\"10\" fill=\"#9AA9B8\"/><rect x=\"320\" y=\"440\" width=\"50\" height=\"90\" rx=\"14\" fill=\"#F5A623\"/><rect x=\"330\" y=\"455\" width=\"30\" height=\"10\" fill=\"#081B33\"/></svg>"
   },
   {
@@ -297,7 +297,7 @@
    "layout": "statement",
    "title": "An RCD reduces the risk — it does not remove it",
    "sub": "A 30 mA RCD limits the energy of certain shocks, but a shock can still cause serious or fatal injury. RCDs rated above 30 mA give very limited protection to people.",
-   "notes": "A residual current device trips quickly, but does not stop every shock. Test it as instructed."
+   "notes": "A residual current device cuts power quickly if current leaks to earth. It lowers the harm but cannot prevent every shock, so do not rely on it alone."
   },
   {
    "id": "user-check",
@@ -321,7 +321,7 @@
      "Trailing cables routed so they are not a trip hazard or crushed"
     ]
    ],
-   "notes": "A one-minute look finds damaged plugs, cables and casings.",
+   "notes": "Before you plug in, look at plug, cable and casing. A minute of looking finds most faults.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M40 300 C150 200 220 380 280 300\" stroke=\"#081B33\" stroke-width=\"30\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M320 300 C380 230 450 360 560 300\" stroke=\"#081B33\" stroke-width=\"30\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M280 300 C295 280 305 320 320 300\" stroke=\"#F5A623\" stroke-width=\"6\" fill=\"none\"/><path d=\"M280 300 C295 310 305 270 320 300\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\"/><path d=\"M280 300 L320 300\" stroke=\"#8B5A2B\" stroke-width=\"6\"/><circle cx=\"300\" cy=\"300\" r=\"80\" fill=\"none\" stroke=\"#D64545\" stroke-width=\"10\"/><path d=\"M243 357 L357 243\" stroke=\"#D64545\" stroke-width=\"10\"/><rect x=\"420\" y=\"420\" width=\"120\" height=\"90\" rx=\"14\" fill=\"#0E2F56\"/><rect x=\"445\" y=\"400\" width=\"12\" height=\"30\" fill=\"#9AA9B8\"/><rect x=\"500\" y=\"400\" width=\"12\" height=\"30\" fill=\"#9AA9B8\"/><path d=\"M450 470 l20 -20 M470 470 l20 -20\" stroke=\"#5A3A1A\" stroke-width=\"8\"/></svg>"
   },
   {
@@ -348,7 +348,7 @@
      "First use, then monthly"
     ]
    ],
-   "notes": "Suggested inspection intervals depend on the equipment and use."
+   "notes": "Higher voltage equipment is checked more often. Ask what inspection your site requires and look for the label."
   },
   {
    "id": "overhead",
@@ -360,7 +360,7 @@
     "Plan routes and barriers for cranes, tippers, excavators and ladders",
     "Locate buried cables with drawings and a cable locator before digging"
    ],
-   "notes": "Treat lines as live and find cables before digging or drilling.",
+   "notes": "Assume every line is live and every area may hide cables. Plan routes, keep distance and locate before digging.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"42\" y=\"70\" width=\"16\" height=\"470\" fill=\"#9AA9B8\"/><rect x=\"542\" y=\"70\" width=\"16\" height=\"470\" fill=\"#9AA9B8\"/><path d=\"M30 90 Q300 140 570 90\" stroke=\"#081B33\" stroke-width=\"5\" fill=\"none\"/><path d=\"M30 90 Q300 140 570 90\" stroke=\"#D64545\" stroke-width=\"90\" fill=\"none\" opacity=\".12\"/><rect x=\"130\" y=\"470\" width=\"180\" height=\"40\" rx=\"18\" fill=\"#081B33\"/><rect x=\"150\" y=\"400\" width=\"140\" height=\"70\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"160\" y=\"350\" width=\"60\" height=\"55\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"170\" y=\"362\" width=\"40\" height=\"28\" rx=\"4\" fill=\"#0E2F56\"/><path d=\"M270 410 L380 270 L450 380\" stroke=\"#F5A623\" stroke-width=\"22\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M450 380 l-30 40 l50 0 z\" fill=\"#081B33\"/><path d=\"M300 300 l-14 -14 M300 300 l14 -14\" stroke=\"#F5A623\" stroke-width=\"0\"/><path d=\"M380 140 V250\" stroke=\"#22B38F\" stroke-width=\"6\"/><path d=\"M368 158 l12 -20 l12 20 M368 232 l12 20 l12 -20\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\"/><g transform=\"translate(520,540) scale(0.75)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"20\" y=\"-176\" width=\"14\" height=\"60\" rx=\"7\" fill=\"#F28C28\" transform=\"rotate(20 27 -120)\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
   },
   {
@@ -385,7 +385,7 @@
      "Installed and inspected by competent persons; panels closed and labelled"
     ]
    ],
-   "notes": "Water raises the danger. Use low voltage, battery or air tools."
+   "notes": "Wet, cramped and flammable places need special tools and rules. Low voltage or battery tools reduce the risk."
   },
   {
    "id": "quiz2",
@@ -393,21 +393,21 @@
    "title": "Check your understanding",
    "q": "An extension lead has been repaired with insulating tape. Can you use it for one short job?",
    "a": "No. A taped repair is a defect. Take it out of use, label it and report it for repair or replacement by a competent person.",
-   "notes": "Tape is not a proper repair. Take it out of use."
+   "notes": "No. Tape hides damage and can fail. Remove it from use and report it."
   },
   {
    "id": "p3",
    "layout": "divider",
    "title": "Part 3 — Hazardous energy and LOTO principles",
    "num": "03",
-   "notes": "Lockout protects people working on equipment."
+   "notes": "Lockout stops energy from reaching the person working on equipment."
   },
   {
    "id": "loto-what",
    "layout": "statement",
    "title": "Lockout/tagout keeps hazardous energy isolated while people work",
    "sub": "It protects people servicing and maintaining machines and equipment from unexpected energisation, start-up or release of stored energy.",
-   "notes": "The energy source is physically isolated and locked so nobody can restore it."
+   "notes": "Every year people are hurt when a machine starts while they are inside it. Lockout puts a physical barrier that only the worker can remove."
   },
   {
    "id": "energies",
@@ -431,7 +431,7 @@
      "Hot or cold surfaces and fluids; toxic or flammable process materials"
     ]
    ],
-   "notes": "Also think of pressure, springs, gravity, heat and chemicals.",
+   "notes": "List every source before you start: electricity, motion, gravity, pressure, heat and chemicals. One forgotten source is enough.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M80 120 l40 20 l-40 20 l40 20 l-40 20 l40 20 l-40 20 l40 20\" stroke=\"#0E2F56\" stroke-width=\"10\" fill=\"none\"/><rect x=\"60\" y=\"100\" width=\"80\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"60\" y=\"282\" width=\"80\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"230\" y=\"100\" width=\"140\" height=\"200\" rx=\"60\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"80\" r=\"30\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"6\"/><path d=\"M300 80 L318 66\" stroke=\"#D64545\" stroke-width=\"5\"/><rect x=\"440\" y=\"120\" width=\"90\" height=\"170\" rx=\"16\" fill=\"#0E2F56\"/><path d=\"M465 120 V90 M505 120 V90\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><path d=\"M485 180 l-16 30 h18 l-12 34 l26 -40 h-18 l12 -24 z\" fill=\"#F5A623\"/><rect x=\"120\" y=\"380\" width=\"360\" height=\"40\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"150\" y=\"420\" width=\"24\" height=\"120\" fill=\"#9AA9B8\"/><rect x=\"426\" y=\"420\" width=\"24\" height=\"120\" fill=\"#9AA9B8\"/><rect x=\"290\" y=\"420\" width=\"20\" height=\"120\" fill=\"#22B38F\"/><rect x=\"80\" y=\"540\" width=\"440\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/></svg>"
   },
   {
@@ -456,7 +456,7 @@
      "Work where the procedure may be used"
     ]
    ],
-   "notes": "Authorised people lock and work; affected people use the equipment and must know."
+   "notes": "The person who locks is the authorised one. People who use the machine must know, and others must not interfere."
   },
   {
    "id": "devices",
@@ -480,7 +480,7 @@
      "A prominent warning tag and means of attachment — no physical restraint"
     ]
    ],
-   "notes": "A stop button only controls; an isolating device separates the energy.",
+   "notes": "A stop button tells the machine to stop. An isolator, valve or breaker separates it from its energy. Only the second is isolation.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"170\" y=\"80\" width=\"260\" height=\"300\" rx=\"20\" fill=\"#9AA9B8\"/><rect x=\"190\" y=\"100\" width=\"220\" height=\"260\" rx=\"14\" fill=\"#0E2F56\"/><circle cx=\"300\" cy=\"230\" r=\"70\" fill=\"#F5A623\"/><rect x=\"285\" y=\"150\" width=\"30\" height=\"160\" rx=\"12\" fill=\"#081B33\" transform=\"rotate(90 300 230)\"/><rect x=\"360\" y=\"330\" width=\"40\" height=\"22\" rx=\"5\" fill=\"#081B33\"/><path d=\"M380 352 V400\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"340\" y=\"396\" width=\"80\" height=\"40\" rx=\"10\" fill=\"#9AA9B8\"/><g transform=\"translate(350,470) scale(0.8)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><g transform=\"translate(410,470) scale(0.8)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#22B38F\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><g transform=\"translate(250,420) scale(0.9)\"><rect x=\"-30\" y=\"0\" width=\"60\" height=\"100\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"5\"/><rect x=\"-30\" y=\"0\" width=\"60\" height=\"28\" rx=\"6\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"14\" r=\"6\" fill=\"#FFFFFF\"/><rect x=\"-20\" y=\"42\" width=\"40\" height=\"7\" fill=\"#C9D3DE\"/><rect x=\"-20\" y=\"58\" width=\"30\" height=\"7\" fill=\"#C9D3DE\"/><rect x=\"-20\" y=\"74\" width=\"36\" height=\"7\" fill=\"#C9D3DE\"/></g></svg>"
   },
   {
@@ -494,7 +494,7 @@
     "Tags are fixed at the same point where a lock would go",
     "Many client standards forbid tag-only isolation completely"
    ],
-   "notes": "A lock prevents operation; a tag only warns."
+   "notes": "A lock physically prevents operation. A tag only asks. Use locks whenever possible; many sites allow nothing else."
   },
   {
    "id": "lock-req",
@@ -518,7 +518,7 @@
      "Show who applied them; used only for energy control"
     ]
    ],
-   "notes": "Each lock is identified with its owner and not used for anything else."
+   "notes": "Locks and tags must be strong, recognisable and personal, and not used for other things such as toolboxes."
   },
   {
    "id": "quiz3",
@@ -526,14 +526,14 @@
    "title": "Check your understanding",
    "q": "A pump is stopped with its push button and the button is taped over. Is the pump isolated?",
    "a": "No. A push button is a control device. Isolate at the energy isolating device — breaker or disconnect — and lock it.",
-   "notes": "No. A push button does not isolate. Use the isolator and lock it."
+   "notes": "No. Tape on a button stops nothing. Isolate at the breaker or disconnect and lock it."
   },
   {
    "id": "p4",
    "layout": "divider",
    "title": "Part 4 — The lockout/tagout sequence and proving dead",
    "num": "04",
-   "notes": "Follow the sequence every time."
+   "notes": "The order of steps protects you. Skipping one can leave energy behind."
   },
   {
    "id": "sequence",
@@ -561,7 +561,7 @@
      "Make stored energy safe; prove zero energy"
     ]
    ],
-   "notes": "Prepare, shut down, isolate, lock, release stored energy, verify."
+   "notes": "Prepare, shut down, isolate, lock, release stored energy and verify. Say each step aloud if it helps you not to skip."
   },
   {
    "id": "steps-pic",
@@ -574,7 +574,7 @@
     "Record every isolation point on the permit or isolation certificate",
     "Never skip verification, however simple the job"
    ],
-   "notes": "Use the written procedure for that machine.",
+   "notes": "Use the written procedure for that equipment. Check drawings against the real labels, isolate near the job and record every point.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><circle cx=\"100\" cy=\"170\" r=\"62\" fill=\"#0E2F56\"/><circle cx=\"100\" cy=\"170\" r=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><path d=\"M170 170 h40\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><path d=\"M202 158 l14 12 l-14 12\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><circle cx=\"270\" cy=\"170\" r=\"62\" fill=\"#0E2F56\"/><circle cx=\"270\" cy=\"170\" r=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><path d=\"M340 170 h40\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><path d=\"M372 158 l14 12 l-14 12\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><circle cx=\"440\" cy=\"170\" r=\"62\" fill=\"#0E2F56\"/><circle cx=\"440\" cy=\"170\" r=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><circle cx=\"100\" cy=\"370\" r=\"62\" fill=\"#F5A623\"/><circle cx=\"100\" cy=\"370\" r=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><path d=\"M170 370 h40\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><path d=\"M202 358 l14 12 l-14 12\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><circle cx=\"270\" cy=\"370\" r=\"62\" fill=\"#F5A623\"/><circle cx=\"270\" cy=\"370\" r=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><path d=\"M340 370 h40\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><path d=\"M372 358 l14 12 l-14 12\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><circle cx=\"440\" cy=\"370\" r=\"62\" fill=\"#22B38F\"/><circle cx=\"440\" cy=\"370\" r=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><path d=\"M434 236 C434 290 100 270 100 300\" stroke=\"#9AA9B8\" stroke-width=\"8\" fill=\"none\"/><path d=\"M422 370 l18 18 l30 -36\" stroke=\"#FFFFFF\" stroke-width=\"10\" fill=\"none\"/></svg>"
   },
   {
@@ -599,14 +599,14 @@
      "If energy can build up again, keep verifying during the work"
     ]
    ],
-   "notes": "Capacitors, raised parts and pressure can act after isolation."
+   "notes": "Power off does not mean safe: a capacitor holds charge, a line holds pressure, a raised part can fall. Release or block, and check it does not build up again."
   },
   {
    "id": "verify",
    "layout": "statement",
    "title": "Verify before you touch: try, test, prove",
    "sub": "Try to start the equipment from its normal controls, then return them to off. Test with instruments that every source is at zero energy. Only then begin work.",
-   "notes": "Try to start, test and confirm. Then return controls to off."
+   "notes": "Try to start it, test it and only then touch. Return the controls to off afterwards so it does not start when power returns."
   },
   {
    "id": "prove",
@@ -630,7 +630,7 @@
      "Only if every test shows no voltage"
     ]
    ],
-   "notes": "Check the tester on a known source, test, and check the tester again.",
+   "notes": "Check the tester, test every combination, then check the tester again. A dead tester looks exactly like a dead cable.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"230\" y=\"120\" width=\"140\" height=\"240\" rx=\"24\" fill=\"#F5A623\"/><rect x=\"255\" y=\"150\" width=\"90\" height=\"120\" rx=\"10\" fill=\"#081B33\"/><circle cx=\"300\" cy=\"170\" r=\"9\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"196\" r=\"9\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"222\" r=\"9\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"248\" r=\"9\" fill=\"#22B38F\"/><path d=\"M270 360 C240 430 180 430 150 480 M330 360 C360 430 420 430 450 480\" stroke=\"#081B33\" stroke-width=\"8\" fill=\"none\"/><rect x=\"130\" y=\"470\" width=\"30\" height=\"80\" rx=\"10\" fill=\"#D64545\"/><rect x=\"440\" y=\"470\" width=\"30\" height=\"80\" rx=\"10\" fill=\"#081B33\"/><rect x=\"142\" y=\"548\" width=\"6\" height=\"16\" fill=\"#9AA9B8\"/><rect x=\"452\" y=\"548\" width=\"6\" height=\"16\" fill=\"#9AA9B8\"/><rect x=\"60\" y=\"120\" width=\"120\" height=\"160\" rx=\"16\" fill=\"#0E2F56\"/><circle cx=\"120\" cy=\"180\" r=\"24\" fill=\"#22B38F\"/><rect x=\"90\" y=\"225\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#9AA9B8\"/></svg>"
   },
   {
@@ -644,7 +644,7 @@
     "Category (CAT) rating suitable for the location",
     "Damaged leads or probes: do not use"
    ],
-   "notes": "Use instruments made for the purpose, with shrouded probes."
+   "notes": "Use the right instrument for the voltage, with guarded probes and undamaged leads. Voltage sticks are for warning, not proof."
   },
   {
    "id": "quiz4",
@@ -652,14 +652,14 @@
    "title": "Check your understanding",
    "q": "Your voltage detector shows no voltage on the cable. What else must you do before touching it?",
    "a": "Prove the detector again on a proving unit or known live source. A faulty tester also shows 'no voltage'.",
-   "notes": "Check that the detector works on a known source. A dead tester also shows no voltage."
+   "notes": "Test the detector on a known live source or proving unit again. Only then can you trust the reading."
   },
   {
    "id": "p5",
    "layout": "divider",
    "title": "Part 5 — Group lockout, shift change, contractors, lock removal",
    "num": "05",
-   "notes": "Several people and shifts need extra care."
+   "notes": "Several people and long jobs need extra rules."
   },
   {
    "id": "group",
@@ -671,7 +671,7 @@
     "Isolation keys go in a lockbox; each worker adds a personal lock",
     "The box opens only when the last personal lock is removed"
    ],
-   "notes": "Each person keeps their own protection.",
+   "notes": "A group system still gives every person their own lock. The energy stays off until the last lock is removed.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"170\" y=\"120\" width=\"260\" height=\"220\" rx=\"18\" fill=\"#F5A623\"/><rect x=\"190\" y=\"140\" width=\"220\" height=\"70\" rx=\"10\" fill=\"#081B33\"/><rect x=\"204\" y=\"150\" width=\"14\" height=\"50\" rx=\"4\" fill=\"#9AA9B8\"/><rect x=\"244\" y=\"150\" width=\"14\" height=\"50\" rx=\"4\" fill=\"#9AA9B8\"/><rect x=\"284\" y=\"150\" width=\"14\" height=\"50\" rx=\"4\" fill=\"#9AA9B8\"/><rect x=\"324\" y=\"150\" width=\"14\" height=\"50\" rx=\"4\" fill=\"#9AA9B8\"/><rect x=\"364\" y=\"150\" width=\"14\" height=\"50\" rx=\"4\" fill=\"#9AA9B8\"/><rect x=\"190\" y=\"230\" width=\"220\" height=\"80\" rx=\"10\" fill=\"#9AA9B8\"/><circle cx=\"215\" cy=\"290\" r=\"10\" fill=\"#081B33\"/><g transform=\"translate(215,380) scale(0.65)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><circle cx=\"272\" cy=\"290\" r=\"10\" fill=\"#081B33\"/><g transform=\"translate(272,380) scale(0.65)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#22B38F\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><circle cx=\"329\" cy=\"290\" r=\"10\" fill=\"#081B33\"/><g transform=\"translate(329,380) scale(0.65)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#0E2F56\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><circle cx=\"386\" cy=\"290\" r=\"10\" fill=\"#081B33\"/><g transform=\"translate(386,380) scale(0.65)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><g transform=\"translate(80,560) scale(0.7)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(520,560) scale(0.7)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
   },
   {
@@ -696,7 +696,7 @@
      "Never lend your key or lock for someone else"
     ]
    ],
-   "notes": "A hasp holds many locks; power stays off until the last one is removed.",
+   "notes": "A hasp lets several locks hold one isolator. Never work under another person's lock or lend yours.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M210 120 V60 A90 90 0 0 1 390 60 V120\" stroke=\"#9AA9B8\" stroke-width=\"16\" fill=\"none\" transform=\"translate(0,60)\"/><rect x=\"150\" y=\"180\" width=\"300\" height=\"120\" rx=\"20\" fill=\"#9AA9B8\"/><circle cx=\"195\" cy=\"250\" r=\"18\" fill=\"#081B33\"/><g transform=\"translate(195,330) scale(0.75)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><circle cx=\"265\" cy=\"250\" r=\"18\" fill=\"#081B33\"/><g transform=\"translate(265,330) scale(0.75)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#22B38F\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><circle cx=\"335\" cy=\"250\" r=\"18\" fill=\"#081B33\"/><g transform=\"translate(335,330) scale(0.75)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#F5A623\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><circle cx=\"405\" cy=\"250\" r=\"18\" fill=\"#081B33\"/><g transform=\"translate(405,330) scale(0.75)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#0E2F56\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g></svg>"
   },
   {
@@ -709,7 +709,7 @@
     "Hand over isolation status, permit and open points face to face",
     "Update the permit or isolation certificate"
    ],
-   "notes": "The outgoing and incoming shifts overlap locks."
+   "notes": "The new shift locks on before the old one locks off, so there is never a gap. Say what is isolated and what is not."
   },
   {
    "id": "contractors",
@@ -733,7 +733,7 @@
      "Contractor isolations recorded on the site permit system"
     ]
    ],
-   "notes": "Host and contractor share procedures so that neither surprises the other."
+   "notes": "Two companies may use different procedures. Agree one before work so that nobody removes something they should not."
   },
   {
    "id": "testing",
@@ -757,7 +757,7 @@
      "De-energise and re-apply all locks before work continues"
     ]
    ],
-   "notes": "If power is needed for a test, follow the steps and then isolate and lock again."
+   "notes": "If equipment must run for a test, clear people, remove locks by the procedure, test, then isolate and lock again before touching."
   },
   {
    "id": "removal",
@@ -781,7 +781,7 @@
      "Tell them their lock was removed before they resume work"
     ]
    ],
-   "notes": "Only the owner removes a lock, except by a strict documented procedure."
+   "notes": "A lock belongs to its owner. Removing it is exceptional, needs the written procedure, proof the person is not there, and telling them."
   },
   {
    "id": "quiz5",
@@ -789,14 +789,14 @@
    "title": "Check your understanding",
    "q": "The day shift fitter has gone home with his lock still on. The night shift wants to restart. What happens?",
    "a": "Only the formal lock-removal procedure: verify he has left, try to contact him, authorised removal, and inform him before his next shift.",
-   "notes": "Not on anyone's say. Follow the procedure: confirm the person is not at work, inform them and document."
+   "notes": "Only the formal removal procedure applies. A telephone message or a supervisor's guess is not enough."
   },
   {
    "id": "p6",
    "layout": "divider",
    "title": "Part 6 — Restoring energy, inspection and emergencies",
    "num": "06",
-   "notes": "Restoring power is also risky."
+   "notes": "Restarting is as dangerous as starting work."
   },
   {
    "id": "release",
@@ -820,7 +820,7 @@
      "Affected employees told before energising"
     ]
    ],
-   "notes": "Check tools are out, guards back and people clear, then remove locks and tell affected staff."
+   "notes": "Check tools, guards and people, remove locks and tell affected staff. Then energise."
   },
   {
    "id": "inspect-train",
@@ -852,7 +852,7 @@
      "Inspections and training certified — (c)(6), (c)(7)"
     ]
    ],
-   "notes": "Procedures are checked periodically and people trained."
+   "notes": "Procedures are inspected and people trained at intervals and whenever the job changes."
   },
   {
    "id": "accident",
@@ -876,7 +876,7 @@
      "Trained first aider starts CPR and uses an AED if needed"
     ]
    ],
-   "notes": "Do not touch the casualty while connected. Switch off, call for help and give first aid if safe."
+   "notes": "Protect yourself first: a live casualty can shock the rescuer. Cut the power, call, then give first aid."
   },
   {
    "id": "report",
@@ -888,7 +888,7 @@
     "Quarantine damaged equipment for investigation",
     "Share lessons at toolbox talks"
    ],
-   "notes": "Near misses show weak points."
+   "notes": "A shock that seemed minor may affect the heart later, so get checked. Report it so the cause is found."
   },
   {
    "id": "quiz6",
@@ -896,12 +896,12 @@
    "title": "Check your understanding",
    "q": "Work is finished. Can the supervisor remove all locks and switch the motor on straight away?",
    "a": "No. Check tools and guards, make sure everyone is clear, each person removes their own lock, and affected staff are told before energising.",
-   "notes": "No. Each person removes their own lock after confirming they are clear."
+   "notes": "No. Each person removes their own lock after confirming they are clear, and staff are told first."
   },
   {
    "id": "deep-1",
    "title": "Why isolation fails",
-   "notes": "Wrong labels and second supplies are common. Only testing proves.",
+   "notes": "Isolation fails through wrong labels, hidden energy, shared locks and hurried restarts.",
    "layout": "cards",
    "cards": [
     [
@@ -925,7 +925,7 @@
   {
    "id": "deep-2",
    "title": "Practice case 1: the second supply (illustrative)",
-   "notes": "A second supply kept equipment live. Check all sources.",
+   "notes": "The illustrative lamp showed a second supply. Test every conductor and believe the indication, not the drawing alone.",
    "layout": "table",
    "head": [
     "Point",
@@ -953,7 +953,7 @@
   {
    "id": "deep-3",
    "title": "Practice case 2: damaged lead (illustrative)",
-   "notes": "A damaged lead must be removed from use, not taped.",
+   "notes": "The taped grinder lead would have been found by a simple user check.",
    "layout": "table",
    "head": [
     "Point",
@@ -981,7 +981,7 @@
   {
    "id": "deep-4",
    "title": "Filled example: isolation certificate extract",
-   "notes": "The certificate records points, locks and verification.",
+   "notes": "The extract shows each point, how it was isolated, the lock and who verified. Anyone can check the job against it.",
    "layout": "table",
    "head": [
     "Point",
@@ -1019,7 +1019,7 @@
   {
    "id": "deep-5",
    "title": "References and further reading",
-   "notes": "Use the current editions and local law.",
+   "notes": "Use current editions and your national rules.",
    "layout": "bullets",
    "items": [
     "OSHA 29 CFR 1910.147, Control of hazardous energy",
@@ -1044,14 +1044,14 @@
     "Check equipment before use; 30 mA RCD",
     "Never touch a shock victim who may be live"
    ],
-   "notes": "Read each rule as a condition for starting work."
+   "notes": "Ten rules to say to yourself before touching any equipment."
   },
   {
    "id": "summary",
    "layout": "statement",
    "title": "Zero energy is proved, never assumed",
    "sub": "Isolate, lock, release, verify — every time, on every energy source. A lock that is yours protects you; an assumption protects nobody.",
-   "notes": "Isolate, lock, release and prove. Never assume."
+   "notes": "Isolate, lock, release, verify. Zero energy is proved, never assumed."
   },
   {
    "id": "exam-info",
@@ -1064,14 +1064,14 @@
     "Two attempts; review the course before the second attempt",
     "Successful candidates receive a numbered certificate of completion"
    ],
-   "notes": "You have 30 minutes and two attempts."
+   "notes": "The exam has 20 questions chosen at random, 30 minutes and a pass mark of 80 percent. You have two attempts."
   },
   {
    "id": "end",
    "layout": "end",
    "title": "Thank you — prove it dead",
    "sub": "Open the Exam tab to start your 20-question final exam.",
-   "notes": "Open the \"Exam\" tab when ready."
+   "notes": "Open the \"Exam\" tab when you are ready."
   }
  ]
 }

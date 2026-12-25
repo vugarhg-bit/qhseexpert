@@ -1418,66 +1418,66 @@ summary|Look up, secure it and keep people out from below.
 end|Open the "Exam" tab to start.
 
 # electrical-safety-loto
-cover|You study this course on your own. It explains electrical danger and lockout/tagout. Read the explanation under each slide.//It does not authorise you to do electrical work; only competent, authorised people may. A 20-question exam comes at the end.
-objectives|After the course you should be able to recognise hazards, check portable equipment and understand how energy is isolated and proved dead.
-agenda|The course covers hazards, daily safety, energy isolation, the sequence, group work and restoring power.
-p1|Electricity gives little warning.
-hazards|It can shock, burn, cause arc flash, fire and falls.
-shock|Current passes when you connect two points of different voltage. Water and metal make it easier.
-current|Very small currents can be felt and somewhat larger ones can stop breathing or the heart. Treat the figures as approximate.
-arc|A fault can release intense heat in an instant. Distance and de-energising are the protection.
-eawr|The UK regulations are a model: systems must be safe and work planned.
-reg14|Live work needs all conditions: dead work unreasonable, live work justified and suitable precautions.
-osha-lsr|International projects often use these references.
-law-local|Your national law and client standard decide.
-quiz1|Speed is not a justification. Isolate and prove dead unless the strict conditions for live work are met.
-p2|Most electrical accidents start with ordinary equipment.
-portable|Choose equipment made for site conditions and keep it in good order.
-rcd|A residual current device trips quickly, but does not stop every shock. Test it as instructed.
-user-check|A one-minute look finds damaged plugs, cables and casings.
-intervals|Suggested inspection intervals depend on the equipment and use.
-overhead|Treat lines as live and find cables before digging or drilling.
-wet|Water raises the danger. Use low voltage, battery or air tools.
-quiz2|Tape is not a proper repair. Take it out of use.
-p3|Lockout protects people working on equipment.
-loto-what|The energy source is physically isolated and locked so nobody can restore it.
-energies|Also think of pressure, springs, gravity, heat and chemicals.
-people|Authorised people lock and work; affected people use the equipment and must know.
-devices|A stop button only controls; an isolating device separates the energy.
-lock-vs-tag|A lock prevents operation; a tag only warns.
-lock-req|Each lock is identified with its owner and not used for anything else.
-quiz3|No. A push button does not isolate. Use the isolator and lock it.
-p4|Follow the sequence every time.
-sequence|Prepare, shut down, isolate, lock, release stored energy, verify.
-steps-pic|Use the written procedure for that machine.
-stored|Capacitors, raised parts and pressure can act after isolation.
-verify|Try to start, test and confirm. Then return controls to off.
-prove|Check the tester on a known source, test, and check the tester again.
-testers|Use instruments made for the purpose, with shrouded probes.
-quiz4|Check that the detector works on a known source. A dead tester also shows no voltage.
-p5|Several people and shifts need extra care.
-group|Each person keeps their own protection.
-hasp|A hasp holds many locks; power stays off until the last one is removed.
-shift|The outgoing and incoming shifts overlap locks.
-contractors|Host and contractor share procedures so that neither surprises the other.
-testing|If power is needed for a test, follow the steps and then isolate and lock again.
-removal|Only the owner removes a lock, except by a strict documented procedure.
-quiz5|Not on anyone's say. Follow the procedure: confirm the person is not at work, inform them and document.
-p6|Restoring power is also risky.
-release|Check tools are out, guards back and people clear, then remove locks and tell affected staff.
-inspect-train|Procedures are checked periodically and people trained.
-accident|Do not touch the casualty while connected. Switch off, call for help and give first aid if safe.
-report|Near misses show weak points.
-quiz6|No. Each person removes their own lock after confirming they are clear.
-deep-1|Wrong labels and second supplies are common. Only testing proves.
-deep-2|A second supply kept equipment live. Check all sources.
-deep-3|A damaged lead must be removed from use, not taped.
-deep-4|The certificate records points, locks and verification.
-deep-5|Use the current editions and local law.
-golden|Read each rule as a condition for starting work.
-summary|Isolate, lock, release and prove. Never assume.
-exam-info|You have 30 minutes and two attempts.
-end|Open the "Exam" tab when ready.
+cover|You study this course on your own. It explains electrical danger and lockout/tagout, the way to make sure equipment cannot start or become live while people work on it. Read the explanation under each slide.//It does not authorise electrical work; only competent, authorised people may do it. A 20-question exam comes at the end.
+objectives|After the course you should be able to recognise electrical hazards, check portable equipment, follow the isolation sequence and prove that energy is gone.//Think of one machine at your work and imagine isolating it.
+agenda|The course goes from hazards and law to daily safety, lockout principles, the sequence, group work and restoring power.
+p1|Electricity cannot be seen or heard before it hurts. This part shows how it harms and what the law expects.
+hazards|Shock is not the only danger: burns, arc flash, fire and falls after a shock also injure and kill.
+shock|You are shocked when your body joins a live part to earth or to another voltage. Water and metal make it easier and locked muscles can stop you letting go.
+current|The figures are approximate and depend on time and path. The point: currents far smaller than a household appliance uses can kill.
+arc|An arc flash releases heat and pressure in an instant, from a slip of a tool or a fault. No reaction is fast enough, so work dead.
+eawr|The British regulations are a clear model: systems safe, means to isolate, made-dead equipment kept dead, live work only exceptionally, competent people.
+reg14|Live work needs all three conditions at once. Convenience or saving time does not meet them.
+osha-lsr|International sites often use these references. They agree on the main idea: isolate and verify before work.
+law-local|National law and the client's isolation standard come first. Follow the stricter rule where they differ.
+quiz1|No. Speed is not enough. It must be unreasonable to work dead, reasonable to work live and safe precautions must be in place.
+p2|Most electrical injuries involve ordinary tools and leads.
+portable|Choose equipment for the conditions, use battery or low voltage where possible, protect with a residual current device and leave repairs to competent people.
+rcd|A residual current device cuts power quickly if current leaks to earth. It lowers the harm but cannot prevent every shock, so do not rely on it alone.
+user-check|Before you plug in, look at plug, cable and casing. A minute of looking finds most faults.
+intervals|Higher voltage equipment is checked more often. Ask what inspection your site requires and look for the label.
+overhead|Assume every line is live and every area may hide cables. Plan routes, keep distance and locate before digging.
+wet|Wet, cramped and flammable places need special tools and rules. Low voltage or battery tools reduce the risk.
+quiz2|No. Tape hides damage and can fail. Remove it from use and report it.
+p3|Lockout stops energy from reaching the person working on equipment.
+loto-what|Every year people are hurt when a machine starts while they are inside it. Lockout puts a physical barrier that only the worker can remove.
+energies|List every source before you start: electricity, motion, gravity, pressure, heat and chemicals. One forgotten source is enough.
+people|The person who locks is the authorised one. People who use the machine must know, and others must not interfere.
+devices|A stop button tells the machine to stop. An isolator, valve or breaker separates it from its energy. Only the second is isolation.
+lock-vs-tag|A lock physically prevents operation. A tag only asks. Use locks whenever possible; many sites allow nothing else.
+lock-req|Locks and tags must be strong, recognisable and personal, and not used for other things such as toolboxes.
+quiz3|No. Tape on a button stops nothing. Isolate at the breaker or disconnect and lock it.
+p4|The order of steps protects you. Skipping one can leave energy behind.
+sequence|Prepare, shut down, isolate, lock, release stored energy and verify. Say each step aloud if it helps you not to skip.
+steps-pic|Use the written procedure for that equipment. Check drawings against the real labels, isolate near the job and record every point.
+stored|Power off does not mean safe: a capacitor holds charge, a line holds pressure, a raised part can fall. Release or block, and check it does not build up again.
+verify|Try to start it, test it and only then touch. Return the controls to off afterwards so it does not start when power returns.
+prove|Check the tester, test every combination, then check the tester again. A dead tester looks exactly like a dead cable.
+testers|Use the right instrument for the voltage, with guarded probes and undamaged leads. Voltage sticks are for warning, not proof.
+quiz4|Test the detector on a known live source or proving unit again. Only then can you trust the reading.
+p5|Several people and long jobs need extra rules.
+group|A group system still gives every person their own lock. The energy stays off until the last lock is removed.
+hasp|A hasp lets several locks hold one isolator. Never work under another person's lock or lend yours.
+shift|The new shift locks on before the old one locks off, so there is never a gap. Say what is isolated and what is not.
+contractors|Two companies may use different procedures. Agree one before work so that nobody removes something they should not.
+testing|If equipment must run for a test, clear people, remove locks by the procedure, test, then isolate and lock again before touching.
+removal|A lock belongs to its owner. Removing it is exceptional, needs the written procedure, proof the person is not there, and telling them.
+quiz5|Only the formal removal procedure applies. A telephone message or a supervisor's guess is not enough.
+p6|Restarting is as dangerous as starting work.
+release|Check tools, guards and people, remove locks and tell affected staff. Then energise.
+inspect-train|Procedures are inspected and people trained at intervals and whenever the job changes.
+accident|Protect yourself first: a live casualty can shock the rescuer. Cut the power, call, then give first aid.
+report|A shock that seemed minor may affect the heart later, so get checked. Report it so the cause is found.
+quiz6|No. Each person removes their own lock after confirming they are clear, and staff are told first.
+deep-1|Isolation fails through wrong labels, hidden energy, shared locks and hurried restarts.
+deep-2|The illustrative lamp showed a second supply. Test every conductor and believe the indication, not the drawing alone.
+deep-3|The taped grinder lead would have been found by a simple user check.
+deep-4|The extract shows each point, how it was isolated, the lock and who verified. Anyone can check the job against it.
+deep-5|Use current editions and your national rules.
+golden|Ten rules to say to yourself before touching any equipment.
+summary|Isolate, lock, release, verify. Zero energy is proved, never assumed.
+exam-info|The exam has 20 questions chosen at random, 30 minutes and a pass mark of 80 percent. You have two attempts.
+end|Open the "Exam" tab when you are ready.
 
 # excavation-trenching
 cover|You study this course on your own. It explains why excavations collapse, how to find buried services and how to protect people who work in and beside a trench. Read the explanation under each slide.//It does not make you a competent person. A 20-question exam comes at the end.
