@@ -1,0 +1,1271 @@
+{
+ "slug": "incident-investigation-root-cause-analysis",
+ "code": "QE-IIRCA-01",
+ "title": "Hadisələrin araşdırılması və kök səbəb təhlili",
+ "subtitle": "Yerin mühafizəsi, sübut, müsahibə, kök səbəblər və SMART tədbirlər — rəhbərlər, SƏTƏM mütəxəssisləri və araşdırma komandası üzvləri üçün kurs",
+ "summary": "Niyə araşdırmaq, bildirmə vəzifələri, ilk hərəkət və araşdırma səviyyələri, sübut və müsahibələr, birbaşa, əsas və kök səbəblər, 5 Niyə, balıq sümüyü diaqramı, maneə təhlili, SMART tədbirlər və dərslər.",
+ "duration": "1 saat 10 dəq",
+ "status": "Approved",
+ "date": "2026-12-04",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 4,
+  "4": 4,
+  "5": 3,
+  "6": 3
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Hadisələrin araşdırılması və kök səbəb təhlili",
+   "sub": "İlk bildirişdən təkrarın qarşısını alan tədbirlərə qədər",
+   "meta": "QHSE Expert · QE-IIRCA-01 kursu",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"250\" y=\"90\" width=\"260\" height=\"340\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"270\" y=\"112\" width=\"130.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"270\" y=\"154\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"190\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"226\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"262\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"298\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"334\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"380\" width=\"80\" height=\"30\" rx=\"8\" fill=\"#D64545\"/><g transform=\"translate(250,330) scale(0.95)\"><circle r=\"70\" fill=\"#F3F6F9\" fill-opacity=\".35\" stroke=\"#0E2F56\" stroke-width=\"18\"/><rect x=\"48\" y=\"40\" width=\"30\" height=\"110\" rx=\"14\" fill=\"#0E2F56\" transform=\"rotate(-45 63 95)\"/></g><g transform=\"translate(110,540) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>",
+   "notes": "Bu kursu müstəqil öyrənirsiniz. O, hadisə və az qala qəzalardan necə öyrənməyi göstərir ki, eyni şey təkrarlanmasın. Hər slaydın altındakı izahı oxuyun.\n\nSonda araşdırmanı ilk bildirişdən paylaşılan son dərsə qədər izləmiş olacaqsınız. Sonda 20 suallıq imtahan var."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə bacaracaqsınız",
+   "items": [
+    "Hadisə və az qala qəzaların niyə araşdırıldığını və nəyin bildirilməli olduğunu izah etmək",
+    "Yeri təhlükəsiz etmək, sübutu qorumaq və araşdırmanın miqyasını seçmək",
+    "Adamlardan, yerdən, avadanlıqdan və sənədlərdən fakt toplamaq",
+    "Birbaşa, əsas və kök səbəbləri ayırmaq",
+    "5 Niyə, balıq sümüyü diaqramı və maneə təhlilini düzgün istifadə etmək",
+    "SMART tədbirlər yazmaq, onları bağlamaq və dərsləri paylaşmaq"
+   ],
+   "notes": "Kursdan sonra hadisəni bildirə, sübutu qoruya, faktları ədalətli toplaya, səthin altındakı səbəbləri tapa və bir şeyi dəyişən tədbirlər yaza bilməlisiniz.\n\nBildiyiniz bir hadisə və ya az qala qəzanı yadda saxlayıb hər ideyanı onda sınayın."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Niyə araşdırılır, təriflər və bildirmə",
+     "5 dəq"
+    ],
+    [
+     "2",
+     "İlk hərəkət və araşdırmanın planlaşdırılması",
+     "5 dəq"
+    ],
+    [
+     "3",
+     "Məlumat toplanması və müsahibə",
+     "10 dəq"
+    ],
+    [
+     "4",
+     "Səbəblərin və insan səhvinin təhlili",
+     "5 dəq"
+    ],
+    [
+     "5",
+     "Kök səbəb təhlili alətləri",
+     "10 dəq"
+    ],
+    [
+     "6",
+     "Tədbirlər, hesabat və öyrənilən dərslər",
+     "5 dəq"
+    ],
+    [
+     "—",
+     "Yekun imtahan: 20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Kurs işin real ardıcıllığını izləyir: bildirmək, reaksiya vermək, məlumat toplamaq, təhlil etmək, alət seçmək və hərəkət etmək. 3-cü və 5-ci hissələr, sübut və təhlil alətləri, ən uzun və praktik olanlardır."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Niyə araşdırılır, təriflər və bildirmə",
+   "num": "01",
+   "notes": "Bu hissə niyə araşdırdığımızı, hansı sözləri işlətdiyimizi və nəyin bildirilməli olduğunu izah edir. Bildiriş olmasa, araşdırılacaq heç nə yoxdur."
+  },
+  {
+   "id": "purpose",
+   "layout": "statement",
+   "title": "Günahkar tapmaq yox, növbəti hadisənin qarşısını almaq üçün araşdırırıq",
+   "sub": "Yaxşı araşdırma işin həqiqətən necə görüldüyünü göstərir, sistemdəki zəiflikləri tapır və kimsə zədələnməzdən əvvəl düzəldir.",
+   "notes": "Məqsəd qarşısını almaqdır. Araşdırma cəzalandırılacaq adam axtarırsa, adamlar faktları gizlədir və real zəiflik qalır.\n\nYaxşı araşdırma işin necə görüldüyünü və o anda hadisənin niyə məntiqli göründüyünü soruşur. İşçi qoruyucunu çıxarıb. Niyə? Bəlkə qoruyucu işi mümkünsüz edirdi."
+  },
+  {
+   "id": "benefits",
+   "layout": "cards",
+   "title": "Yaxşı araşdırma təşkilata nə verir",
+   "cards": [
+    [
+     "Qarşısının alınması",
+     "Eyni və ya oxşar hadisənin sahədə və şirkətdə təkrarlanmasını dayandırır"
+    ],
+    [
+     "Real mənzərə",
+     "İşin həqiqətən necə görüldüyünü göstərir, bu prosedurdan fərqlənə bilər"
+    ],
+    [
+     "Daha yaxşı risk qiymətləndirməsi",
+     "Yeni təhlükələri və işləməyən tədbirləri risk qiymətləndirmələrinə qaytarır"
+    ],
+    [
+     "Etimad və əhval",
+     "İşçilər bildirişin tədbirə aparddığını görüb bildirməyə davam edir"
+    ]
+   ],
+   "notes": "Araşdırma bir neçə yolla qaytarır: hadisə başqa yerdə təkrarlanmır, rəhbərlər işin necə getdiyini görür, risk qiymətləndirməsi dəqiqləşir və adamlar danışmağın dəyişikliyə apardığını görür.\n\nHesabatlar siyirtməyə düşəndə bildiriş dayanır."
+  },
+  {
+   "id": "definitions",
+   "layout": "table",
+   "title": "Bu kursda istifadə olunan əsas terminlər (HSG245)",
+   "head": [
+    "Termin",
+    "Mənası"
+   ],
+   "rows": [
+    [
+     "Qəza",
+     "Zədə və ya sağlamlıq zərəri ilə nəticələnən hadisə"
+    ],
+    [
+     "Az qala qəza",
+     "Zərər verə biləcək, amma verməyən hadisə"
+    ],
+    [
+     "Arzuolunmaz hal",
+     "Zərər potensialı olan şərait"
+    ],
+    [
+     "Təhlükəli hadisə",
+     "Qanunda sadalanan konkret bildirilməli hadisə"
+    ],
+    [
+     "Hadisə",
+     "Ümumi termin: az qala qəzalar və arzuolunmaz hallar"
+    ],
+    [
+     "Təhlükə",
+     "Zərər potensialı olan bir şey"
+    ]
+   ],
+   "notes": "Sözlər müxtəlif nəticələri təsvir edir. Qəza zədə və ya sağlamlıq zərəri verir. Az qala qəza verə bilərdi. Arzuolunmaz hal zərərə apara biləcək şəraitdir, məs. qorunmayan açıqlıq.\n\nTəhlükəli hadisə qanunun bildirməyi tələb etdiyi konkret hadisədir. Sözləri eyni işlətmək qeydləri müqayisə edilən edir."
+  },
+  {
+   "id": "near-miss",
+   "layout": "bullets",
+   "title": "Az qala qəzalar niyə vacibdir",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"200\" y=\"90\" width=\"200\" height=\"140\" rx=\"16\" fill=\"#0E2F56\"/><rect x=\"220\" y=\"110\" width=\"160\" height=\"100\" rx=\"8\" fill=\"#F3F6F9\"/><path d=\"M240 190 L280 150 L310 175 L360 125\" stroke=\"#22B38F\" stroke-width=\"8\" fill=\"none\"/><g transform=\"translate(130,540) scale(0.85)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(300,540) scale(0.85)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(470,540) scale(0.85)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M300 240 V300 M300 280 L160 330 M300 280 L440 330\" stroke=\"#F5A623\" stroke-width=\"7\" stroke-dasharray=\"12 10\" fill=\"none\"/></svg>",
+   "items": [
+    "Az qala qəza yaradan səbəblər növbəti dəfə ölümə səbəb ola bilər",
+    "Heç kim zədələnməyib, adamlar açıq danışır və sübut toxunulmazdır",
+    "HSG245 az qala qəzaları araşdırmağın qəzalardan asan olduğunu qeyd edir",
+    "Az qala qəza bildirişlərinin çoxluğu açıq bildirmə mədəniyyətinin əlamətidir",
+    "Hər az qala qəza bildirişinə bildirən adama cavab verilməlidir"
+   ],
+   "notes": "Az qala qəzanın zədəsiz qəza səbəbləri var. Bu pulsuz məlumatdır.\n\nAdamlar açıq danışır, sübut çox vaxt toxunulmazdır və hərəkət üçün vaxt var. Bildirən adama sonra nə olduğunu həmişə deyin, yoxsa bir daha bildirməyə bilər."
+  },
+  {
+   "id": "reporting",
+   "layout": "steps",
+   "title": "Şirkət daxilində bildirmə",
+   "steps": [
+    [
+     "Dərhal",
+     "Rəhbərə şifahi bildirin; lazım olarsa təcili xidmətləri çağırın"
+    ],
+    [
+     "Həmin növbə",
+     "İlkin yazılı hesabat: nə, harada, nə vaxt, kim, təcili tədbirlər"
+    ],
+    [
+     "Bildirin",
+     "SƏTƏM şöbəsi tələb olunduğu kimi rəhbərliyi, sifarişçini və orqanları məlumatlandırır"
+    ],
+    [
+     "Jurnal",
+     "Hadisəni unikal nömrə ilə hadisə reyestrinə daxil edin"
+    ]
+   ],
+   "notes": "Addım-addım bildirin. Rəhbərə dərhal deyin, lazım olanda təcili xidmətləri çağırın. Yaddaş təzə ikən ilk faktları həmin növbədə yazın. Sonra məsullar rəhbərlik, sifarişçi və orqanları məlumatlandırır, hadisə reyestrdə nömrə alır.\n\nİlk hesabat fakt verir, nəticə yox."
+  },
+  {
+   "id": "law",
+   "layout": "table",
+   "title": "Hüquqi bildirmə vəzifələrinin nümunələri (istinad modelləri)",
+   "head": [
+    "Qayda",
+    "Tələb"
+   ],
+   "rows": [
+    [
+     "UK RIDDOR: ölüm, müəyyən edilmiş zədə",
+     "Gecikmədən xəbər verin; 10 gün ərzində hesabat"
+    ],
+    [
+     "UK RIDDOR: 7 gündən artıq əmək qabiliyyətsizliyi",
+     "Hadisədən 15 gün ərzində hesabat verin"
+    ],
+    [
+     "US OSHA 29 CFR 1904.39: ölüm halı",
+     "OSHA-ya 8 saat ərzində bildirin"
+    ],
+    [
+     "OSHA: xəstəxanaya yerləşdirmə, amputasiya, göz itkisi",
+     "24 saat ərzində bildirin"
+    ],
+    [
+     "Sizin ölkə",
+     "Milli əmək məcəlləsini və sifarişçi qaydalarını yoxlayın"
+    ]
+   ],
+   "notes": "Bəzi hadisələr orqanlara müəyyən müddətdə bildirilməlidir. Slayd müddətlərin nə qədər sərt ola biləcəyini göstərmək üçün Britaniya və Amerika nümunələrini verir.\n\nReal qaydaları ölkəniz və müqavilə müəyyən edir. Hadisə baş verməzdən əvvəl kimin, necə və nə vaxta bildirəcəyini öyrənin."
+  },
+  {
+   "id": "iso45001",
+   "layout": "cards",
+   "title": "ISO 45001:2018-də hadisə araşdırması (bənd 10.2)",
+   "cards": [
+    [
+     "Reaksiya vermək",
+     "Vaxtında reaksiya verin: vəziyyəti nəzarətə alıb düzəldin və nəticələrlə məşğul olun"
+    ],
+    [
+     "Araşdırın",
+     "İşçilərin iştirakı ilə hadisəni araşdırıb səbəblərini müəyyən edin"
+    ],
+    [
+     "Tədbir görmək",
+     "Tədbirlər iyerarxiyası və dəyişikliyin idarə edilməsi ilə hərəkət edin"
+    ],
+    [
+     "Yenidən baxış",
+     "Effektivliyi yoxlayın, risk qiymətləndirmələrini yeniləyin, sənədli məlumat saxlayın"
+    ]
+   ],
+   "notes": "ISO 45001 dövr tələb edir: reaksiya, işçilərin iştirakı ilə araşdırma, hərəkət, sonra tədbirin işlədiyini yoxlamaq.\n\nSon addım çox vaxt buraxılır. Tədbir yazmaq son deyil; təşkilat nəticəni görməli və risk qiymətləndirmələrini yeniləməlidir."
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "İskele taxtası hündürlükdən boş keçidə düşür. Heç kim zədələnmir. Araşdırılmalıdırmı?",
+   "a": "Bəli. Bu, ciddi zədə potensialı olan az qala qəzadır. Sübut təzə və adamlar açıq ikən araşdırın.",
+   "notes": "Bəli. Nəticə bəxt idi: bir metr və ya bir saniyə sonra taxta kimisə vura bilərdi. İskele və adamlar hələ orada ikən nə baş verə bilərdi baxımından araşdırın."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — İlk hərəkət və araşdırmanın planlaşdırılması",
+   "num": "02",
+   "notes": "İlk dəqiqələr həm adamların təhlükəsizliyini, həm də araşdırmanın keyfiyyətini müəyyən edir. Bu hissə hərəkət ardıcıllığını və işin planlaşdırılmasını göstərir."
+  },
+  {
+   "id": "first",
+   "layout": "steps",
+   "title": "Hadisədən sonrakı ilk dəqiqələr",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><path d=\"M60 540 L60 470 L540 470 L540 540\" fill=\"none\" stroke=\"#F5A623\" stroke-width=\"8\" stroke-dasharray=\"26 16\"/><rect x=\"52\" y=\"440\" width=\"16\" height=\"100\" fill=\"#F28C28\"/><rect x=\"292\" y=\"440\" width=\"16\" height=\"100\" fill=\"#F28C28\"/><rect x=\"532\" y=\"440\" width=\"16\" height=\"100\" fill=\"#F28C28\"/><rect x=\"120\" y=\"170\" width=\"200\" height=\"16\" fill=\"#F5A623\"/><rect x=\"128\" y=\"186\" width=\"12\" height=\"284\" fill=\"#9AA9B8\"/><rect x=\"300\" y=\"186\" width=\"12\" height=\"284\" fill=\"#9AA9B8\"/><g transform=\"rotate(25 380 500)\"><rect x=\"330\" y=\"490\" width=\"110\" height=\"22\" rx=\"6\" fill=\"#9AA9B8\"/></g><g transform=\"translate(470,540) scale(0.95)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(420,170) scale(0.9)\"><circle r=\"70\" fill=\"#F3F6F9\" fill-opacity=\".35\" stroke=\"#0E2F56\" stroke-width=\"18\"/><rect x=\"48\" y=\"40\" width=\"30\" height=\"110\" rx=\"14\" fill=\"#0E2F56\" transform=\"rotate(-45 63 95)\"/></g></svg>",
+   "steps": [
+    [
+     "Təhlükəsiz edin",
+     "İşi dayandırın, təhlükəni aradan qaldırın, təhlükəsizdirsə enerjini kəsin"
+    ],
+    [
+     "Kömək edin",
+     "İlk yardım göstərib fövqəladə komandanı çağırın"
+    ],
+    [
+     "Mühafizə edin",
+     "Yeri maneələyin; yalnız icazəli adamlar girsin"
+    ],
+    [
+     "Məlumat vermək",
+     "Rəhbər və SƏTƏM-ə bildirin; ilkin hesabata başlayın"
+    ]
+   ],
+   "notes": "Ardıcıllıq dəyişmir: təhlükəsiz etmək, zədələnənə kömək, yeri qorumaq, bildirmək.\n\nHeç vaxt növbəti qurban olmayın. Elektrik, qaz və ya qeyri-sabit yük ola bilərsə, əvvəlcə təhlükəni yalnız təlimli adamlarla aradan qaldırın. Sonra başqalarını uzaq saxlayın ki, yer olduğu kimi qalsın."
+  },
+  {
+   "id": "preserve",
+   "layout": "bullets",
+   "title": "Yerin və sübutun qorunması",
+   "items": [
+    "Xilasetmə və təhlükəsizlik üçün lazım olmadıqca avadanlıq və materialları tərpətməyin",
+    "Bir şeyi tərpətmək lazımdırsa, əvvəlcə şəklini çəkib mövqeyini qeyd edin",
+    "Sıradan çıxan əşyaları ayırın: strop, kəmər, alət, klapan, qaz detektoru",
+    "Məlumatı erkən saxlayın: CCTV, idarəetmə sistemi və detektor qeydləri, radio yazıları",
+    "Qonaqlar və sürücülər daxil orada olan hər kəsin adını yazın",
+    "Araşdırma rəhbəri azad edənə qədər yeri mühafizədə saxlayın"
+   ],
+   "notes": "Sübut tez dəyişir: əşyalar tərpədilir, döşəmə yuyulur, məlumat üstünə yazılır.\n\nTərpətməzdən əvvəl şəkil çəkin. Sıradan çıxan əşyaları etiketlə kənara qoyun. Kamera, idarəetmə sistemi və detektor qeydlərini erkən istəyin, çoxu qısa müddətdən sonra avtomatik silinir."
+  },
+  {
+   "id": "levels",
+   "layout": "table",
+   "title": "Araşdırmanın miqyası (HSG245 səviyyələri)",
+   "head": [
+    "Səviyyə",
+    "Kim araşdırır"
+   ],
+   "rows": [
+    [
+     "Minimal",
+     "Rəhbər halları və dərsləri araşdırır"
+    ],
+    [
+     "Aşağı",
+     "Rəhbər və ya xətt meneceri tərəfindən qısa araşdırma"
+    ],
+    [
+     "Orta",
+     "Rəhbər, SƏTƏM məsləhətçisi və işçi nümayəndələri"
+    ],
+    [
+     "Yüksək",
+     "Yuxarı rəhbərliyin nəzarəti altında komanda araşdırması"
+    ]
+   ],
+   "notes": "Hər hadisəyə komanda lazım deyil. Səy nə qədər pis ola biləcəyinə və təkrar ehtimalına görədir.\n\nKiçik kəsik üçün yalnız rəhbər kifayət edə bilər. Adamın yanından keçən düşən yük, heç kim zədələnməsə də, tam komanda tələb edə bilər."
+  },
+  {
+   "id": "team",
+   "layout": "cards",
+   "title": "Araşdırma komandasının qurulması",
+   "cards": [
+    [
+     "Rəhbər",
+     "Araşdırma üzrə təlimli, sahədən müstəqil, məlumat almaq səlahiyyətli"
+    ],
+    [
+     "Texniki ekspert",
+     "Avadanlıq və ya prosesi bilir: elektrik, qaldırma, proses, iskele"
+    ],
+    [
+     "İşçi nümayəndəsi",
+     "İşi görənlərin baxışını gətirir və etimad yaradır"
+    ],
+    [
+     "Rəhbərlik sponsoru",
+     "Tövsiyələri icra etmək və resurs vermək səlahiyyətinə malikdir"
+    ]
+   ],
+   "notes": "Yaxşı komandada araşdırmağı bilən, avadanlığı bilən, işin necə görüldüyünü bilən və dəyişiklik edə bilən rəhbər olur.\n\nRəhbər işi planlaşdıran və ya nəzarət edən adam olmamalıdır."
+  },
+  {
+   "id": "terms-ref",
+   "layout": "bullets",
+   "title": "Başlamazdan əvvəl texniki tapşırığı razılaşdırın",
+   "items": [
+    "Əhatə: hansı hadisə, hansı fəaliyyət, hansı dövr",
+    "Komanda üzvləri və komandanın kimə hesabat verdiyi",
+    "Aralıq və yekun hesabatın son tarixi",
+    "Adamlara, qeydlərə və sahəyə giriş",
+    "Məxfilik və tapıntılardan istifadə qaydaları"
+   ],
+   "notes": "Başlamazdan əvvəl razılaşdırın: hansı hadisə və dövr, komandada kim, kimə hesabat, nə vaxta, hansı giriş və məlumatla necə davranılacaq.\n\nAydın şərtlər işin dağılmasının qarşısını alır və komandanı təzyiqdən qoruyur."
+  },
+  {
+   "id": "independence",
+   "layout": "cards",
+   "title": "Araşdırmanı obyektiv saxlayın",
+   "cards": [
+    [
+     "Əvvəlcə faktlar",
+     "Bilinəni fərz ediləndən ayırın; fərziyyələri aydın işarələyin"
+    ],
+    [
+     "Erkən nəticə yoxdur",
+     "Sübut toplanmadan səbəbi müəyyən etməyin"
+    ],
+    [
+     "Maraqların toqquşması",
+     "İşi planlaşdıran və ya nəzarət edənlər təhlilə rəhbərlik etməməlidir"
+    ],
+    [
+     "Açıq fikir",
+     "Sistemə baxın: planlaşdırma, layihə, prosedur, nəzarət, mədəniyyət"
+    ]
+   ],
+   "notes": "Adamlar nə baş verdiyini tez qərarlaşdırır, sonra yalnız uyğun gələni görür. Bundan qorunun.\n\n\"Bilinir\" və \"fərz edilir\"i ayrıca yazın, sübut gəlməmiş səbəbi adlandırmayın, yerdəki adamla yanaşı planlaşdırma, layihə və nəzarətə baxın."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Yüngül zədə baş verib, amma mümkün nəticə ölüm idi. Hansı araşdırma səviyyəsi uyğundur?",
+   "a": "Səviyyəni ən pis mümkün nəticəyə və təkrar ehtimalına görə seçin. Bu hadisə orta və ya yüksək səviyyəli komanda araşdırmasına layiqdir.",
+   "notes": "Səviyyə baş verən zədəyə yox, potensiala görə müəyyən edilir. Ölüm mümkün idi, buna görə rəhbərliyin iştirakı ilə komanda araşdırması aparın."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Məlumat toplanması və müsahibə",
+   "num": "03",
+   "notes": "Faktlar adamlardan, yerdən, avadanlıqdan və sənədlərdən gəlir. Bu hissə onları etibarlı olsun deyə necə toplamağı göstərir."
+  },
+  {
+   "id": "sources",
+   "layout": "cards",
+   "title": "Dörd sübut mənbəyi",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"70\" y=\"90\" width=\"210\" height=\"280\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"90\" y=\"112\" width=\"105.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"90\" y=\"154\" width=\"170\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"190\" width=\"130\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"226\" width=\"170\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"262\" width=\"130\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"298\" width=\"170\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"300\" y=\"140\" width=\"230\" height=\"160\" rx=\"20\" fill=\"#0E2F56\"/><rect x=\"360\" y=\"116\" width=\"70\" height=\"34\" rx=\"8\" fill=\"#0E2F56\"/><circle cx=\"415\" cy=\"220\" r=\"54\" fill=\"#081B33\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><circle cx=\"415\" cy=\"220\" r=\"22\" fill=\"#9AA9B8\"/><rect x=\"488\" y=\"160\" width=\"24\" height=\"14\" rx=\"4\" fill=\"#F5A623\"/><rect x=\"120\" y=\"410\" width=\"180\" height=\"130\" rx=\"14\" fill=\"#F5A623\"/><rect x=\"150\" y=\"440\" width=\"120\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\"/><rect x=\"150\" y=\"470\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\"/><rect x=\"340\" y=\"380\" width=\"180\" height=\"160\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><g transform=\"rotate(30 430 460)\"><rect x=\"380\" y=\"448\" width=\"100\" height=\"22\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"460\" y=\"440\" width=\"34\" height=\"38\" rx=\"6\" fill=\"#081B33\"/></g></svg>",
+   "cards": [
+    [
+     "Adamlar",
+     "Zədələnən, şahidlər, rəhbər, icazəni verən, komanda"
+    ],
+    [
+     "Mövqe",
+     "Yerin düzümü, ölçülər, şəkillər, eskizlər"
+    ],
+    [
+     "Hissələr",
+     "Avadanlıq, alət, sıradan çıxan komponentlər, FMV"
+    ],
+    [
+     "Sənədlər",
+     "İcazələr, risk qiymətləndirmələri, prosedurlar, təlim və texniki xidmət qeydləri"
+    ]
+   ],
+   "notes": "Dörd \"P\"-ni düşünün: adamlar, mövqe, hissələr, sənəd. Hər biri digərlərinin buraxdığını əhatə edir.\n\nNümunə: şahid stropun yaxşı olduğunu deyir, stropda köhnə kəsik var, yoxlama qeydi boşdur. Birlikdə tək birindən çox deyirlər."
+  },
+  {
+   "id": "photos",
+   "layout": "bullets",
+   "title": "Foto, eskiz və ölçülər",
+   "items": [
+    "Əvvəlcə ümumi, sonra orta, sonra yaxın planda şəkil çəkin",
+    "Yaxın plana miqyas və ya xətkeş qoyun",
+    "Hər şəklin tarix, vaxt və istiqamətini jurnalda qeyd edin",
+    "Yerin eskizini məsafə, mövqe və şimal oxu ilə çəkin",
+    "O anda hava, işıq, səs-küy və səliqəni qeyd edin"
+   ],
+   "notes": "Uzaqdan yaxına işləyin: bütün sahə, onun hissəsi, sonra xətkeşlə detallar.\n\nHər şəklin vaxt və istiqamətini yazın. Məsafəli sadə eskiz çox vaxt çoxlu şəkildən aydındır. İşıq və hava sabah olmaya bilər, qeyd edin."
+  },
+  {
+   "id": "documents",
+   "layout": "table",
+   "title": "Toplanacaq sənədlər",
+   "head": [
+    "Sənəd",
+    "Nə göstərə bilər"
+   ],
+   "rows": [
+    [
+     "İş icazəsi və ayırmalar",
+     "Əhatə, tədbirlər, imzalar, qaz testləri"
+    ],
+    [
+     "Risk qiymətləndirməsi və iş metodu",
+     "Planlaşdırılmış təhlükələr; boşluqlar"
+    ],
+    [
+     "Toolbox talk qeydi",
+     "İşdən əvvəl komandaya nə deyildiyi"
+    ],
+    [
+     "Təlim və səriştə qeydləri",
+     "Adamların ixtisaslı olub-olmadığı"
+    ],
+    [
+     "Yoxlama və texniki xidmət qeydləri",
+     "Avadanlığın vəziyyəti"
+    ],
+    [
+     "Növbə jurnalları və təhvil qeydləri",
+     "Hadisədən əvvəlki status və dəyişikliklər"
+    ]
+   ],
+   "notes": "Sənədlər planlaşdırılanı və qeyd olunanı göstərir. İşdə nə baş verdiyini sübut etmir.\n\nYer və müsahibələrlə müqayisə edin: icazə bu iş üçündürmü, risk qiymətləndirməsi bu təhlükəni daxil edibmi, işçi təlim keçibmi, avadanlıq yoxlanıbmı?"
+  },
+  {
+   "id": "interview-prep",
+   "layout": "steps",
+   "title": "Müsahibəyə hazırlıq",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"400\" width=\"260\" height=\"20\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"200\" y=\"420\" width=\"14\" height=\"120\" fill=\"#0E2F56\"/><rect x=\"386\" y=\"420\" width=\"14\" height=\"120\" fill=\"#0E2F56\"/><g transform=\"translate(120,540) scale(0.95)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(480,540) scale(0.95)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"250\" y=\"330\" width=\"100\" height=\"70\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"270\" y=\"352\" width=\"50.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"270\" y=\"394\" width=\"60\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><path d=\"M150 210 h120 a20 20 0 0 1 20 20 v50 a20 20 0 0 1 -20 20 h-70 l-30 26 v-26 h-20 a20 20 0 0 1 -20 -20 v-50 a20 20 0 0 1 20 -20 z\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"5\"/><circle cx=\"185\" cy=\"255\" r=\"9\" fill=\"#0E2F56\"/><circle cx=\"215\" cy=\"255\" r=\"9\" fill=\"#0E2F56\"/><circle cx=\"245\" cy=\"255\" r=\"9\" fill=\"#0E2F56\"/><path d=\"M330 120 h120 a20 20 0 0 1 20 20 v50 a20 20 0 0 1 -20 20 h-20 v26 l-30 -26 h-70 a20 20 0 0 1 -20 -20 v-50 a20 20 0 0 1 20 -20 z\" fill=\"#22B38F\"/><rect x=\"350\" y=\"150\" width=\"90\" height=\"10\" rx=\"5\" fill=\"#FFFFFF\"/><rect x=\"350\" y=\"172\" width=\"60\" height=\"10\" rx=\"5\" fill=\"#FFFFFF\"/></svg>",
+   "steps": [
+    [
+     "Plan",
+     "Mümkün qədər tez, bir-bir müsahibə edin"
+    ],
+    [
+     "Yer",
+     "Sakit, şəxsi, neytral otaq; menecerin kabineti yox"
+    ],
+    [
+     "Məqsəd",
+     "Günahlandırma yox, öyrənmək məqsədi olduğunu izah edin"
+    ],
+    [
+     "Dayaq",
+     "İstənilərsə nümayəndə və ya həmkara icazə verin"
+    ]
+   ],
+   "notes": "Erkən və bir-bir, sakit neytral yerdə müsahibə edin.\n\nMəqsədin öyrənmək olduğunu aydın deyin. Həmkar və ya nümayəndə təklif edin. Sarsılmış və ya zədələnmiş adama əvvəlcə qayğı lazım ola bilər."
+  },
+  {
+   "id": "deep-1",
+   "title": "Faydalı araşdırmanı nə fərqləndirir",
+   "notes": "Faydalı araşdırmanı zəifdən dörd şey ayırır: erkən sübut, neytral suallar, dəyişdirməyə kifayət qədər dərin səbəblər və nəticəni yoxlayan izləmə.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Erkən sübut",
+     "Yaddaş solur, yer saatlar içində dəyişir."
+    ],
+    [
+     "Neytral suallar",
+     "\"O vaxt sizə nə məntiqli göründü?\" \"Niyə belə etdiniz?\"-dən çox öyrədir."
+    ],
+    [
+     "Dərinlik",
+     "Yalnız təşkilatın dəyişə biləcəyi səbəblərdə dayanın."
+    ],
+    [
+     "Sona qədər izləmə",
+     "Nəticəsi yoxlanmayan tədbir heç nəyi dəyişməyə bilər."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: sürüşmə (şərti)",
+   "notes": "Bu şərti haldır. \"Döşəməyə baxmadı\" hekayəni bitirərdi. Yağ niyə orada idi sualı bildirilmiş və düzəldilməmiş sızmaya və təmirlərin necə prioritetləşdirildiyinə aparır.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "İşçi nasos yaxınlığında yağ üzərində sürüşür"
+    ],
+    [
+     "İlk cavab",
+     "İşçi döşəməyə baxmayıb"
+    ],
+    [
+     "Daha dərin səbəblər",
+     "Sızan kipləşdirici iki dəfə bildirilib, iş sifarişi yoxdur"
+    ],
+    [
+     "Daha yaxşı tədbir",
+     "Kipləşdiricini təmir edin, qüsurların prioritetləşdirilməsini düzəldin"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: az qala qəza (şərti)",
+   "notes": "Bu şərti az qala qəzada operator zəncirin son halqasıdır. Marşrut dəyişib, plan dəyişməyib, görüş kəsilib. Qaldırma planında dəyişikliklərin necə edildiyini və kimin siqnal verdiyini düzəldin.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Qaldırma zamanı yük iskeləyə dəyir"
+    ],
+    [
+     "İlk cavab",
+     "Operator səhvi"
+    ],
+    [
+     "Daha dərin səbəblər",
+     "Marşrut dəyişib; plan yenilənməyib; görüş kəsilib"
+    ],
+    [
+     "Daha yaxşı tədbir",
+     "Qaldırma planları üçün dəyişikliyə nəzarət, siqnalçı təyin edin"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: 5 Niyə zənciri",
+   "notes": "Zənciri yuxarıdan aşağı oxuyun. Kəsilmiş əl əl alətlərini əvəz etmə qaydasının olmamasında bitir. Hər cavab yoxlanmalıdır: kəsici həqiqətən sınmışdı, həqiqətən sifariş verilməyib?",
+   "layout": "table",
+   "head": [
+    "Niyə?",
+    "Çünki"
+   ],
+   "rows": [
+    [
+     "Əl niyə kəsildi?",
+     "Lent kəsərkən bıçaq sürüşdü"
+    ],
+    [
+     "Niyə bıçaq?",
+     "Lent kəsən yox idi"
+    ],
+    [
+     "Niyə yox idi?",
+     "Sınığı əvəz edilməyib"
+    ],
+    [
+     "Niyə əvəz edilməyib?",
+     "Əl alətləri üçün yoxlama və ya təkrar sifariş yoxdur"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "Bu mənbələr ətraflı məlumat verir. HSG245 praktik metodu, ISO 45001 tələbi, BP Texas City hesabatı böyük araşdırmanı göstərir.",
+   "layout": "bullets",
+   "items": [
+    "UK HSE HSG245 (2004), Investigating accidents and incidents",
+    "ISO 45001:2018, bənd 10.2",
+    "US CSB hesabatı, BP Texas City neft emalı zavodu, 2005",
+    "UK HSE HSG48 (1999), Reducing error and influencing behaviour"
+   ]
+  },
+  {
+   "id": "interview-do",
+   "layout": "rules",
+   "title": "Müsahibə zamanı",
+   "items": [
+    "Özünüzü təqdim edib məqsədi izah edin",
+    "Adam hadisəni öz sözləri ilə danışsın",
+    "Açıq suallar: nə, harada, necə, … haqqında danışın",
+    "İstiqamətləndirici və \"niyə…etdiniz\" günahlandırıcı suallardan çəkinin",
+    "Danışdığınızdan çox dinləyin; sükuta yer verin",
+    "Xatırlamağa kömək üçün eskiz və ya yerdən istifadə edin",
+    "Qeydlərinizi oxuyub razılaşdırın",
+    "Təşəkkür edib nəticəni necə paylaşacağınızı deyin"
+   ],
+   "notes": "Əvvəlcə adam fasiləsiz hekayəni danışsın. Sonra \"Sonra nə gördünüz?\" kimi açıq suallar verin.\n\nCavabı və ya günahı daşıyan suallardan çəkinin. Sükut xatırlamağa kömək edir. Qeydləri oxuyub birlikdə düzəldin və sonra nə olacağını deyin."
+  },
+  {
+   "id": "work-done",
+   "layout": "cards",
+   "title": "Təsəvvür edilən iş və görülən iş",
+   "cards": [
+    [
+     "Prosedur",
+     "Planlaşdıranların işin necə görüldüyünü düşündüyü"
+    ],
+    [
+     "Praktika",
+     "Komandanın həqiqətən necə etdiyi, dolayı yollarla"
+    ],
+    [
+     "Fərq",
+     "Fərqin niyə olduğunu soruşun: vaxt təzyiqi, alət, layihə, heyət"
+    ],
+    [
+     "Öyrənmə",
+     "Təhlükəsiz yol asan yol olsun deyə sistemi düzəldin"
+    ]
+   ],
+   "notes": "Prosedurlar işi təsəvvür edildiyi kimi təsvir edir. Komandalar onu real şəraitdə görür: alət çatışmır, istidir, vaxt azdır.\n\nFərq özü-özlüyündə pozuntu deyil. Niyə olduğunu soruşun. Mövcud alətlərlə təhlükəsiz yol iki dəfə uzun çəkirsə, alətləri düzəldin."
+  },
+  {
+   "id": "facts",
+   "layout": "bullets",
+   "title": "Məlumatın fakta çevrilməsi",
+   "items": [
+    "Hər bəyanatı digər şahidlər və fiziki sübutla çarpaz yoxlayın",
+    "Versiyalar arasındakı ziddiyyəti qeyd edin; səssizcə birini seçməyin",
+    "Hər bəndi fakt, rəy və ya fərziyyə kimi işarələyin",
+    "Açıq suallar siyahısı və kimin cavablandıracağını saxlayın",
+    "Sübut və qeydləri sübut jurnalı ilə təhlükəsiz saxlayın"
+   ],
+   "notes": "Bəyanat onu nəsə dəstəkləyəndə fakta çevrilir. Versiyaları bir-biri və fiziki sübutla müqayisə edin.\n\nRahat versiyanı seçmək əvəzinə fikir ayrılığını görünən saxlayın, hər açıq suala ad yazın və sübutun harada saxlandığının jurnalını aparın."
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Üç şahid siz müsahibə etməzdən əvvəl birlikdə nahar edib. Bu hansı riski yaradır və nə etməlisiniz?",
+   "a": "Yaddaşları bir ortaq hekayəyə qarışmış ola bilər. Onları mümkün qədər tez ayrıca müsahibə edin və fiziki sübutla çarpaz yoxlayın.",
+   "notes": "Birlikdə danışmaq yaddaşları qarışdırır: adamlar başqalarının gördüyünü \"xatırlamağa\" başlayır. Hər birini ayrıca və tez müsahibə edin, ortaq məqamları yer və qeydlərlə yoxlayın."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Səbəblərin və insan səhvinin təhlili",
+   "num": "04",
+   "notes": "İndi faktları səbəbə çevirin. Bu hissə aşkar səbəbdən dərinlərə getməyin və adamların niyə belə davrandığını anlamağın yolunu göstərir."
+  },
+  {
+   "id": "sequence",
+   "layout": "steps",
+   "title": "Əvvəlcə hadisələrin ardıcıllığını qurun",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M60 320 H540\" stroke=\"#0E2F56\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"90\" cy=\"320\" r=\"22\" fill=\"#22B38F\"/><path d=\"M90 298 V250\" stroke=\"#9AA9B8\" stroke-width=\"5\"/><rect x=\"45\" y=\"160\" width=\"90\" height=\"90\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"5\"/><rect x=\"60\" y=\"184\" width=\"60\" height=\"10\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"60\" y=\"208\" width=\"44\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><circle cx=\"195\" cy=\"320\" r=\"22\" fill=\"#22B38F\"/><path d=\"M195 342 V380\" stroke=\"#9AA9B8\" stroke-width=\"5\"/><rect x=\"150\" y=\"380\" width=\"90\" height=\"90\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"5\"/><rect x=\"165\" y=\"404\" width=\"60\" height=\"10\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"165\" y=\"428\" width=\"44\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><circle cx=\"300\" cy=\"320\" r=\"22\" fill=\"#F5A623\"/><path d=\"M300 298 V250\" stroke=\"#9AA9B8\" stroke-width=\"5\"/><rect x=\"255\" y=\"160\" width=\"90\" height=\"90\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"5\"/><rect x=\"270\" y=\"184\" width=\"60\" height=\"10\" rx=\"5\" fill=\"#F5A623\"/><rect x=\"270\" y=\"208\" width=\"44\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><circle cx=\"405\" cy=\"320\" r=\"22\" fill=\"#F5A623\"/><path d=\"M405 342 V380\" stroke=\"#9AA9B8\" stroke-width=\"5\"/><rect x=\"360\" y=\"380\" width=\"90\" height=\"90\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"5\"/><rect x=\"375\" y=\"404\" width=\"60\" height=\"10\" rx=\"5\" fill=\"#F5A623\"/><rect x=\"375\" y=\"428\" width=\"44\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><circle cx=\"510\" cy=\"320\" r=\"22\" fill=\"#D64545\"/><path d=\"M510 298 V250\" stroke=\"#9AA9B8\" stroke-width=\"5\"/><rect x=\"465\" y=\"160\" width=\"90\" height=\"90\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"5\"/><rect x=\"480\" y=\"184\" width=\"60\" height=\"10\" rx=\"5\" fill=\"#D64545\"/><rect x=\"480\" y=\"208\" width=\"44\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><path d=\"M520 300 l30 20 l-30 20\" fill=\"#0E2F56\"/></svg>",
+   "steps": [
+    [
+     "Əvvəl",
+     "Hadisədən əvvəlki planlaşdırma, icazələr, dəyişikliklər və şərait"
+    ],
+    [
+     "Hadisə",
+     "Hadisə anında dəqiq hərəkət və nasazlıqlar"
+    ],
+    [
+     "Sonra",
+     "Fövqəladə reaksiya, xilasetmə və bərpa"
+    ],
+    [
+     "Yoxlamaq",
+     "Hər addımı sübutla təsdiq edin; boşluqları işarələyin"
+    ]
+   ],
+   "notes": "Əvvəlcə xronologiya qurun: hadisəyə nə apardı, anda nə oldu, sonra nə baş verdi.\n\nHər addımın qarşısına vaxt və sübut qoyun. Boşluqlar hələ nəyi öyrənməli olduğunuzu göstərir."
+  },
+  {
+   "id": "cause-levels",
+   "layout": "table",
+   "title": "Üç səviyyəli səbəblər (HSG245)",
+   "head": [
+    "Səviyyə",
+    "Təsvir",
+    "Nümunə"
+   ],
+   "rows": [
+    [
+     "Birbaşa",
+     "Hadisənin baş verməsinin ən aşkar səbəbi",
+     "Qoruyucu yoxdur"
+    ],
+    [
+     "Əsas",
+     "Daha az aşkar sistem və ya təşkilati səbəb",
+     "İstifadədən əvvəl yoxlama yoxdur"
+    ],
+    [
+     "Kök",
+     "İlkin idarəetmə və ya planlaşdırma nasazlığı",
+     "Yoxlama sistemi yoxdur"
+    ]
+   ],
+   "notes": "Birbaşa səbəb gördüyünüzdür. Əsas səbəblər onun niyə orada olduğunu izah edir. Kök səbəblər buna imkan verən idarəetmə tədbirləridir.\n\nÇatışmayan qoruyucu bu gün dəyişdirilə bilər, amma yoxlama sistemi olmasa, başqası da itəcək."
+  },
+  {
+   "id": "acts-conditions",
+   "layout": "cards",
+   "title": "Birbaşa səbəblər: hərəkət və şərait",
+   "cards": [
+    [
+     "Təhlükəli şərait",
+     "Qoruyucu yoxdur, strop zədəli, səth sürüşkən, işıq zəif, qaz var"
+    ],
+    [
+     "Təhlükəli hərəkət",
+     "Bloklamanı ötmək, yük altında durmaq, qaz testi etməmək"
+    ],
+    [
+     "Növbəti sualı verin",
+     "Şərait niyə var idi? Hərəkət adama niyə məntiqli göründü?"
+    ],
+    [
+     "Çox erkən dayanmaq",
+     "Təhlil hərəkət və ya şəraitdə bitirsə, kök səbəb yerində qalır"
+    ]
+   ],
+   "notes": "Təhlükəli şərait və hərəkət təhlilin başladığı yerdir, bitdiyi yox.\n\nHər biri üçün niyə soruşun. İşıq niyə zəif idi? Bloklamanı ötmək niyə ağlabatan göründü? Çox vaxt cavab layihə, müddət və ya qəbul edilmiş vərdişdir."
+  },
+  {
+   "id": "human-failure",
+   "layout": "table",
+   "title": "İnsan səhvinin növləri (UK HSE modeli)",
+   "head": [
+    "Tip",
+    "Nə baş verir",
+    "Tipik həll"
+   ],
+   "rows": [
+    [
+     "Sürçmə",
+     "Plan düz, hərəkət səhv (yanlış düymə)",
+     "Layihə, düzüm, etiketlər"
+    ],
+    [
+     "Unutqanlıq",
+     "Addım unudulub və ya işdə yer itirilib",
+     "Sorğu vərəqi, xatırlatmalar"
+    ],
+    [
+     "Yanlışlıq",
+     "Düz sanılan səhv plan və ya qərar",
+     "Təlim, məlumat"
+    ],
+    [
+     "Pozuntu",
+     "Qaydanı bilərəkdən pozma",
+     "Niyəni tapın: iş yükü, qaydalar"
+    ]
+   ],
+   "notes": "Adamlar müxtəlif cür səhv edir və hər birinə fərqli həll lazımdır. Sürçmə və unutqanlıq bacarıqlı adamlarda olur, ona görə layihəni dəyişin və ya yoxlama əlavə edin. Yanlışlıq səhv bilikdəndir, məlumat və təlimi yaxşılaşdırın. Pozuntu seçimdir, səbəbini tapın."
+  },
+  {
+   "id": "blame",
+   "layout": "statement",
+   "title": "\"İnsan səhvi\" nəticə yox, başlanğıc nöqtəsidir",
+   "sub": "Səhvi ehtimallı edən nə idi soruşun: işin dizaynı, yorğunluq, vaxt təzyiqi, aydın olmayan prosedur, pis alət və ya zəif nəzarət.",
+   "notes": "\"İnsan səhvi\" nə baş verdiyini deyir, niyə yox. Hər kəs səhv edə bilər və bəzi şərait onu xeyli ehtimallı edir.\n\nAdamı başqası ilə əvəz etsəniz eyni şey baş verərdimi? Bəli, onda şəraiti dəyişin."
+  },
+  {
+   "id": "pif",
+   "layout": "cards",
+   "title": "Uğursuzluğu daha ehtimallı edən amillər",
+   "cards": [
+    [
+     "İş",
+     "Aydın olmayan prosedur, pis idarəetmə dizaynı, yüksək iş yükü, vaxt təzyiqi"
+    ],
+    [
+     "Fərd",
+     "Yorğunluq, səriştə, təcrübə, sağlamlıq, stress"
+    ],
+    [
+     "Təşkilat",
+     "Heyət, növbə rejimi, nəzarət, təhlükəsizlik mədəniyyəti, podratçı idarəçiliyi"
+    ],
+    [
+     "Mühit",
+     "İsti, səs-küy, işıq, hava, sıxlıq, gecə işi"
+    ]
+   ],
+   "notes": "Dörd qrupa baxın: iş, adam, təşkilat və mühit.\n\nNümunə: gecə növbəsi, qarışıq idarə paneli və nəzarətsiz yeni işçi hər biri risk əlavə edir, birlikdə səhvi çox ehtimallı edir."
+  },
+  {
+   "id": "just",
+   "layout": "bullets",
+   "title": "Adamlara ədalətli münasibət",
+   "items": [
+    "Səhvlərin çoxu vicdanlıdır və cəza yox, öyrənmə tələb edir",
+    "Bilərəkdən, başlı-başına hərəkətlərə şirkətin ədalətli prosesi ilə baxılır",
+    "İntizam tədbiri araşdırmadan ayrı qərara alınır",
+    "Öz səhvini bildirən işçilər dəstəklənməlidir",
+    "Günahlandırma bildirişi dayandırır, itən bildiriş itən dərsdir"
+   ],
+   "notes": "Ədalətli münasibət məlumat axınını saxlayır. Vicdanlı səhvlər öyrənməyə aparır. Bilərəkdən başlı-başına hərəkətlər şirkətin adi prosesindən, araşdırmadan ayrı keçir.\n\nAdamlar bildirməyə görə cəza gözləsə, növbəti az qala qəza bildirilməyəcək."
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Araşdırma nəticəsi: \"Səbəb: operator prosedura əməl etməyib. Tədbir: operatoru yenidən öyrətmək.\" Nə səhvdir?",
+   "a": "Birbaşa səbəbdə dayanır. Prosedura niyə əməl edilmədiyini soruşmur, ona görə əsas və kök səbəblər qalır.",
+   "notes": "\"Prosedura əməl etmədi\" hərəkəti təsvir edir. Prosedur əlçatan, aydın və icra edilən idimi? Vaxt təzyiqi vardımı? Başqaları nəticəsiz eyni şeyi edibmi? Yenidən təlim bunların heç birini dəyişmir."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Kök səbəb təhlili alətləri",
+   "num": "05",
+   "notes": "Təhlil alətləri komandaya ardıcıl düşünməyə və tək izaha tullanmamağa kömək edir. Bu hissə ən geniş yayılanları göstərir."
+  },
+  {
+   "id": "tools",
+   "layout": "table",
+   "title": "Alət seçimi",
+   "head": [
+    "Alət",
+    "Nə üçün ən yaxşıdır"
+   ],
+   "rows": [
+    [
+     "5 Niyə",
+     "Bir əsas səbəb zənciri olan sadə hadisələr"
+    ],
+    [
+     "Balıq sümüyü (İsikava)",
+     "Kateqoriyalar üzrə çoxlu mümkün səbəbləri müzakirə"
+    ],
+    [
+     "Maneə təhlili",
+     "Hansı nəzarətlərin işləmədiyini və ya olmadığını tapmaq"
+    ],
+    [
+     "Kəpənək diaqramı (bowtie)",
+     "Təhdid, maneə və nəticələrin əlaqəsi"
+    ],
+    [
+     "Nasazlıq ağacı",
+     "VƏ/YA məntiqli mürəkkəb texniki nasazlıqlar"
+    ],
+    [
+     "Sistemli metodlar",
+     "Yüksək səviyyəli araşdırmalar; təlimli adamlar istifadə etsin"
+    ]
+   ],
+   "notes": "Hadisəyə uyğun alət seçin. Sadə zəncir 5 Niyəyə, çox səbəb balıq sümüyünə, işləməyən mühafizə maneə təhlilinə uyğundur. Mürəkkəb hadisə təlimli araşdırmaçı və sistemli metod tələb edir.\n\nAlət faktları nizamlayır, onları yarada bilməz."
+  },
+  {
+   "id": "five-whys",
+   "layout": "steps",
+   "title": "5 Niyə: necə işləyir",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"120\" y=\"70\" width=\"260\" height=\"64\" rx=\"16\" fill=\"#0E2F56\"/><circle cx=\"156\" cy=\"102\" r=\"18\" fill=\"#F5A623\"/><rect x=\"192\" y=\"96\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><path d=\"M250 136 v20 l24 0 v8\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\"/><path d=\"M264 162 l10 10 l10 -10\" fill=\"#9AA9B8\"/><rect x=\"170\" y=\"166\" width=\"260\" height=\"64\" rx=\"16\" fill=\"#0E2F56\"/><circle cx=\"206\" cy=\"198\" r=\"18\" fill=\"#F5A623\"/><rect x=\"242\" y=\"192\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><path d=\"M300 232 v20 l24 0 v8\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\"/><path d=\"M314 258 l10 10 l10 -10\" fill=\"#9AA9B8\"/><rect x=\"220\" y=\"262\" width=\"260\" height=\"64\" rx=\"16\" fill=\"#0E2F56\"/><circle cx=\"256\" cy=\"294\" r=\"18\" fill=\"#F5A623\"/><rect x=\"292\" y=\"288\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><path d=\"M350 328 v20 l24 0 v8\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\"/><path d=\"M364 354 l10 10 l10 -10\" fill=\"#9AA9B8\"/><rect x=\"270\" y=\"358\" width=\"260\" height=\"64\" rx=\"16\" fill=\"#0E2F56\"/><circle cx=\"306\" cy=\"390\" r=\"18\" fill=\"#F5A623\"/><rect x=\"342\" y=\"384\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><path d=\"M400 424 v20 l24 0 v8\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\"/><path d=\"M414 450 l10 10 l10 -10\" fill=\"#9AA9B8\"/><rect x=\"320\" y=\"454\" width=\"260\" height=\"64\" rx=\"16\" fill=\"#22B38F\"/><circle cx=\"356\" cy=\"486\" r=\"18\" fill=\"#FFFFFF\"/><rect x=\"392\" y=\"480\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\"/><g transform=\"translate(110,470) scale(0.6)\"><circle r=\"70\" fill=\"#F3F6F9\" fill-opacity=\".35\" stroke=\"#0E2F56\" stroke-width=\"18\"/><rect x=\"48\" y=\"40\" width=\"30\" height=\"110\" rx=\"14\" fill=\"#0E2F56\" transform=\"rotate(-45 63 95)\"/></g></svg>",
+   "steps": [
+    [
+     "İfadə edin",
+     "Problemi aydın, faktiki ifadə kimi yazın"
+    ],
+    [
+     "Niyə soruşun",
+     "Sübutla təsdiqlənən faktla cavab verin"
+    ],
+    [
+     "Təkrarlayın",
+     "Hər cavaba yenə niyə soruşun, təxminən beş dəfə"
+    ],
+    [
+     "Dayandırmaq",
+     "Təşkilatın düzəldə biləcəyi səbəbdə dayanın"
+    ]
+   ],
+   "notes": "Problemi fakt kimi yazın, sonra niyə soruşub yalnız sübutla cavab verin.\n\nBeş göstərişdir, qayda yox. Təşkilatın dəyişə biləcəyi yerə çatanda dayanın. İki cavab da doğrudursa, hər iki qolu izləyin."
+  },
+  {
+   "id": "five-example",
+   "layout": "table",
+   "title": "5 Niyə: işlənmiş nümunə (şərti)",
+   "head": [
+    "Niyə?",
+    "Cavab"
+   ],
+   "rows": [
+    [
+     "İşçinin əli niyə kəsildi?",
+     "Cilalayıcının diski parçalandı"
+    ],
+    [
+     "Disk niyə parçalandı?",
+     "Diskin sürət həddi cilalayıcıdan aşağı idi"
+    ],
+    [
+     "Yanlış disk niyə taxılıb?",
+     "Anbarda fərqli disklər bir qutuda saxlanılır"
+    ],
+    [
+     "Niyə qarışdırılıb?",
+     "Abraziv disklərin verilməsi və etiketlənməsi qaydası yoxdur"
+    ],
+    [
+     "Niyə qayda yoxdur?",
+     "Əl alətləri avadanlıq proseduru ilə əhatə olunmayıb"
+    ]
+   ],
+   "notes": "Şərti zəncir: görünən problem sınmış diskdir, kök isə abraziv disklərin heç bir avadanlıq qaydası ilə əhatə olunmamasıdır.\n\nDiski dəyişmək bu günü düzəldir. Disklərin saxlanması və verilməsi qaydası cilalayıcı işlədən hər kəsi qoruyur."
+  },
+  {
+   "id": "fishbone",
+   "layout": "cards",
+   "title": "Balıq sümüyü (İsikava) diaqramı",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M50 300 H470\" stroke=\"#0E2F56\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M470 240 L560 300 L470 360 Z\" fill=\"#D64545\"/><path d=\"M130 120 L200 300\" stroke=\"#9AA9B8\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M130 480 L200 300\" stroke=\"#9AA9B8\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"80\" y=\"80\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"80\" y=\"480\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#F5A623\"/><path d=\"M154.5 183.0 H94.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M154.5 417.0 H94.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M175.5 237.0 H115.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M175.5 363.0 H115.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M250 120 L320 300\" stroke=\"#9AA9B8\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M250 480 L320 300\" stroke=\"#9AA9B8\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"200\" y=\"80\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"200\" y=\"480\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#F5A623\"/><path d=\"M274.5 183.0 H214.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M274.5 417.0 H214.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M295.5 237.0 H235.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M295.5 363.0 H235.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M370 120 L440 300\" stroke=\"#9AA9B8\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M370 480 L440 300\" stroke=\"#9AA9B8\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"320\" y=\"80\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"320\" y=\"480\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#F5A623\"/><path d=\"M394.5 183.0 H334.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M394.5 417.0 H334.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M415.5 237.0 H355.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M415.5 363.0 H355.5\" stroke=\"#C9D3DE\" stroke-width=\"6\"/></svg>",
+   "cards": [
+    [
+     "Baş",
+     "Hadisə və ya problem ifadəsi"
+    ],
+    [
+     "Sümüklər",
+     "Kateqoriyalar: adam, metod, avadanlıq, material, mühit, rəhbərlik"
+    ],
+    [
+     "Səbəblər",
+     "Hər kateqoriya altında mümkün səbəblər müzakirə olunur"
+    ],
+    [
+     "Yoxlamaq",
+     "Hər mümkün səbəbi sübutla yoxlayın"
+    ]
+   ],
+   "notes": "Hadisəni başa yazıb mümkün səbəbləri sümüklər üzrə qruplaşdırın.\n\nBu mərhələdə ideya toplanır, mühakimə edilmir. Sonra hər birini sübutla yoxlayın və faktların dəstəkləmədiklərini çıxarın."
+  },
+  {
+   "id": "barriers",
+   "layout": "bullets",
+   "title": "Maneə təhlili: hansı müdafiələr sıradan çıxdı?",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M40 330 L560 250\" stroke=\"#D64545\" stroke-width=\"8\" stroke-dasharray=\"18 12\"/><path d=\"M545 236 l30 12 l-24 22 z\" fill=\"#D64545\"/><rect x=\"120\" y=\"120\" width=\"56\" height=\"360\" rx=\"14\" fill=\"#F5A623\"/><circle cx=\"148\" cy=\"180\" r=\"10\" fill=\"#F3F6F9\"/><circle cx=\"148\" cy=\"370\" r=\"14\" fill=\"#F3F6F9\"/><circle cx=\"148\" cy=\"430\" r=\"9\" fill=\"#F3F6F9\"/><circle cx=\"148\" cy=\"313\" r=\"20\" fill=\"#F3F6F9\"/><rect x=\"235\" y=\"120\" width=\"56\" height=\"360\" rx=\"14\" fill=\"#F5A623\"/><circle cx=\"263\" cy=\"180\" r=\"10\" fill=\"#F3F6F9\"/><circle cx=\"263\" cy=\"370\" r=\"14\" fill=\"#F3F6F9\"/><circle cx=\"263\" cy=\"430\" r=\"9\" fill=\"#F3F6F9\"/><circle cx=\"263\" cy=\"296\" r=\"20\" fill=\"#F3F6F9\"/><rect x=\"350\" y=\"120\" width=\"56\" height=\"360\" rx=\"14\" fill=\"#F5A623\"/><circle cx=\"378\" cy=\"180\" r=\"10\" fill=\"#F3F6F9\"/><circle cx=\"378\" cy=\"370\" r=\"14\" fill=\"#F3F6F9\"/><circle cx=\"378\" cy=\"430\" r=\"9\" fill=\"#F3F6F9\"/><circle cx=\"378\" cy=\"278\" r=\"20\" fill=\"#F3F6F9\"/><rect x=\"465\" y=\"120\" width=\"56\" height=\"360\" rx=\"14\" fill=\"#F5A623\"/><circle cx=\"493\" cy=\"180\" r=\"10\" fill=\"#F3F6F9\"/><circle cx=\"493\" cy=\"370\" r=\"14\" fill=\"#F3F6F9\"/><circle cx=\"493\" cy=\"430\" r=\"9\" fill=\"#F3F6F9\"/><circle cx=\"493\" cy=\"260\" r=\"20\" fill=\"#F3F6F9\"/><path d=\"M30 330 l0 0\" /><circle cx=\"60\" cy=\"330\" r=\"30\" fill=\"#0E2F56\"/></svg>",
+   "items": [
+    "Hadisənin qarşısını almalı olan maneələri sadalayın",
+    "Hər biri üçün: yox idi, yetərsiz idi, yoxsa istifadə edilmədi?",
+    "Texniki və insan və ya prosedur maneələrini daxil edin",
+    "Eyni anda üst-üstə düşən dəlikləri axtarın",
+    "Hər maneənin niyə sıradan çıxdığını soruşun; bu kök səbəblərə aparır"
+   ],
+   "notes": "Hadisəni nəyin dayandırmalı olduğunu yazın: qoruyucu, bloklama, yoxlama, icazə, nəzarət.\n\nHər biri barədə yox idi, zəif idi, yoxsa istifadə edilmədi və niyə soruşun. Qəzalar çox vaxt bir neçə maneə birlikdə sıradan çıxanda olur."
+  },
+  {
+   "id": "bowtie",
+   "layout": "cards",
+   "title": "Kəpənək diaqramı: təhdid, maneə və nəticələr",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"300\" cy=\"300\" r=\"62\" fill=\"#D64545\"/><rect x=\"30\" y=\"120\" width=\"90\" height=\"60\" rx=\"12\" fill=\"#0E2F56\"/><rect x=\"480\" y=\"120\" width=\"90\" height=\"60\" rx=\"12\" fill=\"#081B33\"/><path d=\"M120 150 L238 300\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><path d=\"M362 300 L480 150\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><rect x=\"30\" y=\"270\" width=\"90\" height=\"60\" rx=\"12\" fill=\"#0E2F56\"/><rect x=\"480\" y=\"270\" width=\"90\" height=\"60\" rx=\"12\" fill=\"#081B33\"/><path d=\"M120 300 L238 300\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><path d=\"M362 300 L480 300\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><rect x=\"30\" y=\"420\" width=\"90\" height=\"60\" rx=\"12\" fill=\"#0E2F56\"/><rect x=\"480\" y=\"420\" width=\"90\" height=\"60\" rx=\"12\" fill=\"#081B33\"/><path d=\"M120 450 L238 300\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><path d=\"M362 300 L480 450\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><rect x=\"155\" y=\"177\" width=\"20\" height=\"56\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"180\" y=\"242\" width=\"20\" height=\"56\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"155\" y=\"367\" width=\"20\" height=\"56\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"410\" y=\"177\" width=\"20\" height=\"56\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"400\" y=\"302\" width=\"20\" height=\"56\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"430\" y=\"382\" width=\"20\" height=\"56\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"270\" y=\"190\" width=\"60\" height=\"40\" rx=\"8\" fill=\"#F5A623\"/></svg>",
+   "cards": [
+    [
+     "Mərkəzi hadisə",
+     "Nəzarətin itməsi, məsələn sızma və ya yükün düşməsi"
+    ],
+    [
+     "Sol tərəf",
+     "Təhdidlər və onları dayandırmalı olan qabaqlayıcı maneələr"
+    ],
+    [
+     "Sağ tərəf",
+     "Nəticələr və onları məhdudlaşdıran bərpa maneələri"
+    ],
+    [
+     "İstifadəsi",
+     "Hansı maneələrin işləmədiyini görmək üçün hadisəni diaqramla müqayisə edin"
+    ]
+   ],
+   "notes": "Kəpənək nəzarətin itdiyi anı ortaya qoyur. Solda təhdidlər və hadisənin qarşısını alan maneələr, sağda nəticələr və onları məhdudlaşdıran maneələr.\n\nHansının tutduğunu, hansının sıradan çıxdığını işarələyin."
+  },
+  {
+   "id": "texas-city",
+   "layout": "cards",
+   "title": "Real araşdırmadan dərs: BP Texas City, 2005",
+   "cards": [
+    [
+     "Hadisə",
+     "23 mart 2005: ISOM qurğusunun işə salınması zamanı daşma və buraxılma; buxar alışdı; 15 ölü, təxminən 180 yaralı"
+    ],
+    [
+     "Nəzərdən qaçan xəbərdarlıqlar",
+     "CSB əvvəlki səkkiz buraxılma hadisəsindən yalnız üçünün araşdırıldığını tapdı"
+    ],
+    [
+     "Yanlış göstərici",
+     "Rəhbərlər proses təhlükəsizliyi pisləşərkən şəxsi zədə göstəricilərinə güvənirdi"
+    ],
+    [
+     "Kök səbəblər",
+     "CSB korporasiyanın bütün səviyyələrində təşkilati və təhlükəsizlik çatışmazlıqları tapdı"
+    ]
+   ],
+   "notes": "2005-də neft emalı zavodunda işəsalma zamanı partlayış 15 nəfəri öldürdü. Araşdırma əvvəlki araşdırılmamış xəbərdarlıqları və proses təhlükəsizliyi zəiflərkən rəhbərlərin şəxsi zədə rəqəmlərinə baxdığını tapdı.\n\nDərs: xəbərdarlıqları araşdırın və düzgün şeyləri ölçün."
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Qaldırma hadisəsinin çox mümkün səbəbi var və komanda razılaşa bilmir. Sınamazdan əvvəl onları kateqoriyalar üzrə sadalamağa hansı alət kömək edir?",
+   "a": "Balıq sümüyü (İsikava) diaqramı. O, mümkün səbəbləri kateqoriyalar üzrə qruplaşdırır; sonra hər biri sübutla yoxlanılır.",
+   "notes": "Balıq sümüyü hər kəsə kimin haqlı olduğu barədə mübahisəsiz mümkün səbəbləri kateqoriya ilə masaya qoymağa imkan verir. Sonra hər biri sübutla yoxlanılır."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Tədbirlər, hesabat və öyrənilən dərslər",
+   "num": "06",
+   "notes": "Araşdırmanın dəyəri yalnız yaratdığı dəyişiklik qədərdir. Bu hissə tədbirlər, hesabat və dərslərin paylaşılması barədədir."
+  },
+  {
+   "id": "controls",
+   "layout": "bullets",
+   "title": "Tədbirləri iyerarxiyaya görə seçin",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"90.0\" y=\"80\" width=\"420\" height=\"76\" rx=\"14\" fill=\"#22B38F\"/><rect x=\"120.0\" y=\"112\" width=\"360\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"120.0\" y=\"172\" width=\"360\" height=\"76\" rx=\"14\" fill=\"#22B38F\"/><rect x=\"150.0\" y=\"204\" width=\"300\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"150.0\" y=\"264\" width=\"300\" height=\"76\" rx=\"14\" fill=\"#F5A623\"/><rect x=\"180.0\" y=\"296\" width=\"240\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"180.0\" y=\"356\" width=\"240\" height=\"76\" rx=\"14\" fill=\"#F5A623\"/><rect x=\"210.0\" y=\"388\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"210.0\" y=\"448\" width=\"180\" height=\"76\" rx=\"14\" fill=\"#D64545\"/><rect x=\"240.0\" y=\"480\" width=\"120\" height=\"12\" rx=\"6\" fill=\"#FFFFFF\" opacity=\".85\"/><path d=\"M560 90 V520\" stroke=\"#0E2F56\" stroke-width=\"10\"/><path d=\"M540 110 L560 80 L580 110\" fill=\"#0E2F56\"/></svg>",
+   "items": [
+    "Təhlükəni aradan qaldırın",
+    "Daha az təhlükəli ilə əvəz edin",
+    "Mühəndis tədbirləri: qoruyucu, bloklama, maneə",
+    "İnzibati tədbirlər: prosedur, icazə, təlim, nişan",
+    "FMV son xətt kimi"
+   ],
+   "notes": "İyerarxiyanın yuxarısından başlayın. Təhlükəni aradan qaldırmaq və ya dəyişmək adam yorğun və ya tələskən olanda da işləyir. Qayda, nişan və FMV davranışdan asılıdır, onları yeganə cavab yox, dəstək kimi istifadə edin."
+  },
+  {
+   "id": "smart",
+   "layout": "table",
+   "title": "SMART tədbirlər yazın (HSG245)",
+   "head": [
+    "Hərf",
+    "Mənası",
+    "Nümunə"
+   ],
+   "rows": [
+    [
+     "S",
+     "Konkretlik",
+     "Disk qutularına sürət həddi etiketləri yapışdırın"
+    ],
+    [
+     "M",
+     "Ölçülən",
+     "Bütün 4 sahə anbarı yoxlanılıb"
+    ],
+    [
+     "A",
+     "Razılaşdırılmış",
+     "Sahib: anbar rəhbəri"
+    ],
+    [
+     "R",
+     "Real",
+     "Etiket və qutular mövcuddur"
+    ],
+    [
+     "T",
+     "Müddətli",
+     "Müəyyən tarixə tamamlansın"
+    ]
+   ],
+   "notes": "SMART tədbiri başqası yoxlaya bilər. O, dəqiq nəyin dəyişəcəyini, necə biləcəyinizi, kimin sahibi olduğunu və nə vaxta deyir.\n\n\"Saxlamanı yaxşılaşdırın\" ilə \"dörd anbarın bütün disk qutularına sürət etiketi yapışdırın, sahib anbar rəhbəri, müəyyən tarixə\" müqayisə edin."
+  },
+  {
+   "id": "weak-actions",
+   "layout": "cards",
+   "title": "Güclü və zəif tədbirlər",
+   "cards": [
+    [
+     "Zəif",
+     "\"Daha diqqətli olun\", \"operatoru yenidən öyrədin\", \"toolbox talk-da hamıya xatırladın\""
+    ],
+    [
+     "Daha güclü",
+     "Layihəni dəyişin, təhlükəni götürün, fiziki maneə və ya bloklama əlavə edin"
+    ],
+    [
+     "Kök səbəblərə yönəlin",
+     "Hər kök səbəbə qarşı ən azı bir tədbir olmalıdır"
+    ],
+    [
+     "Yeni riskləri yoxlayın",
+     "Tətbiqdən əvvəl dəyişikliyin idarə edilməsi ilə qiymətləndirin"
+    ]
+   ],
+   "notes": "\"Ehtiyatlı olun\" və \"yenidən öyrədin\" təhlükəni olduğu kimi saxlayır. Güclü tədbirlər avadanlığı, düzümü və ya işin planlaşdırılmasını dəyişir.\n\nHər kök səbəbə ən azı bir tədbir verin və dəyişikliyin yeni risk yaratmadığını yoxlayın."
+  },
+  {
+   "id": "tracking",
+   "layout": "steps",
+   "title": "Tədbirlərin bağlanması",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"110\" y=\"70\" width=\"380\" height=\"460\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"130\" y=\"92\" width=\"190.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"140\" y=\"150\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#22B38F\"/><path d=\"M149 170 l9 9 l15 -17\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\"/><rect x=\"200\" y=\"158\" width=\"150\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"154\" width=\"90\" height=\"26\" rx=\"13\" fill=\"#0E2F56\"/><rect x=\"140\" y=\"220\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#22B38F\"/><path d=\"M149 240 l9 9 l15 -17\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\"/><rect x=\"200\" y=\"228\" width=\"150\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"224\" width=\"90\" height=\"26\" rx=\"13\" fill=\"#0E2F56\"/><rect x=\"140\" y=\"290\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#22B38F\"/><path d=\"M149 310 l9 9 l15 -17\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\"/><rect x=\"200\" y=\"298\" width=\"150\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"294\" width=\"90\" height=\"26\" rx=\"13\" fill=\"#0E2F56\"/><rect x=\"140\" y=\"360\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#F5A623\" stroke-width=\"6\"/><rect x=\"200\" y=\"368\" width=\"150\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"364\" width=\"90\" height=\"26\" rx=\"13\" fill=\"#F5A623\"/><rect x=\"140\" y=\"430\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#F5A623\" stroke-width=\"6\"/><rect x=\"200\" y=\"438\" width=\"150\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"434\" width=\"90\" height=\"26\" rx=\"13\" fill=\"#F5A623\"/><circle cx=\"470\" cy=\"500\" r=\"56\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"10\"/><path d=\"M470 470 V500 L494 514\" stroke=\"#0E2F56\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+   "steps": [
+    [
+     "İzləyin",
+     "Hər tədbiri sahibi və son tarixi ilə reyestrə yazın"
+    ],
+    [
+     "İzləyin",
+     "Gecikmiş tədbirləri rəhbərlik iclaslarında nəzərdən keçirin"
+    ],
+    [
+     "Bağlamaq",
+     "Yalnız görüldüyünə sübut olanda bağlayın"
+    ],
+    [
+     "Yoxlamaq",
+     "Sonra tədbirin həqiqətən işlədiyini yoxlayın"
+    ]
+   ],
+   "notes": "Hər tədbiri sahibi və tarixi ilə bir siyahıda saxlayın. Yalnız görüldüyü sübut olunanda bağlayın, sonra işlədiyini yoxlayın.\n\nGecikən tədbirlər rəhbərlərə çatmalıdır. Yarımçıq tədbir eyni hadisənin hələ mümkün olduğu deməkdir."
+  },
+  {
+   "id": "report",
+   "layout": "bullets",
+   "title": "Araşdırma hesabatı nəyi ehtiva edir",
+   "items": [
+    "Xülasə, əhatə, komanda və istifadə olunan metodlar",
+    "Faktiki təsvir və hadisələr ardıcıllığı",
+    "Sübutla birbaşa, əsas və kök səbəblər",
+    "Hər səbəblə əlaqəli sahibi və tarixi olan tədbirlər",
+    "Orada olmayanlar üçün yazılmış dərslər"
+   ],
+   "notes": "Hesabat orada olmayan adama nə baş verdiyini, niyə və nəyin dəyişəcəyini anlamağa imkan verməlidir. Fakt, təhlil və tədbiri ayrı saxlayın, hər tədbiri səbəblə bağlayın.\n\nSadə yazın və lazımsız şəxsi məlumatdan çəkinin."
+  },
+  {
+   "id": "lessons",
+   "layout": "cards",
+   "title": "Öyrənilən dərslərin paylaşılması",
+   "cards": [
+    [
+     "Təhlükəsizlik xəbərdarlığı",
+     "Bir səhifə: nə baş verdi, niyə və indi nə etməli"
+    ],
+    [
+     "Növbəqabağı təlimat",
+     "Rəhbərlər hadisəni oxşar iş görən komandalarla müzakirə edir"
+    ],
+    [
+     "Sahələr arasında",
+     "Oxşar təhlükəli digər layihə və podratçılara göndərin"
+    ],
+    [
+     "Rəy və şikayətlər",
+     "Bildirənə və iştirak edənlərə nəyin dəyişdiyini deyin"
+    ]
+   ],
+   "notes": "Dərslər eyni riskə məruz qalanlara çatmalıdır. Şəkil və üç aydın məqamlı bir səhifəlik xəbərdarlıq çox vaxt oxunur, uzun hesabat yox.\n\nPodratçı və digər sahələrlə paylaşın, bildirənə nəyin dəyişdiyini deyin."
+  },
+  {
+   "id": "trends",
+   "layout": "bullets",
+   "title": "Çox hadisədən öyrənmək",
+   "items": [
+    "Təkrarlanan səbəblər üçün hadisə və az qala qəza məlumatlarını təhlil edin",
+    "Yalnız zədə göstəricilərini yox, qabaqlayıcı göstəriciləri izləyin",
+    "Tapıntıları risk qiymətləndirmələrində və rəhbərlik təhlilində istifadə edin",
+    "Bağlanmış araşdırmalardan seçməni keyfiyyət üçün audit edin"
+   ],
+   "notes": "Bir hadisə hekayədir; çox hadisə nümunə göstərir. İdarə olunmayan dəyişiklik kimi təkrarlanan səbəbləri axtarın.\n\nFaydalı şeyləri də sayın: alınan bildirişlər, vaxtında bağlanan tədbirlər, edilən yoxlamalar. Sonra tapıntıları rəhbərlik təhlilinə verin."
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Tədbir: \"İşçilər qaldırarkən daha ehtiyatlı olmalıdır.\" Niyə zəifdir və necə yaxşılaşdırmaq olar?",
+   "a": "Konkret, ölçülən və kök səbəbə yönəlmiş deyil. İşi dəyişən SMART tədbirlə əvəz edin, məsələn sahibi və tarixi ilə qaldırma vasitəsi vermək.",
+   "notes": "\"Daha ehtiyatlı\"nı heç kim yoxlaya bilməz və işdə heç nə dəyişmir. Yaxşı tədbir həmin iş üçün qaldırma vasitəsi verir, kimin verəcəyini və tarixi müəyyən edir, sonra istifadəsini yoxlayır."
+  },
+  {
+   "id": "rules",
+   "layout": "rules",
+   "title": "Hadisə araşdırmasının əsas qaydaları",
+   "items": [
+    "Əvvəlcə insanlar: təhlükəsiz edin və ilk yardım göstərin",
+    "Yeri mühafizə edib sübutu erkən qoruyun",
+    "Araşdırmanı potensial ağırlığa görə miqyaslayın",
+    "Erkən, ayrıca və günahlandırmadan müsahibə edin",
+    "Xronologiyanı fakt və sübutdan qurun",
+    "Birbaşa səbəbdən kök səbəblərə keçin",
+    "Tədbirlərdə iyerarxiyadan istifadə edin",
+    "SMART tədbirlər yazıb işlədiyini yoxlayın",
+    "Dərsləri paylaşın və bildirənə cavab verin"
+   ],
+   "notes": "Bu səkkiz qayda kursun qısa forması. Növbəti araşdırmadan əvvəl oxuyub komandanız üçün ən çətinini qeyd edin."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Sistem səbəbini tapın, düzəldin və dərsi paylaşın",
+   "sub": "Hər hadisə və az qala qəza pulsuz dərsdir. Ədalətli araşdırın, kök səbəblərə qarşı hərəkət edin və həllin işlədiyini yoxlayın.",
+   "notes": "Sistemdəki səbəbi tapın, düzəldin, işlədiyini yoxlayın və başqalarına deyin. Onda hadisə nəsə öyrətmiş olur."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Yekun imtahan",
+   "items": [
+    "Kursun sual bankından təsadüfi seçilmiş 20 sual",
+    "Test: hər sualda bir düzgün cavab",
+    "30 dəqiqə; keçid balı 80% (20-dən 16)",
+    "İki cəhd; ikinci cəhddən əvvəl kursu təkrar edin",
+    "Uğur qazanan namizədlər nömrələnmiş bitirmə sertifikatı alır"
+   ],
+   "notes": "İmtahanda təsadüfi seçilmiş 20 sual, 30 dəqiqə və 80 faiz keçid balı var. İki cəhdiniz var."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik — bildirin, araşdırın və öyrənin",
+   "sub": "20 suallıq yekun imtahana başlamaq üçün İmtahan bölməsini açın.",
+   "notes": "Hazır olduqda \"İmtahan\" bölməsini açın."
+  }
+ ]
+}
