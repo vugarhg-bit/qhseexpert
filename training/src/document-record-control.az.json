@@ -4,7 +4,7 @@
  "title": "Sənəd və qeydlərin idarə edilməsi",
  "subtitle": "ISO 9001 üzrə sənədləşdirilmiş məlumatı necə yaratmaq, təsdiq etmək, dəyişmək, saxlamaq və qorumaq olar",
  "summary": "Sənədləşdirilmiş məlumat, sənəd iyerarxiyası, nömrələmə və redaksiyalar, təsdiq və yayım, elektron idarəetmə, xarici sənədlər, qeydlər, saxlama müddətləri, dəyişikliklərin idarə edilməsi və auditə hazırlıq.",
- "duration": "2 saat 00 dəq",
+ "duration": "1 saat 05 dəq",
  "status": "Approved",
  "date": "2026-12-15",
  "plan": {
@@ -50,32 +50,32 @@
     [
      "1",
      "Sənədləşdirilmiş məlumata niyə nəzarət lazımdır",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "2",
      "Sənədlərin strukturu və məzmunu",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "3",
      "Yaratma, təsdiq və dəyişdirmə",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "4",
      "Yayım, giriş və elektron idarəetmə",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "5",
      "Qeydlər və saxlama müddətləri",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "6",
      "Auditlər, problemlər və gündəlik təcrübə",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "İmtahan",
@@ -1060,6 +1060,130 @@
    "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
   },
   {
+   "id": "deep-1",
+   "title": "Sənəd nəzarəti işi necə qoruyur",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Vahid versiya",
+     "Hamı eyni qüvvədə olan təlimatla işləyir."
+    ],
+    [
+     "Təhlükəsiz dəyişiklik",
+     "Dəyişikliklər sahəyə çatmazdan əvvəl yoxlanılır."
+    ],
+    [
+     "Sübut",
+     "Qeydlər nəyin, kim tərəfindən və nə vaxt edildiyini göstərir."
+    ],
+    [
+     "Yaddaş",
+     "İnsanlar gedəndə bilik qalır."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktiki hal 1: köhnə yoxlama siyahısı (tədris)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təsvir"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Briqada ötənilki çap nüsxəsi ilə işləyir"
+    ],
+    [
+     "Nə buraxılıb",
+     "Yeniləmədən sonra nüsxələr dəyişdirilməyib"
+    ],
+    [
+     "Düzgün addım",
+     "Nüsxələri dəyişin, köhnə ilə görülən işi yoxlayın"
+    ],
+    [
+     "Dərs",
+     "Çap nüsxələri də nəzarət altında olmalıdır"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktiki hal 2: itən qeydlər (tədris)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təsvir"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Sınaq nəticələri şəxsi noutbukdadır"
+    ],
+    [
+     "Nə buraxılıb",
+     "Ehtiyat nüsxə və saxlama yeri yoxdur"
+    ],
+    [
+     "Düzgün addım",
+     "Giriş hüquqlu nəzarətli anbara köçürün"
+    ],
+    [
+     "Dərs",
+     "Tapılmayan qeyd yoxdur deməkdir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Sənəd reyestri sətri nümunəsi",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Sahə",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Nömrə və ad",
+     "QP-07 Kalibrləmə"
+    ],
+    [
+     "Versiya və tarix",
+     "Versiya 3, tarix göstərilib"
+    ],
+    [
+     "Sahib və təsdiq edən",
+     "Baş QC, keyfiyyət meneceri"
+    ],
+    [
+     "Yer",
+     "Ortaq sistem, yalnız oxu"
+    ],
+    [
+     "Dəyişiklik",
+     "İntervala baxış qaydası əlavə edilib"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "Mənbələr",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 9001, bənd 7.5 Sənədləşdirilmiş məlumat",
+    "ISO 9000, terminlər və təriflər",
+    "ISO 15489, Qeydlərin idarə edilməsi",
+    "Qanun və müqavilə üzrə saxlama müddətləri"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Yadda saxlamalı on qayda",
@@ -1146,7 +1270,7 @@
    "q": "Sənədləşdirilmiş məlumatın həcmi nədən asılıdır?",
    "o": [
     "Ölçüdən, fəaliyyətdən, proseslərin mürəkkəbliyindən və insanların səriştəsindən",
-    "Auditorun xoşuna gəlməsindən",
+    "Sertifikasiya səfərini aparan auditorun istəyindən",
     "Rəhbərlərin sayından",
     "ISO 9001-dəki sabit siyahıdan"
    ],
@@ -1169,7 +1293,7 @@
    "part": 1,
    "q": "Sənədlərə pis nəzarətin riski hansıdır?",
    "o": [
-    "Daha sürətli auditlər",
+    "Yoxlanacaq sənəd az olduğu üçün auditlər tez bitir",
     "Həmişəlik aşağı xərclər",
     "İşçilər köhnəlmiş təlimatlardan istifadə edir və səhvləri təkrarlayır",
     "Daha yaxşı izlənilmə"
@@ -1217,7 +1341,7 @@
    "part": 2,
    "q": "Sənədlər reyestri nəyi göstərir?",
    "o": [
-    "Yalnız formaları",
+    "Yalnız işçilərin ortaq qovluqdan çap etdiyi boş formaları",
     "Yalnız köhnə sənədləri",
     "Hər idarə olunan sənədi cari redaksiyası ilə",
     "Əmək haqqı siyahısını"
@@ -1229,7 +1353,7 @@
    "part": 2,
    "q": "Yaxşı prosedur necə yazılır?",
    "o": [
-    "Mürəkkəb hüquqi mətnlə",
+    "Mübahisə edilə bilməsin deyə rəsmi hüquqi dildə",
     "Məsuliyyətlər olmadan",
     "Yalnız kənar məsləhətçilər tərəfindən",
     "Sadə dildə, iş ardıcıllığı ilə, rolların göstərilməsi ilə"
@@ -1277,7 +1401,7 @@
    "part": 3,
    "q": "İdarə olunan sənədə dəyişiklik necə edilməlidir?",
    "o": [
-    "Nüsxəyə əl ilə yazılmalıdır",
+    "İş yerindəki çap nüsxəsinə əllə yazılmalıdır",
     "Şifahi razılaşdırılmalıdır",
     "İstifadəçilərdən gizlədilməlidir",
     "Təsdiq olunmuş yolla keçməli və yeni redaksiya yaratmalıdır"
@@ -1349,7 +1473,7 @@
    "part": 4,
    "q": "7.5.3.1-ci bənd sənədləşdirilmiş məlumatın necə olmasını tələb edir?",
    "o": [
-    "Gizli",
+    "İstifadəçilər dəyişə bilməsin deyə kilid altında saxlanmalıdır",
     "Lazım olan yerdə və vaxtda əlçatan və istifadə üçün yararlı",
     "Yalnız kağızda",
     "Yalnız rəhbərin kabinetində"
@@ -1421,7 +1545,7 @@
    "part": 4,
    "q": "Bulud alətləri üçün yaxşı təcrübə hansıdır?",
    "o": [
-    "Şəxsi hesablardan istifadə",
+    "Evdəki cihazlardan işləmək üçün şəxsi hesablardan istifadə edin",
     "Linkləri hər kəslə bölüşmək",
     "Versiya tarixçəsini söndürmək",
     "Rol əsaslı girişli şirkət tərəfindən təsdiq olunmuş alətlərdən istifadə"
@@ -1457,7 +1581,7 @@
    "part": 5,
    "q": "Kağız qeyddəki səhv necə düzəldilir?",
    "o": [
-    "Korrektor",
+    "Korrektorla örtüb üstündən düzgün rəqəmi yazmaqla",
     "Səhifəni cırmaq",
     "Bir xətt, düzgün yazı, baş hərflər və tarix",
     "Üstündən yazmaq"
@@ -1541,7 +1665,7 @@
    "part": 6,
    "q": "Sənəd idarəetməsi üzrə tipik qeyd hansıdır?",
    "o": [
-    "Çox təhlükəsiz qeydlər",
+    "Bütün qeydlər tam, oxunaqlı və müəyyən yerdə saxlanılır",
     "İş yerində köhnəlmiş sənədlər",
     "Səliqəli reyestr",
     "Tamamlanmış təlim"
@@ -1553,7 +1677,7 @@
    "part": 6,
    "q": "Auditor sənəd idarəetməsini çox vaxt necə yoxlayır?",
    "o": [
-    "İşçiləri sayır",
+    "Prosedurların sayını hesablayıb keçən illə müqayisə edir",
     "Qiymət siyahısına baxır",
     "İş yerindəki sənədi reyestrlə müqayisə edir",
     "İş yerini atlayır"
@@ -1613,7 +1737,7 @@
    "part": 6,
    "q": "Sənəd və qeydlərin idarə edilməsinin məqsədi nədir?",
    "o": [
-    "Daha çox kağız işi",
+    "Təşkilatın məşğulluğunu göstərən daha çox sənəd yaratmaq",
     "İşçilərə nəzarət",
     "Təlimi azaltmaq",
     "Düzgün məlumat düzgün yerdə və etibarlı sübutlar"

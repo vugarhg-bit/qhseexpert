@@ -4,7 +4,7 @@
  "title": "Boltlu birləşmələrin yoxlanması",
  "subtitle": "Komponentlər, yığım, öncədən gərginləşdirmə üsulları və qeydlər",
  "summary": "Boltlu birləşmələrin növləri, bolt komponentləri və markalama, saxlanma və daşınma, yığım və uyğunlaşdırma, öncədən gərginləşdirmə üsulları, sıxmanın yoxlanması, qüsurlar və qeydlər.",
- "duration": "2 saat 00 dəq",
+ "duration": "1 saat 05 dəq",
  "status": "Approved",
  "date": "2026-12-15",
  "plan": {
@@ -50,32 +50,32 @@
     [
      "1",
      "Polad konstruksiyalarda boltlu birləşmələr",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "2",
      "Komponentlər və markalama",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "3",
      "Saxlanma və daşınma",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "4",
      "Yığım və uyğunlaşdırma",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "5",
      "Öncədən gərginləşdirmə və sıxma üsulları",
-     "25 dəq"
+     "10 dəq"
     ],
     [
      "6",
      "Yoxlama, qüsurlar və qeydlər",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "İmtahan",
@@ -935,6 +935,130 @@
    "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
   },
   {
+   "id": "deep-1",
+   "title": "İlkin gərilməli birləşmə necə tutur",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Sıxma qüvvəsi",
+     "Boltdakı gərilmə lövhələri bir-birinə sıxır."
+    ],
+    [
+     "Sürtünmə",
+     "Sürüşməyə davamlı birləşmələr yükü toxunan səthlərlə ötürür."
+    ],
+    [
+     "Dəst",
+     "Bolt, qayka və şayba sınaqdan keçmiş bir dəst kimi işləyir."
+    ],
+    [
+     "Üsul",
+     "İlkin gərilməni nəzarətli üsul verir, hiss yox."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktiki hal 1: açıqda saxlama (tədris)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təsvir"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Açıq qutudakı dəstlər paslanıb"
+    ],
+    [
+     "Risk",
+     "Sürtünmə dəyişib, gərilmə səhv olacaq"
+    ],
+    [
+     "Düzgün addım",
+     "Ayırın; zavod qablaşdırmasındakı dəstləri işlədin"
+    ],
+    [
+     "Dərs",
+     "Saxlama birləşmənin keyfiyyətinin hissəsidir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktiki hal 2: qarışıq şaybalar (tədris)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təsvir"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Bir düyündə iki sistemin şaybaları var"
+    ],
+    [
+     "Risk",
+     "Bu artıq sınaqdan keçmiş dəst deyil"
+    ],
+    [
+     "Düzgün addım",
+     "NCR açın və dəstləri dəyişin"
+    ],
+    [
+     "Dərs",
+     "Dəstlər birlikdə saxlanır"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Boltlu birləşmə qeydi nümunəsi",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Sahə",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Düyün",
+     "C-04, tir birləşməsi"
+    ],
+    [
+     "Dəst",
+     "Sinif, partiya və sertifikat göstərilib"
+    ],
+    [
+     "Üsul",
+     "Kombinə üsulu, işarələr yoxlanılıb"
+    ],
+    [
+     "Alət",
+     "Açarın nömrəsi, kalibrləmə etibarlıdır"
+    ],
+    [
+     "Nəticə",
+     "Bütün boltlar işarələnib, inspektor imzalayıb"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "Mənbələr",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "EN 1090-2, Polad konstruksiyaların hazırlanması",
+    "EN 14399, İlkin gərilmə üçün yüksək möhkəmlikli dəstlər",
+    "EN 15048, İlkin gərilməsiz bolt dəstləri",
+    "EN 1993-1-8, Birləşmələrin layihələndirilməsi"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Yadda saxlamalı on qayda",
@@ -973,7 +1097,7 @@
    "q": "Öncədən gərginləşdirilmiş birləşmələr nə üçün istifadə olunur?",
    "o": [
     "Sürüşmənin qarşısını almaq, boşalma və ya yorulmaya qarşı durmaq üçün",
-    "Daha gözəl görünmək üçün",
+    "Hazır birləşməni boyamağı asanlaşdırmaq və səliqəli görkəm vermək",
     "Yalnız polada qənaət üçün",
     "Yoxlamadan qaçmaq üçün"
    ],
@@ -996,7 +1120,7 @@
    "part": 1,
    "q": "EN 14399 nəyə aiddir?",
    "o": [
-    "Boyaya",
+    "Montajdan sonra konstruksiyaya çəkilən qoruyucu örtük sistemlərinə",
     "Qaynaq prosedurasına",
     "Öncədən gərginləşdirmə üçün yüksək möhkəmlikli konstruksiya bolt yığımlarına",
     "DOS-a"
@@ -1008,7 +1132,7 @@
    "part": 1,
    "q": "EN 1090-2 nəyi əhatə edir?",
    "o": [
-    "Yalnız boyanı",
+    "Yalnız sahədə polad konstruksiyaların boyanmasını və korroziyadan müdafiəsini",
     "Yalnız alüminiumu",
     "Yalnız layihələndirməni",
     "Boltlama daxil polad konstruksiyaların icrasını"
@@ -1069,7 +1193,7 @@
    "q": "Öncədən gərginləşdirilən birləşmələr üçün adi sinif hansıdır?",
    "o": [
     "10.9 (və ya sistemin icazə verdiyi yerdə 8.8)",
-    "Yalnız 4.6",
+    "Bütün birləşmələr üçün 4.6, çünki yumşaq boltları bərabər sıxmaq asandır",
     "İstənilən",
     "Sinifsiz"
    ],
@@ -1092,7 +1216,7 @@
    "part": 2,
    "q": "k-sinfi nəyi təsvir edir?",
    "o": [
-    "Rəngi",
+    "Anbarda partiyaları ayırmaq üçün istifadə olunan rəng kodunu",
     "Uzunluğu",
     "Yığımın sürtünmə davranışını",
     "Xərci"
@@ -1117,7 +1241,7 @@
    "q": "Müxtəlif sistemlərin bolt və qaykalarını qarışdırmaq:",
    "o": [
     "Gərginləşdirmə yığımları üçün yolverilməzdir",
-    "Həmişə normaldır",
+    "Yivin diametri və addımı uyğun gəlirsə, qəbul ediləndir",
     "Tövsiyə olunur",
     "Tələb olunur"
    ],
@@ -1213,7 +1337,7 @@
    "q": "Bir qabda qarışıq partiyalar nəyə səbəb olur?",
    "o": [
     "İzlənilmənin itməsinə və yanlış istifadə riskinə",
-    "Heç bir problemə",
+    "Heç bir çətinlik yoxdur, eyni diametrli boltlar bir-birini əvəz edir",
     "Daha yaxşı nəticələrə",
     "Daha ucuz işə"
    ],
@@ -1224,7 +1348,7 @@
    "part": 4,
    "q": "Sıx təmas mərhələsi:",
    "o": [
-    "Yekun sıxmadır",
+    "Hər boltu tələb olunan gərilməyə çatdıran son sıxmadır",
     "Yekun sıxmadan əvvəl qatları sıx təmasa gətirir",
     "Buraxılır",
     "Boyama üçündür"
@@ -1296,7 +1420,7 @@
    "part": 4,
    "q": "Yekun sıxma üçün zərbəli açarlar:",
    "o": [
-    "Həmişə ən yaxşıdır",
+    "Həmişə üstündür, çünki hər boltda eyni gərilmə yaradır",
     "Tövsiyə olunur",
     "Tələb olunur",
     "Yalnız spesifikasiya icazə verərsə"
@@ -1309,7 +1433,7 @@
    "q": "Bitmiş boltların markalanması nəyə kömək edir?",
    "o": [
     "Hansıların sıxıldığını göstərməyə, buraxmamağa və təkrarlamamağa",
-    "Bəzəməyə",
+    "Sifarişçi sahəyə gəlməzdən əvvəl birləşmənin görünüşünü yaxşılaşdırmağa",
     "Reklama",
     "Soyutmağa"
    ],
@@ -1320,7 +1444,7 @@
    "part": 5,
    "q": "Moment üsulu nədən istifadə edir?",
    "o": [
-    "Güman etməkdən",
+    "Sıxmanın sonunda açarın nə qədər sərt getməsinə dair montajçı hissi",
     "k-sinfinə əsaslanan hesablanmış momentdən",
     "Yalnız əl hissindən",
     "Qaynaqdan"
@@ -1332,7 +1456,7 @@
    "part": 5,
    "q": "Kombinə üsul nədən istifadə edir?",
    "o": [
-    "Yalnız boyadan",
+    "Birinci keçiddə boya, ikinci keçiddə hermetik çəkilməsi",
     "Yalnız istilikdən",
     "Moment, sonra dönmə bucağından",
     "Yalnız çəkidən"
@@ -1344,7 +1468,7 @@
    "part": 5,
    "q": "DTI üsulu nədən istifadə edir?",
    "o": [
-    "Boya göstəricisindən",
+    "Momentə çatanda rəngi dəyişən qayka üzərindəki boya nöqtəsi",
     "Zəngdən",
     "Termometrdən",
     "Dartılma artdıqca yastılaşan çıxıntıları olan şaybadan"
@@ -1416,7 +1540,7 @@
    "part": 6,
    "q": "Birləşmənin vizual yoxlaması nəyi yoxlayır?",
    "o": [
-    "Havanı",
+    "Yalnız birləşmə ətrafında poladın bərabər boyandığını",
     "Hissələrin mövcudluğunu, düzgün ölçü və sinfi, yiv çıxıntısını",
     "Qiyməti",
     "Dəbilqənin rəngini"
@@ -1428,7 +1552,7 @@
    "part": 6,
    "q": "Çatışmayan şayba nədir?",
    "o": [
-    "Normadır",
+    "Bolt sıxılıbsa və birləşmə sürüşməyə davamlı deyilsə, qəbul ediləndir",
     "Nəzərə alınmır",
     "Düzəldilməli uyğunsuzluq",
     "Bəzəkdir"
@@ -1453,7 +1577,7 @@
    "q": "Boltlarda sıxma sübutu olmadıqda:",
    "o": [
     "NCR verin, düzəldin və yenidən yoxlayın",
-    "Nəzərə almayın",
+    "Əllə yoxlayanda sıxılmış kimi görünürsə, qəbul edin",
     "Üstündən boyayın",
     "Gizlədin"
    ],
@@ -1476,7 +1600,7 @@
    "part": 6,
    "q": "Boltlama qeydləri hara aiddir?",
    "o": [
-    "Zibilliyə",
+    "İş bitəndən sonra atılan briqada qeyd dəftərçəsində",
     "Heç yerə",
     "Konstruksiyanın yekun dosyesinə",
     "Yalnız e-məktuba"

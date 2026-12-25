@@ -4,7 +4,7 @@
  "title": "QA/QC üçün DOS üsulları",
  "subtitle": "Vizual, kapilyar, maqnit-toz, ultrasəs və radioqrafik nəzarət necə işləyir və onları necə idarə etmək olar",
  "summary": "DOS-un təyinatı, heyət və standartlar, VT və PT, MT, UT, RT, üsulun seçilməsi, təhlükəsizlik, yoxlama və sınaq planında DOS, hesabatlar və onların təhlili.",
- "duration": "2 saat 00 dəq",
+ "duration": "1 saat 05 dəq",
  "status": "Approved",
  "date": "2026-12-15",
  "plan": {
@@ -50,32 +50,32 @@
     [
      "1",
      "Təyinat, heyət və standartlar",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "2",
      "Vizual və kapilyar nəzarət",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "3",
      "Maqnit-toz nəzarəti",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "4",
      "Ultrasəs nəzarəti",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "5",
      "Radioqrafik nəzarət və təhlükəsizlik",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "6",
      "Üsulların seçimi, ITP və hesabatlar",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "İmtahan",
@@ -1046,6 +1046,130 @@
    "notes": "Kursu yekunlaşdırın."
   },
   {
+   "id": "deep-1",
+   "title": "Üsulu seçmək və ona etibar etmək",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Qüsurun növü",
+     "Səth və daxili qüsurlar fərqli üsullarla axtarılır."
+    ],
+    [
+     "Material",
+     "Maqnit üsulu yalnız ferromaqnit materialda işləyir."
+    ],
+    [
+     "Səth",
+     "Kobud və ya boyalı səth indikasiyanı gizlədir və ya təqlid edir."
+    ],
+    [
+     "İnsan",
+     "Nəticə operatorun ixtisasından və prosedurdan asılıdır."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktiki hal 1: paslanmayan boru (tədris)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təsvir"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Austenit polada maqnit sınağı sifariş edilib"
+    ],
+    [
+     "Nə buraxılıb",
+     "Material maqnitlənmir"
+    ],
+    [
+     "Düzgün addım",
+     "Kapilyar sınaq tətbiq edin"
+    ],
+    [
+     "Dərs",
+     "Üsulu material müəyyən edir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktiki hal 2: nömrəsiz hesabat (tədris)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təsvir"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Hesabatda nömrəsiz «qaynaqlar qəbul edildi» yazılıb"
+    ],
+    [
+     "Nə buraxılıb",
+     "Məmulata bağlılıq yoxdur"
+    ],
+    [
+     "Düzgün addım",
+     "Hesabatı qaytarın, qaynaq nömrələrini istəyin"
+    ],
+    [
+     "Dərs",
+     "İzlənməyən nəticə heç nəyi sübut etmir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "DOS sifarişi nümunəsi",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Sahə",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Obyektlər",
+     "W-31 — W-36 qaynaqları, S4 düyünü"
+    ],
+    [
+     "Üsul və həcm",
+     "USM, həcm ITP üzrə"
+    ],
+    [
+     "Meyarlar",
+     "Layihə spesifikasiyası üzrə"
+    ],
+    [
+     "Səth",
+     "Cilalanıb, soyuyub"
+    ],
+    [
+     "Nəticə",
+     "Qaynaq nömrəsi və operator səviyyəsi ilə hesabat"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "Mənbələr",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 9712, DOS heyətinin ixtisaslandırılması",
+    "ISO 17635, Qaynaqların DOS üzrə ümumi qaydaları",
+    "ISO 17637, 3452, 17638, 17640, 17636 üsullar üzrə",
+    "ISO 5817, Qüsurlar üzrə keyfiyyət səviyyələri"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Yadda saxlamalı on qayda",
@@ -1191,7 +1315,7 @@
    "part": 2,
    "q": "PT-də gözləmə müddəti nədir?",
    "o": [
-    "Operatorun istirahət vaxtı",
+    "Operatorun iki detalın yoxlanması arasında gözlədiyi vaxt",
     "Penetrantın qüsurlara daxil olması üçün səthdə qaldığı vaxt",
     "Boyanın qurumasının vaxtı",
     "Hesabatın çapı vaxtı"
@@ -1287,7 +1411,7 @@
    "part": 3,
    "q": "Niyə iki istiqamətdə yoxlamaq lazımdır?",
    "o": [
-    "Vaxt itirmək üçün",
+    "İkinci operator eyni sınağı müstəqil təkrar edə bilsin deyə",
     "Qüsurlar sahəyə perpendikulyar olduqda ən yaxşı aşkarlanır",
     "Daha çox toz sərf etmək üçün",
     "Operatoru çaşdırmaq üçün"
@@ -1383,7 +1507,7 @@
    "part": 4,
    "q": "UT-nin məhdudiyyəti hansıdır?",
    "o": [
-    "Radiasiya tələb edir",
+    "Sınaq obyekti ətrafında radiasiya hasarı tələb edir",
     "Operatorun bacarığından və prosedurdan güclü asılılıq",
     "Daxili qüsurları tapa bilmir",
     "Həmişə foto verir"
@@ -1431,7 +1555,7 @@
    "part": 5,
    "q": "RT nə verir?",
    "o": [
-    "Yalnız səs",
+    "Sonradan baxmaq üçün saxlanıla bilməyən ekran siqnalı verir",
     "Detalın daxilinin daimi təsvirini",
     "Yalnız rənglər",
     "Yalnız temperatur"
@@ -1575,7 +1699,7 @@
    "part": 6,
    "q": "Tipik QA/QC səhvi hansıdır?",
    "o": [
-    "Kalibrləməni yoxlamaq",
+    "Sınağa başlamazdan əvvəl cihazın kalibrlənməsini yoxlamaq",
     "Operatorun ixtisasını yoxlamadan DOS hesabatını qəbul etmək",
     "Rədd olunanları izləmək",
     "ITP-dən istifadə"

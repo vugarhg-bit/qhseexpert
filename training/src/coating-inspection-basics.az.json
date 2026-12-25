@@ -4,7 +4,7 @@
  "title": "Örtük nəzarətinin əsasları",
  "subtitle": "Poladda səthin hazırlanmasını, çəkilməsini və hazır örtükləri necə yoxlamaq olar",
  "summary": "Korroziya və örtük sistemləri, səthin hazırlanması, ətraf mühit şəraiti, çəkilmə və təbəqə qalınlığı, qüsurlar və təmir, sinklənmə, yoxlama qeydləri və dayanma nöqtələri.",
- "duration": "2 saat 00 dəq",
+ "duration": "1 saat 05 dəq",
  "status": "Approved",
  "date": "2026-12-15",
  "plan": {
@@ -50,32 +50,32 @@
     [
      "1",
      "Korroziya və örtük sistemləri",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "2",
      "Səthin hazırlanması",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "3",
      "Ətraf mühit şəraiti",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "4",
      "Çəkilmə və təbəqə qalınlığı",
-     "25 dəq"
+     "10 dəq"
     ],
     [
      "5",
      "Qüsurlar, təmir və sinklənmə",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "6",
      "Qeydlər, dayanma nöqtələri və qəbul",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "İmtahan",
@@ -1063,6 +1063,130 @@
    "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
   },
   {
+   "id": "deep-1",
+   "title": "Örtüklər niyə tez sıradan çıxır",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Çirklənmə",
+     "Duz, yağ və toz polad ilə boya arasında qalır."
+    ],
+    [
+     "Nəm",
+     "Soyuq poladda kondensat yaranır."
+    ],
+    [
+     "Qalınlıq",
+     "Az olanda müdafiə zəifdir, artıq olanda çatlaya bilər."
+    ],
+    [
+     "Kənarlar",
+     "Boya iti kənar və qaynaqlardan çəkilir."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktiki hal 1: qaynaqlarda pas (tədris)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təsvir"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Pas ləkələri yalnız qaynaqlar boyu çıxır"
+    ],
+    [
+     "Nə buraxılıb",
+     "Sıçrantı qalıb, zolaq qatı yoxdur"
+    ],
+    [
+     "Düzgün addım",
+     "Qaynaqları təmizləyin, zolaq qatı çəkin, ölçün"
+    ],
+    [
+     "Dərs",
+     "Yalnız düz lövhə deyil, detallar da hazırlanır"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktiki hal 2: yumşaq təbəqə (tədris)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təsvir"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "İkinci qat ertəsi gün yumşaqdır"
+    ],
+    [
+     "Nə buraxılıb",
+     "Qarışıq nisbəti səhvdir"
+    ],
+    [
+     "Düzgün addım",
+     "Çıxarın, yenidən çəkin, partiyaları qeyd edin"
+    ],
+    [
+     "Dərs",
+     "İkikomponentli boyaya dəqiq nisbət lazımdır"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Gündəlik boya qeydi nümunəsi",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Sahə",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Səth",
+     "Tələb olunan dərəcəyə təmizlənib, profil yoxlanılıb"
+    ],
+    [
+     "Şərait",
+     "Hava, polad, rütubət, şeh nöqtəsi yazılıb"
+    ],
+    [
+     "Məhsul",
+     "Partiya nömrəsi, qarışdırma vaxtı, istifadə müddəti"
+    ],
+    [
+     "Qalınlıq",
+     "Sahələr üzrə ölçülər, həddə"
+    ],
+    [
+     "Buraxılış",
+     "Dayanma nöqtəsində inspektor imzası"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "Mənbələr",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 8501 və ISO 8502, Səthin hazırlanması",
+    "ISO 8503, Səth profili",
+    "ISO 12944, Boya sistemləri ilə korroziyadan müdafiə",
+    "ISO 19840 və ISO 2808, Təbəqə qalınlığı"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Yadda saxlamalı on qayda",
@@ -1101,7 +1225,7 @@
    "q": "Örtük nasazlıqlarının çoxu nədən başlayır?",
    "o": [
     "Zəif səth hazırlığı və ya yanlış şəraitdən",
-    "Boyanın rəngindən",
+    "Sifarişçinin seçdiyi son qatın rəngi və parlaqlıq dərəcəsi",
     "Fırçanın markasından",
     "Sürücüdən"
    ],
@@ -1220,7 +1344,7 @@
    "part": 2,
    "q": "Poladdakı həll olan duzlar nəyə səbəb ola bilər?",
    "o": [
-    "Daha yaxşı yapışma",
+    "Duz səthi kələ-kötür etdiyi üçün qruntun daha yaxşı yapışmasına",
     "Yalnız sürətli quruma",
     "Örtük altında qabarma və pas",
     "Heç nəyə"
@@ -1352,7 +1476,7 @@
    "part": 4,
    "q": "İşləmə müddəti (pot life) nədir?",
    "o": [
-    "Qabı təmizləmə vaxtı",
+    "Növbədən sonra qarışdırma qabını və alətləri təmizləmək üçün vaxt",
     "Qarışdırılmış iki komponentli boyadan istifadə oluna bilən vaxt",
     "Boyanın qiyməti",
     "Saxlanma müddəti"
@@ -1412,7 +1536,7 @@
    "part": 4,
    "q": "DFT göstəriciləri necə olmalıdır?",
    "o": [
-    "Yalnız bir yerdə götürülmüş",
+    "Bütün konstruksiyanı təmsil edən bir rahat nöqtədə götürülməlidir",
     "Təxmin edilmiş",
     "Sahələrə yayılmış və spesifikasiya ilə müqayisə edilmiş",
     "Güman edilmiş"
@@ -1556,7 +1680,7 @@
    "part": 6,
    "q": "Gündəlik yoxlama hesabatına nə daxil olmalıdır?",
    "o": [
-    "Yalnız tarix",
+    "Yalnız işin tarixi və boyaqçı briqadirinin adı",
     "Yalnız hava",
     "Şərait göstəriciləri, məhsul partiyaları və DFT göstəriciləri",
     "Heç nə"
@@ -1568,7 +1692,7 @@
    "part": 6,
    "q": "DFT üzrə qəbul meyarları haradan götürülür?",
    "o": [
-    "İnspektorun rəyindən",
+    "İnspektorun həmin gün kifayət saydığı barədə şəxsi rəyindən",
     "Boyaçıdan",
     "Sürücüdən",
     "Spesifikasiyadan və istinad edilən standartlardan"
@@ -1604,7 +1728,7 @@
    "part": 6,
    "q": "Yekun örtük dosyesinə nə daxildir?",
    "o": [
-    "Yalnız faktura",
+    "Yalnız hesab-faktura, qaimələr və işin bir neçə fotosu",
     "Yalnız fotolar",
     "Pasportlar, gündəlik hesabatlar, DFT qeydləri və NCR",
     "Yalnız fırça"
@@ -1616,7 +1740,7 @@
    "part": 6,
    "q": "Bu kursun mövzusu nədir?",
    "o": [
-    "Boyanın rəngi",
+    "Sistemin ömrünü boya rənginin seçimi müəyyən edir",
     "Fırçanın markası",
     "Hər şeydən üstün sürət",
     "Keyfiyyət hazırlıq, şərait və qeydlərdən asılıdır"

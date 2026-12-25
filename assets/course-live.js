@@ -13,7 +13,7 @@
   if (!T) return;
   var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); };
 
-  var link = document.createElement("link"); link.rel = "stylesheet"; link.href = "/assets/course-live.css?v=1"; document.head.appendChild(link);
+  var link = document.createElement("link"); link.rel = "stylesheet"; link.href = "/assets/course-live.css?v=2"; document.head.appendChild(link);
 
   /* ---------- extra slides ---------- */
   function pair(x){ var p = x.split("::"); return [p[0].trim(), (p[1]||"").trim()]; }
@@ -90,7 +90,7 @@
     var intro = document.querySelector(".intro");
     if (intro) intro.querySelectorAll("p").forEach(function(p){ p.innerHTML = p.innerHTML.replace(/\b\d+(?=\s+(slides|slayd|слайд))/i, slides.length); });
   }
-  fetch("/assets/course-extra/" + lang + ".txt?v=1").then(function(r){ return r.ok ? r.text() : ""; }).then(function(text){
+  fetch("/assets/course-extra/" + lang + ".txt?v=2").then(function(r){ return r.ok ? r.text() : ""; }).then(function(text){
     var block = text.split(/^# /m).filter(function(b){ return b.split("\n")[0].trim() === slug; })[0];
     if (!block) return;
     var made = block.split("\n").slice(1).filter(function(l){ return /^[FPCXSL]: /.test(l); }).map(function(l){

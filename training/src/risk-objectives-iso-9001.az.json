@@ -4,7 +4,7 @@
  "title": "Risklər və keyfiyyət məqsədləri",
  "subtitle": "ISO 9001:2026 üzrə risk və imkanları necə müəyyən etmək və ölçülə bilən məqsədlər qoymaq olar",
  "summary": "Riskə əsaslanan düşüncə, kontekst və maraqlı tərəflər, risklərin müəyyən edilməsi və qiymətləndirilməsi, işlənmə və inteqrasiya, imkanlar, keyfiyyət məqsədləri, KPİ, nailiyyətin planlaşdırılması və təhlil.",
- "duration": "2 saat 00 dəq",
+ "duration": "1 saat 05 dəq",
  "status": "Approved",
  "date": "2026-12-15",
  "plan": {
@@ -50,32 +50,32 @@
     [
      "1",
      "ISO 9001-də riskə əsaslanan düşüncə",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "2",
      "Kontekst və maraqlı tərəflər",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "3",
      "Risklərin müəyyən edilməsi və qiymətləndirilməsi",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "4",
      "Risklərin işlənməsi və imkanlardan istifadə",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "5",
      "Keyfiyyət məqsədləri və KPİ",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "6",
      "Monitorinq, təhlil və tez-tez rast gəlinən problemlər",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "İmtahan",
@@ -1073,6 +1073,130 @@
    "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
   },
   {
+   "id": "deep-1",
+   "title": "Risk, məqsəd və nəticə necə bağlıdır",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Əvvəlcə kontekst",
+     "Amillər və maraqlı tərəflər riskin mənbəyini göstərir."
+    ],
+    [
+     "Prosesdə tədbir",
+     "İşdə nəzərə alınan risk fayldakı sətirdən yaxşıdır."
+    ],
+    [
+     "Məqsəd istiqamət verir",
+     "Nə, nə vaxta qədər yaxşılaşmalıdır."
+    ],
+    [
+     "Dövrü bağlayın",
+     "Tədbirlərin nəticəni dəyişib-dəyişmədiyini yoxlayın."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktiki hal 1: tək təchizatçı (tədris)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təsvir"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Bütün boya materialını bir təchizatçı verir"
+    ],
+    [
+     "Risk",
+     "Gecikmə müştəriyə göndərişi dayandırar"
+    ],
+    [
+     "Tədbir",
+     "İkinci təchizatçını təsdiqləyin, ehtiyat saxlayın"
+    ],
+    [
+     "Yoxlama",
+     "Vaxtında çatdırılma tendensiyası"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktiki hal 2: qeyri-dəqiq məqsəd (tədris)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təsvir"
+   ],
+   "rows": [
+    [
+     "Əvvəl",
+     "«Müştəri məmnunluğunu artırmaq»"
+    ],
+    [
+     "Problem",
+     "Ölçü, sahib və tarix yoxdur"
+    ],
+    [
+     "Sonra",
+     "Təkrar şikayətləri il ərzində razılaşdırılmış payda azaltmaq"
+    ],
+    [
+     "Plan",
+     "Sahib, tədbirlər, aylıq baxış"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Məqsəd planı nümunəsi",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Sahə",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Məqsəd",
+     "Bu il daha az qaynaq təmiri"
+    ],
+    [
+     "Ölçü",
+     "Aylıq təmir faizi"
+    ],
+    [
+     "Tədbirlər",
+     "Qaynaqçılara mentorluq, yığım yoxlaması"
+    ],
+    [
+     "Resurs və sahib",
+     "Təlim vaxtı; qaynaq koordinatoru"
+    ],
+    [
+     "Baxış",
+     "Aylıq və rəhbərlik təhlilində"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "Mənbələr",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 9001, bənd 4, 6.1 və 6.2",
+    "ISO 31000:2018, Risklərin idarə edilməsi",
+    "IEC 60812, İmtina növləri və nəticələrinin təhlili",
+    "ISO 9000, Əsas müddəalar və lüğət"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Yadda saxlamalı on qayda",
@@ -1230,7 +1354,7 @@
    "part": 2,
    "q": "Əhəmiyyətli maraqlı tərəflərə kimlər daxil ola bilər?",
    "o": [
-    "Yalnız sahiblər",
+    "Yalnız şirkətə pul qoyan sahiblər və səhmdarlar",
     "Yalnız auditorlar",
     "Müştərilər, işçilər, təchizatçılar və tənzimləyicilər",
     "Yalnız keyfiyyət komandası"
@@ -1278,7 +1402,7 @@
    "part": 3,
    "q": "Riskləri müəyyən etmək üçün yaxşı mənbə hansıdır?",
    "o": [
-    "Sırf təxmin",
+    "Reyestri dolduran rəhbərin şəxsi ehtimalı",
     "Yalnız internet",
     "Keçmiş şikayətlər, uyğunsuzluqlar və audit tapıntıları",
     "Hava"
@@ -1326,7 +1450,7 @@
    "part": 3,
    "q": "FMEA nədir?",
    "o": [
-    "ISO 9001-in məcburi tələbi",
+    "ISO 9001-in hər təşkilat üçün məcburi etdiyi üsul",
     "Müştəri sorğusu",
     "Nasazlıq rejimləri və təsirlərini təhlil etmək üçün könüllü üsul",
     "Təchizatçı sertifikatı"
@@ -1422,7 +1546,7 @@
    "part": 4,
    "q": "Tədbirlərin KİS-ə inteqrasiyası nə deməkdir?",
    "o": [
-    "Ayrıca qovluq saxlamaq",
+    "Hər auditdən əvvəl açılan ayrıca risk qovluğu aparmaq",
     "Yalnız menecerə bildirmək",
     "Onları proseslərə, məqsədlərə və təlimə daxil etmək",
     "Yeni loqo əlavə etmək"
@@ -1482,7 +1606,7 @@
    "part": 5,
    "q": "Hansı məqsəd daha yaxşıdır?",
    "o": [
-    "Keyfiyyəti yaxşılaşdırmaq",
+    "Bütün şirkətdə keyfiyyəti mümkün qədər yaxşılaşdırmaq",
     "Daha yaxşı olmaq",
     "Daha çox işləmək",
     "Bu il təkrar iş saatlarını göstərilən faiz qədər azaltmaq"
@@ -1578,7 +1702,7 @@
    "part": 6,
    "q": "Hansı tez-tez rast gəlinən problemdir?",
    "o": [
-    "Məsullu tədbirlər",
+    "Sahibi, tarixi və nəticə yoxlaması olan tədbirlər",
     "Ölçülən məqsədlər",
     "Mütəmadi təhlillər",
     "Audit üçün yazılıb istifadə olunmayan reyestr"
@@ -1602,7 +1726,7 @@
    "part": 6,
    "q": "Hansı ifadə düzgündür?",
    "o": [
-    "Risk yalnız mənfidir",
+    "Risk yalnız mənfidir, imkanlar bu mövzuya daxil deyil",
     "Riskə əsaslanan düşüncə yalnız reaksiya vermək əvəzinə planlaşdırmağa kömək edir",
     "Məqsədləri ölçmək lazım deyil",
     "Rəhbərliyin təhlili könüllüdür"
@@ -1614,7 +1738,7 @@
    "part": 6,
    "q": "Tədbir işləməyibsə, nə etməli?",
    "o": [
-    "Nəzərə almamaq",
+    "Planlaşdırılan iş görüldüyü üçün icra edildi kimi bağlayın",
     "Görülmüş kimi bağlamaq",
     "Səbəbə baxıb tədbiri dəyişmək",
     "Operatoru günahlandırmaq"

@@ -4,7 +4,7 @@
  "title": "Təchizatçıların qiymətləndirilməsi və nəzarəti",
  "subtitle": "ISO 9001-in 8.4-cü bəndi üzrə xarici provayderləri necə seçmək, təsdiq etmək, izləmək və inkişaf etdirmək olar",
  "summary": "Xarici provayderlər və 8.4-cü bənd, seçim və qiymətləndirmə meyarları, təsdiq olunmuş təchizatçılar siyahısı, satınalma məlumatı, verifikasiya və giriş nəzarəti, performansın monitorinqi, təchizatçı uyğunsuzluqları və auditə hazırlıq.",
- "duration": "2 saat 00 dəq",
+ "duration": "1 saat 05 dəq",
  "status": "Approved",
  "date": "2026-12-15",
  "plan": {
@@ -50,32 +50,32 @@
     [
      "1",
      "Xarici provayderlərə niyə nəzarət lazımdır",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "2",
      "Təchizatçıların seçilməsi və qiymətləndirilməsi",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "3",
      "Satınalma məlumatı və razılaşma",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "4",
      "Verifikasiya və giriş nəzarəti",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "5",
      "Monitorinq, qiymətləndirmə kartları və uyğunsuzluqlar",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "6",
      "Xüsusi proseslər, qeydlər və audit",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "İmtahan",
@@ -1038,6 +1038,131 @@
    "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
   },
   {
+   "id": "deep-1",
+   "title": "Riskə uyğun nəzarət",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Əvvəlcə təsir",
+     "Təchizat səhv olsa, müştəri ilə nə baş verər."
+    ],
+    [
+     "Aydın sifariş",
+     "Təchizatçı almadığı tələbi yerinə yetirə bilməz."
+    ],
+    [
+     "Ağıllı yoxlama",
+     "Nasazlıq baha və ya sonradan görünməzdirsə, daha çox yoxlayın."
+    ],
+    [
+     "Faktlar",
+     "Reytinq real çatdırılmaları əks etdirməlidir."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktiki hal 1: qeyri-aydın sifariş (tədris)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təsvir"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Bərkidicilər örtüksüz və sertifikatsız gəlir"
+    ],
+    [
+     "Səbəb",
+     "Sifarişdə yalnız ölçü və say yazılıb"
+    ],
+    [
+     "Düzgün addım",
+     "Malı saxlayın, sifariş şablonunu düzəldin"
+    ],
+    [
+     "Dərs",
+     "Sinif, standart, örtük və sənədləri yazın"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktiki hal 2: subpodrat DOS (tədris)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təsvir"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Operator qüvvədə olan icazəsiz gəlir"
+    ],
+    [
+     "Səbəb",
+     "İxtisas səfərdən əvvəl yoxlanılmayıb"
+    ],
+    [
+     "Düzgün addım",
+     "Dayandırın, əvəzləyin, əvvəlki hesabatlara baxın"
+    ],
+    [
+     "Dərs",
+     "Yalnız şirkət deyil, insan da təsdiqlənir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Qiymətləndirmə kartı nümunəsi",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Göstərici",
+    "Nəticə",
+    "Tədbir"
+   ],
+   "rows": [
+    [
+     "Vaxtında çatdırılma",
+     "Hədəfdən aşağı",
+     "Bərpa planını razılaşdırın"
+    ],
+    [
+     "Rədd edilən partiya",
+     "Rübdə bir",
+     "Düzəldici tədbir sorğusu"
+    ],
+    [
+     "Sənədlər",
+     "Tamdır",
+     "Tələb olunmur"
+    ],
+    [
+     "Yekun",
+     "Şərti təsdiq",
+     "Üç aydan sonra baxış"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "Mənbələr",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 9001, bənd 8.4 Xarici provayderlər",
+    "ISO 9000, terminlər və təriflər",
+    "ISO 10005, təchizatçılarla keyfiyyət planları",
+    "Müqavilə və müştəri təsdiqi tələbləri"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Yadda saxlamalı on qayda",
@@ -1159,7 +1284,7 @@
    "part": 2,
    "q": "8.4.1-ci bənd nə üçün meyarlar tələb edir?",
    "o": [
-    "Yalnız qiymət müqayisəsi",
+    "Eyni mal üzrə bir neçə təchizatçının qiymətlərini müqayisə etmək",
     "Yalnız ödəniş",
     "Yalnız nəqliyyat",
     "Provayderlərin qiymətləndirilməsi, seçilməsi, monitorinqi və yenidən qiymətləndirilməsi"
@@ -1172,7 +1297,7 @@
    "q": "ISO 9001 kimi təchizatçı sertifikatı:",
    "o": [
     "Faydalı sübutdur, lakin məhsulun yoxlanmasını əvəz etmir",
-    "Hər çatdırılmanın zəmanətidir",
+    "Həmin təchizatçının hər partiyasının uyğun olacağına zəmanətdir",
     "Heç vaxt aktual deyil",
     "Gömrük üçün hüquqi sənəddir"
    ],
@@ -1185,7 +1310,7 @@
    "o": [
     "Rədd",
     "Məhdudiyyətlər və ya əlavə nəzarətlə təsdiq",
-    "Məhdudiyyətsiz təsdiq",
+    "Qiymət məqbul sayıldığı üçün məhdudiyyətsiz təsdiq",
     "Ödənişin gözlənilməsi"
    ],
    "a": 1,
@@ -1387,7 +1512,7 @@
    "part": 4,
    "q": "Material tələb olunan sertifikat olmadan çatdırılıb. Nə etməlisiniz?",
    "o": [
-    "Yenə də istifadə etməli",
+    "İndi istifadə edin, sertifikatı sonra göndərməsini istəyin",
     "Boyamalı",
     "Sertifikat alınıb yoxlanana qədər saxlamalı",
     "Dərhal məhv etməli"
@@ -1460,7 +1585,7 @@
    "q": "Təchizatçının performansı zəifdirsə, yaxşı ilk addım nədir?",
    "o": [
     "Müzakirə edib təkmilləşdirmə planı razılaşdırmaq",
-    "Nəzərə almamaq",
+    "Müzakirəsiz təsdiqlənmiş siyahıdan çıxarmaq",
     "Məlumatları gizlətmək",
     "İki qat sifariş vermək"
    ],
@@ -1519,7 +1644,7 @@
    "part": 6,
    "q": "Podratçılarda xüsusi proseslər niyə kritikdir?",
    "o": [
-    "Onlar ucuzdur",
+    "Qiymətləri adətən aşağı olur və asan müqayisə edilir",
     "Onların nəticələrini sonradan tam yoxlamaq olmur",
     "Onlar könüllüdür",
     "Onların qeydləri yoxdur"
@@ -1591,7 +1716,7 @@
    "part": 6,
    "q": "Təchizatçı nəzarətinin məqsədi nədir?",
    "o": [
-    "Kağız işini artırmaq",
+    "Təchizatçılarla mübadilə edilən sənədlərin sayını artırmaq",
     "Keyfiyyəti azaltmaq",
     "Müştərilərdən qaçmaq",
     "Kənardan təmin edilənin tələblərə cavab verməsini təmin etmək"

@@ -4,7 +4,7 @@
  "title": "Rəhbərlik təhlili və KPI",
  "subtitle": "ISO 9001-in 9.1 və 9.3-cü bəndləri üzrə nəticələri necə ölçmək və səmərəli rəhbərlik təhlili aparmaq olar",
  "summary": "Monitorinq və ölçmə, KPI-ların işlənməsi, məlumatlar və qrafiklər, təhlil, rəhbərlik təhlilinin girişləri və çıxışları, iclasın hazırlanması və keçirilməsi, protokol və izləmə, tipik problemlər.",
- "duration": "2 saat 00 dəq",
+ "duration": "1 saat 05 dəq",
  "status": "Approved",
  "date": "2026-12-15",
  "plan": {
@@ -50,32 +50,32 @@
     [
      "1",
      "Monitorinq və ölçmə",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "2",
      "KPI-ların işlənməsi",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "3",
      "Məlumatlar, qrafiklər və təhlil",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "4",
      "Rəhbərlik təhlili: girişlər və çıxışlar",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "5",
      "Təhlilin hazırlanması və keçirilməsi",
-     "20 dəq"
+     "5 dəq"
     ],
     [
      "6",
      "İzləmə, problemlər və audit",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "İmtahan",
@@ -1031,6 +1031,130 @@
    "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
   },
   {
+   "id": "deep-1",
+   "title": "Rəqəmdən qərara",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Göstəriciyə sual",
+     "Hər göstəricinin hansı qərara xidmət etdiyini bilin."
+    ],
+    [
+     "Tendensiya vacibdir",
+     "Bir nöqtə istiqamət barədə az deyir."
+    ],
+    [
+     "Səbəblər",
+     "Qırmızı rəqəm təhlilin sonu deyil, başlanğıcıdır."
+    ],
+    [
+     "Qərarlar",
+     "Tədbirsiz təhlil yalnız təqdimatdır."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktiki hal 1: hamısı yaşıldır (tədris)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təsvir"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Çatdırılma KPI-si tutulub, müştərilər şikayət edir"
+    ],
+    [
+     "Səbəb",
+     "Müştərinin tarixi deyil, göndərmə tarixi sayılır"
+    ],
+    [
+     "Düzgün addım",
+     "Göstəricini və bazanı yenidən müəyyən edin"
+    ],
+    [
+     "Dərs",
+     "Müştərinin hiss etdiyini ölçün"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktiki hal 2: tədbirsiz protokol (tədris)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təsvir"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Hər giriş üzrə «nəzərə alındı» yazılıb"
+    ],
+    [
+     "Problem",
+     "Standartın tələb etdiyi çıxışlar yoxdur"
+    ],
+    [
+     "Düzgün addım",
+     "Qərar, sahib, resurs və tarixləri yazın"
+    ],
+    [
+     "Dərs",
+     "Hər mövzu qərarla bitməlidir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "KPI kartı nümunəsi",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Sahə",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Ad",
+     "İlk təqdimatdan qəbul faizi"
+    ],
+    [
+     "Düstur",
+     "İlk dəfə qəbul edilən / yoxlanılan"
+    ],
+    [
+     "Mənbə və sahib",
+     "Yoxlama hesabatları; baş QC"
+    ],
+    [
+     "Hədəf və tezlik",
+     "İllik müəyyən edilir; aylıq"
+    ],
+    [
+     "Tetikləyici",
+     "İki ay hədəfdən aşağı olsa təhlil başlayır"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "Mənbələr",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 9001, bənd 9.1 və 9.3",
+    "ISO 9004, Təşkilatın keyfiyyəti",
+    "ISO 9000, Əsas müddəalar və lüğət",
+    "Şirkətinizin məqsəd və müqavilə göstəriciləri"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Yadda saxlamalı on qayda",
@@ -1069,7 +1193,7 @@
    "q": "9.1.1-ci bənd təşkilatdan nəyi müəyyən etməyi tələb edir?",
    "o": [
     "Nəyi, necə və nə vaxt izləmək, ölçmək, təhlil və qiymətləndirmək",
-    "Yalnız qiyməti",
+    "Yalnız hər monitorinqin xərcini və ona ayrılan büdcəni",
     "Yalnız auditorun kim olduğunu",
     "Yalnız işçilərin sayını"
    ],
@@ -1165,7 +1289,7 @@
    "q": "KPI tərifinə nə daxil olmalıdır?",
    "o": [
     "Düstur, məlumat mənbəyi, məsul, tezlik və hədəf",
-    "Yalnız ad",
+    "Yalnız istifadəçilərin asan yadda saxlaya biləcəyi qısa ad",
     "Yalnız rəng",
     "Yalnız loqo"
    ],
@@ -1188,7 +1312,7 @@
    "part": 2,
    "q": "Balanslı KPI dəsti nələri əhatə edir?",
    "o": [
-    "Yalnız xərclər",
+    "Yalnız mühasibatlığın aylıq hesabatındakı xərc və maliyyə nəticələri",
     "Yalnız şikayətlər",
     "Müştərilər, proseslər, insanlar, təchizatçılar və təkmilləşdirmə",
     "Yalnız auditlər"
@@ -1298,7 +1422,7 @@
    "o": [
     "Yalnız hava",
     "Yalnız məzuniyyət planları",
-    "Heç nə",
+    "Yalnız keçirilən iclasların sayını və protokol səhifələrini",
     "Müştəri məmnuniyyəti və xarici provayderlərin performansı"
    ],
    "a": 3,
@@ -1416,7 +1540,7 @@
    "part": 5,
    "q": "İlkin oxu materialı necə kömək edir?",
    "o": [
-    "İclası əvəz edir",
+    "Qərarlar e-poçtla qəbul edilsin deyə iclası əvəz etməklə",
     "İştirakçıları müzakirə və qərarlara hazırlayır",
     "Məlumatı gizlədir",
     "Protokolu silir"
@@ -1466,7 +1590,7 @@
    "o": [
     "Təhlil birdəfəlik ləğv edilir",
     "Ali rəhbərlik həqiqətən iştirak edirsə, uzaqdan qoşula bilər",
-    "Protokol buraxılır",
+    "Olmayan şəxs təsdiq edə bilmədiyi üçün protokol yazılmır",
     "Heç kimə deyilmir"
    ],
    "a": 1,
@@ -1560,7 +1684,7 @@
    "part": 6,
    "q": "Təhlili yaxşılaşdırmağın yaxşı yolu hansıdır?",
    "o": [
-    "Daha uzun etmək",
+    "Şirkətdəki bütün rəqəmlər görünsün deyə hesabatları uzatmaq",
     "İştirakçılardan rəy istəmək və hesabatları qısaltmaq",
     "Qərarları silmək",
     "Onu buraxmaq"
@@ -1572,7 +1696,7 @@
    "part": 6,
    "q": "KİS təhlilini biznes iclası ilə birləşdirmək olarmı?",
    "o": [
-    "Xeyr, heç vaxt",
+    "Xeyr, standart yalnız KMS üçün ayrıca iclas tələb edir",
     "Yalnız cümə günləri",
     "Bəli, bütün tələb olunan girişlər əhatə olunur və qeydlər aparılırsa",
     "Yalnız auditorlarla"
@@ -1584,7 +1708,7 @@
    "part": 6,
    "q": "Rəhbərlik təhlilinin məqsədi nədir?",
    "o": [
-    "İşçiləri günahlandırmaq",
+    "İl ərzindəki problemlərə səbəb olan işçiləri müəyyən etmək",
     "Auditlərdən qaçmaq",
     "Təlimi azaltmaq",
     "KİS-in uyğun, adekvat, səmərəli və strategiya ilə uzlaşan qalmasını təmin etmək"

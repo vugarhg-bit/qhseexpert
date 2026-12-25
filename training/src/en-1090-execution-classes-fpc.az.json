@@ -4,7 +4,7 @@
  "title": "EN 1090: icra sinifləri və FPC",
  "subtitle": "CE işarəsi, icra sinifləri və zavod istehsal nəzarəti",
  "summary": "EN 1090-ın quruluşu, CE işarəsi və DoP, icra sinifləri, zavod istehsal nəzarətinin elementləri, materiallara və qaynağa nəzarət, yoxlama və qeydlər, sertifikatlaşdırma və auditlər.",
- "duration": "2 saat 00 dəq",
+ "duration": "1 saat 05 dəq",
  "status": "Approved",
  "date": "2026-12-15",
  "plan": {
@@ -50,32 +50,32 @@
     [
      "1",
      "EN 1090 və CE işarəsi",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "2",
      "İcra sinifləri",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "3",
      "Zavod istehsal nəzarəti",
-     "25 dəq"
+     "10 dəq"
     ],
     [
      "4",
      "Materiallar, qaynaq və yoxlama",
-     "25 dəq"
+     "10 dəq"
     ],
     [
      "5",
      "Qeydlər və izlənilmə",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "6",
      "Sertifikatlaşdırma və auditlər",
-     "15 dəq"
+     "5 dəq"
     ],
     [
      "İmtahan",
@@ -936,6 +936,130 @@
    "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
   },
   {
+   "id": "deep-1",
+   "title": "Sertifikat əslində nə deyir",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Məmulat",
+     "Bəyannamə konstruksiyanın hansı xassələrə malik olduğunu göstərir."
+    ],
+    [
+     "Sistem",
+     "Zavod istehsal nəzarəti bu xassələri təkrarlanan edir."
+    ],
+    [
+     "Əhatə",
+     "Sertifikat müəyyən material, proses və sinifləri əhatə edir."
+    ],
+    [
+     "Sübut",
+     "Qeydlərlə detal materiala və yoxlamalara qədər izlənir."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktiki hal 1: sinif gec yüksəldilir (tədris)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təsvir"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Müştəri qaynaqdan sonra daha yüksək sinif istəyir"
+    ],
+    [
+     "Problem",
+     "Tələb olunan yoxlama və qeydlər olmaya bilər"
+    ],
+    [
+     "Düzgün addım",
+     "Nəyin təsdiqlənə biləcəyini layihəçi ilə razılaşdırın"
+    ],
+    [
+     "Dərs",
+     "Sinif müqavilə təhlilində təsdiqlənir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktiki hal 2: yeni polad təchizatçısı (tədris)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təsvir"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Lövhələr natamam sertifikatla gəlir"
+    ],
+    [
+     "Problem",
+     "İzlənilmə və xassələr sübut olunmayıb"
+    ],
+    [
+     "Düzgün addım",
+     "Sənədlər tamamlanana qədər materialı saxlayın"
+    ],
+    [
+     "Dərs",
+     "FPC qəbuldan başlayır"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "İzlənilmə sətri nümunəsi",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Sahə",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Detal",
+     "B-12 tiri"
+    ],
+    [
+     "Material",
+     "Marka, ərinti nömrəsi, sertifikat"
+    ],
+    [
+     "Qaynaq",
+     "WPS, qaynaqçı nömrəsi, yoxlama nəticəsi"
+    ],
+    [
+     "DOS və ölçülər",
+     "Hesabat nömrələri"
+    ],
+    [
+     "Buraxılış",
+     "Bəyannaməyə istinad və tarix"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "Mənbələr",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "EN 1090-1, Komponentlərin uyğunluq qiymətləndirilməsi",
+    "EN 1090-2, Polad konstruksiyalara texniki tələblər",
+    "ISO 3834 və ISO 14731, Qaynaq keyfiyyəti",
+    "Aİ tikinti məhsulları reqlamenti, qüvvədə olan versiya"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Yadda saxlamalı on qayda",
@@ -1009,7 +1133,7 @@
    "part": 1,
    "q": "Konstruktiv komponentdə CE işarəsi nə deməkdir?",
    "o": [
-    "Bu keyfiyyət mükafatıdır",
+    "Konstruksiya sahə birliyindən könüllü keyfiyyət mükafatı alıb",
     "Yalnız bəzəkdir",
     "İxtiyari boyadır",
     "İstehsalçı qaydalara uyğunluğu bəyan edir"
@@ -1022,7 +1146,7 @@
    "q": "EN 1090-1 nədir?",
    "o": [
     "Tikinti Məhsulları Reqlamenti çərçivəsində uyğunlaşdırılmış standart",
-    "Qaynaq prosedurudur",
+    "Konstruksiya istehsalı üçün təsdiqlənmiş qaynaq proseduru",
     "Boya standartıdır",
     "Təhlükəsizlik plakatıdır"
    ],
@@ -1093,7 +1217,7 @@
    "part": 2,
    "q": "Sinif üçün amillərə nə daxildir?",
    "o": [
-    "Yalnız rəng və qiymət",
+    "Sifarişin qiyməti və alıcının tələb etdiyi örtük rəngi",
     "Yalnız hava",
     "Nəticə sinfi, xidmət kateqoriyası və istehsal kateqoriyası",
     "Müştərinin adı"
@@ -1118,7 +1242,7 @@
    "q": "Yüksək icra sinfi adətən nə deməkdir?",
    "o": [
     "Daha çox yoxlama və sənədləşdirmə",
-    "Daha az yoxlama",
+    "Yüksək sinifli istehsalçıya daha çox etibar edildiyi üçün az yoxlama",
     "Qaynaq yoxdur",
     "Qeyd yoxdur"
    ],
@@ -1189,7 +1313,7 @@
    "part": 3,
    "q": "Müqavilə təhlili nə üçün lazımdır?",
    "o": [
-    "Qiyməti artırmaq üçün",
+    "İstehsal planlanmazdan əvvəl daha yüksək qiymət razılaşdırmaq",
     "Sifarişi gecikdirmək üçün",
     "Başlamazdan əvvəl tələbləri və imkanları təsdiqləmək üçün",
     "Kənarlaşmaları gizlətmək üçün"
@@ -1273,7 +1397,7 @@
    "part": 4,
    "q": "DOS-un həcmi nədən asılıdır?",
    "o": [
-    "Əhval-ruhiyyədən",
+    "Sexin yüklənməsindən və göndərişə qalan vaxtdan",
     "İcra sinfi və spesifikasiyadan",
     "Boyanın rəngindən",
     "Qablaşdırmadan"
@@ -1333,7 +1457,7 @@
    "part": 5,
    "q": "Sənədlərə nəzarət nəyi təmin edir?",
    "o": [
-    "Daha çox kağız",
+    "Hər iş yerində hər cizginin daha çox nüsxəsi saxlanılır",
     "Sənəd olmamasını",
     "Aktual versiyaların əlçatanlığını və köhnələrin çıxarılmasını",
     "Köhnə versiyaların istifadəsini"
@@ -1381,7 +1505,7 @@
    "part": 5,
    "q": "Rəhbərlik təhlili nəyə baxır?",
    "o": [
-    "Yalnız satışa",
+    "Yalnız satış rəqəmləri və növbəti rübün sifariş portfeli",
     "Yalnız havaya",
     "Auditlərə, şikayətlərə, performansa və dəyişikliklərə",
     "Yalnız fakturalara"
@@ -1417,7 +1541,7 @@
    "part": 6,
    "q": "Notifikasiya olunmuş orqan nə edir?",
    "o": [
-    "Məhsulu qaynaq edir",
+    "İstehsalçının tapşırığı ilə məsul birləşmələri qaynaq edir",
     "FPC-ni audit edir və sertifikat verir",
     "Polad satır",
     "Konstruksiyaları boyayır"
@@ -1454,7 +1578,7 @@
    "q": "Nümunə iş qovluğunun hazırlanması nəyə kömək edir?",
    "o": [
     "Sifarişdən göndərməyə qədər sistemin işlədiyini göstərməyə",
-    "Qeydləri gizlətməyə",
+    "İstehsal qeydlərini audit üçün bir səliqəli icmalla əvəz etməyə",
     "Auditi gecikdirməyə",
     "Xərci artırmağa"
    ],
@@ -1477,7 +1601,7 @@
    "part": 6,
    "q": "Zavod üçün sertifikat nəyə tətbiq olunur?",
    "o": [
-    "Bütün zavodlara",
+    "Hər biri nə istehsal etsə də, şirkətin bütün zavodlarına",
     "İstənilən sinfə",
     "Zavoda və onun əhatəsinə, hər layihəyə yox",
     "Heç nəyə"
