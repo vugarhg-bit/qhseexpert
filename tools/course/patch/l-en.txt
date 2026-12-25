@@ -1053,65 +1053,65 @@ summary|Method, people, procedure and review together make the result trustworth
 end|Open the "Exam" tab: 20 questions, 80% to pass.
 
 # calibration-measuring-equipment
-cover|You study this course on your own. It shows how to make sure that a reading can be trusted before you accept or reject work. Read the explanation under each slide.//A 20-question exam comes at the end.
-objectives|After the course you should be able to use the basic terms correctly, check a certificate, run an equipment register and react when an instrument is found wrong.
-agenda|The course goes from why measurement matters to traceability, equipment control, intervals, out-of-tolerance results and common field instruments.
-p1|This part explains what is at stake and the words you need.
-why|A decision is only as good as the number behind it. If a gauge reads low, a test pressure may really be far higher than you think.
-where|Look for measurements that decide pass or fail: pressure, torque, thickness, dimensions, temperature, gas level. Those instruments need control first.
-consequences|Wrong measurements fail in two directions: bad work passes, or good work is rejected. Both cost money and the first may harm people.
-terms|Calibration compares and reports the difference. Adjustment changes the instrument. Verification judges against a requirement. Traceability links the result to recognised standards.//A calibrated instrument is not automatically acceptable; someone must check the results.
-iso9001|Where traceability is required, equipment is calibrated or verified at intervals, identified and protected from changes that would spoil the result.
-iso9001-a|First ask whether the instrument suits the job: range, resolution and environment.
-other-iso|Safety and environmental systems also depend on measurements, such as gas detectors and water analysers.
-check1|Turning the screw is adjustment. It changes the instrument, so earlier calibration no longer describes it.
-p2|This part explains how a reading in your hand connects to national standards, and how to read a certificate.
-chain|Your instrument is compared with a better one, which was compared with a better one, up to national standards. Each link adds some doubt.
-elements|Traceability needs an unbroken documented chain, stated uncertainty and competent people. A sticker alone proves nothing.
-accreditation|ISO/IEC 17025 accreditation shows that a laboratory is competent for listed activities. Check that your quantity and range are within its scope.
-uncertainty|No measurement is exact. The uncertainty says how wide the doubt is. A result close to a limit may be neither clearly pass nor fail.
-tur|The check should be clearly better than the tolerance checked. A ratio such as four to one is a common aim, not a law.
-certificate|Do not just file the certificate. Match the serial number, read the as-found results, the uncertainty and the date, and compare with your limits.
-check2|Compare the errors with the allowed error of the gauge and of your use. Calibration reports; you decide.
-p3|A system keeps track of every instrument.
-register|The register answers where each instrument is, when it is due and what it may be used for.
-labels|A label lets the user see identity and status at a glance. The label must match the record.
-confirmation|Calibrate, compare with requirements, adjust or repair if needed, label and release.
-safeguard|Good calibration is lost by rough handling or an adjusted screw. Seals, cases and storage protect it.
-personal|A hired or personal tool that decides acceptance needs the same control as your own.
-records|Keep as-found and as-left results. As-found tells you whether past work was measured correctly.
-check3|No identity means no history. Do not use it until it is identified and calibrated.
-p4|How often should an instrument be checked? This part explains.
-initial|Start from the maker's advice, how much the instrument is used, conditions and the risk of a wrong result.
-methods|Intervals are reviewed with experience: longer if results stay good, shorter if they drift.
-drift|A line of as-found results shows where an instrument is heading before it goes out of limit.
-intermediate|A quick check against a reference between calibrations finds problems early. It does not replace calibration.
-gas|A bump test shows the detector responds and alarms. Calibration sets its accuracy. Both matter in confined spaces.
-pre-use|The user is the last barrier: label, date, damage and zero.
-check4|One good result is not a trend. Review use and history before extending.
-p5|When an instrument is found wrong, the question is what was accepted with it.
-oot-statement|Fixing the instrument is not enough. Results obtained with it may be wrong.
-oot-steps|Stop using it, find which jobs used it since the last good check, assess them and act.
-assess|Compare the error with how close results were to the limits. A result far from the limit may remain valid.
-decision|The response depends on the as-found result, not on the result after adjustment.
-overdue|After a fall or overload the label no longer guarantees anything. Set the instrument aside.
-root-cause|Ask why it drifted or broke, otherwise the next one will too.
-check5|Quarantine the gauge, list the tests since its last good check and assess whether those pressures were correct.
-p6|This part applies the rules to common instruments and audits.
-torque|ISO 6789 covers hand torque tools. Treat them as measuring instruments and follow the maker's care instructions.
-pressure|Choose a range so that the test pressure sits well inside the scale, and check the gauge before the test.
-dimensional|Clean faces and a zero check take seconds and prevent obvious errors.
-roles|The system needs a manager, a keeper of records and users who check before use.
-audit|An auditor follows a report to the instrument and its certificate. Try this yourself.
-check6|Find the instrument ID on the report, then its certificate valid on that date, then any later out-of-tolerance findings.
-deep-1|A measurement is a basis for a decision. Control of instruments protects the decision.
-deep-2|A fall can shift a torque wrench without visible damage. Stop using it and check what was tightened since the last check.
-deep-3|A small value on a large scale cannot be read accurately. Choose the range for the job.
-deep-4|The entry shows identity, range, certificate and due date in one place.
-deep-5|ISO 9001 gives the requirement and ISO 10012 guidance on measurement management. Use current editions.
-golden|Read each rule and check one instrument near you against them.
-summary|Trust a measurement only when you can show why.
-end|Open the "Exam" tab to start the 20-question exam.
+cover|You study this course on your own. It explains how to know that a measuring instrument can be trusted, and what to do when it cannot. Read the explanation under each slide.//A 20-question exam comes at the end.
+objectives|After the course you should be able to use the key terms, check a certificate, keep control of equipment and react to a failed calibration.
+agenda|The course covers why measurement matters, traceability and certificates, the control system, intervals and checks, failed results and field instruments.
+p1|Every decision to accept or reject rests on a number. This part shows why the number must be trustworthy.
+why|A gauge that reads wrong can release a weak joint or a gas-filled space as safe.
+where|Think which instrument decides acceptance in your work, and who checks it.
+consequences|Wrong numbers cost twice: bad work passes and good work is rejected.
+terms|Calibration compares and records, verification confirms it meets a requirement, adjustment changes the instrument and traceability links it to standards.
+iso9001|The standard asks for calibration or checks against traceable standards, a shown status and protection from damage.
+iso9001-a|First the right instrument for the job, then keep it fit and keep evidence.
+other-iso|Safety and environmental monitoring equipment must be trusted as well.
+check1|No. Turning the screw is adjustment. Calibration records the difference from a standard.
+p2|A certificate is proof only if you know how to read it.
+chain|Each link is compared with a better one, up to national standards. A missing link breaks the proof.
+elements|Traceability is more than a sticker: chain, stated uncertainty, method and competence.
+accreditation|An accredited laboratory is assessed for named measurements. Check that yours is within that scope.
+uncertainty|No measurement is exact. The range around the value matters when a result is close to the limit.
+tur|The check should be much more accurate than the tolerance it judges; otherwise a wrong decision is likely.
+certificate|Check identity, date, laboratory, results before and after adjustment, range and uncertainty. File only what you have read.
+check2|No. The range above 100 bar is not proven. Use an instrument calibrated to cover 150 bar.
+p3|Control of equipment is a simple system done consistently.
+register|One list with identity, range, owner, due date and certificate. Without it you cannot find what an instrument measured.
+labels|The label tells the user at a glance. No label or a red tag means do not use.
+confirmation|Calibrate, compare with what your job needs, decide and record.
+safeguard|Good calibration is lost by a drop or careless storage. Protect and report damage.
+personal|A hired or personal instrument is controlled like your own while it decides acceptance.
+records|Keep the history, including as-found values. They are needed when something fails.
+check3|Remove it, tag it and check the register. It cannot be used to accept work.
+p4|How often to calibrate is a decision, not a habit.
+initial|Start from risk, use and maker advice, then review with data.
+methods|These are ways to lengthen or shorten intervals based on results. Use one and record why.
+drift|Compare results over years. Steady movement towards a limit calls for a shorter interval.
+intermediate|A quick check between calibrations catches problems early, such as a reference weight on a scale.
+gas|A bump test shows the sensor responds; calibration sets accuracy. Do both as required.
+pre-use|Before use: label, damage, zero, range and power. It takes a minute.
+check4|Lengthen the interval by a documented method, keeping the evidence.
+p5|This is where good systems show their value: when an instrument fails.
+oot-statement|The question is not only "can we fix the instrument?" but "what did we accept with it?"
+oot-steps|Stop, list what was measured, judge whether decisions could be wrong and act.
+assess|Size and direction of error and closeness to limits decide what must be rechecked.
+decision|Within tolerance return to use; outside, quarantine, assess and record.
+overdue|Overdue or dropped equipment is not used until checked.
+root-cause|Ask why it failed: wrong type, handling or system.
+check5|Find all tests since the last good calibration and judge whether the true pressure met the requirement; retest where needed.
+p6|Common field instruments have their own habits.
+torque|Store and use as the maker says, never beyond range, and do not use it as a breaker bar.
+pressure|Choose a range so the test point sits well inside it, and confirm the certificate covers it.
+dimensional|Clean, zero and verify on a reference before trusting a reading.
+roles|Manager, custodian, user and supervisor all have a part. The user is the last check.
+audit|Auditors pick a record and trace it back. Practise doing that.
+check6|The report records the instrument ID, and the register and certificate show it was in date and in tolerance.
+deep-1|Wrong readings lead to wrong decisions; drift, traceability and status are the controls.
+deep-2|This illustrative wrench was dropped and put back. Tag it and check the joints done after.
+deep-3|A large range hides small values. Choose range and accuracy for the tolerance.
+deep-4|The entry shows identity, range, certificate, due date and owner.
+deep-5|Use current editions.
+golden|Ten rules to read before measuring.
+summary|Trust a measurement only when you can prove it.
+end|Open the "Exam" tab when you are ready.
 
 # inspection-test-plans-itp
 cover|You study this course on your own. It explains how an inspection and test plan says what will be checked, when, by whom and with what proof. Read the explanation under each slide.//A 20-question exam comes at the end.
