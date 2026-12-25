@@ -13,7 +13,7 @@
   if (!T) return;
   var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); };
 
-  var link = document.createElement("link"); link.rel = "stylesheet"; link.href = "/assets/course-live.css?v=2"; document.head.appendChild(link);
+  var link = document.createElement("link"); link.rel = "stylesheet"; link.href = "/assets/course-live.css?v=3"; document.head.appendChild(link);
 
   /* ---------- extra slides ---------- */
   function pair(x){ var p = x.split("::"); return [p[0].trim(), (p[1]||"").trim()]; }
