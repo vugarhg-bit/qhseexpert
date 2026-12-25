@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - 'worker/**'
+      - 'training/src/**'
       - '.github/workflows/deploy-certs-worker.yml'
 
 permissions:
@@ -21,8 +22,15 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Test the exam and payment check
+        run: node worker/test/exam.test.mjs
+
       - name: Install Wrangler
-        run: npm install --no-save --no-package-lock wrangler@3.90.0
+        run: npm install --no-save --no-package-lock wrangler@4.177.0
         working-directory: worker
 
       - name: Deploy Worker

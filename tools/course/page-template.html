@@ -120,7 +120,6 @@ __DECKCSS__
 </main>
 <script>
 const DATA = __COURSE__;
-const QB = JSON.parse(decodeURIComponent(escape(atob("__QB__"))));
 const PASS = 80, NQ = 20, MINUTES = 30, TERMS_VER = "TT-2026-12-18";
 const PLAN = __PLAN__;
 const store = {get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -157,18 +156,18 @@ show(0);
 let paper = [], timer = null, endAt = 0;
 function shuffle(a){ for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
 function attempts(){ return store.get("__SLUG__-attempts") || 0; }
-document.getElementById("begin").onclick = () => {
+document.getElementById("begin").onclick = async () => {
   const name = document.getElementById("fname").value.trim(), mail = document.getElementById("fmail").value.trim();
   const msg = document.getElementById("startMsg");
   if (!document.getElementById("fterms").checked) { msg.textContent = "Please tick the box to accept the Training Terms."; return; }
   if (name.length < 3 || !/^\S+@\S+\.\S+$/.test(mail)) { msg.textContent = "Please enter your full name and a valid e-mail."; return; }
   if (attempts() >= 2) { msg.textContent = "You have used both attempts. Contact QHSE Expert to arrange a new attempt."; return; }
+  const qs = await QEExam.start({name, email:mail, company:document.getElementById("fcomp").value.trim()}, document.getElementById("begin"), msg);
+  if (!qs) return;
   store.set("__SLUG__-attempts", attempts() + 1);
   store.set("__SLUG__-terms", {version: TERMS_VER, at: new Date().toISOString()});
   window.QELog && QELog("start", {code:"__CODE__", course:"__TITLE__", name, company:document.getElementById("fcomp").value.trim(), email:mail, attempt:attempts(), terms:"accepted " + TERMS_VER + (document.getElementById("fmkt").checked ? " | marketing: YES" : " | marketing: no")});
-  paper = [];
-  for (const p in PLAN) paper.push(...shuffle(QB.filter(q => q.part == p)).slice(0, PLAN[p]));
-  paper = shuffle(paper).map(q => { const idx = shuffle(q.o.map((_, i) => i)); return { q: q.q, o: idx.map(i => q.o[i]), a: idx.indexOf(q.a), why: q.why }; });
+  paper = qs;
   document.getElementById("qform").innerHTML = paper.map((q, n) => `<div class="qcard" id="qc${n}"><h3>${n + 1}. ${esc(q.q)}</h3>${q.o.map((o, k) => `<label><input type="radio" name="q${n}" value="${k}"> <span>${esc(o)}</span></label>`).join("")}<div class="why" hidden></div></div>`).join("");
   document.getElementById("examStart").hidden = true; document.getElementById("examRun").hidden = false;
   endAt = Date.now() + MINUTES * 60000; 
@@ -182,18 +181,21 @@ window.qePay = function(a, ev){
   ev.preventDefault(); const t = a.textContent; a.textContent = "Opening payment…";
   fetch(window.QE_CERT_API + "/checkout", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({cert: JSON.parse(a.dataset.cert)})})
     .then(r => r.json()).then(d => { if (d.url) location.href = d.url; else if (d.registered) location.href = d.verify; else throw 0; })
-    .catch(() => { a.textContent = t; window.open(a.href, "_blank", "noopener"); });
+    .catch(() => { a.textContent = t; alert(QEExam.msg.pay); });
   return false;
 };
-function finish(){
-  if (document.getElementById("submit").hidden) return;
+async function finish(){
+  const button = document.getElementById("submit");
+  if (button.hidden || button.disabled) return;
+  const res = await QEExam.submit(paper.map((_, n) => { const c = document.querySelector(`input[name=q${n}]:checked`); return c ? +c.value : null; }), button);
+  if (!res) return;
+  res.review.forEach((r, n) => Object.assign(paper[n], r));
   let score = 0;
-  paper.forEach((q, n) => { const c = document.querySelector(`input[name=q${n}]:checked`); const ok = c && +c.value === q.a; if (ok) score++; const card = document.getElementById("qc" + n); card.classList.add(ok ? "ok" : "bad"); const w = card.querySelector(".why"); w.hidden = false; w.textContent = (ok ? "Correct. " : "Correct answer: " + q.o[q.a] + ". ") + q.why; card.querySelectorAll("input").forEach(i => i.disabled = true); });
+  paper.forEach((q, n) => { const c = document.querySelector(`input[name=q${n}]:checked`); const ok = q.ok; if (ok) score++; const card = document.getElementById("qc" + n); card.classList.add(ok ? "ok" : "bad"); const w = card.querySelector(".why"); w.hidden = q.a === undefined; w.textContent = (ok ? "Correct. " : "Correct answer: " + q.o[q.a] + ". ") + q.why; card.querySelectorAll("input").forEach(i => i.disabled = true); });
   const pct = Math.round(score / NQ * 100), pass = pct >= PASS;
   document.getElementById("submit").hidden = true;
   const name = document.getElementById("fname").value.trim(), comp = document.getElementById("fcomp").value.trim(), mail = document.getElementById("fmail").value.trim();
-  const d = new Date(), date = d.toISOString().slice(0, 10);
-  const id = "__CODE__".replace(/-0?\d+$/,"") + "-" + date.replace(/-/g, "") + "-" + Math.random().toString(36).slice(2, 6).toUpperCase();
+  const date = res.date, id = res.id;
   window.QELog && QELog("finish", {code:"__CODE__", course:"__TITLE__", name, company:comp, email:mail, attempt:attempts(), score:score+"/"+NQ, pct:pct+"%", result:pass?"PASSED":"FAILED", cert:pass?id:"", minutes:Math.round((MINUTES*60000-(endAt-Date.now()))/60000)});
   const done = document.getElementById("examDone"); done.hidden = false;
   if (pass) {
@@ -203,7 +205,7 @@ function finish(){
 <div class="regbox"><b>How to get the official certificate</b><ol><li>Press <b>Pay $20 and get my certificate</b> and pay the registration fee by card (Visa, Mastercard).</li><li>You return to this site automatically, and your certificate number is entered in the official register within a minute.</li><li>Then you can print or save the official certificate as a PDF without the watermark.</li><li>Employers can then check it at qhseexpert.com/verify.</li></ol></div>
 <p class="muted" style="margin-top:14px">Proud of your result? <a class="btn n" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent("https://qhseexpert.com/training/__SLUG__/?utm_source=linkedin&utm_medium=share&utm_campaign=certificate")}">Share on LinkedIn</a></p>
 <p class="muted">Optional: if the course was useful, you can leave an honest review of QHSE Expert on Google. <a class="btn n" target="_blank" rel="noopener" href="https://g.page/r/Cd93jQO4P0jpEBI/review">Leave a Google review</a></p>
-<p><a class="btn" id="payCert" href="https://buy.polar.sh/polar_cl_46Za8Eol7ecvgJxLEeXof999wjyDd2Zb5kFiA0l0bol?customer_email=${encodeURIComponent(mail)}" target="_blank" rel="noopener" data-cert="${esc(JSON.stringify({id,name,company:comp,email:mail,course:'__TITLE__',code:'__CODE__',date,score:pct+'%'}))}" onclick="return qePay(this,event)">Pay $20 and get my certificate</a></p>
+<p><a class="btn" id="payCert" href="#pay" target="_blank" rel="noopener" data-cert="${esc(JSON.stringify({id,name,company:comp,email:mail,course:'__TITLE__',code:'__CODE__',date,score:pct+'%'}))}" onclick="return qePay(this,event)">Pay $20 and get my certificate</a></p>
 <div id="certwrap" class="unreg" oncontextmenu="return false">${QECert.html({course:"__TITLE__",code:"__CODE__",name,company:comp,pct:pct+"%",date,id,registered:false,lang:"__LANG__"})}</div>
 <p class="muted">This certificate confirms completion of a QHSE Expert awareness course. It is not an accredited qualification. It is valid only after paid registration; registered numbers can be checked at qhseexpert.com/verify. It does not replace training, licences or permits required by law. The fee is paid under the <a href="/terms/training/">Training Terms</a> you accepted before the exam.</p>`;
   } else {
@@ -212,6 +214,7 @@ function finish(){
   done.scrollIntoView({behavior: "smooth"});
 }
 </script>
+<script src="/assets/exam-server.js?v=1"></script>
 <script src="/assets/exam-steps.js?v=2" defer></script>
 <script src="/assets/course-live.js?v=3" defer></script>
 </body>

@@ -71,3 +71,7 @@ Text limits so slides do not overflow: title ≤ 70 characters, bullet ≤ 90, c
 - Do not put Vugar Hasanov's name on a course until he has approved it.
 - Courses are "Certificate of Completion" courses. Never claim accreditation, licensing or equivalence to NEBOSH, IOSH, OSHA cards or lead auditor certification.
 - Course pages carry `noindex` (from the page template) while the status is not `Approved`.
+
+## Exam
+
+The question banks are bundled into the certificate Worker (worker/src/banks.js) and marked there; the pages hold no answers. After adding a course or a translation run `python3 -I tools/course/patch/banks.py`. Pushing to main redeploys the Worker. Test with `node worker/test/exam.test.mjs`.

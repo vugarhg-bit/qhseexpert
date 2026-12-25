@@ -5,7 +5,7 @@
     var a = e.target && e.target.closest && e.target.closest("a[href]");
     if (!a) return;
     var h = a.getAttribute("href") || "", type = "";
-    if (h.indexOf("buy.polar.sh") > -1 || h.indexOf("polar.sh/checkout") > -1) type = "buy";
+    if (a.id === "payCert" || h.indexOf("buy.polar.sh") > -1 || h.indexOf("polar.sh/checkout") > -1) type = "buy";
     else if (h.indexOf("wa.me/") > -1 || h.indexOf("api.whatsapp.com") > -1) type = "whatsapp";
     else if (h.indexOf("mailto:info@qhseexpert.com") === 0) type = "order-mail";
     if (!type) return;

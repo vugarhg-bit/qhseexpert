@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Apply content patches to training/src/*.json and inject slides and exam into the built pages in place.
+"""Apply content patches to training/src/*.json and inject slides into the built pages (the exam bank is bundled into worker/src/banks.js) in place.
 q-<lang>.txt:      '# slug' then 'N j new text'  (question N, wrong option j replaced)
 x-<lang>.txt:      '# slug' then 'N j + suffix'  (wrong option j lengthened, after q-<lang>.txt)
 n-<lang>.txt:      '# slug' then 'part | question | right | wrong | wrong | wrong | why'
@@ -71,8 +71,6 @@ def main():
             data['slides'] = [re.sub(r'<aside>.*?</aside>', '', B.slide(s, i), flags=re.S) for i, s in enumerate(c['slides'])]
             data['notes'] = [s.get('notes', '') for s in c['slides']]; data['titles'] = [s['title'] for s in c['slides']]
             h = h[:m.start(1)] + json.dumps(data) + h[m.end(1):]
-            b64 = base64.b64encode(json.dumps(c['questions']).encode()).decode()
-            h, k = re.subn(r'(const QB = JSON\.parse\(decodeURIComponent\(escape\(atob\(")[^"]+', lambda m: m.group(1) + b64, h); assert k == 1
             page.write_text(h, encoding='utf-8')
     print('\n'.join(problems) or 'patches applied')
 
