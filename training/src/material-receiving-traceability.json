@@ -97,7 +97,7 @@
    "layout": "statement",
    "title": "Wrong material discovered after welding costs many times more than at receiving",
    "sub": "Receiving inspection is the first control point: it stops nonconforming material before value is added.",
-   "notes": "A wrong plate rejected at the gate costs a phone call. The same plate found after welding costs cutting, rework, testing and delay."
+   "notes": "A wrong plate rejected at the gate costs a phone call. The same plate found after welding costs cutting, rework, testing and delay.\n\nA wrong plate rejected at the gate costs a return delivery; the same plate found inside a finished frame costs cutting, welding, testing and delay."
   },
   {
    "id": "c2",
@@ -121,7 +121,7 @@
      "No damage, corrosion or contamination"
     ]
    ],
-   "notes": "Receiving answers four questions: is it what we ordered, is it proven, can we identify it and is it undamaged?"
+   "notes": "Receiving answers four questions: is it what we ordered, is it proven, can we identify it and is it undamaged?\n\nAll three must be true. Good material without identity is as unusable as identified material of the wrong grade."
   },
   {
    "id": "s3",
@@ -145,7 +145,7 @@
      "Mark accepted material and move it to stock"
     ]
    ],
-   "notes": "The steps are prepare, check, decide and release. Preparing means having the order at hand before the truck arrives."
+   "notes": "The steps are prepare, check, decide and release. Preparing means having the order at hand before the truck arrives.\n\nUnload into a waiting area first; material that goes straight to the shop is rarely checked afterwards."
   },
   {
    "id": "b4",
@@ -158,7 +158,7 @@
     "Production: uses only released material",
     "Technical: decides on deviations and concessions"
    ],
-   "notes": "Each role has its part. A storekeeper may count and protect, but accepting a certificate needs someone who can read it."
+   "notes": "Each role has its part. A storekeeper may count and protect, but accepting a certificate needs someone who can read it.\n\nThe store keeper must have the right to say \"not released yet\", even when production is waiting."
   },
   {
    "id": "b5",
@@ -171,7 +171,7 @@
     "Damaged, corroded or wet material",
     "Mixed stock where grades cannot be told apart"
    ],
-   "notes": "These failures pass unnoticed when receiving means only signing the delivery note."
+   "notes": "These failures pass unnoticed when receiving means only signing the delivery note.\n\nKeep a note of which supplier and which failure; the pattern shows where to be stricter."
   },
   {
    "id": "c6",
@@ -195,7 +195,7 @@
      "Documents, marking, testing and delivery"
     ]
    ],
-   "notes": "Requirements come from several documents. When they differ, ask for a decision instead of choosing the easier one."
+   "notes": "Requirements come from several documents. When they differ, ask for a decision instead of choosing the easier one.\n\nIf the order does not ask for something, the supplier will rarely provide it later. Write requirements into the order."
   },
   {
    "id": "t7",
@@ -231,7 +231,7 @@
      "Date, place, packing"
     ]
    ],
-   "notes": "A complete order line is the basis of the check: grade, size, quantity, certificate type and marking."
+   "notes": "A complete order line is the basis of the check: grade, size, quantity, certificate type and marking.\n\nState the certificate type and marking requirements clearly, in the same line as the grade."
   },
   {
    "id": "check1",
@@ -270,7 +270,7 @@
      "Declarations, safety data, conformity documents"
     ]
    ],
-   "notes": "Each document has a different job. A delivery note says what was shipped; only an inspection document reports test results."
+   "notes": "Each document has a different job. A delivery note says what was shipped; only an inspection document reports test results.\n\nKeep the originals together and give copies to the shop, so that nothing is lost on the floor."
   },
   {
    "id": "t9",
@@ -303,7 +303,7 @@
      "3.1 content plus validation by the purchaser's or an independent inspector"
     ]
    ],
-   "notes": "EN 10204 defines document types. 2.1 and 2.2 are manufacturer statements based on non-specific inspection. 3.1 and 3.2 report tests on the delivered material.\n\nType 3.2 is also validated by an independent or purchaser's representative."
+   "notes": "EN 10204 defines document types. 2.1 and 2.2 are manufacturer statements based on non-specific inspection. 3.1 and 3.2 report tests on the delivered material.\n\nType 3.2 is also validated by an independent or purchaser's representative.\n\nA 2.1 or 2.2 document is not a substitute for 3.1 when the order asks for 3.1."
   },
   {
    "id": "b10",
@@ -316,7 +316,7 @@
     "Types 3.1 and 3.2 come from specific inspection",
     "Choose the type according to the risk and requirement"
    ],
-   "notes": "Specific means the tested products are the ones you receive or their lot. That is why critical material usually needs 3.1 or 3.2."
+   "notes": "Specific means the tested products are the ones you receive or their lot. That is why critical material usually needs 3.1 or 3.2.\n\nAsk yourself: were these values measured on my steel? Only specific inspection can answer yes."
   },
   {
    "id": "c11",
@@ -340,7 +340,7 @@
      "Compliance with the order, authorised signature"
     ]
    ],
-   "notes": "A 3.1 certificate links the manufacturer, the heat number, the chemistry, the mechanical results and a signed statement."
+   "notes": "A 3.1 certificate links the manufacturer, the heat number, the chemistry, the mechanical results and a signed statement.\n\nFind the heat number on the certificate first; everything else is useless if it is not your heat."
   },
   {
    "id": "b12",
@@ -353,7 +353,7 @@
     "Delivery condition and dimensions are consistent",
     "Signature and stamp of the manufacturer's authorised person"
    ],
-   "notes": "Check line by line. The heat number on the paper must be found on the steel.\n\nCompare values with the limits of the standard, not only with a \"passed\" stamp."
+   "notes": "Check line by line. The heat number on the paper must be found on the steel.\n\nCompare values with the limits of the standard, not only with a \"passed\" stamp.\n\nCompare values against the limits of the standard yourself; a signed certificate can still show a value out of range."
   },
   {
    "id": "c13",
@@ -377,7 +377,7 @@
      "Values required by the standard are absent"
     ]
    ],
-   "notes": "Altered text, mismatched numbers or an untraceable copy are warnings. Do not accept; verify with the source."
+   "notes": "Altered text, mismatched numbers or an untraceable copy are warnings. Do not accept; verify with the source.\n\nDo not accuse anyone; hold the material and ask the manufacturer to confirm the certificate."
   },
   {
    "id": "b14",
@@ -390,7 +390,7 @@
     "Store electronic copies as controlled records",
     "Check that the certificate matches the physical lot"
    ],
-   "notes": "Electronic certificates are normal. Make sure you can show where they came from and that they are not changed."
+   "notes": "Electronic certificates are normal. Make sure you can show where they came from and that they are not changed.\n\nA file that anyone can edit is weak evidence; keep it as received, with the message it came in."
   },
   {
    "id": "check2",
@@ -429,7 +429,7 @@
      "Surface and condition"
     ]
    ],
-   "notes": "Compare, identify, measure, inspect. Do it before the material disappears into stock."
+   "notes": "Compare, identify, measure, inspect. Do it before the material disappears into stock.\n\nPhotograph markings and damage at unloading; it settles later disputes with the carrier."
   },
   {
    "id": "c16",
@@ -453,7 +453,7 @@
      "Number of pieces or mass"
     ]
    ],
-   "notes": "Look for correct size, sound surface, readable marking and right count. Laminations or deep pitting may make a plate unusable."
+   "notes": "Look for correct size, sound surface, readable marking and right count. Laminations or deep pitting may make a plate unusable.\n\nMeasure thickness in from the edge and at more than one point."
   },
   {
    "id": "b17",
@@ -466,7 +466,7 @@
     "Torch and magnifier for surface inspection",
     "Hardness tester or PMI device where specified"
    ],
-   "notes": "Use suitable, verified tools. A damaged gauge gives false confidence."
+   "notes": "Use suitable, verified tools. A damaged gauge gives false confidence.\n\nCheck that the gauge is zeroed and calibrated before you use it to reject material."
   },
   {
    "id": "c18",
@@ -490,7 +490,7 @@
      "Reading, instrument and operator"
     ]
    ],
-   "notes": "PMI reads the alloy composition with a handheld instrument. It is used where mixing alloys would be dangerous.\n\nIt does not replace the certificate, and some elements, such as carbon, need a suitable method."
+   "notes": "PMI reads the alloy composition with a handheld instrument. It is used where mixing alloys would be dangerous.\n\nIt does not replace the certificate, and some elements, such as carbon, need a suitable method.\n\nPMI shows the alloying elements, not the mechanical strength, so it does not replace the certificate."
   },
   {
    "id": "b19",
@@ -503,7 +503,7 @@
     "Matching assemblies: bolt, nut and washer from the same system",
     "Condition: no rust, damage or wrong coating"
    ],
-   "notes": "Bolts, nuts and washers belong together as specified. Check property class, maker's mark and batch."
+   "notes": "Bolts, nuts and washers belong together as specified. Check property class, maker's mark and batch.\n\nLoose bolts poured into one bin lose their identity at once; keep them in the supplier's boxes."
   },
   {
    "id": "c20",
@@ -527,7 +527,7 @@
      "Within date where applicable"
     ]
    ],
-   "notes": "Welding consumables must be the type in the welding procedure, sealed and in date."
+   "notes": "Welding consumables must be the type in the welding procedure, sealed and in date.\n\nA damaged seal on low-hydrogen electrodes means moisture may have entered; treat them as the maker instructs."
   },
   {
    "id": "b21",
@@ -540,7 +540,7 @@
     "Store at the temperature given by the manufacturer",
     "Record the batch used on each job"
    ],
-   "notes": "Coatings and chemicals have expiry dates and storage limits. Record batches so that a failure can be traced."
+   "notes": "Coatings and chemicals have expiry dates and storage limits. Record batches so that a failure can be traced.\n\nUnload chemicals into their storage area directly and check compatibility before stacking."
   },
   {
    "id": "check3",
@@ -579,7 +579,7 @@
      "Grade identified by a colour system"
     ]
    ],
-   "notes": "Choose a marking method suited to the material. Some stamps or paints are not allowed on some surfaces or services."
+   "notes": "Choose a marking method suited to the material. Some stamps or paints are not allowed on some surfaces or services.\n\nUse paint and tags that will survive weather until the material is used."
   },
   {
    "id": "b23",
@@ -592,7 +592,7 @@
     "Offcuts keep their identification",
     "Never mark material without authority"
    ],
-   "notes": "Every piece must stay connected to its heat. Never mark from memory or guess."
+   "notes": "Every piece must stay connected to its heat. Never mark from memory or guess.\n\nIf a mark is about to disappear under cutting, grinding or paint, copy it first and record it."
   },
   {
    "id": "s24",
@@ -616,7 +616,7 @@
      "Second person checks the transfer"
     ]
    ],
-   "notes": "The golden moment is before cutting. Write the heat number on each new piece while the original mark is still there."
+   "notes": "The golden moment is before cutting. Write the heat number on each new piece while the original mark is still there.\n\nThe offcut is where identity is most often lost, so mark it before it leaves the table."
   },
   {
    "id": "c25",
@@ -640,7 +640,7 @@
      "Layout lets stock be found and moved safely"
     ]
    ],
-   "notes": "Good storage protects both material and identity. Carbon steel contamination can spoil stainless steel."
+   "notes": "Good storage protects both material and identity. Carbon steel contamination can spoil stainless steel.\n\nCarbon steel particles on stainless cause rust spots, so use separate racks and slings."
   },
   {
    "id": "b26",
@@ -653,7 +653,7 @@
     "Return unused material to storage and record",
     "Keep paints and chemicals in suitable, labelled areas"
    ],
-   "notes": "Damp electrodes can cause cracks. Follow the maker's storage and drying instructions."
+   "notes": "Damp electrodes can cause cracks. Follow the maker's storage and drying instructions.\n\nIssue only what can be used in the shift and take back the rest."
   },
   {
    "id": "c27",
@@ -677,7 +677,7 @@
      "Segregated and labelled"
     ]
    ],
-   "notes": "A visible status tells everyone what may be used. Unmarked means not released."
+   "notes": "A visible status tells everyone what may be used. Unmarked means not released.\n\nUse colours or separate areas so that anyone can see the status without reading papers."
   },
   {
    "id": "b28",
@@ -690,7 +690,7 @@
     "Return surplus with markings intact",
     "Report damage and loss immediately"
    ],
-   "notes": "Issue records show where each heat went. Returned offcuts need their marks intact."
+   "notes": "Issue records show where each heat went. Returned offcuts need their marks intact.\n\nWhen stock and register disagree, stop and find out why before issuing more."
   },
   {
    "id": "check4",
@@ -729,7 +729,7 @@
      "Find the origin and use of any item"
     ]
    ],
-   "notes": "Traceability lets you go from a finished part to its certificate and from a heat to all parts made from it."
+   "notes": "Traceability lets you go from a finished part to its certificate and from a heat to all parts made from it.\n\nThink of a chain: order, certificate, plate, cut piece, weld, inspection. One missing link breaks it."
   },
   {
    "id": "b30",
@@ -742,7 +742,7 @@
     "It is essential for CE marking and quality dossiers",
     "It builds customer confidence"
    ],
-   "notes": "If a batch turns out defective, traceability limits the problem to the parts concerned instead of the whole project."
+   "notes": "If a batch turns out defective, traceability limits the problem to the parts concerned instead of the whole project.\n\nWith good records only the affected parts are checked; without them everything is suspect."
   },
   {
    "id": "t31",
@@ -770,7 +770,7 @@
      "Components linked to the as-built record"
     ]
    ],
-   "notes": "The required level depends on contract and code. Know which applies before work starts, because it cannot be rebuilt later."
+   "notes": "The required level depends on contract and code. Know which applies before work starts, because it cannot be rebuilt later.\n\nThe contract decides the level; a higher level costs more and must be planned from the start."
   },
   {
    "id": "s32",
@@ -794,7 +794,7 @@
      "As-built records and dossier"
     ]
    ],
-   "notes": "Each step adds a link: receipt, cutting list, weld records, final dossier."
+   "notes": "Each step adds a link: receipt, cutting list, weld records, final dossier.\n\nEach hand-over is a place where the number can be dropped; check at every one."
   },
   {
    "id": "c33",
@@ -818,7 +818,7 @@
      "Reports linked to part and weld IDs"
     ]
    ],
-   "notes": "These records together form the chain. A missing link breaks it."
+   "notes": "These records together form the chain. A missing link breaks it.\n\nUse the same heat and part numbers in all records, without private abbreviations."
   },
   {
    "id": "b34",
@@ -831,7 +831,7 @@
     "Certificates not linked to the delivery",
     "Records filled in after the work"
    ],
-   "notes": "Breaks happen at handovers: offcuts, issues from store, substitutions. Watch those points."
+   "notes": "Breaks happen at handovers: offcuts, issues from store, substitutions. Watch those points.\n\nA substitution agreed by phone and not written down looks, at audit time, like an unauthorised one."
   },
   {
    "id": "b35",
@@ -844,7 +844,7 @@
     "Check that the grade and values match the drawing",
     "Find the weld records for that part"
    ],
-   "notes": "A spot check takes minutes. Pick a part and try to reach its certificate. Where you stop is your weak point."
+   "notes": "A spot check takes minutes. Pick a part and try to reach its certificate. Where you stop is your weak point.\n\nDo a few spot checks every month, choosing parts yourself rather than the ones offered."
   },
   {
    "id": "check5",
@@ -883,7 +883,7 @@
      "Verify action and record"
     ]
    ],
-   "notes": "Separate, record, decide, verify. The order protects against accidental use."
+   "notes": "Separate, record, decide, verify. The order protects against accidental use.\n\nPut the nonconforming item physically apart at once; paperwork can follow within the day."
   },
   {
    "id": "c37",
@@ -907,7 +907,7 @@
      "Material that cannot be used"
     ]
    ],
-   "notes": "Returning, testing or using with a concession are possible. A concession needs technical authority and often the client."
+   "notes": "Returning, testing or using with a concession are possible. A concession needs technical authority and often the client.\n\nExtra testing can prove properties but cannot create missing traceability to the manufacturer."
   },
   {
    "id": "b38",
@@ -920,7 +920,7 @@
     "Records decisions and reasons",
     "Informs the customer where the contract requires"
    ],
-   "notes": "A small review team considers safety, code and customer requirements together and writes down why."
+   "notes": "A small review team considers safety, code and customer requirements together and writes down why.\n\nThe board decides with evidence in front of it: certificate, measurements and the requirement."
   },
   {
    "id": "c39",
@@ -944,7 +944,7 @@
      "What was used where"
     ]
    ],
-   "notes": "Keep receiving reports, certificates, nonconformities and issue records for as long as contracts and law require."
+   "notes": "Keep receiving reports, certificates, nonconformities and issue records for as long as contracts and law require.\n\nFile by heat number as well as by delivery date, so a certificate is found quickly."
   },
   {
    "id": "t40",
@@ -980,7 +980,7 @@
      "Conformity statement as required"
     ]
    ],
-   "notes": "The dossier lets a customer follow any part. Build it during the job, not at the end."
+   "notes": "The dossier lets a customer follow any part. Build it during the job, not at the end.\n\nStart the matrix with the first delivery; building it at handover is slow and full of gaps."
   },
   {
    "id": "b41",
@@ -993,14 +993,14 @@
     "No separation of rejected material",
     "Storage that damages or mixes materials"
    ],
-   "notes": "Each of these findings can be prevented by a simple routine at the gate and at cutting."
+   "notes": "Each of these findings can be prevented by a simple routine at the gate and at cutting.\n\nWalk the yard looking for unmarked pieces; each one is a finding waiting to happen."
   },
   {
    "id": "m42",
    "layout": "statement",
    "title": "Good materials control is invisible when it works and very costly when it fails",
    "sub": "Check on arrival, identify, store, transfer markings and keep records so that every part tells its story.",
-   "notes": "Check on arrival, identify, store, transfer marks and record. Then every part can tell its story."
+   "notes": "Check on arrival, identify, store, transfer marks and record. Then every part can tell its story.\n\nA simple habit: no mark, no certificate, no release."
   },
   {
    "id": "check6",

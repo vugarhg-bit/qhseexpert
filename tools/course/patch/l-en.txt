@@ -722,58 +722,58 @@ cover|You study this course on your own. It shows how to check material when it 
 objectives|After the course you should be able to receive material step by step, read a certificate, mark and store correctly and trace a part back to its heat.
 agenda|The course follows the material: arrival, documents, physical checks, identification and storage, traceability in fabrication and handling of problems.
 p1|Receiving is where mistakes are cheapest to catch. This part explains why.
-m1|A wrong plate rejected at the gate costs a phone call. The same plate found after welding costs cutting, rework, testing and delay.
-c2|Receiving answers four questions: is it what we ordered, is it proven, can we identify it and is it undamaged?
-s3|The steps are prepare, check, decide and release. Preparing means having the order at hand before the truck arrives.
-b4|Each role has its part. A storekeeper may count and protect, but accepting a certificate needs someone who can read it.
-b5|These failures pass unnoticed when receiving means only signing the delivery note.
-c6|Requirements come from several documents. When they differ, ask for a decision instead of choosing the easier one.
-t7|A complete order line is the basis of the check: grade, size, quantity, certificate type and marking.
+m1|A wrong plate rejected at the gate costs a phone call. The same plate found after welding costs cutting, rework, testing and delay.//A wrong plate rejected at the gate costs a return delivery; the same plate found inside a finished frame costs cutting, welding, testing and delay.
+c2|Receiving answers four questions: is it what we ordered, is it proven, can we identify it and is it undamaged?//All three must be true. Good material without identity is as unusable as identified material of the wrong grade.
+s3|The steps are prepare, check, decide and release. Preparing means having the order at hand before the truck arrives.//Unload into a waiting area first; material that goes straight to the shop is rarely checked afterwards.
+b4|Each role has its part. A storekeeper may count and protect, but accepting a certificate needs someone who can read it.//The store keeper must have the right to say "not released yet", even when production is waiting.
+b5|These failures pass unnoticed when receiving means only signing the delivery note.//Keep a note of which supplier and which failure; the pattern shows where to be stricter.
+c6|Requirements come from several documents. When they differ, ask for a decision instead of choosing the easier one.//If the order does not ask for something, the supplier will rarely provide it later. Write requirements into the order.
+t7|A complete order line is the basis of the check: grade, size, quantity, certificate type and marking.//State the certificate type and marking requirements clearly, in the same line as the grade.
 check1|No work has been added yet, so returning the material loses little.
 p2|The certificate is the material's passport. This part teaches you to read it.
-c8|Each document has a different job. A delivery note says what was shipped; only an inspection document reports test results.
-t9|EN 10204 defines document types. 2.1 and 2.2 are manufacturer statements based on non-specific inspection. 3.1 and 3.2 report tests on the delivered material.//Type 3.2 is also validated by an independent or purchaser's representative.
-b10|Specific means the tested products are the ones you receive or their lot. That is why critical material usually needs 3.1 or 3.2.
-c11|A 3.1 certificate links the manufacturer, the heat number, the chemistry, the mechanical results and a signed statement.
-b12|Check line by line. The heat number on the paper must be found on the steel.//Compare values with the limits of the standard, not only with a "passed" stamp.
-c13|Altered text, mismatched numbers or an untraceable copy are warnings. Do not accept; verify with the source.
-b14|Electronic certificates are normal. Make sure you can show where they came from and that they are not changed.
+c8|Each document has a different job. A delivery note says what was shipped; only an inspection document reports test results.//Keep the originals together and give copies to the shop, so that nothing is lost on the floor.
+t9|EN 10204 defines document types. 2.1 and 2.2 are manufacturer statements based on non-specific inspection. 3.1 and 3.2 report tests on the delivered material.//Type 3.2 is also validated by an independent or purchaser's representative.//A 2.1 or 2.2 document is not a substitute for 3.1 when the order asks for 3.1.
+b10|Specific means the tested products are the ones you receive or their lot. That is why critical material usually needs 3.1 or 3.2.//Ask yourself: were these values measured on my steel? Only specific inspection can answer yes.
+c11|A 3.1 certificate links the manufacturer, the heat number, the chemistry, the mechanical results and a signed statement.//Find the heat number on the certificate first; everything else is useless if it is not your heat.
+b12|Check line by line. The heat number on the paper must be found on the steel.//Compare values with the limits of the standard, not only with a "passed" stamp.//Compare values against the limits of the standard yourself; a signed certificate can still show a value out of range.
+c13|Altered text, mismatched numbers or an untraceable copy are warnings. Do not accept; verify with the source.//Do not accuse anyone; hold the material and ask the manufacturer to confirm the certificate.
+b14|Electronic certificates are normal. Make sure you can show where they came from and that they are not changed.//A file that anyone can edit is weak evidence; keep it as received, with the message it came in.
 check2|Both report specific tests. The difference is the second validation in 3.2.
 p3|Documents alone do not prove what is on the truck. This part covers the physical check.
-s15|Compare, identify, measure, inspect. Do it before the material disappears into stock.
-c16|Look for correct size, sound surface, readable marking and right count. Laminations or deep pitting may make a plate unusable.
-b17|Use suitable, verified tools. A damaged gauge gives false confidence.
-c18|PMI reads the alloy composition with a handheld instrument. It is used where mixing alloys would be dangerous.//It does not replace the certificate, and some elements, such as carbon, need a suitable method.
-b19|Bolts, nuts and washers belong together as specified. Check property class, maker's mark and batch.
-c20|Welding consumables must be the type in the welding procedure, sealed and in date.
-b21|Coatings and chemicals have expiry dates and storage limits. Record batches so that a failure can be traced.
+s15|Compare, identify, measure, inspect. Do it before the material disappears into stock.//Photograph markings and damage at unloading; it settles later disputes with the carrier.
+c16|Look for correct size, sound surface, readable marking and right count. Laminations or deep pitting may make a plate unusable.//Measure thickness in from the edge and at more than one point.
+b17|Use suitable, verified tools. A damaged gauge gives false confidence.//Check that the gauge is zeroed and calibrated before you use it to reject material.
+c18|PMI reads the alloy composition with a handheld instrument. It is used where mixing alloys would be dangerous.//It does not replace the certificate, and some elements, such as carbon, need a suitable method.//PMI shows the alloying elements, not the mechanical strength, so it does not replace the certificate.
+b19|Bolts, nuts and washers belong together as specified. Check property class, maker's mark and batch.//Loose bolts poured into one bin lose their identity at once; keep them in the supplier's boxes.
+c20|Welding consumables must be the type in the welding procedure, sealed and in date.//A damaged seal on low-hydrogen electrodes means moisture may have entered; treat them as the maker instructs.
+b21|Coatings and chemicals have expiry dates and storage limits. Record batches so that a failure can be traced.//Unload chemicals into their storage area directly and check compatibility before stacking.
 check3|PMI is done when the specification or risk calls for it, typically for stainless and alloy steels.
 p4|Identity is easy to lose and hard to recover. This part shows how to keep it.
-c22|Choose a marking method suited to the material. Some stamps or paints are not allowed on some surfaces or services.
-b23|Every piece must stay connected to its heat. Never mark from memory or guess.
-s24|The golden moment is before cutting. Write the heat number on each new piece while the original mark is still there.
-c25|Good storage protects both material and identity. Carbon steel contamination can spoil stainless steel.
-b26|Damp electrodes can cause cracks. Follow the maker's storage and drying instructions.
-c27|A visible status tells everyone what may be used. Unmarked means not released.
-b28|Issue records show where each heat went. Returned offcuts need their marks intact.
+c22|Choose a marking method suited to the material. Some stamps or paints are not allowed on some surfaces or services.//Use paint and tags that will survive weather until the material is used.
+b23|Every piece must stay connected to its heat. Never mark from memory or guess.//If a mark is about to disappear under cutting, grinding or paint, copy it first and record it.
+s24|The golden moment is before cutting. Write the heat number on each new piece while the original mark is still there.//The offcut is where identity is most often lost, so mark it before it leaves the table.
+c25|Good storage protects both material and identity. Carbon steel contamination can spoil stainless steel.//Carbon steel particles on stainless cause rust spots, so use separate racks and slings.
+b26|Damp electrodes can cause cracks. Follow the maker's storage and drying instructions.//Issue only what can be used in the shift and take back the rest.
+c27|A visible status tells everyone what may be used. Unmarked means not released.//Use colours or separate areas so that anyone can see the status without reading papers.
+b28|Issue records show where each heat went. Returned offcuts need their marks intact.//When stock and register disagree, stop and find out why before issuing more.
 check4|Cutting can remove the only mark. After that the piece is just unknown steel.
 p5|Now the identity travels into fabrication.
-c29|Traceability lets you go from a finished part to its certificate and from a heat to all parts made from it.
-b30|If a batch turns out defective, traceability limits the problem to the parts concerned instead of the whole project.
-t31|The required level depends on contract and code. Know which applies before work starts, because it cannot be rebuilt later.
-s32|Each step adds a link: receipt, cutting list, weld records, final dossier.
-c33|These records together form the chain. A missing link breaks it.
-b34|Breaks happen at handovers: offcuts, issues from store, substitutions. Watch those points.
-b35|A spot check takes minutes. Pick a part and try to reach its certificate. Where you stop is your weak point.
+c29|Traceability lets you go from a finished part to its certificate and from a heat to all parts made from it.//Think of a chain: order, certificate, plate, cut piece, weld, inspection. One missing link breaks it.
+b30|If a batch turns out defective, traceability limits the problem to the parts concerned instead of the whole project.//With good records only the affected parts are checked; without them everything is suspect.
+t31|The required level depends on contract and code. Know which applies before work starts, because it cannot be rebuilt later.//The contract decides the level; a higher level costs more and must be planned from the start.
+s32|Each step adds a link: receipt, cutting list, weld records, final dossier.//Each hand-over is a place where the number can be dropped; check at every one.
+c33|These records together form the chain. A missing link breaks it.//Use the same heat and part numbers in all records, without private abbreviations.
+b34|Breaks happen at handovers: offcuts, issues from store, substitutions. Watch those points.//A substitution agreed by phone and not written down looks, at audit time, like an unauthorised one.
+b35|A spot check takes minutes. Pick a part and try to reach its certificate. Where you stop is your weak point.//Do a few spot checks every month, choosing parts yourself rather than the ones offered.
 check5|No mark means no proof. Hold the part and investigate; do not invent a number.
 p6|When something is wrong, control and records matter most.
-s36|Separate, record, decide, verify. The order protects against accidental use.
-c37|Returning, testing or using with a concession are possible. A concession needs technical authority and often the client.
-b38|A small review team considers safety, code and customer requirements together and writes down why.
-c39|Keep receiving reports, certificates, nonconformities and issue records for as long as contracts and law require.
-t40|The dossier lets a customer follow any part. Build it during the job, not at the end.
-b41|Each of these findings can be prevented by a simple routine at the gate and at cutting.
-m42|Check on arrival, identify, store, transfer marks and record. Then every part can tell its story.
+s36|Separate, record, decide, verify. The order protects against accidental use.//Put the nonconforming item physically apart at once; paperwork can follow within the day.
+c37|Returning, testing or using with a concession are possible. A concession needs technical authority and often the client.//Extra testing can prove properties but cannot create missing traceability to the manufacturer.
+b38|A small review team considers safety, code and customer requirements together and writes down why.//The board decides with evidence in front of it: certificate, measurements and the requirement.
+c39|Keep receiving reports, certificates, nonconformities and issue records for as long as contracts and law require.//File by heat number as well as by delivery date, so a certificate is found quickly.
+t40|The dossier lets a customer follow any part. Build it during the job, not at the end.//Start the matrix with the first delivery; building it at handover is slow and full of gaps.
+b41|Each of these findings can be prevented by a simple routine at the gate and at cutting.//Walk the yard looking for unmarked pieces; each one is a finding waiting to happen.
+m42|Check on arrival, identify, store, transfer marks and record. Then every part can tell its story.//A simple habit: no mark, no certificate, no release.
 check6|Only those with defined authority may accept a deviation, with customer approval where required.
 deep-1|Traceability pays off on the bad day: it finds affected parts and proves the rest are sound.
 deep-2|An unmarked offcut looks useful, but nobody can prove its grade. Identify it by test or do not use it.
@@ -789,57 +789,57 @@ cover|You study this course on your own. It shows how to check structural boltin
 objectives|After the course you should be able to tell the two kinds of connection apart, check the components, follow a tightening method and record the result.
 agenda|The course follows a bolt through its life: design intent, components, storage, assembly, tightening and inspection.
 p1|A bolt looks simple, yet the strength of a joint depends on small details. This part explains the basics.
-m1|A correct bolt can fail to do its job if it was stored wet, mixed with other parts or never finally tightened. Control covers the whole chain.
-c2|Bolting lets steel be joined quickly on site without welding, and the joint can be seen and checked.
-c3|A non-preloaded joint works mainly by the bolt bearing on the hole. A preloaded joint is squeezed by controlled tension, so the plates grip each other.//Which one is required comes from the design, not from habit.
-b4|Preload keeps plates from slipping, reduces the stress cycles in the bolt and helps the nut stay in place.
-t5|Each standard covers part of the job: execution, preloadable assemblies and others. The project specification says which apply.
-b6|The designer decides what is needed, the fabricator or erector does it and the inspector verifies. An inspector does not change the design on site.
-b7|Before looking at a joint, have the drawing, the class, the method and the certificates. Without them you have nothing to compare with.
+m1|A correct bolt can fail to do its job if it was stored wet, mixed with other parts or never finally tightened. Control covers the whole chain.//A joint with perfect bolts can still fail if the last step is skipped: nobody sees the difference between a loose and a tight bolt by eye.
+c2|Bolting lets steel be joined quickly on site without welding, and the joint can be seen and checked.//Because bolts can be checked and replaced, inspection matters: the check is possible, so it is expected.
+c3|A non-preloaded joint works mainly by the bolt bearing on the hole. A preloaded joint is squeezed by controlled tension, so the plates grip each other.//Which one is required comes from the design, not from habit.//The drawing states the type. Treating a preloaded joint as an ordinary one is a serious error.
+b4|Preload keeps plates from slipping, reduces the stress cycles in the bolt and helps the nut stay in place.//Preload clamps the plates so hard that friction and contact carry the load instead of the bolt moving in its hole.
+t5|Each standard covers part of the job: execution, preloadable assemblies and others. The project specification says which apply.//Check which edition your project names before quoting a value from a standard.
+b6|The designer decides what is needed, the fabricator or erector does it and the inspector verifies. An inspector does not change the design on site.//If the site cannot achieve what the design asks, the designer must decide; the crew does not change the method alone.
+b7|Before looking at a joint, have the drawing, the class, the method and the certificates. Without them you have nothing to compare with.//Have these at the joint, not only in the office, so the crew can check values when they need them.
 check1|Think of friction: clamped plates resist sliding and the bolt feels less change in load.
 p2|Components must match each other. This part shows how to read them.
-c8|Bolt, nut and washer are designed to work as a set. Mixing sets changes how they behave.
-b9|In class 8.8, the first figure relates to tensile strength and the second to the ratio of yield to tensile strength. A higher class is stronger but not automatically better.
-c10|Marks show maker and class. An unmarked part cannot be verified and should not be used in structural joints.
-b11|HR, HV and HRC are different preloading systems with their own geometry and method. Do not combine their parts.
-c12|The manufacturer declares conformity and gives lot numbers and test data. Keep the link between lot and joint.
-b13|The k-class tells how reliably torque turns into tension. It decides which tightening methods can be used.
+c8|Bolt, nut and washer are designed to work as a set. Mixing sets changes how they behave.//Swapping one washer or nut from another set changes how the assembly behaves when tightened.
+b9|In class 8.8, the first figure relates to tensile strength and the second to the ratio of yield to tensile strength. A higher class is stronger but not automatically better.//Example: in 8.8 the bolt has about 800 MPa tensile strength and a yield ratio of 0.8.
+c10|Marks show maker and class. An unmarked part cannot be verified and should not be used in structural joints.//An unmarked bolt or nut is unidentified material: do not fit it, however good it looks.
+b11|HR, HV and HRC are different preloading systems with their own geometry and method. Do not combine their parts.//Do not mix HR and HV parts in one assembly, although they can look alike.
+c12|The manufacturer declares conformity and gives lot numbers and test data. Keep the link between lot and joint.//Match the lot number on the box with the certificate before the box is opened on site.
+b13|The k-class tells how reliably torque turns into tension. It decides which tightening methods can be used.//The same torque can give very different tension if friction changes, which is why the k-class and value come with the batch.
 check2|The assembly is tested as a set. A different nut or batch may give a different tension for the same torque.
 p3|Bolts can be spoiled before they reach the joint. This part is about storage.
-m14|Rust and lost lubricant raise friction, so more of the torque is wasted and less tension results, although the wrench clicks as usual.
-b15|Keep packages closed, dry and labelled so that lots stay separate.
-c16|Look at surface, threads and lubrication. Do not wash or oil preloading assemblies yourself; it changes their behaviour.
-b17|Take out only what will be fitted during the shift and return the rest to shelter.
-b18|A fully preloaded bolt may have stretched. Replace it unless the applicable rules clearly allow reuse.
-c19|Check documents, components and tools before the first bolt goes in. A wrong tool setting repeats on every joint.
-b20|These are everyday mistakes. Each one breaks either identity or friction.
+m14|Rust and lost lubricant raise friction, so more of the torque is wasted and less tension results, although the wrench clicks as usual.//Washing off the oil or adding grease both change the friction and make the calculated torque wrong.
+b15|Keep packages closed, dry and labelled so that lots stay separate.//A closed, labelled container per lot is the simplest way to keep traceability to the joint.
+c16|Look at surface, threads and lubrication. Do not wash or oil preloading assemblies yourself; it changes their behaviour.//A nut that will not run freely by hand is a sign of damage or contamination; set it aside.
+b17|Take out only what will be fitted during the shift and return the rest to shelter.//Open one container at a time and close it at breaks and at the end of the shift.
+b18|A fully preloaded bolt may have stretched. Replace it unless the applicable rules clearly allow reuse.//A bolt that has been preloaded may have stretched; you cannot see this, so replace it.
+c19|Check documents, components and tools before the first bolt goes in. A wrong tool setting repeats on every joint.//Stop before assembly if any item is missing; finding it out after tightening means replacing bolts.
+b20|These are everyday mistakes. Each one breaks either identity or friction.//Each of these breaks either friction or traceability, the two things a preloaded joint depends on.
 check3|Washing removes the supplied lubricant. The declared k-class then no longer applies.
 p4|Good tightening starts with good fit-up. This part covers assembly.
-s21|First prepare and insert, then snug to bring plates together, and only then apply the final method.
-c22|Holes should line up without force. Burrs and gaps keep plates apart and the preload is lost in closing them.
-b23|Washer position and orientation are part of the system. A washer placed wrongly can damage the surface and disturb the tightening.
-b24|In a slip-resistant joint the surfaces carry the load. Paint, oil or the wrong treatment reduces the grip the design relies on.
-b25|Tighten from the stiffest part outwards, in stages, because tightening one bolt can relax its neighbour.
-c26|Use the tool meant for the step. An impact wrench is not a measuring tool. Calibrated wrenches need valid records.
+s21|First prepare and insert, then snug to bring plates together, and only then apply the final method.//Bring the whole joint to snug before final tightening, so that one bolt does not take up the gap alone.
+c22|Holes should line up without force. Burrs and gaps keep plates apart and the preload is lost in closing them.//Forcing a bolt through misaligned holes damages the thread; correct the holes by an approved method.
+b23|Washer position and orientation are part of the system. A washer placed wrongly can damage the surface and disturb the tightening.//A washer fitted the wrong way round can let the bolt head bite into it and give a false torque.
+b24|In a slip-resistant joint the surfaces carry the load. Paint, oil or the wrong treatment reduces the grip the design relies on.//Painting a friction surface "for protection" can remove the slip resistance the design relies on.
+b25|Tighten from the stiffest part outwards, in stages, because tightening one bolt can relax its neighbour.//Tightening later bolts can relax earlier ones, so go round again as the method requires.
+c26|Use the tool meant for the step. An impact wrench is not a measuring tool. Calibrated wrenches need valid records.//Check the wrench calibration date before the shift and after a drop.
 check4|If plates are not in contact, final tightening is spent on pulling them together and the preload is uneven.
 p5|There are several accepted ways to reach the required preload. This part explains them.
-t27|Each method has its own principle and checks. The project and the assembly decide which may be used.
-c28|The torque method sets a calculated torque. It is simple but sensitive to friction, so condition of bolts matters greatly.
-c29|The combined method seats the joint with a torque and then adds a set angle of turn, which depends less on friction.
-c30|In the HRC method a spline shears off at the set torque. A sheared spline is visible, but the plates must still be in contact.
-c31|A direct tension indicator washer flattens as tension rises. A feeler gauge checks the gap as instructed.
-b32|Write the chosen method into a method statement with tool settings and checks, and make sure the crew knows it.
-b33|Feel is not a measurement. Mixing methods or guessing settings gives unknown preload.
+t27|Each method has its own principle and checks. The project and the assembly decide which may be used.//The specification may allow only some of these; confirm before buying tools.
+c28|The torque method sets a calculated torque. It is simple but sensitive to friction, so condition of bolts matters greatly.//Because friction varies, keep assemblies clean and from one lot, and verify on a sample if required.
+c29|The combined method seats the joint with a torque and then adds a set angle of turn, which depends less on friction.//Draw a line across nut and bolt end after the first stage: it shows the angle turned afterwards.
+c30|In the HRC method a spline shears off at the set torque. A sheared spline is visible, but the plates must still be in contact.//Snug the whole joint first; shearing splines bolt by bolt on an open joint gives uneven tension.
+c31|A direct tension indicator washer flattens as tension rises. A feeler gauge checks the gap as instructed.//Place the indicator where the standard says and do not let the part under it turn.
+b32|Write the chosen method into a method statement with tool settings and checks, and make sure the crew knows it.//A short trial with the real bolts and tool finds problems before hundreds of joints are done.
+b33|Feel is not a measurement. Mixing methods or guessing settings gives unknown preload.//An impact wrench feels powerful but gives no controlled tension.
 check5|Torque, combined, HRC and DTI. Each must be matched to suitable assemblies.
 p6|Finally, verify and record.
-s34|Inspection happens before, during and after. Much cannot be judged from a finished joint, so watching the work matters.
-b35|Count, identify and look: all bolts, correct parts, proper thread projection and marks showing tightening.
-b36|A check torque is done only as the procedure describes. Turning bolts carelessly can change the preload.
-c37|Missing or wrong parts and lack of tightening evidence are the typical findings.
-b38|Correct the joint, check it again and ask how it happened so that other joints can be checked too.
-t39|The record links a joint to its parts, method, tool and person. That is what proves it later.
-c40|Keep certificates, the method, calibration and joint records for as long as the contract requires.
-m41|Trust is not evidence. A mark, a record and a measurement are.
+s34|Inspection happens before, during and after. Much cannot be judged from a finished joint, so watching the work matters.//Watching the crew tighten a few joints tells more than looking only at finished ones.
+b35|Count, identify and look: all bolts, correct parts, proper thread projection and marks showing tightening.//Marks prove only that someone marked the bolt; combine them with witnessing and records.
+b36|A check torque is done only as the procedure describes. Turning bolts carelessly can change the preload.//A check torque read on a settled bolt differs from the tightening value; follow the stated inspection procedure.
+c37|Missing or wrong parts and lack of tightening evidence are the typical findings.//When you find one defect, look at the neighbouring joints done by the same crew and lot.
+b38|Correct the joint, check it again and ask how it happened so that other joints can be checked too.//Record which bolts were replaced, so the new lot is traceable too.
+t39|The record links a joint to its parts, method, tool and person. That is what proves it later.//One line per joint is enough if it names lot, method, tool and result.
+c40|Keep certificates, the method, calibration and joint records for as long as the contract requires.//Years later these records show that the joint was built as designed.
+m41|Trust is not evidence. A mark, a record and a measurement are.//Ask yourself at each joint: could I prove this to someone who was not here?
 check6|Do not assume they are tight. Raise a nonconformity and have them verified by the approved procedure.
 deep-1|The bolt is stretched like a stiff spring and squeezes the plates. If that squeeze is lost, the joint no longer works as designed.
 deep-2|Rust changes friction, so the same torque gives less tension. Set the bolts aside and get a technical decision.
@@ -855,58 +855,58 @@ cover|You study this course on your own. It shows how to inspect a protective co
 objectives|After the course you should be able to check surface preparation, weather conditions, application and film thickness, and record hold points.
 agenda|The course follows the job: why coatings, preparation, conditions, application, defects and records.
 p1|Coatings slow corrosion. This part explains how and what documents control the work.
-m1|Once paint covers a poor surface, the problem is hidden until it fails. Most of the inspector's value lies before and during application.
-c2|Rust needs oxygen, moisture and steel. Salts make it faster. A coating tries to keep them apart.
-c3|A coating can block water, slow the reaction with pigments or, with zinc, corrode in place of the steel.
-t4|Each layer has a job. Skipping one or changing its thickness weakens the whole system.
+m1|Once paint covers a poor surface, the problem is hidden until it fails. Most of the inspector's value lies before and during application.//A good paint on a dirty or damp surface can peel within months; an ordinary paint on a well prepared surface can last for years.
+c2|Rust needs oxygen, moisture and steel. Salts make it faster. A coating tries to keep them apart.//Remove any one of water or oxygen and rusting almost stops. A paint film tries to keep both away from the steel.
+c3|A coating can block water, slow the reaction with pigments or, with zinc, corrode in place of the steel.//Zinc protects even where the film is slightly scratched, because it corrodes first. A pure barrier coat cannot do that.
+t4|Each layer has a job. Skipping one or changing its thickness weakens the whole system.//Different colours for each coat help the inspector and the painter see missed areas at once.
 b5|ISO 12944 classifies environments and helps select systems. A harsher environment needs more protection.
-c6|Keep the specification and product data sheets at hand. The specification says what is required; the data sheet how that product must be used.
-b7|The contractor controls its own work, the inspector verifies at agreed points and the supplier advises.
+c6|Keep the specification and product data sheets at hand. The specification says what is required; the data sheet how that product must be used.//Where the specification and the data sheet differ, raise a query before painting; do not choose the easier one.
+b7|The contractor controls its own work, the inspector verifies at agreed points and the supplier advises.//The contractor's own checks do not replace the inspector, and the inspector does not replace the contractor's care.
 check1|Paint sticks to what is there. On oil, salt or loose rust it sticks to the dirt, not the steel.
 p2|Preparation gives the coating its grip. This part shows what to check.
-c8|Grease is removed before blasting, otherwise it is spread into the surface. Sharp edges and defects are dealt with too.
-t9|ISO 8501-1 grades describe how clean blasted steel looks. Compare with the reference pictures under good light.
-b10|Rust grades A to D describe the steel before cleaning. Heavily pitted steel needs more care.
-c11|Clean abrasive and dry, oil-free air matter. Contaminated air puts back what blasting removed.
-c12|Profile is the roughness that anchors the paint. Too little and it lets go, too much and peaks stick through the film.
-b13|A surface can look clean and still carry dust or invisible salt. Test as the specification says.
-s14|Inspect, test and record before release. After priming the evidence is covered.
+c8|Grease is removed before blasting, otherwise it is spread into the surface. Sharp edges and defects are dealt with too.//Do degreasing before blasting: blasting spreads oil into the surface instead of removing it.
+t9|ISO 8501-1 grades describe how clean blasted steel looks. Compare with the reference pictures under good light.//Compare the surface with the photographs in the standard under good light; do not rely on memory.
+b10|Rust grades A to D describe the steel before cleaning. Heavily pitted steel needs more care.//Pitted steel (grade D) may need more work and more paint, so note it before pricing and planning.
+c11|Clean abrasive and dry, oil-free air matter. Contaminated air puts back what blasting removed.//A simple test: blow the air onto a clean white cloth; marks show oil or water in the compressed air.
+c12|Profile is the roughness that anchors the paint. Too little and it lets go, too much and peaks stick through the film.//Measure profile on several places, especially where the blaster had difficult access.
+b13|A surface can look clean and still carry dust or invisible salt. Test as the specification says.//Salts are invisible and pull moisture through the film, causing blisters later, so test them where the specification asks.
+s14|Inspect, test and record before release. After priming the evidence is covered.//Paint soon after release: clean steel starts to rust again, faster in humid air.
 check2|Very thorough blast cleaning: only slight traces of staining may remain.
 p3|Weather decides whether painting may happen. This part explains how to check it.
-c15|Measure air temperature, humidity and steel temperature where the work is, not in the office.
-s16|The dew point is the temperature at which water condenses. Compare the steel temperature with it.
-b17|A film of water may be invisible. Paint over it traps moisture underneath.
-c18|Wind, sun and rain also affect the result. Conditions change during the day, so measure again.
-t19|The values in the form are filled from real readings with time. An empty or copied column proves nothing.
-b20|Use verified instruments and let them settle before reading.
-b21|Tanks and closed rooms need ventilation for people and for curing. Solvent vapour can explode and suffocate; follow permit rules.
+c15|Measure air temperature, humidity and steel temperature where the work is, not in the office.//Measure at the steel being painted, not in the office or at the gate; conditions differ within one site.
+s16|The dew point is the temperature at which water condenses. Compare the steel temperature with it.//Example: dew point 14 °C and steel 16 °C gives only 2 °C margin. Where 3 °C is required, do not paint.
+b17|A film of water may be invisible. Paint over it traps moisture underneath.//Steel warms and cools more slowly than air, so early mornings are a typical time for condensation.
+c18|Wind, sun and rain also affect the result. Conditions change during the day, so measure again.//Repeat the readings during the shift; weather that was fine at 8:00 may not be at 15:00.
+t19|The values in the form are filled from real readings with time. An empty or copied column proves nothing.//Readings written at the time, with initials, are evidence; values filled in later are not.
+b20|Use verified instruments and let them settle before reading.//Let instruments adjust to site temperature before reading, especially after an air-conditioned car.
+b21|Tanks and closed rooms need ventilation for people and for curing. Solvent vapour can explode and suffocate; follow permit rules.//Solvent vapour is heavier than air and collects at the bottom, so extract from low points and test the air.
 check3|The usual rule is at least 3 °C above the dew point, unless the specification says otherwise.
 p4|Now the paint goes on. This part covers checking it.
-s22|Verify product, batch and date, mix as instructed and check equipment before the first stroke.
-c23|Method affects thickness and coverage. Edges and welds often need brush stripe coats.
-b24|Two-part paints start reacting when mixed. After the pot life, thinning does not rescue them.
-c25|Wet film thickness is checked while the paint can still be corrected. It relates to dry thickness through the solids content.
-c26|Dry film thickness is the accepted result. Use a calibrated gauge as the method describes.
-b27|Take enough readings in the required places. One good reading does not show the whole area.
-s28|Recoat too early and solvent is trapped; too late and the next coat may not bond.
+s22|Verify product, batch and date, mix as instructed and check equipment before the first stroke.//Write down the batch numbers before the tins are thrown away.
+c23|Method affects thickness and coverage. Edges and welds often need brush stripe coats.//Spray is fast but struggles to reach behind stiffeners; a stripe coat by brush covers those places.
+b24|Two-part paints start reacting when mixed. After the pot life, thinning does not rescue them.//A mixed product that is past pot life may still look usable, but it will not cure or stick properly. Throw it away.
+c25|Wet film thickness is checked while the paint can still be corrected. It relates to dry thickness through the solids content.//Example: 80 micrometres dry at 50 percent volume solids needs about 160 micrometres wet, before any thinner.
+c26|Dry film thickness is the accepted result. Use a calibrated gauge as the method describes.//Too thick is also a fault: heavy films can crack or trap solvent. Check any maximum stated.
+b27|Take enough readings in the required places. One good reading does not show the whole area.//One good reading proves little; follow the sampling plan of the standard or specification.
+s28|Recoat too early and solvent is trapped; too late and the next coat may not bond.//If the maximum interval has passed, the surface usually needs roughening before the next coat; ask the supplier.
 check4|A thin wet film can be topped up at once. A dry defect costs another cycle.
 p5|This part helps you recognise defects and handle repairs, including galvanized steel.
-c29|Each defect has a likely cause in spraying, viscosity or conditions. Record it with the location.
-c30|Cracks, powdery film and missed spots have different causes. Holidays can be found with suitable detection.
-b31|Paint pulls away from sharp edges. Stripe coats and ground welds give a uniform film.
-s32|A repair follows the same logic as the original: remove damage, prepare, apply and check.
-c33|Adhesion tests may damage the film, so agree where and how many, and repair afterwards.
-c34|Galvanizing is checked for appearance and thickness of zinc to ISO 1461.
-b35|Fresh zinc is smooth; it needs its own preparation before paint will stick.
+c29|Each defect has a likely cause in spraying, viscosity or conditions. Record it with the location.//Find the cause before repairing; otherwise the same defect returns on the new coat.
+c30|Cracks, powdery film and missed spots have different causes. Holidays can be found with suitable detection.//Look at the underside of beams and behind brackets: missed areas hide where nobody stands.
+b31|Paint pulls away from sharp edges. Stripe coats and ground welds give a uniform film.//Edges and welds are usually where rust appears first on a structure in service.
+s32|A repair follows the same logic as the original: remove damage, prepare, apply and check.//Feather the edges of the sound paint so that the new coat blends without a step.
+c33|Adhesion tests may damage the film, so agree where and how many, and repair afterwards.//Repair every place where a test was cut or pulled, using the approved repair method.
+c34|Galvanizing is checked for appearance and thickness of zinc to ISO 1461.//Closed hollow sections must have vent and drain holes before galvanizing, or they can burst in the bath.
+b35|Fresh zinc is smooth; it needs its own preparation before paint will stick.//Smooth zinc gives paint little grip; light sweep blasting or a suitable primer is often specified.
 check5|Edges are where corrosion often starts, because the film is thinnest there.
 p6|Records and hold points turn good work into proof.
-t36|A hold point stops work until inspection is done. Once covered, a stage cannot be checked.
-b37|The daily report links conditions, materials and results to a place and time.
-c38|Acceptance criteria come from the specification, not from personal taste.
-b39|These mistakes all remove evidence. Fill records at the time of work.
-t40|The final dossier lets the client see that every layer was controlled.
-c41|Coating work has real hazards: vapour, dust, noise and height. Safety controls are part of the job.
-m42|Measure instead of guessing and release each stage deliberately.
+t36|A hold point stops work until inspection is done. Once covered, a stage cannot be checked.//A hold point works only if the painter knows it exists; put it on the daily work sheet.
+b37|The daily report links conditions, materials and results to a place and time.//The report should let someone rebuild the day: what was painted, with what, in which conditions.
+c38|Acceptance criteria come from the specification, not from personal taste.//Agree a reference panel for appearance at the start, so that "even finish" is not a matter of opinion.
+b39|These mistakes all remove evidence. Fill records at the time of work.//Choose some reading places yourself, including the awkward ones; do not measure only where it is convenient.
+t40|The final dossier lets the client see that every layer was controlled.//Build the dossier day by day; a missing dew point record cannot be recreated later.
+c41|Coating work has real hazards: vapour, dust, noise and height. Safety controls are part of the job.//Blasting operators need supplied-air hoods; a simple dust mask is not enough.
+m42|Measure instead of guessing and release each stage deliberately.//If you remember one rule: measure and record before the next coat hides the evidence.
 check6|The project specification with the product data sheet.
 deep-1|Contamination, moisture, wrong thickness and wrong timing cause most early failures.
 deep-2|Spatter and sharp welds left under paint become rust points. Grind and stripe coat.

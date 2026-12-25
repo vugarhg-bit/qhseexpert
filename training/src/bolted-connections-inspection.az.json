@@ -97,7 +97,7 @@
    "layout": "statement",
    "title": "Boltlu birləşmə ən zəif komponenti və son sıxma addımı qədər etibarlıdır",
    "sub": "Boltlar, qaykalar və şaybalar düzgün sistemdən olmalı, yaxşı saxlanmalı, düzgün yığılmalı və təsdiq olunmuş üsulla sıxılmalıdır.",
-   "notes": "Düzgün bolt yaş saxlanılıbsa, başqaları ilə qarışıbsa və ya axıra qədər sıxılmayıbsa, işini görməyə bilər. Nəzarət bütün zənciri əhatə edir."
+   "notes": "Düzgün bolt yaş saxlanılıbsa, başqaları ilə qarışıbsa və ya axıra qədər sıxılmayıbsa, işini görməyə bilər. Nəzarət bütün zənciri əhatə edir.\n\nƏla boltlarla yığılmış birləşmə də son addım buraxılarsa sıradan çıxa bilər: sıxılmış boltu boş boltdan gözlə ayırmaq olmur."
   },
   {
    "id": "c2",
@@ -121,7 +121,7 @@
      "Dəyişdirilə və ya sökülə bilər"
     ]
    ],
-   "notes": "Boltlar poladı sahədə qaynaqsız tez birləşdirməyə imkan verir və birləşmə görünüb yoxlana bilir."
+   "notes": "Boltlar poladı sahədə qaynaqsız tez birləşdirməyə imkan verir və birləşmə görünüb yoxlana bilir.\n\nBoltları yoxlamaq və dəyişmək mümkündür, ona görə nəzarət vacibdir və gözlənilir."
   },
   {
    "id": "c3",
@@ -145,7 +145,7 @@
      "Boltlar dartılma ilə yüklənir"
     ]
    ],
-   "notes": "Əvvəlcədən gərilməmiş birləşmə əsasən boltun deşiyə sıxılması ilə işləyir. Gərilmiş birləşmə idarə olunan qüvvə ilə sıxılır, vərəqlər bir-birini tutur.\n\nHansının lazım olduğunu vərdiş yox, layihə müəyyən edir."
+   "notes": "Əvvəlcədən gərilməmiş birləşmə əsasən boltun deşiyə sıxılması ilə işləyir. Gərilmiş birləşmə idarə olunan qüvvə ilə sıxılır, vərəqlər bir-birini tutur.\n\nHansının lazım olduğunu vərdiş yox, layihə müəyyən edir.\n\nBirləşmənin növü cizgidə göstərilir. Ön gərginlikli birləşməyə adi birləşmə kimi yanaşmaq ciddi səhvdir."
   },
   {
    "id": "b4",
@@ -158,7 +158,7 @@
     "Nəzarət olunan sıxma və yoxlamalar tələb edir",
     "Layihədə göstərilən yerdə tələb olunur"
    ],
-   "notes": "Ön gərilmə vərəqlərin sürüşməsinin qarşısını alır, boltda dəyişən gərginliyi azaldır və qaykanın açılmamasına kömək edir."
+   "notes": "Ön gərilmə vərəqlərin sürüşməsinin qarşısını alır, boltda dəyişən gərginliyi azaldır və qaykanın açılmamasına kömək edir.\n\nÖn gərginlik təbəqələri elə sıxır ki, yükü sürtünmə və kontakt daşıyır, bolt isə deşikdə yerini dəyişmir."
   },
   {
    "id": "t5",
@@ -190,7 +190,7 @@
      "Birləşmələrin layihələndirilməsi (Eurocode 3)"
     ]
    ],
-   "notes": "Hər standart öz hissəsini əhatə edir: icra, gərilə bilən dəstlər və s. Layihə spesifikasiyası hansılarının tətbiq olunduğunu deyir."
+   "notes": "Hər standart öz hissəsini əhatə edir: icra, gərilə bilən dəstlər və s. Layihə spesifikasiyası hansılarının tətbiq olunduğunu deyir.\n\nStandartdan qiymət gətirməzdən əvvəl layihənin hansı nəşri tələb etdiyini yoxlayın."
   },
   {
    "id": "b6",
@@ -203,7 +203,7 @@
     "Təchizatçı: sertifikatlı düzgün məhsullar",
     "Meydança qrupu: prosedurlara əməl edir və komponentləri qoruyur"
    ],
-   "notes": "Layihəçi nəyin lazım olduğunu qərara alır, istehsalçı və ya quraşdıran edir, inspektor yoxlayır. Inspektor sahədə layihəni dəyişmir."
+   "notes": "Layihəçi nəyin lazım olduğunu qərara alır, istehsalçı və ya quraşdıran edir, inspektor yoxlayır. Inspektor sahədə layihəni dəyişmir.\n\nSahədə layihə tələbini yerinə yetirmək mümkün deyilsə, qərarı layihəçi verir; briqada üsulu özü dəyişmir."
   },
   {
    "id": "b7",
@@ -216,7 +216,7 @@
     "Komponent sertifikatları və partiya siyahıları",
     "Alətlərin kalibrləmə qeydləri"
    ],
-   "notes": "Düyünə baxmazdan əvvəl çertyoj, sinif, üsul və sertifikatlar olmalıdır. Onsuz müqayisə etməyə heç nə yoxdur."
+   "notes": "Düyünə baxmazdan əvvəl çertyoj, sinif, üsul və sertifikatlar olmalıdır. Onsuz müqayisə etməyə heç nə yoxdur.\n\nSənədlər yalnız ofisdə deyil, yığım yerində də olsun ki, briqada qiymətləri yoxlaya bilsin."
   },
   {
    "id": "check1",
@@ -255,7 +255,7 @@
      "Komponentlər sınaqdan keçib və gərginləşdirmə üçün komplekt kimi verilir"
     ]
    ],
-   "notes": "Bolt, qayka və şayba bir dəst kimi işləmək üçün nəzərdə tutulub. Dəstləri qarışdırmaq davranışını dəyişir."
+   "notes": "Bolt, qayka və şayba bir dəst kimi işləmək üçün nəzərdə tutulub. Dəstləri qarışdırmaq davranışını dəyişir.\n\nBaşqa dəstdən bir şayba və ya qayka dəyişmək sıxılma zamanı dəstin davranışını dəyişir."
   },
   {
    "id": "b9",
@@ -268,7 +268,7 @@
     "Qaykaların uyğun sinfi var, məsələn 8 və ya 10",
     "Standart icazə verməyincə siniflərin qarışdırılması olmaz"
    ],
-   "notes": "8.8 sinfində birinci rəqəm dartılmaya müqavimətlə, ikinci axıcılıq həddinin ona nisbəti ilə bağlıdır. Yüksək sinif daha möhkəmdir, amma avtomatik daha yaxşı deyil."
+   "notes": "8.8 sinfində birinci rəqəm dartılmaya müqavimətlə, ikinci axıcılıq həddinin ona nisbəti ilə bağlıdır. Yüksək sinif daha möhkəmdir, amma avtomatik daha yaxşı deyil.\n\nNümunə: 8.8 boltun dartılma möhkəmliyi təxminən 800 MPa, axıcılıq nisbəti isə 0,8-dir."
   },
   {
    "id": "c10",
@@ -292,7 +292,7 @@
      "Partiya və sistemlə etiket"
     ]
    ],
-   "notes": "Nişanlar istehsalçı və sinfi göstərir. Nişansız hissəni yoxlamaq olmaz və konstruksiyada istifadə edilməməlidir."
+   "notes": "Nişanlar istehsalçı və sinfi göstərir. Nişansız hissəni yoxlamaq olmaz və konstruksiyada istifadə edilməməlidir.\n\nMarkasız bolt və ya qayka naməlum materialdır: nə qədər yaxşı görünsə də, quraşdırmayın."
   },
   {
    "id": "b11",
@@ -305,7 +305,7 @@
     "HRD: birbaşa dartılma göstəricisi sistemi (EN 14399-9)",
     "Hər sistem üçün EN 14399-un müvafiq hissəsini yoxlayın"
    ],
-   "notes": "HR, HV və HRC öz həndəsəsi və üsulu olan fərqli gərmə sistemləridir. Hissələrini qarışdırmayın."
+   "notes": "HR, HV və HRC öz həndəsəsi və üsulu olan fərqli gərmə sistemləridir. Hissələrini qarışdırmayın.\n\nHR və HV hissələri oxşar görünsə də, bir dəstdə qarışdırmayın."
   },
   {
    "id": "c12",
@@ -329,7 +329,7 @@
      "Sertifikat və ya uyğunluq bəyannaməsi"
     ]
    ],
-   "notes": "İstehsalçı uyğunluğu bəyan edir, partiya nömrələri və sınaq məlumatlarını verir. Partiya ilə düyün əlaqəsini saxlayın."
+   "notes": "İstehsalçı uyğunluğu bəyan edir, partiya nömrələri və sınaq məlumatlarını verir. Partiya ilə düyün əlaqəsini saxlayın.\n\nQutunu sahədə açmazdan əvvəl üzərindəki partiya nömrəsini sertifikatla tutuşdurun."
   },
   {
    "id": "b13",
@@ -342,7 +342,7 @@
     "Sıxma momenti bəyan edilmiş qiymətlərə əsaslanır",
     "Sinif olmadan moment ilə sıxmanı əsaslandırmaq olmaz"
    ],
-   "notes": "k-sinfi momentin gərilməyə nə qədər etibarlı çevrildiyini göstərir və icazə verilən sıxma üsullarını müəyyən edir."
+   "notes": "k-sinfi momentin gərilməyə nə qədər etibarlı çevrildiyini göstərir və icazə verilən sıxma üsullarını müəyyən edir.\n\nSürtünmə dəyişərsə, eyni moment tamamilə fərqli gərginlik verir, ona görə k sinfi və qiyməti partiyaya bağlıdır."
   },
   {
    "id": "check2",
@@ -364,7 +364,7 @@
    "layout": "statement",
    "title": "Pas, kir və itirilmiş yağlama boltun necə sıxıldığını dəyişir",
    "sub": "Gərginləşdirmə yığımları istifadəyə qədər qablaşdırmada qalmalı və hava şəraiti və çirklənmədən qorunmalıdır.",
-   "notes": "Pas və yağın itməsi sürtünməni artırır: momentin çox hissəsi itir və gərilmə az alınır, açar isə adi kimi şıqqıldayır."
+   "notes": "Pas və yağın itməsi sürtünməni artırır: momentin çox hissəsi itir və gərilmə az alınır, açar isə adi kimi şıqqıldayır.\n\nYağı yumaq da, əlavə yağ vurmaq da sürtünməni dəyişir və hesablanmış momenti səhv edir."
   },
   {
    "id": "b15",
@@ -377,7 +377,7 @@
     "Müxtəlif partiyaların komponentlərini qarışdırmayın",
     "Sənədləri partiya ilə birlikdə saxlayın"
    ],
-   "notes": "Qablaşdırmanı bağlı, quru və etiketli saxlayın ki, partiyalar qarışmasın."
+   "notes": "Qablaşdırmanı bağlı, quru və etiketli saxlayın ki, partiyalar qarışmasın.\n\nHər partiya üçün qapalı, etiketli qab birləşməyə qədər izlənməni saxlamağın ən sadə yoludur."
   },
   {
    "id": "c16",
@@ -401,7 +401,7 @@
      "Kir, boya və qaynaq sıçrayışı yoxdur"
     ]
    ],
-   "notes": "Səthə, yivə və yağlanmaya baxın. Ön gərilmə dəstlərini özünüz yumayın və yağlamayın: davranışı dəyişir."
+   "notes": "Səthə, yivə və yağlanmaya baxın. Ön gərilmə dəstlərini özünüz yumayın və yağlamayın: davranışı dəyişir.\n\nƏllə sərbəst fırlanmayan qayka zədə və ya çirklənmə əlamətidir; kənara qoyun."
   },
   {
    "id": "b17",
@@ -414,7 +414,7 @@
     "Qaydalar icazə vermirsə, gərginləşdirilmiş boltları təkrar istifadə etməyin",
     "İstifadə olunan partiyanın qeydini aparın"
    ],
-   "notes": "Yalnız növbə ərzində quraşdırılacağını götürün, qalanını sığınacağa qaytarın."
+   "notes": "Yalnız növbə ərzində quraşdırılacağını götürün, qalanını sığınacağa qaytarın.\n\nQabları bir-bir açın, fasilədə və növbənin sonunda bağlayın."
   },
   {
    "id": "b18",
@@ -427,7 +427,7 @@
     "Zədələnmiş və ya deformasiya olunmuş komponentlər dəyişdirilir",
     "Hər hansı kənarlaşmanı qeyd edin"
    ],
-   "notes": "Tam gərilmiş bolt uzanmış ola bilər. Qaydalar açıq icazə vermirsə, dəyişin."
+   "notes": "Tam gərilmiş bolt uzanmış ola bilər. Qaydalar açıq icazə vermirsə, dəyişin.\n\nÖn gərginliklə sıxılmış bolt uzanmış ola bilər; bu görünmür, ona görə dəyişin."
   },
   {
    "id": "c19",
@@ -451,7 +451,7 @@
      "Təmas səthləri spesifikasiyaya görə"
     ]
    ],
-   "notes": "İlk boltdan əvvəl sənədləri, hissələri və aləti yoxlayın. Səhv tənzimləmə hər düyündə təkrarlanır."
+   "notes": "İlk boltdan əvvəl sənədləri, hissələri və aləti yoxlayın. Səhv tənzimləmə hər düyündə təkrarlanır.\n\nNəsə çatışmırsa, yığımdan əvvəl dayanın: sıxıldıqdan sonra aşkar etsəniz, boltları dəyişməli olacaqsınız."
   },
   {
    "id": "b20",
@@ -464,7 +464,7 @@
     "Birləşmədə partiya qeydi yoxdur",
     "Paslı və ya çirklənmiş boltlardan istifadə"
    ],
-   "notes": "Bunlar gündəlik səhvlərdir, hər biri ya identifikasiyanı, ya sürtünməni pozur."
+   "notes": "Bunlar gündəlik səhvlərdir, hər biri ya identifikasiyanı, ya sürtünməni pozur.\n\nBunların hər biri ya sürtünməni, ya da izlənməni pozur; belə birləşmə isə məhz bunlardan asılıdır."
   },
   {
    "id": "check3",
@@ -503,7 +503,7 @@
      "Göstərilən üsulla yekun sıxma"
     ]
    ],
-   "notes": "Əvvəl hazırla və yerləşdir, sonra paketi sıx oturt, yalnız bundan sonra yekun üsul."
+   "notes": "Əvvəl hazırla və yerləşdir, sonra paketi sıx oturt, yalnız bundan sonra yekun üsul.\n\nSon sıxmadan əvvəl bütün düyünü sıx təmasa gətirin ki, boşluğu bir bolt tək götürməsin."
   },
   {
    "id": "c22",
@@ -527,7 +527,7 @@
      "İcazə verilən hədlər daxilində"
     ]
    ],
-   "notes": "Deşiklər zorsuz üst-üstə düşməlidir. Qıraq çıxıntıları və boşluqlar vərəqləri aralı saxlayır, gərilmə onları yaxınlaşdırmağa gedir."
+   "notes": "Deşiklər zorsuz üst-üstə düşməlidir. Qıraq çıxıntıları və boşluqlar vərəqləri aralı saxlayır, gərilmə onları yaxınlaşdırmağa gedir.\n\nUyğun gəlməyən deşiyə boltu zorla keçirmək yivi zədələyir; deşikləri təsdiq olunmuş üsulla düzəldin."
   },
   {
    "id": "b23",
@@ -540,7 +540,7 @@
     "Qaykadan sonra yivlərin düzgün sayı görünür",
     "Rəsm və prosedurla yoxlayın"
    ],
-   "notes": "Şaybanın yeri və istiqaməti sistemin hissəsidir. Səhv qoyulan şayba səthi zədələyir və sıxmanı pozur."
+   "notes": "Şaybanın yeri və istiqaməti sistemin hissəsidir. Səhv qoyulan şayba səthi zədələyir və sıxmanı pozur.\n\nTərsinə qoyulmuş şayba bolt başına kəsib girərək momenti təhrif edə bilər."
   },
   {
    "id": "b24",
@@ -553,7 +553,7 @@
     "Göstərilməyibsə təmas sahəsini boyamayın",
     "Səth işlənməsini qeyd edin"
    ],
-   "notes": "Sürtünməli birləşmədə yükü səthlər daşıyır. Boya, yağ və ya səhv emal layihənin güvəndiyi tutumu azaldır."
+   "notes": "Sürtünməli birləşmədə yükü səthlər daşıyır. Boya, yağ və ya səhv emal layihənin güvəndiyi tutumu azaldır.\n\nSürtünmə səthini \"qorumaq üçün\" boyamaq layihənin güvəndiyi sürüşməyə qarşı müqaviməti yox edə bilər."
   },
   {
    "id": "b25",
@@ -566,7 +566,7 @@
     "Yekun qiymətə çatmaq üçün ardıcıllığı təkrarlayın",
     "Buraxmamaq və təkrarlamamaq üçün bitmiş boltları markalayın"
    ],
-   "notes": "Ən sərt hissədən kənarlara mərhələlərlə sıxın: bir boltu sıxmaq qonşusunu boşalda bilər."
+   "notes": "Ən sərt hissədən kənarlara mərhələlərlə sıxın: bir boltu sıxmaq qonşusunu boşalda bilər.\n\nSonrakı boltları sıxmaq əvvəlkiləri boşalda bilər, ona görə üsulun tələbi ilə yenidən keçin."
   },
   {
    "id": "c26",
@@ -590,7 +590,7 @@
      "Tələb olunan fasilələrlə yoxlanılır"
     ]
    ],
-   "notes": "Hər addıma uyğun alət. Zərbəli açar ölçü cihazı deyil. Momentli açarların etibarlı kalibrləmə qeydləri olmalıdır."
+   "notes": "Hər addıma uyğun alət. Zərbəli açar ölçü cihazı deyil. Momentli açarların etibarlı kalibrləmə qeydləri olmalıdır.\n\nAçarın kalibrləmə tarixini növbədən əvvəl və yerə düşəndən sonra yoxlayın."
   },
   {
    "id": "check4",
@@ -633,7 +633,7 @@
      "Birbaşa dartılma göstəricisi şaybası gərginliyi göstərir"
     ]
    ],
-   "notes": "Hər üsulun öz prinsipi və yoxlamaları var. Layihə və dəst hansının istifadə olunacağını müəyyən edir."
+   "notes": "Hər üsulun öz prinsipi və yoxlamaları var. Layihə və dəst hansının istifadə olunacağını müəyyən edir.\n\nSpesifikasiya bunlardan yalnız bəzilərinə icazə verə bilər; alət almazdan əvvəl dəqiqləşdirin."
   },
   {
    "id": "c28",
@@ -657,7 +657,7 @@
      "Kalibrləmə və göstərilmiş sıxma prosedurası"
     ]
    ],
-   "notes": "Moment üsulu hesablanmış moment verir. Sadədir, amma sürtünməyə həssasdır, ona görə boltların vəziyyəti çox vacibdir."
+   "notes": "Moment üsulu hesablanmış moment verir. Sadədir, amma sürtünməyə həssasdır, ona görə boltların vəziyyəti çox vacibdir.\n\nSürtünmə dəyişkən olduğu üçün dəstləri təmiz və bir partiyadan saxlayın, tələb olunarsa nümunədə yoxlayın."
   },
   {
    "id": "c29",
@@ -681,7 +681,7 @@
      "Mövqeyi işarələyin və bucağı yoxlayın"
     ]
    ],
-   "notes": "Kombinə üsulu düyünü momentlə oturdur, sonra sürtünmədən daha az asılı müəyyən fırlanma bucağı əlavə edir."
+   "notes": "Kombinə üsulu düyünü momentlə oturdur, sonra sürtünmədən daha az asılı müəyyən fırlanma bucağı əlavə edir.\n\nBirinci mərhələdən sonra qayka və bolt ucuna xətt çəkin: sonrakı dönmə bucağı ondan görünür."
   },
   {
    "id": "c30",
@@ -705,7 +705,7 @@
      "Partiya və alətə nəzarət"
     ]
    ],
-   "notes": "HRC üsulunda ucluq təyin edilmiş momentdə kəsilir. Kəsilmə görünür, amma vərəqlər yenə toxunmalıdır."
+   "notes": "HRC üsulunda ucluq təyin edilmiş momentdə kəsilir. Kəsilmə görünür, amma vərəqlər yenə toxunmalıdır.\n\nƏvvəlcə bütün düyünü sıxın: açıq düyündə ucluqları bir-bir qırmaq qeyri-bərabər gərginlik verir."
   },
   {
    "id": "c31",
@@ -729,7 +729,7 @@
      "Ölçəndən və standartın verdiyi qəbul qaydasından istifadə edin"
     ]
    ],
-   "notes": "Gərilməni göstərən şayba qüvvə artdıqca yastılaşır. Boşluq təlimata görə şupla yoxlanılır."
+   "notes": "Gərilməni göstərən şayba qüvvə artdıqca yastılaşır. Boşluq təlimata görə şupla yoxlanılır.\n\nİndikatoru standartın göstərdiyi yerə qoyun və altındakı hissənin fırlanmasına imkan verməyin."
   },
   {
    "id": "b32",
@@ -742,7 +742,7 @@
     "Tələb olunduqda pilot sınaq və ya sınaq birləşməsi",
     "Üsulu təlim keçmiş heyət tətbiq edir"
    ],
-   "notes": "Seçilmiş üsulu alət parametrləri və yoxlamalarla iş xəritəsinə yazın və briqadanın bildiyinə əmin olun."
+   "notes": "Seçilmiş üsulu alət parametrləri və yoxlamalarla iş xəritəsinə yazın və briqadanın bildiyinə əmin olun.\n\nReal bolt və alətlə qısa sınaq yüzlərlə düyün yığılmazdan əvvəl problemləri üzə çıxarır."
   },
   {
    "id": "b33",
@@ -755,7 +755,7 @@
     "Artıq tam gərginləşdirilmiş boltları yenidən sıxmaq",
     "Kalibrlənməmiş alətlərdən istifadə etmək"
    ],
-   "notes": "Hiss ölçü deyil. Üsulları qarışdırmaq və ya parametri təxmin etmək naməlum gərilmə verir."
+   "notes": "Hiss ölçü deyil. Üsulları qarışdırmaq və ya parametri təxmin etmək naməlum gərilmə verir.\n\nZərbəli qaykaaçan güclü görünür, amma nəzarətli gərginlik vermir."
   },
   {
    "id": "check5",
@@ -794,7 +794,7 @@
      "Nəticə və kənarlaşmaları sənədləşdirin"
     ]
    ],
-   "notes": "Yoxlama işdən əvvəl, iş zamanı və sonra olur. Hazır düyündən çox şeyi bilmək olmur, ona görə işi izləmək vacibdir."
+   "notes": "Yoxlama işdən əvvəl, iş zamanı və sonra olur. Hazır düyündən çox şeyi bilmək olmur, ona görə işi izləmək vacibdir.\n\nBriqadanın bir neçə düyünü sıxmasını müşahidə etmək yalnız hazır düyünlərə baxmaqdan daha çox şey deyir."
   },
   {
    "id": "b35",
@@ -807,7 +807,7 @@
     "İşarələr boltların sıxıldığını göstərir",
     "Zədələnmiş və ya deformasiya olunmuş komponent və ya qat yoxdur"
    ],
-   "notes": "Say, tanı, bax: bütün boltlar, düzgün hissələr, yivin çıxıntısı və sıxma nişanları."
+   "notes": "Say, tanı, bax: bütün boltlar, düzgün hissələr, yivin çıxıntısı və sıxma nişanları.\n\nİşarə yalnız boltun işarələndiyini sübut edir; onu müşahidə və qeydlərlə tamamlayın."
   },
   {
    "id": "b36",
@@ -820,7 +820,7 @@
     "Kombinə üsul: dönmə bucağı işarələrini yoxlayın",
     "Göstəriciləri və qəbulu qeyd edin"
    ],
-   "notes": "Yoxlama momenti yalnız prosedurda deyildiyi kimi verilir. Ehtiyatsız döndərmə gərilməni dəyişə bilər."
+   "notes": "Yoxlama momenti yalnız prosedurda deyildiyi kimi verilir. Ehtiyatsız döndərmə gərilməni dəyişə bilər.\n\nOturmuş boltda yoxlama momenti sıxma qiymətindən fərqlənir; göstərilən nəzarət proseduruna əməl edin."
   },
   {
    "id": "c37",
@@ -844,7 +844,7 @@
      "Pas, çapaq, deformasiya olunmuş qatlar"
     ]
    ],
-   "notes": "Çatışmayan və ya səhv hissələr və sıxma sübutunun olmaması tipik tapıntılardır."
+   "notes": "Çatışmayan və ya səhv hissələr və sıxma sübutunun olmaması tipik tapıntılardır.\n\nBir qüsur tapdıqda eyni briqada və partiya ilə yığılmış qonşu düyünlərə baxın."
   },
   {
    "id": "b38",
@@ -857,7 +857,7 @@
     "Səbəbi araşdırın: təlim, alətlər və ya prosedur",
     "Düzəlişin qeydini saxlayın"
    ],
-   "notes": "Düyünü düzəldin, yenidən yoxlayın və niyə baş verdiyini öyrənin ki, digərlərini də yoxlayasınız."
+   "notes": "Düyünü düzəldin, yenidən yoxlayın və niyə baş verdiyini öyrənin ki, digərlərini də yoxlayasınız.\n\nHansı boltların dəyişdirildiyini yazın ki, yeni partiya da izlənsin."
   },
   {
    "id": "t39",
@@ -893,7 +893,7 @@
      ""
     ]
    ],
-   "notes": "Qeyd düyünü hissələr, üsul, alət və insanla bağlayır. Sübut budur."
+   "notes": "Qeyd düyünü hissələr, üsul, alət və insanla bağlayır. Sübut budur.\n\nHər düyünə partiya, üsul, alət və nəticə göstərilən bir sətir kifayətdir."
   },
   {
    "id": "c40",
@@ -917,14 +917,14 @@
      "Birləşmə nəticələri və NCR"
     ]
    ],
-   "notes": "Sertifikatları, üsulu, kalibrləməni və düyün qeydlərini müqavilənin tələb etdiyi müddət saxlayın."
+   "notes": "Sertifikatları, üsulu, kalibrləməni və düyün qeydlərini müqavilənin tələb etdiyi müddət saxlayın.\n\nİllər sonra bu qeydlər düyünün layihəyə uyğun yığıldığını göstərəcək."
   },
   {
    "id": "m41",
    "layout": "statement",
    "title": "Etibarlı boltlu birləşmə inamla yox, sənədlər, işarələr və ölçülmüş nəticələrlə sübut olunur",
    "sub": "Sistemi yoxlayın, üsula nəzarət edin, hər birləşməni yoxlayın və qeydlər aparın.",
-   "notes": "Güvənmək sübut deyil. Nişan, qeyd və ölçü sübutdur."
+   "notes": "Güvənmək sübut deyil. Nişan, qeyd və ölçü sübutdur.\n\nHər düyündə özünüzdən soruşun: burada olmayan birinə bunu sübut edə bilərəmmi?"
   },
   {
    "id": "check6",
