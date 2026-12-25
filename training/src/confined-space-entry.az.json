@@ -1,0 +1,1058 @@
+{
+ "slug": "confined-space-entry",
+ "code": "QE-CSE-01",
+ "title": "Qapalı məkanlara giriş",
+ "subtitle": "Təhlükələr, iş icazələri, atmosfer sınağı, nəzarətçilər və xilasetmə — rəhbərlər və işçilər üçün tanışlıq kursu",
+ "summary": "Qapalı məkanın tərifləri, atmosfer və fiziki təhlükələr, təcrid və giriş icazəsi, qaz sınağı və havalandırma, daxil olanın, nəzarətçinin və rəhbərin vəzifələri, xilasetmə.",
+ "duration": "1 saat 05 dəq",
+ "status": "Approved",
+ "date": "2026-12-04",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 4,
+  "4": 4,
+  "5": 2,
+  "6": 3
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Qapalı məkanlara giriş",
+   "sub": "Təhlükələr, icazələr, sınaqlar, nəzarətçilər və xilasetmə",
+   "meta": "QHSE Expert · QE-CSE-01 kursu",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"200\" width=\"320\" height=\"340\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"260\" y=\"220\" width=\"280\" height=\"300\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><ellipse cx=\"400.0\" cy=\"200\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><rect x=\"330.0\" y=\"186\" width=\"140\" height=\"14\" rx=\"6\" fill=\"#0E2F56\"/><g transform=\"translate(140,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M300 90 L400 60 L500 90\" stroke=\"#9AA9B8\" stroke-width=\"10\" fill=\"none\"/><path d=\"M300 90 L330 200 M500 90 L470 200 M400 60 V170\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><path d=\"M400 120 V260\" stroke=\"#F5A623\" stroke-width=\"5\"/></svg>",
+   "notes": "Bu kursu müstəqil öyrənirsiniz. O, rezervuarların, çuxurların və aparatların niyə öldürdüyünü, girişin necə planlaşdırılıb idarə edildiyini və xilasetmənin niyə əvvəlcədən hazır olmalı olduğunu izah edir. Hər slaydın altındakı izahı oxuyun.\n\nKurs sizə girməyə icazə vermir. Sonda 20 suallıq imtahan var."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə bacaracaqsınız",
+   "items": [
+    "Qapalı məkanı və giriş icazəsi tələb olunan qapalı məkanı tanımaq",
+    "Qapalı məkanların daxilindəki atmosfer və fiziki təhlükələri izah etmək",
+    "Girişi planlaşdırmaq: qaçmaq, təcrid etmək, təmizləmək, havalandırmaq və icazə vermək",
+    "Atmosferi düzgün ardıcıllıqla və düzgün yerlərdə sınamaq",
+    "Daxil olanların, nəzarətçilərin və giriş rəhbərlərinin vəzifələrini təsvir etmək",
+    "Kimsə girməzdən əvvəl xilasetmənin niyə planlaşdırılmalı olduğunu izah etmək"
+   ],
+   "notes": "Kursdan sonra qapalı məkanı tanıya, təhlükələrini, icazəni və hava sınaqlarını başa düşə, hər kəsin vəzifəsini bilə və xilasetməni planlaşdıra biləcəksiniz."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Qapalı məkan nədir və niyə öldürür",
+     "5 dəq"
+    ],
+    [
+     "2",
+     "Qapalı məkanın təhlükələri",
+     "5 dəq"
+    ],
+    [
+     "3",
+     "Planlaşdırma, təcrid və giriş icazəsi",
+     "5 dəq"
+    ],
+    [
+     "4",
+     "Atmosfer sınağı və havalandırma",
+     "5 dəq"
+    ],
+    [
+     "5",
+     "Daxil olanlar, nəzarətçilər və giriş rəhbərləri",
+     "5 dəq"
+    ],
+    [
+     "6",
+     "Fövqəladə hal tədbirləri və xilasetmə",
+     "5 dəq"
+    ],
+    [
+     "—",
+     "Yekun imtahan: 20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Kurs qapalı məkanın nə olduğunu, təhlükələrini, planlaşdırma və icazəni, sınaq və havalandırmanı, üç rolu və xilasetməni əhatə edir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Qapalı məkan nədir və niyə öldürür",
+   "num": "01",
+   "notes": "Bir çox qapalı məkan təhlükəli görünmür. Bu hissə onları tanımağı öyrədir."
+  },
+  {
+   "id": "definition",
+   "layout": "statement",
+   "title": "Qapalı məkan qapalıdır və proqnozlaşdırıla bilən ciddi risk daşıyır",
+   "sub": "Böyük Britaniya HSE: bağlı və ya əsasən bağlı, yanğın, partlayış, huşun itməsi, boğulma və ya suda batma kimi əsaslı şəkildə proqnozlaşdırıla bilən müəyyən riski olan məkan.",
+   "notes": "Britaniya tərifi iki hissədən ibarətdir: məkan bağlıdır və içəridə real risk var. Kiçik çuxur da, böyük rezervuar da ona uyğun ola bilər.\n\nNümunə: yaxınlığında qaz sızan xəndək, generatorlu yarıbağlı otaq və ya üstü açıq rezervuar hamısı bu tərifə uyğun gələ bilər."
+  },
+  {
+   "id": "osha-def",
+   "layout": "cards",
+   "title": "OSHA tərifi: üç şərt birlikdə",
+   "cards": [
+    [
+     "Girmək mümkündür",
+     "İşçinin bədəni ilə daxil olub işləyə biləcəyi qədər böyük və uyğun quruluşda"
+    ],
+    [
+     "Məhdud giriş",
+     "Giriş və ya çıxış yolu məhdud"
+    ],
+    [
+     "Daimi iş üçün deyil",
+     "İşçilərin fasiləsiz olması üçün nəzərdə tutulmayıb"
+    ],
+    [
+     "İcazə tələb olunan",
+     "Ciddi təhlükəli qapalı məkan yazılı giriş icazəsi tələb edir (növbəti slayd)"
+    ]
+   ],
+   "notes": "Amerika tərifi adamın girə bilib-bilməməsini, girişin və çıxışın məhdud olub-olmadığını və adamların orada qalmalı olub-olmadığını soruşur.\n\n\"Fasiləsiz qalma üçün nəzərdə tutulmayıb\" sözlərinə diqqət edin: adamlar bu yerlərə baş çəkir, hər gün orada işləmirlər."
+  },
+  {
+   "id": "prcs",
+   "layout": "cards",
+   "title": "İcazə tələb olunan qapalı məkan (OSHA 1910.146)",
+   "cards": [
+    [
+     "Atmosfer",
+     "Təhlükəli atmosfer var və ya ola bilər"
+    ],
+    [
+     "Basdırılma",
+     "Daxil olanı basdıra biləcək material var"
+    ],
+    [
+     "Forma",
+     "İçəri daralan divarlar və ya ilişdirə, boğa biləcək maili döşəmə"
+    ],
+    [
+     "Digər təhlükələr",
+     "İstənilən digər tanınmış ciddi təhlükəsizlik və ya sağlamlıq təhlükəsi"
+    ]
+   ],
+   "notes": "Bu dörd təhlükədən biri varsa, yazılı icazə tələb olunur. Şübhə varsa, onu tələb etmək üçün səbəb sayın.\n\nMəkan iş zamanı sinfini dəyişə bilər: təmiz quru rezervuarın içində boyama təhlükəli atmosfer yaradır."
+  },
+  {
+   "id": "examples",
+   "layout": "cards",
+   "title": "Sahələrimizdəki qapalı məkanlar",
+   "cards": [
+    [
+     "Texnoloji avadanlıq",
+     "Aparatlar, kolonnalar, reaktorlar, istilik dəyişdiriciləri, qazanlar, sobalar"
+    ],
+    [
+     "Saxlama",
+     "Rezervuarlar, siloslar, bunkerlər, ballast və yük tankları"
+    ],
+    [
+     "Yeraltı",
+     "Çuxurlar, toplayıcı quyular, kanalizasiya, lüklər, klapan kameraları, dərin xəndəklər"
+    ],
+    [
+     "Konstruksiyalar",
+     "Boru kanalları, gəmi anbarları, qutu tirlər, sədli sahələr"
+    ]
+   ],
+   "notes": "Sahənizə baxıb olanları adlandırın. Dayaz kamera reaktor qədər ölümcül ola bilər.\n\nHər birində nömrə və xəbərdarlıq nişanı olan sahə siyahısı saxlayın ki, heç kim səhvən girməsin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"50\" y=\"230\" width=\"200\" height=\"310\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"70\" y=\"250\" width=\"160\" height=\"270\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><ellipse cx=\"150.0\" cy=\"230\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><rect x=\"80.0\" y=\"216\" width=\"140\" height=\"14\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"300\" y=\"430\" width=\"250\" height=\"110\" rx=\"10\" fill=\"#9AA9B8\"/><ellipse cx=\"425\" cy=\"430\" rx=\"50\" ry=\"14\" fill=\"#081B33\"/><path d=\"M290 140 H560 M290 200 H560\" stroke=\"#0E2F56\" stroke-width=\"40\"/><circle cx=\"420\" cy=\"170\" r=\"34\" fill=\"#081B33\"/></svg>"
+  },
+  {
+   "id": "why-kills",
+   "layout": "bullets",
+   "title": "Qapalı məkanlar niyə öldürür",
+   "items": [
+    "Təhlükəli atmosfer xəbərdarlıq etmir: oksigeni az havanın iyi yoxdur",
+    "Daxil olan bir neçə nəfəsdə huşunu itirə bilər",
+    "Kiçik açılışlar və nərdivanlardan çıxış ləng olur",
+    "Təlimsiz iş yoldaşları köməyə girib özləri də qurban olur",
+    "Qapalı məkan ölümlərinin 60%-dən çoxu xilas etməyə çalışanlardır (NIOSH)"
+   ],
+   "notes": "Pis hava görünmür və tez təsir edir. Kiçik açılışlar çıxışı ləngidir, tələsən köməkçilər isə qurban olur.\n\nTəmiz azotdan bir nəfəs yıxılmaya səbəb ola bilər. Xəbərdarlıq və geri dönməyə vaxt olmaya bilər."
+  },
+  {
+   "id": "valero",
+   "layout": "bullets",
+   "title": "Valero Delaver-Siti neft emalı zavodu, ABŞ, noyabr 2005",
+   "items": [
+    "İki podratçı işçi reaktorun üstündəki 24 düymlük açılışın yanında idi",
+    "Reaktor azotla üfürülmüşdü; içində oksigen yox idi",
+    "Bir işçi huşunu itirdi; ikincisi xilas etməyə çalışarkən öldü",
+    "Qapalı məkanın açılışından kənarda da oksigeni az hava ola bilər",
+    "CSB: xilaskarlar təhlükəsiz xilasetmə prosedurlarına ciddi əməl etməlidir"
+   ],
+   "notes": "Hekayəni oxuyun: azot oksigeni çıxarıb və açılışın yanında həm işçi, həm də xilas etməyə çalışan ölüb. Təhlükə məkandan kənara çıxa bilər.\n\nBugünkü dərs: açıq inert aparatın ətrafındakı sahəni də təhlükəli sayın, hasarlayın və bütün briqadalara deyin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"260\" y=\"200\" width=\"300\" height=\"340\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"280\" y=\"220\" width=\"260\" height=\"300\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><ellipse cx=\"410.0\" cy=\"200\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><rect x=\"340.0\" y=\"186\" width=\"140\" height=\"14\" rx=\"6\" fill=\"#0E2F56\"/><path d=\"M40 470 H200 Q240 470 240 430 V250 Q240 220 270 220 H300\" stroke=\"#0E2F56\" stroke-width=\"18\" fill=\"none\"/><rect x=\"30\" y=\"300\" width=\"70\" height=\"230\" rx=\"30\" fill=\"#9AA9B8\"/><rect x=\"50\" y=\"280\" width=\"30\" height=\"28\" fill=\"#081B33\"/><circle cx=\"410\" cy=\"320\" r=\"60\" fill=\"#FFFFFF\" opacity=\".7\"/><path d=\"M380 290 L440 350 M440 290 L380 350\" stroke=\"#D64545\" stroke-width=\"12\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "İş yoldaşınız rezervuarın içində yıxıldı. Nəyi ETMƏMƏLİSİNİZ?",
+   "a": "İçəri girməyin. Həyəcan siqnalı verib planlaşdırılmış xilasetməni başladın. Qapalı məkan ölümlərinin çoxu xilas etməyə çalışanlardır.",
+   "notes": "İçəri girməyin. Siqnal verin və planlaşdırılmış xilasetmədən istifadə edin. İkinci qurban heç kimə kömək etmir."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Qapalı məkanın təhlükələri",
+   "num": "02",
+   "notes": "İndi təhlükələrin özü: əvvəl hava, sonra fiziki təhlükələr."
+  },
+  {
+   "id": "atmos",
+   "layout": "table",
+   "title": "Təhlükəli atmosfer: OSHA istinad qiymətləri",
+   "head": [
+    "Təhlükə",
+    "Nə vaxt təhlükəlidir"
+   ],
+   "rows": [
+    [
+     "Oksigen çatışmazlığı",
+     "Oksigen 19,5%-dən az"
+    ],
+    [
+     "Oksigen artıqlığı",
+     "Oksigen 23,5%-dən çox"
+    ],
+    [
+     "Alışan qaz, buxar, duman",
+     "Aşağı alışma həddinin (LFL) 10%-dən yuxarı"
+    ],
+    [
+     "Alışan toz",
+     "LFL səviyyəsində və ya yuxarı (5 fut / 1,5 m-də görünüşü azaldır)"
+    ],
+    [
+     "Zəhərli maddələr",
+     "İcazə verilən təsir həddindən yuxarı"
+    ]
+   ],
+   "notes": "Bu hədlər havanın nə vaxt qəbuledilməz olduğunu göstərir. Az oksigen, çox oksigen, alışan qaz, toz və ya zəhər — hər biri girişi dayandırır.\n\nNormal havada təxminən 20,9 faiz oksigen var. Bir az aşağı göstərici belə kimsə girməzdən əvvəl izah edilməlidir."
+  },
+  {
+   "id": "oxygen",
+   "layout": "cards",
+   "title": "Oksigen çatışmazlığı",
+   "cards": [
+    [
+     "İnert qaz",
+     "Üfürmə və örtük üçün istifadə olunan azot, arqon və ya CO2 oksigeni sıxışdırır"
+    ],
+    [
+     "Sərfiyyat",
+     "Paslanan polad, çürüyən üzvi maddə və yanğın oksigeni sərf edir"
+    ],
+    [
+     "Sıxışdırma",
+     "Yaxın xətlərdən, drenajlardan və ya nəqliyyat işlənmiş qazlarından gələn qazlar oksigeni itələyir"
+    ],
+    [
+     "Xəbərdarlıq yoxdur",
+     "Yıxılmazdan əvvəl az oksigeni görə, iyləyə və ya hiss edə bilmirsiniz"
+    ]
+   ],
+   "notes": "Az oksigen inert qazdan, pasdan, çürümədən və ya havanı sıxışdıran digər qazlardan olur. Çıxmağa vaxt ikən nəfəs darlığı hiss etmirsiniz.\n\nNümunə: həftələrlə qalmış paslı bağlı rezervuar heç nə əlavə edilmədən oksigeninin çox hissəsini itirə bilər."
+  },
+  {
+   "id": "enrichment",
+   "layout": "cards",
+   "title": "Oksigen artıqlığı və alışan atmosfer",
+   "cards": [
+    [
+     "Zənginləşmə",
+     "Sızan oksigen şlanqları və ya havanı \"təzələmək\" üçün oksigen işlətmək materialların şiddətli yanmasına səbəb olur"
+    ],
+    [
+     "Qalıqlar",
+     "Rezervuarlardakı şlam və çöküntülər qarışdırıldıqda və ya qızdırıldıqda alışan buxar buraxır"
+    ],
+    [
+     "İş fəaliyyətləri",
+     "Həlledicilər, örtüklər və kəsmə üçün yanacaq qazı alışan atmosfer yaradır"
+    ],
+    [
+     "Alışdırma",
+     "Odlu iş, statik elektrik, uyğun olmayan elektrik avadanlığı və alətlər onları alışdıra bilər"
+    ]
+   ],
+   "notes": "Həddən artıq oksigen yanğını şiddətləndirir. Qalıqlar, həlledicilər və yanacaq qazı məkanı alışan buxarla doldura bilər. Məkana heç vaxt oksigen üfürməyin.\n\nOksigenlə hopmuş paltar və saç kiçik qığılcımdan şiddətlə yanır. Fasilələrdə kəsmə şlanqlarını məkandan çıxarın."
+  },
+  {
+   "id": "toxic",
+   "layout": "cards",
+   "title": "Zəhərli atmosfer",
+   "cards": [
+    [
+     "Proses qalıqları",
+     "Avadanlıqda qalan hidrogen sulfid, karbohidrogenlər və kimyəvi maddələr"
+    ],
+    [
+     "İşlə buraxılır",
+     "Şlamın qaşınması tutulmuş H2S və digər qazları buraxa bilər"
+    ],
+    [
+     "İşlə gətirilir",
+     "Qaynaq tüstüsü, mühərrik işlənmiş qazı (CO), örtük və təmizləyici vasitələr"
+    ],
+    [
+     "Daxil olma",
+     "Qoşulu xətlərdən, drenajlardan, kanalizasiyadan və ya qonşu qurğudan gələn qaz"
+    ]
+   ],
+   "notes": "Zəhər prosesdən qala, şlam qarışdırılanda ayrıla, öz işinizdən yarana və ya qoşulu xətlərdən gələ bilər.\n\nOrada saxlanılanın və içəri gətirdiyinizin təhlükəsizlik məlumat vərəqlərini oxuyun."
+  },
+  {
+   "id": "layers",
+   "layout": "bullets",
+   "title": "Qazlar məkanda bərabər qarışmır",
+   "items": [
+    "H2S kimi havadan ağır qazlar dibdə toplanır",
+    "Metan kimi yüngül qazlar yuxarıda toplana bilər",
+    "Arakəsmələrin, boşqabların və daxili konstruksiyaların arxasında ciblər yaranır",
+    "Məkanın yuxarı, orta və aşağı hissəsini sınayın"
+   ],
+   "notes": "Qazlar müxtəlif hündürlükdə toplanır. Girişdəki yaxşı göstərici dibi və ya lövhələrin arxasını təsvir etmir.\n\nNümunə götürmə xəttini yavaş endirin və hər səviyyədə gözləyin; göstəricinin boru ilə qalxması vaxt alır.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"120\" y=\"80\" width=\"360\" height=\"460\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"140\" y=\"100\" width=\"320\" height=\"420\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><rect x=\"140\" y=\"100\" width=\"320\" height=\"120\" rx=\"20\" fill=\"#F5A623\" opacity=\".55\"/><rect x=\"140\" y=\"230\" width=\"320\" height=\"140\" fill=\"#22B38F\" opacity=\".45\"/><rect x=\"140\" y=\"380\" width=\"320\" height=\"140\" rx=\"20\" fill=\"#D64545\" opacity=\".5\"/><circle cx=\"200\" cy=\"150\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"300\" cy=\"170\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"400\" cy=\"140\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"220\" cy=\"300\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"380\" cy=\"310\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"250\" cy=\"450\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"330\" cy=\"470\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"410\" cy=\"440\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/></svg>"
+  },
+  {
+   "id": "physical",
+   "layout": "cards",
+   "title": "Qapalı məkan daxilindəki fiziki təhlükələr",
+   "cards": [
+    [
+     "Basdırılma",
+     "Daxil olanın üzərinə axan və ya uçan taxıl, qum, şlam və ya maye"
+    ],
+    [
+     "Hərəkət edən hissələr",
+     "İşə düşə və ya hərəkət edə bilən qarışdırıcılar, konveyerlər və klapanlar"
+    ],
+    [
+     "İsti və soyuq",
+     "İsti səthlər, buxar, zəif hava axını və qoruyucu geyim istilik yükünü artırır"
+    ],
+    [
+     "Yıxılma və giriş",
+     "Nərdivanlar, yaş səthlər, zəif işıq və dar açılışlar"
+    ]
+   ],
+   "notes": "Təhlükə yalnız hava deyil: axan material, hərəkətli hissələr, isti, yıxılma və zəif işıq da ilişdirə və ya xəsarət yetirə bilər.\n\nMəkanda hava yaxşı olsa da, ölümcül ola bilər: kənardan kiminsə işə saldığı qarışdırıcı tipik nümunədir, ona görə onu kilidləyin."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Rezervuar azotla üfürülüb və heç nə iyi gəlmir. Başınızı lükə salmaq təhlükəsizdirmi?",
+   "a": "Xeyr. Azot xəbərdarlıq etmir. Oksigeni az hava açılışda və ondan kənarda da ola bilər. Əvvəlcə yoxlayın, havalandırın və yalnız icazə ilə girin.",
+   "notes": "Xeyr. Azotun iyi yoxdur və açılışdakı havanı doldura bilər. Başınızı kənarda saxlayın, əvvəlcə yoxlayın və havalandırın."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Planlaşdırma, təcrid və giriş icazəsi",
+   "num": "03",
+   "notes": "Təhlükəsizliyin çoxu kimsə girməzdən əvvəl müəyyən edilir."
+  },
+  {
+   "id": "avoid",
+   "layout": "statement",
+   "title": "Birinci sual: işi girmədən görmək olarmı?",
+   "sub": "HSE-nin əsas öhdəlikləri: mümkün olduqda girişdən qaçmaq; giriş qaçılmazdırsa, təhlükəsiz iş sistemi ilə işləmək; iş başlamazdan əvvəl kifayət qədər fövqəladə hal tədbirləri qurmaq.",
+   "notes": "Ən yaxşı giriş heç giriş olmamasıdır. İş kənardan görülə bilirsə, onu seçin. Yoxsa, təhlükəsiz sistemlə işləyin və xilasetmə hazır olsun.\n\nBunu planlaşdırma mərhələsində soruşun. Layihədə əlavə edilən port və ya kamera qurğunun ömrü boyu onlarla girişi aradan qaldıra bilər."
+  },
+  {
+   "id": "no-entry",
+   "layout": "cards",
+   "title": "Girişdən qaçmaq yolları",
+   "cards": [
+    [
+     "Uzaqdan yoxlama",
+     "Kənardan kameralar, dronlar, boroskoplar və nümunə zondları"
+    ],
+    [
+     "Uzaqdan təmizləmə",
+     "Yüksək təzyiqli yuma, vakuum maşınları və rezervuar təmizləmə qurğuları"
+    ],
+    [
+     "Layihə",
+     "Daha böyük giriş, xarici klapan və cihazlar, çıxarıla bilən daxili hissələr"
+    ],
+    [
+     "Kənardan iş",
+     "Açılışlardan kənardan texniki xidmət edin və ya hissəni çıxarın"
+    ]
+   ],
+   "notes": "Kameralar, yuma və daha yaxşı layihə içəri girmək ehtiyacını aradan qaldırır. Planlaşdırmada onları tələb edin.\n\nDirəkdəki güzgü və fənər də heç kim girmədən sadə suala cavab verə bilər."
+  },
+  {
+   "id": "plan",
+   "layout": "steps",
+   "title": "Məkanın girişə hazırlanması",
+   "steps": [
+    [
+     "Qiymətləndirmək",
+     "Məkanın və işin risk qiymətləndirməsi"
+    ],
+    [
+     "Təcrid etmək",
+     "Bütün xətlərin və enerjinin etibarlı təcridi"
+    ],
+    [
+     "Təmizləmək və üfürmək",
+     "Qalıqları boşaltmaq, yumaq, buxarlamaq və ya üfürmək"
+    ],
+    [
+     "Havalandırmaq",
+     "Təmiz hava ilə məcburi havalandırma"
+    ],
+    [
+     "Yoxlamaq və icazə vermək",
+     "Atmosferi sınamaq; icazəni vermək"
+    ]
+   ],
+   "notes": "Qiymətləndirin, təcrid edin, təmizləyin, havalandırın, sonra yoxlayıb icazə verin. Ardıcıllıq vacibdir: məkan təcrid edilməzdən əvvəl sınağın mənası yoxdur.\n\nHər hansı addım mümkün deyilsə, dayanın və yenidən qiymətləndirin. Planın zəif variantı ilə davam etməyin."
+  },
+  {
+   "id": "isolation",
+   "layout": "cards",
+   "title": "Məkanın təcridi",
+   "cards": [
+    [
+     "Texnoloji xətlər",
+     "Hər xəttdə tıxac, kor flans və ya çıxarılmış boru hissəsi; tək bağlı klapan kifayət deyil"
+    ],
+    [
+     "Enerji",
+     "Mühərrikləri, qarışdırıcıları, qızdırıcıları və buxarı kilidləyib birkalayın"
+    ],
+    [
+     "Qeydlər",
+     "Hər təcrid təcrid sertifikatında yazılır və yoxlanılır"
+    ],
+    [
+     "Digər daxil olmalar",
+     "Qaz və ya maye gətirə biləcək drenaj, kanalizasiya və havalandırma borularını bağlayın"
+    ]
+   ],
+   "notes": "Bağlı klapan sıza və ya açıla bilər. Hər xətti tıxayın və ya ayırın, mühərrikləri kilidləyin və məkanı qidalandıran drenaj və havalandırmanı dayandırın.\n\nCizgi ilə xətləri gəzin; qeyd olunmamış drenaj və ya cihaz xətti hələ də məkanı qidalandıra bilər.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"270\" width=\"230\" height=\"60\" fill=\"#9AA9B8\"/><rect x=\"350\" y=\"270\" width=\"230\" height=\"60\" fill=\"#9AA9B8\"/><rect x=\"240\" y=\"240\" width=\"30\" height=\"120\" fill=\"#0E2F56\"/><rect x=\"330\" y=\"240\" width=\"30\" height=\"120\" fill=\"#0E2F56\"/><rect x=\"276\" y=\"200\" width=\"48\" height=\"200\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"286\" y=\"170\" width=\"28\" height=\"40\" fill=\"#F5A623\"/><path d=\"M300 120 l0 30\" stroke=\"#081B33\" stroke-width=\"4\"/><rect x=\"270\" y=\"150\" width=\"60\" height=\"90\" rx=\"8\" fill=\"#D64545\"/><rect x=\"280\" y=\"190\" width=\"40\" height=\"8\" rx=\"4\" fill=\"#FFFFFF\"/><rect x=\"280\" y=\"208\" width=\"30\" height=\"8\" rx=\"4\" fill=\"#FFFFFF\"/><circle cx=\"300\" cy=\"164\" r=\"6\" fill=\"#FFFFFF\"/><path d=\"M100 300 H200\" stroke=\"#D64545\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M180 285 l22 15 l-22 15\" stroke=\"#D64545\" stroke-width=\"10\" fill=\"none\"/><g transform=\"translate(470,460) scale(0.9)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g></svg>"
+  },
+  {
+   "id": "permit",
+   "layout": "table",
+   "title": "OSHA giriş icazəsində nə yazılmalıdır",
+   "head": [
+    "Bənd",
+    "Nümunələr"
+   ],
+   "rows": [
+    [
+     "Məkan, məqsəd, tarix, müddət",
+     "V-101 aparatı, yoxlama, 08:00–16:00"
+    ],
+    [
+     "Adamlar",
+     "Daxil olanlar, nəzarətçilər, giriş rəhbəri"
+    ],
+    [
+     "Təhlükələr və təcrid",
+     "Məkanın təhlükələri; tətbiq olunan təcridlər"
+    ],
+    [
+     "Qəbul edilən giriş şəraiti",
+     "Oksigen, LFL və zəhərli qazlar üzrə hədlər"
+    ],
+    [
+     "Sınaq nəticələri",
+     "İlkin və dövri nəticələr, sınayanın inisialları"
+    ],
+    [
+     "Xilasetmə və rabitə",
+     "Xilasetmə xidməti, necə çağırmaq, radiostansiyalar"
+    ],
+    [
+     "Avadanlıq və digər icazələr",
+     "FMV, qaz monitorları, odlu iş icazəsi"
+    ]
+   ],
+   "notes": "İcazə bu giriş üçün yazılı razılaşmadır. Orada adamlar, təhlükələr, hədlər, nəticələr və xilasetmə göstərilir.\n\nQoşulmazdan əvvəl icazəni oxuyun. Təsvir gördüyünüzə uyğun gəlmirsə, girməyin."
+  },
+  {
+   "id": "permit-rules",
+   "layout": "bullets",
+   "title": "Giriş icazəsi qaydaları",
+   "items": [
+    "Giriş rəhbəri giriş başlamazdan əvvəl icazəni imzalayır",
+    "İcazə daxil olanların görməsi üçün giriş yerində asılır",
+    "Müddət tapşırığın icrası üçün lazım olandan çox ola bilməz",
+    "İş bitəndə və ya şərait dəyişəndə icazə ləğv edilir",
+    "Ləğv edilmiş icazələr ən azı 1 il saxlanılır və təhlil edilir"
+   ],
+   "notes": "İcazə yalnız öz işi, vaxtı və şəraiti üçün etibarlıdır. Nəsə dəyişəndə dayanıb yenisini alın.\n\nNövbə dəyişməsi, hava, iş üsulu və ya həyəcan siqnalı hamısı yeni yoxlama tələb edir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(330,290) scale(0.95)\"><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"300\" rx=\"18\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"-50\" y=\"-168\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"-80\" y=\"-100\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -85 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-92\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"-44\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -29 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-36\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"12\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 27 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"20\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"68\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 83 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"76\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"124\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 139 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"132\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/></g><g transform=\"translate(120,420) scale(0.5)\"><rect x=\"-80\" y=\"-130\" width=\"160\" height=\"260\" rx=\"28\" fill=\"#F5A623\"/><rect x=\"-60\" y=\"-104\" width=\"120\" height=\"120\" rx=\"12\" fill=\"#081B33\"/><rect x=\"-46\" y=\"-92\" width=\"70\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-66\" width=\"62\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-40\" width=\"54\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-14\" width=\"46\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><circle cx=\"-30\" cy=\"70\" r=\"16\" fill=\"#0E2F56\"/><circle cx=\"30\" cy=\"70\" r=\"16\" fill=\"#0E2F56\"/><rect x=\"-20\" y=\"-160\" width=\"40\" height=\"34\" rx=\"8\" fill=\"#9AA9B8\"/></g><g transform=\"translate(500,470) scale(0.7)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g></svg>"
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Aparat yalnız giriş klapanını bağlamaqla təcrid edilib. Giriş üçün bu kifayətdirmi?",
+   "a": "Adətən yox. Klapan sıza və ya açıla bilər. Gözlənilən standart etibarlı təcriddir (tıxac, kor flans və ya çıxarılmış boru hissəsi), kilidlənmiş və qeyd edilmiş.",
+   "notes": "Adətən yox. Tək bağlı klapan etibarlı təcrid deyil. Kor flans, tıxac və ya çıxarılmış hissə istifadə edin, kilidləyin və qeyd edin."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Atmosfer sınağı və havalandırma",
+   "num": "04",
+   "notes": "Havanı hisslərlə qiymətləndirmək olmaz. Bu hissə sınaq və havalandırmanı izah edir."
+  },
+  {
+   "id": "order",
+   "layout": "steps",
+   "title": "Bu ardıcıllıqla sınayın",
+   "steps": [
+    [
+     "Oksigen",
+     "Az oksigen alışan qaz sensorunun göstəricilərinə təsir edir"
+    ],
+    [
+     "Alışan qazlar",
+     "Qaz və buxarlar LFL-in faizi ilə"
+    ],
+    [
+     "Zəhərli",
+     "H2S, CO və qiymətləndirmədə müəyyən edilmiş digər qazlar"
+    ]
+   ],
+   "notes": "Əvvəlcə oksigen, çünki bəzi alışan qaz sensorları onsuz səhv göstərir. Sonra alışan qaz, sonra zəhərlər.\n\nHər dəfə üçünü də yazın. Yaxşı oksigen göstəricisi havada zəhər olmaması demək deyil."
+  },
+  {
+   "id": "how-test",
+   "layout": "cards",
+   "title": "Düzgün sınaq necə aparılır",
+   "cards": [
+    [
+     "Kənardan",
+     "Daxil olmadan, nümunə xətti və ya zondla girişdən əvvəl sınayın"
+    ],
+    [
+     "Bütün səviyyələr",
+     "Yuxarı, orta və aşağı, künclər və daxili hissələrin arxası"
+    ],
+    [
+     "Yararlı cihaz",
+     "Kalibrlənmiş, qazla yoxlanmış və gözlənilən qazlar üçün uyğun"
+    ],
+    [
+     "Qeyd etmək",
+     "Nəticələr, vaxt, cihaz və sınayan icazəyə yazılır"
+    ]
+   ],
+   "notes": "Yoxlanmış cihazla müxtəlif hündürlüklərdə kənardan sınayın və nəticəni yazın. Nümunə götürmək üçün içəri əyilən sınayan artıq daxil olmuş sayılır.\n\nSıfırı qəbul etməzdən əvvəl nasos və sensorun cavab müddətini nəzərə alın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"300\" y=\"160\" width=\"260\" height=\"380\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"320\" y=\"180\" width=\"220\" height=\"340\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><ellipse cx=\"430.0\" cy=\"160\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><rect x=\"360.0\" y=\"146\" width=\"140\" height=\"14\" rx=\"6\" fill=\"#0E2F56\"/><g transform=\"translate(150,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(220,360) scale(0.42)\"><rect x=\"-80\" y=\"-130\" width=\"160\" height=\"260\" rx=\"28\" fill=\"#F5A623\"/><rect x=\"-60\" y=\"-104\" width=\"120\" height=\"120\" rx=\"12\" fill=\"#081B33\"/><rect x=\"-46\" y=\"-92\" width=\"70\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-66\" width=\"62\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-40\" width=\"54\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-14\" width=\"46\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><circle cx=\"-30\" cy=\"70\" r=\"16\" fill=\"#0E2F56\"/><circle cx=\"30\" cy=\"70\" r=\"16\" fill=\"#0E2F56\"/><rect x=\"-20\" y=\"-160\" width=\"40\" height=\"34\" rx=\"8\" fill=\"#9AA9B8\"/></g><path d=\"M240 330 Q330 150 430 160 V250 M430 250 V500\" stroke=\"#081B33\" stroke-width=\"6\" fill=\"none\" stroke-dasharray=\"14 8\"/><circle cx=\"430\" cy=\"220\" r=\"16\" fill=\"#22B38F\"/><circle cx=\"430\" cy=\"360\" r=\"16\" fill=\"#22B38F\"/><circle cx=\"430\" cy=\"500\" r=\"16\" fill=\"#22B38F\"/></svg>"
+  },
+  {
+   "id": "continuous",
+   "layout": "bullets",
+   "title": "Giriş zamanı monitorinq",
+   "items": [
+    "Şərait dəyişir: qalıqlar qaz buraxır, iş tüstü yaradır",
+    "Fasiləsiz monitorinqdən istifadə edin və ya icazədəki intervallarla sınayın",
+    "Daxil olanlar nəfəs zonasında fərdi qaz monitoru daşıyır",
+    "Siqnal səslənəndə və ya şərait dəyişəndə dərhal təxliyə olun",
+    "Hər fasilədən sonra yenidən girməzdən əvvəl təkrar sınayın"
+   ],
+   "notes": "İş gedərkən hava dəyişir. Monitorinqi davam etdirin, monitor taxın və siqnalda çıxın. Fasilələrdən sonra yenidən sınayın.\n\nMonitor siqnal verərsə, əvvəlcə hamı çıxır, sonra kənardan araşdırılır."
+  },
+  {
+   "id": "ventilation",
+   "layout": "cards",
+   "title": "Məkanın havalandırılması",
+   "cards": [
+    [
+     "Təmiz hava",
+     "Təhlükəsiz yerdən təmiz hava istifadə edin; heç vaxt oksigen və ya inert qaz yox"
+    ],
+    [
+     "Yerləşdirmə",
+     "Hava kanalını hava iş sahəsinə və məkanın dibinə çatsın deyə yerləşdirin"
+    ],
+    [
+     "Sorma",
+     "Qaynaq və örtük işlərində tüstünü mənbədə sorun"
+    ],
+    [
+     "Hava götürmə",
+     "Ventilyatorun hava götürmə yerini işlənmiş qazlardan, havalandırma borularından və qaz mənbələrindən uzaq tutun"
+    ]
+   ],
+   "notes": "Təmiz havanı adamların işlədiyi yerə verin, tüstünü çıxarın. Heç vaxt oksigen və ya azot istifadə etməyin.\n\nHavanın eyni açılışdan girib dərhal çıxmadığını, məkandan keçdiyini yoxlayın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"300\" y=\"200\" width=\"260\" height=\"340\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"320\" y=\"220\" width=\"220\" height=\"300\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><ellipse cx=\"430.0\" cy=\"200\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><rect x=\"360.0\" y=\"186\" width=\"140\" height=\"14\" rx=\"6\" fill=\"#0E2F56\"/><circle cx=\"120\" cy=\"420\" r=\"80\" fill=\"#0E2F56\"/><circle cx=\"120\" cy=\"420\" r=\"50\" fill=\"#9AA9B8\"/><path d=\"M120 370 L136 420 L120 470 L104 420 Z\" fill=\"#081B33\"/><path d=\"M190 380 Q240 260 330 200 Q430 160 430 230 V470\" stroke=\"#F5A623\" stroke-width=\"30\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M470 300 q20 -14 40 0\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\"/><path d=\"M470 360 q20 -14 40 0\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\"/><path d=\"M470 420 q20 -14 40 0\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\"/></svg>"
+  },
+  {
+   "id": "ventilation-limits",
+   "layout": "bullets",
+   "title": "Havalandırma sınağı dayandırmaq üçün icazə deyil",
+   "items": [
+    "Havalandırma sızmanı yalnız ventilyator işləyərkən gizlədə bilər",
+    "Ventilyator dayanarsa, atmosfer tez dəyişə bilər",
+    "Havalandırmadan sonra və hər girişdən əvvəl yenidən sınayın",
+    "Qəbul edilən şəraitə nail olmaq mümkün deyilsə, tənəffüs aparatı istifadə edin və ya girməyin"
+   ],
+   "notes": "Ventilyator problemi yalnız işləyərkən gizlədə bilər. Dayanarsa, çıxıb yenidən sınayın. Havanı təhlükəsiz etmək mümkün deyilsə, təlim keçmiş adamlar tənəffüs aparatı istifadə etməli və ya girilməməlidir.\n\nElektrik kəsilərsə nə ediləcəyini razılaşdırın: hamıya məlum dərhal təxliyə siqnalı."
+  },
+  {
+   "id": "instrument",
+   "layout": "bullets",
+   "title": "İşdən əvvəl qaz detektorunun yoxlanması",
+   "items": [
+    "Kalibrləmə müddəti cihazda göstərildiyi kimi bitməyib",
+    "İstehsalçının tələb etdiyi kimi məlum qazla yoxlanıb",
+    "Doldurulub, sensorlar təmizdir, siqnallar işləyir",
+    "Nümunə nasosu və xətti sızma və tıxanma üzrə yoxlanıb",
+    "İstifadəçilər bu model və siqnal ayarları üzrə təlim keçib"
+   ],
+   "notes": "Boşalmış, kalibrlənməmiş və ya qazla yoxlanmamış detektor yalançı rahatlıq verir. Onu hər gün yoxlayın.\n\nBaşlamazdan əvvəl məkandan uzaqda təmiz havada sürətli yoxlama aparın."
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Oksigen niyə alışan qazdan əvvəl sınanır?",
+   "a": "Çünki bir çox alışan qaz sensorunun düzgün göstərməsi üçün oksigen lazımdır və az oksigenin özü ölümcül təhlükədir. OSHA ardıcıllığı müəyyən edir: oksigen, alışan, zəhərli.",
+   "notes": "Çünki az oksigenin özü ölümcüldür və alışan qaz göstəricilərini səhv edə bilər."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Daxil olanlar, nəzarətçilər və giriş rəhbərləri",
+   "num": "05",
+   "notes": "Üç rol girişi nəzarətdə saxlayır. Hər birinin aydın vəzifələri var."
+  },
+  {
+   "id": "entrant",
+   "layout": "cards",
+   "title": "Səlahiyyətli daxil olanın vəzifələri",
+   "cards": [
+    [
+     "Bilmək",
+     "Təhlükələri, əlamət və simptomları, təsirin nəticələrini"
+    ],
+    [
+     "İstifadəsi",
+     "İcazədə göstərilən avadanlıq və FMV-dən düzgün istifadə"
+    ],
+    [
+     "Əlaqə saxlamaq",
+     "Nəzarətçi ilə daim əlaqədə olmaq"
+    ],
+    [
+     "Çıxmaq",
+     "Əmr, siqnal, simptom və ya qadağan edilmiş şərait olduqda dərhal çıxmaq"
+    ]
+   ],
+   "notes": "Daxil olan təhlükələri bilir, əlaqəni saxlayır və ilk əmr, siqnal və ya simptomda çıxır.\n\nBaşgicəllənmə, yorğunluq və ya iy hiss edirsinizsə, deyin və çıxın. Əmin olmağı gözləməyin."
+  },
+  {
+   "id": "attendant",
+   "layout": "cards",
+   "title": "Nəzarətçinin vəzifələri",
+   "cards": [
+    [
+     "Kənarda qalmaq",
+     "Başqa nəzarətçi əvəz edənə qədər giriş zamanı məkandan kənarda qalmaq"
+    ],
+    [
+     "Saymaq",
+     "İçəridə kimin olduğunu daim bilmək"
+    ],
+    [
+     "İzləmək və danışmaq",
+     "İçəridəki və kənardakı şəraiti izləmək; daxil olanlarla əlaqə saxlamaq"
+    ],
+    [
+     "Tədbir görmək",
+     "Təxliyə əmri vermək, xilasetməni çağırmaq, kənar adamları buraxmamaq; başqa vəzifə yoxdur"
+    ]
+   ],
+   "notes": "Nəzarətçi kənarda qalır, içəridəkiləri sayır, izləyir və kömək çağırır. Əvəz edilmədən və bunun üçün təlim keçmədən heç vaxt getmir və xilas etməyə girmir.\n\nİçəridəkilərin yazılı sayını aparın. Yanğın və ya təxliyədə bu siyahı xilaskarlara kimi axtaracağını deyir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"300\" y=\"460\" width=\"260\" height=\"80\" fill=\"#9AA9B8\"/><ellipse cx=\"430\" cy=\"460\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><g transform=\"translate(200,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(110,380) scale(0.3)\"><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"300\" rx=\"18\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"-50\" y=\"-168\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"-80\" y=\"-100\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -85 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-92\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"-44\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -29 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-36\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"12\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 27 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"20\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"68\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 83 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"76\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/></g><path d=\"M240 380 Q330 300 430 470\" stroke=\"#F5A623\" stroke-width=\"6\" fill=\"none\"/><path d=\"M250 200 q30 -30 60 0 M240 180 q40 -45 80 0\" stroke=\"#22B38F\" stroke-width=\"7\" fill=\"none\"/></svg>"
+  },
+  {
+   "id": "supervisor",
+   "layout": "cards",
+   "title": "Giriş rəhbərinin vəzifələri",
+   "cards": [
+    [
+     "Girişdən əvvəl",
+     "İmzalamazdan əvvəl icazəni, sınaqları, təcridləri və avadanlığı yoxlamaq"
+    ],
+    [
+     "Xilasetmə",
+     "Xilasetmə xidmətinin mövcud olduğunu və çağırıla bildiyini yoxlamaq"
+    ],
+    [
+     "Tədbir",
+     "Kənar adamları uzaqlaşdırmaq; şəraitin saxlanıldığını yoxlamaq"
+    ],
+    [
+     "Bağlamaq",
+     "İş bitəndə və ya şərait dəyişəndə girişi dayandırıb icazəni ləğv etmək"
+    ]
+   ],
+   "notes": "Giriş rəhbəri hər şeyi yoxlayır, imzalayır və icazəni bağlayır. Xilasetmənin çağırıla bilməsini də təmin edir.\n\nOfisdən yox, sahədə yoxlayın. Baxmadan atılan imza yalançı təhlükəsizlik verir."
+  },
+  {
+   "id": "communication",
+   "layout": "bullets",
+   "title": "Rabitə və girişə nəzarət",
+   "items": [
+    "Üsulu razılaşdırın: səs, radio, kəndir siqnalları və ya video",
+    "\"Hər şey qaydasındadır\", \"çıx\" və \"kömək\" siqnallarını razılaşdırın",
+    "Giriş yerində giriş jurnalı və ya birka lövhəsi istifadə edin",
+    "Girişi hasarlayın və xəbərdarlıq nişanı asın"
+   ],
+   "notes": "Girişdən əvvəl necə danışacağınızı və siqnalların mənasını razılaşdırın, içəridə kimin olduğunu göstərən lövhə saxlayın.\n\nRadionu məkanın içindən sınayın: polad divarlar onu bloklaya bilər."
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "İçəridə iki adam olarkən nəzarətçidən anbardan alət gətirməsini xahiş edirlər. O nə etməlidir?",
+   "a": "İmtina etməlidir. Nəzarətçi giriş yerində qalmalı və daxil olanları izləməyə mane olan heç bir vəzifəsi olmamalıdır.",
+   "notes": "İmtina edir. Nəzarətçi girişi tərk edə bilməz. Aləti başqası gətirir."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Fövqəladə hal tədbirləri və xilasetmə",
+   "num": "06",
+   "notes": "Xilasetmə girişdən əvvəl planlaşdırılmalıdır, çünki onu yerində fikirləşməyə vaxt yoxdur."
+  },
+  {
+   "id": "rescue-first",
+   "layout": "statement",
+   "title": "Xilasetmə planı yoxdursa, giriş yoxdur",
+   "sub": "Xilasetmə tədbirləri kimsə girməzdən əvvəl yerində və sınanmış olmalıdır. Yalnız ictimai fövqəladə xidmətləri çağırmaq xilasetmə planı deyil.",
+   "notes": "Plan yoxdursa, giriş yoxdur. İctimai xidmətləri gözləmək çox uzun çəkə bilər, ona görə kimin və necə xilas edəcəyini bilin.\n\nSoruşun: kim, hansı avadanlıqla gələcək və bu neçə dəqiqə çəkəcək? Aydın cavab yoxdursa, başlamayın."
+  },
+  {
+   "id": "rescue-types",
+   "layout": "cards",
+   "title": "Xilasetmə variantları, üstünlük sırası ilə",
+   "cards": [
+    [
+     "Özünü xilas etmə",
+     "Daxil olanlar ilk xəbərdarlıq və ya siqnalda özləri çıxır"
+    ],
+    [
+     "Girmədən xilasetmə",
+     "Kənardan idarə olunan xilasetmə ipi və bucurqad"
+    ],
+    [
+     "Girərək xilasetmə",
+     "Tənəffüs aparatlı təlim keçmiş və təchiz olunmuş xilasetmə komandası"
+    ],
+    [
+     "Tibbi yardım",
+     "İlk yardım, oksigenlə reanimasiya və nəqliyyat təşkil edilib"
+    ]
+   ],
+   "notes": "Ən yaxşısı özünüz çıxmaqdır. Sonra adamı kənardan çəkib çıxarmaqdır. Təlimli komandanın girməsi sonuncu və ən təhlükəli variantdır.\n\nGiriş dəliyini və avadanlığı elə seçin ki, kəmərli huşsuz adam həqiqətən keçə bilsin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><path d=\"M300 70 L430 130 L490 260 L430 390 L300 450 L170 390 L110 260 L170 130 Z\" fill=\"#D64545\"/><path d=\"M230 260 H370\" stroke=\"#FFFFFF\" stroke-width=\"40\" stroke-linecap=\"round\"/><g transform=\"translate(100,540) scale(0.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"420\" y=\"490\" width=\"160\" height=\"50\" fill=\"#9AA9B8\"/><ellipse cx=\"500\" cy=\"490\" rx=\"40\" ry=\"10\" fill=\"#081B33\"/></svg>"
+  },
+  {
+   "id": "retrieval",
+   "layout": "cards",
+   "title": "Xilasetmə-çıxarma sistemləri (OSHA 1910.146(k)(3))",
+   "cards": [
+    [
+     "Təhlükəsizlik kəməri",
+     "İpi arxanın mərkəzinə və ya başdan yuxarıya bağlanan sinə və ya tam bədən kəməri"
+    ],
+    [
+     "İp kənarda",
+     "Digər ucu kənardakı sabit nöqtəyə və ya mexaniki qurğuya bağlanır"
+    ],
+    [
+     "Şaquli məkanlar",
+     "5 futdan (1,52 m) dərin şaquli məkanlar üçün mexaniki qurğu lazımdır"
+    ],
+    [
+     "Hazırlıq",
+     "Qurğu və ip giriş başlamazdan əvvəl qurulub yoxlanılır"
+    ]
+   ],
+   "notes": "Kəmər və ip girmədən xilas etməyə imkan verir. Dərin şaquli məkanlarda bucurqad lazımdır, çünki adam başqasını əllə qaldıra bilməz.\n\nİp daha böyük risk yaradacaqsa (məsələn, daxili hissələrə ilişərsə), onu istifadə etməyin; onda başqa üsul planlaşdırın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"220\" y=\"480\" width=\"300\" height=\"60\" fill=\"#9AA9B8\"/><ellipse cx=\"370\" cy=\"480\" rx=\"60\" ry=\"14\" fill=\"#081B33\"/><path d=\"M370 90 L250 480 M370 90 L490 480 M370 90 L380 470\" stroke=\"#0E2F56\" stroke-width=\"14\" stroke-linecap=\"round\"/><rect x=\"282\" y=\"280\" width=\"50\" height=\"60\" rx=\"10\" fill=\"#F5A623\"/><circle cx=\"307\" cy=\"310\" r=\"14\" fill=\"#081B33\"/><path d=\"M370 96 V500\" stroke=\"#F5A623\" stroke-width=\"5\"/><g transform=\"translate(130,530) scale(0.95)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "rescue-steps",
+   "layout": "steps",
+   "title": "Nəsə səhv gedərsə",
+   "steps": [
+    [
+     "Həyəcan",
+     "Nəzarətçi siqnal verir; heç kim girmir"
+    ],
+    [
+     "Təxliyə etmək",
+     "Hamıya çıxmağı əmr etmək; girmədən çıxarmaya başlamaq"
+    ],
+    [
+     "Xilasetmə komandası",
+     "Tənəffüs aparatlı təlim keçmiş komanda"
+    ],
+    [
+     "Qayğı",
+     "İlk yardım, sonra tibbi təxliyə"
+    ]
+   ],
+   "notes": "Siqnal, təxliyə, təlimli komanda ilə xilasetmə, qayğı. Ardıcıllıq ikinci qurbanın qarşısını alır.\n\nSiqnal mesajını demək məşqi edin: yer, adam sayı, nə baş verib."
+  },
+  {
+   "id": "drills",
+   "layout": "bullets",
+   "title": "Xilasetməyə hazırlıq",
+   "items": [
+    "Xilasetmə komandası bu növ məkan və avadanlıq üzrə təlim keçib",
+    "Xilasetmə ən azı 12 ayda bir dəfə məşq edilir (OSHA)",
+    "Məşqlərdə real və ya nümayəndə məkan istifadə olunur",
+    "Xilasetmə avadanlığı yoxlanılıb və giriş yerində saxlanılır",
+    "Xəstəxanalar təhlükələr barədə məlumatlandırılıb; təhlükəsizlik vərəqləri hazırdır"
+   ],
+   "notes": "Heç vaxt məşq edilməmiş plan uğursuz ola bilər. Real avadanlıqla ən azı ildə bir dəfə məşq edin və onu girişdə hazır saxlayın.\n\nMəşq çox vaxt açılışın xərək üçün kiçik olduğunu və ya radionun işləmədiyini göstərir. Bunu onda bilmək daha yaxşıdır."
+  },
+  {
+   "id": "valero-lessons",
+   "layout": "cards",
+   "title": "Valero azot ölümlərinin dərsləri",
+   "cards": [
+    [
+     "Təhlükəni işarələmək",
+     "Azotla üfürülən avadanlığın açılışlarını aydın işarələyin və hasarlayın"
+    ],
+    [
+     "Riski izah etmək",
+     "Hər işçini azotla boğulma təhlükəsi üzrə öyrədin"
+    ],
+    [
+     "Xilasetməyə nəzarət",
+     "Xilaskarlar plana əməl edir, heç vaxt hissə qapılıb girmir"
+    ],
+    [
+     "İcazələri yoxlamaq",
+     "İcazə verənlər iş yerinə gəlir və icazə praktikasını yoxlayır"
+    ]
+   ],
+   "notes": "İnert açılışları işarələyin və hasarlayın, hamını azot barədə öyrədin, xilasetməni nəzarətdə saxlayın və icazələri iş yerində yoxlayın.\n\nNövbəti icazənizdə soruşun: inert qaz harada ola bilər və açılışlar necə işarələnib?"
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "6 m dərinlikdə şaquli aparatın içindəki adam cavab vermir. Nəzarətçinin ilk hərəkəti nədir?",
+   "a": "Siqnal verib xilasetmə komandasını çağırmaq, sonra bucurqadla girmədən çıxarmaya başlamaq. İçəri girməmək.",
+   "notes": "Siqnal verin, xilasetməni çağırın və bucurqadı kənardan işə salın. İçəri girməyin."
+  },
+  {
+   "id": "deep-1",
+   "title": "Qapalı məkanlar niyə sağlam düşüncəni aldadır",
+   "notes": "Sağlam düşüncə burada uğursuz olur, çünki hava normal görünür, dəyişir, bizi xilas etməyə itələyir və kağız sübut deyil.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Hava normal görünür",
+     "Oksigen çatışmazlığının iyi və rəngi yoxdur, hisslər xəbərdarlıq etmir."
+    ],
+    [
+     "Şərait dəyişir",
+     "Şlam, sızan xətlər və işin özü yaxşı sınaqdan sonra havanı dəyişə bilər."
+    ],
+    [
+     "Xilasetmə təcili görünür",
+     "Yoldaşının yıxıldığını görmək adamları özlərini qorumazdan əvvəl hərəkətə itələyir."
+    ],
+    [
+     "Kağız sübut deyil",
+     "İmzalanmış icazə yalnız sahə onun təsvirinə uyğun olduqda etibarlıdır."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: nahar fasiləsi (şərti)",
+   "notes": "Bu şərti briqada ventilyator dayandıqdan sonra köhnə sınağa etibar etdi. Hər fasilədən sonra yeni sınaq lazımdır.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Briqada fasilədən qayıdıb birbaşa rezervuara girir"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Təkrar sınaq yoxdur; ventilyator dayanmışdı"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Havalandırmanı yenidən başlatmaq, sınamaq, icazəni yenidən imzalamaq"
+    ],
+    [
+     "Dərs",
+     "Hər fasilə sonuncu sınaqdan gələn inamı bitirir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: drenaj xətti (şərti)",
+   "notes": "Bağlı drenajdan gələn iy bağlamağın təcrid demək olmadığını göstərir. Çıxın, xətti tıxayın və yenidən sınayın.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Daxil olan toplayıcı quyunun təmizlənməsi zamanı iy barədə xəbər verir"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Qoşulu drenaj bağlanmış, amma tıxanmamışdı"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Çıxmaq, siqnal vermək, xətti tıxamaq, yenidən sınamaq"
+    ],
+    [
+     "Dərs",
+     "Klapan və ya tıxac etibarlı təcrid deyil"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: qaz sınağı qeydi",
+   "notes": "Qeyddə vaxt, hündürlük və qiymətlər, fasilədən sonra da daxil olmaqla göstərilir. Sınayan bunu qoyub getməlidir.",
+   "layout": "table",
+   "head": [
+    "Vaxt",
+    "Sınaq nöqtəsi",
+    "O2 %",
+    "LFL %",
+    "H2S ppm"
+   ],
+   "rows": [
+    [
+     "07:40",
+     "Yuxarı",
+     "20.9",
+     "0",
+     "0"
+    ],
+    [
+     "07:42",
+     "Orta",
+     "20.9",
+     "0",
+     "0"
+    ],
+    [
+     "07:44",
+     "Aşağı",
+     "20.8",
+     "0",
+     "0"
+    ],
+    [
+     "10:15 (fasilədən sonra)",
+     "Aşağı",
+     "20.9",
+     "0",
+     "0"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "Sadalanan qaydalar istinaddır. Milli qanunvericilik və sahə proseduru üstündür.",
+   "layout": "bullets",
+   "items": [
+    "OSHA 29 CFR 1910.146, icazə tələb olunan qapalı məkanlar",
+    "Böyük Britaniyanın Qapalı Məkanlar Qaydaları 1997 və HSE ACOP L101",
+    "NIOSH-in qapalı məkan ölümləri üzrə nəşrləri",
+    "ABŞ CSB hadisə araşdırması, Valero Delaver-Siti, 2005"
+   ]
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Qapalı məkana girişin qızıl qaydaları",
+   "items": [
+    "İş kənardan görülə bilirsə, girməyin",
+    "İcazə yoxdursa, giriş yoxdur",
+    "Hər xətti və enerji mənbəyini təcrid edin",
+    "Oksigen, alışan, zəhərli qazları ardıcıllıqla sınayın",
+    "Təmiz hava ilə havalandırın, heç vaxt oksigenlə yox",
+    "İçəridə ikən havanı izləyin",
+    "Nəzarətçi daim girişdə olsun",
+    "Əvvəlcə xilasetmə planı və avadanlıq hazır olsun",
+    "Təlimsiz xilas etməyə girməyin",
+    "İlk siqnal və ya simptomda çıxın"
+   ],
+   "notes": "Hər qaydanı yavaş oxuyun. Ölümlərin qarşısını alan bunlardır."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Qapalı məkanda hava xəbərdarlıqsız öldürə bilər",
+   "sub": "Girişdən qaçın, təcrid edin, sınayın, havalandırın, izləyin və kənardan xilas etməyə hazır olun. Yoldaşınızın ikinci qurban olmasına yol verməyin.",
+   "notes": "Girişdən qaçın, təcrid edin, sınayın, havalandırın, izləyin və kənardan xilas edin."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Yekun imtahan",
+   "items": [
+    "Kursun sual bankından təsadüfi seçilmiş 20 sual",
+    "Test: hər sualda bir düzgün cavab",
+    "30 dəqiqə; keçid balı 80% (20-dən 16)",
+    "İki cəhd; ikinci cəhddən əvvəl kursu təkrar edin",
+    "Uğur qazanan namizədlər nömrələnmiş bitirmə sertifikatı alır"
+   ],
+   "notes": "İmtahanda təsadüfi seçilmiş 20 sual, 30 dəqiqə və 80 faiz keçid balı var. İki cəhdiniz var."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik — girməzdən əvvəl sınayın",
+   "sub": "20 suallıq yekun imtahana başlamaq üçün İmtahan bölməsini açın.",
+   "notes": "Hazır olduqda \"İmtahan\" bölməsini açın."
+  }
+ ]
+}
