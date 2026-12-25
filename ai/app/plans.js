@@ -1,7 +1,7 @@
 // HSE Plan and Emergency Response Plan: form, editor, Word and PDF. The document is a list of sections with text lines and one table.
 import { PL_ROLE, PL_PEOPLE, PL_SHIFT, PL_HAVE } from "./plans-core.js?v=1";
 import { PL_SITES, PL_FEATURES, PL_SCENARIOS } from "./plans-lists.js?v=1";
-import { initWorkSearch } from "./form-tools.js?v=6";
+import { initWorkSearch } from "./form-tools.js?v=7";
 const S = v => String(v ?? ""), esc = s => S(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"), split = v => S(v).split(/\s*;\s*/).filter(Boolean);
 const chip = (g, v, t) => `<label class="chip"><input type="checkbox" data-pl="${g}" value="${v}"><span>${esc(t)}</span></label>`, opts = (first, l) => `<option value="">${first}</option>` + l.map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join("");
 const field = (id, label, inner, cls = "") => `<div class="field ${cls}"><label for="${id}">${label}</label>${inner}</div>`, input = (id, label, ph = "", type = "text") => field(id, label, `<input id="${id}" type="${type}" maxlength="300" placeholder="${esc(ph)}">`);

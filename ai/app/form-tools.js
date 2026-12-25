@@ -62,7 +62,7 @@ export function splitTicks(text, values) { const l = list(text); return [l.filte
 export function restoreWork(root, i, { nameOf }) {
   const f = n => root.querySelector(`[data-field="${n}"]`), set = (n, v) => put(f(n), v || ""), work = root.querySelector("#qp-work"), name = nameOf(i.library_id) || [...work.options].map(o => o.value).find(v => /^Other/.test(v));
   if (name && [...work.options].some(o => o.value === name)) { work.value = name; work.onchange?.(); }
-  const place = root.querySelector("#qp-place"), [site, p] = splitPlace(i.location, [...place.options].map(o => o.textContent).filter(t => t && !/^(Select|Other)/.test(t))); place.value = p; set("location", site);
+  const place = root.querySelector("#qp-place"), [site, p] = splitPlace(i.location, [...place.options].map(o => o.textContent).filter(t => t && !/^(Select|Other)/.test(t))); place.value = p; place.onchange?.(); set("location", site);
   for (const g of ["conditions", "permits", "emergency"]) { const [on, rest] = splitTicks(i[g], [...root.querySelectorAll(`[data-chip="${g}"]`)].map(e => e.value)); ticks(root, `[data-chip="${g}"]`, on); set(g, rest); }
   const crew = /^a crew of ([^;]+)(?:; )?(.*)$/s.exec(i.people || ""), sel = root.querySelector("#qp-crew"); sel.value = crew && [...sel.options].some(o => o.value === crew[1]) ? crew[1] : ""; set("people", crew ? crew[2] : i.people);
   const m = String(i.risk_matrix || ""), own = m && !/^(Standard 5x5|Simple 3x3)/.test(m); root.querySelector("#qp-matrix").value = own ? "own" : /^Simple 3x3/.test(m) ? "std3" : "std5"; set("risk_matrix", own ? m : "");

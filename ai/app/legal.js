@@ -4,12 +4,15 @@ const ACTIVITIES = [["construction", "Construction work"], ["height", "Work at h
 const field = (label, inner) => `<div class="field"><label>${label}</label>${inner}</div>`;
 
 export function initLegalForm(root) {
-  root.innerHTML = field("Country *", `<select data-lr="lr_country">${COUNTRIES.map(([v, t]) => `<option value="${v}">${t}</option>`).join("")}</select>`)
-    + field("Country name (only for another country)", `<input data-lr="lr_country_name" placeholder="Turkey">`)
+  root.innerHTML = `<div class="field" data-step><label>Country *</label><select data-lr="lr_country">${COUNTRIES.map(([v, t]) => `<option value="${v}">${t}</option>`).join("")}</select><div class="field hidden" data-lr-own><label>Write the country *</label><input data-lr="lr_country_name" maxlength="120" placeholder="e.g. Qatar"></div></div>`
     + field("Company or project", `<input data-lr="lr_company">`)
     + field("Who keeps this register?", `<input data-lr="lr_owner" placeholder="HSE Manager">`)
     + field("What work do you do? *", `<div>${ACTIVITIES.map(([v, t]) => `<label style="display:inline-flex;gap:6px;margin:4px 12px 4px 0"><input type="checkbox" data-lr-act="${v}" style="width:auto"> ${t}</label>`).join("")}</div>`)
     + field("Client or contract requirements", `<textarea data-lr="lr_client" rows="3" placeholder="Client HSE rules, permits, licences"></textarea>`);
+  root.querySelector('[data-lr="lr_country"]').onchange = () => ownCountry(root);
+}
+function ownCountry(root) {
+  root.querySelector("[data-lr-own]").classList.toggle("hidden", root.querySelector('[data-lr="lr_country"]').value !== "other");
 }
 export function collectLegal(root) {
   const d = {};
@@ -19,6 +22,7 @@ export function collectLegal(root) {
 }
 export function restoreLegal(root, i) {
   root.querySelectorAll("[data-lr]").forEach(e => { e.value = i[e.dataset.lr] || (e.tagName === "SELECT" ? e.options[0].value : ""); });
+  ownCountry(root);
   const on = String(i.lr_activities || "").split(/\s*;\s*/);
   root.querySelectorAll("[data-lr-act]").forEach(e => { e.checked = on.includes(e.dataset.lrAct); });
 }
