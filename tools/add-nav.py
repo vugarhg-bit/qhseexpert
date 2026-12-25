@@ -25,7 +25,7 @@ header .qm .qd a.mo{display:none}
 @media(max-width:900px){header .w{gap:8px}header .qn{flex-direction:column;align-items:stretch;gap:8px;order:5;width:100%;min-width:0}header .qa{width:0;min-width:100%;flex-wrap:nowrap;overflow-x:auto;gap:8px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent);padding-right:24px;box-sizing:border-box}header .qa::-webkit-scrollbar{display:none}header .qn a{flex:none;display:flex;align-items:center;justify-content:center;min-height:44px;padding:4px 16px!important;border-radius:14px;font-size:13.5px!important;font-weight:700;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);white-space:nowrap}header .qs{gap:6px}header .qs a{flex:1 1 auto!important;padding:4px 6px!important;font-size:12.5px!important;text-align:center}header .qs small{font-size:10.5px!important}header .qm{order:4;margin-left:auto}header .qm .qd{right:0;left:auto;max-width:92vw}}
 </style>"""
 OLD = re.compile(r'<a href="(?:/(?:ru/|az/)?|/(?:ru/|az/)?#contact|/(?:ru/|az/)?(?:documents|news|guides|tenders|services)/)">[^<]*</a>')
-AI_NAME = {"en": "AI Document Builder", "az": "AI sənəd generatoru", "ru": "AI-генератор документов"}
+AI_NAME = {"en": "AI Documents", "az": "AI Sənədlər", "ru": "ИИ-Документы"}
 def block(lang):
     t = L[lang]; p = "" if lang == "en" else "/" + lang
     main = [("/ai/", AI_NAME[lang]), (p + "/#training", t["training"]), ("https://app.qhseexpert.com", t["plat"])]

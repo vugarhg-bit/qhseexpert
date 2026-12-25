@@ -4,9 +4,9 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), SITE = "https://qhseexpert.com";
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const HOME_META = {
-  en: { t: "AI Document Builder for HSE & Quality | QHSE Expert", d: "AI that creates HSE and quality documents: risk assessments, method statements, procedures, audits. QHSE Platform and online HSE training." },
-  az: { t: "SƏTƏM və keyfiyyət üçün AI sənəd generatoru | QHSE Expert", d: "SƏTƏM və keyfiyyət sənədləri yaradan süni intellekt: risk qiymətləndirməsi, iş metodu, prosedur, audit. QHSE Platforma və onlayn təlimlər." },
-  ru: { t: "AI-генератор документов по HSE и качеству | QHSE Expert", d: "Искусственный интеллект, который создаёт документы по HSE и качеству: оценки рисков, методы работ, процедуры, аудиты. QHSE-платформа и обучение." },
+  en: { t: "AI Documents for HSE & Quality | QHSE Expert", d: "AI that creates HSE and quality documents: risk assessments, method statements, procedures, audits. QHSE Platform and online HSE training." },
+  az: { t: "SƏTƏM və keyfiyyət üçün AI Sənədlər | QHSE Expert", d: "SƏTƏM və keyfiyyət sənədləri yaradan süni intellekt: risk qiymətləndirməsi, iş metodu, prosedur, audit. QHSE Platforma və onlayn təlimlər." },
+  ru: { t: "ИИ-Документы по HSE и качеству | QHSE Expert", d: "Искусственный интеллект, который создаёт документы по HSE и качеству: оценки рисков, методы работ, процедуры, аудиты. QHSE-платформа и обучение." },
 };
 const LP = { en: "/", az: "/az/", ru: "/ru/" };
 const hre = rel => ["en", "az", "ru"].map(l => `<link rel="alternate" hreflang="${l}" href="${SITE}${l === "en" ? "" : "/" + l}${rel}">`).join("") + `<link rel="alternate" hreflang="x-default" href="${SITE}${rel}">`;
