@@ -4,9 +4,9 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), SITE = "https://qhseexpert.com";
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const HOME_META = {
-  en: { t: "QHSE Expert: AI Documents, QHSE Platform, Online Training", d: "Digital HSE and quality solutions: AI Document Builder, QHSE Platform and online training with certificates." },
-  az: { t: "QHSE Expert: AI sənədlər, QHSE Platforma, onlayn təlim", d: "SƏTƏM və keyfiyyət üçün rəqəmsal həllər: AI sənəd generatoru, QHSE Platforma və sertifikatlı onlayn təlimlər." },
-  ru: { t: "QHSE Expert: AI-документы, QHSE-платформа, онлайн-обучение", d: "Цифровые решения для HSE и качества: AI-генератор документов, QHSE-платформа и онлайн-обучение с сертификатами." },
+  en: { t: "QHSE Expert: AI Risk Assessment Generator & HSE Training", d: "AI risk assessment and method statement generator, and online HSE training with certificates." },
+  az: { t: "QHSE Expert: AI sənəd generatoru və SƏTƏM təlimləri", d: "AI risk qiymətləndirmə və iş metodu generatoru, sertifikatlı onlayn SƏTƏM təlimləri." },
+  ru: { t: "QHSE Expert: ИИ-генератор документов и обучение HSE", d: "ИИ-генератор оценки рисков и методов работ, онлайн-обучение по HSE с сертификатами." },
 };
 const LP = { en: "/", az: "/az/", ru: "/ru/" };
 const hre = rel => ["en", "az", "ru"].map(l => `<link rel="alternate" hreflang="${l}" href="${SITE}${l === "en" ? "" : "/" + l}${rel}">`).join("") + `<link rel="alternate" hreflang="x-default" href="${SITE}${rel}">`;
