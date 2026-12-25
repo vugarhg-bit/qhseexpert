@@ -1,0 +1,1129 @@
+{
+ "slug": "visual-weld-inspection",
+ "code": "QE-VWI-01",
+ "title": "Qaynaq tikişlərinə vizual nəzarətin əsasları",
+ "subtitle": "Qaynaqdan əvvəl, qaynaq zamanı və sonra: nəyi yoxlamalı, necə qiymətləndirməli və necə qeyd etməli",
+ "summary": "Müfəttişin rolu və standartlar, qaynaqdan əvvəl və qaynaq zamanı yoxlamalar, qaynaq qüsurları və səbəbləri, qəbul səviyyələri, qeydlər, təmir və NDT nə vaxt lazımdır.",
+ "duration": "1 saat 05 dəq",
+ "status": "Approved",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 4,
+  "2": 4,
+  "3": 4,
+  "4": 5,
+  "5": 3
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Qaynaq tikişlərinə vizual nəzarətin əsasları",
+   "sub": "Qaynaqdan əvvəl, qaynaq zamanı və sonra: nəyi yoxlamalı, necə qiymətləndirməli və necə qeyd etməli",
+   "meta": "QHSE Expert · QE-VWI-01 kursu",
+   "notes": "Bu kursu müstəqil öyrənirsiniz. O, qaynaqdan əvvəl, qaynaq zamanı və sonra nəyi yoxlamalı, qüsurları necə tanımalı və nəticələri necə qeyd etməli olduğunuzu göstərir. Hər slaydın altındakı izahı oxuyun.\n\nBu kurs sizə vizual nəzarət müfəttişi sertifikatı vermir. Sonda 20 suallıq test var."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə bacaracaqsınız",
+   "items": [
+    "Qaynaqlı konstruksiyaların istehsalında QA/QC müfəttişinin rolunu izah etmək",
+    "Qaynaq keyfiyyəti və vizual nəzarət üzrə əsas standartları adlandırmaq",
+    "Qaynaqdan əvvəl, qaynaq zamanı və sonra yoxlamalar aparmaq",
+    "Tipik qaynaq qüsurlarını və adi səbəblərini tanımaq",
+    "Nəticələri qeyd etmək, NCR açmaq və təmirə nəzarət etmək"
+   ],
+   "notes": "Kursdan sonra müfəttişin rolunu, əsas sənədləri və standartları, yoxlamanın üç mərhələsini və tipik qüsurları biləcəksiniz."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Müfəttiş, standartlar və sənədlər",
+     "5 dəq"
+    ],
+    [
+     "2",
+     "Qaynaqdan əvvəl yoxlamalar",
+     "5 dəq"
+    ],
+    [
+     "3",
+     "Qaynaq zamanı yoxlamalar",
+     "5 dəq"
+    ],
+    [
+     "4",
+     "Hazır tikiş: qüsurlar və səbəblər",
+     "10 dəq"
+    ],
+    [
+     "5",
+     "Qəbul, qeydlər, təmir və NDT",
+     "5 dəq"
+    ],
+    [
+     "İmtahan",
+     "20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Kurs işin ardınca gedir: əvvəlcə sənədlər, sonra qaynaqdan əvvəl, qaynaq zamanı və sonra, daha sonra qəbul, qeydlər və təmir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Müfəttiş, standartlar və sənədlər",
+   "num": "01",
+   "notes": "Tikişə baxmazdan əvvəl qaydaları bilin."
+  },
+  {
+   "id": "why-vt",
+   "layout": "statement",
+   "title": "Qaynaq xüsusi prosesdir: onun keyfiyyətini hazır məmulatda tam yoxlamaq mümkün deyil",
+   "sub": "Ona görə prosesin, adamların və materialların idarə edilməsi tikişin son görünüşü qədər vacibdir.",
+   "notes": "Hazır tikişə baxmaq içəridəki hər şeyi göstərmir. Buna görə birləşmə, prosedur, qaynaqçı və materiallar boyunca nəzarətdə saxlanılır.\n\nİstilik, nəmlik və ya buraxılmış keçid hamar səthin altında qüsur qoya bilər. Hər mərhələyə nəzarət bu riski azaldır."
+  },
+  {
+   "id": "role",
+   "layout": "cards",
+   "title": "Müfəttişin rolu",
+   "cards": [
+    [
+     "Yoxlamaq",
+     "İşin cizgiyə, spesifikasiyaya, WPS və ITP-yə uyğunluğunu yoxlamaq"
+    ],
+    [
+     "Şahidlik etmək",
+     "Saxlama və şahidlik nöqtələri sonradan deyil, razılaşdırılmış vaxtda yoxlanılır"
+    ],
+    [
+     "Qeyd etmək",
+     "Nəyin yoxlandığını və nəticəni yazmaq"
+    ],
+    [
+     "Məlumat vermək",
+     "Tələblər yerinə yetirilmədikdə uyğunsuzluq açmaq"
+    ]
+   ],
+   "notes": "Müfəttiş yoxlayır, şahidlik edir, qeyd edir və məlumat verir. O, tələbləri dəyişmir.\n\nNəsə səhv görünür, amma qaydadan əmin deyilsinizsə, məmulatı saxlayın və koordinatordan və ya mühəndisdən soruşun."
+  },
+  {
+   "id": "standards",
+   "layout": "table",
+   "title": "Qarşılaşacağınız standartlar",
+   "head": [
+    "Standart",
+    "Mövzu"
+   ],
+   "rows": [
+    [
+     "ISO 3834",
+     "Əritmə qaynağı üçün keyfiyyət tələbləri"
+    ],
+    [
+     "ISO 5817",
+     "Əritmə qaynaq birləşmələrindəki qüsurlar üçün keyfiyyət səviyyələri"
+    ],
+    [
+     "ISO 17637",
+     "Əritmə qaynaq birləşmələrinin vizual sınağı"
+    ],
+    [
+     "ISO 6520-1",
+     "Qaynaqlarda həndəsi qüsurların təsnifatı"
+    ],
+    [
+     "ISO 9712",
+     "Dağıdıcı olmayan nəzarət personalının ixtisaslaşdırılması"
+    ],
+    [
+     "ISO 17635",
+     "Qaynaqların dağıdıcı olmayan nəzarətinin ümumi qaydaları"
+    ],
+    [
+     "EN 1090-2",
+     "Polad konstruksiyaların icrası (tətbiq olunan yerlərdə)"
+    ]
+   ],
+   "notes": "Hər standart ayrı suala cavab verir: qaynaq keyfiyyətini necə idarə etməli, necə baxmalı, qüsurları necə adlandırmalı və hansı ölçü yol veriləndir.\n\nHeç vaxt həddi yaddaşdan söyləməyin. Standartı və ya layihə spesifikasiyasını açın və nəşrini yoxlayın."
+  },
+  {
+   "id": "welding-docs",
+   "layout": "table",
+   "title": "Müfəttişin yoxladığı qaynaq sənədləri",
+   "head": [
+    "Sənəd",
+    "Nəyi təsdiq edir"
+   ],
+   "rows": [
+    [
+     "WPS",
+     "Təsdiq edilmiş prosedur: proses, parametrlər, sərf materialları"
+    ],
+    [
+     "WPQR",
+     "Prosedur sınaqla ixtisaslaşdırılıb"
+    ],
+    [
+     "Qaynaqçının ixtisaslaşdırılması",
+     "Qaynaqçı proses, material və vəziyyət üzrə buraxılıb"
+    ],
+    [
+     "Material sertifikatları",
+     "Material cizginin tələb etdiyi materialdır"
+    ],
+    [
+     "Sərf materiallarının sertifikatları",
+     "Əlavə metal və flüs düzgün və izlənəndir"
+    ],
+    [
+     "ITP",
+     "Hansı yoxlamalar nə vaxt və kim tərəfindən aparılır"
+    ]
+   ],
+   "notes": "Bunları qaynaq başlamazdan əvvəl tələb edin. Sənəd yoxdursa və ya vaxtı keçibsə, iş dayanır.\n\nNümunə: prosedur 6–20 mm lövhəni əhatə edir. 25 mm-lik birləşmə, qaynaqçı və material uyğun görünsə belə, ondan kənardadır."
+  },
+  {
+   "id": "coordination",
+   "layout": "cards",
+   "title": "Kim nəyə cavabdehdir",
+   "cards": [
+    [
+     "Qaynaq koordinatoru",
+     "Qaynaq işlərinə və onların nəzarətinə cavabdehdir (ISO 14731)"
+    ],
+    [
+     "Qaynaqçı",
+     "WPS və cizgiyə əməl edir"
+    ],
+    [
+     "QC müfəttişi",
+     "Yoxlayır və qeyd edir"
+    ],
+    [
+     "NDT personalı",
+     "İstifadə olunan üsul üzrə ixtisaslıdır (ISO 9712 və ya sifarişçinin qaydası)"
+    ]
+   ],
+   "notes": "Koordinasiya, qaynaq, inspeksiya və sınaq fərqli işlərdir. Hər biri üçün kimə müraciət edəcəyinizi bilin.\n\nProblemləri koordinator vasitəsilə qaldırın; qaynaqçıya özünüz parametrləri dəyişməyi tapşırsanız, məsuliyyət qarışır."
+  },
+  {
+   "id": "competence",
+   "layout": "bullets",
+   "title": "Müfəttişin səriştəsi",
+   "items": [
+    "Standartları və layihə spesifikasiyasını bilir",
+    "Tələb olunan görmə itiliyinə malikdir və o, vaxtaşırı yoxlanılır",
+    "Sifarişçinin və ya standartın tələbinə uyğun vizual nəzarət üzrə ixtisaslıdır",
+    "Qaynaq proseslərini və tipik qüsurları anlayır",
+    "Şablonlardan istifadəyə və aydın məlumat verməyə öyrədilib"
+   ],
+   "notes": "Yaxşı görmə, meyarları bilmək və tələb olunan ixtisas vacibdir. Təlim görməmiş göz kiçik qüsurları qaçırır.\n\nBir çox sxemlər hər il görmə yoxlaması tələb edir. Sertifikatlarınızı sifarişçi üçün hazır saxlayın."
+  },
+  {
+   "id": "tools",
+   "layout": "cards",
+   "title": "Əsas yoxlama alətləri",
+   "cards": [
+    [
+     "Şablonlar",
+     "Katet və boğaz, kəsik və kənar fərqi şablonları, polad xətkeş"
+    ],
+    [
+     "İşıq və baxış",
+     "Fənər, lupa, güzgü, çətin əlçatan yerlər üçün boroskop"
+    ],
+    [
+     "Temperatur",
+     "Qızdırma və keçidlərarası temperaturu yoxlamaq üçün kontakt termometri və ya termoqələm"
+    ],
+    [
+     "Qeydlər",
+     "Marker, kamera, tikiş xəritəsi və hesabat formaları"
+    ]
+   ],
+   "notes": "Bir neçə şablon və yaxşı işıq işin çoxunu görür. Şablonları saz vəziyyətdə saxlayın.\n\nNümunə birləşmədə məşq edin; səhv bucaqla tutulan şablon səhv ölçü verir."
+  },
+  {
+   "id": "conditions",
+   "layout": "statement",
+   "title": "Vizual nəzarət şəraiti: səthdə ən azı 350 lk, tövsiyə olunan 500 lk",
+   "sub": "Birbaşa baxışda göz səthdən 600 mm-dən uzaq olmamalı və bucaq 30°-dən az olmamalıdır. Giriş məhdud olduqda güzgü, boroskop və ya kamera istifadə edin.",
+   "notes": "Zəif işıq çatları gizlədir. Lampa götürün, kifayət qədər yaxınlaşın və kölgə göstərən bucaqdan baxın.\n\nSəthə alçaqdan yan tutulan fənər yuxarıdan işığın gizlətdiyi kəsik və çatları göstərən kölgələr yaradır."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 1",
+   "q": "Qaynaq prosedurunun sınaqla ixtisaslaşdırıldığını hansı sənəd sübut edir?",
+   "a": "WPQR (qaynaq prosedurunun ixtisaslaşdırma protokolu). WPS onun əsasında hazırlanan iş təlimatıdır.",
+   "notes": "WPQR prosedurun sınaqla ixtisaslaşdırıldığını sübut edir; qaynaqçı isə WPS üzrə işləyir."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Qaynaqdan əvvəl yoxlamalar",
+   "num": "02",
+   "notes": "Qüsurların çoxu qövsdən əvvəl başlayır: sənədlərdə, materialda, hazırlıqda və ya havada."
+  },
+  {
+   "id": "before-steps",
+   "layout": "steps",
+   "title": "Qaynaqdan əvvəl: müfəttişin ardıcıllığı",
+   "steps": [
+    [
+     "Sənədlər",
+     "Cizgi, WPS, qaynaqçının buraxılışı və material sertifikatları aktualdır"
+    ],
+    [
+     "Materiallar",
+     "Marka, ölçü, markalanma və vəziyyət cizgiyə uyğundur"
+    ],
+    [
+     "Birləşmə",
+     "Kənar hazırlığı, yığma, uyğunluq və təmizlik düzgündür"
+    ],
+    [
+     "Şərait",
+     "Qızdırma, sərf materialları və havadan mühafizə hazırdır"
+    ]
+   ],
+   "notes": "Heç nə qaçmasın deyə ardıcıllıqla gedin. İndi yığmanı düzəltmək hazır tikişi düzəltməkdən xeyli ucuzdur.\n\nQaynaqdan əvvəlki on dəqiqəlik yoxlama bir günlük daşlama və təmirə qənaət edə bilər."
+  },
+  {
+   "id": "material",
+   "layout": "cards",
+   "title": "Əsas metalın yoxlanması",
+   "cards": [
+    [
+     "İdentifikasiya",
+     "Marka və əritmə və ya partiya nömrəsi sertifikata qədər izlənir"
+    ],
+    [
+     "Vəziyyət",
+     "Birləşmə yerində laylanma, güclü pas, zədə və çirklənmə yoxdur"
+    ],
+    [
+     "Ölçülər",
+     "Lövhənin qalınlığı və profilin ölçüsü cizgiyə uyğundur"
+    ],
+    [
+     "Markalanma",
+     "Tələb olunarsa, kəsim zamanı material markası köçürülür"
+    ]
+   ],
+   "notes": "Marka və markalanmanı sertifikatla tutuşdurun və birləşmənin yaxınlığında zədə axtarın. Naməlum material qaynaq edilmir.\n\nLövhələr kəsiləndə əritmə nömrəsi çox vaxt itir. Nömrənin hər hissəyə köçürüldüyünə əmin olun."
+  },
+  {
+   "id": "prep",
+   "layout": "bullets",
+   "title": "Kənarların hazırlanması",
+   "items": [
+    "Faska bucağı, kök üzü və aralıq WPS və ya cizgiyə uyğundur",
+    "Kəsilmiş kənarlar hamardır; şlak, oyuq və laylanma yoxdur",
+    "Səth təmizdir: birləşmə yaxınlığında boya, yağ, sürtkü, nəmlik və ərp yoxdur",
+    "Tikişin başlanğıc və son yerləri əlçatandır",
+    "WPS tələb edən yerdə kök oyulması və ya altlıq hazırlanıb"
+   ],
+   "notes": "Təmiz, düzgün faska və aralıq sağlam ərimə verir. Boya, yağ və su məsamə yaradır.\n\nHəddən kiçik aralıq kökü əriməmiş qoyur, həddən böyük aralıq yanıb deşilməyə səbəb olur. Hər ikisi qövsdən əvvəl görünür."
+  },
+  {
+   "id": "fitup",
+   "layout": "cards",
+   "title": "Yığma və uyğunlaşdırma",
+   "cards": [
+    [
+     "Kök aralığı",
+     "Proses üçün WPS-in icazə verdiyi hədd daxilində"
+    ],
+    [
+     "Kənarların sürüşməsi",
+     "Kənar fərqi spesifikasiyadakı buraxıla bilən hədd daxilindədir"
+    ],
+    [
+     "Nöqtə qaynaqları",
+     "Eyni prosedurla ixtisaslı qaynaqçılar tərəfindən qoyulub və çat üzrə yoxlanılıb"
+    ],
+    [
+     "Deformasiya",
+     "Hərəkət sıxıcılar, ardıcıllıq və nöqtə qaynaqları ilə idarə olunur"
+    ]
+   ],
+   "notes": "Aralığı və kənar fərqini yol verilən qiymətlərlə yoxlayın. Çatlamış və ya zəif nöqtə qaynaqları tikişin bir hissəsinə çevrilir.\n\nKənarların sürüşməsi birləşmənin effektiv qalınlığını azaldır və gərginliyi artırır. Qaynaqdan sonra düzəltmək çox çətindir."
+  },
+  {
+   "id": "welder",
+   "layout": "cards",
+   "title": "Qaynaqçının və prosedurun təsdiqi",
+   "cards": [
+    [
+     "İxtisas",
+     "Qaynaqçının sınağı prosesi, material qrupunu, qalınlığı və vəziyyəti əhatə edir"
+    ],
+    [
+     "Etibarlılıq",
+     "Buraxılış qüvvədədir və tələb olunduğu kimi təsdiqlənib"
+    ],
+    [
+     "WPS əlçatandır",
+     "Qaynaqçının iş yerində düzgün WPS var"
+    ],
+    [
+     "İdentifikasiya",
+     "Hər qaynaqçının izlənmə üçün şəxsi damğası və ya nömrəsi var"
+    ]
+   ],
+   "notes": "Qaynaqçının buraxılışı bu prosesi, materialı, qalınlığı və vəziyyəti əhatə etməli və hələ qüvvədə olmalıdır.\n\nQaynaqçının sözünə deyil, sertifikata baxın; vəziyyət, məsələn tavan qaynağı, çox vaxt unudulur."
+  },
+  {
+   "id": "consumables",
+   "layout": "bullets",
+   "title": "Qaynaq sərf materialları",
+   "items": [
+    "Növ, ölçü və partiya WPS və sertifikatlara uyğundur",
+    "Qablaşdırma salamatdır; elektrod və flüslər quru saxlanılır",
+    "Az hidrogenli elektrodlar təlimata uyğun qurudulub və qızdırılan tutqaclarda saxlanılır",
+    "Məftil və qaz proses və materiala uyğundur",
+    "İstifadə olunmamış və zədələnmiş materiallar təlimata uyğun qaytarılır"
+   ],
+   "notes": "Nəm elektrodlar hidrogen gətirir və çat yaradır. Onları quru saxlayın və növü WPS-ə uyğun seçin.\n\nAçılmış az hidrogenli elektrod qutuları bir neçə saata nəm çəkir. İstehsalçının saxlama qaydalarına əməl edin."
+  },
+  {
+   "id": "preheat",
+   "layout": "cards",
+   "title": "Qızdırma və mühit",
+   "cards": [
+    [
+     "Əvvəlcədən qızdırma",
+     "WPS-in tələbinə uyğun, birləşmə kənarından aralıda aparılır və ölçülür"
+    ],
+    [
+     "Hava",
+     "Külək, yağış və soyuq sipər və örtüklərlə nəzarətdə saxlanılır"
+    ],
+    [
+     "Qaz mühafizəsi",
+     "Hava axını mühafizə qazını uzaqlaşdıraraq məsaməliliyə səbəb ola bilər"
+    ],
+    [
+     "Giriş",
+     "Qaynaqçı təhlükəsiz vəziyyətdə birləşməyə çata və onu görə bilir"
+    ]
+   ],
+   "notes": "Qızdırma bəzi poladlarda soyumanı ləngidir. Külək və yağış qazı və temperaturu pozur.\n\nProsedurda göstərildiyi kimi kənardan müəyyən məsafədə və hər iki lövhədə ölçün; yandırıcının yanındakı isti səth kifayət deyil."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 2",
+   "q": "Qaynaq başlamazdan əvvəl birləşmədə boya və nəmlik gördünüz. Nə edirsiniz?",
+   "a": "İşi dayandırın (saxlama nöqtəsi), birləşməni təmizlətdirib qurutdurun, sonra qaynağa icazə verin. Çirklənmə məsaməlilik və çata səbəb ola bilər.",
+   "notes": "Birləşmə təmiz və quru olana qədər işi saxlayın. Üstündən qaynaq etmək problemi gizlədir."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Qaynaq zamanı yoxlamalar",
+   "num": "03",
+   "notes": "Qaynaq zamanı hələ düzəltmək olar; sonra yalnız təmir etmək mümkündür."
+  },
+  {
+   "id": "during",
+   "layout": "cards",
+   "title": "Müfəttiş qaynaq zamanı nəyi izləyir",
+   "cards": [
+    [
+     "Parametrlər",
+     "Cərəyan, gərginlik, sürət və istilik daxili WPS-ə uyğundur"
+    ],
+    [
+     "Texnika",
+     "Qaynaq ardıcıllığı, tikiş ölçüsü və keçidlərin sayı göstərişə uyğundur"
+    ],
+    [
+     "Temperatur",
+     "Keçidlərarası temperatur WPS həddini aşmır"
+    ],
+    [
+     "Təmizləmə",
+     "Şlak və sıçrantılar keçidlər arasında təmizlənir"
+    ]
+   ],
+   "notes": "Parametrlərin, ardıcıllığın və keçidlər arasındakı temperaturun WPS-ə uyğunluğuna nəzarət edin.\n\nCərəyan kəlbətini və termometrlə nöqtəvi yoxlama real parametrlərin prosedura uyğun olub-olmadığını göstərir."
+  },
+  {
+   "id": "root",
+   "layout": "bullets",
+   "title": "Kök keçidi",
+   "items": [
+    "Kök keçidi birləşmənin sağlam olub-olmayacağını müəyyən edir",
+    "Kök tikişinin nüfuzunu, əriməsini və görünüşünü yoxlayın",
+    "Görünən qüsurları növbəti keçiddən əvvəl daşlayıb çıxarın",
+    "Qüsurlu kök keçidinin üstünü örtməyin: dayanın və müfəttişi çağırın",
+    "Saxlama nöqtəsidirsə, kök yoxlamasını qeydə alın"
+   ],
+   "notes": "Birinci keçidin üstü tezliklə örtülür. Ona baxın, qüsurları daşlayın və qeyd edin.\n\nTam ərimə və hamar tikiş axtarın. Arxa tərəf əlçatandırsa, fənər və güzgü kömək edir."
+  },
+  {
+   "id": "interpass",
+   "layout": "steps",
+   "title": "Keçidlər arasında",
+   "steps": [
+    [
+     "Təmizləmək",
+     "Şlakı tam çıxarın; göstərişə uyğun fırçalayın və ya daşlayın"
+    ],
+    [
+     "Yoxlamaq",
+     "Çat, məsamə, kənarlarda əriməmə axtarın"
+    ],
+    [
+     "Düzəltmək",
+     "Üstündən qaynaq etməzdən əvvəl qüsurları daşlayıb çıxarın"
+    ],
+    [
+     "Tədbir",
+     "Növbəti keçiddən əvvəl keçidlərarası temperaturu yoxlayın"
+    ]
+   ],
+   "notes": "Keçidlər arasında təmizləyin, baxın, düzəldin və temperaturu ölçün. İndi qalan şlak sonradan daxilolmaya çevrilir.\n\nKeçidlər arasında həddən yüksək temperatur bəzi poladları zəiflədə, həddən aşağı temperatur isə çat yarada bilər."
+  },
+  {
+   "id": "tack-seq",
+   "layout": "cards",
+   "title": "Nöqtə qaynaqları, ardıcıllıq və deformasiya",
+   "cards": [
+    [
+     "Nöqtə qaynaqları",
+     "WPS-in icazə verdiyi qaydada çıxarılır və ya tikişin içində tam əridilir"
+    ],
+    [
+     "Ardıcıllıq",
+     "Tarazlaşdırılmış qaynaq deformasiya və gərginliyi azaldır"
+    ],
+    [
+     "Sərt bərkitmə",
+     "Yüksək sərtlik çat riskini artırır"
+    ],
+    [
+     "Kök oyulması",
+     "İkinci tərəfi qaynaq etməzdən əvvəl sağlam metala çatın"
+    ]
+   ],
+   "notes": "Nöqtə qaynaqları və qaynaq ardıcıllığı çat və deformasiyaya təsir edir. Planlaşdırılan ardıcıllığa əməl edin.\n\nNövbə ilə hər iki tərəfdən və ya ortadan kənarlara qaynaq etmək deformasiyanı məhdudlaşdırmağın geniş yayılmış üsuludur."
+  },
+  {
+   "id": "deviations",
+   "layout": "bullets",
+   "title": "Qaynaqçı WPS-ə əməl etmirsə",
+   "items": [
+    "İşi dayandırın və WPS-in nə tələb etdiyini izah edin",
+    "Qaynaq edilmiş hissənin qəbul edilib-edilməyəcəyini yoxlayın və kənarlaşmanı qeyd edin",
+    "Qaynaq koordinatoruna və rəhbərə bildirin",
+    "Tələblər yerinə yetirilməyibsə, uyğunsuzluq açın",
+    "Səbəb düzəldilənə qədər qaynağın davam etməsinə icazə verməyin"
+   ],
+   "notes": "Prosedura əməl edilmirsə, dayandırın, qeyd edin və koordinatora bildirin. Artıq qaynaq edilmiş hissə barədə qərar verin.\n\nFaktları yazın: birləşmə, vaxt, istifadə olunan və tələb olunan parametr. Bu, sonrakı qərarı mümkün edir."
+  },
+  {
+   "id": "record-during",
+   "layout": "table",
+   "title": "Qaynaq zamanı nə qeyd olunur",
+   "head": [
+    "Bənd",
+    "Nümunə"
+   ],
+   "rows": [
+    [
+     "Tikişin identifikasiyası",
+     "Tikiş xəritəsindəki birləşmə nömrəsi"
+    ],
+    [
+     "Qaynaqçı",
+     "Ad və ya damğa"
+    ],
+    [
+     "WPS",
+     "Nömrə və reviziya"
+    ],
+    [
+     "Sərf materialı",
+     "Növ və partiya"
+    ],
+    [
+     "Qızdırma / keçidlərarası",
+     "Ölçülmüş qiymətlər və vaxt"
+    ],
+    [
+     "Saxlama və ya şahidlik nöqtəsi",
+     "İmza və tarix"
+    ]
+   ],
+   "notes": "Qeydlər hər birləşməni qaynaqçı, prosedur və sərf materialı ilə bağlayır. Onlarsız heç kim problemi izləyə bilməz.\n\nBirləşmə nömrəsini həm hesabatda, həm də poladın üzərində qeyd edin ki, həmişə uyğunlaşdırmaq olsun."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 3",
+   "q": "Kök keçidi niyə çox vaxt saxlama nöqtəsidir?",
+   "a": "Çünki birləşmə örtüldükdən sonra qüsurlu kökü artıq görmək və asanlıqla təmir etmək olmur.",
+   "notes": "Çünki sonra onun üstü örtülür və artıq nə görünür, nə də asan təmir olunur."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Hazır tikiş: qüsurlar və səbəblər",
+   "num": "04",
+   "notes": "İndi tipik qüsurları görünüşündən tanımağı öyrənin."
+  },
+  {
+   "id": "after-steps",
+   "layout": "steps",
+   "title": "Hazır tikişin yoxlanması",
+   "steps": [
+    [
+     "Təmizləmək",
+     "Səth görünsün deyə şlak, sıçrantı və örtüklər təmizlənib"
+    ],
+    [
+     "Baxmaq",
+     "Bütün uzunluq: hər iki kənar, başlanğıc və son nöqtələr, görünürsə kök"
+    ],
+    [
+     "Ölçmək",
+     "Ölçü, kəsik, kənar fərqi və profil üçün şablon istifadə edin"
+    ],
+    [
+     "İşarələmək və qeyd etmək",
+     "Qüsurları aydın işarələyin və nəticələri qeyd edin"
+    ]
+   ],
+   "notes": "Əvvəlcə təmizləyin, sonra hər iki kənar boyu baxın və ölçün. Çirkli tikişi qiymətləndirməyin.\n\nBəzi poladlar qaynaqdan saatlar sonra çatlaya bilər, ona görə spesifikasiya son yoxlamadan əvvəl gözləmə müddəti tələb edə bilər."
+  },
+  {
+   "id": "groups",
+   "layout": "table",
+   "title": "Qüsur qrupları (ISO 6520-1)",
+   "head": [
+    "Qrup",
+    "Nümunələr"
+   ],
+   "rows": [
+    [
+     "Çatlar",
+     "Uzununa, eninə, krater"
+    ],
+    [
+     "Boşluqlar",
+     "Məsaməlilik, yığılma boşluqları"
+    ],
+    [
+     "Bərk daxilolmalar",
+     "Şlak, volfram, oksid"
+    ],
+    [
+     "Əriməmə və nüfuz çatışmazlığı",
+     "Kənarda, kökdə, keçidlər arasında"
+    ],
+    [
+     "Forma qüsurları",
+     "Kəsik, axma, artıq tikiş metalı, kənar sürüşməsi"
+    ],
+    [
+     "Digər",
+     "Qövs izi, sıçrantı"
+    ]
+   ],
+   "notes": "Qruplaşdırma ortaq dil verir. Hesabatlarda kodu və ya adı ardıcıl işlədin.\n\nSifarişçi tələb edirsə, hesabatlarda istinad nömrələrini istifadə edin; bu, dil anlaşılmazlığının qarşısını alır."
+  },
+  {
+   "id": "cracks",
+   "layout": "cards",
+   "title": "Çatlar",
+   "cards": [
+    [
+     "Bu nədir",
+     "Tikişdə və ya istilik təsir zonasında qırılma: ən təhlükəli qüsur"
+    ],
+    [
+     "Tipik səbəblər",
+     "Hidrogen, yüksək sərtlik, sürətli soyuma, uyğun olmayan əlavə metal, zəif yığma"
+    ],
+    [
+     "Necə aşkar etməli",
+     "İncə xətt, çox vaxt kənarda və ya kraterdə; şübhə olduqda böyüdücü və NDT istifadə edin"
+    ],
+    [
+     "Qərar",
+     "ISO 5817-nin B, C və D səviyyələrində çata yol verilmir"
+    ]
+   ],
+   "notes": "Çat yük altında böyüyə və konstruksiyanı dağıda bilər. Bu, ən ciddi tapıntıdır.\n\nHeç vaxt çatın üstündən qaynaq etməyin. Onu tam çıxarın, çıxarıldığını sınaqla təsdiqləyin və prosedur üzrə təmir edin."
+  },
+  {
+   "id": "porosity",
+   "layout": "cards",
+   "title": "Məsaməlilik və daxilolmalar",
+   "cards": [
+    [
+     "Məsaməlilik",
+     "Tikişdə qaz məsamələri: tək, topa və ya xətt şəklində"
+    ],
+    [
+     "Səbəblər",
+     "Nəm və ya çirkli birləşmə, nəm elektrodlar, mühafizə qazının itməsi"
+    ],
+    [
+     "Şlak",
+     "Təmizləmə zəif olduqda keçidlər arasında qalır"
+    ],
+    [
+     "Qarşısını alma",
+     "Təmiz birləşmə, quru sərf materialları, hava axınından qorunma, yaxşı təmizləmə"
+    ]
+   ],
+   "notes": "Məsamələr metalda qalan qazdan, şlak isə içəridə qalan tullantıdan yaranır. Təmizlik və quru sərf materialları əksəriyyətinin qarşısını alır.\n\nTək kiçik məsamə bəzi səviyyələrdə qəbul edilə bilər; məsamə topası və ya xətti proses problemini göstərir."
+  },
+  {
+   "id": "fusion",
+   "layout": "cards",
+   "title": "Əriməmə və nüfuz çatışmazlığı",
+   "cards": [
+    [
+     "Əriməmə",
+     "Tikiş metalı əsas metalla və ya əvvəlki keçidlə birləşmir"
+    ],
+    [
+     "Natamam nüfuz",
+     "Birləşmənin kökü tam ərimir"
+    ],
+    [
+     "Səbəblər",
+     "Az istilik, zəif texnika, kiçik aralıq, çirklənmə"
+    ],
+    [
+     "Niyə ciddidir",
+     "Möhkəmliyi azaldır və yorulma çatlarının başlanğıcı ola bilər"
+    ]
+   ],
+   "notes": "Tikiş yaxşı görünə, amma içəridə birləşməmiş ola bilər. Zəif texnika və az istilik tipik səbəblərdir, sınaq tələb oluna bilər.\n\nSəthin üstündə oturmuş, kəskin kənarlı \"soyuq\" görünən tikiş buna işarə edə bilər."
+  },
+  {
+   "id": "shape",
+   "layout": "cards",
+   "title": "Forma qüsurları",
+   "cards": [
+    [
+     "Kəsik",
+     "Tikiş kənarında əsas metalda oyuq; cərəyan çoxdur və ya bucaq səhvdir"
+    ],
+    [
+     "Axma",
+     "Tikiş metalı ərimədən səthə yayılıb; sürət az və ya əlavə metal çoxdur"
+    ],
+    [
+     "Artıq tikiş metalı",
+     "Qabarıq, hündür tikiş; kənarlarda gərginlik toplanması"
+    ],
+    [
+     "Kənarların sürüşməsi",
+     "Kənarlar sürüşüb; zəif yığma və ya sıxma"
+    ]
+   ],
+   "notes": "Kəsik əsas metalı nazildir; axma əriməmiş metalı gizlədir; artıq tikiş gərginliyi toplayır.\n\nKəsiyin dərinliyini şablonla ölçün və uzunluğunu yazın; hədd keyfiyyət səviyyəsindən və qalınlıqdan asılıdır."
+  },
+  {
+   "id": "fillet",
+   "layout": "cards",
+   "title": "Künc tikişləri: nəyi yoxlamalı",
+   "cards": [
+    [
+     "Katet və boğaz",
+     "Katet uzunluğu z və boğaz qalınlığını a cizgi ilə müqayisə edərək ölçün"
+    ],
+    [
+     "Profil",
+     "Kənarlarda hamar keçid; axma və dərin kəsik yoxdur"
+    ],
+    [
+     "Uzunluq və yer",
+     "Tam uzunluq, düzgün yerdə; başlanğıc və son sağlamdır"
+    ],
+    [
+     "Fasiləsizlik",
+     "Uclarda və kraterlərdə çat yoxdur; kraterlər doldurulub"
+    ]
+   ],
+   "notes": "Ölçünü şablonla yoxlayın, kənarlara baxın və uzunluq və yeri cizgi ilə tutuşdurun.\n\nBöyük katet pulsuz deyil: xərc, istilik və deformasiya artırır. Kiçik katet isə möhkəmlik problemidir."
+  },
+  {
+   "id": "other",
+   "layout": "cards",
+   "title": "Digər səth əlamətləri",
+   "cards": [
+    [
+     "Qövs izləri",
+     "Əsas metalda yerli yanıqlar; bərk, çata meylli nöqtələr yarada bilər"
+    ],
+    [
+     "Sıçrantı",
+     "Spesifikasiya tələb edən yerdə, xüsusən boyamadan əvvəl təmizləyin"
+    ],
+    [
+     "Səth keyfiyyəti",
+     "Dalğalar və görünüş prosesə və qaynaqçıya uyğundur"
+    ],
+    [
+     "Markalama",
+     "Tikişin və qaynaqçının göstərildiyi kimi identifikasiyası"
+    ]
+   ],
+   "notes": "Qövs izləri və sıçrantı zərərsiz deyil. Onları bildirin və spesifikasiyaya əməl edin.\n\nQövs izlərini yalnız icazə verildikdə hamarlayın, sonra spesifikasiyaya uyğun olaraq sahədə çat yoxlayın."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 4",
+   "q": "ISO 5817-nin heç bir keyfiyyət səviyyəsində hansı qüsur qəbul edilmir?",
+   "a": "Çatlar. ISO 5817-nin bütün keyfiyyət səviyyələri (B, C və D) çata yol vermir.",
+   "notes": "Çatlar — bütün keyfiyyət səviyyələrində."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Qəbul, qeydlər, təmir və NDT",
+   "num": "05",
+   "notes": "Qərar vermək və qeyd etmək yoxlamanı faydalı edən şeydir."
+  },
+  {
+   "id": "levels",
+   "layout": "cards",
+   "title": "ISO 5817-də keyfiyyət səviyyələri",
+   "cards": [
+    [
+     "B",
+     "Sərt: yol verilən qüsurlar ən kiçik"
+    ],
+    [
+     "C",
+     "Orta"
+    ],
+    [
+     "D",
+     "Mülayim: yol verilən qüsurlar ən böyük"
+    ],
+    [
+     "Kim seçir",
+     "Səviyyəni layihə və ya spesifikasiya müəyyən edir; müfəttiş seçmir"
+    ]
+   ],
+   "notes": "Səviyyəni layihəçi seçir. B ən sərtdir. Tikiş keçsin deyə onu heç vaxt dəyişməyin.\n\nQiymətləndirməzdən əvvəl cizgidə hansı səviyyənin göstərildiyini oxuyun. Eyni məsamə D-də keçə, B-də keçməyə bilər."
+  },
+  {
+   "id": "accept",
+   "layout": "steps",
+   "title": "Qəbul və ya rədd",
+   "steps": [
+    [
+     "Tapmaq",
+     "Qüsuru və yerini müəyyən edin"
+    ],
+    [
+     "Ölçmək",
+     "Ölçü, dərinlik, uzunluq və mövqe"
+    ],
+    [
+     "Müqayisə etmək",
+     "Göstərilən keyfiyyət səviyyəsi üçün həddi yoxlayın"
+    ],
+    [
+     "Qərar vermək",
+     "Qəbul edin, təmir edin və ya mühəndisə yönləndirin; qərarı yazın"
+    ]
+   ],
+   "notes": "Tapın, ölçün, həddlə müqayisə edin və qərar verin. Aydın olmayan halları mühəndisə yönləndirin.\n\nTikişin nə qədər səliqəli göründüyünə görə deyil, ölçülmüş qiymətə görə qərar verin."
+  },
+  {
+   "id": "report",
+   "layout": "table",
+   "title": "Qaynaq yoxlaması hesabatında olmalıdır",
+   "head": [
+    "Bənd",
+    "Nə üçün"
+   ],
+   "rows": [
+    [
+     "Layihə, cizgi, tikiş nömrəsi",
+     "Nəticəni konkret tikişlə bağlayır"
+    ],
+    [
+     "WPS və qaynaqçı nömrəsi",
+     "Proseduru və kimin qaynaq etdiyini göstərir"
+    ],
+    [
+     "Yoxlama mərhələsi və üsulu",
+     "Əvvəl, zamanı və ya sonra; VT və ya NDT"
+    ],
+    [
+     "Nəticə və ölçmələr",
+     "Qəbul və ya rədd üçün sübut"
+    ],
+    [
+     "Müfəttişin adı və tarix",
+     "Məsuliyyət və izlənmə"
+    ],
+    [
+     "Açılıbsa, NCR-ə istinad",
+     "Dövrəni bağlayır"
+    ]
+   ],
+   "notes": "Hesabat başqa şəxsə tikişi tapmağa və qərarı anlamağa imkan verməlidir.\n\nKadrda xətkeş və ya şablon olan foto əlavə edin; bu, sonrakı mübahisələri tez həll edir."
+  },
+  {
+   "id": "ncr",
+   "layout": "steps",
+   "title": "Uyğunsuzluq və təmir",
+   "steps": [
+    [
+     "İşarələmək",
+     "Qüsuru tikiş üzərində və hesabatda aydın işarələyin"
+    ],
+    [
+     "NCR açmaq",
+     "Nəyin, harada və hansı tələbin yerinə yetirilmədiyini təsvir edin"
+    ],
+    [
+     "Düzəltmək",
+     "Yalnız təsdiq edilmiş təmir proseduru ilə və ixtisaslı qaynaqçı tərəfindən"
+    ],
+    [
+     "Təkrar yoxlamaq",
+     "Təmiri eyni üsullarla yoxlayın və nəticəni yazın"
+    ]
+   ],
+   "notes": "İşarələyin, bildirin, təsdiq edilmiş üsulla təmir edin və yenidən yoxlayın. Heç vaxt səssiz təmir etməyin.\n\nTəmirdən sonra yalnız nöqtəni deyil, bütün təmir edilmiş uzunluğu və ətraf metalı yoxlayın."
+  },
+  {
+   "id": "ndt",
+   "layout": "table",
+   "title": "Vizual nəzarətdən kənar: əsas NDT üsulları",
+   "head": [
+    "Üsul",
+    "Tipik istifadə"
+   ],
+   "rows": [
+    [
+     "PT kapilyar",
+     "Səthə çıxan qüsurlar"
+    ],
+    [
+     "MT maqnit hissəcikləri",
+     "Ferromaqnit poladda səth və səthəyaxın qüsurlar"
+    ],
+    [
+     "UT ultrasəs",
+     "Əriməmə kimi daxili qüsurlar"
+    ],
+    [
+     "RT radioqrafiya",
+     "Daxili həcmli qüsurlar, plyonka və ya rəqəmsal"
+    ],
+    [
+     "VT vizual",
+     "İlk üsul; həmişə digər NDT-dən əvvəl aparılır"
+    ]
+   ],
+   "notes": "Vizual nəzarət yalnız səthi görür. Digər üsullar lazım olduqda səth çatlarını və ya daxili qüsurları tapır.\n\nYaxşı vizual nəticə tələb olunan sınağı ləğv etmir; plan hansı tikişin hansı üsulla yoxlanacağını göstərir."
+  },
+  {
+   "id": "itp",
+   "layout": "cards",
+   "title": "ITP-də qaynaq yoxlaması",
+   "cards": [
+    [
+     "Saxlama nöqtəsi",
+     "Müfəttiş imzalayana qədər iş dayanır"
+    ],
+    [
+     "Şahidlik nöqtəsi",
+     "Müfəttişə xəbər verilir və o, iştirak edə bilər"
+    ],
+    [
+     "Yenidən baxış",
+     "Qeydlər tələblərə uyğunluq üçün yoxlanılır"
+    ],
+    [
+     "Buraxılış",
+     "Yekun sənədlər sifarişçiyə təhvil verilən qovluğa daxil olur"
+    ]
+   ],
+   "notes": "Saxlama və şahidlik nöqtələri sıranı müəyyən edir. Buraxılış olmadan saxlama nöqtəsini keçməyin.\n\nGözləmədə qaynaq dayanmasın deyə bu nöqtələr barədə əvvəlcədən xəbər verin."
+  },
+  {
+   "id": "deep-1",
+   "title": "Erkən baxmaq niyə sərfəlidir",
+   "notes": "Erkən baxış xərcə qənaət edir: yığma və kök problemləri sonradan gizlənir.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Qaynaqdan əvvəl",
+     "Yığma səhvlərini qövs başlamazdan əvvəl düzəltmək ucuzdur."
+    ],
+    [
+     "Kök keçidi",
+     "O, sonrakı keçidlərin altında qalır və bir daha görünmür."
+    ],
+    [
+     "İşıq və bucaq",
+     "Kiçik çatlar və kəsik zəif işıqda gizlənir."
+    ],
+    [
+     "Əvvəlcə meyarlar",
+     "Qəbul səviyyəsi olmadan iki müfəttiş iki cavab verər."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: nəm birləşmə (şərti)",
+   "notes": "Bu şərti birləşmə yağışın və nəm sərf materiallarının necə məsaməlilik yaratdığını göstərir.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Yağışdan sonra sahə tikişlərində məsaməlilik yaranır"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Örtük yoxdur, kənarlar və elektrodlar nəmdir"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Qüsurları çıxarmaq, qurutmaq, qorumaq, sərf materiallarına nəzarət etmək"
+    ],
+    [
+     "Dərs",
+     "Şərait prosedurun bir hissəsidir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: həddən hündür tikiş (şərti)",
+   "notes": "Hündür tikiş \"əlavə möhkəmlik\" deyil; kənarda gərginliyi artıra bilər. Həddlə müqayisə edin.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Çox hündür tikiş \"daha möhkəm\" deyə qəbul edilib"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Artıq tikiş metalı kənarda gərginliyi artırır"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Qəbul səviyyəsi ilə müqayisə edib hamarlamaq"
+    ],
+    [
+     "Dərs",
+     "Böyük olan daha yaxşı deyil"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: vizual yoxlama hesabatı",
+   "notes": "Nümunədə tikiş, mərhələ, meyarlar, tapıntı və qərar göstərilib.",
+   "layout": "table",
+   "head": [
+    "Sahə",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Tikiş",
+     "Birləşmə W-17, çərçivə F2"
+    ],
+    [
+     "Mərhələ",
+     "Qaynaqdan sonra, təmizlənib, boyanmayıb"
+    ],
+    [
+     "Meyarlar",
+     "ISO 5817 üzrə layihə səviyyəsi"
+    ],
+    [
+     "Tapıntı",
+     "Kənarda kəsik, uzunluğu işarələnib"
+    ],
+    [
+     "Qərar",
+     "Təmir edib yenidən yoxlamaq; imzalanıb və tarix qoyulub"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "Müqavilənizdə göstərilən nəşrdən istifadə edin.",
+   "layout": "bullets",
+   "items": [
+    "ISO 17637:2016, əritmə qaynaq birləşmələrinin vizual sınağı",
+    "ISO 5817, qüsurlar üçün keyfiyyət səviyyələri",
+    "ISO 6520-1, qüsurların təsnifatı",
+    "ISO 3834, əritmə qaynağı üçün keyfiyyət tələbləri"
+   ]
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Qaynaq müfəttişi üçün on qayda",
+   "items": [
+    "Tikişi yoxlamazdan əvvəl sənədləri yoxlayın",
+    "Vaxtında yoxlayın: əvvəl, zamanı və sonra",
+    "Həqiqətən görməyə imkan verən işıq, məsafə və bucaq təmin edin",
+    "Ölçün; yalnız gözlə qiymət verməyin",
+    "Heç vaxt çatı qəbul etməyin",
+    "Qüsurlu kök və ya keçidin üstünün örtülməsinə yol verməyin",
+    "Yoxlama anında qeyd edin",
+    "Uyğunsuzluqları rəyə deyil, faktlara əsaslanıb açın",
+    "Yalnız təsdiq edilmiş prosedurla təmir edin",
+    "Əmin deyilsinizsə, soruşun; təxmin etməyin"
+   ],
+   "notes": "Növbəti yoxlamadan əvvəl oxumalı on qayda."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Yaxşı tikiş qövs yandırılmazdan əvvəl başlayır",
+   "sub": "Hazırlanmış birləşmələr, təsdiq edilmiş prosedurlar və ixtisaslı qaynaqçılar qüsurların çoxunun qarşısını alır. Yoxlama bunu təsdiq edir, qeydlər isə sübut edir.",
+   "notes": "Yaxşı hazırlaşın, prosesə nəzarət edin, düzgün baxın, ölçün və qeyd edin."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik",
+   "sub": "20 suallıq testi keçmək üçün İmtahan bölməsini açın. Keçmək üçün 80% lazımdır.",
+   "notes": "Hazır olduqda \"İmtahan\" bölməsini açın. Keçmək üçün 80 faiz lazımdır."
+  }
+ ]
+}
