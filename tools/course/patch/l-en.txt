@@ -1057,59 +1057,59 @@ cover|You study this course on your own. It explains how to know that a measurin
 objectives|After the course you should be able to use the key terms, check a certificate, keep control of equipment and react to a failed calibration.
 agenda|The course covers why measurement matters, traceability and certificates, the control system, intervals and checks, failed results and field instruments.
 p1|Every decision to accept or reject rests on a number. This part shows why the number must be trustworthy.
-why|A gauge that reads wrong can release a weak joint or a gas-filled space as safe.
-where|Think which instrument decides acceptance in your work, and who checks it.
-consequences|Wrong numbers cost twice: bad work passes and good work is rejected.
-terms|Calibration compares and records, verification confirms it meets a requirement, adjustment changes the instrument and traceability links it to standards.
-iso9001|The standard asks for calibration or checks against traceable standards, a shown status and protection from damage.
-iso9001-a|First the right instrument for the job, then keep it fit and keep evidence.
-other-iso|Safety and environmental monitoring equipment must be trusted as well.
+why|A decision is only as good as the number behind it. If a gauge reads low, a test pressure may really be far higher than you think.//Example: a hydrotest gauge reading 4 percent low means a line "tested at 100 bar" actually saw about 104 bar. The record looks perfect and is still wrong. That is why the instrument is checked before the result is believed.
+where|Look for measurements that decide pass or fail: pressure, torque, thickness, dimensions, temperature, gas level. Those instruments need control first.//Make a short list for your own job: instrument, what it decides, who owns it. If an instrument decides nothing, it may be marked "for indication only" so that nobody uses it for acceptance.
+consequences|Wrong measurements fail in two directions: bad work passes, or good work is rejected. Both cost money and the first may harm people.//The hidden cost is doubt. Once one instrument is found wrong, every result it produced must be questioned, sometimes months of work, with re-testing and arguments with the client.
+terms|Calibration compares and reports the difference. Adjustment changes the instrument. Verification judges against a requirement. Traceability links the result to recognised standards.//A calibrated instrument is not automatically acceptable; someone must check the results.//Think of a bathroom scale. Comparing it with a known 10 kg weight is calibration. Turning the wheel to show 10 kg is adjustment. Deciding it is good enough for your purpose is verification.
+iso9001|Where traceability is required, equipment is calibrated or verified at intervals, identified and protected from changes that would spoil the result.//In practice this means a register, a due date on every instrument, a label or other status mark, and a rule for what happens when something is found out of tolerance.
+iso9001-a|First the right instrument for the job, then keep it fit and keep evidence.//A common failure is using the wrong instrument correctly: a tape measure where the drawing needs a tolerance of a tenth of a millimetre. Check range and resolution before you measure.
+other-iso|Safety and environmental systems also depend on measurements, such as gas detectors and water analysers.//A noise meter, a light meter or a pH probe can decide whether people are protected or a discharge is legal. Include them in the same register as workshop instruments.
 check1|No. Turning the screw is adjustment. Calibration records the difference from a standard.
-p2|A certificate is proof only if you know how to read it.
-chain|Each link is compared with a better one, up to national standards. A missing link breaks the proof.
-elements|Traceability is more than a sticker: chain, stated uncertainty, method and competence.
-accreditation|An accredited laboratory is assessed for named measurements. Check that yours is within that scope.
-uncertainty|No measurement is exact. The range around the value matters when a result is close to the limit.
-tur|The check should be much more accurate than the tolerance it judges; otherwise a wrong decision is likely.
-certificate|Check identity, date, laboratory, results before and after adjustment, range and uncertainty. File only what you have read.
+p2|This part explains how a reading in your hand connects to national standards, and how to read a certificate.
+chain|Your instrument is compared with a better one, which was compared with a better one, up to national standards. Each link adds some doubt.//If one step is missing, for example a shop that compares your gauge with its own unchecked gauge, the chain is broken and the result cannot be defended.
+elements|Traceability needs an unbroken documented chain, stated uncertainty and competent people. A sticker alone proves nothing.//When you order calibration, ask for all four in writing. A cheap service that returns only a sticker leaves you with no proof at audit time.
+accreditation|ISO/IEC 17025 accreditation shows that a laboratory is competent for listed activities. Check that your quantity and range are within its scope.//Look for the accreditation mark on the certificate and open the laboratory's published scope. An accredited lab can still issue non-accredited certificates for work outside that scope.
+uncertainty|No measurement is exact. The uncertainty says how wide the doubt is. A result close to a limit may be neither clearly pass nor fail.//Example: limit 100, reading 99.5, uncertainty plus or minus 1. The true value may be 100.5, above the limit. Your procedure should say what to do with such borderline results.
+tur|The check should be clearly better than the tolerance checked. A ratio such as four to one is a common aim, not a law.//Example: to check a tolerance of plus or minus 4 units, an uncertainty of about 1 unit gives roughly four to one. If the lab cannot reach that, agree how the extra risk is handled.
+certificate|Do not just file the certificate. Match the serial number, read the as-found results, the uncertainty and the date, and compare with your limits.//Also look at the calibration points: they should surround the values you actually use. File the certificate under the instrument's ID so it can be found within minutes.
 check2|No. The range above 100 bar is not proven. Use an instrument calibrated to cover 150 bar.
 p3|Control of equipment is a simple system done consistently.
-register|One list with identity, range, owner, due date and certificate. Without it you cannot find what an instrument measured.
-labels|The label tells the user at a glance. No label or a red tag means do not use.
-confirmation|Calibrate, compare with what your job needs, decide and record.
-safeguard|Good calibration is lost by a drop or careless storage. Protect and report damage.
-personal|A hired or personal instrument is controlled like your own while it decides acceptance.
-records|Keep the history, including as-found values. They are needed when something fails.
+register|One list with identity, range, owner, due date and certificate. Without it you cannot find what an instrument measured.//A spreadsheet is enough if it is kept up to date. Sort it by due date each week and send instruments before they expire, not after.
+labels|The label tells the user at a glance. No label or a red tag means do not use.//The label repeats what the register says. If they disagree, treat the instrument as not confirmed until someone resolves it.
+confirmation|Calibrate, compare with what your job needs, decide and record.//The deciding step is often forgotten: a certificate only reports errors. A competent person must compare them with what your work needs and record accept or reject.
+safeguard|Good calibration is lost by a drop or careless storage. Protect and report damage.//Carry instruments in their cases, never leave gauges rolling on the floor of a vehicle and tell someone at once if one is dropped. Reporting is not a fault; hiding it is.
+personal|A hired or personal instrument is controlled like your own while it decides acceptance.//Ask for the certificate before the hired instrument is used, not on the day the report is written. Personal tools without a certificate may not be used for acceptance.
+records|Keep the history, including as-found values. They are needed when something fails.//Keep records for as long as your contract requires, so that a question years later about one weld or one test can still be answered.
 check3|Remove it, tag it and check the register. It cannot be used to accept work.
 p4|How often to calibrate is a decision, not a habit.
-initial|Start from risk, use and maker advice, then review with data.
-methods|These are ways to lengthen or shorten intervals based on results. Use one and record why.
-drift|Compare results over years. Steady movement towards a limit calls for a shorter interval.
-intermediate|A quick check between calibrations catches problems early, such as a reference weight on a scale.
-gas|A bump test shows the sensor responds; calibration sets accuracy. Do both as required.
-pre-use|Before use: label, damage, zero, range and power. It takes a minute.
+initial|Start from the maker's advice, how much the instrument is used, conditions and the risk of a wrong result.//A torque wrench used all day on a muddy site deserves a shorter interval than a reference block kept in a drawer. Write down why you chose the interval.
+methods|These are ways to lengthen or shorten intervals based on results. Use one and record why.//In the simplest method, a pass leads to a slightly longer interval and a fail to a shorter one. Change gradually and keep the history that justifies it.
+drift|Compare results over years. Steady movement towards a limit calls for a shorter interval.//Example: errors of 0.1, 0.3 and 0.5 over three years with a limit of 0.6 show that it will probably fail next time. Shorten the interval now.
+intermediate|A quick check between calibrations catches problems early, such as a reference weight on a scale.//Record each check with date, value and initials. If the check fails, you know the problem started after the last good one, which makes the investigation far smaller.
+gas|A bump test shows the detector responds and alarms. Calibration sets its accuracy. Both matter in confined spaces.//A sensor can be poisoned or blocked and still show zero, which looks like clean air. Only gas of known concentration proves it reacts.
+pre-use|Before use: label, damage, zero, range and power. It takes a minute.//If anything is wrong, do not "allow for it" in your head. Tag the instrument, take another and report it.
 check4|Lengthen the interval by a documented method, keeping the evidence.
 p5|This is where good systems show their value: when an instrument fails.
-oot-statement|The question is not only "can we fix the instrument?" but "what did we accept with it?"
-oot-steps|Stop, list what was measured, judge whether decisions could be wrong and act.
-assess|Size and direction of error and closeness to limits decide what must be rechecked.
-decision|Within tolerance return to use; outside, quarantine, assess and record.
-overdue|Overdue or dropped equipment is not used until checked.
-root-cause|Ask why it failed: wrong type, handling or system.
+oot-statement|The question is not only "can we fix the instrument?" but "what did we accept with it?"//This is why each inspection record should show the instrument ID. Without it you must assume every job may be affected.
+oot-steps|Stop using it, find which jobs used it since the last good check, assess them and act.//Work in order and record each step. If results may be unsafe, tell the client or the operator quickly instead of waiting for a full report.
+assess|Compare the error with how close results were to the limits. A result far from the limit may remain valid.//Example: a thickness gauge reads high by 10 micrometres. Coatings measured well above the minimum stay acceptable; readings within 10 of the minimum must be measured again.
+decision|Within tolerance return to use; outside, quarantine, assess and record.//An adjustment does not erase the past: the as-found value still describes what the instrument was doing on your jobs. Always ask the lab to report it.
+overdue|After a fall or overload the label no longer guarantees anything. Set the instrument aside.//Store overdue items separately with a clear tag, so that nobody picks one up in a hurry.
+root-cause|Ask why it failed: wrong type, handling or system.//Act on the cause: better storage cases, training, a different instrument type or a shorter interval. Repeating calibration without a change invites the same failure.
 check5|Find all tests since the last good calibration and judge whether the true pressure met the requirement; retest where needed.
 p6|Common field instruments have their own habits.
-torque|Store and use as the maker says, never beyond range, and do not use it as a breaker bar.
-pressure|Choose a range so the test point sits well inside it, and confirm the certificate covers it.
-dimensional|Clean, zero and verify on a reference before trusting a reading.
-roles|Manager, custodian, user and supervisor all have a part. The user is the last check.
-audit|Auditors pick a record and trace it back. Practise doing that.
+torque|Store and use as the maker says, never beyond range, and do not use it as a breaker bar.//Tighten with a smooth pull until the click and stop. Jerking or pulling twice adds torque and gives a wrong result even with a good wrench.
+pressure|Choose a range so the test point sits well inside it, and confirm the certificate covers it.//A common site rule is to choose a range about one and a half to four times the test pressure, but follow your procedure. Readings at the very bottom of a scale are unreliable.
+dimensional|Clean, zero and verify on a reference before trusting a reading.//Temperature matters too: a part warm from the sun or welding measures bigger than at room temperature. Allow it to settle when the tolerance is tight.
+roles|Manager, custodian, user and supervisor all have a part. The user is the last check.//If you find a problem and are not sure whose it is, tell your supervisor and tag the instrument. Waiting is how doubtful instruments stay in use.
+audit|Auditors pick a record and trace it back. Practise doing that.//A good test for yourself: pick any recent report and try to reach a valid certificate in five minutes.
 check6|The report records the instrument ID, and the register and certificate show it was in date and in tolerance.
 deep-1|Wrong readings lead to wrong decisions; drift, traceability and status are the controls.
-deep-2|This illustrative wrench was dropped and put back. Tag it and check the joints done after.
-deep-3|A large range hides small values. Choose range and accuracy for the tolerance.
+deep-2|A fall can shift a torque wrench without visible damage. Stop using it and check what was tightened since the last check.
+deep-3|A small value on a large scale cannot be read accurately. Choose the range for the job.
 deep-4|The entry shows identity, range, certificate, due date and owner.
-deep-5|Use current editions.
-golden|Ten rules to read before measuring.
+deep-5|ISO 9001 gives the requirement and ISO 10012 guidance on measurement management. Use current editions.
+golden|Read each rule and check one instrument near you against them.
 summary|Trust a measurement only when you can prove it.
 end|Open the "Exam" tab when you are ready.
 
@@ -1118,60 +1118,60 @@ cover|You study this course on your own. It explains how an inspection and test 
 objectives|After the course you should be able to read an ITP, use the inspection point codes, prepare and follow a plan and close it with records.
 agenda|The course covers quality basics, the parts of the plan, the inspection points, preparation and approval, doing the inspections and close-out.
 p1|First see why a plan is needed before work starts.
-definition|Think of it as a map of checks: each activity has its rule, criteria, record and person. Agreed in advance, it avoids arguments later.
-qa-qc|Assurance builds confidence through planning and systems; control checks the actual product.
-inspection-test|Looking and measuring is inspection, running a procedure to get a result is a test and confirming with evidence is verification.
-iso|The standard asks to plan operations, check at suitable stages, use good instruments and keep records. The plan does that for one scope.
-document-tree|Contract on top, then quality plan, then plans and procedures, then records. Lower levels must not contradict higher ones.
-parties|Each party may add its own checks. Know who approves and who can release.
-benefits|Fewer surprises, checks before defects are hidden, planned client visits and complete records.
+definition|Think of it as a map of checks: each activity has its rule, criteria, record and person. Agreed in advance, it avoids arguments later.//Example of one line: "Fit-up of pipe joint, per welding procedure, gap and alignment within limits, record on fit-up report, contractor inspects, client witnesses." Each part answers a different question.
+qa-qc|Assurance builds confidence through planning and systems; control checks the actual product.//A simple test: if it stops a mistake from happening, it is mostly assurance; if it finds a mistake that has happened, it is control. A project needs both.
+inspection-test|Looking and measuring is inspection, running a procedure to get a result is a test and confirming with evidence is verification.//A wall thickness reading with an instrument, a hydrostatic pressure run and a signed review of certificates are examples of the three.
+iso|The standard asks to plan operations, check at suitable stages, use good instruments and keep records. The plan does that for one scope.//An auditor may pick one line of your plan and ask for the criteria, the instrument used and the signed record. If all three appear quickly, the system works.
+document-tree|Contract on top, then quality plan, then plans and procedures, then records. Lower levels must not contradict higher ones.//When two documents disagree, do not choose the convenient one. Raise a query and follow the order of precedence written in the contract.
+parties|Each party may add its own checks. Know who approves and who can release.//Write the names or roles on the front page. Many delays happen because nobody knows who is allowed to sign a release.
+benefits|Fewer surprises, checks before defects are hidden, planned client visits and complete records.//The biggest saving comes from catching errors before the next layer: a fit-up fault found before welding costs minutes, after insulation it may cost days.
 check1|It is a plan, so assurance, which directs the control activities.
-p2|Now read the columns.
-header|The header tells which job and which version. Check it before using the sheet.
-columns|Read across one line: what, against which document, what is acceptable, which record, which point.
-criteria|"Good quality" cannot be judged. A clause or a number can.
-sequence|Arrange lines in the order work happens, so each check is possible at its time.
-frequency|The specification decides how many items to check. Do not assume.
-examples|These are illustrations; your codes and criteria come from your contract.
-revisions|Using an old revision is a common finding. Withdraw old copies.
+p2|This part shows the parts of an ITP.
+header|The header tells which job and which version. Check it before using the sheet.//If the revision on your copy differs from the approved register, stop and get the right one before signing anything.
+columns|Read across one line: what, against which document, what is acceptable, which record, which point.//A blank cell is a gap: with no record named, nobody knows what proof to keep; with no point code, nobody knows whether to wait.
+criteria|A criterion must let two inspectors reach the same answer. Quote the document and clause.//Example of a good entry: "coating dry film thickness minimum 250 micrometres, per specification section 7". Anyone can measure it and reach the same answer.
+sequence|Arrange lines in the order work happens, so each check is possible at its time.//Ask for each line: after this step, can the previous one still be seen? If not, its check must come earlier, often with a hold.
+frequency|State how much is checked. Sampling needs a defined rate and a rule for failures.//Also write what happens after a failure in a sample: many specifications require extra items to be tested before the lot is accepted.
+examples|These are illustrations; your codes and criteria come from your contract.//Practise by writing one line for a task you know, with activity, document, criteria, extent, record and point.
+revisions|Changes to drawings or codes may change the plan. Only the approved revision is used.//Keep a simple register: number, revision, date and status. At the start of each shift the crew leader should know which revision applies.
 check2|There is no measurable limit. Add the clause or value that decides accept or reject.
 p3|The codes decide whether work may continue.
-codes|Learn these letters and check the legend, as companies may differ.
-hold|Nothing continues until written release. Typically before something covers the work or cannot be repeated.
-witness|The party is invited. If it does not come, work usually continues and the result is recorded.
-review|A review is a check of documents; surveillance is an unannounced visit.
-choose-points|Put holds where mistakes would be serious or impossible to find later.
-notification|Invite in writing, in time and to the right person, and keep proof.
-hold-breach|Passing a hold point is a serious nonconformity and may mean dismantling.
+codes|Learn these letters and check the legend, as companies may differ.//Some companies also use letters such as S for surveillance or I for inspection. The legend on the plan decides what each letter means on that project.
+hold|Nothing continues until written release. Typically before something covers the work or cannot be repeated.//If the inspector cannot come, the work waits; it is not released by telephone unless the contract allows written confirmation by that route.
+witness|The party is invited. If it does not come, work usually continues and the result is recorded.//Keep the invitation and the time you gave. That record shows the party had the chance to attend.
+review|A review is a check of documents; surveillance is an unannounced visit.//Review lines still block completion: if a certificate has not been accepted, the dossier is not finished.
+choose-points|Put holds where mistakes would be serious or impossible to find later.//Too many holds slow the job and lead people to ignore them. Keep holds for the few steps that really need them.
+notification|Invite in writing, in time and to the right person, and keep proof.//Example: the contract may ask for 48 hours' notice. A request sent the same morning gives the client a fair reason to refuse.
+hold-breach|Passing a hold point is a serious nonconformity and may mean dismantling.//Be open about it. Trying to hide a passed hold point turns a quality problem into a trust problem.
 check3|Usually yes if the contract allows, with the absence recorded.
 p4|A good plan is built from the contract before work starts.
-inputs|Gather contract, codes, drawings and procedures; a missing input means a weak plan.
-prepare|List the steps, add rules and records, propose points and check against the contract.
-approval|Comments are resolved and the approved version is used. Work waits for approval.
-mistakes|Copied, incomplete, vague or overloaded plans are the usual problems.
-subcontract|Ask suppliers for their plan early and mark your points before they build.
+inputs|Gather contract, codes, drawings and procedures; a missing input means a weak plan.//Read the specification section by section and mark every "shall" that needs proof. Each one is a candidate line.
+prepare|List the steps, add rules and records, propose points and check against the contract.//Walk through the work with the foreman. Practical order often differs from the order in the specification.
+approval|Comments are resolved and the approved version is used. Work waits for approval.//Keep the comment sheet: it shows how each client remark was answered.
+mistakes|Copied, incomplete, vague or overloaded plans are the usual problems.//Before submitting, ask: could a new inspector use this plan without asking me anything? If not, add detail.
+subcontract|Ask for the plan in the order, so that it does not arrive after work has begun.//Factory checks are your best chance to find a fault while it is cheap to fix, before transport to site.
 check4|Follow the contract: normally approval comes first. Escalate the delay.
 p5|Now do the inspection properly and record it honestly.
-before-insp|Check the revision, previous releases, equipment and access before going.
-measuring|An uncalibrated instrument gives results nobody can trust.
-certificates|The four types differ in who confirms and what is shown. The contract says which one is required.
-visual|Judge against the criteria, write real values and identify the item.
-report|Another person should be able to find the item and understand the decision.
-nonconform|Mark, stop, report, decide, re-inspect. Do not just repair quietly.
-release|Do not let an item move on while lines, holds or reports are open.
+before-insp|Check the revision, previous releases, equipment and access before going.//Arriving without the drawing or with the wrong gauge wastes everyone's time and may lead to a hurried, poor inspection.
+measuring|An uncalibrated instrument gives results nobody can trust.//Write the instrument number on the report. If the instrument later fails calibration, you can find the affected items.
+certificates|The four types differ in who confirms and what is shown. The contract says which one is required.//Check that the heat or batch number on the certificate matches the marking on the material itself. A certificate that cannot be linked proves nothing.
+visual|Judge against the criteria, write real values and identify the item.//Writing "6.2 mm, required 6 mm" is stronger than "OK": it can be checked and shows the margin.
+report|A good report lets a stranger know what was checked, where, against what and with what result.//Fill it in at the time of inspection, at the item. Reports written days later from memory are often wrong.
+nonconform|Mark, stop, report, decide, re-inspect. Do not just repair quietly.//Tag the item so that the next shift cannot use it by mistake.
+release|Do not let an item move on while lines, holds or reports are open.//Pressure to ship early is common. A written release with open items listed is possible only if the authorised parties accept it.
 check5|Stop using it, report it and check which earlier results it affects.
 p6|The plan is closed only when the records are complete.
-closeout|Every line signed, every hold released and every report closed.
-dossier|The dossier is the proof handed to the client. Build it as you go, not at the end.
-traceability|You should be able to follow any item back to its material, people and equipment.
-lessons|Look at which lines fail and why, then improve.
-check6|A line was not closed with its record, so traceability failed.
+closeout|Every line signed, every hold released and every report closed.//Go through the plan line by line a few weeks before the end, while the people who did the work are still on site.
+dossier|The dossier is the proof handed to the client. Build it as you go, not at the end.//Agree the index with the client early. Missing documents found at handover can delay payment.
+traceability|You should be able to follow any item back to its material, people and equipment.//Test yourself: choose one weld and try to find its drawing, material certificate, welder, procedure and test report.
+lessons|Look at which lines fail and why, then improve.//Bring the findings to the next similar job: add a check where errors appeared and remove checks that never find anything, if the client agrees.
+check6|Do not sign off. Find the evidence or inspect the weld and record a nonconformity if needed.
 deep-1|A useful plan follows the real order, has measurable criteria and clear release.
 deep-2|This illustrative case shows that a hold point unknown to the crew gets passed. Put holds in the daily plan.
-deep-3|Copying brings wrong codes. Review against this contract.
+deep-3|Criteria from another project may be weaker or stronger than required. Check the sources.
 deep-4|The lines show activity, criteria, record and point.
-deep-5|Use current editions; the contract comes first.
-golden|Ten rules to read before the next inspection.
+deep-5|ISO 9001 and ISO 10005 give the background for quality planning.
+golden|Read each rule and compare it with the last ITP you saw.
 summary|Plan, agree, follow in order and close with records.
 end|Open the "Exam" tab when you are ready.
 
@@ -1187,7 +1187,7 @@ sources|Problems appear in inspection, deliveries, audits, complaints and site w
 types|Product, process, material and documents can all fail. Name the category to find trends later.
 iso-clauses|The standard asks first to control the wrong output and then to act on causes and check the result.
 preventive|Prevention is not a separate form now; it is planning and risk thinking before problems occur.
-quiz1|No. Replacing the flange is correction. Ask why the wrong flange was fitted.
+quiz1|Replacing the flange is correction. Finding why the wrong rating was fitted and changing that is corrective action.
 p2|Good reports and fast containment stop a small problem spreading.
 when|Raise a report when a requirement is not met, a hold point was passed or evidence is missing.
 content|Say which item, which requirement and what you found, with evidence.
@@ -1205,7 +1205,7 @@ authority|The person who made the mistake does not approve alone. Follow the qua
 reinspect|Prove the result with the original checks and keep the records attached.
 records-87|Record what was wrong, what was done, any permission and who decided.
 safety|Where safety depends on the part, a concession needs documented engineering justification.
-quiz3|Rework, because it now fully conforms.
+quiz3|It is rework: the item now meets the original requirement.
 p4|Fixing the cause is where quality really improves.
 clause102|React, evaluate, act and review. The last step is the one most often skipped.
 need|The effort matches the risk. A small one-off may need only correction, but write why.
@@ -1213,7 +1213,7 @@ rca-tools|Ask why several times, group possible causes or compare where it happe
 eightd|This method is useful for serious problems with a team: contain, find causes, verify and prevent recurrence.
 retrain|"Human error" is a starting point. Ask what made the error easy.
 example|In this illustration painters checked only wet thickness. The cause is in the method, so the action changes the method.
-quiz4|It stops at the person. Nothing changes for the next welder.
+quiz4|Warning a person does not remove what made the error possible, so it is likely to return.
 p5|Action is not finished when it is done; it is finished when it works.
 plan|A good plan names the change, owner, date and the evidence that will prove it.
 done-vs-effective|A new procedure shows action; no repeat shows effect.
@@ -1221,7 +1221,7 @@ effectiveness|Look for results: follow-up checks, fewer repeats, people using th
 closure|Close only when item, actions and proof are complete.
 update|Feed the lesson back into procedures, plans, training and other sites.
 ageing|Old open reports hide problems. Track age and escalate honestly.
-quiz5|Effectiveness was not checked. The action should stay open until results show it works.
+quiz5|The action was closed before its effect could be seen, and apparently did not remove the cause. Reopen it.
 p6|Many reports together show where the system is weak.
 register|A register with the same fields lets you sort and count.
 pareto|Most problems usually come from a few categories. Work on those first.
@@ -1230,10 +1230,10 @@ review|Trends go to management review, supplier evaluation and audit planning.
 culture|Blame stops reporting. Deal with problems, not people, and show that reports lead to changes.
 quiz6|Treat it as a trend: find the common cause, change the system and report it.
 deep-1|Problems return when only the item is fixed, the cause is guessed or the action is weak and unchecked.
-deep-2|This illustrative case shows a storage cause behind wrong bolts.
+deep-2|Replace the bolts, then find how lower-grade bolts reached the joint: ordering, storage or issue.
 deep-3|The data point to timing and moisture, so the action is a required condition check.
 deep-4|The example states requirement, finding, disposition, cause and check.
-deep-5|Use current editions and your contract.
+deep-5|ISO 9001 gives the requirements and ISO 9000 the definitions.
 rules|State requirement and evidence, contain, check extent, get approval, re-inspect and verify effect.
 summary|Correction protects this job; corrective action protects the next ones.
 exam-info|The exam has 20 questions chosen at random, 30 minutes and a pass mark of 80 percent. You have two attempts.
@@ -1338,7 +1338,7 @@ attendant|The attendant stays outside, counts who is in, watches and calls for h
 supervisor|The entry supervisor checks everything, signs and ends the permit. They also make sure rescue can be called.
 communication|Agree how to talk and what signals mean before entry, and keep a board showing who is inside.
 quiz5|Refuse. The attendant cannot leave the entry. Someone else fetches the tool.
-p6|Rescue is planned first, not improvised after something goes wrong.
+p6|Rescue must be planned before entry, because there is no time to invent it.
 rescue-first|No plan, no entry. Waiting for public services may take too long, so know who will rescue and how.
 rescue-types|Best is leaving by yourself. Next is pulling the person out from outside. Entry by a trained team is the last and most dangerous option.
 retrieval|A harness and line allow rescue without entering. In deep vertical spaces a winch is needed because a person cannot lift another by hand.
@@ -1350,8 +1350,8 @@ deep-1|Common sense fails here because the air looks normal, changes, pushes us 
 deep-2|This illustrative crew trusted an old test after the blower stopped. Every break needs a new test.
 deep-3|A smell from a closed drain shows that closing is not isolating. Get out, blind the line and test again.
 deep-4|The record shows time, height and values, including after a break. That is what a tester should leave behind.
-deep-5|Use current editions and your national law.
-golden|Ten rules to read before every entry.
+deep-5|The listed rules are references. National law and the site procedure come first.
+golden|Read each rule slowly. These are the ones that prevent deaths.
 summary|Avoid entry, isolate, test, ventilate, watch and rescue from outside.
 exam-info|The exam has 20 questions chosen at random, 30 minutes and a pass mark of 80 percent. You have two attempts.
 end|Open the "Exam" tab when you are ready.
@@ -1368,24 +1368,24 @@ energy|Energy grows with both mass and height, so a light item from very high ca
 wrench-chart|Read the figures: the same spanner hits far harder from greater height. These figures come from a manufacturer and are illustrative.
 consequences|The cost is injury first, then damage, leaks, stopped work and legal action. Near misses are warnings of all of these.
 law|The British duty is to prevent falls of objects and, where that is not possible, to stop people being hit. Never throw material.
-check1|A static dropped object: nothing touched it.
+check1|It is a static dropped object: it fell without anyone moving it.
 p2|Find the hazards before they fall.
 hierarchy|Removing the item or the work at height is best. Then fix and retain it, then control the area, then protect people.
 survey|Walk the area on purpose, looking up, and record every weak point with a place and action.
 look-for|Look for missing or loose fixings, things left behind and added items nobody planned.
 task-risk|Ask what goes up, what could knock it, who is under it and how bad it would be.
-drops-calc|A consequence estimate helps decide what to fix first. It is a guide, not a guarantee.
+drops-calc|Mass and height give an idea of how serious a fall would be. Use it to set priorities, not to prove a fall is harmless.
 red-zone|The zone must allow for bounce, wind and deflection, so make it wider than the spot directly below.
 wind-weather|Loose sheets fly in wind, vibration loosens bolts and ice falls. Check after bad weather.
 check2|Make the area safe, then remove the bracket if it is not needed.
 p3|This part is about keeping fixtures where they belong.
-layers|Three layers back each other up. If one fails, another should hold.
+layers|A main fixing holds the item, a secondary one stops loosening and a safety line catches it if both fail.
 primary|The main fixing must be the right one, tightened as specified and in good condition.
 secondary|Lock nuts, split pins and wire stop vibration from undoing the fixing. Choose the method that suits the joint.
 safety-securing|A wire to a separate point catches the item if everything else fails. It must be strong enough for the shock.
 fitted-items|Lights, cameras and signs added later are often forgotten. Check them in every survey.
 mod-control|Any new item at height is a change and needs design, securing and a place on the register.
-check3|A rated safety wire to a separate point.
+check3|Check that secondary retention is present as required and in good condition; lock nuts alone may not be enough.
 p4|Tools and materials are handled all day, so they need their own care.
 tools-risk|A tool set down on a beam is easy to kick off. Workers below cannot see it coming.
 tethering|A tether has three parts: the point on the tool, the lanyard and the anchor. Each must suit the weight.
@@ -1393,7 +1393,7 @@ tether-rules|Heavy tools go on the structure. Do not use your fall harness as a 
 containers|Closed bags and buckets stop small parts falling. Lift them with a line; never throw.
 tool-register|Count tools up and count them back. A missing spanner above a walkway is a hazard until found.
 materials|Bring only what you need, keep it back from edges and clear waste as you go.
-check4|No, unless the harness maker allows it. Use a tool anchor point.
+check4|Do not clip it there unless the maker allows; use a suitable anchor, because a falling tool could load the harness.
 p5|When prevention fails, the area below must be controlled.
 edge|Toeboards, mesh and nets stop objects reaching the edge or falling further.
 osha-options|A hard hat is always required, plus one of the listed protections against falling objects.
@@ -1412,7 +1412,7 @@ deep-1|Vibration, corrosion, modification and handling are the usual causes.
 deep-2|The illustrative storm left a lamp on one bolt. Inspect after severe weather and add secondary retention.
 deep-3|A pin passed up by hand on a ladder shows the need for bags and lines.
 deep-4|The record gives item, place, condition and action.
-deep-5|Use current editions.
+deep-5|Use current local rules and industry guidance.
 golden|Ten rules to read before work at height.
 summary|Look up, secure what stays, keep people out from below.
 end|Open the "Exam" tab when you are ready.
@@ -1518,7 +1518,7 @@ spoil|Heavy heaps near the edge push the wall and roll back in. Keep them away a
 plant|Vehicles add weight and may slide in. Use barriers or stop blocks and keep engine fumes out of the trench.
 loads|People in the trench move clear when pipes or materials are lowered. A bucket is never passed over heads.
 edges|Barriers keep people and vehicles from falling in. Crossings need proper walkways, not a loose board.
-quiz4|No. 15 metres is about 49 feet, more than the permitted travel distance. Add another ladder before work continues.
+quiz4|The distance is greater than the OSHA limit of 25 ft, about 7.6 m, of lateral travel. Move the ladder or add one.
 p5|Some dangers are not visible: gas, lack of oxygen, water and weakened structures.
 atmos|A deep trench can hold gas like a tank. Test where a hazard could exist and repeat while work goes on.
 atmos-limits|These limits tell when the air is not acceptable. Stop, ventilate and keep rescue equipment at hand.
@@ -1608,11 +1608,11 @@ exam-info|The exam has 20 questions chosen at random, 30 minutes and a pass mark
 end|Open the "Exam" tab when you are ready.
 
 # hazard-identification-risk-assessment
-cover|You study this course on your own. It teaches how to find hazards, judge the risk and choose controls that really work. Read the explanation under each slide.//A 20-question exam comes at the end.
+cover|You study this course on your own. It shows how to find what can hurt people and decide what to do about it before work starts. Read the explanation under each slide.//A 20-question exam comes at the end.
 objectives|After the course you should be able to separate hazard from risk, find hazards, judge likelihood and severity and pick controls from strongest to weakest.
 agenda|The course goes from ideas and law to finding hazards, rating them, controlling them, task assessments and records.
 p1|Two words are used all the time and often mixed up. This part makes them clear.
-definitions|A hazard can cause harm; risk is the chance and seriousness of that harm. You can reduce risk without removing the hazard.
+definitions|A hazard can cause harm; risk combines how likely the harm is and how bad it would be. A blade is a hazard, using it unguarded is a high risk.
 types|Think of four families: safety, health, ergonomic and stress, and environment. Health hazards are the easiest to forget.
 why|It turns "be careful" into specific actions and protects workers and others. Many laws and clients require it.
 law-uk|The British five steps are a simple model: identify, assess, control, record and review.
@@ -1623,7 +1623,7 @@ quiz1|Yes. The solvent is still dangerous. The store only makes harm less likely
 p2|You cannot control what you did not find. This part shows where to look.
 sources|Walk, ask, read and check history. Each source shows something the others miss.
 walk|Follow the job from start to finish, including how people get there. Look up, down and behind.
-energies|Ask "what energy could hurt someone here?" It helps you find hazards you would otherwise miss.
+energies|Ask what energy is present: height, motion, electricity, pressure, heat, chemicals. Where energy can reach a person, there is a hazard.
 health|Harm from noise, dust or vibration may appear after years, so it is easy to leave out.
 nonroutine|Maintenance, cleaning and emergencies often carry more risk than daily operation and need their own assessment.
 who|Think beyond the worker: passers-by, contractors, young or new people and pregnant workers may be at higher risk.
@@ -1712,7 +1712,7 @@ lev|Extraction works when it is close to the source and checked. A hood far away
 ppe-gloves|No glove protects against every chemical. Choose by the data sheet and change them when time or damage require.
 rpe|Wrong filters give no protection; a tight mask over a beard leaks. Fit testing and training are required.
 admin|Permits, fewer people, short times and separate food areas reduce exposure.
-quiz5|A hooded or powered unit that does not need a tight face seal.
+quiz5|A tight-fitting mask does not seal over a beard. Use a suitable alternative such as a powered hood.
 p6|The last part covers what happens around the work: storage, spills, first aid and waste.
 storage|Keep incompatible chemicals apart and contain leaks. Store only what you need.
 spill|Stop, warn, identify, contain and clean with the right protection, then report. Do not clean a spill you do not understand.
@@ -1895,7 +1895,7 @@ good-controls|Write what, who and when: "barricade below the lift and post a loo
 stop-work|Everyone may stop the job and must when the analysis no longer fits. Stopping is supported, not punished.
 changes|A new person, tool, weather or nearby job means stop, update and brief again.
 close-out|Afterwards ask whether controls were used and what should change. That is how the next analysis gets better.
-check4|At the place of work with the crew.
+check4|At the job site, with the people who will do the work.
 p5|Now turn the analysis into a short talk and keep it healthy.
 toolbox|A toolbox talk is a short, two-way discussion about today's job, recorded with names and actions.
 tbt-steps|Choose one topic, speak plainly, ask questions and agree actions.

@@ -99,7 +99,7 @@
    "layout": "statement",
    "title": "An accept or reject decision is only as good as its measurement",
    "sub": "A pressure test, a bolt torque, a coating thickness or a gas reading can release work, product or people into danger if the instrument is wrong.",
-   "notes": "A gauge that reads wrong can release a weak joint or a gas-filled space as safe."
+   "notes": "A decision is only as good as the number behind it. If a gauge reads low, a test pressure may really be far higher than you think.\n\nExample: a hydrotest gauge reading 4 percent low means a line \"tested at 100 bar\" actually saw about 104 bar. The record looks perfect and is still wrong. That is why the instrument is checked before the result is believed."
   },
   {
    "id": "where",
@@ -124,7 +124,7 @@
     ]
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vernier caliper measuring a pipe fitting\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"120\" width=\"480\" height=\"50\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"80\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"100\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"120\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"140\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"160\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"180\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"200\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"220\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"240\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"260\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"280\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"300\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"320\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"340\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"360\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"380\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"400\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"420\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"440\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"460\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"480\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"500\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"60\" y=\"120\" width=\"40\" height=\"230\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"330\" y=\"100\" width=\"90\" height=\"90\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"380\" y=\"190\" width=\"40\" height=\"160\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"100\" y=\"240\" width=\"280\" height=\"110\" rx=\"14\" fill=\"#22B38F\"/><rect x=\"100\" y=\"270\" width=\"280\" height=\"50\" fill=\"#1C9A7A\"/></svg>",
-   "notes": "Think which instrument decides acceptance in your work, and who checks it."
+   "notes": "Look for measurements that decide pass or fail: pressure, torque, thickness, dimensions, temperature, gas level. Those instruments need control first.\n\nMake a short list for your own job: instrument, what it decides, who owns it. If an instrument decides nothing, it may be marked \"for indication only\" so that nobody uses it for acceptance."
   },
   {
    "id": "consequences",
@@ -137,7 +137,7 @@
     "Product recalls and re-inspection of everything measured",
     "Audit findings and loss of client confidence"
    ],
-   "notes": "Wrong numbers cost twice: bad work passes and good work is rejected."
+   "notes": "Wrong measurements fail in two directions: bad work passes, or good work is rejected. Both cost money and the first may harm people.\n\nThe hidden cost is doubt. Once one instrument is found wrong, every result it produced must be questioned, sometimes months of work, with re-testing and arguments with the client."
   },
   {
    "id": "terms",
@@ -162,7 +162,7 @@
     ]
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Instrument compared against a reference standard\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><circle cx=\"170\" cy=\"260\" r=\"128\" fill=\"#9AA9B8\"/><circle cx=\"170\" cy=\"260\" r=\"110\" fill=\"#FFFFFF\"/><path d=\"M102 328 L121 309\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M79 290 L103 282\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M75 245 L101 249\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M92 204 L113 219\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M126 174 L138 198\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M170 164 L170 190\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M214 174 L202 198\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M248 204 L227 219\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M265 245 L239 249\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M261 290 L237 282\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M238 328 L219 309\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M170 260 L180 201\" stroke=\"#F28C28\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"260\" r=\"18\" fill=\"#081B33\"/><circle cx=\"430\" cy=\"260\" r=\"128\" fill=\"#9AA9B8\"/><circle cx=\"430\" cy=\"260\" r=\"110\" fill=\"#E3F6F0\"/><path d=\"M362 328 L381 309\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M339 290 L363 282\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M335 245 L361 249\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M352 204 L373 219\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M386 174 L398 198\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M430 164 L430 190\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M474 174 L462 198\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M508 204 L487 219\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M525 245 L499 249\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M521 290 L497 282\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M498 328 L479 309\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M430 260 L440 201\" stroke=\"#F28C28\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"430\" cy=\"260\" r=\"18\" fill=\"#081B33\"/><rect x=\"70\" y=\"420\" width=\"200\" height=\"30\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"330\" y=\"420\" width=\"200\" height=\"30\" rx=\"8\" fill=\"#22B38F\"/><path d=\"M285 260 L315 260 M300 245 L300 275\" stroke=\"#F5A623\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>",
-   "notes": "Calibration compares and records, verification confirms it meets a requirement, adjustment changes the instrument and traceability links it to standards."
+   "notes": "Calibration compares and reports the difference. Adjustment changes the instrument. Verification judges against a requirement. Traceability links the result to recognised standards.\n\nA calibrated instrument is not automatically acceptable; someone must check the results.\n\nThink of a bathroom scale. Comparing it with a known 10 kg weight is calibration. Turning the wheel to show 10 kg is adjustment. Deciding it is good enough for your purpose is verification."
   },
   {
    "id": "iso9001",
@@ -198,7 +198,7 @@
      "Impact assessment and action"
     ]
    ],
-   "notes": "The standard asks for calibration or checks against traceable standards, a shown status and protection from damage."
+   "notes": "Where traceability is required, equipment is calibrated or verified at intervals, identified and protected from changes that would spoil the result.\n\nIn practice this means a register, a due date on every instrument, a label or other status mark, and a rule for what happens when something is found out of tolerance."
   },
   {
    "id": "iso9001-a",
@@ -211,7 +211,7 @@
     "Traceability applies when required, or when essential for confidence",
     "The organisation decides which instruments need calibration"
    ],
-   "notes": "First the right instrument for the job, then keep it fit and keep evidence."
+   "notes": "First the right instrument for the job, then keep it fit and keep evidence.\n\nA common failure is using the wrong instrument correctly: a tape measure where the drawing needs a tolerance of a tenth of a millimetre. Check range and resolution before you measure."
   },
   {
    "id": "other-iso",
@@ -235,7 +235,7 @@
      "Competence of testing and calibration laboratories; confirmed in 2023"
     ]
    ],
-   "notes": "Safety and environmental monitoring equipment must be trusted as well."
+   "notes": "Safety and environmental systems also depend on measurements, such as gas detectors and water analysers.\n\nA noise meter, a light meter or a pH probe can decide whether people are protected or a discharge is legal. Include them in the same register as workshop instruments."
   },
   {
    "id": "check1",
@@ -250,7 +250,7 @@
    "layout": "divider",
    "title": "Part 2 — Traceability, uncertainty and certificates",
    "num": "02",
-   "notes": "A certificate is proof only if you know how to read it."
+   "notes": "This part explains how a reading in your hand connects to national standards, and how to read a certificate."
   },
   {
    "id": "chain",
@@ -275,7 +275,7 @@
     ]
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Chain of linked calibrations from a reference down to a working instrument\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><circle cx=\"300\" cy=\"80\" r=\"46\" fill=\"#081B33\"/><circle cx=\"300\" cy=\"200\" r=\"52\" fill=\"#0E2F56\"/><circle cx=\"300\" cy=\"330\" r=\"58\" fill=\"#22B38F\"/><circle cx=\"300\" cy=\"465\" r=\"64\" fill=\"#F28C28\"/><path d=\"M300 126 L300 148\" stroke=\"#9AA9B8\" stroke-width=\"12\"/><path d=\"M300 252 L300 272\" stroke=\"#9AA9B8\" stroke-width=\"12\"/><path d=\"M300 388 L300 401\" stroke=\"#9AA9B8\" stroke-width=\"12\"/><rect x=\"420\" y=\"60\" width=\"120\" height=\"40\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"60\" y=\"440\" width=\"140\" height=\"50\" rx=\"8\" fill=\"#9AA9B8\"/></svg>",
-   "notes": "Each link is compared with a better one, up to national standards. A missing link breaks the proof."
+   "notes": "Your instrument is compared with a better one, which was compared with a better one, up to national standards. Each link adds some doubt.\n\nIf one step is missing, for example a shop that compares your gauge with its own unchecked gauge, the chain is broken and the result cannot be defended."
   },
   {
    "id": "elements",
@@ -288,7 +288,7 @@
     "Technical competence of the laboratory, usually shown by accreditation",
     "Traceability to the SI units and suitable calibration intervals"
    ],
-   "notes": "Traceability is more than a sticker: chain, stated uncertainty, method and competence."
+   "notes": "Traceability needs an unbroken documented chain, stated uncertainty and competent people. A sticker alone proves nothing.\n\nWhen you order calibration, ask for all four in writing. A cheap service that returns only a sticker leaves you with no proof at audit time."
   },
   {
    "id": "accreditation",
@@ -312,7 +312,7 @@
      "Some clients specify approved labs or require accredited certificates only"
     ]
    ],
-   "notes": "An accredited laboratory is assessed for named measurements. Check that yours is within that scope."
+   "notes": "ISO/IEC 17025 accreditation shows that a laboratory is competent for listed activities. Check that your quantity and range are within its scope.\n\nLook for the accreditation mark on the certificate and open the laboratory's published scope. An accredited lab can still issue non-accredited certificates for work outside that scope."
   },
   {
    "id": "uncertainty",
@@ -325,7 +325,7 @@
     "A reading close to a limit may be inside or outside — the uncertainty decides",
     "Uncertainty from use on site adds to the calibration uncertainty"
    ],
-   "notes": "No measurement is exact. The range around the value matters when a result is close to the limit."
+   "notes": "No measurement is exact. The uncertainty says how wide the doubt is. A result close to a limit may be neither clearly pass nor fail.\n\nExample: limit 100, reading 99.5, uncertainty plus or minus 1. The true value may be 100.5, above the limit. Your procedure should say what to do with such borderline results."
   },
   {
    "id": "tur",
@@ -338,7 +338,7 @@
     "With a low TUR, apply a guard band or use a better reference",
     "Agree the decision rule with the laboratory before calibration"
    ],
-   "notes": "The check should be much more accurate than the tolerance it judges; otherwise a wrong decision is likely."
+   "notes": "The check should be clearly better than the tolerance checked. A ratio such as four to one is a common aim, not a law.\n\nExample: to check a tolerance of plus or minus 4 units, an uncertainty of about 1 unit gives roughly four to one. If the lab cannot reach that, agree how the extra risk is handled."
   },
   {
    "id": "certificate",
@@ -374,7 +374,7 @@
      "Which decision rule was used"
     ]
    ],
-   "notes": "Check identity, date, laboratory, results before and after adjustment, range and uncertainty. File only what you have read."
+   "notes": "Do not just file the certificate. Match the serial number, read the as-found results, the uncertainty and the date, and compare with your limits.\n\nAlso look at the calibration points: they should surround the values you actually use. File the certificate under the instrument's ID so it can be found within minutes."
   },
   {
    "id": "check2",
@@ -425,7 +425,7 @@
      "In use / quarantined / retired"
     ]
    ],
-   "notes": "One list with identity, range, owner, due date and certificate. Without it you cannot find what an instrument measured."
+   "notes": "One list with identity, range, owner, due date and certificate. Without it you cannot find what an instrument measured.\n\nA spreadsheet is enough if it is kept up to date. Sort it by due date each week and send instruments before they expire, not after."
   },
   {
    "id": "labels",
@@ -450,7 +450,7 @@
     ]
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Calibration status labels: valid, out of service and limited use\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"80\" width=\"300\" height=\"130\" rx=\"18\" fill=\"#22B38F\"/><path d=\"M110 145 l30 30 l60 -60\" stroke=\"#FFFFFF\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"230\" y=\"120\" width=\"100\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\" opacity=\".8\"/><rect x=\"230\" y=\"150\" width=\"70\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\" opacity=\".8\"/><rect x=\"160\" y=\"240\" width=\"300\" height=\"130\" rx=\"18\" fill=\"#D64545\"/><path d=\"M210 270 l70 70 M280 270 l-70 70\" stroke=\"#FFFFFF\" stroke-width=\"16\" stroke-linecap=\"round\"/><rect x=\"330\" y=\"280\" width=\"100\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\" opacity=\".8\"/><rect x=\"260\" y=\"400\" width=\"300\" height=\"130\" rx=\"18\" fill=\"#F5A623\"/><path d=\"M330 430 l0 50 M330 505 l0 4\" stroke=\"#081B33\" stroke-width=\"16\" stroke-linecap=\"round\"/><rect x=\"400\" y=\"450\" width=\"120\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\" opacity=\".8\"/></svg>",
-   "notes": "The label tells the user at a glance. No label or a red tag means do not use."
+   "notes": "The label tells the user at a glance. No label or a red tag means do not use.\n\nThe label repeats what the register says. If they disagree, treat the instrument as not confirmed until someone resolves it."
   },
   {
    "id": "confirmation",
@@ -474,7 +474,7 @@
      "Update the register, certificate file and status label"
     ]
    ],
-   "notes": "Calibrate, compare with what your job needs, decide and record."
+   "notes": "Calibrate, compare with what your job needs, decide and record.\n\nThe deciding step is often forgotten: a certificate only reports errors. A competent person must compare them with what your work needs and record accept or reject."
   },
   {
    "id": "safeguard",
@@ -487,7 +487,7 @@
     "Report any drop, overload or damage at once",
     "Never lend instruments outside the control system"
    ],
-   "notes": "Good calibration is lost by a drop or careless storage. Protect and report damage."
+   "notes": "Good calibration is lost by a drop or careless storage. Protect and report damage.\n\nCarry instruments in their cases, never leave gauges rolling on the floor of a vehicle and tell someone at once if one is dropped. Reporting is not a fault; hiding it is."
   },
   {
    "id": "personal",
@@ -500,7 +500,7 @@
     "Personal tools used for acceptance must enter the same system",
     "Return hired items with a record of any damage or drop"
    ],
-   "notes": "A hired or personal instrument is controlled like your own while it decides acceptance."
+   "notes": "A hired or personal instrument is controlled like your own while it decides acceptance.\n\nAsk for the certificate before the hired instrument is used, not on the day the report is written. Personal tools without a certificate may not be used for acceptance."
   },
   {
    "id": "records",
@@ -513,7 +513,7 @@
     "Out-of-tolerance reports and impact assessments",
     "Repair, adjustment and retirement records"
    ],
-   "notes": "Keep the history, including as-found values. They are needed when something fails."
+   "notes": "Keep the history, including as-found values. They are needed when something fails.\n\nKeep records for as long as your contract requires, so that a question years later about one weld or one test can still be answered."
   },
   {
    "id": "check3",
@@ -541,7 +541,7 @@
     "Data on the same or similar equipment, and intermediate check results",
     "Transport, user training and legal requirements"
    ],
-   "notes": "Start from risk, use and maker advice, then review with data."
+   "notes": "Start from the maker's advice, how much the instrument is used, conditions and the risk of a wrong result.\n\nA torque wrench used all day on a muddy site deserves a shorter interval than a reference block kept in a drawer. Write down why you chose the interval."
   },
   {
    "id": "methods",
@@ -573,7 +573,7 @@
      "Reliability analysis of a population"
     ]
    ],
-   "notes": "These are ways to lengthen or shorten intervals based on results. Use one and record why."
+   "notes": "These are ways to lengthen or shorten intervals based on results. Use one and record why.\n\nIn the simplest method, a pass leads to a slightly longer interval and a fail to a shorter one. Change gradually and keep the history that justifies it."
   },
   {
    "id": "drift",
@@ -587,7 +587,7 @@
     "Document every interval change and the reason"
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Control chart of calibration results drifting towards a limit\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"60\" width=\"480\" height=\"420\" rx=\"12\" fill=\"#FFFFFF\"/><path d=\"M80 120 L520 120 M80 420 L520 420\" stroke=\"#D64545\" stroke-width=\"6\" stroke-dasharray=\"20 12\"/><path d=\"M80 270 L520 270\" stroke=\"#9AA9B8\" stroke-width=\"4\"/><path d=\"M100 280 L170 260 L240 250 L310 230 L380 200 L450 170 L500 150\" stroke=\"#0E2F56\" stroke-width=\"8\" fill=\"none\"/><circle cx=\"100\" cy=\"280\" r=\"12\" fill=\"#22B38F\"/><circle cx=\"170\" cy=\"260\" r=\"12\" fill=\"#22B38F\"/><circle cx=\"240\" cy=\"250\" r=\"12\" fill=\"#22B38F\"/><circle cx=\"310\" cy=\"230\" r=\"12\" fill=\"#22B38F\"/><circle cx=\"380\" cy=\"200\" r=\"12\" fill=\"#22B38F\"/><circle cx=\"450\" cy=\"170\" r=\"12\" fill=\"#F28C28\"/><circle cx=\"500\" cy=\"150\" r=\"12\" fill=\"#F28C28\"/></svg>",
-   "notes": "Compare results over years. Steady movement towards a limit calls for a shorter interval."
+   "notes": "Compare results over years. Steady movement towards a limit calls for a shorter interval.\n\nExample: errors of 0.1, 0.3 and 0.5 over three years with a limit of 0.6 show that it will probably fail next time. Shorten the interval now."
   },
   {
    "id": "intermediate",
@@ -611,7 +611,7 @@
      "Stop using the instrument and treat it as out of tolerance"
     ]
    ],
-   "notes": "A quick check between calibrations catches problems early, such as a reference weight on a scale."
+   "notes": "A quick check between calibrations catches problems early, such as a reference weight on a scale.\n\nRecord each check with date, value and initials. If the check fails, you know the problem started after the last good one, which makes the investigation far smaller."
   },
   {
    "id": "gas",
@@ -636,7 +636,7 @@
     ]
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Portable gas detector connected to a bump test cylinder\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"120\" y=\"120\" width=\"170\" height=\"300\" rx=\"30\" fill=\"#0E2F56\"/><rect x=\"145\" y=\"150\" width=\"120\" height=\"80\" rx=\"10\" fill=\"#E3F6F0\"/><rect x=\"160\" y=\"170\" width=\"70\" height=\"14\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"160\" y=\"196\" width=\"50\" height=\"14\" rx=\"6\" fill=\"#22B38F\"/><circle cx=\"205\" cy=\"300\" r=\"26\" fill=\"#F5A623\"/><rect x=\"380\" y=\"200\" width=\"100\" height=\"320\" rx=\"40\" fill=\"#F5A623\"/><rect x=\"410\" y=\"160\" width=\"40\" height=\"50\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M430 160 C430 80 260 70 230 120\" stroke=\"#081B33\" stroke-width=\"10\" fill=\"none\"/></svg>",
-   "notes": "A bump test shows the sensor responds; calibration sets accuracy. Do both as required."
+   "notes": "A bump test shows the detector responds and alarms. Calibration sets its accuracy. Both matter in confined spaces.\n\nA sensor can be poisoned or blocked and still show zero, which looks like clean air. Only gas of known concentration proves it reacts."
   },
   {
    "id": "pre-use",
@@ -649,7 +649,7 @@
     "Range and resolution suit the measurement to be made",
     "Batteries, cables and connections in good condition"
    ],
-   "notes": "Before use: label, damage, zero, range and power. It takes a minute."
+   "notes": "Before use: label, damage, zero, range and power. It takes a minute.\n\nIf anything is wrong, do not \"allow for it\" in your head. Tag the instrument, take another and report it."
   },
   {
    "id": "check4",
@@ -671,7 +671,7 @@
    "layout": "statement",
    "title": "Instrument found unfit? Ask what you accepted with it",
    "sub": "ISO 9001 requires the organisation to determine whether earlier measurement results are affected and to take appropriate action.",
-   "notes": "The question is not only \"can we fix the instrument?\" but \"what did we accept with it?\""
+   "notes": "The question is not only \"can we fix the instrument?\" but \"what did we accept with it?\"\n\nThis is why each inspection record should show the instrument ID. Without it you must assume every job may be affected."
   },
   {
    "id": "oot-steps",
@@ -696,7 +696,7 @@
     ]
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Measuring instruments in a red quarantine box\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"100\" y=\"260\" width=\"400\" height=\"260\" rx=\"16\" fill=\"#D64545\"/><rect x=\"80\" y=\"230\" width=\"440\" height=\"50\" rx=\"12\" fill=\"#A83232\"/><circle cx=\"220\" cy=\"190\" r=\"88\" fill=\"#9AA9B8\"/><circle cx=\"220\" cy=\"190\" r=\"70\" fill=\"#FFFFFF\"/><path d=\"M180 230 L199 211\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M167 207 L191 199\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M165 181 L190 185\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M175 157 L196 172\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M195 140 L206 163\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M220 134 L220 160\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M245 140 L234 163\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M265 157 L244 172\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M275 181 L250 185\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M273 207 L249 199\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M260 230 L241 211\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M220 190 L210 173\" stroke=\"#F28C28\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"220\" cy=\"190\" r=\"18\" fill=\"#081B33\"/><rect x=\"330\" y=\"110\" width=\"40\" height=\"150\" rx=\"10\" fill=\"#9AA9B8\" transform=\"rotate(20 350 185)\"/><path d=\"M240 340 l120 120 M360 340 l-120 120\" stroke=\"#FFFFFF\" stroke-width=\"24\" stroke-linecap=\"round\"/></svg>",
-   "notes": "Stop, list what was measured, judge whether decisions could be wrong and act."
+   "notes": "Stop using it, find which jobs used it since the last good check, assess them and act.\n\nWork in order and record each step. If results may be unsafe, tell the client or the operator quickly instead of waiting for a full report."
   },
   {
    "id": "assess",
@@ -710,7 +710,7 @@
     "Is any affected product already delivered or in service?"
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Instrument found out of tolerance traced back to the products it measured\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><circle cx=\"130\" cy=\"150\" r=\"98\" fill=\"#9AA9B8\"/><circle cx=\"130\" cy=\"150\" r=\"80\" fill=\"#FFFFFF\"/><path d=\"M83 197 L102 178\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M67 170 L92 162\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M65 140 L90 144\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M77 111 L98 126\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M100 91 L112 114\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M130 84 L130 110\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M160 91 L148 114\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M183 111 L162 126\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M195 140 L170 144\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M193 170 L168 162\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M177 197 L158 178\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M130 150 L125 120\" stroke=\"#F28C28\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"150\" r=\"18\" fill=\"#081B33\"/><path d=\"M110 130 l40 40 M150 130 l-40 40\" stroke=\"#D64545\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M220 150 L300 150\" stroke=\"#F5A623\" stroke-width=\"10\"/><rect x=\"320\" y=\"70\" width=\"100\" height=\"70\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"450\" y=\"70\" width=\"100\" height=\"70\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"320\" y=\"190\" width=\"100\" height=\"70\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"450\" y=\"190\" width=\"100\" height=\"70\" rx=\"10\" fill=\"#9AA9B8\"/><path d=\"M300 150 L320 105 M300 150 L320 225\" stroke=\"#F5A623\" stroke-width=\"8\"/><rect x=\"100\" y=\"360\" width=\"400\" height=\"120\" rx=\"14\" fill=\"#FFFFFF\"/><rect x=\"130\" y=\"390\" width=\"300\" height=\"14\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"130\" y=\"420\" width=\"240\" height=\"14\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"130\" y=\"450\" width=\"280\" height=\"14\" rx=\"7\" fill=\"#9AA9B8\"/></svg>",
-   "notes": "Size and direction of error and closeness to limits decide what must be rechecked."
+   "notes": "Compare the error with how close results were to the limits. A result far from the limit may remain valid.\n\nExample: a thickness gauge reads high by 10 micrometres. Coatings measured well above the minimum stay acceptable; readings within 10 of the minimum must be measured again."
   },
   {
    "id": "decision",
@@ -742,7 +742,7 @@
      "Treat recent results as unconfirmed; assess"
     ]
    ],
-   "notes": "Within tolerance return to use; outside, quarantine, assess and record."
+   "notes": "Within tolerance return to use; outside, quarantine, assess and record.\n\nAn adjustment does not erase the past: the as-found value still describes what the instrument was doing on your jobs. Always ask the lab to report it."
   },
   {
    "id": "overdue",
@@ -755,7 +755,7 @@
     "Use the register's due-date report to prevent overdue items",
     "Record the event and its cause"
    ],
-   "notes": "Overdue or dropped equipment is not used until checked."
+   "notes": "After a fall or overload the label no longer guarantees anything. Set the instrument aside.\n\nStore overdue items separately with a clear tag, so that nobody picks one up in a hurry."
   },
   {
    "id": "root-cause",
@@ -779,7 +779,7 @@
      "Untrained users, pressure to finish, no pre-use checks"
     ]
    ],
-   "notes": "Ask why it failed: wrong type, handling or system."
+   "notes": "Ask why it failed: wrong type, handling or system.\n\nAct on the cause: better storage cases, training, a different instrument type or a shorter interval. Repeating calibration without a change invites the same failure."
   },
   {
    "id": "check5",
@@ -808,7 +808,7 @@
     "Use within the range the manufacturer specifies"
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Click-type torque wrench tightening a flange bolt\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"360\" width=\"200\" height=\"60\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"60\" y=\"430\" width=\"200\" height=\"60\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"120\" y=\"300\" width=\"60\" height=\"70\" rx=\"8\" fill=\"#9AA9B8\"/><g transform=\"rotate(-18 150 330)\"><circle cx=\"150\" cy=\"330\" r=\"38\" fill=\"#081B33\"/><rect x=\"170\" y=\"315\" width=\"380\" height=\"30\" rx=\"14\" fill=\"#9AA9B8\"/><rect x=\"380\" y=\"305\" width=\"170\" height=\"50\" rx=\"20\" fill=\"#F28C28\"/><rect x=\"300\" y=\"322\" width=\"70\" height=\"16\" rx=\"6\" fill=\"#FFFFFF\"/></g></svg>",
-   "notes": "Store and use as the maker says, never beyond range, and do not use it as a breaker bar."
+   "notes": "Store and use as the maker says, never beyond range, and do not use it as a breaker bar.\n\nTighten with a smooth pull until the click and stop. Jerking or pulling twice adds torque and gives a wrong result even with a good wrench."
   },
   {
    "id": "pressure",
@@ -821,7 +821,7 @@
     "Protect gauges from pressure surges and vibration",
     "Record gauge IDs on the test record for traceability"
    ],
-   "notes": "Choose a range so the test point sits well inside it, and confirm the certificate covers it."
+   "notes": "Choose a range so the test point sits well inside it, and confirm the certificate covers it.\n\nA common site rule is to choose a range about one and a half to four times the test pressure, but follow your procedure. Readings at the very bottom of a scale are unreliable."
   },
   {
    "id": "dimensional",
@@ -845,7 +845,7 @@
      "Prove on a known source before and after testing"
     ]
    ],
-   "notes": "Clean, zero and verify on a reference before trusting a reading."
+   "notes": "Clean, zero and verify on a reference before trusting a reading.\n\nTemperature matters too: a part warm from the sun or welding measures bigger than at room temperature. Allow it to settle when the tolerance is tight."
   },
   {
    "id": "roles",
@@ -877,7 +877,7 @@
      "Competent, traceable calibration and certificates"
     ]
    ],
-   "notes": "Manager, custodian, user and supervisor all have a part. The user is the last check."
+   "notes": "Manager, custodian, user and supervisor all have a part. The user is the last check.\n\nIf you find a problem and are not sure whose it is, tell your supervisor and tag the instrument. Waiting is how doubtful instruments stay in use."
   },
   {
    "id": "audit",
@@ -890,7 +890,7 @@
     "What did you do with the last out-of-tolerance result?",
     "How did you decide this calibration interval?"
    ],
-   "notes": "Auditors pick a record and trace it back. Practise doing that."
+   "notes": "Auditors pick a record and trace it back. Practise doing that.\n\nA good test for yourself: pick any recent report and try to reach a valid certificate in five minutes."
   },
   {
    "id": "check6",
@@ -927,7 +927,7 @@
   {
    "id": "deep-2",
    "title": "Practice case 1: dropped gauge (illustrative)",
-   "notes": "This illustrative wrench was dropped and put back. Tag it and check the joints done after.",
+   "notes": "A fall can shift a torque wrench without visible damage. Stop using it and check what was tightened since the last check.",
    "layout": "table",
    "head": [
     "Point",
@@ -955,7 +955,7 @@
   {
    "id": "deep-3",
    "title": "Practice case 2: wrong range (illustrative)",
-   "notes": "A large range hides small values. Choose range and accuracy for the tolerance.",
+   "notes": "A small value on a large scale cannot be read accurately. Choose the range for the job.",
    "layout": "table",
    "head": [
     "Point",
@@ -1015,7 +1015,7 @@
   {
    "id": "deep-5",
    "title": "References and further reading",
-   "notes": "Use current editions.",
+   "notes": "ISO 9001 gives the requirement and ISO 10012 guidance on measurement management. Use current editions.",
    "layout": "bullets",
    "items": [
     "ISO 9001:2026, clause 7.1.5",
@@ -1040,7 +1040,7 @@
     "Out of tolerance? Assess past results",
     "Review intervals with data"
    ],
-   "notes": "Ten rules to read before measuring."
+   "notes": "Read each rule and check one instrument near you against them."
   },
   {
    "id": "summary",

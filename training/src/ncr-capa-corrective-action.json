@@ -259,7 +259,7 @@
    "title": "Check your understanding",
    "q": "A pipe spool has the wrong flange rating. The fitter replaces the flange. Is that corrective action?",
    "a": "No. Replacing the flange is a correction. Corrective action finds why the wrong flange was fitted and removes that cause.",
-   "notes": "No. Replacing the flange is correction. Ask why the wrong flange was fitted."
+   "notes": "Replacing the flange is correction. Finding why the wrong rating was fitted and changing that is corrective action."
   },
   {
    "id": "p2",
@@ -588,7 +588,7 @@
    "title": "Check your understanding",
    "q": "A weld is ground out and re-welded, and passes NDT to the original acceptance criteria. Is this rework or repair?",
    "a": "Rework. The item now fully conforms to the original requirements. A repair makes it fit for use but not fully conforming.",
-   "notes": "Rework, because it now fully conforms."
+   "notes": "It is rework: the item now meets the original requirement."
   },
   {
    "id": "p4",
@@ -764,7 +764,7 @@
    "title": "Check your understanding",
    "q": "A CAPA states: \"Root cause: welder error. Action: welder warned.\" Why would an auditor challenge it?",
    "a": "It stops at the person. It does not show why the error happened or what system change prevents it, so recurrence is likely.",
-   "notes": "It stops at the person. Nothing changes for the next welder."
+   "notes": "Warning a person does not remove what made the error possible, so it is likely to return."
   },
   {
    "id": "p5",
@@ -884,7 +884,7 @@
    "title": "Check your understanding",
    "q": "The procedure was revised and the CAPA closed the same day. Two weeks later the same defect appears. What went wrong?",
    "a": "Effectiveness was not verified. The CAPA should stay open until checks show the change works, and the root cause should be reviewed.",
-   "notes": "Effectiveness was not checked. The action should stay open until results show it works."
+   "notes": "The action was closed before its effect could be seen, and apparently did not remove the cause. Reopen it."
   },
   {
    "id": "p6",
@@ -1037,7 +1037,7 @@
   {
    "id": "deep-2",
    "title": "Practice case 1: wrong bolts (illustrative)",
-   "notes": "This illustrative case shows a storage cause behind wrong bolts.",
+   "notes": "Replace the bolts, then find how lower-grade bolts reached the joint: ordering, storage or issue.",
    "layout": "table",
    "head": [
     "Point",
@@ -1125,7 +1125,7 @@
   {
    "id": "deep-5",
    "title": "References and further reading",
-   "notes": "Use current editions and your contract.",
+   "notes": "ISO 9001 gives the requirements and ISO 9000 the definitions.",
    "layout": "bullets",
    "items": [
     "ISO 9001:2026, clauses 8.7 and 10.2",
