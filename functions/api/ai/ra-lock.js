@@ -217,7 +217,7 @@ export function fatalHazards(master, steps) {
   return { rows, outside };
 }
 // Text for the step prompt: the model gets the numbers of the hazards it has to keep.
-export const lockRaPrompt = hazards => hazards.length ? " FATAL HAZARDS OF THIS STEP FROM THE REVIEWED LIBRARY. Each one must have its own row; give its number in the field reviewed, and 0 for every other row. Make the row specific to the supplied facts, but keep the hazard, do not lower its severity, and keep its controls as definite requirements, never as something to consider. Return more than 7 rows when the list needs it. " + JSON.stringify(hazards.map((h, i) => ({ reviewed: i + 1, hazard: h.source, what_happens: h.mechanism, severity: h.S, main_controls: list(familyOfHazard(h)?.[2]).map(c => c[1]) }))) : "";
+export const lockRaPrompt = hazards => hazards.length ? " FATAL HAZARDS OF THIS STEP FROM THE REVIEWED REFERENCE. Each one must have its own row; give its number in the field reviewed, and 0 for every other row. Make the row specific to the supplied facts, but keep the hazard, do not lower its severity, and keep its controls as definite requirements, never as something to consider. Return more than 7 rows when the list needs it. " + JSON.stringify(hazards.map((h, i) => ({ reviewed: i + 1, hazard: h.source, what_happens: h.mechanism, severity: h.S, main_controls: list(familyOfHazard(h)?.[2]).map(c => c[1]) }))) : "";
 
 const similar = (r, h) => { const b = stems(h.source + " " + h.mechanism + " " + tail(h.category)), w = stems(textOf(r)); let n = 0; for (const x of b) if (w.has(x)) n++; return b.size ? n / b.size : 0; };
 const strongText = c => { const t = body(c); return !HEDGE.test(t) && !NEG.test(t); };

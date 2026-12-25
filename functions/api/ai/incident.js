@@ -76,5 +76,5 @@ export function buildIncident({ intake = {} }) {
     missing_information: missing
   };
   const facts = Object.fromEntries(Object.entries(intake).filter(([k, v]) => /^(ir_|project$|location$|document_no$)/.test(k) && typeof v === "string").map(([k, v]) => [k, str(v, 4000)]));
-  return { doc, facts, model: "QHSE Expert library (rule-based)" };
+  return { doc, facts, model: "QHSE Expert AI (rule-based)" };
 }

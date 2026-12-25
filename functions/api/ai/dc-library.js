@@ -10,7 +10,7 @@ export async function getDcLibrary(env) {
     const raw = b64(DC_LIBRARY_ENC), key = await crypto.subtle.importKey("raw", b64(env.AI_DC_KEY_V2), "AES-GCM", false, ["decrypt"]);
     cache = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: raw.slice(0, 12) }, key, raw.slice(12))));
     return cache;
-  } catch (e) { console.error("dc library decrypt failed", String(e).slice(0, 200)); return null; }
+  } catch (e) { console.error("dc data decrypt failed", String(e).slice(0, 200)); return null; }
 }
 const str = v => typeof v === "string" ? v.trim() : "";
 const list = v => str(v).split(/\s*;\s*|\n+/).map(x => x.trim()).filter(Boolean);
@@ -230,7 +230,7 @@ export function buildRegister(lib, intake, templateId) {
     register_columns: ["Number: unique, never reused", "Review class: A approval, R review, I information", "Planned issue: the stage that needs the document", "Issue purpose: planned route of issues", "Control note: what to verify for this document"],
     procedure_sections: templateId === "DC-03" ? lib.procedure.filter(x => kind !== "company" || !/client review|comment resolution/i.test(x.heading)).map(s => ({ heading: s.heading, items: s.items.map(x => x.replaceAll("{project}", project || (kind === "company" ? "the company" : "the project"))) })) : [],
     register_rows: rows, register_summary: [], release_gates: [], discipline_codes: [], type_codes: [],
-    assumptions: ["Document list proposed from an expert-reviewed library for: " + what + "; delete rows that do not apply to the contract", "Roles, review classes and retention are proposals until the client confirms them", ...(added ? [added + " document" + (added > 1 ? "s" : "") + " added from the client's own list"] : [])],
+    assumptions: ["Document list proposed by the AI generator for: " + what + "; delete rows that do not apply to the contract", "Roles, review classes and retention are proposals until the client confirms them", ...(added ? [added + " document" + (added > 1 ? "s" : "") + " added from the client's own list"] : [])],
     missing_information: missing,
     review_checks: ["Compare the list with the contract document requirements", "Confirm review classes with the client document controller", "Check that every class A document is planned before the work it releases"],
     references_and_basis: kind === "company" ? ["ISO 9001, ISO 14001 and ISO 45001, clause 7.5 Documented information", "ISO 10013 guidance on documented information", "ISO 15489-1 records management"] : ["ISO 9001 clause 7.5 Documented information", "ISO 10005 quality plans", "ISO 19650 principles for information management", "ISO 15489-1 records management"]

@@ -69,5 +69,5 @@ export function buildTrainingMatrix({ intake = {} }) {
     missing_information: missing
   };
   const facts = Object.fromEntries(Object.entries(intake).filter(([k, v]) => /^(tm_|document_no$)/.test(k) && typeof v === "string").map(([k, v]) => [k, str(v, k === "tm_people" ? 16000 : 2000)]));
-  return { doc, facts, model: "QHSE Expert library (rule-based)" };
+  return { doc, facts, model: "QHSE Expert AI (rule-based)" };
 }

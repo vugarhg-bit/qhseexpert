@@ -88,29 +88,29 @@ const TEMPLATE_SOURCE_BASIS = {
   {source:"OSHA Oil and Gas Well Drilling and Servicing — JSA Process and Sample Worksheet",url:"https://www.osha.gov/etools/oil-and-gas/jsa-process/sample-worksheet",use:"Primary public worked example for breaking the job into sequential steps, identifying each step-specific hazard, and matching each hazard to specific recommended safe procedures. Preserve the QHSEExpert form; use this for content depth only."},
   {source:"Petroleum Development Oman — Dynamic / New Risk Review JSA",url:"https://hsedocs.pdo.com.om/HSEDSVisioFiles/SP-2447.pdf#page=72",use:"Oilfield JSA example emphasizing task-by-task hazards, consequences, controls, named responsibility, recovery preparation if barriers are lost, and reassessment when conditions change."},
   {source:"Blue Safe Online — Oil and Gas Drilling Rig Operations and Well Control Risk Assessment sample",url:"https://www.bluesafeonline.com.au/samples/risk-assessment/Oil-and-Gas-Drilling-Rig-Operations-and-Well-Control-Risk-Assessment.pdf",use:"Illustrative oilfield job-step/hazard/initial-risk/control/residual-risk/responsible-role table; example only."},
-  {source:"QHSEExpert internal library — HSE-P-02 Hazard Identification and Risk Assessment Procedure",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-P-02-Hazard-Identification-and-Risk-Assessment-Procedure-sample.pdf",use:"Primary internal baseline for hazard identification, risk assessment workflow, evaluation and control selection; adapt to task and client requirements."},
-  {source:"QHSEExpert internal library — HSE-REG-01 Hazard Register",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-REG-01-Hazard-Register-preview.pdf",use:"Internal hazard-register structure and traceability reference; do not copy generic scores as project risk ratings."},
-  {source:"QHSEExpert internal library — HSE-P-03 Safe System of Work Procedure",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-P-03-Safe-System-of-Work-Procedure-sample.pdf",use:"Internal safe-work planning, control implementation and operational interface reference."},
-  {source:"QHSEExpert internal library — HSE-ST-01 Life Saving Rules Standard",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-ST-01-Life-Saving-Rules-sample.pdf",use:"Internal LSR screening reference; include only rules applicable to the described task."},
-  {source:"QHSEExpert internal library — HSE-HCL-14-01 Workplace HSE Inspection Checklist",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-HCL-14-01-Workplace-HSE-Inspection-Checklist-preview.pdf",use:"Field verification prompts for workplace conditions and implementation of controls."}
+  {source:"QHSEExpert — HSE-P-02 Hazard Identification and Risk Assessment Procedure",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-P-02-Hazard-Identification-and-Risk-Assessment-Procedure-sample.pdf",use:"Primary internal baseline for hazard identification, risk assessment workflow, evaluation and control selection; adapt to task and client requirements."},
+  {source:"QHSEExpert — HSE-REG-01 Hazard Register",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-REG-01-Hazard-Register-preview.pdf",use:"Internal hazard-register structure and traceability reference; do not copy generic scores as project risk ratings."},
+  {source:"QHSEExpert — HSE-P-03 Safe System of Work Procedure",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-P-03-Safe-System-of-Work-Procedure-sample.pdf",use:"Internal safe-work planning, control implementation and operational interface reference."},
+  {source:"QHSEExpert — HSE-ST-01 Life Saving Rules Standard",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-ST-01-Life-Saving-Rules-sample.pdf",use:"Internal LSR screening reference; include only rules applicable to the described task."},
+  {source:"QHSEExpert — HSE-HCL-14-01 Workplace HSE Inspection Checklist",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-HCL-14-01-Workplace-HSE-Inspection-Checklist-preview.pdf",use:"Field verification prompts for workplace conditions and implementation of controls."}
  ],
  method_statement:[
   {source:"Alcumus SafeContractor Guidance Note 11 — Gas Work Method Statement, Appendix 2",url:"https://www.safecontractor.com/wp-content/uploads/Guidance-Note-11-Gas-Work-Method-Statement.pdf",use:"Public blank template: accountable person, deviations, access, environment, emergency, competence, PPE, plant, materials, sequence, stage checks and clearance."},
-  {source:"QHSEExpert internal library — HSE-P-03 Safe System of Work Procedure",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-P-03-Safe-System-of-Work-Procedure-sample.pdf",use:"Primary internal baseline for planning, authorisation, safe execution, supervision and close-out interfaces."},
-  {source:"QHSEExpert internal library — HSE-P-02 Hazard Identification and Risk Assessment Procedure",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-P-02-Hazard-Identification-and-Risk-Assessment-Procedure-sample.pdf",use:"Linked RA/JSA reference only; preserve separate RA and Method Statement deliverables."},
-  {source:"QHSEExpert internal library — QAQC-WI-09 Welding Work Instruction",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/QAQC-WI-09-Welding-Work-Instruction-sample.pdf",use:"Activity-specific sequence and inspection/quality checkpoints for welding tasks only; do not generalise welding parameters."},
-  {source:"QHSEExpert internal library — QAQC-WI-10 Coating Work Instruction",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/QAQC-WI-10-Coating-work-instruction-preview.pdf",use:"Activity-specific preparation, execution and inspection checkpoints for coating tasks only."},
-  {source:"QHSEExpert internal library — QAQC-ITP-01 Inspection and Test Plan",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/QAQC-ITP-01-Inspection-and-Test-Plan-sample.pdf",use:"Linked quality hold/witness/verification interface when the task requires an ITP; acceptance criteria must come from approved project documents."},
-  {source:"QHSEExpert internal library — HSE-ERP-01 Emergency Response Plan of the Factory",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-ERP-01-Emergency-Response-Plan-of-the-Factory-preview.pdf",use:"Emergency-planning topic reference only; confirm actual site emergency organisation, resources, contacts and rescue arrangements."}
+  {source:"QHSEExpert — HSE-P-03 Safe System of Work Procedure",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-P-03-Safe-System-of-Work-Procedure-sample.pdf",use:"Primary internal baseline for planning, authorisation, safe execution, supervision and close-out interfaces."},
+  {source:"QHSEExpert — HSE-P-02 Hazard Identification and Risk Assessment Procedure",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-P-02-Hazard-Identification-and-Risk-Assessment-Procedure-sample.pdf",use:"Linked RA/JSA reference only; preserve separate RA and Method Statement deliverables."},
+  {source:"QHSEExpert — QAQC-WI-09 Welding Work Instruction",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/QAQC-WI-09-Welding-Work-Instruction-sample.pdf",use:"Activity-specific sequence and inspection/quality checkpoints for welding tasks only; do not generalise welding parameters."},
+  {source:"QHSEExpert — QAQC-WI-10 Coating Work Instruction",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/QAQC-WI-10-Coating-work-instruction-preview.pdf",use:"Activity-specific preparation, execution and inspection checkpoints for coating tasks only."},
+  {source:"QHSEExpert — QAQC-ITP-01 Inspection and Test Plan",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/QAQC-ITP-01-Inspection-and-Test-Plan-sample.pdf",use:"Linked quality hold/witness/verification interface when the task requires an ITP; acceptance criteria must come from approved project documents."},
+  {source:"QHSEExpert — HSE-ERP-01 Emergency Response Plan of the Factory",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/HSE-ERP-01-Emergency-Response-Plan-of-the-Factory-preview.pdf",use:"Emergency-planning topic reference only; confirm actual site emergency organisation, resources, contacts and rescue arrangements."}
  ],
  document_control:[
   {source:"TC Energy Contractor Document Control Requirements X000000-TCE-DC-PRO-0002",url:"https://inte.tcenergy.com/siteassets/pdfs/vendors/tce-usgp-contractor-document-control-equirements.pdf",use:"Published operator requirements for deliverable traceability, numbering, revision/status, submissions, review, rejection and comments."},
   {source:"Samuel Engineering Project Document List Procedure 8008",url:"https://www.samuelengineering.com/wp-content/uploads/2022/04/Project-Document-List-Procedure.pdf",use:"Engineering project list: document number/title, responsible owner, deliverable/internal classification and approvals."},
   {source:"GASCO Ruwais project document control procedure (publicly indexed secondary-host copy)",url:"https://pdfcoffee.com/project-document-control-procedure-pdf-free.html",use:"Indicative EPC structure: EDMS, numbering/revision, MDR, issue tracking, client comments, supplier documents, transmittals and distribution."},
-  {source:"QHSEExpert internal library — QMS-QP-01 Control of Documented Information",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/QMS-QP-01-Control-of-Documented-Information-sample.pdf",use:"Internal baseline for documented-information lifecycle, control, review, approval, revision and access; apply only where relevant to the register/procedure."},
-  {source:"QHSEExpert internal library — QMS-F-01-01 Register of QMS Documents",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/QMS-F-01-01-Register-of-QMS-Documents-preview.pdf",use:"Internal register-field and controlled-document listing reference; map fields to the actual project/client numbering and status rules."},
-  {source:"QHSEExpert internal library — QMS-F-02-01 Register of Records and Retention",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/QMS-F-02-01-Register-of-Records-and-Retention-preview.pdf",use:"Internal record-retention and disposition reference; do not invent retention periods."},
-  {source:"QHSEExpert internal library — QMS-REG-01 Register of Forms and Records",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/QMS-REG-01-Annex-C-Register-of-Forms-and-Records-preview.pdf",use:"Internal controlled forms/records catalogue reference for document classification and traceability."}
+  {source:"QHSEExpert — QMS-QP-01 Control of Documented Information",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/QMS-QP-01-Control-of-Documented-Information-sample.pdf",use:"Internal baseline for documented-information lifecycle, control, review, approval, revision and access; apply only where relevant to the register/procedure."},
+  {source:"QHSEExpert — QMS-F-01-01 Register of QMS Documents",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/QMS-F-01-01-Register-of-QMS-Documents-preview.pdf",use:"Internal register-field and controlled-document listing reference; map fields to the actual project/client numbering and status rules."},
+  {source:"QHSEExpert — QMS-F-02-01 Register of Records and Retention",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/QMS-F-02-01-Register-of-Records-and-Retention-preview.pdf",use:"Internal record-retention and disposition reference; do not invent retention periods."},
+  {source:"QHSEExpert — QMS-REG-01 Register of Forms and Records",url:"https://raw.githubusercontent.com/vugarhg-bit/qhseexpert/main/samples/QMS-REG-01-Annex-C-Register-of-Forms-and-Records-preview.pdf",use:"Internal controlled forms/records catalogue reference for document classification and traceability."}
  ]
 };
 // A method statement describes the work itself; hazards and ratings belong to the risk assessment.
@@ -194,7 +194,7 @@ export async function onRequestPost({ request, env }) {
       return json({ status: "error", plan: planInfo, error: planInfo.plan === "free" ? "The free plan includes one document of each kind, and you have already made this one. Choose Pro ($10, 20 documents a month), Premium ($20, 50 a month) or Gold ($80, 60 a month, advanced AI)." : "The " + planInfo.label + " plan allows " + planInfo.limit + " documents " + (planInfo.period === "month" ? "per month" : "in total") + " and the limit has been reached. Upgrade your plan or contact QHSE Expert for an extra document pack." }, 402);
     const writable = await supabase(base + "/rest/v1/rpc/ai_org_is_writable", token, env.SUPABASE_ANON_KEY, "POST", { org: orgId });
     if (writable !== true) return json({ error: "This organisation's workspace is read-only or its subscription is inactive. Update the subscription before generating documents." }, 402);
-    let useClaude = planInfo.premium && !!env.ANTHROPIC_API_KEY; // switched off below when our library already covers the request
+    let useClaude = planInfo.premium && !!env.ANTHROPIC_API_KEY; // switched off below when the standard generator already covers the request
     // Gold: a document built from the library is always strengthened by Claude (owner's rule, 25.12.2026).
     const paid = useClaude;
     let quality = null;
@@ -203,7 +203,7 @@ export async function onRequestPost({ request, env }) {
       if (!paid) return;
       const r = await reviewLibraryDoc(env, { type, doc: res.doc, facts, upgrade: true });
       quality = { verdict: r.verdict, reasons: r.reasons, edits: r.edits };
-      if (r.verdict === "improved") { res.doc = r.doc; res.model = "QHSE Expert library + Claude review"; }
+      if (r.verdict === "improved") { res.doc = r.doc; res.model = "QHSE Expert AI + Claude review"; }
     };
     // Usage limits (cost and abuse protection): per organisation per day and per user per hour.
     const dayLimit = planInfo.unlimited ? 100000 : Math.max(1, parseInt(env.AI_DAILY_ORG_LIMIT, 10) || 30);
@@ -484,8 +484,8 @@ export async function onRequestPost({ request, env }) {
         rows.sort((a, b) => stepList.indexOf(a.work_step) - stepList.indexOf(b.work_step));
         const doc = buildGeneral(master, safeIntake, stepList);
         doc.hazard_scenarios = rows;
-        for (const [st, b] of borrowed) doc.missing_information = [...(doc.missing_information || []), b.work ? "Hazards for the step \"" + st + "\" come from another work in our library (" + b.work.replace(/_/g, " ") + "): check that they fit" : "Our library has no detailed entry for the step \"" + st + "\": the usual hazards of this kind of operation are given, add what is special to it"];
-        first = { outputText: JSON.stringify(doc), model: "QHSE Expert library (rule-based)" };
+        for (const [st, b] of borrowed) doc.missing_information = [...(doc.missing_information || []), b.work ? "Hazards for the step \"" + st + "\" come from another kind of work (" + b.work.replace(/_/g, " ") + "): check that they fit" : "There is no detailed entry for the step \"" + st + "\": the usual hazards of this kind of operation are given, add what is special to it"];
+        first = { outputText: JSON.stringify(doc), model: "QHSE Expert AI (rule-based)" };
         generationMode = "library_" + stepList.length + "_steps";
       }
     }
@@ -498,8 +498,8 @@ export async function onRequestPost({ request, env }) {
       const lent = borrowStages(await getMsLibrary(env), msTemplate, stepList);
       msDraft = buildMsDocument(msTemplate, safeIntake, stepList, { borrowed: lent, ppe: master ? buildGeneral(master, safeIntake, stepList).ppe_schedule : ["Hard hat, safety boots, eye protection, gloves and high-visibility clothing", "Task-specific protection as the risk assessment requires"], hazards: notes, format: templateId });
       if (useClaude && !ownForm && msDraft.work_sequence.every(s => !s.method.startsWith("1. Confirm the scope of "))) useClaude = false;
-      for (const [st, b] of lent) msDraft.missing_information = [...(msDraft.missing_information || []), "The method for \"" + st + "\" comes from another work in our library (" + b.work.replace(/_/g, " ") + "): check that it fits"];
-      if (!useClaude) { first = { outputText: JSON.stringify(msDraft), model: "QHSE Expert library (rule-based)" }; generationMode = "library_ms_" + stepList.length + "_steps"; }
+      for (const [st, b] of lent) msDraft.missing_information = [...(msDraft.missing_information || []), "The method for \"" + st + "\" comes from another kind of work (" + b.work.replace(/_/g, " ") + "): check that it fits"];
+      if (!useClaude) { first = { outputText: JSON.stringify(msDraft), model: "QHSE Expert AI (rule-based)" }; generationMode = "library_ms_" + stepList.length + "_steps"; }
     }
     if (!first && type === "risk_assessment" && stepList.length >= 2 && stepList.length <= 12) {
       const genSchema = JSON.parse(JSON.stringify(schema));
@@ -564,7 +564,7 @@ export async function onRequestPost({ request, env }) {
       if (!doc && msDraft) { doc = { ...msDraft }; generationMode = "library_general_"; }
       if (doc && rows.every(Boolean)) {
         doc.work_sequence = rows;
-        first = { outputText: JSON.stringify(doc), model: g?.model || "QHSE Expert library (rule-based)" };
+        first = { outputText: JSON.stringify(doc), model: g?.model || "QHSE Expert AI (rule-based)" };
         generationMode = (generationMode === "library_general_" ? generationMode : "") + "parallel_ms_" + stepList.length + "_steps" + (codeSteps ? "_lib" + codeSteps : "");
       } else if (g?.errResp && !msDraft) first = g;
     }
@@ -572,7 +572,7 @@ export async function onRequestPost({ request, env }) {
     if (useClaude && !ownForm && dcLib && buildRegister(dcLib, safeIntake, templateId)) useClaude = false;
     if (dcLib && !useClaude) {
       const b = buildRegister(dcLib, safeIntake, templateId);
-      if (b) { first = { outputText: JSON.stringify(b.doc), model: "QHSE Expert library (rule-based)" }; generationMode = "library_dc_" + b.doc.register_rows.length + "_rows"; }
+      if (b) { first = { outputText: JSON.stringify(b.doc), model: "QHSE Expert AI (rule-based)" }; generationMode = "library_dc_" + b.doc.register_rows.length + "_rows"; }
     }
     if (dcLib && useClaude) {
       // Paid engine: Claude writes the register discipline by discipline; the library is reference only and the fallback for a failed part.
@@ -592,16 +592,16 @@ export async function onRequestPost({ request, env }) {
         let general = null; try { general = JSON.parse(g.outputText || ""); } catch { general = null; }
         const rows = []; let own = 0;
         parts.forEach((pt, i) => { let arr = null; try { arr = JSON.parse(pt.outputText || "").register_rows; } catch { arr = null; } if (Array.isArray(arr) && arr.length) { own++; rows.push(...arr.map(r => completeRow(r, dcKind, ref.doc.register_rows[0].revision))); } else rows.push(...ref.chunks[i]); });
-        first = { outputText: JSON.stringify({ ...ref.doc, ...(general || {}), register_rows: rows }), model: (g && g.model) || parts.find(x => x.model)?.model || "QHSE Expert library (rule-based)" };
+        first = { outputText: JSON.stringify({ ...ref.doc, ...(general || {}), register_rows: rows }), model: (g && g.model) || parts.find(x => x.model)?.model || "QHSE Expert AI (rule-based)" };
         generationMode = "pro_dc_" + own + "_of_" + ref.chunks.length + "_parts";
       }
     }
     const auLib = type === "iso_audit" ? await getAuditLibrary(env) : null, isAssess = type === "iso_audit" && templateId === "AU-00", audit = auLib && !isAssess ? buildAudit(auLib, safeIntake, templateId) : null, assess = auLib && isAssess ? buildAssessment(auLib, safeIntake) : null;
-    if (isAssess && !auLib) return json({ error:"The assessment library is not available right now. Please try again later." }, 503);
+    if (isAssess && !auLib) return json({ error:"The assessment generator is not available right now. Please try again later." }, 503);
     if (isAssess && !assess) return json({ status:"needs_clarification", missing_fields:["au_answers"], questions:[{ field:"au_answers", question:"Please say what you have today for at least a few elements." }], message:"A result needs some answers." });
     if (type === "iso_audit" && auLib && !audit && !isAssess) return json({ status:"needs_clarification", missing_fields:["au_standards"], questions:[{ field:"au_standards", question:"This combination has nothing to check. The transition analysis needs ISO 9001 or ISO 14001." }], message:"Please change the selection." });
     if (useClaude && !ownForm && (assess || audit)) useClaude = false;
-    if (assess && !useClaude) { first = { outputText: JSON.stringify(assess.doc), model: "QHSE Expert library (rule-based)" }; generationMode = "library_assess_" + assess.doc.assessment_rows.length + "_rows"; }
+    if (assess && !useClaude) { first = { outputText: JSON.stringify(assess.doc), model: "QHSE Expert AI (rule-based)" }; generationMode = "library_assess_" + assess.doc.assessment_rows.length + "_rows"; }
     if (assess && useClaude) {
       // Paid engine: Claude explains and tailors; the result group, order and dates stay rule-based and follow the client's answers.
       const s = {type:"string"}, o = k => ({type:"object",additionalProperties:false,required:k,properties:Object.fromEntries(k.map(x=>[x,s]))}), rowKeys = ["key","situation","recommendation","good"], rowsAll = assess.doc.assessment_rows, facts = JSON.stringify({ company_facts: safeIntake, company_profile: assess.profile?.name || "not specified", answers: rowsAll.map(r => ({ element:r.element, answer:r.answer })) });
@@ -614,10 +614,10 @@ export async function onRequestPost({ request, env }) {
       let own = 0; const parse = (p, k) => { try { const v = JSON.parse(p.outputText || "")[k]; return Array.isArray(v) && v.length ? v : null; } catch { return null; } }, map = new Map();
       for (const p of parts) { const v = parse(p, "rows"); if (v) { own++; for (const r of v) map.set(str(r.key), r); } }
       const better = parse(g, "what_is_better");
-      first = { outputText: JSON.stringify({ ...assess.doc, what_is_better: better || assess.doc.what_is_better, assessment_rows: rowsAll.map(r => { const m = map.get(r.key) || {}; return { ...r, ...Object.fromEntries(rowKeys.slice(1).filter(k => str(m[k])).map(k => [k, m[k]])) }; }) }), model: [g, ...parts].find(x => x.model)?.model || "QHSE Expert library (rule-based)" };
+      first = { outputText: JSON.stringify({ ...assess.doc, what_is_better: better || assess.doc.what_is_better, assessment_rows: rowsAll.map(r => { const m = map.get(r.key) || {}; return { ...r, ...Object.fromEntries(rowKeys.slice(1).filter(k => str(m[k])).map(k => [k, m[k]])) }; }) }), model: [g, ...parts].find(x => x.model)?.model || "QHSE Expert AI (rule-based)" };
       generationMode = "pro_assess_" + own + "_of_" + chunks.length + "_parts";
     }
-    if (audit && !useClaude) { first = { outputText: JSON.stringify(audit.doc), model: "QHSE Expert library (rule-based)" }; generationMode = "library_audit_" + audit.doc.checklist_rows.length + "_rows"; }
+    if (audit && !useClaude) { first = { outputText: JSON.stringify(audit.doc), model: "QHSE Expert AI (rule-based)" }; generationMode = "library_audit_" + audit.doc.checklist_rows.length + "_rows"; }
     if (audit && useClaude) {
       // Paid engine: Claude tailors the questions area by area; plan, dates and results stay rule-based; library rows are the fallback.
       const keys = ["area","clauses","topic","question","evidence","typical_gap","priority","action","owner"], row = { type:"object", additionalProperties:false, required:keys, properties:Object.fromEntries(keys.map(k => [k, k === "priority" ? { type:"string", enum:["High","Medium","Low"] } : { type:"string" }])) };
@@ -636,7 +636,7 @@ export async function onRequestPost({ request, env }) {
           rows.push({ ...ref, ...r, no:"", area: names.has(r.area) ? r.area : ref.area, action: audit.mode === "gap" ? r.action : "", owner: audit.mode === "gap" ? r.owner : "" });
         }
       });
-      first = { outputText: JSON.stringify({ ...audit.doc, checklist_rows: rows }), model: parts.find(x => x.model)?.model || "QHSE Expert library (rule-based)" };
+      first = { outputText: JSON.stringify({ ...audit.doc, checklist_rows: rows }), model: parts.find(x => x.model)?.model || "QHSE Expert AI (rule-based)" };
       generationMode = "pro_audit_" + own + "_of_" + chunks.length + "_parts";
     }
     if (type === "document_control" && !first) {
@@ -841,7 +841,7 @@ export async function onRequestPost({ request, env }) {
       }
     }
     if (guarded) {
-      const steps = stepList, band = v => v <= 4 ? "Low" : v <= 9 ? "Medium" : v <= 16 ? "High" : "Intolerable", written = useClaude && first.model !== "QHSE Expert library (rule-based)";
+      const steps = stepList, band = v => v <= 4 ? "Low" : v <= 9 ? "Medium" : v <= 16 ? "High" : "Intolerable", written = useClaude && first.model !== "QHSE Expert AI (rule-based)";
       const ms = type === "method_statement", rowSchema = ms ? null : schema.properties.hazard_scenarios.items;
       if (written) tidyDocument(type, document, safeIntake);
       const restored = { added: new Set(), controls: 0, weak: 0, severity: 0 };
@@ -881,7 +881,7 @@ export async function onRequestPost({ request, env }) {
         const extraRows = conditionRows(master, safeIntake, steps, document.hazard_scenarios); if (extraRows.length) { document.hazard_scenarios.push(...extraRows); cleanDocument(document); }
         lock();
         guard.fatal = { hazards: fatal.rows.length, added: [...restored.added], controls: restored.controls, softened: restored.weak, severity: restored.severity, outside: fatal.outside.length };
-        if (restored.added.size) guard.warnings.push("Fatal hazards that AI left out were put back from the reviewed library. Adapt them to the site: " + [...restored.added].slice(0, 8).join("; "));
+        if (restored.added.size) guard.warnings.push("Fatal hazards that AI left out were added by the safety check. Adapt them to the site: " + [...restored.added].slice(0, 8).join("; "));
         if (fatal.outside.length) guard.warnings.push("Your steps do not show these parts of the work. Add the step if it belongs to the job: " + [...new Set(fatal.outside.map(h => h.work_step))].slice(0, 6).join("; "));
       }
       // The user's own order of stages is compared with the reviewed one.

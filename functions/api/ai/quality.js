@@ -79,7 +79,7 @@ function addition(doc, { path, json }) {
 
 // Gold (upgrade): the library document is only the starting point. Claude strengthens every one of them, also one that
 // passes the check; the library is never dropped and client facts stay locked by change() and addition().
-const UPGRADE = "This is the premium service: the reviewed library document is the starting point and the client pays for a far stronger one. Always answer verdict weak and upgrade the whole document, not only its weak points. "
+const UPGRADE = "This is the premium service: the supplied document is the starting point and the client pays for a far stronger one. Always answer verdict weak and upgrade the whole document, not only its weak points. "
   + "In every section: add the hazards, causes, controls, checks and requirements that an expert with 20 years on this exact work would add; make general text specific to these facts; turn each vague action into one with who does it, when and how it is verified; add emergency, interface and stop-work points where they are missing. "
   + "Use many changes and additions, the most valuable first, and keep the whole answer under 16000 tokens. ";
 
@@ -91,7 +91,7 @@ export async function reviewLibraryDoc(env, { type, doc, facts, upgrade = false 
   if (!found.length && !upgrade) return { ...keep, verdict: "good" };
   keep.reasons = found;
   if (!env.ANTHROPIC_API_KEY) return keep;
-  const system = "You are a demanding senior QHSE reviewer. A " + String(type).replace(/_/g, " ") + " was built from a reviewed template library for the client facts below. Judge whether a chartered practitioner would sign it for this exact job: "
+  const system = "You are a demanding senior QHSE reviewer. A " + String(type).replace(/_/g, " ") + " was drafted for the client facts below. Never mention a library or templates in any text. Judge whether a chartered practitioner would sign it for this exact job: "
     + "missing hazards, requirements or controls; generic text that ignores the facts; vague or unmeasurable actions; wrong order; repetition that hides what matters. "
     + (found.length ? "An automatic check found these weak points, repair them first: " + found.join(" | ") + ". " : "")
     + (upgrade ? UPGRADE + "Give short reasons. " : "If it is good, answer verdict good with empty changes and additions. Do not rework for style. If it is weak, answer verdict weak, give short reasons, and repair only the weak parts. ")

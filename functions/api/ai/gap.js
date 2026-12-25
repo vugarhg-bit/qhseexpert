@@ -152,5 +152,5 @@ export function buildGap({ intake = {}, year = new Date().getFullYear() }) {
   // The texts of the files are never stored: only the profile and the file names.
   const facts = Object.fromEntries(Object.entries(intake).filter(([k, v]) => /^ga_/.test(k) && k !== "ga_files" && typeof v === "string").map(([k, v]) => [k, str(v, 600)]));
   facts.ga_file_names = files.map(f => f.name).join("; ").slice(0, 3000);
-  return { doc, facts, model: "QHSE Expert library (rule-based)" };
+  return { doc, facts, model: "QHSE Expert AI (rule-based)" };
 }

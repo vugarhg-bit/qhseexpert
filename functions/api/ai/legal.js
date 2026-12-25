@@ -145,7 +145,7 @@ export function buildLegalRegister({ intake = {}, found = null }) {
   const missing = [];
   if (found?.length) missing.push("Part of the register was added by an automatic search on " + new Date().toISOString().slice(0, 10) + ": check those rows against the official text before use; the list may be incomplete");
   if (found?.failed?.length) missing.push("The search did not finish for: " + found.failed.join("; ") + ". Create the register again or check these areas separately");
-  if (az) missing.push("Azerbaijan library checked on " + AZ_CHECKED + ": confirm each row against the official text on e-qanun.az, especially rows marked dəqiqləşdirilməli");
+  if (az) missing.push("Azerbaijan requirements checked on " + AZ_CHECKED + ": confirm each row against the official text on e-qanun.az, especially rows marked dəqiqləşdirilməli");
   if (!company) missing.push("Company or project the register covers");
   if (!owner) missing.push("Person responsible for the register");
   if (lib) missing.push(lib.missing);
@@ -166,7 +166,7 @@ export function buildLegalRegister({ intake = {}, found = null }) {
     missing_information: missing
   };
   const facts = Object.fromEntries(Object.entries(intake).filter(([k, v]) => /^(lr_|document_no$)/.test(k) && typeof v === "string").map(([k, v]) => [k, str(v, 1500)]));
-  return { doc, facts, model: found?.length ? "QHSE Expert library + Claude search" : "QHSE Expert library (rule-based)" };
+  return { doc, facts, model: found?.length ? "QHSE Expert AI + Claude search" : "QHSE Expert AI (rule-based)" };
 }
 
 // What the live search has to add, or null when the library is enough.

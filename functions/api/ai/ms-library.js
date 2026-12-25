@@ -15,7 +15,7 @@ export async function getMsLibrary(env) {
     const raw = b64(MS_LIBRARY_ENC), key = await crypto.subtle.importKey("raw", b64(env.AI_MS_KEY_V2), "AES-GCM", false, ["decrypt"]);
     cache = fixMsLibrary(JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: raw.slice(0, 12) }, key, raw.slice(12)))));
     return cache;
-  } catch (e) { console.error("ms library decrypt failed", String(e).slice(0, 200)); return null; }
+  } catch (e) { console.error("ms data decrypt failed", String(e).slice(0, 200)); return null; }
 }
 const cap = s => { s = String(s || "").trim(); return s ? s[0].toUpperCase() + s.slice(1) : s; };
 const dot = s => { s = cap(s); return s && !/[.!?]$/.test(s) ? s + "." : s; };

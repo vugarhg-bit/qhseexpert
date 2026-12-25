@@ -15,7 +15,7 @@ async function getTopics(env) {
   try {
     const raw = b64(TOOLBOX_LIBRARY_ENC), key = await crypto.subtle.importKey("raw", b64(env.AI_DC_KEY_V2), "AES-GCM", false, ["decrypt"]);
     return cache = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: raw.slice(0, 12) }, key, raw.slice(12))));
-  } catch (e) { console.error("toolbox library decrypt failed", String(e).slice(0, 200)); return null; }
+  } catch (e) { console.error("toolbox data decrypt failed", String(e).slice(0, 200)); return null; }
 }
 const str = (v, n = 400) => typeof v === "string" ? v.trim().slice(0, n) : "";
 const picks = (v, map) => str(v, 600).split(/\s*;\s*/).filter(k => Object.hasOwn(map, k));
@@ -59,7 +59,7 @@ export function fromWork(m, ctx) {
   q.push({ question: "Where are the alarm, the exit, the muster point and the first aider today?", answer: "The crew points to them; the supervisor confirms" });
   d.crew_questions = q; d.work_steps = steps;
   const lost = ctx.focus.filter(f => !m.hazards.some(h => TB_FOCUS[f][1].test([h.category, h.source, h.mechanism].join(" ")))).map(f => TB_FOCUS[f][0]);
-  d.missing_information = [...(lost.length ? ["Our library has no separate danger for this work under: " + lost.join(", ") + ". The talk shows the highest risks instead; add your own point if you need it"] : []), "Permits and controls named in the talk are really in place today", "Alarm, muster point, first aider and emergency number for this site"];
+  d.missing_information = [...(lost.length ? ["There is no separate danger for this work under: " + lost.join(", ") + ". The talk shows the highest risks instead; add your own point if you need it"] : []), "Permits and controls named in the talk are really in place today", "Alarm, muster point, first aider and emergency number for this site"];
   d.references_and_basis = uniq([...(m.references || []).filter(r => !/to be confirmed/i.test(r)).slice(0, 4)]);
   return d;
 }
@@ -117,7 +117,7 @@ async function claude(env, ref, facts, lang, minutes) {
     "LANGUAGE: write every field in " + lang + ", in short everyday sentences that a worker understands at the first hearing, no abbreviations without explanation, no slogans, no praise. " +
     "LENGTH: for " + minutes + " minutes: exactly " + (facts.topic_only ? 3 : TB_SIZE[minutes]) + " key_hazards" + ", each with 2 to 3 what_we_do actions; opening 3 to 5 sentences; 3 to 5 crew_questions that make people think about this job and cannot be answered with yes or no; other lists 2 to 6 short lines. " +
     "CONTENT: use the reviewed reference as the technical base. Keep every serious danger and stop condition of the reference that belongs to the chosen focus. Speak about this work, site and conditions, and connect the dangers with what the client wrote. For each danger say where and when it appears in the job. Actions are things the crew does, engineering measures before protective equipment. " +
-    "before_start: check points before and during the work. emergency: actions of the crew only, never arrangements. stop_work_triggers: full sentences that a worker can recognise on site. If the reference says that a chosen focus has no danger in the library, add one only when it is realistic for this work. " +
+    "before_start: check points before and during the work. emergency: actions of the crew only, never arrangements. stop_work_triggers: full sentences that a worker can recognise on site. If the reference says that a chosen focus has no danger listed, add one only when it is realistic for this work. " +
     "If an event is given, what_happened describes only the supplied facts in neutral words without names or blame, and the talk shows how to prevent a repeat; do not invent a cause. Without an event leave what_happened empty. " +
     "Never invent facts: no names, phone numbers, places, statistics, accidents, legal clauses or measured limits that are not in the reference or the client data. Put what only the site knows into points_to_confirm. Do not say that a control is in place; say what we do or check. Never include health data or names of persons. " +
     "Deliver by calling emit_talk exactly once and write nothing else.";
@@ -145,9 +145,9 @@ export async function buildToolbox({ env, intake, planInfo }) {
   const facts = { work_or_topic: own || doc.topic, topic_only: !!topicId || undefined, site: str(intake.location), project: str(intake.project), reason: TB_REASON[reason], what_happened: reason === "incident" ? str(intake.tb_event, 1500) : "", focus: focus.map(k => TB_FOCUS[k][0]), different_today: today.map(k => TB_TODAY[k][0]), notes: str(intake.tb_notes, 1000) };
   let model = "library", usage = { calls: 0 }, note = "";
   // Pro: our library first. Claude is called only for what the library does not have.
-  const lacking = (own && !built) || langKey !== "en" || !doc || !!facts.notes || reason === "incident" || (doc.missing_information || []).some(x => x.startsWith("Our library has no"));
+  const lacking = (own && !built) || langKey !== "en" || !doc || !!facts.notes || reason === "incident" || (doc.missing_information || []).some(x => x.startsWith("There is no separate danger"));
   if (pro && lacking) {
-    const res = await claude(env, doc || { note: "No reference in the library. Use general good practice and be careful." }, facts, TB_LANG[langKey], minutes);
+    const res = await claude(env, doc || { note: "No reference is supplied. Use general good practice and be careful." }, facts, TB_LANG[langKey], minutes);
     if (res) {
       const o = res.out, d = doc || base({ ...ctx, title: own }), known = JSON.stringify([doc, facts]);
       for (const k of KEEP) if (Array.isArray(d[k]) ? Array.isArray(o[k]) : typeof o[k] === "string") d[k] = o[k];
@@ -157,7 +157,7 @@ export async function buildToolbox({ env, intake, planInfo }) {
       d.missing_information = uniq([...(o.points_to_confirm || []), ...odd.map(v => "Check this value: " + v)]).slice(0, 12);
       doc = d; model = res.model; usage = res.usage;
     } else if (own || langKey !== "en") return fail("The talk could not be written at the moment. Nothing was counted from your plan. Please try again in a few minutes.", 502);
-    else note = "Claude did not answer, so this talk was built from our library.";
+    else note = "The advanced AI did not answer, so this talk was made by the standard generator.";
   } else if (!pro && (own || langKey !== "en")) return fail("This service is not available at the moment. Nothing was counted from your plan.", 503);
   doc.crew_size = { "10": 10, "20": 20, "30": 30 }[str(intake.tb_crew)] || 10;
   delete doc.work_steps;

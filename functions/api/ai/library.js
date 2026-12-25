@@ -13,7 +13,7 @@ async function load(env) {
     const raw = b64(LIBRARY_ENC), key = await crypto.subtle.importKey("raw", b64(secret), "AES-GCM", false, ["decrypt"]);
     cache = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: raw.slice(0, 12) }, key, raw.slice(12))));
     return cache;
-  } catch (e) { if (true) console.error("library decrypt failed", String(e).slice(0, 200)); }
+  } catch (e) { if (true) console.error("data decrypt failed", String(e).slice(0, 200)); }
   return null;
 }
 // Part 2 (tank erection, pipeline construction, well services) has its own file and uses the key of the method statement library.
@@ -24,7 +24,7 @@ async function loadExtra(env) {
     const raw = b64(RA_EXTRA_ENC), key = await crypto.subtle.importKey("raw", b64(env.AI_MS_KEY_V2), "AES-GCM", false, ["decrypt"]);
     extra = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: raw.slice(0, 12) }, key, raw.slice(12))));
     return extra;
-  } catch (e) { console.error("library part 2 decrypt failed", String(e).slice(0, 200)); return null; }
+  } catch (e) { console.error("data part 2 decrypt failed", String(e).slice(0, 200)); return null; }
 }
 export const LIBRARY_IDS = {
   "Replace a pipe flange / break containment (line breaking)": "line_breaking",
