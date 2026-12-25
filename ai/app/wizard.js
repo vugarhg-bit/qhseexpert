@@ -23,7 +23,8 @@ actions.before(end, msg, nav);
 
 let index = 0, current = null, type = "";
 const gone = node => !!node.closest(".hidden,[hidden]") || node.style.display === "none";
-const isUnit = node => node.matches(".field,.chips,details.pick,.filebtn,input,select,textarea") &&
+// A form can group two or three short questions on one screen with data-step.
+const isUnit = node => (node.matches("[data-step]") && [...node.querySelectorAll("input,select,textarea")].some(i => !gone(i))) || node.matches(".field,.chips,details.pick,.filebtn,input,select,textarea") &&
   (node.matches("input,select,textarea") || !!node.querySelector("input,select,textarea,button"));
 const hasUnit = node => !!node.querySelector(".field input,.field select,.field textarea,.field button,.chips input,input,select,textarea");
 
@@ -47,6 +48,7 @@ function collect() {
 // Optional: marked so, kept under “More details”, or a free text field without the required star.
 function optional(step) {
   const node = step.key;
+  if (node.matches("[data-step]")) return false;
   if (node === panel || node.closest("details.more,#ms-data")) return true;
   const label = node.querySelector("label")?.textContent || "";
   if (label.trim().endsWith("*") || node.id === "qp-find-field") return false;

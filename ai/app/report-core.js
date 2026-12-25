@@ -4,9 +4,9 @@ const list = v => Array.isArray(v) ? v : [];
 export const KINDS = [["unsafe", "Dangerous advice"], ["wrong", "Wrong fact or value"], ["missing", "Something is missing"], ["extra", "Does not belong here"], ["unclear", "Hard to understand"], ["layout", "Form or layout"], ["other", "Other"]];
 const WHOLE = { risk_assessment: "Whole document", method_statement: "Whole document" };
 // [list in the document, name of one item, fields that can name it]
-const ROWS = { risk_assessment: [["hazard_scenarios", "Row", ["hazard_source", "hazard", "work_step"]]], method_statement: [["work_sequence", "Stage", ["step"]]], toolbox_talk: [["key_hazards", "Danger", ["hazard"]], ["crew_questions", "Question", ["question"]]], document_review: [["findings", "Finding", ["problem"]]] };
+const ROWS = { hse_plan: [["plan_sections", "Section", ["heading"]]], emergency_plan: [["plan_sections", "Section", ["heading"]]], risk_assessment: [["hazard_scenarios", "Row", ["hazard_source", "hazard", "work_step"]]], method_statement: [["work_sequence", "Stage", ["step"]]], toolbox_talk: [["key_hazards", "Danger", ["hazard"]], ["crew_questions", "Question", ["question"]]], document_review: [["findings", "Finding", ["problem"]]] };
 const NAMES = { technical_requirements: "Technical requirements", equipment_schedule: "Equipment", ppe_schedule: "Protective equipment (PPE)", permits_isolations: "Permits and isolations", simops_interfaces: "SIMOPS and interfaces", stop_work_triggers: "Stop work rules", references_and_basis: "References", missing_information: "Points to confirm", assessment_rows: "Assessment table", register_rows: "Register rows" };
-const SKIP = new Set(["title", "result", "method_format", "audit_mode", "file_name", "document_title", "risk_matrix", "work_steps"]);
+const SKIP = new Set(["title", "result", "method_format", "plan_kind", "audit_mode", "file_name", "document_title", "risk_matrix", "work_steps"]);
 export function placesOf(content, type) {
   const c = content && typeof content === "object" ? content : {}, out = [WHOLE[type] || "Whole document"], used = new Set();
   for (const [key, word, fields] of ROWS[type] || []) { used.add(key); list(c[key]).forEach((r, i) => { const t = S(fields.map(f => r?.[f]).find(S)); out.push(word + " " + (i + 1) + (t ? ": " + cut(t, 90) : "")); }); }

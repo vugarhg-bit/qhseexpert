@@ -12,12 +12,12 @@ export function findWorks(works, text, max = 8) {
   for (const r of rankWorks(text)) { const x = works.find(y => y.id === r.id); if (x && !out.includes(x)) out.push(x); }
   return out.slice(0, max);
 }
-export function initWorkSearch(input, host, { works, choose }) {
+export function initWorkSearch(input, host, { works, choose, added }) {
   const note = document.createElement("div"), box = document.createElement("div"); note.className = "file-note"; note.setAttribute("role", "status"); box.className = "work-found"; host.append(note, box);
-  const pick = x => { choose(x); input.value = ""; box.replaceChildren(); note.textContent = "Chosen: " + x.name; };
+  const pick = x => { choose(x); input.value = ""; box.replaceChildren(); note.textContent = (added ? "Added: " : "Chosen: ") + x.name; };
   const show = () => {
     const l = findWorks(works(), input.value); box.replaceChildren(...l.map(x => { const b = document.createElement("button"); b.type = "button"; b.className = "secondary"; b.textContent = x.name; b.onclick = () => { pick(x); input.focus(); }; return b; }));
-    note.textContent = !words(input.value).length ? "" : l.length ? "Tap the work that fits:" : "Not in our list. Choose “Other work” below and describe it yourself.";
+    note.textContent = !words(input.value).length ? "" : l.length ? "Tap the work that fits:" : added ? "Not in our list. Try another word." : "Not in our list. Choose “Other work” below and describe it yourself.";
   };
   input.oninput = show;
   input.onkeydown = e => { if (e.key === "Enter") { e.preventDefault(); const l = findWorks(works(), input.value); if (l.length) pick(l[0]); } else if (e.key === "Escape") { input.value = ""; show(); } };
@@ -29,7 +29,7 @@ export const matchDoc = (d, text, type) => { if (type && d.document_type !== typ
 // api: request function; open(doc): show a document; status(doc): text; removed(id): the open document was deleted.
 export function initLibrary(host, { api, org, open, status, removed }) {
   host.innerHTML = `<div data-l="tools" class="hidden"><input type="search" data-l="find" placeholder="Find: title, site, project" aria-label="Find a document"><select data-l="type" aria-label="Kind of document"></select></div><div data-l="list"></div><div data-l="msg" class="small" role="status"></div><button type="button" class="linkbtn hidden" data-l="bin"></button>`;
-  const q = n => host.querySelector(`[data-l="${n}"]`), find = q("find"), type = q("type"), box = q("list"), msg = q("msg"), bin = q("bin"); let docs = [], gone = 0, canDelete = false, inBin = false, armed = null;
+  const q = n => host.querySelector(`[data-l="${n}"]`), find = q("find"), type = q("type"), box = q("list"), msg = q("msg"), bin = q("bin"); let docs = [], gone = 0, canDelete = false, inBin = false, armed = null, full = false;
   const say = (t, undo) => { msg.textContent = t; if (undo) { const b = document.createElement("button"); b.type = "button"; b.className = "linkbtn"; b.textContent = "Undo"; b.onclick = undo; msg.append(" ", b); } };
   const act = async (action, d, done) => { try { await api("/api/ai/documents", { method: "POST", body: JSON.stringify({ action, document_id: d.id }) }); await load(); done?.(); } catch (e) { say(e.message); } };
   const item = d => {
@@ -42,7 +42,7 @@ export function initLibrary(host, { api, org, open, status, removed }) {
   const draw = () => {
     const kinds = [...new Set(docs.map(d => d.document_type))], keep = type.value; type.replaceChildren(new Option("All kinds", ""), ...kinds.map(k => new Option(TYPE_LABEL[k] || k, k))); type.value = kinds.includes(keep) ? keep : "";
     q("tools").classList.toggle("hidden", docs.length < 5); if (docs.length < 5) { find.value = ""; type.value = ""; }
-    const l = docs.filter(d => matchDoc(d, find.value, type.value)); box.replaceChildren(...l.map(item));
+    const l = docs.filter(d => matchDoc(d, find.value, type.value)); const cut = !full && l.length > 10 ? l.slice(0, 8) : l; box.replaceChildren(...cut.map(item)); if (cut.length < l.length) { const a = document.createElement("button"); a.type = "button"; a.className = "linkbtn"; a.textContent = "Show all (" + l.length + ")"; a.onclick = () => { full = true; draw(); }; box.append(a); }
     if (!l.length) box.textContent = docs.length ? "Nothing found." : inBin ? "No deleted documents." : "No documents yet.";
     bin.classList.toggle("hidden", !gone && !inBin); bin.textContent = inBin ? "Back to my documents" : "Deleted documents (" + gone + ")";
   };
