@@ -1062,7 +1062,7 @@
    "part": 1,
    "q": "According to the VIM, what is calibration?",
    "o": [
-    "Adjusting an instrument until its indication matches the value that is expected",
+    "Adjusting an instrument until its indication matches the value that is expected by the operator",
     "An operation that relates instrument indications to values from measurement standards with known uncertainty",
     "Checking that an instrument is clean",
     "Replacing worn parts of an instrument"
@@ -1098,7 +1098,7 @@
    "part": 1,
    "q": "What is metrological traceability?",
    "o": [
-    "Knowing who bought the instrument and where it has been stored since then",
+    "Knowing who bought the instrument and where it has been stored since then first delivered",
     "Relating a result to a reference through a documented unbroken chain of calibrations",
     "A GPS tag on the instrument",
     "Keeping instruments in a locked store"
@@ -1134,7 +1134,7 @@
    "part": 1,
    "q": "Why must measuring equipment be identified under ISO 9001 7.1.5.2?",
    "o": [
-    "To track who borrowed it last",
+    "To track who borrowed it last week",
     "For insurance purposes only",
     "To show its purchase price",
     "To determine its calibration status"
@@ -1159,7 +1159,7 @@
    "q": "Which standard covers the competence of testing and calibration laboratories?",
    "o": [
     "ISO 9001",
-    "ISO 50001",
+    "ISO 50001 series",
     "ISO 31000",
     "ISO/IEC 17025"
    ],
@@ -1170,7 +1170,7 @@
    "part": 1,
    "q": "What does ISO 45001 clause 9.1.1 require for monitoring and measuring equipment?",
    "o": [
-    "That all monitoring equipment is replaced at fixed intervals of one year",
+    "That all monitoring equipment is replaced at fixed intervals of one year for everyone",
     "That it is replaced every year",
     "That it is calibrated or verified as applicable, and used and maintained as appropriate",
     "Nothing; it applies only to ISO 9001"
@@ -1195,7 +1195,7 @@
    "q": "Which is an element of traceable calibration recognised by ILAC?",
    "o": [
     "A documented measurement uncertainty",
-    "A colourful certificate",
+    "A colourful certificate and a stamp",
     "A low price",
     "A lab located on site"
    ],
@@ -1218,7 +1218,7 @@
    "part": 2,
    "q": "An accredited lab calibrates a torque wrench outside its accredited scope. What is true?",
    "o": [
-    "The certificate is fully accredited anyway",
+    "The certificate is fully accredited anyway without any check",
     "The calibration is not covered by its accreditation",
     "The wrench is automatically rejected",
     "The lab loses its accreditation"
@@ -1280,7 +1280,7 @@
    "o": [
     "The gauge is not shown fit for the required range",
     "Extrapolate the error",
-    "Use the gauge; it is calibrated",
+    "Use the gauge; it is calibrated last year",
     "Ask the lab to update the date"
    ],
    "a": 0,
@@ -1303,7 +1303,7 @@
    "q": "What should a red \"do not use\" tag mean?",
    "o": [
     "The instrument is new",
-    "The instrument is for supervisors only",
+    "The instrument is for supervisors only and managers",
     "The instrument is failed, overdue, damaged or awaiting checks",
     "The instrument is borrowed"
    ],
@@ -1314,7 +1314,7 @@
    "part": 3,
    "q": "Which is part of metrological confirmation?",
    "o": [
-    "Checking that the invoice from the calibration laboratory has been paid",
+    "Checking that the invoice from the calibration laboratory has been paid in full",
     "Buying a new instrument every year",
     "Painting the instrument",
     "Comparing calibration results with the required tolerance and deciding on use"
@@ -1363,7 +1363,7 @@
    "q": "A worker uses his own personal caliper for acceptance measurements. What is required?",
    "o": [
     "Nothing, it is his own",
-    "It may be used only on night shift",
+    "It may be used only on night shift with permission",
     "It must be entered in the same control system and calibrated",
     "Only a visual check"
    ],
@@ -1387,7 +1387,7 @@
    "q": "Which factor is considered when setting an initial calibration interval?",
    "o": [
     "The user's shoe size",
-    "The colour of the instrument",
+    "The colour of the instrument and its carrying case",
     "Manufacturer recommendations and the tendency to drift",
     "The day of the week"
    ],
@@ -1410,7 +1410,7 @@
    "part": 4,
    "q": "Which interval method sets intervals in hours of use instead of calendar time?",
    "o": [
-    "Control chart",
+    "Control chart or register",
     "Black box",
     "Staircase",
     "\"In-use\" time method"
@@ -1458,7 +1458,7 @@
    "part": 4,
    "q": "Who should decide calibration intervals according to ILAC-G24?",
    "o": [
-    "Anyone who uses the instrument",
+    "Anyone who uses the instrument in the workshop",
     "The courier",
     "The sales representative",
     "Personnel with appropriate technical competence"
@@ -1482,7 +1482,7 @@
    "part": 5,
    "q": "What is the first action when an instrument is found out of tolerance?",
    "o": [
-    "Continue using it carefully",
+    "Continue using it carefully than before",
     "Adjust it on site",
     "Quarantine it and stop its use",
     "Throw it away"
@@ -1494,7 +1494,7 @@
    "part": 5,
    "q": "What does ISO 9001 require when measuring equipment is found unfit?",
    "o": [
-    "Replace the equipment and file the failed certificate with the old records",
+    "Replace the equipment and file the failed certificate with the old records without review",
     "Nothing",
     "Inform the certification body within 24 hours",
     "Determine if the validity of previous results has been adversely affected and act"
@@ -1507,7 +1507,7 @@
    "q": "Which data are most important for the impact assessment?",
    "o": [
     "The instrument colour",
-    "The as-left results only",
+    "The as-left results only after adjustment",
     "The lab invoice",
     "The as-found error and the list of work measured"
    ],
@@ -1555,7 +1555,7 @@
    "q": "What should be raised if accepted work may be nonconforming due to an instrument error?",
    "o": [
     "A nonconformance report (NCR)",
-    "A purchase order",
+    "A purchase order or delivery note",
     "A leave request",
     "A press release"
    ],
@@ -1567,7 +1567,7 @@
    "q": "Which is a system cause of out-of-tolerance results?",
    "o": [
     "The lab's logo",
-    "The weather on the calibration day",
+    "The weather on the calibration day at the laboratory",
     "Interval too long and no intermediate checks",
     "The instrument's serial number"
    ],
@@ -1592,7 +1592,7 @@
    "o": [
     "ISO 6789-2:2017",
     "ISO 9001:2026",
-    "ISO 14001:2026",
+    "ISO 14001:2026 only",
     "ISO 19011:2026"
    ],
    "a": 0,
@@ -1617,7 +1617,7 @@
     "To fill space on the form",
     "So the test can be traced to calibrated instruments",
     "For the client's marketing",
-    "Because gauges are expensive"
+    "Because gauges are expensive to replace today"
    ],
    "a": 1,
    "why": "Recording IDs gives traceability from the result to the instrument and its certificate."
@@ -1640,7 +1640,7 @@
    "o": [
     "Nothing",
     "Adjust it",
-    "Replace the batteries",
+    "Replace the batteries first",
     "Prove it on a known source"
    ],
    "a": 3,
@@ -1650,7 +1650,7 @@
    "part": 6,
    "q": "Which question would an auditor ask to test traceability of results?",
    "o": [
-    "How much did this caliper cost and which supplier provided it?",
+    "How much did this caliper cost and which supplier provided it? price",
     "Which instrument was used on this record, and was it valid on that date?",
     "Who designed the logo?",
     "How many staff are on leave?"

@@ -1123,7 +1123,7 @@
    "o": [
     "Activities that check the product against requirements",
     "The company's quality policy",
-    "Planning the management review",
+    "Planning the management review meeting each year",
     "Selecting suppliers by price"
    ],
    "a": 0,
@@ -1145,7 +1145,7 @@
    "part": 1,
    "q": "What is verification?",
    "o": [
-    "Proof that a product suits an intended use in service",
+    "Proof that a product suits an intended use in service after delivery",
     "Objective evidence that specified requirements have been fulfilled",
     "An opinion of the foreman",
     "A price check"
@@ -1182,7 +1182,7 @@
    "q": "Which ISO 9001:2026 clause covers monitoring and measuring resources such as calibrated gauges?",
    "o": [
     "7.1.5",
-    "5.2",
+    "5.2 only",
     "9.3",
     "8.3"
    ],
@@ -1217,7 +1217,7 @@
    "part": 2,
    "q": "Which ITP column states the limits a result must meet?",
    "o": [
-    "Verifying document",
+    "Verifying document only",
     "Frequency",
     "Acceptance criteria",
     "Item number"
@@ -1268,7 +1268,7 @@
     "So no inspection is missed before work covers it up",
     "To make the ITP longer",
     "Because codes forbid other orders",
-    "To reduce the number of signatures"
+    "To reduce the number of signatures on each record"
    ],
    "a": 0,
    "why": "A sequence that follows the work ensures each check happens at the right stage."
@@ -1277,7 +1277,7 @@
    "part": 2,
    "q": "Where must the meaning of the inspection codes (H, W, R, S) be stated?",
    "o": [
-    "Only in the inspector's notebook",
+    "Only in the inspector's notebook at the end",
     "Nowhere — they are universal",
     "On the invoice",
     "In the legend of the approved ITP or the contract"
@@ -1301,7 +1301,7 @@
    "part": 2,
    "q": "Which is typically the FIRST group of activities on a fabrication ITP?",
    "o": [
-    "Final coating, packing and preparation of the items for shipment to site",
+    "Final coating, packing and preparation of the items for shipment to site after release",
     "Document approval, material receipt and qualification of procedures and personnel",
     "Shipping",
     "Handover dossier"
@@ -1315,7 +1315,7 @@
    "o": [
     "The inspector's preference",
     "The lowest price",
-    "The number of inspectors available",
+    "The number of inspectors available that day",
     "The code, specification or contract"
    ],
    "a": 3,
@@ -1328,7 +1328,7 @@
     "7.5.3",
     "4.2",
     "9.2",
-    "10.2"
+    "10.2 only"
    ],
    "a": 0,
    "why": "Clause 7.5.3 covers control of documented information, including version control."
@@ -1337,7 +1337,7 @@
    "part": 3,
    "q": "What is a hold point?",
    "o": [
-    "A point the client may attend if convenient, while the work carries on",
+    "A point the client may attend if convenient, while the work carries on as planned",
     "A document review only",
     "A point beyond which work cannot proceed without release by the designated party",
     "A random site visit"
@@ -1361,7 +1361,7 @@
    "part": 3,
    "q": "What does a review point (R) normally involve?",
    "o": [
-    "Physical testing by the client",
+    "Physical testing by the client on site",
     "Stopping all work",
     "Review of documents and records by the party",
     "A safety inspection only"
@@ -1387,7 +1387,7 @@
    "o": [
     "Pressure test before insulation is applied",
     "Daily housekeeping",
-    "Ordering stationery",
+    "Ordering stationery for the workshop",
     "Moving site cabins"
    ],
    "a": 0,
@@ -1436,7 +1436,7 @@
     "It is cheaper to inspect",
     "It confirms the process works before many items are produced",
     "Later items are never inspected",
-    "It replaces procedure qualification"
+    "It replaces procedure qualification or welder qualification"
    ],
    "a": 1,
    "why": "Checking the first article catches process problems early, before they repeat."
@@ -1459,7 +1459,7 @@
    "o": [
     "Last year's holiday plan",
     "The canteen menu",
-    "Only a template from another project",
+    "Only a template from another project unchanged",
     "The project specification and named codes"
    ],
    "a": 3,
@@ -1470,7 +1470,7 @@
    "q": "Who normally adds hold and witness points for the client?",
    "o": [
     "The client or main contractor during ITP review",
-    "The vendor's sales team",
+    "The vendor's sales team on request only",
     "The shipping agent",
     "The welder"
    ],
@@ -1481,7 +1481,7 @@
    "part": 4,
    "q": "When should an ITP normally be approved?",
    "o": [
-    "After the work is complete",
+    "After the work is complete and closed",
     "At handover",
     "Before the related work starts",
     "Only if a defect is found"
@@ -1506,7 +1506,7 @@
    "q": "Where should the requirement for vendor ITPs be stated?",
    "o": [
     "Only verbally",
-    "In the vendor's marketing brochure",
+    "In the vendor's marketing brochure only",
     "In the purchase order or subcontract",
     "Nowhere"
    ],
@@ -1580,7 +1580,7 @@
     "Nothing else",
     "Assess whether previous results are still valid and act if needed",
     "Re-label it as calibrated",
-    "Use it for non-critical work without records"
+    "Use it for non-critical work without records of the result"
    ],
    "a": 1,
    "why": "Organisations must determine if the validity of previous results has been affected and take action."
@@ -1661,7 +1661,7 @@
    "part": 5,
    "q": "When may an item be released to the next stage?",
    "o": [
-    "As soon as the foreman states that the work looks complete and acceptable",
+    "As soon as the foreman states that the work looks complete and acceptable to the client",
     "When planned checks are complete and accepted, or release is approved by the authorised party",
     "When the paint is dry",
     "When the client is absent"
@@ -1674,7 +1674,7 @@
    "q": "Which is required to close out an ITP?",
    "o": [
     "All lines signed with records, holds released and NCRs closed or accepted",
-    "Only the final page signed by the client after payment has been agreed",
+    "Only the final page signed by the client after payment has been agreed in full",
     "Payment of the invoice",
     "Removal of the ITP from the dossier"
    ],
@@ -1699,7 +1699,7 @@
    "o": [
     "The weld to its welder, procedure and inspection report",
     "The weld to the canteen",
-    "The weld to the paint colour only",
+    "The weld to the paint colour only of the finish",
     "The weld to the client's logo"
    ],
    "a": 0,
@@ -1709,7 +1709,7 @@
    "part": 6,
    "q": "Which ISO 9001:2026 clause covers identification and traceability?",
    "o": [
-    "6.1",
+    "6.1 only",
     "9.3",
     "5.3",
     "8.5.2"
@@ -1723,7 +1723,7 @@
    "o": [
     "Bad luck",
     "A system cause that needs corrective action",
-    "The ITP should be deleted",
+    "The ITP should be deleted from the project",
     "Inspection should stop"
    ],
    "a": 1,
@@ -1735,7 +1735,7 @@
    "o": [
     "Safety data sheet",
     "Manufacturing record book (MRB)",
-    "Purchase requisition",
+    "Purchase requisition or invoice",
     "Time sheet"
    ],
    "a": 1,
@@ -1746,7 +1746,7 @@
    "q": "Why track inspection rejection rates by ITP line?",
    "o": [
     "To punish inspectors",
-    "To reduce the number of inspections to zero",
+    "To reduce the number of inspections to zero at all",
     "It has no use",
     "To find where processes fail most and improve them"
    ],

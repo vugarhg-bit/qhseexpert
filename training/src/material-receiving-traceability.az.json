@@ -1175,7 +1175,7 @@
     "8.4.2",
     "5.2",
     "6.3",
-    "10.3"
+    "10.3 yalnız"
    ],
    "a": 0,
    "why": "8.4.2-ci bənd verifikasiya daxil olmaqla nəzarətin növünü və həcmini əhatə edir."
@@ -1210,7 +1210,7 @@
    "o": [
     "Mükəmməl sənədlər",
     "Düzgün markalama",
-    "Aydın identifikasiya",
+    "Aydın identifikasiya yalnız qablaşdırma üzərində",
     "Sertifikat ərinti nömrəsinə uyğun deyil"
    ],
    "a": 3,
@@ -1221,7 +1221,7 @@
    "q": "Material tələbləri haradan gəlir?",
    "o": [
     "Müqavilə, standartlar, rəsmlər və satınalma sifarişindən",
-    "Daşıyıcının qaiməsində yüklənmiş kimi göstəriləndən",
+    "Daşıyıcının qaiməsində yüklənmiş kimi göstəriləndən yüklərdən",
     "Şayiələrdən",
     "Əlaqəsiz saytlardan"
    ],
@@ -1234,7 +1234,7 @@
    "o": [
     "Sürücü",
     "Sifarişdə sifarişçi",
-    "Auditor",
+    "Auditor növbəti audit zamanı",
     "Heç kim"
    ],
    "a": 1,
@@ -1244,7 +1244,7 @@
    "part": 1,
    "q": "Materialı anbara kim buraxa bilər?",
    "o": [
-    "Yük gələn anda darvazada olan istənilən anbardar",
+    "Yük gələn anda darvazada olan istənilən anbardar və ya sürücü",
     "Sürücü",
     "Yoxlamadan sonra müəyyən edilmiş səlahiyyəti olan şəxs",
     "Ziyarətçi"
@@ -1317,7 +1317,7 @@
    "q": "Şübhəli sertifikat necə olmalıdır?",
    "o": [
     "Təchizatçı və ya zavodla yoxlanmalı və lazım olduqda sınanmalı",
-    "Ərinti nömrəsi lövhədəkinə oxşayırsa, qəbul edilməlidir",
+    "Ərinti nömrəsi lövhədəkinə oxşayırsa, qəbul edilməlidir yazının uzunluğuna görə",
     "Nəzərə alınmamalı",
     "Gizlədilməli"
    ],
@@ -1365,7 +1365,7 @@
    "q": "PMI nə üçün istifadə olunur?",
    "o": [
     "Materialın ərinti tərkibini təsdiqləmək üçün",
-    "Boya qalınlığını ölçmək üçün",
+    "Boya qalınlığını ölçmək üçün səthin üzərində",
     "Havanı yoxlamaq üçün",
     "Parçaları saymaq üçün"
    ],
@@ -1413,7 +1413,7 @@
    "q": "Boya üçün qəbulda nə qeyd edilməlidir?",
    "o": [
     "Partiya nömrəsi və son istifadə tarixi",
-    "Yalnız rəngin adı",
+    "Yalnız rəngin adı qabın üzərində",
     "Yalnız qiymət",
     "Heç nə"
    ],
@@ -1437,7 +1437,7 @@
    "q": "Ərinti nömrələri kəsmədən əvvəl niyə köçürülür?",
    "o": [
     "Vaxta qənaət üçün",
-    "Auditoru razı salmaq üçün",
+    "Auditoru razı salmaq üçün səfər zamanı",
     "İlkin markalama kəsiklə götürülə bilər",
     "Markaları dəyişmək üçün"
    ],
@@ -1475,7 +1475,7 @@
     "İstehsalda",
     "Karantində, aydın markalanmış",
     "İstənilən yerdə",
-    "Müştəri zonasında"
+    "Müştəri zonasında darvazanın yanında"
    ],
    "a": 1,
    "why": "Status aydın olmalıdır."
@@ -1485,7 +1485,7 @@
    "q": "Elektrodların saxlanması nəyə əməl etməlidir?",
    "o": [
     "Şəxsi vərdişə",
-    "Təsadüfi seçimə",
+    "Təsadüfi seçimə anbarın ixtiyarı ilə",
     "İstehsalçının təlimatına",
     "Çöldə saxlamağa"
    ],
@@ -1522,7 +1522,7 @@
    "o": [
     "Gölməçələrdə",
     "Yerdən yuxarı və nəmdən qorunmuş",
-    "Torpaqla birbaşa təmasda",
+    "Torpaqla birbaşa təmasda bütün il boyu",
     "Sızan dam altında"
    ],
    "a": 1,
@@ -1532,7 +1532,7 @@
    "part": 5,
    "q": "İzlənilmə nə deməkdir?",
    "o": [
-    "İstənilən vaxt anbardakı məmulatları saya bilmək",
+    "İstənilən vaxt anbardakı məmulatları saya bilmək ərintisiz",
     "Yalnız vahidləri boyamaq",
     "Vahidi mənşəyinə və istifadəsinə qədər izləyə bilmək",
     "Yalnız faktura yazmaq"
@@ -1581,7 +1581,7 @@
    "q": "İzlənilmənin seçmə yoxlaması nədən başlayır?",
    "o": [
     "Mühasibdən",
-    "Müştərinin fakturasından",
+    "Müştərinin fakturasından daşıma haqqı üçün",
     "Emalatxanada markalanmış detaldan",
     "Loqodan"
    ],
@@ -1628,7 +1628,7 @@
    "part": 6,
    "q": "Uyğunsuz material necə olmalıdır?",
    "o": [
-    "Yaxşı ilə qarışdırılmalı",
+    "Yaxşı ilə qarışdırılmalı eyni rəfdə saxlanmalı",
     "Gizli istifadə olunmalı",
     "Identifikasiya, ayrılma və qeyd olunmalı",
     "Boyanmalı"
@@ -1642,7 +1642,7 @@
    "o": [
     "Yalnız şifahi razılıq",
     "Qeydsiz",
-    "Yalnız təchizatçının rəyi",
+    "Yalnız təchizatçının rəyi heç bir qeyd olmadan",
     "Səlahiyyətli təsdiq və qeyd"
    ],
    "a": 3,
@@ -1690,7 +1690,7 @@
    "o": [
     "Yalnız sonda yaddaşdan",
     "Heç vaxt",
-    "Müştəri şikayətindən sonra",
+    "Müştəri şikayətindən sonra nasazlıq barədə",
     "İş zamanı, qeydlər yarandıqca"
    ],
    "a": 3,

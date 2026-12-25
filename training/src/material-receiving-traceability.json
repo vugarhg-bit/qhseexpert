@@ -1175,7 +1175,7 @@
     "8.4.2",
     "5.2",
     "6.3",
-    "10.3"
+    "10.3 only"
    ],
    "a": 0,
    "why": "Clause 8.4.2 covers type and extent of control including verification."
@@ -1199,7 +1199,7 @@
     "It arrives",
     "The truck leaves",
     "It has been inspected and released",
-    "The price is agreed"
+    "The price is agreed and paid in full"
    ],
    "a": 2,
    "why": "Only released material may be used."
@@ -1234,7 +1234,7 @@
    "o": [
     "The driver",
     "The purchaser in the order",
-    "The auditor",
+    "The auditor during the next audit",
     "Nobody"
    ],
    "a": 1,
@@ -1256,7 +1256,7 @@
    "part": 2,
    "q": "EN 10204 type 2.1 is:",
    "o": [
-    "A certificate with test results",
+    "A certificate with test results for another order",
     "A third-party certificate",
     "A packing list",
     "A declaration of compliance with the order"
@@ -1304,7 +1304,7 @@
    "part": 2,
    "q": "Which item must a certificate match?",
    "o": [
-    "The color of the truck",
+    "The color of the truck that delivered it",
     "The weather",
     "The driver's name",
     "The heat or batch number on the material"
@@ -1352,7 +1352,7 @@
    "part": 3,
    "q": "Which is a physical check at receiving?",
    "o": [
-    "Customer satisfaction survey",
+    "Customer satisfaction survey each year",
     "Employee review",
     "Supplier lunch",
     "Dimensions and surface condition"
@@ -1413,7 +1413,7 @@
    "q": "For paint on receipt, record:",
    "o": [
     "Batch number and expiry",
-    "Only the colour name",
+    "Only the colour name on the bin",
     "Only the price",
     "Nothing"
    ],
@@ -1424,7 +1424,7 @@
    "part": 3,
    "q": "Heavy corrosion and laminations on plate are:",
    "o": [
-    "Acceptable always",
+    "Acceptable always without any record",
     "Reasons to hold or reject",
     "Decorative",
     "Irrelevant"
@@ -1448,7 +1448,7 @@
    "part": 4,
    "q": "Stainless steel should be stored:",
    "o": [
-    "Mixed with carbon steel",
+    "Mixed with carbon steel in one rack",
     "Outside in rain",
     "On the ground",
     "Separately from carbon steel"
@@ -1475,7 +1475,7 @@
     "In production",
     "In quarantine, clearly marked",
     "Anywhere",
-    "In the customer's area"
+    "In the customer's area by the gate"
    ],
    "a": 1,
    "why": "Status must be clear."
@@ -1487,7 +1487,7 @@
     "Personal habit",
     "Random choice",
     "The manufacturer's instructions",
-    "Outdoor storage"
+    "Outdoor storage without covers"
    ],
    "a": 2,
    "why": "Manufacturers specify storage."
@@ -1522,7 +1522,7 @@
    "o": [
     "In puddles",
     "Off the ground and protected from moisture",
-    "In direct contact with soil",
+    "In direct contact with soil all year round",
     "Under leaking roofs"
    ],
    "a": 1,
@@ -1559,7 +1559,7 @@
     "Full traceability",
     "Marketing",
     "Payroll",
-    "Holiday planning"
+    "Holiday planning in the stores"
    ],
    "a": 0,
    "why": "It links welds to materials."
@@ -1581,7 +1581,7 @@
    "q": "A traceability spot check starts with:",
    "o": [
     "The accountant",
-    "The customer's invoice",
+    "The customer's invoice to the carrier",
     "A marked part in the workshop",
     "The logo"
    ],
@@ -1628,7 +1628,7 @@
    "part": 6,
    "q": "A nonconforming material should be:",
    "o": [
-    "Mixed with good stock",
+    "Mixed with good stock on the same rack",
     "Used secretly",
     "Identified, segregated and recorded",
     "Painted"
@@ -1642,7 +1642,7 @@
    "o": [
     "Verbal consent only",
     "No record",
-    "The supplier's opinion only",
+    "The supplier's opinion only with no record",
     "Authorised approval and a record"
    ],
    "a": 3,
@@ -1679,7 +1679,7 @@
     "Correct tags",
     "Segregated rejects",
     "Unidentified material in stock",
-    "Complete certificates"
+    "Complete certificates later, if asked"
    ],
    "a": 2,
    "why": "Poor identification is a common finding."
@@ -1690,7 +1690,7 @@
    "o": [
     "Only at the end from memory",
     "Never",
-    "After the customer complains",
+    "After the customer complains about a failure",
     "During the job, as records are created"
    ],
    "a": 3,

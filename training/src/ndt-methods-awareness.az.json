@@ -1279,7 +1279,7 @@
    "part": 1,
    "q": "DOS üçün qəbul meyarları haradan götürülür?",
    "o": [
-    "Operatorun hissindən",
+    "Operatorun hissindən yoxlama sahəsində",
     "Təmizlikçidən",
     "Standart, norma və ya müqavilədən",
     "Təsadüfi seçimdən"
@@ -1315,7 +1315,7 @@
    "part": 2,
    "q": "PT-də gözləmə müddəti nədir?",
    "o": [
-    "Operatorun iki detalın yoxlanması arasında gözlədiyi vaxt",
+    "Operatorun iki detalın yoxlanması arasında gözlədiyi vaxt sahədə",
     "Penetrantın qüsurlara daxil olması üçün səthdə qaldığı vaxt",
     "Boyanın qurumasının vaxtı",
     "Hesabatın çapı vaxtı"
@@ -1327,7 +1327,7 @@
    "part": 2,
    "q": "Tipik PT xətası hansıdır?",
    "o": [
-    "Mükəmməl təmizləmə",
+    "Mükəmməl təmizləmə sınaqdan əvvəl",
     "Düzgün gözləmə",
     "Qüsurları bağlayan zəif təmizləmə",
     "Yaxşı işıq"
@@ -1353,7 +1353,7 @@
    "o": [
     "Qaralmış yerdə UV-A işığı altında",
     "İşıqsız",
-    "Yalnız infraqırmızıda",
+    "Yalnız infraqırmızıda kamera ilə çəkilmiş",
     "Güzgüdə"
    ],
    "a": 0,
@@ -1402,7 +1402,7 @@
     "Boyunduruq",
     "Çəkic",
     "Xətkeş",
-    "Nərdivan"
+    "Nərdivan və ya iskala"
    ],
    "a": 0,
    "why": "Portativ boyunduruqlardan geniş istifadə olunur."
@@ -1435,7 +1435,7 @@
    "part": 3,
    "q": "MT-nin aidiyyatsız göstəriciləri:",
    "o": [
-    "Həmişə nəzərə alınmaya bilər",
+    "Həmişə nəzərə alınmaya bilər sifarişçi tərəfindən",
     "Həmişə çatdır",
     "Heç vaxt qeyd edilmir",
     "Qiymətləndirilməli və izah edilməlidir"
@@ -1459,7 +1459,7 @@
    "part": 4,
    "q": "UT nədən istifadə edir?",
    "o": [
-    "Rentgen şüalarından",
+    "Rentgen şüalarından səthdə",
     "Yüksək tezlikli səsdən",
     "Boyadan",
     "Maqnit sahəsindən"
@@ -1485,7 +1485,7 @@
    "o": [
     "Qaynağı soyudur",
     "Səthi boyayır",
-    "Detalı maqnitləyir",
+    "Detalı maqnitləyir sınaqdan əvvəl",
     "Zond ilə detal arasında səsi ötürür"
    ],
    "a": 3,
@@ -1507,7 +1507,7 @@
    "part": 4,
    "q": "UT-nin məhdudiyyəti hansıdır?",
    "o": [
-    "Sınaq obyekti ətrafında radiasiya hasarı tələb edir",
+    "Sınaq obyekti ətrafında radiasiya hasarı tələb edir həmişə",
     "Operatorun bacarığından və prosedurdan güclü asılılıq",
     "Daxili qüsurları tapa bilmir",
     "Həmişə foto verir"
@@ -1579,7 +1579,7 @@
    "part": 5,
    "q": "Radiasiya dozasını azaltmağın əsas yolları:",
    "o": [
-    "Yemək, içmək və istirahət",
+    "Yemək, içmək və istirahət fasiləsi",
     "İşıq, rəng və səs",
     "Xərc, qiymət və vergi",
     "Vaxt, məsafə və ekranlaşdırma"
@@ -1593,7 +1593,7 @@
    "o": [
     "Təlim keçmiş və icazəli heyət",
     "Hər kəs",
-    "Ziyarətçilər",
+    "Ziyarətçilər və qonaqlar",
     "Boyaçılar"
    ],
    "a": 0,
@@ -1603,7 +1603,7 @@
    "part": 5,
    "q": "Rəqəmsal radioqrafiya nədən istifadə edir?",
    "o": [
-    "Maqnitlərdən",
+    "Maqnitlərdən və dəmir tozundan",
     "Plyonka əvəzinə detektorlardan",
     "Boyalardan",
     "Səsdən"
@@ -1616,7 +1616,7 @@
    "q": "Radioqrafiyanın keyfiyyəti zəifdirsə, təhlilçi nə etməlidir?",
    "o": [
     "Qəbul etməli",
-    "Nəzərə almamalı",
+    "Nəzərə almamalı və şərh verməməli",
     "Təkrar çəkiliş tələb etməli",
     "Silməli"
    ],
@@ -1627,7 +1627,7 @@
    "part": 5,
    "q": "RT hansı qüsurlara daha həssasdır?",
    "o": [
-    "Yalnız örtük qalınlığına",
+    "Yalnız örtük qalınlığına sahədə",
     "Səthin rənginə",
     "Sərtliyə",
     "Məsamə kimi həcmli qüsurlara"
@@ -1663,7 +1663,7 @@
    "part": 6,
    "q": "Layihə üçün DOS-un həcmini adətən nə müəyyən edir?",
    "o": [
-    "Operatorun əhval-ruhiyyəsi",
+    "Operatorun əhval-ruhiyyəsi növbə ərzində",
     "Kuryer",
     "Spesifikasiya, müqavilə və ya ITP",
     "Təmizlikçi"
@@ -1688,7 +1688,7 @@
    "q": "Təmirdən sonra qaynaq necə olmalıdır?",
    "o": [
     "Tələb olunan üsulla yenidən sınanmalı",
-    "Sınanmadan qalmalı",
+    "Sınanmadan qalmalı anbarda gözləməlidir",
     "Yalnız boyanmalı",
     "Nəzərə alınmamalı"
    ],
@@ -1699,7 +1699,7 @@
    "part": 6,
    "q": "Tipik QA/QC səhvi hansıdır?",
    "o": [
-    "Sınağa başlamazdan əvvəl cihazın kalibrlənməsini yoxlamaq",
+    "Sınağa başlamazdan əvvəl cihazın kalibrlənməsini yoxlamaq növbədə",
     "Operatorun ixtisasını yoxlamadan DOS hesabatını qəbul etmək",
     "Rədd olunanları izləmək",
     "ITP-dən istifadə"

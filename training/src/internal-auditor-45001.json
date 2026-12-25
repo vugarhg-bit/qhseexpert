@@ -1018,7 +1018,7 @@
    "o": [
     "The set of requirements against which evidence is compared",
     "Records collected by the auditor",
-    "The audit team's final conclusion",
+    "The audit team's final conclusion with its grade",
     "The annual audit schedule"
    ],
    "a": 0,
@@ -1028,7 +1028,7 @@
    "part": 1,
    "q": "How does audit evidence differ from audit findings?",
    "o": [
-    "They are the same thing, and the two terms can be used in either order",
+    "They are the same thing, and the two terms can be used in either order without error",
     "Evidence is verifiable fact; findings are the result of comparing it with the criteria",
     "Findings are collected before the audit, evidence after",
     "Evidence is the auditor's opinion"
@@ -1065,7 +1065,7 @@
    "q": "An audit of a supplier carried out by its customer is called a:",
    "o": [
     "Second-party audit",
-    "First-party audit",
+    "First-party audit only",
     "Third-party audit",
     "Combined audit"
    ],
@@ -1091,7 +1091,7 @@
     "The workshop is a mess",
     "Employees are irresponsible",
     "Three of five checked receiving records have no QC signature",
-    "All records are completed incorrectly"
+    "All records are completed incorrectly by the department"
    ],
    "a": 2,
    "why": "A finding must rest on a fact, evidence and scale."
@@ -1124,7 +1124,7 @@
    "part": 1,
    "q": "Why is independence harder to ensure in a small organization?",
    "o": [
-    "The standard forbids internal audit",
+    "The standard forbids internal audit by its own staff",
     "One person often holds several roles",
     "There are no documents",
     "There are no customers"
@@ -1184,7 +1184,7 @@
    "part": 2,
    "q": "An organization's risk assessments contain only routine tasks. Which clause is affected?",
    "o": [
-    "7.5 documented information",
+    "7.5 documented information clause only",
     "6.1.2.1 hazard identification",
     "9.2 internal audit",
     "4.4 the OH&S system"
@@ -1222,7 +1222,7 @@
    "o": [
     "As preparation, not as audit criteria",
     "As mandatory criteria",
-    "As a reason to fail the organization",
+    "As a reason to fail the organization for certification",
     "As irrelevant"
    ],
    "a": 0,
@@ -1247,7 +1247,7 @@
     "Provide PPE",
     "Train the worker",
     "Eliminate the hazard",
-    "Post a warning sign"
+    "Post a warning sign at the entrance"
    ],
    "a": 2,
    "why": "Higher levels give more reliable protection."
@@ -1271,7 +1271,7 @@
     "8.1.3",
     "6.2",
     "7.4",
-    "10.3"
+    "10.3 only"
    ],
    "a": 0,
    "why": "Clause 8.1.3 covers management of change."
@@ -1282,7 +1282,7 @@
    "o": [
     "A strength",
     "A nonconformity: the change was not assessed before it was made",
-    "An opportunity for improvement only",
+    "An opportunity for improvement only to be considered",
     "Nothing, it was assessed later"
    ],
    "a": 1,
@@ -1304,7 +1304,7 @@
    "part": 3,
    "q": "Which question tests the rescue arrangements for work at height?",
    "o": [
-    "Do you have a harness, and has it been inspected within the last six months?",
+    "Do you have a harness, and has it been inspected within the last six months? yes or no",
     "Who signed the permit?",
     "How tall is the building?",
     "If someone is hanging in a harness now, how long to bring them down, with which equipment and who?"
@@ -1365,7 +1365,7 @@
    "q": "What does 9.1.2 require?",
    "o": [
     "Evaluating fulfilment of legal and other requirements and retaining evidence of the results",
-    "Obtaining a written opinion on compliance from a lawyer once every year",
+    "Obtaining a written opinion on compliance from a lawyer once every year and filing it",
     "Legal training for all workers",
     "A list of laws only"
    ],
@@ -1391,7 +1391,7 @@
     "Only financial results",
     "Only supplier prices",
     "Results of consultation and participation of workers",
-    "Only customer complaints"
+    "Only customer complaints about service"
    ],
    "a": 2,
    "why": "Clause 9.3 lists worker consultation and participation as an input."
@@ -1400,7 +1400,7 @@
    "part": 3,
    "q": "An incident report states \"worker was careless\". What is missing for 10.2?",
    "o": [
-    "A longer narrative that describes the worker's actions in more detail",
+    "A longer narrative that describes the worker's actions in more detail than others",
     "A signature of the worker",
     "A photograph",
     "Root cause analysis with worker participation and action by the hierarchy of controls"
@@ -1437,7 +1437,7 @@
    "q": "What determines how often a process is audited in the programme?",
    "o": [
     "Alphabetical order",
-    "The wish of the department head",
+    "The wish of the department head or manager",
     "Number of employees",
     "Risk, changes, process results and earlier audits"
    ],
@@ -1472,7 +1472,7 @@
    "part": 4,
    "q": "Which indicator measures programme effectiveness?",
    "o": [
-    "Number of checklists",
+    "Number of checklists completed",
     "Pages in the report",
     "Share of findings closed on time",
     "Number of meetings"
@@ -1546,7 +1546,7 @@
    "o": [
     "The plan may change as new information emerges",
     "The plan cannot change",
-    "It can change only after the report",
+    "It can change only after the report is issued",
     "It can change without notice"
    ],
    "a": 0,
@@ -1593,7 +1593,7 @@
    "q": "How should an observation be recorded?",
    "o": [
     "As facts without evaluation: what, where, when",
-    "As a general impression",
+    "As a general impression of the site",
     "Using evaluative words",
     "As colleagues' opinions"
    ],
@@ -1604,7 +1604,7 @@
    "part": 5,
    "q": "What should an auditor do on finding an immediate danger to people?",
    "o": [
-    "Wait for the closing meeting",
+    "Wait for the closing meeting to raise it",
     "Report immediately to the team leader and audit client",
     "Ignore it",
     "Fix it personally"
@@ -1628,7 +1628,7 @@
    "part": 5,
    "q": "Which evidence is weakest?",
    "o": [
-    "A record with number and date",
+    "A record with number and date in the file",
     "Something personally seen",
     "System data",
     "\"People say it is usually untidy here\""
@@ -1652,7 +1652,7 @@
    "part": 5,
    "q": "What is an opportunity for improvement?",
    "o": [
-    "A failure to meet a requirement",
+    "A failure to meet a requirement set by a client",
     "The requirement is met, but results could be better",
     "A price recommendation",
     "A remark about a person"
@@ -1664,7 +1664,7 @@
    "part": 5,
    "q": "What if the auditee disagrees with a finding?",
    "o": [
-    "Withdraw the finding so that the relationship with the auditee is not harmed",
+    "Withdraw the finding so that the relationship with the auditee is not harmed in future",
     "Ignore it",
     "Review the evidence together and, if disagreement remains, record it in the report",
     "Hide it from management"
@@ -1700,7 +1700,7 @@
    "part": 6,
    "q": "Which action is stronger?",
    "o": [
-    "Hold a talk with the employee",
+    "Hold a talk with the employee about care",
     "Change the receiving form by adding a mandatory field",
     "Remind everyone",
     "Tighten control without rules"
@@ -1737,7 +1737,7 @@
    "q": "Which wording is more neutral?",
    "o": [
     "How is the decision to check a certificate made?",
-    "Why did you not check the certificate?",
+    "Why did you not check the certificate? last year",
     "You broke the procedure",
     "Your fault is obvious"
    ],
@@ -1751,7 +1751,7 @@
     "Mandatory accreditation",
     "An explicit ICT competence criterion",
     "A ban on remote audits",
-    "No more auditor evaluation"
+    "No more auditor evaluation is needed"
    ],
    "a": 1,
    "why": "The auditor judges the reliability of remote evidence."
@@ -1772,7 +1772,7 @@
    "part": 6,
    "q": "How should an auditor approach climate issues in the context of an OH&S audit?",
    "o": [
-    "Judge whether the organisation's conclusion about climate change is correct",
+    "Judge whether the organisation's conclusion about climate change is correct on the science",
     "Ignore climate because it is outside OH&S",
     "Require net-zero targets",
     "Check that the organization considered climate as a possible relevant issue and recorded the conclusion"

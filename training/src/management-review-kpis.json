@@ -1206,7 +1206,7 @@
    "o": [
     "Predicts the future",
     "Reports a result after it has happened",
-    "Measures only suppliers",
+    "Measures only suppliers and nothing else",
     "Replaces the audit"
    ],
    "a": 1,
@@ -1255,7 +1255,7 @@
     "Always help",
     "Hide the important ones",
     "Reduce data",
-    "Are required by ISO"
+    "Are required by ISO in every case"
    ],
    "a": 1,
    "why": "Focus on a manageable set."
@@ -1267,7 +1267,7 @@
     "Always new",
     "Uncontrolled",
     "Suitable and calibrated or verified",
-    "Owned by customers"
+    "Owned by customers alone, never staff"
    ],
    "a": 2,
    "why": "Clause 7.1.5 covers monitoring and measuring resources."
@@ -1276,7 +1276,7 @@
    "part": 2,
    "q": "KPIs should be derived from:",
    "o": [
-    "Whatever data is easiest",
+    "Whatever data is easiest to collect",
     "Competitors only",
     "The auditor's choice",
     "Objectives, risks and process needs"
@@ -1348,7 +1348,7 @@
    "part": 2,
    "q": "Who should own a KPI?",
    "o": [
-    "A person with no authority",
+    "A person with no authority over resources",
     "A person who can influence the result",
     "An external consultant",
     "The customer"
@@ -1360,7 +1360,7 @@
    "part": 3,
    "q": "Which clause requires analysis and evaluation of data?",
    "o": [
-    "4.3",
+    "4.3 only",
     "5.2",
     "9.1.3",
     "6.3"
@@ -1374,7 +1374,7 @@
    "o": [
     "Time zones",
     "Salary levels",
-    "Supplier addresses",
+    "Supplier addresses and contacts",
     "Largest causes first"
    ],
    "a": 3,
@@ -1387,7 +1387,7 @@
     "Several periods, not a single point",
     "A single day only",
     "Only the best month",
-    "Only the worst month"
+    "Only the worst month of the year"
    ],
    "a": 0,
    "why": "Trends need more than one point."
@@ -1396,7 +1396,7 @@
    "part": 3,
    "q": "A chart should include:",
    "o": [
-    "Only colours",
+    "Only colours and a logo",
     "Title, units and target",
     "Nothing",
     "A joke"
@@ -1409,7 +1409,7 @@
    "q": "Which practice damages trust in data?",
    "o": [
     "Showing underlying numbers",
-    "Using the same method over time",
+    "Using the same method over time each year",
     "Adjusting numbers to look better",
     "Admitting missing data"
    ],
@@ -1446,7 +1446,7 @@
    "o": [
     "By the auditor",
     "By top management at planned intervals",
-    "Only by the quality manager alone",
+    "Only by the quality manager alone and no one else",
     "Never"
    ],
    "a": 1,
@@ -1468,7 +1468,7 @@
    "part": 4,
    "q": "Which is an output of management review?",
    "o": [
-    "A new colour for the logo",
+    "A new colour for the logo each year",
     "The auditor's name",
     "A holiday calendar",
     "Decisions on resource needs"
@@ -1507,7 +1507,7 @@
     "Supplier birthdays",
     "Supplier logos",
     "Performance of external providers",
-    "Supplier names only"
+    "Supplier names only and addresses"
    ],
    "a": 2,
    "why": "Provider performance is listed in 9.3.2."
@@ -1518,7 +1518,7 @@
    "o": [
     "Favourite lunch",
     "Public holidays",
-    "Fuel prices only",
+    "Fuel prices only and nothing else",
     "Adequacy of resources"
    ],
    "a": 3,
@@ -1577,7 +1577,7 @@
    "q": "Minutes should record:",
    "o": [
     "Decisions, actions and resources",
-    "Only the lunch menu",
+    "Only the lunch menu and travel plans",
     "Nothing",
     "Only names"
    ],
@@ -1626,7 +1626,7 @@
    "o": [
     "Time is needed for decisions",
     "They are illegal",
-    "They cost nothing",
+    "They cost nothing to collect at all",
     "They are required"
    ],
    "a": 0,
@@ -1639,7 +1639,7 @@
     "Memory only",
     "An action log with owners and dates",
     "Ignoring them",
-    "Waiting for the next audit"
+    "Waiting for the next audit before acting"
    ],
    "a": 1,
    "why": "A log gives visibility."
@@ -1649,7 +1649,7 @@
    "q": "A common problem is:",
    "o": [
     "Regular reviews",
-    "Top management involved",
+    "Top management involved at any stage",
     "A review held only before the audit",
     "Clear decisions"
    ],
@@ -1675,7 +1675,7 @@
     "Results or context show a need",
     "Never",
     "Only in January",
-    "Only in the audit"
+    "Only in the audit week itself"
    ],
    "a": 0,
    "why": "Review exists to improve the system."
@@ -1708,7 +1708,7 @@
    "part": 6,
    "q": "The purpose of management review is:",
    "o": [
-    "To identify employees whose mistakes caused the problems of the year",
+    "To identify employees whose mistakes caused the problems of the year by name",
     "To avoid audits",
     "To reduce training",
     "To keep the QMS suitable, adequate, effective and aligned with strategy"

@@ -1063,7 +1063,7 @@
     "A corroded light that falls by itself",
     "A clamp knocked off a pipe by a load being lifted",
     "A bolt that rusts through and drops",
-    "A sign whose bracket fails from fatigue"
+    "A sign whose bracket fails from fatigue over many months"
    ],
    "a": 1,
    "why": "A dynamic dropped object falls because a force acts on it, such as an impact from a load."
@@ -1096,7 +1096,7 @@
    "part": 1,
    "q": "What does UK Work at Height Regulations 2005 Reg. 10(1) require first?",
    "o": [
-    "Issue head protection to every person who may pass below the work area",
+    "Issue head protection to every person who may pass below the work area at all times",
     "Prevent, so far as reasonably practicable, the fall of any material or object",
     "Install debris nets on all structures",
     "Carry out a quarterly survey"
@@ -1181,7 +1181,7 @@
    "q": "Which item is a typical survey finding?",
    "o": [
     "A closed tool bag",
-    "A correctly torqued flange",
+    "A correctly torqued flange on a structure",
     "A light fitting without a safety wire",
     "A barricaded drop zone"
    ],
@@ -1193,7 +1193,7 @@
    "q": "What two inputs does a DROPS-type consequence calculator use?",
    "o": [
     "Wind speed and temperature",
-    "Number of workers and shift length",
+    "Number of workers and shift length on the task",
     "Mass of the object and the fall height",
     "Object colour and material"
    ],
@@ -1218,7 +1218,7 @@
    "o": [
     "Who could be below or passing by during the task?",
     "What brand of tools will be used?",
-    "How old is the scaffold supervisor?",
+    "How old is the scaffold supervisor? on the day",
     "Which canteen will the crew use?"
    ],
    "a": 0,
@@ -1471,7 +1471,7 @@
     "Tool tethers",
     "Containers",
     "Debris netting and barricades",
-    "Anchor attachments"
+    "Anchor attachments at height"
    ],
    "a": 2,
    "why": "The standard excludes netting, barricades and toe boards."
@@ -1529,7 +1529,7 @@
    "q": "What must you never do during a lift?",
    "o": [
     "Use tag lines",
-    "Check the load for loose items",
+    "Check the load for loose items once landed",
     "Plan the lift route",
     "Stand or walk under the suspended load"
    ],
@@ -1564,7 +1564,7 @@
    "part": 5,
    "q": "Two crews need to work at different levels of the same structure. What is the preferred approach?",
    "o": [
-    "Let both crews work at the same time and rely on hard hats below",
+    "Let both crews work at the same time and rely on hard hats below for protection",
     "Ask the lower crew to look up often",
     "Re-schedule or separate them physically, coordinated through the permit system",
     "Speed up the upper crew"
@@ -1601,7 +1601,7 @@
    "q": "After a severe storm, what should happen?",
    "o": [
     "An inspection for loosened or damaged items at height",
-    "Nothing until the next scheduled survey",
+    "Nothing until the next scheduled survey of the structure",
     "Only a check of the canteen",
     "Remove all hard hats"
    ],
@@ -1612,7 +1612,7 @@
    "part": 6,
    "q": "A small washer falls from a platform and hits nobody. What is the right response?",
    "o": [
-    "Ignore it; nobody was hurt",
+    "Ignore it; nobody was hurt and carry on",
     "Report it and find out why it fell",
     "Hide it to avoid paperwork",
     "Wait for a second event"
@@ -1638,7 +1638,7 @@
    "o": [
     "Shout and continue",
     "Stop the work above until the zone is clear",
-    "Note it for the weekly report",
+    "Note it for the weekly report to the client",
     "Move the barrier further in"
    ],
    "a": 1,

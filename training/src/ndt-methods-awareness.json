@@ -1279,7 +1279,7 @@
    "part": 1,
    "q": "Acceptance criteria for NDT come from:",
    "o": [
-    "The operator's feeling",
+    "The operator's feeling on the day",
     "The cleaner",
     "The standard, code or contract",
     "Random choice"
@@ -1292,7 +1292,7 @@
    "q": "PT detects:",
    "o": [
     "Internal porosity",
-    "Deep lack of fusion",
+    "Deep lack of fusion in thick welds",
     "Radiation leaks",
     "Surface-breaking defects"
    ],
@@ -1327,7 +1327,7 @@
    "part": 2,
    "q": "A typical PT error is:",
    "o": [
-    "Perfect cleaning",
+    "Perfect cleaning before testing",
     "Correct dwell",
     "Poor cleaning that blocks defects",
     "Good lighting"
@@ -1353,7 +1353,7 @@
    "o": [
     "UV-A light in a darkened area",
     "No light",
-    "Infrared only",
+    "Infrared only cameras only",
     "A mirror"
    ],
    "a": 0,
@@ -1387,7 +1387,7 @@
    "part": 3,
    "q": "MT detects:",
    "o": [
-    "Deep internal defects only",
+    "Deep internal defects only in thick parts",
     "Colour changes",
     "Temperature",
     "Surface and near-surface defects"
@@ -1423,7 +1423,7 @@
    "part": 3,
    "q": "A risk with prods is:",
    "o": [
-    "Magnetic paint",
+    "Magnetic paint and a yoke",
     "Water damage",
     "Arc burns at the contact points",
     "Noise only"
@@ -1435,7 +1435,7 @@
    "part": 3,
    "q": "Non-relevant MT indications:",
    "o": [
-    "Can be ignored always",
+    "Can be ignored always by the client",
     "Are always cracks",
     "Are never recorded",
     "Must be assessed and explained"
@@ -1462,7 +1462,7 @@
     "X-rays",
     "High-frequency sound",
     "Dye",
-    "Magnetic field"
+    "Magnetic field on the surface"
    ],
    "a": 1,
    "why": "Ultrasound is the basis of UT."
@@ -1485,7 +1485,7 @@
    "o": [
     "Cools the weld",
     "Paints the surface",
-    "Magnetizes the part",
+    "Magnetizes the part before testing",
     "Transmits sound between probe and part"
    ],
    "a": 3,
@@ -1497,7 +1497,7 @@
    "o": [
     "Reference blocks",
     "A random plate",
-    "The probe cable",
+    "The probe cable on its own",
     "A screwdriver"
    ],
    "a": 0,
@@ -1580,7 +1580,7 @@
    "q": "Basic ways to reduce radiation dose:",
    "o": [
     "Food, drink and rest",
-    "Light, colour and sound",
+    "Light, colour and sound only",
     "Cost, price and tax",
     "Time, distance and shielding"
    ],
@@ -1603,7 +1603,7 @@
    "part": 5,
    "q": "Digital radiography uses:",
    "o": [
-    "Magnets",
+    "Magnets and iron powder",
     "Detectors instead of film",
     "Dyes",
     "Sound"
@@ -1615,7 +1615,7 @@
    "part": 5,
    "q": "If a radiograph has poor quality, the reviewer should:",
    "o": [
-    "Accept it",
+    "Accept it without comment",
     "Ignore it",
     "Request a re-shoot",
     "Delete it"
@@ -1627,7 +1627,7 @@
    "part": 5,
    "q": "RT is more sensitive to:",
    "o": [
-    "Only coating thickness",
+    "Only coating thickness on the surface",
     "Surface colour",
     "Hardness",
     "Volumetric defects such as porosity"
@@ -1663,7 +1663,7 @@
    "part": 6,
    "q": "The extent of NDT for a project is normally set by:",
    "o": [
-    "The operator's mood",
+    "The operator's mood during the test",
     "The courier",
     "The specification, contract or ITP",
     "The cleaner"
@@ -1688,7 +1688,7 @@
    "q": "After a repair the weld should be:",
    "o": [
     "Retested by the required method",
-    "Left untested",
+    "Left untested in the store",
     "Painted only",
     "Ignored"
    ],

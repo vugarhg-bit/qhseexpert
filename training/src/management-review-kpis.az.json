@@ -1193,7 +1193,7 @@
    "q": "9.1.1-ci bənd təşkilatdan nəyi müəyyən etməyi tələb edir?",
    "o": [
     "Nəyi, necə və nə vaxt izləmək, ölçmək, təhlil və qiymətləndirmək",
-    "Yalnız hər monitorinqin xərcini və ona ayrılan büdcəni",
+    "Yalnız hər monitorinqin xərcini və ona ayrılan büdcəni bir illik",
     "Yalnız auditorun kim olduğunu",
     "Yalnız işçilərin sayını"
    ],
@@ -1206,7 +1206,7 @@
    "o": [
     "Gələcəyi proqnozlaşdırır",
     "Nəticəni baş verdikdən sonra bildirir",
-    "Yalnız təchizatçıları ölçür",
+    "Yalnız təchizatçıları ölçür və başqa heç nəyi",
     "Auditi əvəz edir"
    ],
    "a": 1,
@@ -1276,7 +1276,7 @@
    "part": 2,
    "q": "KPI-lar nədən çıxarılmalıdır?",
    "o": [
-    "Ən asan məlumatlardan",
+    "Ən asan məlumatlardan səylə toplananlardan",
     "Yalnız rəqiblərdən",
     "Auditorun seçimindən",
     "Məqsəd, risk və proses ehtiyaclarından"
@@ -1300,7 +1300,7 @@
    "part": 2,
    "q": "Hansı proses KPI-na nümunədir?",
    "o": [
-    "Stulların sayı",
+    "Stulların sayı iclas otağında",
     "İlk dəfə qəbul faizi",
     "Direktorun adı",
     "Binanın rəngi"
@@ -1348,7 +1348,7 @@
    "part": 2,
    "q": "KPI-a kim cavabdeh olmalıdır?",
    "o": [
-    "Səlahiyyəti olmayan şəxs",
+    "Səlahiyyəti olmayan şəxs qərar qəbul etməlidir",
     "Nəticəyə təsir edə bilən şəxs",
     "Xarici məsləhətçi",
     "Müştəri"
@@ -1360,7 +1360,7 @@
    "part": 3,
    "q": "Hansı bənd məlumatın təhlili və qiymətləndirilməsini tələb edir?",
    "o": [
-    "4.3",
+    "4.3 yalnız",
     "5.2",
     "9.1.3",
     "6.3"
@@ -1374,7 +1374,7 @@
    "o": [
     "Saat qurşaqlarını",
     "Maaş səviyyələrini",
-    "Təchizatçı ünvanlarını",
+    "Təchizatçı ünvanlarını və əlaqələrini",
     "Əvvəlcə ən böyük səbəbləri"
    ],
    "a": 3,
@@ -1386,7 +1386,7 @@
    "o": [
     "Bir nöqtəyə yox, bir neçə dövrə",
     "Yalnız bir günə",
-    "Yalnız ən yaxşı aya",
+    "Yalnız ən yaxşı aya keçən il üzrə",
     "Yalnız ən pis aya"
    ],
    "a": 0,
@@ -1396,7 +1396,7 @@
    "part": 3,
    "q": "Qrafikdə nə olmalıdır?",
    "o": [
-    "Yalnız rənglər",
+    "Yalnız rənglər və emblemlər",
     "Başlıq, vahidlər və hədəf",
     "Heç nə",
     "Lətifə"
@@ -1411,7 +1411,7 @@
     "Əsas rəqəmləri göstərmək",
     "Zamanla eyni üsuldan istifadə",
     "Yaxşı görünsün deyə rəqəmləri düzəltmək",
-    "Məlumat çatışmazlığını etiraf etmək"
+    "Məlumat çatışmazlığını etiraf etmək bildiyini açıq demək"
    ],
    "a": 2,
    "why": "Dürüst məlumat vacibdir."
@@ -1456,7 +1456,7 @@
    "part": 4,
    "q": "9.3.2-də birinci giriş hansıdır?",
    "o": [
-    "İşçilərin ad günləri",
+    "İşçilərin ad günləri və bayramlar",
     "Qiymət siyahısı",
     "Əvvəlki təhlillərdən tədbirlərin statusu",
     "Hava"
@@ -1468,7 +1468,7 @@
    "part": 4,
    "q": "Rəhbərlik təhlilinin çıxışı hansıdır?",
    "o": [
-    "Loqonun yeni rəngi",
+    "Loqonun yeni rəngi hesabat üçün",
     "Auditorun adı",
     "Məzuniyyət təqvimi",
     "Resurs ehtiyaclarına dair qərarlar"
@@ -1481,7 +1481,7 @@
    "q": "Rəhbərlik təhlili nəyi nəzərə almalıdır?",
    "o": [
     "Xarici və daxili məsələlərdəki dəyişiklikləri",
-    "Yalnız daxili dedi-qodunu",
+    "Yalnız daxili dedi-qodunu xarici məlumatsız",
     "Yalnız qiymətləri",
     "Heç bir xarici şeyi"
    ],
@@ -1494,7 +1494,7 @@
    "o": [
     "Məhv edilməli",
     "Sənədləşdirilmiş məlumat kimi saxlanmalı",
-    "Heç vaxt qeyd edilməməli",
+    "Heç vaxt qeyd edilməməli və saxlanmamalı",
     "Yalnız şifahi olmalı"
    ],
    "a": 1,
@@ -1504,7 +1504,7 @@
    "part": 4,
    "q": "Təchizatçılara aid giriş hansıdır?",
    "o": [
-    "Təchizatçıların ad günləri",
+    "Təchizatçıların ad günləri və ünvanları",
     "Təchizatçı loqoları",
     "Xarici provayderlərin performansı",
     "Yalnız təchizatçı adları"
@@ -1565,7 +1565,7 @@
    "q": "Protokoldakı yaxşı tədbirdə nə var?",
    "o": [
     "Yalnız mövzu",
-    "Müddət yoxdur",
+    "Müddət yoxdur qoyulmur və yazılmır",
     "Yalnız şöbə",
     "Konkret nəticə, məsul və müddət"
    ],
@@ -1577,7 +1577,7 @@
    "q": "Protokolda nə qeyd olunmalıdır?",
    "o": [
     "Qərarlar, tədbirlər və resurslar",
-    "Yalnız nahar menyusu",
+    "Yalnız nahar menyusu və səfər planları",
     "Heç nə",
     "Yalnız adlar"
    ],
@@ -1590,7 +1590,7 @@
    "o": [
     "Təhlil birdəfəlik ləğv edilir",
     "Ali rəhbərlik həqiqətən iştirak edirsə, uzaqdan qoşula bilər",
-    "Olmayan şəxs təsdiq edə bilmədiyi üçün protokol yazılmır",
+    "Olmayan şəxs təsdiq edə bilmədiyi üçün protokol yazılmır dedikləri qərarları",
     "Heç kimə deyilmir"
    ],
    "a": 1,
@@ -1613,7 +1613,7 @@
    "q": "Hansı gündəlik maddəsi təhlilə aiddir?",
    "o": [
     "Lotereya",
-    "Ziyafət planı",
+    "Ziyafət planı bütün şöbə üçün",
     "Lətifə raundu",
     "Müştəri rəyi və məqsədlər"
    ],
@@ -1626,7 +1626,7 @@
    "o": [
     "Vaxt qərarlar üçün lazımdır",
     "Onlar qanunsuzdur",
-    "Onlar heç nəyə başa gəlmir",
+    "Onlar heç nəyə başa gəlmir məlumat toplananda",
     "Onlar məcburidir"
    ],
    "a": 0,
@@ -1649,7 +1649,7 @@
    "q": "Tipik problem hansıdır?",
    "o": [
     "Müntəzəm təhlillər",
-    "Cəlb olunmuş ali rəhbərlik",
+    "Cəlb olunmuş ali rəhbərlik istənilən mərhələdə",
     "Yalnız auditdən əvvəl keçirilən təhlil",
     "Aydın qərarlar"
    ],
@@ -1696,7 +1696,7 @@
    "part": 6,
    "q": "KİS təhlilini biznes iclası ilə birləşdirmək olarmı?",
    "o": [
-    "Xeyr, standart yalnız KMS üçün ayrıca iclas tələb edir",
+    "Xeyr, standart yalnız KMS üçün ayrıca iclas tələb edir lazımdır",
     "Yalnız cümə günləri",
     "Bəli, bütün tələb olunan girişlər əhatə olunur və qeydlər aparılırsa",
     "Yalnız auditorlarla"

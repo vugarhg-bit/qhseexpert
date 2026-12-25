@@ -1164,7 +1164,7 @@
    "part": 1,
    "q": "Which of these is work at height?",
    "o": [
-    "Working at a desk on the second floor",
+    "Working at a desk on the second floor in an office",
     "Standing next to an unprotected excavation edge",
     "Walking on a level corridor",
     "Driving a forklift on the ground"
@@ -1201,7 +1201,7 @@
    "q": "Which regulation topic requires collective protection to be chosen before personal protection?",
    "o": [
     "Selection of work equipment",
-    "Fragile surfaces",
+    "Fragile surfaces on the roof",
     "Falling objects",
     "Inspection"
    ],
@@ -1239,7 +1239,7 @@
     "4.1",
     "6.1.2",
     "9.3",
-    "10.2"
+    "10.2 only"
    ],
    "a": 1,
    "why": "Clause 6.1.2 covers hazard identification and assessment of risks."
@@ -1249,7 +1249,7 @@
    "q": "When national law, the client standard and company procedure differ, which applies?",
    "o": [
     "The cheapest one",
-    "The company procedure only",
+    "The company procedure only on the day",
     "The most stringent requirement",
     "The oldest document"
    ],
@@ -1297,7 +1297,7 @@
    "q": "Which is collective protection?",
    "o": [
     "Full body harness",
-    "Self-retracting lifeline",
+    "Self-retracting lifeline of any length",
     "Guardrail around a platform",
     "Work restraint lanyard"
    ],
@@ -1321,7 +1321,7 @@
    "q": "Fall arrest equipment belongs to which level of the hierarchy?",
    "o": [
     "Avoid",
-    "Prevent",
+    "Prevent the fall",
     "Minimise",
     "None"
    ],
@@ -1430,7 +1430,7 @@
    "o": [
     "Metal expands",
     "Fatigue and dehydration reduce attention",
-    "Harnesses lose their strength",
+    "Harnesses lose their strength after one year",
     "Wind always increases"
    ],
    "a": 1,
@@ -1454,7 +1454,7 @@
    "o": [
     "1 out for every 2 up",
     "1 out for every 4 up (about 75°)",
-    "Vertical against the wall",
+    "Vertical against the wall for stability",
     "45°"
    ],
    "a": 1,
@@ -1464,7 +1464,7 @@
    "part": 3,
    "q": "A ladder reaches a landing 4 m high. How far should its base be from the wall?",
    "o": [
-    "0.5 m",
+    "0.5 m or more",
     "About 1 m",
     "2 m",
     "4 m"
@@ -1515,7 +1515,7 @@
     "Use it carefully",
     "Repair it with tape",
     "Remove it from use and tag it",
-    "Use it only for short tasks"
+    "Use it only for short tasks on any floor"
    ],
    "a": 2,
    "why": "Damaged ladders must be withdrawn immediately."
@@ -1560,7 +1560,7 @@
    "part": 3,
    "q": "In the UK, how often must a scaffold be inspected as a minimum?",
    "o": [
-    "At intervals of thirty days, and again when the scaffold is dismantled",
+    "At intervals of thirty days, and again when the scaffold is dismantled on site",
     "At intervals not exceeding 7 days, and after events affecting stability",
     "Only before first use",
     "Once a year"
@@ -1608,7 +1608,7 @@
    "part": 3,
    "q": "Why must a trained ground person be present when a MEWP is used?",
    "o": [
-    "To hold the base steady while the operator raises and lowers the platform",
+    "To hold the base steady while the operator raises and lowers the platform at all times",
     "To operate the emergency lowering controls if the operator is incapacitated or trapped",
     "To count materials",
     "To check the weather forecast"
@@ -1670,7 +1670,7 @@
    "o": [
     "Side D-rings",
     "Dorsal (back) D-ring",
-    "Shoulder strap",
+    "Shoulder strap on one side only",
     "Leg strap"
    ],
    "a": 1,
@@ -1743,7 +1743,7 @@
     "It needs no inspection",
     "Shorter free fall and less clearance",
     "It replaces the harness",
-    "It can be used as a lifting sling"
+    "It can be used as a lifting sling in an emergency"
    ],
    "a": 1,
    "why": "SRLs lock quickly and limit free fall distance."
@@ -1779,7 +1779,7 @@
     "The user, every time before use",
     "The manufacturer only",
     "Nobody",
-    "The client once a year"
+    "The client once a year on a visit"
    ],
    "a": 0,
    "why": "Users check equipment before each use; competent persons do detailed inspections."
@@ -1812,7 +1812,7 @@
    "part": 5,
    "q": "How should a floor opening be protected?",
    "o": [
-    "With a loose scaffold board laid across it and a colleague warning others",
+    "With a loose scaffold board laid across it and a colleague warning others nearby",
     "With a secured, marked cover able to take the expected load, or guardrails",
     "With warning tape only",
     "It needs no protection if small"
@@ -1826,7 +1826,7 @@
    "o": [
     "As safe to walk on",
     "As fragile unless confirmed otherwise",
-    "As safe along the fixings",
+    "As safe along the fixings of the sheets",
     "As safe in dry weather"
    ],
    "a": 1,
@@ -1839,7 +1839,7 @@
     "Exclusion zones and toe boards",
     "Faster work",
     "Dark clothing",
-    "Leaving tools on the edge"
+    "Leaving tools on the edge for the next shift"
    ],
    "a": 0,
    "why": "Combine toe boards, tool tethering, nets and exclusion zones."
@@ -1862,7 +1862,7 @@
    "o": [
     "Move it and replace it later",
     "Leave it; ask the supervisor and get a permit with alternative protection",
-    "Lift it for a few minutes while a colleague stands nearby to warn people",
+    "Lift it for a few minutes while a colleague stands nearby to warn people away",
     "Stand on the edge"
    ],
    "a": 1,
@@ -1922,7 +1922,7 @@
    "o": [
     "Weather forecast",
     "Training and competence records",
-    "Material delivery note",
+    "Material delivery note for the boards",
     "Daily attendance sheet"
    ],
    "a": 1,
@@ -1935,7 +1935,7 @@
     "Rescue plan and drill records",
     "Purchase orders",
     "Timesheets",
-    "Drawings register"
+    "Drawings register of the project"
    ],
    "a": 0,
    "why": "Rescue plans and drills support ISO 45001 clause 8.2."

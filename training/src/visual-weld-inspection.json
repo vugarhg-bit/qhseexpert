@@ -1194,7 +1194,7 @@
     "A qualified QC inspector",
     "The welder who made it, as the only inspector",
     "A witness from the client",
-    "A qualified third-party inspector"
+    "A qualified third-party inspector from outside"
    ],
    "a": 1,
    "why": "Inspection should be independent of the person who produced the weld."
@@ -1230,7 +1230,7 @@
     "Qualification of NDT personnel",
     "Quality levels of welds",
     "Welding coordination",
-    "Quality management systems"
+    "Quality management systems in general"
    ],
    "a": 0,
    "why": "ISO 9712 sets requirements for qualification and certification of NDT personnel."
@@ -1326,7 +1326,7 @@
     "Porosity from loss of shielding",
     "Better penetration",
     "Less spatter",
-    "Faster cooling only"
+    "Faster cooling only of the root"
    ],
    "a": 0,
    "why": "Draughts disturb the shielding gas."
@@ -1350,7 +1350,7 @@
     "Unimportant",
     "Measured only after welding",
     "Limited by the WPS between runs",
-    "Set by the inspector's guess"
+    "Set by the inspector's guess on the day"
    ],
    "a": 2,
    "why": "Exceeding the limit can harm the properties of the joint."
@@ -1385,7 +1385,7 @@
    "o": [
     "Say nothing",
     "Stop the work and inform the coordinator",
-    "Let it continue and fix later",
+    "Let it continue and fix later if possible",
     "Take over welding"
    ],
    "a": 1,
@@ -1395,7 +1395,7 @@
    "part": 3,
    "q": "Records of hold points should be made:",
    "o": [
-    "At the end of the project",
+    "At the end of the project only",
     "Never",
     "At the time of the inspection",
     "Only if there is a defect"
@@ -1409,7 +1409,7 @@
    "o": [
     "Increase spatter",
     "Save time at any cost",
-    "Change the colour of the weld",
+    "Change the colour of the weld with paint",
     "Reduce distortion and residual stress"
    ],
    "a": 3,
@@ -1420,7 +1420,7 @@
    "q": "A hold point means:",
    "o": [
     "Work must not proceed until the inspector releases it",
-    "The inspector can attend if he wishes",
+    "The inspector can attend if he wishes after the work",
     "A break for lunch",
     "A point on the drawing"
    ],
@@ -1431,7 +1431,7 @@
    "part": 3,
    "q": "Before welding over a run with a visible defect:",
    "o": [
-    "Cover it with the next run",
+    "Cover it with the next run without a record",
     "Remove the defect, for example by grinding",
     "Paint it",
     "Ignore it"
@@ -1491,7 +1491,7 @@
    "part": 4,
    "q": "Which is a typical cause of porosity?",
    "o": [
-    "Too much preheat only",
+    "Too much preheat only of the joint",
     "Correct technique",
     "Moisture or loss of gas shield",
     "Clean joint"
@@ -1540,7 +1540,7 @@
    "q": "Why is excess weld metal an imperfection?",
    "o": [
     "It lowers the cost",
-    "It reduces strength to zero",
+    "It reduces strength to zero in every case",
     "It creates stress concentration at the toes",
     "It is always a crack"
    ],
@@ -1566,7 +1566,7 @@
     "The design or specification",
     "The welder",
     "The painter",
-    "The crane operator"
+    "The crane operator on the lift"
    ],
    "a": 0,
    "why": "The inspector applies the stated level and does not choose it."
@@ -1623,7 +1623,7 @@
    "part": 5,
    "q": "What does a witness point mean?",
    "o": [
-    "The inspector must never attend",
+    "The inspector must never attend the work",
     "The inspector is notified and may attend",
     "The work is cancelled",
     "The weld is accepted"

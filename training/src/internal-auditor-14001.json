@@ -1028,7 +1028,7 @@
    "part": 1,
    "q": "How does audit evidence differ from audit findings?",
    "o": [
-    "They are the same thing, and the two terms can be used in either order",
+    "They are the same thing, and the two terms can be used in either order without error",
     "Evidence is verifiable fact; findings are the result of comparing it with the criteria",
     "Findings are collected before the audit, evidence after",
     "Evidence is the auditor's opinion"
@@ -1065,7 +1065,7 @@
    "q": "An audit of a supplier carried out by its customer is called a:",
    "o": [
     "Second-party audit",
-    "First-party audit",
+    "First-party audit only",
     "Third-party audit",
     "Combined audit"
    ],
@@ -1091,7 +1091,7 @@
     "The workshop is a mess",
     "Employees are irresponsible",
     "Three of five checked receiving records have no QC signature",
-    "All records are completed incorrectly"
+    "All records are completed incorrectly by the department"
    ],
    "a": 2,
    "why": "A finding must rest on a fact, evidence and scale."
@@ -1124,7 +1124,7 @@
    "part": 1,
    "q": "Why is independence harder to ensure in a small organization?",
    "o": [
-    "The standard forbids internal audit",
+    "The standard forbids internal audit by its own staff",
     "One person often holds several roles",
     "There are no documents",
     "There are no customers"
@@ -1136,7 +1136,7 @@
    "part": 2,
    "q": "What does ISO 14001 require regarding emission limits?",
    "o": [
-    "It sets fixed emission limits that apply to every industrial sector",
+    "It sets fixed emission limits that apply to every industrial sector of all sizes",
     "It sets no limits; the organization must meet the limits that come from law and permits",
     "It sets limits only for waste",
     "It leaves emissions outside the EMS"
@@ -1148,7 +1148,7 @@
    "part": 2,
    "q": "Which environmental conditions does the context analysis in ISO 14001:2026 cover according to ISO?",
    "o": [
-    "Only the price and availability of energy that the organisation buys",
+    "Only the price and availability of energy that the organisation buys each year",
     "Only the legal form of the company",
     "Pollution, resource availability, climate change, biodiversity and ecosystem health",
     "Only customer complaints"
@@ -1173,7 +1173,7 @@
    "q": "The aspect register has no criteria for significance. Which clause applies?",
    "o": [
     "6.1.2",
-    "4.3",
+    "4.3 only",
     "7.4",
     "9.3"
    ],
@@ -1232,7 +1232,7 @@
    "part": 2,
    "q": "What is the best way to verify that the legal register is kept current?",
    "o": [
-    "Check that the register carries a manager's signature and a recent date",
+    "Check that the register carries a manager's signature and a recent date on it",
     "Compare a recent legal change with the register update and the actions taken",
     "Count the pages",
     "Ask whether the manager is satisfied"
@@ -1256,7 +1256,7 @@
    "part": 3,
    "q": "How do you audit clause 8 most effectively?",
    "o": [
-    "Read all procedures in the office",
+    "Read all procedures in the office before any visit",
     "Interview only top management",
     "Check only the list of documents",
     "Follow one significant aspect through its route on site"
@@ -1352,7 +1352,7 @@
    "part": 3,
    "q": "What must the organization retain as evidence of compliance evaluation?",
    "o": [
-    "Only a statement that it complies",
+    "Only a statement that it complies with no records",
     "Nothing, it is optional",
     "Only the legal text",
     "Documented information on the results of the evaluation"
@@ -1379,7 +1379,7 @@
     "External auditors only",
     "Documented audit programme and documented audit objectives",
     "A yearly audit of all clauses",
-    "A single audit report for several years"
+    "A single audit report for several years of operation"
    ],
    "a": 1,
    "why": "ISO reports that internal audit requirements now include programmes and objectives."
@@ -1388,7 +1388,7 @@
    "part": 3,
    "q": "Which is a typical weak output of a management review?",
    "o": [
-    "Decisions with owners and dates",
+    "Decisions with owners and dates for actions",
     "Conclusions on suitability",
     "A list of topics without decisions or actions",
     "Actions on missed objectives"
@@ -1400,7 +1400,7 @@
    "part": 3,
    "q": "A pH meter used for the wastewater log has no calibration record. Which clause applies?",
    "o": [
-    "6.2",
+    "6.2 only",
     "8.2",
     "5.1",
     "9.1.1"
@@ -1426,7 +1426,7 @@
    "o": [
     "Who is to blame, and how large is the fine?",
     "Was the root cause found, and was effectiveness reviewed?",
-    "Which auditor was on duty, and what was the date?",
+    "Which auditor was on duty, and what was the date? of the shift",
     "Is the standard wrong, and is the audit finished?"
    ],
    "a": 1,
@@ -1437,7 +1437,7 @@
    "q": "What determines how often a process is audited in the programme?",
    "o": [
     "Alphabetical order",
-    "The wish of the department head",
+    "The wish of the department head or manager",
     "Number of employees",
     "Risk, changes, process results and earlier audits"
    ],
@@ -1472,7 +1472,7 @@
    "part": 4,
    "q": "Which indicator measures programme effectiveness?",
    "o": [
-    "Number of checklists",
+    "Number of checklists completed",
     "Pages in the report",
     "Share of findings closed on time",
     "Number of meetings"
@@ -1546,7 +1546,7 @@
    "o": [
     "The plan may change as new information emerges",
     "The plan cannot change",
-    "It can change only after the report",
+    "It can change only after the report is issued",
     "It can change without notice"
    ],
    "a": 0,
@@ -1628,7 +1628,7 @@
    "part": 5,
    "q": "Which evidence is weakest?",
    "o": [
-    "A record with number and date",
+    "A record with number and date in the file",
     "Something personally seen",
     "System data",
     "\"People say it is usually untidy here\""
@@ -1652,7 +1652,7 @@
    "part": 5,
    "q": "What is an opportunity for improvement?",
    "o": [
-    "A failure to meet a requirement",
+    "A failure to meet a requirement set by a client",
     "The requirement is met, but results could be better",
     "A price recommendation",
     "A remark about a person"
@@ -1664,7 +1664,7 @@
    "part": 5,
    "q": "What if the auditee disagrees with a finding?",
    "o": [
-    "Withdraw the finding so that the relationship with the auditee is not harmed",
+    "Withdraw the finding so that the relationship with the auditee is not harmed in future",
     "Ignore it",
     "Review the evidence together and, if disagreement remains, record it in the report",
     "Hide it from management"
@@ -1737,7 +1737,7 @@
    "q": "Which wording is more neutral?",
    "o": [
     "How is the decision to check a certificate made?",
-    "Why did you not check the certificate?",
+    "Why did you not check the certificate? last year",
     "You broke the procedure",
     "Your fault is obvious"
    ],
@@ -1751,7 +1751,7 @@
     "Mandatory accreditation",
     "An explicit ICT competence criterion",
     "A ban on remote audits",
-    "No more auditor evaluation"
+    "No more auditor evaluation is needed"
    ],
    "a": 1,
    "why": "The auditor judges the reliability of remote evidence."
@@ -1772,7 +1772,7 @@
    "part": 6,
    "q": "How should an auditor approach climate issues in ISO 14001:2026?",
    "o": [
-    "Judge whether the organisation's conclusion about climate change is correct",
+    "Judge whether the organisation's conclusion about climate change is correct on the science",
     "Ignore climate because it is outside the EMS",
     "Require net-zero targets",
     "Check that climate issues were considered in context (4.1, 4.2) and the conclusion is recorded"

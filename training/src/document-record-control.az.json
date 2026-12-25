@@ -1224,7 +1224,7 @@
     "Sənədləşdirilmiş məlumat",
     "Keyfiyyət faylları",
     "Sübut kitabları",
-    "Təlimat kitabçaları"
+    "Təlimat kitabçaları keçən il üzrə"
    ],
    "a": 0,
    "why": "Standart hər ikisi üçün «sənədləşdirilmiş məlumat» terminini işlədir."
@@ -1293,7 +1293,7 @@
    "part": 1,
    "q": "Sənədlərə pis nəzarətin riski hansıdır?",
    "o": [
-    "Yoxlanacaq sənəd az olduğu üçün auditlər tez bitir",
+    "Yoxlanacaq sənəd az olduğu üçün auditlər tez bitir auditorlar da az sual verir",
     "Həmişəlik aşağı xərclər",
     "İşçilər köhnəlmiş təlimatlardan istifadə edir və səhvləri təkrarlayır",
     "Daha yaxşı izlənilmə"
@@ -1319,7 +1319,7 @@
    "o": [
     "Ad, nömrə, redaksiya və tarix",
     "Yalnız ad",
-    "Yalnız müəllifin adı",
+    "Yalnız müəllifin adı üz qabığında",
     "Loqo"
    ],
    "a": 0,
@@ -1329,7 +1329,7 @@
    "part": 2,
    "q": "İş təlimatı əsasən nə üçündür?",
    "o": [
-    "Şirkət strategiyasını müəyyən etmək",
+    "Şirkət strategiyasını müəyyən etmək beş illik müddətə",
     "Tapşırığın addım-addım təsvirini vermək",
     "Audit proqramını sadalamaq",
     "Qeydləri əvəz etmək"
@@ -1353,7 +1353,7 @@
    "part": 2,
    "q": "Yaxşı prosedur necə yazılır?",
    "o": [
-    "Mübahisə edilə bilməsin deyə rəsmi hüquqi dildə",
+    "Mübahisə edilə bilməsin deyə rəsmi hüquqi dildə yazılmalıdır",
     "Məsuliyyətlər olmadan",
     "Yalnız kənar məsləhətçilər tərəfindən",
     "Sadə dildə, iş ardıcıllığı ilə, rolların göstərilməsi ilə"
@@ -1368,7 +1368,7 @@
     "Nömrələr unikal və vahid olsun deyə",
     "İstifadəçiləri çaşdırmaq üçün",
     "Kağıza qənaət üçün",
-    "Auditorlar kodları sevdiyi üçün"
+    "Auditorlar kodları sevdiyi üçün və sənəd şifrlərini"
    ],
    "a": 0,
    "why": "Qayda təkrarlanma və qarışıqlığın qarşısını alır."
@@ -1380,7 +1380,7 @@
     "Prosedur şablonu",
     "İmzalanmış kalibrləmə sertifikatı",
     "İş təlimatı",
-    "Keyfiyyət siyasəti"
+    "Keyfiyyət siyasəti haqqında bəyanat"
    ],
    "a": 1,
    "why": "Sertifikatlar nəticələri göstərir və qeyd kimi saxlanılır."
@@ -1437,7 +1437,7 @@
    "part": 3,
    "q": "Müvəqqəti dəyişiklik necə olmalıdır?",
    "o": [
-    "Hər kəs tərəfindən əl ilə yazılmış",
+    "Hər kəs tərəfindən əl ilə yazılmış sexin özündə",
     "Sənədləşdirilməmiş",
     "İcazəli, tarixli və müddətlə məhdud",
     "Defolt olaraq daimi"
@@ -1462,7 +1462,7 @@
    "q": "Sənəd dəyişdikdə işçilər niyə öyrədilməlidir?",
    "o": [
     "Yeni tələbləri tətbiq etsinlər deyə",
-    "Vaxt doldurmaq üçün",
+    "Vaxt doldurmaq üçün səfər zamanı",
     "Yalnız auditor üçün",
     "Lazım deyil"
    ],
@@ -1498,7 +1498,7 @@
    "q": "Elektron əsas sənədi kim redaktə edə bilməlidir?",
    "o": [
     "Hamı",
-    "Qonaqlar",
+    "Qonaqlar və sahəyə gələnlər",
     "Heç kim",
     "Yalnız icazəli sahiblər"
    ],
@@ -1512,7 +1512,7 @@
     "Müəyyən edilmiş və idarə olunan",
     "Nəzərə alınmayan",
     "Şəxsi qovluqlarda saxlanılan",
-    "Yalnız ildə bir dəfə yenilənən"
+    "Yalnız ildə bir dəfə yenilənən və çap edilən"
    ],
    "a": 0,
    "why": "7.5.3.2-ci bənd xarici mənşəli sənədləri əhatə edir."
@@ -1536,7 +1536,7 @@
     "Hamı üçün bir parol",
     "Yalnız fləş kartda saxlama",
     "Yoxlanılmış bərpa ilə mütəmadi ehtiyat nüsxələr",
-    "Giriş jurnallarını söndürmək"
+    "Giriş jurnallarını söndürmək tamamilə"
    ],
    "a": 2,
    "why": "Ehtiyat nüsxələr itkidən qoruyur."
@@ -1545,7 +1545,7 @@
    "part": 4,
    "q": "Bulud alətləri üçün yaxşı təcrübə hansıdır?",
    "o": [
-    "Evdəki cihazlardan işləmək üçün şəxsi hesablardan istifadə edin",
+    "Evdəki cihazlardan işləmək üçün şəxsi hesablardan istifadə edin tövsiyə olunur",
     "Linkləri hər kəslə bölüşmək",
     "Versiya tarixçəsini söndürmək",
     "Rol əsaslı girişli şirkət tərəfindən təsdiq olunmuş alətlərdən istifadə"
@@ -1569,7 +1569,7 @@
    "part": 5,
    "q": "Qeyd adətən necə olmalıdır?",
    "o": [
-    "Günlər sonra yaddaşdan doldurulmalıdır",
+    "Günlər sonra yaddaşdan doldurulmalıdır və sonra təsdiqlənməlidir",
     "İş anında yaradılmalı və dəyişdirilməməlidir",
     "Sərbəst dəyişdirilməlidir",
     "Əvvəlcədən imzalanmalıdır"
@@ -1619,7 +1619,7 @@
    "o": [
     "Onları silmək üçün",
     "Qeydlərin tez tapıldığına əmin olmaq üçün",
-    "Printer təchizatçısını sevindirmək üçün",
+    "Printer təchizatçısını sevindirmək üçün və kağız satışı",
     "Auditlərdən yayınmaq üçün"
    ],
    "a": 1,
@@ -1632,7 +1632,7 @@
     "Açıq qutularda qalmalıdır",
     "Elan lövhəsinə asılmalıdır",
     "Təhlükəsiz şəkildə məhv edilməlidir",
-    "Şəxsi cihazlara köçürülməlidir"
+    "Şəxsi cihazlara köçürülməlidir və orada saxlanmalıdır"
    ],
    "a": 2,
    "why": "Təhlükəsiz məhv etmə məxfiliyi qoruyur."
@@ -1656,7 +1656,7 @@
     "Onlar uyğunluğu və izlənilməni təsdiq edir",
     "Onlar bəzəkdir",
     "Onlar məhsulu əvəz edir",
-    "Onlar həmişə pula qənaət edir"
+    "Onlar həmişə pula qənaət edir və saxlama yerinə də"
    ],
    "a": 0,
    "why": "Müştərilər qeydlərə sübut kimi arxalanır."
@@ -1715,7 +1715,7 @@
    "o": [
     "Oxunaqlı forma",
     "Çatışmayan imzalar və ya boş sahələr",
-    "Tapıla bilən fayl",
+    "Tapıla bilən fayl hər hansı köhnə fayl",
     "Saxlama qaydası"
    ],
    "a": 1,
@@ -1725,7 +1725,7 @@
    "part": 6,
    "q": "İstifadədə olan sənədlərə uyğun gəlməyən reyestr nəyi göstərir?",
    "o": [
-    "Şirkətin mükəmməl olduğunu",
+    "Şirkətin mükəmməl olduğunu auditora sübut edir",
     "Auditorun yanıldığını",
     "Sənəd idarəetmə sisteminin işləmədiyini",
     "Heç nə"

@@ -1298,7 +1298,7 @@
    "q": "A set of conditions that could cause harm, such as untrained people doing heavy manual handling, is called:",
    "o": [
     "An accident",
-    "A dangerous occurrence",
+    "A dangerous occurrence with injury",
     "A lost-time injury",
     "An undesired circumstance"
    ],
@@ -1491,7 +1491,7 @@
    "o": [
     "After the report is drafted",
     "All together in one meeting",
-    "Only if the injured person agrees",
+    "Only if the injured person agrees to them",
     "As soon as possible and separately"
    ],
    "a": 3,
@@ -1504,7 +1504,7 @@
     "\"Did you check the sling?\"",
     "\"Why did you ignore the procedure?\"",
     "\"Tell me what you saw when the load started to move.\"",
-    "\"You were standing under the load, weren't you?\""
+    "\"You were standing under the load, weren't you?\" as asked"
    ],
    "a": 2,
    "why": "Open questions let the witness describe events in their own words."
@@ -1516,7 +1516,7 @@
     "It is too long",
     "It assumes fault and makes the person defensive",
     "It is a closed question",
-    "It is not relevant to the investigation"
+    "It is not relevant to the investigation at all"
    ],
    "a": 1,
    "why": "Blame questions reduce openness and the quality of information."
@@ -1597,7 +1597,7 @@
    "part": 4,
    "q": "According to HSG245, the immediate cause is:",
    "o": [
-    "The management failing from which all causes spring",
+    "The management failing from which all causes spring and effects",
     "The cost of the event",
     "The most obvious reason why an adverse event happens",
     "The person who was injured"
@@ -1660,7 +1660,7 @@
     "Slip",
     "Violation",
     "Lapse",
-    "Mistake"
+    "Mistake by a person"
    ],
    "a": 1,
    "why": "A violation is a deliberate breach of a rule or procedure."
@@ -1755,7 +1755,7 @@
    "o": [
     "A bowtie",
     "An Ishikawa diagram",
-    "A Gantt chart",
+    "A Gantt chart of the repairs",
     "A fault tree"
    ],
    "a": 1,
@@ -1778,7 +1778,7 @@
    "q": "Barrier analysis asks, for each control, whether it was:",
    "o": [
     "Cheap, quick or popular",
-    "Written, signed or filed",
+    "Written, signed or filed by managers",
     "Old, new or replaced",
     "Missing, inadequate or not used"
    ],
@@ -1789,7 +1789,7 @@
    "part": 5,
    "q": "In a bowtie diagram, what is on the right-hand side of the top event?",
    "o": [
-    "Threats and preventive barriers",
+    "Threats and preventive barriers in place",
     "The root cause",
     "Consequences and recovery barriers",
     "The investigation team"
@@ -1826,7 +1826,7 @@
    "q": "Which tool uses AND/OR logic to analyse complex technical failures?",
    "o": [
     "5 Whys",
-    "Toolbox talk",
+    "Toolbox talk attendance",
     "Pareto chart",
     "Fault tree analysis"
    ],
@@ -1851,7 +1851,7 @@
    "o": [
     "Tested",
     "Timescaled",
-    "Targeted",
+    "Targeted at people",
     "Tracked"
    ],
    "a": 1,
@@ -1897,7 +1897,7 @@
    "part": 6,
    "q": "What should happen some time after actions are completed?",
    "o": [
-    "Delete the investigation file",
+    "Delete the investigation file afterwards",
     "Check that the actions were effective",
     "Repeat the investigation",
     "Remove the action owner"

@@ -1246,7 +1246,7 @@
    "o": [
     "An intended or specified use",
     "A document error",
-    "A management system audit",
+    "A management system audit each year",
     "A late delivery"
    ],
    "a": 0,
@@ -1295,7 +1295,7 @@
     "The specific requirement that is not met and the evidence",
     "The name of the person to blame",
     "The cost of the rework only",
-    "The planned completion date of the project"
+    "The planned completion date of the project as first planned"
    ],
    "a": 0,
    "why": "Without the requirement and evidence, the NCR cannot be assessed."
@@ -1367,7 +1367,7 @@
     "Install them and monitor",
     "Return them without any record",
     "Quarantine the valves and raise a supplier NCR",
-    "Change the drawing to match the valves"
+    "Change the drawing to match the valves on site"
    ],
    "a": 2,
    "why": "Contain and record supplier nonconformities."
@@ -1376,7 +1376,7 @@
    "part": 2,
    "q": "Why might the client need to be informed of an NCR?",
    "o": [
-    "Clients must approve every internal memo that the quality team writes",
+    "Clients must approve every internal memo that the quality team writes before issue",
     "The contract may require it, and nonconforming output may already be delivered",
     "ISO forbids internal NCRs",
     "To transfer responsibility for the fix"
@@ -1412,7 +1412,7 @@
    "part": 3,
    "q": "In ISO 9000, repair is action on a nonconforming product to:",
    "o": [
-    "Make it fully conform to requirements",
+    "Make it fully conform to requirements later on",
     "Destroy it",
     "Make it acceptable for the intended use",
     "Return it to the supplier"
@@ -1437,7 +1437,7 @@
    "q": "Permission to depart from requirements before a product is made is a:",
    "o": [
     "Deviation permit",
-    "Concession",
+    "Concession by the client",
     "Regrade",
     "Scrap note"
    ],
@@ -1487,7 +1487,7 @@
     "Verification of conformity to the requirements",
     "Immediate shipment",
     "A new contract",
-    "Removal of the NCR from the register"
+    "Removal of the NCR from the register at once"
    ],
    "a": 0,
    "why": "Clause 8.7.1 requires conformity to be verified after correction."
@@ -1520,7 +1520,7 @@
    "part": 4,
    "q": "What does ISO 9001 clause 10.2 first require when a nonconformity occurs?",
    "o": [
-    "Start a full internal audit of every process before doing anything else",
+    "Start a full internal audit of every process before doing anything else at all",
     "React: take action to control and correct it and deal with the consequences",
     "Inform the certification body",
     "Update the quality policy"
@@ -1604,7 +1604,7 @@
    "part": 4,
    "q": "In a fishbone diagram for a product defect, \"measurement\" covers causes such as:",
    "o": [
-    "Supplier delivery times",
+    "Supplier delivery times in the year",
     "Holiday rosters",
     "Inaccurate or uncalibrated gauges",
     "Office temperature only"
@@ -1640,7 +1640,7 @@
    "part": 5,
    "q": "Which shows a corrective action was effective, not just done?",
    "o": [
-    "A revised procedure that has been approved, signed and issued to the team",
+    "A revised procedure that has been approved, signed and issued to the team last week",
     "An attendance sheet from a briefing",
     "An email saying the action is complete",
     "No recurrence of the problem in follow-up inspections over an agreed period"
@@ -1653,7 +1653,7 @@
    "q": "When should the effectiveness check be defined?",
    "o": [
     "At project completion",
-    "Only if the client asks",
+    "Only if the client asks in writing for it",
     "When the corrective action is written",
     "After the NCR is closed"
    ],
@@ -1666,7 +1666,7 @@
    "o": [
     "Publish all NCRs on its website",
     "Review the effectiveness of any corrective action taken",
-    "Report every NCR to the certification body",
+    "Report every NCR to the certification body without delay",
     "Close NCRs within 7 days"
    ],
    "a": 1,
@@ -1784,7 +1784,7 @@
    "part": 6,
    "q": "Which indicator shows whether corrective actions are working over time?",
    "o": [
-    "Number of pages in the quality manual",
+    "Number of pages in the quality manual as issued",
     "Number of inspectors employed",
     "Number of meetings held",
     "Repeat rate of NCRs with the same root cause"
@@ -1822,7 +1822,7 @@
    "o": [
     "Supplier evaluation and re-evaluation",
     "Setting staff salaries",
-    "Designing the company logo",
+    "Designing the company logo and its brochure",
     "Planning public holidays"
    ],
    "a": 0,

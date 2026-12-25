@@ -1079,7 +1079,7 @@
    "part": 1,
    "q": "Which of these is an indirect (secondary) injury from electricity?",
    "o": [
-    "An electrical burn at the contact point",
+    "An electrical burn at the contact point of the current",
     "Ventricular fibrillation",
     "A fall from a ladder after a small shock",
     "Respiratory paralysis"
@@ -1094,7 +1094,7 @@
     "The current heats the skin",
     "The current makes muscles contract",
     "The victim is too frightened",
-    "The conductor becomes magnetic"
+    "The conductor becomes magnetic for a short time"
    ],
    "a": 1,
    "why": "Current causes muscle contraction, the 'can't let go' effect."
@@ -1128,7 +1128,7 @@
    "q": "What is the best control against arc flash?",
    "o": [
     "Standing to one side",
-    "Wearing cotton overalls",
+    "Wearing cotton overalls with long sleeves",
     "Working on equipment that is dead",
     "Working quickly"
    ],
@@ -1176,7 +1176,7 @@
    "q": "Under EAWR regulation 16, a person doing electrical work must be…",
    "o": [
     "over 25 years old",
-    "a licensed engineer in every case",
+    "a licensed engineer in every case from the client",
     "competent, or under suitable supervision",
     "a member of a trade union"
    ],
@@ -1202,7 +1202,7 @@
     "By touching the outlet",
     "By pressing its test button",
     "By looking at its colour",
-    "It does not need checking"
+    "It does not need checking before each use"
    ],
    "a": 1,
    "why": "HSE: test the RCD before use by operating the test button."
@@ -1213,7 +1213,7 @@
    "o": [
     "It reduces the likelihood of injury, but a shock can still be serious or fatal",
     "It makes electric shock impossible",
-    "It removes the need for user checks and formal inspection of portable tools",
+    "It removes the need for user checks and formal inspection of portable tools for them",
     "It may be bypassed if it trips often"
    ],
    "a": 0,
@@ -1463,7 +1463,7 @@
    "part": 4,
    "q": "Where should isolation points be located, according to IOGP Report 577?",
    "o": [
-    "As far from the work as possible",
+    "As far from the work as possible itself",
     "As close to the work site as possible",
     "Only in the main substation",
     "Anywhere convenient"
@@ -1499,7 +1499,7 @@
    "part": 5,
    "q": "In group lockout, what protection must each worker have?",
    "o": [
-    "Less than with a personal lock",
+    "Less than with a personal lock on the same point",
     "Only the supervisor's lock",
     "None, if a permit exists",
     "Equivalent to their own personal lock"
@@ -1523,7 +1523,7 @@
    "part": 5,
    "q": "At a shift change, how is continuity of protection kept?",
    "o": [
-    "Off-going worker removes lock, then oncoming worker fits one",
+    "Off-going worker removes lock, then oncoming worker fits one later",
     "Oncoming worker fits a lock before the off-going worker removes theirs",
     "No locks during handover",
     "The supervisor holds all keys"
@@ -1548,7 +1548,7 @@
    "q": "Who normally removes a personal lock?",
    "o": [
     "The supervisor",
-    "Any electrician",
+    "Any electrician on the same shift",
     "The night shift",
     "The person who applied it"
    ],
@@ -1559,7 +1559,7 @@
    "part": 5,
    "q": "Which is part of the exception procedure for removing an absent worker's lock?",
    "o": [
-    "Cut the lock at once so that production can restart without any further delay",
+    "Cut the lock at once so that production can restart without any further delay asking anyone",
     "Ask a colleague to sign for him",
     "Verify the worker is not on site and make all reasonable efforts to contact them",
     "Leave a note on the panel only"

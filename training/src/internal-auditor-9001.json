@@ -1025,7 +1025,7 @@
    "part": 1,
    "q": "How does audit evidence differ from audit findings?",
    "o": [
-    "They are the same thing, and the two terms can be used in either order",
+    "They are the same thing, and the two terms can be used in either order without error",
     "Evidence is verifiable fact; findings are the result of comparing it with the criteria",
     "Findings are collected before the audit, evidence after",
     "Evidence is the auditor's opinion"
@@ -1062,7 +1062,7 @@
    "q": "An audit of a supplier carried out by its customer is called a:",
    "o": [
     "Second-party audit",
-    "First-party audit",
+    "First-party audit only",
     "Third-party audit",
     "Combined audit"
    ],
@@ -1121,7 +1121,7 @@
    "part": 1,
    "q": "Why is independence harder to ensure in a small organization?",
    "o": [
-    "The standard forbids internal audit",
+    "The standard forbids internal audit by its own staff",
     "One person often holds several roles",
     "There are no documents",
     "There are no customers"
@@ -1133,7 +1133,7 @@
    "part": 2,
    "q": "Which wording requires a document or record to exist?",
    "o": [
-    "\"The organization shall determine\"",
+    "\"The organization shall determine\" as written",
     "\"The organization shall ensure\"",
     "\"... shall be available as documented information\"",
     "\"The organization shall plan\""
@@ -1172,7 +1172,7 @@
     "Whether they can recite the text",
     "Whether workers understand how the policy relates to their work",
     "Whether there is a poster in the workshop",
-    "Whether everyone signed a familiarization sheet"
+    "Whether everyone signed a familiarization sheet last year"
    ],
    "a": 1,
    "why": "The standard requires understanding, not memorization."
@@ -1184,7 +1184,7 @@
     "The objective is too simple",
     "The director approved the objective",
     "No measurable indicator and no plan to achieve them",
-    "The objective is recorded in a table"
+    "The objective is recorded in a table on a wall"
    ],
    "a": 2,
    "why": "Each objective needs a plan: what, who, resources, deadline, evaluation."
@@ -1195,7 +1195,7 @@
    "o": [
     "Calibrate it and carry on",
     "Remove the entry from the log",
-    "Nothing if the instrument is now correct",
+    "Nothing if the instrument is now correct as before",
     "Assess the effect on previously released product"
    ],
    "a": 3,
@@ -1207,7 +1207,7 @@
    "o": [
     "A nonconformity in control of documented information",
     "Good practice",
-    "Only an opportunity for improvement",
+    "Only an opportunity for improvement in the report",
     "Conformity"
    ],
    "a": 0,
@@ -1229,7 +1229,7 @@
    "part": 2,
    "q": "ISO 9001:2026 gives particular attention to:",
    "o": [
-    "Production control only",
+    "Production control only and packing",
     "Paper procedures",
     "Quality culture and ethical behaviour",
     "The number of auditors"
@@ -1241,7 +1241,7 @@
    "part": 3,
    "q": "What does \"follow the product\" mean when auditing clause 8?",
    "o": [
-    "Check only finished goods",
+    "Check only finished goods after shipment",
     "Check only the warehouse",
     "Follow the transport",
     "Trace one order from enquiry to shipment"
@@ -1337,7 +1337,7 @@
    "part": 3,
    "q": "A typical purchasing nonconformity is:",
    "o": [
-    "The supplier's price is lower than the price paid on the previous order",
+    "The supplier's price is lower than the price paid on the previous order for the same item",
     "The warehouse is clean",
     "The order is signed",
     "A purchase order lacks certificate requirements although they are needed"
@@ -1400,7 +1400,7 @@
     "Answers \"why\" and \"what to do\"",
     "Needs more tables",
     "Is done less often",
-    "Does not use indicators"
+    "Does not use indicators at all"
    ],
    "a": 0,
    "why": "Analysis leads to decisions."
@@ -1409,7 +1409,7 @@
    "part": 3,
    "q": "What does the standard require about corrective actions' effectiveness?",
    "o": [
-    "Only carry out the action",
+    "Only carry out the action on the item",
     "Review the effectiveness of the actions taken",
     "Only record the cause",
     "Only notify the customer"
@@ -1434,7 +1434,7 @@
    "q": "What determines how often a process is audited in the programme?",
    "o": [
     "Alphabetical order",
-    "The wish of the department head",
+    "The wish of the department head or manager",
     "Number of employees",
     "Risk, changes, process results and earlier audits"
    ],
@@ -1469,7 +1469,7 @@
    "part": 4,
    "q": "Which indicator measures programme effectiveness?",
    "o": [
-    "Number of checklists",
+    "Number of checklists completed",
     "Pages in the report",
     "Share of findings closed on time",
     "Number of meetings"
@@ -1543,7 +1543,7 @@
    "o": [
     "The plan may change as new information emerges",
     "The plan cannot change",
-    "It can change only after the report",
+    "It can change only after the report is issued",
     "It can change without notice"
    ],
    "a": 0,
@@ -1625,7 +1625,7 @@
    "part": 5,
    "q": "Which evidence is weakest?",
    "o": [
-    "A record with number and date",
+    "A record with number and date in the file",
     "Something personally seen",
     "System data",
     "\"People say it is usually untidy here\""
@@ -1649,7 +1649,7 @@
    "part": 5,
    "q": "What is an opportunity for improvement?",
    "o": [
-    "A failure to meet a requirement",
+    "A failure to meet a requirement set by a client",
     "The requirement is met, but results could be better",
     "A price recommendation",
     "A remark about a person"
@@ -1661,7 +1661,7 @@
    "part": 5,
    "q": "What if the auditee disagrees with a finding?",
    "o": [
-    "Withdraw the finding so that the relationship with the auditee is not harmed",
+    "Withdraw the finding so that the relationship with the auditee is not harmed in future",
     "Ignore it",
     "Review the evidence together and, if disagreement remains, record it in the report",
     "Hide it from management"
@@ -1734,7 +1734,7 @@
    "q": "Which wording is more neutral?",
    "o": [
     "How is the decision to check a certificate made?",
-    "Why did you not check the certificate?",
+    "Why did you not check the certificate? last year",
     "You broke the procedure",
     "Your fault is obvious"
    ],
@@ -1748,7 +1748,7 @@
     "Mandatory accreditation",
     "An explicit ICT competence criterion",
     "A ban on remote audits",
-    "No more auditor evaluation"
+    "No more auditor evaluation is needed"
    ],
    "a": 1,
    "why": "The auditor judges the reliability of remote evidence."
@@ -1769,7 +1769,7 @@
    "part": 6,
    "q": "How should an auditor approach climate issues in ISO 9001:2026?",
    "o": [
-    "Assess whether the organisation's conclusion about climate is scientifically right",
+    "Assess whether the organisation's conclusion about climate is scientifically right in all respects",
     "Ignore it",
     "Demand a net-zero target",
     "Check that the organization considered climate in its context and recorded the conclusion"

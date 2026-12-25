@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Apply content patches to training/src/*.json and inject slides and exam into the built pages in place.
 q-<lang>.txt:      '# slug' then 'N j new text'  (question N, wrong option j replaced)
+x-<lang>.txt:      '# slug' then 'N j + suffix'  (wrong option j lengthened, after q-<lang>.txt)
 s-<lang>.txt:      '# slug' then slide lines (inserted before the key-rules slide)
   K: title | heading::text | ...            cards
   T: title | col;col;col | a;b;c | ...      table
@@ -31,12 +32,16 @@ def main():
     problems = []
     for lang in ('en', 'ru', 'az'):
         Q, S = blocks(f'q-{lang}.txt'), blocks(f's-{lang}.txt')
+        for k, v in blocks(f'x-{lang}.txt').items(): Q[k] = Q.get(k, []) + v
         for slug in sorted(set(Q) | set(S)):
             src = ROOT / 'training' / 'src' / (slug + ('' if lang == 'en' else '.' + lang) + '.json')
             c = json.loads(src.read_text(encoding='utf-8'))
             for line in Q.get(slug, []):
                 n, j, text = line.split(' ', 2); n, j = int(n), int(j)
                 q = c['questions'][n]
+                if text.startswith('+'):          # lengthen a wrong option
+                    if j != q['a'] and not q['o'][j].endswith(text[1:]): q['o'][j] += text[1:]
+                    continue
                 if j == q['a'] or text.strip().lower() in [o.strip().lower() for o in q['o']] and q['o'][j] != text:
                     problems.append(f'{lang} {slug} q{n}: option {j} is the answer or a duplicate'); continue
                 q['o'][j] = text.strip()

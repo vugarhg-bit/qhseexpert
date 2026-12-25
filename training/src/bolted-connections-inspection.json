@@ -1159,7 +1159,7 @@
     "The invoice",
     "The method statement",
     "The brochure",
-    "The delivery note"
+    "The delivery note or invoice"
    ],
    "a": 1,
    "why": "The procedure defines the method."
@@ -1168,7 +1168,7 @@
    "part": 1,
    "q": "Mechanical properties of bolts are covered by:",
    "o": [
-    "ISO 9001",
+    "ISO 9001 only",
     "ISO 3834",
     "ISO 898-1",
     "ISO 8501"
@@ -1180,7 +1180,7 @@
    "part": 2,
    "q": "Common structural bolt property classes include:",
    "o": [
-    "1.1 and 2.2",
+    "1.1 and 2.2 only",
     "99.9 only",
     "0.5",
     "8.8 and 10.9"
@@ -1229,7 +1229,7 @@
    "q": "HRC bolts are tightened until:",
    "o": [
     "They squeak",
-    "They turn red",
+    "They turn red when fully tight",
     "They are hot",
     "The spline end shears off"
    ],
@@ -1254,7 +1254,7 @@
    "o": [
     "Only the price",
     "System and k-class data",
-    "Only the colour",
+    "Only the colour of the bolt heads",
     "Nothing"
    ],
    "a": 1,
@@ -1278,7 +1278,7 @@
    "o": [
     "Yes always",
     "Yes with petrol",
-    "It does not matter",
+    "It does not matter either way",
     "No, not without approval"
    ],
    "a": 3,
@@ -1289,7 +1289,7 @@
    "q": "Heavily rusted bolts should be:",
    "o": [
     "Not used for preloading",
-    "Used anyway",
+    "Used anyway as they are now",
     "Painted",
     "Mixed in"
    ],
@@ -1326,7 +1326,7 @@
    "o": [
     "Left on the beam",
     "Thrown away",
-    "Mixed with others",
+    "Mixed with others stock bolts",
     "Returned to proper storage"
    ],
    "a": 3,
@@ -1361,7 +1361,7 @@
    "q": "Holes should be:",
    "o": [
     "Enlarged freely",
-    "Drifted with a hammer",
+    "Drifted with a hammer into place",
     "Aligned without forcing",
     "Ignored"
    ],
@@ -1481,7 +1481,7 @@
    "q": "Tightening by feel is:",
    "o": [
     "Not acceptable as a method",
-    "Fine for all joints",
+    "Fine for all joints of this size",
     "The best method",
     "Required"
    ],
@@ -1590,7 +1590,7 @@
    "o": [
     "Opinion",
     "The method statement",
-    "Random values",
+    "Random values from a log",
     "Guess"
    ],
    "a": 1,
