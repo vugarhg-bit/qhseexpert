@@ -13,7 +13,7 @@
   if (!T) return;
   var esc = function(s){ return String(s).replace(/[&<>"]/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); };
 
-  var link = document.createElement("link"); link.rel = "stylesheet"; link.href = "/assets/course-live.css?v=3"; document.head.appendChild(link);
+  var link = document.createElement("link"); link.rel = "stylesheet"; link.href = "/assets/course-live.css?v=4"; document.head.appendChild(link);
 
   /* ---------- extra slides ---------- */
   function pair(x){ var p = x.split("::"); return [p[0].trim(), (p[1]||"").trim()]; }
@@ -66,6 +66,52 @@
     if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null;
     if (Math.abs(dx) > 60) document.getElementById(dx < 0 ? "next" : "prev").click();
   }, {passive:true});
+
+  /* ---------- phones: the whole slide on one screen ---------- */
+  var phone = window.matchMedia("(max-width:820px)"), waiting = false;
+  var ABOUT = {en:"About the course", az:"Kurs haqqında", ru:"О курсе"}[lang];
+  var intro = document.querySelector(".intro");
+  if (intro){
+    var about = document.createElement("button");
+    about.type = "button"; about.className = "about"; about.textContent = "ⓘ " + ABOUT; about.setAttribute("aria-expanded", "false");
+    about.onclick = function(){ about.setAttribute("aria-expanded", intro.classList.toggle("open")); fitPhone(); };
+    var h1 = intro.querySelector("h1"); h1.parentNode.insertBefore(about, h1.nextSibling);
+  }
+  function put(el, name, value){ el.style.setProperty(name, value, "important"); }
+  function fitPhone(){
+    var sec = canvas.querySelector("section");
+    ["height","overflow"].forEach(function(n){ stage.style.removeProperty(n); canvas.style.removeProperty(n); });
+    if (sec){ ["width","min-height","transform","transform-origin"].forEach(function(n){ sec.style.removeProperty(n); }); }
+    if (!sec || !phone.matches || !stage.clientWidth) return;
+    var W = stage.clientWidth, controls = stage.parentNode.querySelector(".controls"), bar = stage.parentNode.querySelector(".bar");
+    var below = controls.offsetHeight + bar.offsetHeight + 8;
+    var top = stage.getBoundingClientRect().top + window.pageYOffset;
+    var H = window.innerHeight - below - top;
+    if (intro && intro.classList.contains("open")) H = window.innerHeight - below; /* info is open: use a full screen once scrolled */
+    H = Math.max(280, H);
+    var measure = function(k){ put(sec, "width", (W / k) + "px"); put(sec, "min-height", "0"); return sec.offsetHeight; };
+    var k = 1;
+    if (measure(1) > H){
+      var lo = 0.35, hi = 1;
+      for (var i = 0; i < 9; i++){ var mid = (lo + hi) / 2; if (measure(mid) * mid <= H) lo = mid; else hi = mid; }
+      k = lo; measure(k);
+    }
+    put(sec, "min-height", (H / k) + "px");
+    put(sec, "transform-origin", "0 0"); put(sec, "transform", "scale(" + k + ")");
+    put(canvas, "height", H + "px"); put(canvas, "overflow", "hidden");
+    put(stage, "height", H + "px"); put(stage, "overflow", "hidden");
+  }
+  function refit(){ if (waiting) return; waiting = true; requestAnimationFrame(function(){ waiting = false; fitPhone(); }); }
+  new MutationObserver(refit).observe(canvas, {childList:true, subtree:true, characterData:true});
+  window.addEventListener("resize", refit);
+  window.addEventListener("load", refit);
+  canvas.addEventListener("load", refit, true);
+  link.addEventListener("load", refit);
+  if (document.fonts) document.fonts.ready.then(refit);
+  document.getElementById("tCourse").addEventListener("click", refit);
+  ["prev","next"].forEach(function(id){ document.getElementById(id).addEventListener("click", function(){
+    if (phone.matches && stage.getBoundingClientRect().top < 0) stage.scrollIntoView();
+  }); });
 
   /* ---------- insert the course's own slides between its parts ---------- */
   function insert(made){
