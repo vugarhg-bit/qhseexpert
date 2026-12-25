@@ -152,9 +152,3 @@ body:not([data-page=training]) #training .tfull,body[data-page=training] #traini
 
 /* Phones: the header is not sticky, so opening a section must not scroll it (and the home button) out of view */
 @media(max-width:900px){section[id],[data-pg]{scroll-margin-top:240px}}
-/* Phones: the section links open from the menu button, so the hero is visible on the first screen. */
-@media (max-width:700px){
-  html.js nav #navlinks{display:none!important}
-  html.js nav:has(.menu-btn[aria-expanded=true]) #navlinks{display:block!important;order:5;width:100%;flex-basis:100%}
-  html.js nav #navmore:not([hidden]){position:static!important;inset:auto!important;transform:none!important;width:100%!important;max-width:none!important;flex-basis:100%;order:6}
-}
