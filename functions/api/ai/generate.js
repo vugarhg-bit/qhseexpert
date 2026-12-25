@@ -195,13 +195,13 @@ export async function onRequestPost({ request, env }) {
     const writable = await supabase(base + "/rest/v1/rpc/ai_org_is_writable", token, env.SUPABASE_ANON_KEY, "POST", { org: orgId });
     if (writable !== true) return json({ error: "This organisation's workspace is read-only or its subscription is inactive. Update the subscription before generating documents." }, 402);
     let useClaude = planInfo.premium && !!env.ANTHROPIC_API_KEY; // switched off below when our library already covers the request
-    // Pro: a document built from the library is judged for quality and its weak parts are reworked.
+    // Gold: a document built from the library is always strengthened by Claude (owner's rule, 25.12.2026).
     const paid = useClaude;
     let quality = null;
     const polish = async (res, facts, master = null) => {
       repair(type, res.doc, { master, facts }); // every plan: the program puts right what it can
       if (!paid) return;
-      const r = await reviewLibraryDoc(env, { type, doc: res.doc, facts });
+      const r = await reviewLibraryDoc(env, { type, doc: res.doc, facts, upgrade: true });
       quality = { verdict: r.verdict, reasons: r.reasons, edits: r.edits };
       if (r.verdict === "improved") { res.doc = r.doc; res.model = "QHSE Expert library + Claude review"; }
     };
