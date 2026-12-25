@@ -123,7 +123,7 @@ function missingFields(type, intake) {
 }
 function safeText(v, max = 6000) { return str(v).slice(0, max); }
 export const AI_PLANS = {
-  free: { limit: 1, period: "lifetime", premium: false, label: "Free", engine: "QHSE Expert AI Agent" }, // one document of each kind per user // one document of each kind per user
+  free: { limit: 1, period: "lifetime", premium: false, label: "Free", engine: "QHSE Expert AI Agent" }, // one document of each kind per user
   standard: { limit: 20, period: "month", premium: false, label: "Pro", engine: "QHSE Expert AI Agent" }, // sold as "Pro"; the stored name stays
   premium: { limit: 50, period: "month", premium: false, label: "Premium", engine: "QHSE Expert AI Agent" },
   gold: { limit: 30, period: "month", premium: true, label: "Gold", engine: "QHSE Expert AI Gold \u00b7 advanced AI (Claude)" },
