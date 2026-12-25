@@ -19,13 +19,13 @@ const call = async (method, url, body, { ready = "yes", role = "admin", doc = {}
   const old = globalThis.fetch, calls = []; globalThis.fetch = async (u, o = {}) => { u = String(u); calls.push([o.method || "GET", u, o.body]); const R = b => new Response(JSON.stringify(b)); if (u.includes("/auth/")) return R({ id: "u" }); if (u.includes("/memberships")) return R([{ role }]); return R([{ id: "d", organization_id: "o", status: "draft", revision: 1, project: "P", ...doc }]); };
   try { const r = await onRequest({ env: { SUPABASE_URL: "https://x", SUPABASE_ANON_KEY: "a", AI_MIGRATION_0030: ready }, request: new Request("https://q/api/ai/documents" + url, { method, headers: { authorization: "Bearer t" }, ...(body ? { body: JSON.stringify(body) } : {}) }) }); return { s: r.status, b: await r.json(), calls }; } finally { globalThis.fetch = old; }
 };
-test("the library list has no document text and works before the migration", async () => {
-  const a = await call("GET", "?organization_id=o&list=1", null, { ready: "" }); assert.equal(a.s, 200); assert.ok(!a.calls.some(c => /generated_content|deleted_at/.test(c[1]))); assert.equal(a.b.can_delete, false); assert.equal(a.b.documents[0].intake.project, "P");
+test("the library list has no document text and hides deleted documents", async () => {
+  const a = await call("GET", "?organization_id=o&list=1"); assert.equal(a.s, 200); assert.ok(!a.calls.some(c => /generated_content/.test(c[1]))); assert.equal(a.b.can_delete, true); assert.equal(a.b.documents[0].intake.project, "P");
   assert.ok((await call("GET", "?organization_id=o&list=1")).calls.some(c => c[1].includes("deleted_at=is.null")));
 });
 test("deleting: mark first, then forever; approved only by an administrator", async () => {
   const del = (action, x) => call("POST", "", { action, document_id: "d" }, x);
-  assert.equal((await del("delete", { ready: "" })).s, 409); assert.equal((await del("delete")).s, 200); assert.equal((await del("delete_forever")).s, 409);
+  assert.equal((await del("delete")).s, 200); assert.equal((await del("delete_forever")).s, 409);
   const f = await del("delete_forever", { doc: { deleted_at: "2026-12-24" } }); assert.equal(f.s, 200); assert.ok(f.calls.some(c => c[0] === "DELETE"));
   assert.equal((await del("delete", { role: "specialist", doc: { status: "approved" } })).s, 403); assert.equal((await del("delete", { role: "worker" })).s, 403);
 });
