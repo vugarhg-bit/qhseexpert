@@ -57,7 +57,7 @@ ROWS = [
  # JS
  ('"Slide " + (cur + 1) + " of " + n', '"Слайд " + (cur + 1) + " из " + n', '"Slayd " + (cur + 1) + " / " + n'),
  ('"Last slide" : "Next →"', '"Последний слайд" : "Далее →"', '"Son slayd" : "Növbəti →"'),
- ('"Trainer notes: "', '"Заметки тренера: "', '"Təlimçi qeydləri: "'),
+ ('"Explanation\\n"', '"Пояснение\\n"', '"İzah\\n"'),
  ('"Start" : t.split', '"Начало" : t.split', '"Başlanğıc" : t.split'),
  ('" answered"', '" ответов"', '" cavablandırılıb"'),
  ('confirm(left + " question(s) unanswered. Submit anyway?")', 'confirm("Вопросов без ответа: " + left + ". Всё равно отправить?")', 'confirm("Cavabsız suallar: " + left + ". Yenə də göndərilsin?")'),

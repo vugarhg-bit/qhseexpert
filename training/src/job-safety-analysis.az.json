@@ -1,0 +1,1032 @@
+{
+ "slug": "job-safety-analysis",
+ "code": "QE-JSA-01",
+ "title": "İşin təhlükəsizlik təhlili (JSA)",
+ "subtitle": "İşi mərhələlərə bölün, təhlükələri tapın və işə başlamazdan əvvəl tədbirləri razılaşdırın; növbəqabağı təlimatlar",
+ "summary": "JSA nədir və nə vaxt tətbiq olunur, dörd əsas addım, təhlükə növləri və nəzarət tədbirlərinin iyerarxiyası, briqada ilə JSA aparılması, növbəqabağı təlimatlar, yenidən baxış və tipik səhvlər.",
+ "duration": "1 saat 05 dəq",
+ "status": "Approved",
+ "date": "2026-12-15",
+ "plan": {
+  "1": 4,
+  "2": 4,
+  "3": 4,
+  "4": 4,
+  "5": 4
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "İşin təhlükəsizlik təhlili (JSA)",
+   "sub": "İşi mərhələlərə bölün, təhlükələri tapın və işə başlamazdan əvvəl tədbirləri razılaşdırın; növbəqabağı təlimatlar",
+   "meta": "QHSE Expert · QE-JSA-01 kursu",
+   "notes": "Bu kursu müstəqil öyrənirsiniz. O, işi necə mərhələlərə bölməyi, hər mərhələdə insanlara nəyin zərər verə biləcəyini tapmağı və işdən əvvəl tədbirləri razılaşdırmağı göstərir. Hər slaydın altındakı izahı oxuyun.\n\nSonda 20 suallıq test var."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə bacaracaqsınız",
+   "items": [
+    "JSA-nın nə olduğunu və nə vaxt lazım olduğunu izah etmək",
+    "İşin təhlükə təhlilinin dörd əsas addımını yerinə yetirmək",
+    "Tipik təhlükələri müəyyən etmək və nəzarət iyerarxiyasına görə tədbir seçmək",
+    "İş briqadası ilə JSA aparmaq və briqadanı təlimatlandırmaq",
+    "Səmərəli növbəqabağı təlimat keçirmək və JSA-nı aktual saxlamaq"
+   ],
+   "notes": "Kursdan sonra təhlilin nə vaxt lazım olduğunu müəyyən edə, onun dörd addımını yerinə yetirə, güclü tədbirlər seçə və qısa təlimat keçirə biləcəksiniz."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "JSA nədir və nə vaxt tətbiq olunur",
+     "5 dəq"
+    ],
+    [
+     "2",
+     "Dörd addım",
+     "10 dəq"
+    ],
+    [
+     "3",
+     "Təhlükələr və nəzarət tədbirlərinin iyerarxiyası",
+     "10 dəq"
+    ],
+    [
+     "4",
+     "Sahədə briqada ilə birlikdə JSA",
+     "5 dəq"
+    ],
+    [
+     "5",
+     "Növbəqabağı təlimatlar, yenidən baxış və tipik səhvlər",
+     "5 dəq"
+    ],
+    [
+     "İmtahan",
+     "20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Kurs ideyadan üsula, sonra təhlükələr və tədbirlərə, sahədə komanda işinə və növbəqabağı təlimatlara keçir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — JSA nədir və nə vaxt tətbiq olunur",
+   "num": "01",
+   "notes": "Təhlilin nə olduğu və nə vaxt aparılmağa dəyər olduğu ilə başlayaq."
+  },
+  {
+   "id": "definition",
+   "layout": "statement",
+   "title": "İşin təhlükəsizlik təhlili — işdəki təhlükələri zərər verməzdən əvvəl tapmaq üsuludur",
+   "sub": "O, işçi, tapşırıq, alət və iş mühiti arasındakı əlaqəni nəzərdən keçirir və işin hər mərhələsi üçün tədbirlər müəyyən edir.",
+   "notes": "\"Bu iş təhlükəsizdirmi?\" sualı əvəzinə hər mərhələyə baxırsınız: kim nə edir, hansı alətlə, harada və nə səhv gedə bilər.\n\nMərhələ nümunəsi: \"nasos qapağını qaldırmaq\". Təhlükə: barmaqların kənarın altında qalması. Tədbir: iki nəfər, razılaşdırılmış tutma yerləri və hazır dayaqlar."
+  },
+  {
+   "id": "why-jsa",
+   "layout": "cards",
+   "title": "JSA nə üçün aparılır",
+   "cards": [
+    [
+     "Zərərin qarşısını almaq",
+     "Təhlükələr iş başlamazdan əvvəl tapılır və nəzarətə götürülür"
+    ],
+    [
+     "Ortaq anlayış",
+     "Briqada işin təhlükəsiz icra üsulunu razılaşdırır"
+    ],
+    [
+     "Daha yaxşı prosedurlar",
+     "Nəticələr üsulu və təlimi yaxşılaşdırır"
+    ],
+    [
+     "Sübut",
+     "Qeydlər təhlükələrin nəzərdən keçirildiyini və tədbirlərin razılaşdırıldığını göstərir"
+    ]
+   ],
+   "notes": "O, xəsarətin qarşısını alır, briqadaya vahid plan verir, prosedurları yaxşılaşdırır və qeyd saxlayır.\n\nYeni işçi yaxşı təhlildən işi bir neçə dəqiqəyə öyrənə bilər."
+  },
+  {
+   "id": "when",
+   "layout": "bullets",
+   "title": "JSA nə vaxt aparılır",
+   "items": [
+    "Xəsarət riski yüksək və ya ağır nəticəli işlər",
+    "Yeni, dəyişdirilmiş və ya nadir görülən işlər",
+    "Az qala qəza və ya hadisə baş vermiş işlər",
+    "Mürəkkəb və ya bir neçə komandanın iştirak etdiyi işlər",
+    "İş zamanı şərait dəyişdikdə"
+   ],
+   "notes": "Onu təhlükəli, yeni, dəyişmiş, nadir və ya mürəkkəb işlər üçün və hadisələrdən sonra tətbiq edin. Sadə gündəlik tapşırığa sürətli yoxlama kifayət edə bilər.\n\nBriqada \"biz bunu yüz dəfə etmişik\" deyirsə, amma şərait fərqlidirsə, təhlili yenidən aparın."
+  },
+  {
+   "id": "relationships",
+   "layout": "table",
+   "title": "JSA, risk qiymətləndirməsi və iş icazəsi",
+   "head": [
+    "Alət",
+    "Səviyyə",
+    "Məqsəd"
+   ],
+   "rows": [
+    [
+     "Risk qiymətləndirməsi",
+     "Fəaliyyət və ya sahə",
+     "Ümumi təhlükələr və tədbirlər, çox vaxt əvvəlcədən hazırlanır"
+    ],
+    [
+     "JSA",
+     "Konkret iş",
+     "Briqada üçün addım-addım təhlükələr və tədbirlər"
+    ],
+    [
+     "İş icazəsi",
+     "Yüksək riskli iş",
+     "İzolyasiya və yoxlamalarla rəsmi icazə"
+    ],
+    [
+     "Növbəqabağı təlimat",
+     "Günün işi",
+     "Qısa təlimat; briqadaya JSA-nı xatırladır"
+    ]
+   ],
+   "notes": "Üç alət müxtəlif səviyyələrdə işləyir: risk qiymətləndirməsi fəaliyyəti, təhlil konkret işi əhatə edir, iş icazəsi isə yüksək riskli işə icazə verir.\n\nİcazə təhlili əvəz etmir: o, işə icazə verir, hər mərhələni təsvir etmir."
+  },
+  {
+   "id": "who",
+   "layout": "cards",
+   "title": "Kim iştirak edir",
+   "cards": [
+    [
+     "Briqada",
+     "İşi görən adamlar onu ən yaxşı bilir"
+    ],
+    [
+     "İş rəhbəri",
+     "JSA-nı aparır və tədbirlərin yerində olmasını təmin edir"
+    ],
+    [
+     "SƏTƏM mütəxəssisi",
+     "Təhlükələr və standartlar üzrə məsləhət verir"
+    ],
+    [
+     "Təsirə məruz qalan digər şəxslər",
+     "Eyni sahədə işləyən qonşu komandalar və ya podratçılar"
+    ]
+   ],
+   "notes": "Briqada işi ən yaxşı bilir, ona görə mütləq iştirak etməlidir. Rəhbər aparır, təsirə məruz qalanlar da cəlb olunur.\n\nİlk sözü təhlükəyə ən yaxın olacaq şəxsə verin."
+  },
+  {
+   "id": "jsa-vs-hira",
+   "layout": "bullets",
+   "title": "JSA kağız işi deyil",
+   "items": [
+    "İşdən əvvəl, mümkün olduqda iş yerində aparılır",
+    "Real məlumatdan istifadə edir: cizgilər, prosedurlar, sahə şəraiti",
+    "Həqiqətən tətbiq olunan tədbirlərlə nəticələnir",
+    "İşi görən hər kəsə çatdırılır",
+    "Nəsə dəyişəndə yenidən baxılır"
+   ],
+   "notes": "Yaxşı təhlil iş yerində aparılır, real məlumata əsaslanır və yalnız yazı ilə deyil, görülən tədbirlərlə bitir.\n\nVərəq başqa sahəyə də yarayardısa, o, yəqin ki, həddən ümumidir."
+  },
+  {
+   "id": "benefits",
+   "layout": "cards",
+   "title": "Yaxşı JSA nə verir",
+   "cards": [
+    [
+     "Daha az gözlənilməzlik",
+     "Qeyri-adi şərait əvvəlcədən nəzərə alınır"
+    ],
+    [
+     "Aydın rollar",
+     "Kimin nə etdiyini və nə vaxt dayanmalı olduğunu hər kəs bilir"
+    ],
+    [
+     "Öyrənmə",
+     "Təcrübəli işçilər biliyini yenilərlə bölüşür"
+    ],
+    [
+     "Etimad",
+     "İşçilər öz fikrinin əhəmiyyətli olduğunu görür"
+    ]
+   ],
+   "notes": "Daha az gözlənilməzlik, aydın rollar, təcrübə mübadiləsi və etimad.\n\nMüzakirənin özü çox vaxt kağızdan dəyərlidir."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 1",
+   "q": "İş zamanı JSA-ya nə vaxt yenidən baxılmalı və ya o təkrar aparılmalıdır?",
+   "a": "Şərait, adamlar, avadanlıq və ya üsul dəyişəndə, yaxud hadisə və ya az qala qəzadan sonra.",
+   "notes": "Şərait, heyət, avadanlıq və ya üsul dəyişdikdə, həmçinin hadisə və ya təhlükəli vəziyyətdən sonra."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Dörd addım",
+   "num": "02",
+   "notes": "Üsul dörd addımdan ibarətdir. Onu bildiyiniz bir iş üzərində məşq edin."
+  },
+  {
+   "id": "four-steps",
+   "layout": "steps",
+   "title": "İşin təhlükə təhlilinin dörd əsas addımı",
+   "steps": [
+    [
+     "1. İşi seçin",
+     "Təhlil ediləcək işi seçin"
+    ],
+    [
+     "2. Mərhələlərə bölün",
+     "Mərhələləri ardıcıllıqla sadalayın"
+    ],
+    [
+     "3. Təhlükələri müəyyən edin",
+     "Hər mərhələdəki təhlükələri tapın"
+    ],
+    [
+     "4. Tədbirləri müəyyən edin",
+     "Hər təhlükəni aradan qaldırmaq və ya azaltmaq üçün tədbir seçin"
+    ]
+   ],
+   "notes": "Seçin, bölün, təhlükələri tapın, tədbir qoyun. Hər addım əvvəlkinə əsaslanır.\n\nİlk üçü problemi təsvir edir; yalnız dördüncü nəyisə dəyişir."
+  },
+  {
+   "id": "select",
+   "layout": "cards",
+   "title": "Addım 1 — İşin seçilməsi",
+   "cards": [
+    [
+     "Yüksək risk",
+     "Ağır xəsarət və ya ölüm ehtimalı olan işlər"
+    ],
+    [
+     "Dəyişiklik",
+     "Yeni iş və ya dəyişmiş üsul və avadanlıq"
+    ],
+    [
+     "Hadisə tarixçəsi",
+     "Xəsarət, az qala qəza və ya şikayət olmuş işlər"
+    ],
+    [
+     "Həddən böyük olmasın",
+     "Çox böyük işi ayrı tapşırıqlara bölün"
+    ]
+   ],
+   "notes": "Ciddi zərər verə bilən, yeni və ya artıq problem yaratmış işlərdən başlayın. Nəhəng işləri tapşırıqlara bölün.\n\nTəhlil gözləyən işlərin siyahısını aparın və əvvəlcə ən riskliləri edin."
+  },
+  {
+   "id": "breakdown",
+   "layout": "bullets",
+   "title": "Addım 2 — İşi mərhələlərə bölün",
+   "items": [
+    "Mərhələləri icra ardıcıllığı ilə yazın",
+    "Qısa hərəkət ifadələri işlədin: \"nasosu ayırmaq\", \"qapağı qaldırmaq\", \"boltları çıxarmaq\"",
+    "İşin görülməsini müşahidə edin və ya briqada ilə müzakirə edin",
+    "Nə həddən ümumi, nə də həddən təfərrüatlı",
+    "İşin fotoları və ya sxemi müzakirəyə kömək edir"
+   ],
+   "notes": "Qısa hərəkət ifadələrini ardıcıllıqla işlədin. Yeni həmkara izah edəcəyiniz qədər təfərrüat kifayətdir.\n\nHazırlıq və təmizləməni də daxil edin; orada çox xəsarət baş verir."
+  },
+  {
+   "id": "hazard-types",
+   "layout": "cards",
+   "title": "Addım 3 — Hər mərhələdə təhlükələri axtarın",
+   "cards": [
+    [
+     "Fiziki",
+     "Yıxılma, zərbə, sıxılma, səs-küy, istilik, elektrik, nəqliyyat"
+    ],
+    [
+     "Erqonomik",
+     "Ağır qaldırma, narahat duruşlar, təkrarlanan hərəkətlər"
+    ],
+    [
+     "Kimyəvi",
+     "Buxar, toz, yanar və ya aşındırıcı maddələr"
+    ],
+    [
+     "Mühit",
+     "Hava, qapalı məkan, zəif işıq, sürüşkən səthlər"
+    ]
+   ],
+   "notes": "Hər mərhələdə yalnız aşkar olanı deyil, bütün təhlükə qruplarını nəzərdən keçirin.\n\nİşin səhv getdiyini təsəvvür edin və zərərin hansı qrupa aid olduğunu soruşun."
+  },
+  {
+   "id": "questions",
+   "layout": "bullets",
+   "title": "Təhlükələri tapmaq üçün faydalı suallar",
+   "items": [
+    "İnsana nəsə dəyə bilər, yaxud o, nəyəsə çırpıla bilər?",
+    "O, əşyaların içində, üzərində və ya arasında ilişib sıxıla bilər?",
+    "Sürüşmək, büdrəmək və ya yıxılmaq, əşyaların aşağıdakı adamların üstünə düşməsi mümkündür?",
+    "Təhlükəli enerji mənbəyi varmı: elektrik, təzyiq, yığılmış enerji?",
+    "Kimyəvi maddə, istilik, səs-küy, toz və ya oksigen çatışmazlığı varmı?",
+    "Sahədəki başqa iş təhlükə yarada bilərmi?"
+   ],
+   "notes": "Suallar xatırlatmadır. Hər mərhələdə onları briqada ilə birlikdə ucadan soruşun.\n\nDaha birini əlavə edin: bu mərhələdə avadanlıq sıradan çıxsa, nə olar?"
+  },
+  {
+   "id": "controls",
+   "layout": "steps",
+   "title": "Addım 4 — Tədbirləri müəyyən edin",
+   "steps": [
+    [
+     "Aradan qaldırmaq",
+     "Təhlükəni aradan qaldırmaq və ya bu mərhələdən yan keçmək olarmı?"
+    ],
+    [
+     "Azaltmaq",
+     "Onun ehtimalını və ya ağırlığını azaltmaq olarmı?"
+    ],
+    [
+     "Qorumaq",
+     "Hansı qoruyucu, maneə, FMV və ya təlim lazımdır?"
+    ],
+    [
+     "Təyin etmək",
+     "Bunu kim, hansı vəsaitlə və hansı mərhələdən əvvəl edir?"
+    ]
+   ],
+   "notes": "Əvvəlcə təhlükəni aradan qaldırmağa, sonra azaltmağa, sonra qorumağa çalışın və hər tədbirə ad qoyun.\n\nYeni tədbirin başqa təhlükə yaratmadığını yoxlayın, məsələn çıxışı bağlayan maneə."
+  },
+  {
+   "id": "example",
+   "layout": "table",
+   "title": "Nümunə: konveyer qoruyucusunun dəyişdirilməsi (çıxarış)",
+   "head": [
+    "Mərhələ",
+    "Təhlükə",
+    "Tədbir"
+   ],
+   "rows": [
+    [
+     "Ayırmaq və kilidləmək",
+     "Gözlənilməz işə düşmə",
+     "Enerjini ayırmaq, kilid və birka asmaq, yoxlamaq"
+    ],
+    [
+     "Köhnə qoruyucunu çıxarmaq",
+     "İti kənarlar, çəki",
+     "Əlcək, iki nəfərlə qaldırma"
+    ],
+    [
+     "Yeni qoruyucunu quraşdırmaq",
+     "Sıxılma nöqtələri, düşən hissələr",
+     "Qoruyucunu dayaqlamaq, əlləri uzaq tutmaq"
+    ],
+    [
+     "Sınaq və bərpa",
+     "Hərəkət edən hissələr",
+     "Sahəni boşaltmaq, kilidləri prosedura üzrə açmaq"
+    ]
+   ],
+   "notes": "Nümunəni sətir-sətir oxuyun: hər mərhələnin öz təhlükəsi və yoxlanıla bilən tədbiri var.\n\nDiqqət edin: əvvəlcə izolyasiya gəlir — onsuz sonrakı mərhələlər təhlükəsiz deyil."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 2",
+   "q": "\"Texniki xidmət\" kimi həddən geniş təsvir niyə JSA üçün zəif əsasdır?",
+   "a": "O, ayrı mərhələləri və təhlükələri gizlədir. İşi konkret tapşırıqlara bölün, məsələn \"nasos kipləşdiricisini dəyişmək\".",
+   "notes": "\"Texniki xidmət\" mərhələləri gizlədir. Konkret tapşırığı adlandırın ki, təhlükələr görünsün."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Təhlükələr və nəzarət iyerarxiyası",
+   "num": "03",
+   "notes": "Tədbirlərin gücü çox fərqlidir. Bu hissə necə seçməyi göstərir."
+  },
+  {
+   "id": "hierarchy",
+   "layout": "table",
+   "title": "Nəzarət tədbirlərinin iyerarxiyası",
+   "head": [
+    "Səviyyə",
+    "Mənası",
+    "Nümunə"
+   ],
+   "rows": [
+    [
+     "Aradan qaldırma",
+     "Təhlükəni fiziki olaraq aradan qaldırmaq",
+     "İşi yer səviyyəsində görmək"
+    ],
+    [
+     "Əvəzetmə",
+     "Daha az təhlükəli olanla əvəz etmək",
+     "Su əsaslı təmizləyici işlətmək"
+    ],
+    [
+     "Mühəndis tədbirləri",
+     "İnsanları təhlükədən ayırmaq",
+     "Qoruyucular, havalandırma, maneələr"
+    ],
+    [
+     "İnzibati tədbirlər",
+     "İnsanların iş qaydasını dəyişmək",
+     "Prosedurlar, təlim, nişanlar, icazələr"
+    ],
+    [
+     "FMV",
+     "İşçini qoruyur; son müdafiə xətti",
+     "Əlcək, eynək, təhlükəsizlik kəməri"
+    ]
+   ],
+   "notes": "Siyahının yuxarısı təhlükəni hamı üçün aradan qaldırır; aşağısı hər kəsin düzgün davranışından asılıdır.\n\nSıxılma nöqtəsi üçün işi maşından uzaqlaşdırmaq insanlara \"ehtiyatlı olun\" deməkdən yaxşıdır."
+  },
+  {
+   "id": "ppe-not",
+   "layout": "cards",
+   "title": "FMV son müdafiə xəttidir",
+   "cards": [
+    [
+     "İnsanlardan asılıdır",
+     "Düzgün seçilməli, ölçüyə uyğunlaşdırılmalı, geyinilməli və saxlanmalıdır"
+    ],
+    [
+     "Bir nəfəri qoruyur",
+     "Sahədəki digərləri qorunmaya bilər"
+    ],
+    [
+     "Sıradan çıxa bilər",
+     "Sıradan çıxarsa, insanla təhlükə arasında heç nə qalmır"
+    ],
+    [
+     "Yenə də lazımdır",
+     "Qalıq risk qaldıqda daha yüksək tədbirlərlə birlikdə istifadə edin"
+    ]
+   ],
+   "notes": "Əlcək və dəbilqə vacibdir, amma yalnız geyəni qoruyur və sıradan çıxa bilər. Onları daha yaxşı tədbirlərə əlavə olaraq işlədin.\n\nKonkret növü yazın, məsələn sadəcə \"əlcək\" deyil, kəsilməyə davamlı əlcək."
+  },
+  {
+   "id": "energy",
+   "layout": "cards",
+   "title": "Enerji mənbələrini axtarın",
+   "cards": [
+    [
+     "Cazibə qüvvəsi",
+     "Adam və əşyaların düşməsi, asılı yüklər"
+    ],
+    [
+     "Elektrik",
+     "Gərginlik altındakı naqillər, yığılmış yük"
+    ],
+    [
+     "Mexaniki",
+     "Fırlanma, hərəkət, sıxılma nöqtələri"
+    ],
+    [
+     "Təzyiq və istilik",
+     "Təzyiq altındakı sistemlər, isti və ya soyuq səthlər"
+    ]
+   ],
+   "notes": "Yığılmış enerjini axtarın: hündürlük, elektrik, hərəkət, təzyiq və istilik. Enerjinin azad ola biləcəyi yerdə kimsə zərər görə bilər.\n\nHissə qırılsa və ya klapan açılsa, enerjinin hara gedəcəyini soruşun."
+  },
+  {
+   "id": "people",
+   "layout": "cards",
+   "title": "İnsan amili",
+   "cards": [
+    [
+     "Vaxt təzyiqi",
+     "Tələsmək qaydaları qısaltmağa aparır"
+    ],
+    [
+     "Yorğunluq və isti",
+     "Diqqəti və düzgün qərarı zəiflədir"
+    ],
+    [
+     "Təcrübəsizlik",
+     "Yeni adamlar və ya alətlər riski artırır"
+    ],
+    [
+     "Ünsiyyət",
+     "Dil, səs-küy və aydın olmayan göstərişlər"
+    ]
+   ],
+   "notes": "Yorğun, tələsən, yeni və ya anlamayan adamlar daha çox səhv edir. Bunu planlaşdırın.\n\nBu amillər olan yerdə fasilə, tərcümə və ya ikinci şəxs nəzərdə tutun."
+  },
+  {
+   "id": "risk-rating",
+   "layout": "steps",
+   "title": "Qalan riskin qiymətləndirilməsi",
+   "steps": [
+    [
+     "Ağırlıq",
+     "Xəsarət nə qədər ağır ola bilər?"
+    ],
+    [
+     "Ehtimal",
+     "Mövcud tədbirlərlə bunun ehtimalı nə qədərdir?"
+    ],
+    [
+     "Qiymətləndirmək",
+     "Onları şirkətinizin risk matrisində birləşdirin"
+    ],
+    [
+     "Qərar vermək",
+     "Risk hələ yüksəkdirsə: tədbir əlavə edin və ya işə başlamayın"
+    ]
+   ],
+   "notes": "Tədbirlərdən sonra zərərin nə qədər ağır və ehtimallı qaldığını soruşun. Hələ yüksəkdirsə, başlamayın.\n\nŞirkətinizin risk matrisindəki şkaladan istifadə edin."
+  },
+  {
+   "id": "other-work",
+   "layout": "bullets",
+   "title": "Başqa işlərdən və sahədən gələn təhlükələr",
+   "items": [
+    "Eyni vaxtda işlər: yuxarıda yük qaldırma, yaxınlıqda odlu iş, texnika hərəkəti",
+    "Ortaq keçidlər, iskelələr və ya qazıntılar",
+    "Hava: isti, soyuq, külək, yağış, ildırım",
+    "İşin sonuncu dəfə görülməsindən bəri sahədəki dəyişikliklər",
+    "Ərazi üzrə qəza girişi və toplanma məntəqələri"
+   ],
+   "notes": "Öz tapşırığınızdan kənara baxın: yuxarıdakı işlər, nəqliyyat, hava və son dəyişikliklər.\n\nQonşu komandalara nəyi və nə vaxt edəcəyinizi deyin."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 3",
+   "q": "JSA-da sıxılma təhlükəsi üçün yeganə tədbir \"əlcək geyinmək\" yazılıb. Bu kifayətdirmi?",
+   "a": "Adətən yox. FMV iyerarxiyanın son səviyyəsidir. Əvvəlcə sıxılma nöqtəsini aradan qaldırmaq, qorumaq və ya üsulu dəyişmək yolunu axtarın.",
+   "notes": "Adətən yox. Əvvəlcə sıxılma nöqtəsini aradan qaldırmaq və ya qorumaq mümkün olub-olmadığını soruşun. Təkcə əlcək ən zəif cavabdır."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Sahədə komanda ilə JSA",
+   "num": "04",
+   "notes": "Təhlil iş yerində, işi görən adamlarla aparılır."
+  },
+  {
+   "id": "how-to",
+   "layout": "steps",
+   "title": "JSA görüşünün aparılması",
+   "steps": [
+    [
+     "Toplanmaq",
+     "Rəhbər, briqada və təsirə məruz qalan hər kəs iş yerində görüşür"
+    ],
+    [
+     "Təhlil etmək",
+     "Mərhələləri, təhlükələri və tədbirləri birlikdə keçin"
+    ],
+    [
+     "Razılaşmaq",
+     "Kimin nə etdiyini və işi dayandırma şərtlərini təsdiq edin"
+    ],
+    [
+     "İmzalamaq",
+     "İşi görəcək hər kəs anladığını təsdiq edərək imzalayır"
+    ]
+   ],
+   "notes": "İş yerində toplanın, mərhələləri birlikdə keçin, kimin nə edəcəyini razılaşdırın və hamı imzalasın.\n\nVərəqi briqada özü yazsın və ya düzəltsin; yazdığını yadda saxlayacaq."
+  },
+  {
+   "id": "worksheet",
+   "layout": "table",
+   "title": "Tipik JSA vərəqi",
+   "head": [
+    "Sütun",
+    "Məzmun"
+   ],
+   "rows": [
+    [
+     "İş və yer",
+     "Nə, harada, tarix, varsa icazə nömrəsi"
+    ],
+    [
+     "İşin mərhələləri",
+     "Ardıcıllıqla"
+    ],
+    [
+     "Təhlükələr",
+     "Hər mərhələ üçün"
+    ],
+    [
+     "Tədbirlər",
+     "Konkret, məsul şəxslə"
+    ],
+    [
+     "Komanda",
+     "Adlar və imzalar"
+    ],
+    [
+     "Yenidən baxış",
+     "İş zamanı dəyişikliklər və sonda təsdiq"
+    ]
+   ],
+   "notes": "Vərəqdə iş, mərhələlər, təhlükələr, tədbirlər, adlar və dəyişikliklər qeyd olunur. İstifadə üçün kifayət qədər sadə saxlayın.\n\nAdətən bir-iki səhifə bəsdir. Uzun vərəqi nadir hallarda oxuyurlar."
+  },
+  {
+   "id": "good-controls",
+   "layout": "bullets",
+   "title": "Yoxlanıla bilən tədbirlər yazın",
+   "items": [
+    "Konkret olun: \"yük altındakı sahəni hasarlamaq və müşahidəçi qoymaq\" \"ehtiyatlı olun\"dan yaxşıdır",
+    "Kimin məsul olduğunu və tədbirin nə vaxt hazır olmalı olduğunu yazın",
+    "Lazım gələrsə prosedura, icazəyə və ya avadanlığa istinad edin",
+    "Mərhələ başlamazdan əvvəl tədbirin yerində olduğunu yoxlayın",
+    "Qeyri-müəyyən sözlərdən qaçın: ehtiyatlı, diqqətli, lazım olduqda"
+   ],
+   "notes": "Nə, kim və nə vaxt yazın: \"yük altındakı sahəni hasarlamaq və müşahidəçi qoymaq\" yoxlanıla bilər, \"ehtiyatlı olun\" isə yox.\n\nHər mərhələdən əvvəl soruşun: bu tədbirin yerində olduğunu necə görəcəyəm?"
+  },
+  {
+   "id": "stop-work",
+   "layout": "cards",
+   "title": "İşi dayandırmaq səlahiyyəti",
+   "cards": [
+    [
+     "Hüquq",
+     "Təhlükəli vəziyyət görən hər kəs işi dayandıra bilər"
+    ],
+    [
+     "Vəzifə",
+     "JSA artıq işə uyğun gəlmirsə, dayanmaq və rəhbərə bildirmək"
+    ],
+    [
+     "Günahlandırma yoxdur",
+     "İşi dayandıran adamlar dəstəklənir"
+    ],
+    [
+     "Yenidən başlama",
+     "Davam etməzdən əvvəl JSA-nı yeniləmək və yenidən təlimat vermək"
+    ]
+   ],
+   "notes": "Hər kəs işi dayandıra bilər və təhlil artıq uyğun gəlmirsə, dayandırmalıdır. Dayandırmaq dəstəklənir, cəzalandırılmır.\n\nSöhbətin əvvəlində deyin: \"bizi hər kəs dayandıra bilər\". Bu, addımı asanlaşdırır."
+  },
+  {
+   "id": "changes",
+   "layout": "bullets",
+   "title": "İş dəyişdikdə",
+   "items": [
+    "Yeni təhlükələr yaranır: başqa briqada, avadanlıq və ya hava",
+    "Üsul dəyişir və ya mərhələ əlavə olunur",
+    "Yaxınlıqda başqa komanda işə başlayır",
+    "Hadisə və ya az qala qəza baş verir",
+    "Dayanın, JSA-nı yeniləyin, briqadaya bildirin və davam edin"
+   ],
+   "notes": "Yeni şəxs, alət, hava və ya yaxınlıqdakı iş — dayanın, yeniləyin və yenidən təlimat verin.\n\nDəyişikliyi vərəqdə vaxt və inisiallarla qeyd edin."
+  },
+  {
+   "id": "close-out",
+   "layout": "steps",
+   "title": "İşin sonunda",
+   "steps": [
+    [
+     "Yoxlamaq",
+     "Bütün tədbirlər həqiqətən tətbiq olundumu?"
+    ],
+    [
+     "Danışmaq",
+     "Nə yaxşı getdi? Növbəti dəfə nə dəyişməlidir?"
+    ],
+    [
+     "Qeyd etmək",
+     "Az qala qəzaları, yeni təhlükələri və təklifləri yazın"
+    ],
+    [
+     "Arxivləmək",
+     "JSA-nı baxış və gələcək işlərdə istifadə üçün qaytarın"
+    ]
+   ],
+   "notes": "Sonra tədbirlərin tətbiq olunub-olunmadığını və nəyin dəyişməli olduğunu soruşun. Növbəti təhlil beləcə yaxşılaşır.\n\nYaxşı ideyaları eyni tipli növbəti iş üçün şablonda saxlayın."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 4",
+   "q": "JSA-nı harada hazırlamaq ən yaxşıdır?",
+   "a": "İşin görüləcəyi yerdə, onu görəcək briqada ilə birlikdə.",
+   "notes": "İş sahəsində, işi görəcək adamlarla."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Növbəqabağı təlimatlar, yenidən baxış və tipik səhvlər",
+   "num": "05",
+   "notes": "İndi təhlili qısa söhbətə çevirin və onu canlı saxlayın."
+  },
+  {
+   "id": "toolbox",
+   "layout": "cards",
+   "title": "Növbəqabağı təlimat nədir",
+   "cards": [
+    [
+     "Qısa",
+     "İşdən əvvəl briqada ilə qısa təhlükəsizlik söhbəti"
+    ],
+    [
+     "Aktual",
+     "Günün işi, JSA və şəraitlə bağlıdır"
+    ],
+    [
+     "İkitərəfli",
+     "Rəhbər danışdığı qədər də dinləyir"
+    ],
+    [
+     "Qeydə alınan",
+     "Mövzu, tarix, iştirakçılar və tədbirlər"
+    ]
+   ],
+   "notes": "Növbəqabağı təlimat bugünkü iş barədə adlar və tədbirlər qeyd olunan qısa ikitərəfli söhbətdir.\n\nAdətən beş-on dəqiqə kifayətdir."
+  },
+  {
+   "id": "tbt-steps",
+   "layout": "steps",
+   "title": "Yaxşı təlimat necə keçirilir",
+   "steps": [
+    [
+     "Hazırlaşmaq",
+     "Bugünkü işlə bağlı bir mövzu seçin; əsas məqamları bilin"
+    ],
+    [
+     "Danışmaq",
+     "Qısa, sadə dildə, iş yerində keçirin"
+    ],
+    [
+     "Soruşmaq",
+     "Briqadaya suallar verin və təcrübəsini bölüşməyə dəvət edin"
+    ],
+    [
+     "Razılaşmaq",
+     "Tədbirləri və icraçıları təsdiq edin"
+    ]
+   ],
+   "notes": "Bir mövzu seçin, sadə danışın, sual verin və tədbirləri razılaşdırın.\n\nSonda bir nəfərdən əsas tədbiri təkrar etməsini istəyin."
+  },
+  {
+   "id": "tbt-topics",
+   "layout": "cards",
+   "title": "Təlimat üçün yaxşı mövzular",
+   "cards": [
+    [
+     "JSA-dan",
+     "Bugünkü işin əsas təhlükələri və tədbirləri"
+    ],
+    [
+     "Hadisələrdən",
+     "Sahədəki az qala qəza və ya hadisə, açıq müzakirə"
+    ],
+    [
+     "Şəraitdən",
+     "Hava, isti, sahədəki başqa işlər"
+    ],
+    [
+     "Yoxlamalardan",
+     "Təkrarlanan təhlükəli vəziyyət və ya davranış"
+    ]
+   ],
+   "notes": "Bugünkü təhlükələri, yaxın vaxtda olmuş az qala qəzanı, havanı və ya təkrarlanan təhlükəli vərdişi götürün.\n\nBugünkü işə aidiyyəti olmayan ümumi mətn oxumayın."
+  },
+  {
+   "id": "mistakes",
+   "layout": "bullets",
+   "title": "Tipik JSA səhvləri",
+   "items": [
+    "Real işə uyğunlaşdırılmamış köçürmə JSA-lar",
+    "Ofisdə bir nəfər tərəfindən, briqadasız hazırlanmış",
+    "Təhlükələri göstərməyəcək qədər ümumi mərhələlər",
+    "Tədbirlər yalnız \"FMV geyin\" və \"ehtiyatlı ol\"",
+    "İmzalanıb, amma oxunmayıb və heç vaxt yenidən baxılmayıb"
+   ],
+   "notes": "Köçürmə, masa arxasında yazma, qeyri-müəyyən mərhələlər, zəif tədbirlər və oxunmadan atılan imzalar vərəqi faydasız edir.\n\nSon təhlilinizi bu beş bənd üzrə yoxlayın."
+  },
+  {
+   "id": "quality-check",
+   "layout": "table",
+   "title": "Yaxşı JSA üçün yoxlama siyahısı",
+   "head": [
+    "Sual",
+    "Bəli / Xeyr"
+   ],
+   "rows": [
+    [
+     "Onu işi görən adamlar hazırlayıbmı?",
+     ""
+    ],
+    [
+     "Bütün mərhələlər ardıcıllıqla yazılıbmı?",
+     ""
+    ],
+    [
+     "Hər mərhələ üçün təhlükələr müəyyən edilibmi?",
+     ""
+    ],
+    [
+     "Tədbirlər konkretdirmi və məsul təyin olunubmu?",
+     ""
+    ],
+    [
+     "Hər kəsə çatdırılıb və başa düşülübmü?",
+     ""
+    ],
+    [
+     "İş dəyişərsə, yenilənəcəkmi?",
+     ""
+    ]
+   ],
+   "notes": "Növbəti təhlildə bu sualları verin. Hər \"xeyr\" görüləsi işdir.\n\nBaşqa komandadan bir həmkardan təhlili bu suallarla yoxlamasını istəyin."
+  },
+  {
+   "id": "records",
+   "layout": "cards",
+   "title": "Qeydlər və yenidən baxış",
+   "cards": [
+    [
+     "Saxlamaq",
+     "JSA-nı prosedurunuzun tələbinə uyğun iş qeydləri ilə saxlayın"
+    ],
+    [
+     "Öyrənmək",
+     "Doldurulmuş JSA-lardan standart prosedurları yaxşılaşdırmaq üçün istifadə edin"
+    ],
+    [
+     "Audit",
+     "Müfəttişlər JSA-nın real işə uyğunluğunu yoxlayır"
+    ],
+    [
+     "Yaxşılaşdırmaq",
+     "Hadisələrdən və yaxşı ideyalardan sonra şablonları yeniləyin"
+    ]
+   ],
+   "notes": "Qeydləri saxlayın, onlardan öyrənin və şablonları yeniləyin.\n\nQeyd nəyin razılaşdırıldığını göstərir; nəsə səhv gedərsə, bu vacibdir."
+  },
+  {
+   "id": "deep-1",
+   "title": "JSA niyə işləyir və ya işləmir",
+   "notes": "O işləyir, çünki mərhələlər təhlükəli anı göstərir, briqada reallığı bilir və tədbirləri yoxlamaq olur.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Mərhələlər təhlükəni üzə çıxarır",
+     "Bütöv görünən iş təhlükə anını gizlədir; mərhələlər onun harada baş verdiyini göstərir."
+    ],
+    [
+     "Briqada bilir",
+     "İşi görənlər narahat girişi, ilişmiş boltu və adi qısa yolu bilir."
+    ],
+    [
+     "Tədbirlər yoxlanıla bilməlidir",
+     "Heç kimin yoxlaya bilmədiyi tədbir tədbir deyil, arzudur."
+    ],
+    [
+     "Dəyişiklik onu pozur",
+     "Təhlil bir işi bir şəraitdə təsvir edir; yeni şərait yeni baxış tələb edir."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: nasos qapağı (şərti)",
+   "notes": "Bu şərti hal göstərir ki, üsul dəyişəndə təhlil də dəyişməlidir.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "İki çilingər keçən ayın JSA-sı ilə nasos qapağını qaldırır"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Bu gün kran məşğuldur, ona görə əllə qaldırırlar"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Dayanmaq, əl ilə qaldırma mərhələsini əlavə etmək, köməkçi vasitə və əl yerlərini razılaşdırmaq"
+    ],
+    [
+     "Dərs",
+     "Dəyişmiş üsul dəyişmiş JSA deməkdir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: iş üstündə iş (şərti)",
+   "notes": "İki komanda bir-birinə baxmayıb. Həmişə yuxarını, aşağını və yanı yoxlayın.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Rəngsazlar qaynaqçı briqadasının üstündəki platformada işə başlayır"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Heç bir JSA-da digər komanda qeyd olunmayıb"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Rəhbərlər işləri vaxt və ya yer üzrə ayırır"
+    ],
+    [
+     "Dərs",
+     "Tapşırığın üstündə, altında və yanında nə olduğunu yoxlayın"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: klapan dəyişdirilməsi üzrə JSA-dan çıxarış",
+   "notes": "Çıxarışda hər mərhələ, təhlükə, tədbir və şəxs göstərilib. Bu təfərrüat səviyyəsini nümunə götürün.",
+   "layout": "table",
+   "head": [
+    "Mərhələ",
+    "Təhlükə",
+    "Tədbir",
+    "Kim"
+   ],
+   "rows": [
+    [
+     "Xətti izolyasiya etmək",
+     "Yığılmış təzyiq",
+     "Bağlamaq, kilidləmək, drenajı açmaq, sıfırı yoxlamaq",
+     "Operator"
+    ],
+    [
+     "Boltları boşaltmaq",
+     "Qalıq maddənin çıxması",
+     "Əvvəlcə uzaq tərəfi açmaq, üz sipəri",
+     "Çilingər"
+    ],
+    [
+     "Klapanı çıxarmaq",
+     "Əllərin əzilməsi",
+     "Yükgötürmə qabiliyyəti uyğun strop, istiqamətləndirici kəndir, əlləri altına qoymamaq",
+     "Stropçu"
+    ],
+    [
+     "Yeni klapanı quraşdırmaq",
+     "Əl ilə gərginlik",
+     "İki nəfər, razılaşdırılmış siqnal",
+     "Çilingərlər"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "Bunlar daha ətraflı məlumat verir. Obyektinizin proseduru birinci yerdədir.",
+   "layout": "bullets",
+   "items": [
+    "OSHA 3071 (2002), İşin Təhlükə Təhlili",
+    "ISO 45001:2018, 6.1.2 və 8.1 bəndləri",
+    "Böyük Britaniya HSE-nin risklərin idarə edilməsi və qiymətləndirilməsi üzrə təlimatı",
+    "Obyektin proseduru və sifarişçinin tələbləri üstünlük təşkil edir"
+   ]
+  },
+  {
+   "id": "key-rules",
+   "layout": "rules",
+   "title": "Səmərəli JSA üçün on qayda",
+   "items": [
+    "JSA-nı işdən əvvəl, iş yerində aparın",
+    "İşi görən adamları cəlb edin",
+    "İşi aydın mərhələlərə bölün",
+    "Enerji mənbələrini və nəyin səhv gedə biləcəyini axtarın",
+    "Əvvəlcə təhlükəni idarə edin; FMV son xəttdir",
+    "Konkret tədbirlər yazın və məsul təyin edin",
+    "Hər kəsi təlimatlandırın və imzaları toplayın",
+    "Şərait dəyişəndə işi dayandırın",
+    "Yenidən başlamazdan əvvəl JSA-nı yeniləyin və yenidən təlimat verin",
+    "Baxın, öyrənin və yaxşılaşdırın"
+   ],
+   "notes": "Növbəti işdən əvvəl yadda saxlamalı on qayda."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "JSA yalnız arxivə tikiləndə deyil, briqada onunla düşünüb danışanda işləyir",
+   "sub": "İşi mərhələlərə bölün, təhlükələri tapın, real tədbirlər seçin, briqadanı təlimatlandırın və dəyişiklik olanda yeniləyin.",
+   "notes": "Bölün, təhlükələri tapın, nəzarətə götürün, briqadanı təlimatlandırın və dəyişiklik olanda yeniləyin."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik",
+   "sub": "20 suallıq testi keçmək üçün İmtahan bölməsini açın. Keçmək üçün 80% lazımdır.",
+   "notes": "Hazır olduqda \"İmtahan\" bölməsini açın. Keçmək üçün 80 faiz lazımdır."
+  }
+ ]
+}
