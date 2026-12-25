@@ -23,7 +23,7 @@
    "sub": "From the first report to actions that stop it happening again",
    "meta": "QHSE Expert · Course QE-IIRCA-01",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"250\" y=\"90\" width=\"260\" height=\"340\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"270\" y=\"112\" width=\"130.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"270\" y=\"154\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"190\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"226\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"262\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"298\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"334\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"380\" width=\"80\" height=\"30\" rx=\"8\" fill=\"#D64545\"/><g transform=\"translate(250,330) scale(0.95)\"><circle r=\"70\" fill=\"#F3F6F9\" fill-opacity=\".35\" stroke=\"#0E2F56\" stroke-width=\"18\"/><rect x=\"48\" y=\"40\" width=\"30\" height=\"110\" rx=\"14\" fill=\"#0E2F56\" transform=\"rotate(-45 63 95)\"/></g><g transform=\"translate(110,540) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>",
-   "notes": "You study this course on your own. It shows how to learn from incidents and near misses so that they do not happen again. Read the explanation under each slide.\n\nA 20-question exam comes at the end."
+   "notes": "You study this course on your own. It shows how to learn from incidents and near misses so that the same thing does not happen again. Read the explanation under each slide as you go.\n\nBy the end you will have followed an investigation from the first report to the last lesson shared. A 20-question exam comes at the end."
   },
   {
    "id": "objectives",
@@ -37,7 +37,7 @@
     "Use 5 Whys, a fishbone diagram and barrier analysis correctly",
     "Write SMART actions, close them out and share the lessons"
    ],
-   "notes": "After the course you should be able to report, preserve evidence, interview fairly, analyse causes and write useful actions."
+   "notes": "After the course you should be able to report an event, protect the evidence, gather facts fairly, find causes below the surface and write actions that change something.\n\nThink of one event or near miss you know about. Keep it in mind and test each idea on it."
   },
   {
    "id": "agenda",
@@ -85,21 +85,21 @@
      "30 min"
     ]
    ],
-   "notes": "The course follows an investigation from report to lessons learned."
+   "notes": "The course follows the real order of work: report, respond, gather information, analyse, choose tools and act. Parts 3 and 5, evidence and analysis tools, are the longest and the most practical."
   },
   {
    "id": "p1",
    "layout": "divider",
    "title": "Part 1 — Why investigate, definitions and reporting",
    "num": "01",
-   "notes": "Investigation is for learning."
+   "notes": "This part explains why we investigate, which words we use and what must be reported. Without reporting there is nothing to investigate."
   },
   {
    "id": "purpose",
    "layout": "statement",
    "title": "We investigate to prevent the next event, not to find someone to blame",
    "sub": "A good investigation shows how work is really done, finds the weaknesses in the system and fixes them before someone is hurt.",
-   "notes": "If people fear blame, they hide events and nothing improves."
+   "notes": "The aim is prevention. If an investigation looks for a person to punish, people hide facts, and the real weakness stays.\n\nA good investigation asks how the work is really done and why the event made sense at that moment. Example: a worker removed a guard. Why? Perhaps the guard made the job impossible."
   },
   {
    "id": "benefits",
@@ -123,7 +123,7 @@
      "Workers see that reports lead to action, so they keep reporting"
     ]
    ],
-   "notes": "Fewer repeats, better controls and trust."
+   "notes": "Investigation pays back in several ways: the event does not repeat elsewhere, managers see how work really happens, risk assessments become more accurate and people see that speaking up leads to change.\n\nWhen reports disappear into a drawer, reporting stops."
   },
   {
    "id": "definitions",
@@ -159,7 +159,7 @@
      "Something with the potential to cause harm"
     ]
    ],
-   "notes": "These terms are used consistently in the course."
+   "notes": "The words describe different outcomes. An accident causes injury or ill health. A near miss could have done. An undesired circumstance is a condition that could lead to harm, such as an unguarded opening.\n\nA dangerous occurrence is a specific event that the law says must be reported. Using words the same way makes records comparable."
   },
   {
    "id": "near-miss",
@@ -173,7 +173,7 @@
     "A high near-miss reporting rate is a sign of an open reporting culture",
     "Every near miss report deserves feedback to the person who raised it"
    ],
-   "notes": "A near miss is a warning without the cost."
+   "notes": "A near miss has the causes of an accident without the injury. It is free information.\n\nPeople talk more openly, the evidence is often intact and there is time to act. Always tell the person who reported it what happened next, otherwise they may not report again."
   },
   {
    "id": "reporting",
@@ -197,7 +197,7 @@
      "Enter the event in the incident register with a unique number"
     ]
    ],
-   "notes": "Report at once, then in writing."
+   "notes": "Report in steps. Tell the supervisor at once, and call emergency services when needed. Write the first facts on the same shift while memory is fresh. Those responsible then inform management, client and authorities, and the event gets a number in the register.\n\nThe first report gives facts, not conclusions."
   },
   {
    "id": "law",
@@ -229,7 +229,7 @@
      "Check national labour code and client rules"
     ]
    ],
-   "notes": "Some events must be reported to authorities within set times. Check your own law."
+   "notes": "Some events must be reported to authorities within fixed times. The slide shows British and American examples so you can see how strict deadlines can be.\n\nYour country and contract set the actual rules. Find out who reports, how and by when before anything happens."
   },
   {
    "id": "iso45001",
@@ -253,7 +253,7 @@
      "Check effectiveness, update risk assessments and retain documented information"
     ]
    ],
-   "notes": "The standard asks you to react, investigate with workers and act."
+   "notes": "ISO 45001 asks for a cycle: react, investigate with workers taking part, act and then check that the action worked.\n\nThe last step is often missed. Writing an action is not the end; the organization must see the effect and update its risk assessments."
   },
   {
    "id": "quiz1",
@@ -261,14 +261,14 @@
    "title": "Check your understanding",
    "q": "A scaffold board falls from height and lands in an empty walkway. Nobody is hurt. Should it be investigated?",
    "a": "Yes. It is a near miss with the potential for a serious injury. Investigate it while evidence is fresh and people talk openly.",
-   "notes": "It is a near miss or dangerous occurrence. Report it."
+   "notes": "Yes. The outcome was luck: a metre or a second later the board could have struck someone. Investigate according to what could have happened, while the scaffold and the people are still there."
   },
   {
    "id": "p2",
    "layout": "divider",
    "title": "Part 2 — First response and planning the investigation",
    "num": "02",
-   "notes": "The first minutes matter."
+   "notes": "The first minutes decide both the safety of people and the quality of the investigation. This part shows the order of actions and how to plan the work."
   },
   {
    "id": "first",
@@ -293,7 +293,7 @@
      "Inform the supervisor and HSE; start the initial report"
     ]
    ],
-   "notes": "Help people and make safe first."
+   "notes": "The order is fixed: make safe, help the injured, secure the scene, report.\n\nNever become the next casualty. If there may be electricity, gas or an unstable load, deal with the danger first and only with trained people. Then keep others out so that the scene stays as it was."
   },
   {
    "id": "preserve",
@@ -307,7 +307,7 @@
     "Record names of everyone present, including visitors and drivers",
     "Keep the scene secured until the investigation lead releases it"
    ],
-   "notes": "Keep things as they were where safety allows."
+   "notes": "Evidence changes fast: items are moved, floors are cleaned, data are overwritten.\n\nPhotograph before moving anything. Set aside failed items with a label. Ask early for camera footage, control system records and detector logs, because many are deleted automatically after a short time."
   },
   {
    "id": "levels",
@@ -335,7 +335,7 @@
      "Team-based, under senior management supervision"
     ]
    ],
-   "notes": "Effort matches the potential, not only the actual harm."
+   "notes": "Not every event needs a team. The level of effort follows how bad it could have been and how likely it is to happen again.\n\nA small cut may need only the supervisor. A dropped load that missed a person may need a full team, even though nobody was hurt."
   },
   {
    "id": "team",
@@ -359,7 +359,7 @@
      "Has authority to act on the recommendations and provide resources"
     ]
    ],
-   "notes": "Include someone who knows the work and someone independent."
+   "notes": "A good team has someone who knows how to investigate, someone who knows the equipment, someone who knows how the job is really done and a manager who can make changes happen.\n\nThe leader should not be the person who planned or supervised the job."
   },
   {
    "id": "terms-ref",
@@ -372,7 +372,7 @@
     "Access to people, records and the site",
     "Rules for confidentiality and use of the findings"
    ],
-   "notes": "Agree scope and time before starting."
+   "notes": "Agree the task before starting: which event and period, who is on the team, to whom it reports, by when, what access it has and how information will be treated.\n\nClear terms stop the work from drifting and protect the team from pressure."
   },
   {
    "id": "independence",
@@ -396,7 +396,7 @@
      "Look at the system: planning, design, procedures, supervision, culture"
     ]
    ],
-   "notes": "Separate facts from opinions."
+   "notes": "People decide quickly what happened and then see only what fits. Guard against this.\n\nWrite \"known\" and \"assumed\" separately, do not name a cause before the evidence is in and look at planning, design and supervision as well as the person at the scene."
   },
   {
    "id": "quiz2",
@@ -404,14 +404,14 @@
    "title": "Check your understanding",
    "q": "A minor injury happened, but the potential outcome was a fatality. Which level of investigation is appropriate?",
    "a": "Base the level on the worst potential consequence and the likelihood of recurrence. This event deserves a medium or high level, team-based investigation.",
-   "notes": "Investigate at the level of the potential outcome."
+   "notes": "The level is set by the potential, not the injury that happened to occur. A fatality was possible, so use a team-based investigation with management involvement."
   },
   {
    "id": "p3",
    "layout": "divider",
    "title": "Part 3 — Gathering information and interviewing",
    "num": "03",
-   "notes": "Now gather evidence."
+   "notes": "Facts come from people, the scene, equipment and documents. This part shows how to collect them so that they can be trusted."
   },
   {
    "id": "sources",
@@ -436,7 +436,7 @@
      "Permits, risk assessments, procedures, training and maintenance records"
     ]
    ],
-   "notes": "People, position, parts and paper."
+   "notes": "Think of four Ps: people, position, parts and paper. Each covers what the others miss.\n\nExample: a witness says the sling was in good condition, the sling shows an old cut and the inspection record is blank. Together they tell more than any one alone."
   },
   {
    "id": "photos",
@@ -449,7 +449,7 @@
     "Sketch the scene with distances, positions and north arrow",
     "Note weather, light, noise and housekeeping at the time"
    ],
-   "notes": "Take overview pictures first, then details with a scale."
+   "notes": "Work from far to near: the whole area, then the part of it, then details with a ruler.\n\nNote the time and direction of each picture. A simple sketch with distances is often clearer than many photos. Record light and weather, because they may be gone tomorrow."
   },
   {
    "id": "documents",
@@ -485,7 +485,7 @@
      "Status and changes before the event"
     ]
    ],
-   "notes": "Documents show what was planned."
+   "notes": "Documents show what was planned and recorded. They do not prove what happened on the job.\n\nCompare them with the scene and interviews: was the permit for this task, did the risk assessment include this hazard, was the worker trained, was the equipment inspected?"
   },
   {
    "id": "interview-prep",
@@ -510,12 +510,12 @@
      "Allow a representative or colleague if requested"
     ]
    ],
-   "notes": "Interview soon, one person at a time, in a calm place."
+   "notes": "Interview early and one person at a time, in a quiet neutral place.\n\nSay clearly that the purpose is learning. Offer a colleague or representative. A person who is shaken or injured may need to be looked after first."
   },
   {
    "id": "deep-1",
    "title": "What separates a useful investigation",
-   "notes": "Early evidence and open questions make the difference.",
+   "notes": "Four things separate a useful investigation from a weak one: early evidence, neutral questions, causes deep enough to change and follow-up that checks the effect.",
    "layout": "cards",
    "cards": [
     [
@@ -539,7 +539,7 @@
   {
    "id": "deep-2",
    "title": "Practice case 1: the slip (illustrative)",
-   "notes": "The slip had causes: leak, lighting or access.",
+   "notes": "This is an illustrative case. \"He did not watch the floor\" would end the story. Asking why oil was there leads to a leak that had been reported and not fixed, and to how repairs are prioritised.",
    "layout": "table",
    "head": [
     "Point",
@@ -567,7 +567,7 @@
   {
    "id": "deep-3",
    "title": "Practice case 2: the near miss (illustrative)",
-   "notes": "The near miss deserves the same curiosity.",
+   "notes": "In this illustrative near miss the operator is the last person in a chain. The route changed, the plan did not and the view was blocked. Fix how changes to a lift plan are made and who signals.",
    "layout": "table",
    "head": [
     "Point",
@@ -595,7 +595,7 @@
   {
    "id": "deep-4",
    "title": "Filled example: 5 Whys chain",
-   "notes": "Read the chain and test each link.",
+   "notes": "Read the chain from top to bottom. A cut hand ends at a missing routine for replacing hand tools. Each answer must be checked: was the cutter really broken, was there really no reorder?",
    "layout": "table",
    "head": [
     "Why?",
@@ -623,7 +623,7 @@
   {
    "id": "deep-5",
    "title": "References and further reading",
-   "notes": "HSG245 and other sources give more detail.",
+   "notes": "These sources give more detail. HSG245 describes a practical method, ISO 45001 sets the requirement and the BP Texas City report shows a large investigation.",
    "layout": "bullets",
    "items": [
     "UK HSE HSG245 (2004), Investigating accidents and incidents",
@@ -646,7 +646,7 @@
     "Read back your notes and agree them",
     "Thank them and say how you will share results"
    ],
-   "notes": "Explain the purpose, let them tell the story, ask open questions."
+   "notes": "Let the person tell the story first without interruption. Then ask open questions such as \"What did you see next?\"\n\nAvoid questions that contain the answer or blame. Silence helps people remember. Read your notes back, correct them together and say what happens next."
   },
   {
    "id": "work-done",
@@ -670,7 +670,7 @@
      "Fix the system so the safe way is also the easy way"
     ]
    ],
-   "notes": "Ask how the job is really done. The gap with the procedure is important."
+   "notes": "Procedures describe the job as imagined. Crews do it in real conditions, with missing tools, heat and time pressure.\n\nThe difference is not automatically wrongdoing. Ask why it exists. If the safe way takes twice as long with the available tools, fix the tools."
   },
   {
    "id": "facts",
@@ -683,7 +683,7 @@
     "Keep a list of open questions and who will answer them",
     "Store evidence and records securely with an evidence log"
    ],
-   "notes": "Cross-check statements with physical evidence."
+   "notes": "A statement becomes a fact when something supports it. Compare accounts with each other and with physical evidence.\n\nKeep disagreements visible rather than choosing the convenient version, list open questions with a name against each and keep a log of where evidence is stored."
   },
   {
    "id": "quiz3",
@@ -691,14 +691,14 @@
    "title": "Check your understanding",
    "q": "Three witnesses had lunch together before you interview them. What risk does this create, and what should you do?",
    "a": "Their memories may have merged into one shared story. Interview them separately, as soon as possible, and cross-check with physical evidence.",
-   "notes": "They may have shared memories. Compare with other evidence."
+   "notes": "Talking together blends memories: people begin to \"remember\" what others saw. Interview each one separately and soon, and test the shared points against the scene and records."
   },
   {
    "id": "p4",
    "layout": "divider",
    "title": "Part 4 — Analysing causes and human failure",
    "num": "04",
-   "notes": "Analyse causes."
+   "notes": "Now turn facts into causes. This part gives a way to go from the obvious reason to the deeper ones and to understand why people act as they do."
   },
   {
    "id": "sequence",
@@ -723,7 +723,7 @@
      "Confirm each step with evidence; mark gaps"
     ]
    ],
-   "notes": "Build a timeline before judging."
+   "notes": "Build a timeline first: what led up to the event, what happened at the moment and what followed.\n\nPut a time and a piece of evidence against each step. Gaps in the line show what you still need to find out."
   },
   {
    "id": "cause-levels",
@@ -751,7 +751,7 @@
      "No inspection system"
     ]
    ],
-   "notes": "Immediate, underlying and root causes."
+   "notes": "The immediate cause is what you see. Underlying causes explain why it was there. Root causes are the management arrangements that allowed it.\n\nA missing guard can be replaced today, but without an inspection system another guard will go missing."
   },
   {
    "id": "acts-conditions",
@@ -775,7 +775,7 @@
      "If the analysis ends at the act or condition, the root cause stays in place"
     ]
    ],
-   "notes": "Acts and conditions are the visible layer."
+   "notes": "Unsafe conditions and unsafe acts are where analysis starts, not where it ends.\n\nFor each one ask why. Why was the lighting poor? Why did bypassing the interlock seem reasonable? Often the answer is a design, a deadline or an accepted habit."
   },
   {
    "id": "human-failure",
@@ -808,14 +808,14 @@
      "Find why: workload, rules"
     ]
    ],
-   "notes": "Slips, lapses, mistakes and violations need different responses."
+   "notes": "People fail in different ways and each needs a different fix. A slip or lapse happens to skilled people, so change design or add a check. A mistake comes from wrong knowledge, so improve information and training. A violation is chosen, so find why."
   },
   {
    "id": "blame",
    "layout": "statement",
    "title": "\"Human error\" is a starting point, not a conclusion",
    "sub": "Ask what made the error likely: task design, fatigue, time pressure, unclear procedures, poor tools or weak supervision.",
-   "notes": "Ask why the error made sense at the time."
+   "notes": "\"Human error\" says what happened, not why. Anyone can make errors, and some conditions make them much more likely.\n\nIf you replaced the person with another one, would the same thing happen? If yes, change the conditions."
   },
   {
    "id": "pif",
@@ -839,7 +839,7 @@
      "Heat, noise, lighting, weather, congestion, night work"
     ]
    ],
-   "notes": "Task design, equipment and pressure shape behaviour."
+   "notes": "Look at four groups: the job, the person, the organization and the environment.\n\nExample: a night shift, a confusing control panel and a new worker without supervision each add risk, and together they make an error very likely."
   },
   {
    "id": "just",
@@ -852,7 +852,7 @@
     "Workers who report their own mistakes should be supported",
     "Blame stops reporting, and lost reports mean lost lessons"
    ],
-   "notes": "Fair treatment keeps people reporting."
+   "notes": "Fair treatment keeps information flowing. Honest errors lead to learning. Deliberate reckless acts go through the company's normal process, decided separately from the investigation.\n\nIf people expect punishment for reporting, the next near miss will not be reported."
   },
   {
    "id": "quiz4",
@@ -860,14 +860,14 @@
    "title": "Check your understanding",
    "q": "An investigation concludes: \"Cause: operator did not follow procedure. Action: retrain operator.\" What is wrong?",
    "a": "It stops at the immediate cause. It does not ask why the procedure was not followed, so the underlying and root causes remain.",
-   "notes": "It stops at the person. Ask why they did it and what allowed it."
+   "notes": "\"Did not follow procedure\" describes the act. Was the procedure available, clear and workable? Was there time pressure? Had others done the same without consequences? Retraining changes none of these."
   },
   {
    "id": "p5",
    "layout": "divider",
    "title": "Part 5 — Root cause analysis tools",
    "num": "05",
-   "notes": "Tools help to think."
+   "notes": "Analysis tools help a team think in order and avoid jumping to one explanation. This part shows the most common ones."
   },
   {
    "id": "tools",
@@ -903,7 +903,7 @@
      "High-level investigations; use trained people"
     ]
    ],
-   "notes": "Choose by the complexity of the event."
+   "notes": "Choose a tool that fits the event. A simple chain suits 5 Whys, many possible causes suit a fishbone, failed protections suit barrier analysis. Complex events need trained investigators and systematic methods.\n\nA tool organises facts; it cannot create them."
   },
   {
    "id": "five-whys",
@@ -928,7 +928,7 @@
      "Stop at a cause the organisation can fix"
     ]
    ],
-   "notes": "Each answer must be supported by evidence."
+   "notes": "State the problem as a fact, then ask why and answer only with evidence.\n\nFive is a guide, not a rule. Stop when you reach something the organization can change. If two different answers are true, follow both branches."
   },
   {
    "id": "five-example",
@@ -960,7 +960,7 @@
      "Hand tools not covered by the equipment procedure"
     ]
    ],
-   "notes": "Follow how the chain reaches a system cause."
+   "notes": "Follow the illustrative chain: the visible problem is a broken disc, the root is that abrasive discs were not covered by any equipment rule.\n\nReplacing the disc fixes today. A rule for storing and issuing discs protects everyone who uses a grinder."
   },
   {
    "id": "fishbone",
@@ -985,7 +985,7 @@
      "Test each possible cause against the evidence"
     ]
    ],
-   "notes": "Group possible causes and test each with facts."
+   "notes": "Write the event at the head and group possible causes along the bones.\n\nThis stage collects ideas, so do not judge yet. Afterwards test each one against the evidence and remove those that the facts do not support."
   },
   {
    "id": "barriers",
@@ -999,7 +999,7 @@
     "Look for holes that lined up at the same time",
     "Ask why each barrier failed; that leads to root causes"
    ],
-   "notes": "Ask which defence was missing or failed."
+   "notes": "List what should have stopped the event: guards, interlocks, checks, permits, supervision.\n\nFor each, ask whether it was missing, weak or not used, and why. Accidents often happen when several barriers fail together."
   },
   {
    "id": "bowtie",
@@ -1024,7 +1024,7 @@
      "Compare the event with the bowtie to see which barriers failed"
     ]
    ],
-   "notes": "The diagram shows threats on one side and consequences on the other."
+   "notes": "A bowtie puts the moment of losing control in the middle. On the left are threats and the barriers that prevent the event, on the right the consequences and the barriers that limit them.\n\nMark which barriers held and which failed."
   },
   {
    "id": "texas-city",
@@ -1048,7 +1048,7 @@
      "CSB found organisational and safety deficiencies at all levels of the corporation"
     ]
    ],
-   "notes": "The investigation found deep organisational weaknesses behind the event."
+   "notes": "In 2005 an explosion at a refinery killed 15 people during a unit startup. The investigation found earlier warnings that had not been investigated and managers watching personal injury figures while process safety weakened.\n\nThe lesson: investigate the warnings and measure the right things."
   },
   {
    "id": "quiz5",
@@ -1056,14 +1056,14 @@
    "title": "Check your understanding",
    "q": "A lifting incident has many possible causes and the team cannot agree. Which tool helps to list them by category before testing them?",
    "a": "A fishbone (Ishikawa) diagram. It organises possible causes by category; each is then checked against the evidence.",
-   "notes": "A fishbone diagram helps to organise many possible causes."
+   "notes": "The fishbone lets everyone put possible causes on the table by category without arguing which is right. Then each is checked against the evidence."
   },
   {
    "id": "p6",
    "layout": "divider",
    "title": "Part 6 — Actions, report and lessons learned",
    "num": "06",
-   "notes": "Turn findings into change."
+   "notes": "An investigation is worth only the change it produces. This part is about actions, the report and sharing lessons."
   },
   {
    "id": "controls",
@@ -1077,7 +1077,7 @@
     "Administrative controls: procedures, permits, training, signs",
     "Personal protective equipment as the last line"
    ],
-   "notes": "Prefer stronger actions."
+   "notes": "Start at the top of the hierarchy. Removing or changing the hazard works even when people are tired or rushed. Rules, signs and protective equipment depend on behaviour, so use them as support, not as the only answer."
   },
   {
    "id": "smart",
@@ -1115,7 +1115,7 @@
      "Complete by a set date"
     ]
    ],
-   "notes": "Make each action specific and checkable."
+   "notes": "A SMART action can be checked by someone else. It says exactly what will change, how you will know, who owns it and by when.\n\nCompare \"improve storage\" with \"fit speed-rated labels to all disc bins in the four stores, owner the stores supervisor, by a set date\"."
   },
   {
    "id": "weak-actions",
@@ -1139,7 +1139,7 @@
      "Assess changes through management of change before applying them"
     ]
    ],
-   "notes": "\"Be careful\" changes nothing."
+   "notes": "\"Be careful\" and \"retrain\" leave the hazard as it was. Stronger actions change the equipment, the layout or the way work is planned.\n\nGive each root cause at least one action, and check that the change does not create a new risk."
   },
   {
    "id": "tracking",
@@ -1164,7 +1164,7 @@
      "Later, check the action actually worked"
     ]
    ],
-   "notes": "Follow actions until they work."
+   "notes": "Keep every action in one list with an owner and a date. Close it only when there is proof it was done, and later check that it works.\n\nOverdue actions should reach managers. An unfinished action means the same event is still possible."
   },
   {
    "id": "report",
@@ -1177,7 +1177,7 @@
     "Actions with owners and dates, linked to each cause",
     "Lessons learned written for people who were not there"
    ],
-   "notes": "Facts, causes, actions and who does them."
+   "notes": "A report should let someone who was not there understand what happened, why and what will change. Keep facts, analysis and actions separate and link each action to a cause.\n\nWrite plainly and avoid unnecessary personal details."
   },
   {
    "id": "lessons",
@@ -1201,7 +1201,7 @@
      "Tell the reporter and the people involved what changed"
     ]
    ],
-   "notes": "Share so that others benefit."
+   "notes": "Lessons must reach people who face the same risk. A one-page alert with a picture and three clear points is often read; a long report is not.\n\nShare with contractors and other sites, and tell the reporter what changed."
   },
   {
    "id": "trends",
@@ -1213,7 +1213,7 @@
     "Use findings in risk assessments and management review",
     "Audit a sample of closed investigations for quality"
    ],
-   "notes": "Look across events for repeating causes."
+   "notes": "One event is a story; many events show a pattern. Look for repeating causes, such as change not being managed.\n\nCount useful things too: reports received, actions closed on time, checks done. Then feed the findings into management review."
   },
   {
    "id": "quiz6",
@@ -1221,7 +1221,7 @@
    "title": "Check your understanding",
    "q": "An action reads: \"Workers to be more careful when lifting.\" Why is it weak, and how could it be improved?",
    "a": "It is not specific, measurable or aimed at a root cause. Replace it with a SMART action that changes the job, for example providing a lifting aid with an owner and due date.",
-   "notes": "It cannot be checked and does not change conditions. Replace it with a concrete change."
+   "notes": "Nobody can check \"more careful\", and nothing about the job changes. A better action gives a lifting aid for that task, names who provides it and sets a date, then checks that people use it."
   },
   {
    "id": "rules",
@@ -1238,14 +1238,14 @@
     "Write SMART actions and verify they work",
     "Share the lessons and feed back to the reporter"
    ],
-   "notes": "Read each rule before your next investigation."
+   "notes": "These eight rules are the course in short. Before your next investigation, read them and note which one your team finds hardest."
   },
   {
    "id": "summary",
    "layout": "statement",
    "title": "Find the system cause, fix it and share the lesson",
    "sub": "Every incident and near miss is a free lesson. Investigate fairly, act on root causes and check that the fix works.",
-   "notes": "Find the system cause, fix it and share."
+   "notes": "Find the cause in the system, fix it, check that it worked and tell others. Then the event has taught something."
   },
   {
    "id": "exam-info",
@@ -1258,14 +1258,14 @@
     "Two attempts; review the course before the second attempt",
     "Successful candidates receive a numbered certificate of completion"
    ],
-   "notes": "You have 30 minutes and two attempts."
+   "notes": "The exam has 20 questions chosen at random, 30 minutes and a pass mark of 80 percent. You have two attempts."
   },
   {
    "id": "end",
    "layout": "end",
    "title": "Thank you — report, investigate and learn",
    "sub": "Open the Exam tab to start your 20-question final exam.",
-   "notes": "Open the \"Exam\" tab when ready."
+   "notes": "Open the \"Exam\" tab when you are ready."
   }
  ]
 }
