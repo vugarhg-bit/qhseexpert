@@ -869,6 +869,141 @@
    "notes": "Ask the question, give time to think, then reveal the answer."
   },
   {
+   "id": "deep-1",
+   "title": "Why confined spaces defeat common sense",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "The air looks normal",
+     "Lack of oxygen has no smell or colour, so the senses give no warning."
+    ],
+    [
+     "Conditions move",
+     "Sludge, leaking lines and the work itself can change the air after a good test."
+    ],
+    [
+     "Rescue feels urgent",
+     "Seeing a colleague down pushes people to act before protecting themselves."
+    ],
+    [
+     "Paper is not proof",
+     "A signed permit is valid only if the site still matches what it describes."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: the lunch break (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Crew returns after a break and goes straight into the tank"
+    ],
+    [
+     "What was missed",
+     "No re-test; the blower had stopped"
+    ],
+    [
+     "Right action",
+     "Restart ventilation, re-test, sign the permit again"
+    ],
+    [
+     "Lesson",
+     "Every break ends the confidence from the last test"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: the drain line (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Entrant reports a smell during cleaning of a sump"
+    ],
+    [
+     "What was missed",
+     "A connected drain was closed but not blinded"
+    ],
+    [
+     "Right action",
+     "Get out, raise alarm, blank the line, test again"
+    ],
+    [
+     "Lesson",
+     "A valve or a plug is not positive isolation"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: gas test record",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Time",
+    "Point tested",
+    "O2 %",
+    "LFL %",
+    "H2S ppm"
+   ],
+   "rows": [
+    [
+     "07:40",
+     "Top",
+     "20.9",
+     "0",
+     "0"
+    ],
+    [
+     "07:42",
+     "Middle",
+     "20.9",
+     "0",
+     "0"
+    ],
+    [
+     "07:44",
+     "Bottom",
+     "20.8",
+     "0",
+     "0"
+    ],
+    [
+     "10:15 (after break)",
+     "Bottom",
+     "20.9",
+     "0",
+     "0"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "OSHA 29 CFR 1910.146, Permit-required confined spaces",
+    "UK Confined Spaces Regulations 1997 and HSE ACOP L101",
+    "NIOSH publications on confined space fatalities",
+    "US CSB case study, Valero Delaware City, 2005"
+   ]
+  },
+  {
    "id": "golden",
    "layout": "rules",
    "title": "Golden rules for confined space entry",
@@ -920,7 +1055,7 @@
    "q": "According to UK HSE, what makes a space a confined space?",
    "o": [
     "It is enclosed or largely enclosed and has a foreseeable specified risk",
-    "It is smaller than 2 m in any direction",
+    "It is too small for a worker to stand upright or turn around comfortably inside it",
     "It is below ground level",
     "It has only one door"
    ],
@@ -946,7 +1081,7 @@
     "Being larger than 10 m3",
     "Being used more than once a year",
     "At least one serious hazard such as a hazardous atmosphere or engulfment",
-    "Having a ladder inside"
+    "Access is only by a fixed ladder and the worker cannot be seen from outside"
    ],
    "a": 2,
    "why": "Any one of the four characteristics in 1910.146(b) makes the space permit-required."
@@ -969,7 +1104,7 @@
    "o": [
     "A hydrogen sulphide release from a sewer",
     "Nitrogen asphyxiation near the opening of a reactor",
-    "A fall from a scaffold inside a tank",
+    "A release of hydrogen sulphide from residue disturbed during tank cleaning",
     "Electrocution from a portable lamp"
    ],
    "a": 1,
@@ -992,7 +1127,7 @@
    "q": "Under OSHA, what do inwardly converging walls or a sloping floor create?",
    "o": [
     "A noise hazard",
-    "A radiation hazard",
+    "A radiation hazard that requires dosimeters for every person who enters",
     "No hazard if lighting is good",
     "A configuration hazard that could trap or asphyxiate an entrant"
    ],
@@ -1018,7 +1153,7 @@
     "They are usually older workers",
     "They always carry heavy tools",
     "They enter without protection into the same atmosphere that overcame the victim",
-    "They work too slowly"
+    "They follow the written rescue plan too slowly while waiting for equipment"
    ],
    "a": 2,
    "why": "Impulsive, unprotected rescue exposes the rescuer to the same hazard."
@@ -1063,7 +1198,7 @@
    "part": 2,
    "q": "Why is nitrogen so dangerous in confined spaces?",
    "o": [
-    "It is highly flammable",
+    "It is highly flammable and can ignite from static produced by clothing",
     "It is strongly irritating to the eyes",
     "It is heavier than water",
     "It displaces oxygen and gives no warning by smell or colour"
@@ -1089,7 +1224,7 @@
    "o": [
     "Oxygen is toxic at any level",
     "Oxygen enrichment makes materials ignite and burn fiercely",
-    "Oxygen is heavier than nitrogen",
+    "Oxygen is heavier than other gases, so it pushes toxic vapour to the bottom",
     "Oxygen damages gas detectors"
    ],
    "a": 1,
@@ -1123,7 +1258,7 @@
    "part": 2,
    "q": "Which activity can create a toxic atmosphere inside a confined space?",
    "o": [
-    "Using a battery torch",
+    "Using a certified intrinsically safe torch to inspect the internal walls",
     "Wearing a hard hat",
     "Using a hand spanner",
     "Running a petrol engine pump near the entry"
@@ -1138,7 +1273,7 @@
     "Provide breathing apparatus to everyone",
     "Ventilate all spaces daily",
     "Avoid entry where the work can be done another way",
-    "Limit entry to 30 minutes"
+    "Limit every entry to thirty minutes and rotate the workers who go inside"
    ],
    "a": 2,
    "why": "HSE key duty: avoid entry to confined spaces, for example by doing the work from outside."
@@ -1147,7 +1282,7 @@
    "part": 3,
    "q": "Which is a positive isolation for a vessel inlet line?",
    "o": [
-    "One closed valve without a lock",
+    "A single closed isolation valve confirmed verbally by the plant operator",
     "A spade or blind fitted and recorded on the isolation certificate",
     "A warning sign on the line",
     "A verbal agreement with operations"
@@ -1172,7 +1307,7 @@
    "q": "Where should the entry permit be during the entry?",
    "o": [
     "Posted at the entry point so entrants can see it",
-    "Locked in the site office",
+    "Filed in the site office, where the supervisor can find it if it is requested",
     "With the HSE manager",
     "Sent to the client by email only"
    ],
@@ -1196,7 +1331,7 @@
    "q": "Which item must an OSHA entry permit include?",
    "o": [
     "The entrants’ home addresses",
-    "The cost of the work",
+    "The estimated cost of the task and the contract number for invoicing it",
     "The acceptable entry conditions and the test results",
     "The weather forecast for the week"
    ],
@@ -1210,7 +1345,7 @@
     "Enter, test, ventilate, isolate",
     "Issue permit, enter, then isolate",
     "Assess, isolate, clean and purge, ventilate, test, issue permit",
-    "Ventilate, enter, then assess"
+    "Ventilate the space, send in the first entrant, then test and issue the permit"
    ],
    "a": 2,
    "why": "Hazards are removed and controlled before the atmosphere is tested and the permit issued."
@@ -1232,7 +1367,7 @@
    "q": "Which is a way to avoid confined space entry?",
    "o": [
     "Inspecting the inside of a vessel with a remote camera",
-    "Sending in a more experienced worker",
+    "Sending a more experienced worker who can finish the inspection much faster",
     "Entering with a colleague",
     "Working faster to reduce exposure"
    ],
@@ -1255,7 +1390,7 @@
    "part": 4,
    "q": "How should the first atmospheric test be taken?",
    "o": [
-    "By the first entrant just inside the manway",
+    "By the first entrant, holding the detector while standing just inside the manway",
     "By lowering a lit candle",
     "By smelling the air at the opening",
     "From outside the space using a sampling line or probe"
@@ -1268,7 +1403,7 @@
    "q": "Why test at the top, middle and bottom of a space?",
    "o": [
     "To use the whole instrument battery",
-    "Because the law requires five tests",
+    "Because each sensor in the detector works only at one particular height",
     "Gases can stratify, forming layers and pockets",
     "To warm up the sensors"
    ],
@@ -1305,7 +1440,7 @@
    "o": [
     "Workers leave; re-test after ventilation is restored before re-entry",
     "Work continues because the air was tested earlier",
-    "Workers open a second manway and continue",
+    "Workers stay inside and open a second manway to let natural air move through",
     "The attendant enters to check the air"
    ],
    "a": 0,
@@ -1328,7 +1463,7 @@
    "q": "When must the atmosphere be re-tested?",
    "o": [
     "Only once before the first entry",
-    "Only at the end of the job",
+    "Only at the end of the job, to prove the space was left in a safe condition",
     "After breaks and at the intervals on the permit, or continuously during entry",
     "Only when the client asks"
    ],
@@ -1341,7 +1476,7 @@
    "o": [
     "Oxygen sensors are the cheapest",
     "Low oxygen is deadly and can make flammable gas readings unreliable",
-    "Oxygen is always the most common hazard",
+    "Oxygen problems are always the most frequent hazard found in any space",
     "Oxygen testing takes the longest"
    ],
    "a": 1,
@@ -1388,7 +1523,7 @@
    "q": "When must an entrant exit the space?",
    "o": [
     "Only at the end of the shift",
-    "Only when the job is finished",
+    "Only when the planned work is finished and the supervisor confirms handover",
     "When ordered, on an alarm, or when they notice warning signs or symptoms",
     "Only if the supervisor comes inside"
    ],
@@ -1435,7 +1570,7 @@
    "part": 6,
    "q": "Which rescue method is preferred?",
    "o": [
-    "Entry by the nearest colleague",
+    "Entry by the nearest colleague, who already knows the layout of the space",
     "Waiting for public emergency services only",
     "Lowering a rope to the victim",
     "Non-entry rescue using a retrieval line and winch from outside"
@@ -1448,7 +1583,7 @@
    "q": "Under OSHA, for which spaces is a mechanical retrieval device required?",
    "o": [
     "All horizontal spaces",
-    "Only spaces deeper than 30 m",
+    "Only spaces that contain a toxic gas above the permissible exposure limit",
     "Only spaces with toxic gas",
     "Vertical spaces more than 5 ft (1.52 m) deep"
    ],
@@ -1484,7 +1619,7 @@
    "q": "An entrant collapses inside. What is the attendant’s first action?",
    "o": [
     "Raise the alarm and summon the rescue team, without entering",
-    "Enter at once to help",
+    "Go inside immediately, check breathing and try to drag the person to the opening",
     "Lower water into the space",
     "Wait ten minutes to see if he recovers"
    ],
@@ -1497,7 +1632,7 @@
    "o": [
     "Rescuers must strictly follow safe rescue procedures",
     "Nitrogen is safe outside the opening",
-    "Permits are not needed for short jobs",
+    "Permits are unnecessary for short jobs near openings of purged equipment",
     "Gas testing can be skipped after purging"
    ],
    "a": 0,
@@ -1508,7 +1643,7 @@
    "q": "Is calling public emergency services enough as a confined space rescue plan?",
    "o": [
     "Yes, always",
-    "Yes, if the site is in a city",
+    "Yes, provided the site is close enough for the service to arrive within an hour",
     "Yes, for spaces with one opening",
     "No; a planned, equipped and practised rescue must be ready at the site"
    ],

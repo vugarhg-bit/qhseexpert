@@ -872,6 +872,131 @@
    "notes": ""
   },
   {
+   "id": "deep-1",
+   "title": "Auditing safety where the work is",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Observe real tasks",
+     "Compare what happens with what the assessment assumed."
+    ],
+    [
+     "Ask workers",
+     "Their account shows whether consultation and stop-work are real."
+    ],
+    [
+     "Follow the hierarchy",
+     "Check why stronger controls were not chosen."
+    ],
+    [
+     "Look beyond injuries",
+     "No accidents can hide weak controls and silent near misses."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: permit on paper (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Hot work permit signed; no fire watch at the job"
+    ],
+    [
+     "Trail",
+     "Permit, briefing, site observation"
+    ],
+    [
+     "Finding",
+     "Planned control not in place (8.1)"
+    ],
+    [
+     "Immediate step",
+     "Tell the responsible person at once"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: silent reporting (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "No near misses reported for eight months"
+    ],
+    [
+     "Trail",
+     "Interviews, reporting form, responses"
+    ],
+    [
+     "Finding",
+     "Judge whether workers can report without fear (5.4)"
+    ],
+    [
+     "Question",
+     "What happened to the last person who reported?"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: audit working paper",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Question",
+    "Evidence seen",
+    "Result"
+   ],
+   "rows": [
+    [
+     "Is the hazard list current?",
+     "Crane task, assessment",
+     "Conforms"
+    ],
+    [
+     "Were workers consulted?",
+     "Two interviews, minutes",
+     "Gap: night shift"
+    ],
+    [
+     "Are rescue plans tested?",
+     "Drill record",
+     "No drill seen"
+    ],
+    [
+     "Are contractors controlled?",
+     "Induction and supervision",
+     "Conforms"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 45001:2018, Occupational health and safety",
+    "ISO 19011:2026, Guidelines for auditing management systems",
+    "ISO 45002, General guidelines on implementation",
+    "Legal requirements in your country are audit criteria"
+   ]
+  },
+  {
    "layout": "statement",
    "title": "Evidence, not opinion",
    "sub": "A good internal audit compares verified evidence with clear criteria and helps the organization improve before problems reach customers.",
@@ -903,7 +1028,7 @@
    "part": 1,
    "q": "How does audit evidence differ from audit findings?",
    "o": [
-    "They are the same thing",
+    "They are the same thing, and the two terms can be used in either order",
     "Evidence is verifiable fact; findings are the result of comparing it with the criteria",
     "Findings are collected before the audit, evidence after",
     "Evidence is the auditor's opinion"
@@ -951,7 +1076,7 @@
    "part": 1,
    "q": "Which is NOT a task of an internal auditor?",
    "o": [
-    "Collecting evidence",
+    "Collecting objective evidence by interview, observation and review of records",
     "Designing and implementing solutions in place of the auditee",
     "Reporting results",
     "Maintaining confidentiality"
@@ -975,7 +1100,7 @@
    "part": 1,
    "q": "A technical expert in an audit team:",
    "o": [
-    "Signs the audit report",
+    "Signs the audit report and decides the grade of each finding raised by the team",
     "Sets the audit objectives",
     "Replaces the team leader",
     "Advises on the subject but does not form conclusions about the system"
@@ -988,7 +1113,7 @@
    "q": "What is an audit programme?",
    "o": [
     "A set of audits planned for a period and directed at one purpose",
-    "The plan for one specific audit",
+    "The detailed plan for one specific audit, with timings and interview names",
     "An interview checklist",
     "The year-end report"
    ],
@@ -1023,7 +1148,7 @@
    "part": 2,
    "q": "Who is a \"worker\" in ISO 45001?",
    "o": [
-    "Only permanent employees",
+    "Only permanent employees who have signed a contract with the organisation",
     "Only production staff",
     "Any person performing work under the control of the organization, including contractors' workers and top management",
     "Only people with a signed contract"
@@ -1179,7 +1304,7 @@
    "part": 3,
    "q": "Which question tests the rescue arrangements for work at height?",
    "o": [
-    "Do you have a harness?",
+    "Do you have a harness, and has it been inspected within the last six months?",
     "Who signed the permit?",
     "How tall is the building?",
     "If someone is hanging in a harness now, how long to bring them down, with which equipment and who?"
@@ -1240,7 +1365,7 @@
    "q": "What does 9.1.2 require?",
    "o": [
     "Evaluating fulfilment of legal and other requirements and retaining evidence of the results",
-    "An annual legal opinion",
+    "Obtaining a written opinion on compliance from a lawyer once every year",
     "Legal training for all workers",
     "A list of laws only"
    ],
@@ -1275,7 +1400,7 @@
    "part": 3,
    "q": "An incident report states \"worker was careless\". What is missing for 10.2?",
    "o": [
-    "A longer description",
+    "A longer narrative that describes the worker's actions in more detail",
     "A signature of the worker",
     "A photograph",
     "Root cause analysis with worker participation and action by the hierarchy of controls"
@@ -1335,7 +1460,7 @@
    "part": 4,
    "q": "When is the audit method (on-site, remote, hybrid) decided?",
    "o": [
-    "Only on audit day",
+    "Only on the day of the audit, once the auditor sees how busy the site is",
     "When designing the programme, and confirmed when preparing each audit",
     "After the report",
     "It is not decided"
@@ -1359,7 +1484,7 @@
    "part": 4,
    "q": "What do audit programme records include?",
    "o": [
-    "Only reports",
+    "Only the final audit reports, since earlier working documents are discarded",
     "Only plans",
     "Only signatures",
     "The programme, plans, reports, competence records and review results"
@@ -1372,7 +1497,7 @@
    "q": "Which definition fits an audit plan?",
    "o": [
     "A description of the activities and arrangements for a specific audit",
-    "A list of all audits for the year",
+    "A list of all the audits planned for the coming year and who will lead them",
     "The final report",
     "A list of nonconformities"
    ],
@@ -1383,7 +1508,7 @@
    "part": 4,
    "q": "What should a good checklist contain?",
    "o": [
-    "Only clauses of the standard",
+    "The clauses of the standard copied out, with a yes or no box beside each one",
     "Open questions, the method of getting evidence and space for the evidence",
     "Only closed questions",
     "Only signatures"
@@ -1395,7 +1520,7 @@
    "part": 4,
    "q": "How should a conclusion based on a sample be worded?",
    "o": [
-    "Claim that all records are wrong",
+    "State that all records are wrong whenever one record in the sample fails",
     "Give no numbers",
     "State how many records were checked and how many did not conform",
     "Cite the auditor's opinion"
@@ -1407,7 +1532,7 @@
    "part": 4,
    "q": "What should be done if document review shows serious nonconformity with the criteria?",
    "o": [
-    "Continue without telling anyone",
+    "Continue with the audit as planned and mention the gaps only in the report",
     "Cancel the audit for good",
     "Hide the result",
     "Discuss postponement or changing the scope with the audit client"
@@ -1431,7 +1556,7 @@
    "part": 4,
    "q": "What should be agreed with the auditee before a remote audit?",
    "o": [
-    "Only the date",
+    "Only the date and time of the call, since other matters can be settled live",
     "The platform, access, recording and confidentiality rules",
     "Only names",
     "Nothing"
@@ -1455,7 +1580,7 @@
    "part": 5,
    "q": "What is triangulation of evidence?",
    "o": [
-    "Checking three documents in a row",
+    "Checking three documents one after another in the order they were issued",
     "Three meetings",
     "Three auditors",
     "Confirming an important conclusion with several independent sources"
@@ -1491,7 +1616,7 @@
    "part": 5,
    "q": "What should be done when records appear to have been altered?",
    "o": [
-    "Accuse the employee",
+    "Confront the employee at once and ask who changed the figures on the record",
     "Exclude the record",
     "Describe the observed fact and report to the team leader",
     "Change the record"
@@ -1539,7 +1664,7 @@
    "part": 5,
    "q": "What if the auditee disagrees with a finding?",
    "o": [
-    "Withdraw the finding under pressure",
+    "Withdraw the finding so that the relationship with the auditee is not harmed",
     "Ignore it",
     "Review the evidence together and, if disagreement remains, record it in the report",
     "Hide it from management"
@@ -1551,7 +1676,7 @@
    "part": 5,
    "q": "What is new in the report under ISO 19011:2026?",
    "o": [
-    "Mandatory photographs",
+    "Mandatory photographs of every finding, attached to the report as evidence",
     "Ranking of staff",
     "The audit price",
     "Stating which audit methods were used: on-site, remote or hybrid"
@@ -1587,7 +1712,7 @@
    "part": 6,
    "q": "When is a nonconformity closed?",
    "o": [
-    "When the deadline passes",
+    "When the due date has passed and the action owner has not asked for more time",
     "On a manager's promise",
     "When correction and actions are done and effectiveness is confirmed",
     "When the auditor has left"
@@ -1599,7 +1724,7 @@
    "part": 6,
    "q": "How should an auditor react to a gift from the auditee?",
    "o": [
-    "Accept if small",
+    "Accept it if it is small, because refusing could offend the people audited",
     "Accept and say nothing",
     "Accept and record it",
     "Politely decline and, if needed, tell the team leader"
@@ -1635,7 +1760,7 @@
    "part": 6,
    "q": "What cannot be reliably verified by remote means alone?",
    "o": [
-    "Electronic records",
+    "Records held electronically, such as training files and calibration certificates",
     "An interview with a manager",
     "Actual workplace conditions, marking and storage of materials",
     "Performance data"
@@ -1647,7 +1772,7 @@
    "part": 6,
    "q": "How should an auditor approach climate issues in the context of an OH&S audit?",
    "o": [
-    "Judge whether the climate conclusion is right",
+    "Judge whether the organisation's conclusion about climate change is correct",
     "Ignore climate because it is outside OH&S",
     "Require net-zero targets",
     "Check that the organization considered climate as a possible relevant issue and recorded the conclusion"

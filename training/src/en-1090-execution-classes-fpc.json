@@ -936,6 +936,130 @@
    "notes": "Ask the group first, then reveal the answer."
   },
   {
+   "id": "deep-1",
+   "title": "What the certificate really says",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Product",
+     "The declaration states what the component performs."
+    ],
+    [
+     "System",
+     "Factory production control keeps that performance repeatable."
+    ],
+    [
+     "Scope",
+     "Certification covers defined materials, processes and classes."
+    ],
+    [
+     "Evidence",
+     "Records must let anyone trace a part back to its material and checks."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: class raised late (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Client asks for a higher class after welding"
+    ],
+    [
+     "Problem",
+     "Required inspections and records may be missing"
+    ],
+    [
+     "Right action",
+     "Agree with designer what can be verified"
+    ],
+    [
+     "Lesson",
+     "Confirm the class at contract review"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: new steel supplier (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Plates arrive with incomplete certificates"
+    ],
+    [
+     "Problem",
+     "Traceability and properties are unproven"
+    ],
+    [
+     "Right action",
+     "Hold the material until documents are complete"
+    ],
+    [
+     "Lesson",
+     "FPC starts at receiving"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: job traceability line",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Field",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Part",
+     "Beam B-12"
+    ],
+    [
+     "Material",
+     "Grade, heat number, certificate"
+    ],
+    [
+     "Welding",
+     "WPS, welder ID, inspection result"
+    ],
+    [
+     "NDT and dimensions",
+     "Report numbers"
+    ],
+    [
+     "Release",
+     "Declaration reference and date"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "EN 1090-1, Conformity assessment of components",
+    "EN 1090-2, Technical requirements for steel structures",
+    "ISO 3834 and ISO 14731, Welding quality",
+    "EU Construction Products Regulation; check current edition"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Ten rules to remember",
@@ -1009,7 +1133,7 @@
    "part": 1,
    "q": "CE marking on a structural component means:",
    "o": [
-    "It is a quality prize",
+    "The component has won a voluntary quality award from a trade body",
     "It is only decoration",
     "It is optional paint",
     "The manufacturer declares conformity with the rules"
@@ -1022,7 +1146,7 @@
    "q": "EN 1090-1 is a:",
    "o": [
     "Harmonised standard under the Construction Products Regulation",
-    "Welding procedure",
+    "Welding procedure specification approved for structural fabrication",
     "Paint standard",
     "Safety poster"
    ],
@@ -1093,7 +1217,7 @@
    "part": 2,
    "q": "Factors for the class include:",
    "o": [
-    "Colour and price only",
+    "The price of the order and the colour required by the customer",
     "Weather only",
     "Consequence class, service category and production category",
     "Customer name"
@@ -1118,7 +1242,7 @@
    "q": "Higher execution class usually means:",
    "o": [
     "More inspection and documentation",
-    "Less checking",
+    "Less checking, because higher class fabricators are trusted more",
     "No welding",
     "No records"
    ],
@@ -1189,7 +1313,7 @@
    "part": 3,
    "q": "Contract review is needed to:",
    "o": [
-    "Increase price",
+    "Agree a higher price for the work before production is scheduled",
     "Delay the order",
     "Confirm requirements and capability before starting",
     "Hide deviations"
@@ -1273,7 +1397,7 @@
    "part": 4,
    "q": "The extent of NDT depends on:",
    "o": [
-    "Mood",
+    "How busy the workshop is and how much time remains before delivery",
     "Execution class and specification",
     "Paint colour",
     "Packing"
@@ -1333,7 +1457,7 @@
    "part": 5,
    "q": "Document control ensures:",
    "o": [
-    "More paper",
+    "A larger number of copies of each drawing is kept at every station",
     "No documents",
     "Current versions are available and obsolete ones removed",
     "Old versions used"
@@ -1381,7 +1505,7 @@
    "part": 5,
    "q": "Management review looks at:",
    "o": [
-    "Only sales",
+    "Only the sales figures and the order book for the coming quarter",
     "Only weather",
     "Audits, complaints, performance and changes",
     "Only invoices"
@@ -1417,7 +1541,7 @@
    "part": 6,
    "q": "A notified body does which of the following?",
    "o": [
-    "Welds the product",
+    "Performs the welding of the critical joints on behalf of the maker",
     "Audits FPC and issues the certificate",
     "Sells steel",
     "Paints structures"
@@ -1454,7 +1578,7 @@
    "q": "Preparing a sample job file helps to:",
    "o": [
     "Show the system working from order to dispatch",
-    "Hide records",
+    "Replace the production records with one tidy summary for the audit",
     "Delay the audit",
     "Increase cost"
    ],
@@ -1477,7 +1601,7 @@
    "part": 6,
    "q": "A certificate for a factory applies:",
    "o": [
-    "To all factories",
+    "To every factory owned by the company, whatever each one produces",
     "To any class",
     "To the factory and its scope, not to every project",
     "To nothing"

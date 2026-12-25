@@ -1046,6 +1046,130 @@
    "notes": "Close the course."
   },
   {
+   "id": "deep-1",
+   "title": "Choosing and trusting a test",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Defect type",
+     "Surface and internal flaws need different methods."
+    ],
+    [
+     "Material",
+     "Magnetic testing works only on magnetic materials."
+    ],
+    [
+     "Access and surface",
+     "A rough or coated surface can hide or imitate indications."
+    ],
+    [
+     "Person",
+     "The result is only as good as the qualified operator and procedure."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: stainless pipe (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Magnetic testing requested for austenitic stainless"
+    ],
+    [
+     "What was missed",
+     "The material is not magnetisable"
+    ],
+    [
+     "Right action",
+     "Use penetrant testing for surface defects"
+    ],
+    [
+     "Lesson",
+     "Material decides the method"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: report without identity (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Report says \"welds accepted\" with no numbers"
+    ],
+    [
+     "What was missed",
+     "No traceability to items"
+    ],
+    [
+     "Right action",
+     "Reject report and request weld identification"
+    ],
+    [
+     "Lesson",
+     "An untraceable result proves nothing"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: NDT request",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Field",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Items",
+     "Welds W-31 to W-36, spool S4"
+    ],
+    [
+     "Method and extent",
+     "UT, extent as ITP"
+    ],
+    [
+     "Criteria",
+     "As project specification"
+    ],
+    [
+     "Surface",
+     "Ground smooth, cooled"
+    ],
+    [
+     "Return",
+     "Report with weld numbers and operator level"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 9712, Qualification of NDT personnel",
+    "ISO 17635, General rules for NDT of welds",
+    "ISO 17637, 3452, 17638, 17640, 17636 by method",
+    "ISO 5817, Quality levels for imperfections"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Ten rules to remember",
@@ -1191,7 +1315,7 @@
    "part": 2,
    "q": "What is the dwell time in PT?",
    "o": [
-    "The time the operator rests",
+    "The time the operator must wait between testing one item and the next",
     "The time the penetrant stays on the surface to enter defects",
     "The time to dry paint",
     "The time to print the report"
@@ -1287,7 +1411,7 @@
    "part": 3,
    "q": "Why test in two directions?",
    "o": [
-    "To waste time",
+    "To give a second operator the chance to repeat the test independently",
     "Defects are best found when perpendicular to the field",
     "To use more powder",
     "To confuse the operator"
@@ -1383,7 +1507,7 @@
    "part": 4,
    "q": "Which is a limitation of UT?",
    "o": [
-    "It needs radiation",
+    "It requires a radiation exclusion zone around the item being tested",
     "Strong dependence on operator skill and procedure",
     "It cannot find internal defects",
     "It always gives photos"
@@ -1431,7 +1555,7 @@
    "part": 5,
    "q": "RT produces:",
    "o": [
-    "Only sound",
+    "Only a live signal on a screen that cannot be stored for later review",
     "A permanent image of the inside of the part",
     "Only colours",
     "Only temperature"
@@ -1575,7 +1699,7 @@
    "part": 6,
    "q": "A common QA/QC mistake is:",
    "o": [
-    "Checking calibration",
+    "Checking that the instrument calibration is current before testing starts",
     "Accepting an NDT report without checking operator qualification",
     "Following up rejects",
     "Using the ITP"

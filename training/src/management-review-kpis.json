@@ -1031,6 +1031,130 @@
    "notes": "Ask the group first, then reveal the answer."
   },
   {
+   "id": "deep-1",
+   "title": "From numbers to decisions",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "A measure needs a question",
+     "Know what decision each indicator informs."
+    ],
+    [
+     "Trends beat snapshots",
+     "One point says little about direction."
+    ],
+    [
+     "Causes matter",
+     "A red value is the start of analysis, not the end."
+    ],
+    [
+     "Decisions are output",
+     "A review without actions is only a presentation."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: green but unhappy (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Delivery KPI is met, customers still complain"
+    ],
+    [
+     "Cause",
+     "KPI counts shipping date, not requested date"
+    ],
+    [
+     "Right action",
+     "Redefine the measure and reset the baseline"
+    ],
+    [
+     "Lesson",
+     "Measure what the customer feels"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: minutes with no actions (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Minutes say \"noted\" for every input"
+    ],
+    [
+     "Problem",
+     "No outputs required by the standard"
+    ],
+    [
+     "Right action",
+     "Record decisions, owners, resources and dates"
+    ],
+    [
+     "Lesson",
+     "End each topic with a decision"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: KPI card",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Field",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Name",
+     "First-pass inspection yield"
+    ],
+    [
+     "Formula",
+     "Accepted first time / inspected"
+    ],
+    [
+     "Source and owner",
+     "Inspection reports; QC lead"
+    ],
+    [
+     "Target and frequency",
+     "Agreed yearly; monthly"
+    ],
+    [
+     "Trigger",
+     "Two months below target starts analysis"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 9001, clauses 9.1 and 9.3",
+    "ISO 9004, Quality of an organization",
+    "ISO 9000, Fundamentals and vocabulary",
+    "Objectives and contract measures of your company"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Ten rules to remember",
@@ -1069,7 +1193,7 @@
    "q": "Clause 9.1.1 requires the organization to determine:",
    "o": [
     "What, how and when to monitor, measure, analyse and evaluate",
-    "Only the price",
+    "Only the price of each monitoring activity and the budget available for it",
     "Only who is the auditor",
     "Only the number of employees"
    ],
@@ -1165,7 +1289,7 @@
    "q": "A KPI definition should include:",
    "o": [
     "Formula, data source, owner, frequency and target",
-    "Only a name",
+    "Only a short name, so that the people who use it can remember it easily",
     "Only a colour",
     "Only a logo"
    ],
@@ -1188,7 +1312,7 @@
    "part": 2,
    "q": "A balanced set of KPIs covers:",
    "o": [
-    "Only costs",
+    "Only the costs and financial results that the accountants report monthly",
     "Only complaints",
     "Customers, processes, people, suppliers and improvement",
     "Only audits"
@@ -1298,7 +1422,7 @@
    "o": [
     "Only the weather",
     "Only holiday plans",
-    "Nothing",
+    "Only the number of meetings held and the pages of minutes produced",
     "Customer satisfaction and performance of external providers"
    ],
    "a": 3,
@@ -1416,7 +1540,7 @@
    "part": 5,
    "q": "A pre-read helps by:",
    "o": [
-    "Replacing the meeting",
+    "Replacing the meeting, so that decisions can be taken by e-mail alone",
     "Preparing participants for discussion and decisions",
     "Hiding data",
     "Removing minutes"
@@ -1466,7 +1590,7 @@
    "o": [
     "The review is cancelled forever",
     "They can join remotely if top management is truly involved",
-    "The minutes are skipped",
+    "The minutes are skipped, because an absent person cannot confirm them",
     "Nobody is told"
    ],
    "a": 1,
@@ -1560,7 +1684,7 @@
    "part": 6,
    "q": "What is a good way to improve the review?",
    "o": [
-    "Make it longer",
+    "Make the reports longer so that every figure the company holds is shown",
     "Ask participants for feedback and shorten reports",
     "Remove decisions",
     "Skip it"
@@ -1572,7 +1696,7 @@
    "part": 6,
    "q": "Can the QMS review be combined with a business meeting?",
    "o": [
-    "No, never",
+    "No, the standard requires a separate meeting held only for the QMS",
     "Only on Fridays",
     "Yes, if all required inputs are covered and records kept",
     "Only with auditors"
@@ -1584,7 +1708,7 @@
    "part": 6,
    "q": "The purpose of management review is:",
    "o": [
-    "To blame employees",
+    "To identify employees whose mistakes caused the problems of the year",
     "To avoid audits",
     "To reduce training",
     "To keep the QMS suitable, adequate, effective and aligned with strategy"

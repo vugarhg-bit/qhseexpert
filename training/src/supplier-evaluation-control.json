@@ -1038,6 +1038,131 @@
    "notes": "Ask the group first, then reveal the answer."
   },
   {
+   "id": "deep-1",
+   "title": "Control that matches the risk",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Impact first",
+     "Ask what happens to your customer if this supply is wrong."
+    ],
+    [
+     "Order clearly",
+     "Suppliers cannot meet requirements they never received."
+    ],
+    [
+     "Verify wisely",
+     "Check more where failure hurts more or cannot be seen later."
+    ],
+    [
+     "Use performance",
+     "Ratings must reflect real deliveries."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: unclear order (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Fasteners arrive without coating or certificates"
+    ],
+    [
+     "Cause",
+     "Order stated size and quantity only"
+    ],
+    [
+     "Right action",
+     "Hold goods, correct the order template"
+    ],
+    [
+     "Lesson",
+     "Write the grade, standard, coating and documents"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: subcontracted NDT (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "NDT firm sends a technician without valid approval"
+    ],
+    [
+     "Cause",
+     "Qualification not checked before the visit"
+    ],
+    [
+     "Right action",
+     "Stop, request a qualified person, review past reports"
+    ],
+    [
+     "Lesson",
+     "Approve people as well as companies"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: scorecard",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Measure",
+    "Result",
+    "Action"
+   ],
+   "rows": [
+    [
+     "On-time delivery",
+     "Below target",
+     "Agree recovery plan"
+    ],
+    [
+     "Rejected lots",
+     "One this quarter",
+     "Corrective action request"
+    ],
+    [
+     "Documents complete",
+     "Yes",
+     "None"
+    ],
+    [
+     "Overall",
+     "Conditional",
+     "Review in three months"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 9001, clause 8.4 Externally provided processes",
+    "ISO 9000, definitions",
+    "ISO 10005 for quality plans with suppliers",
+    "Contract and client approval requirements apply"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Ten rules to remember",
@@ -1159,7 +1284,7 @@
    "part": 2,
    "q": "Clause 8.4.1 requires criteria for:",
    "o": [
-    "Only price comparison",
+    "Comparing the prices offered by several providers for the same item",
     "Only payment",
     "Only transport",
     "Evaluation, selection, monitoring and re-evaluation of providers"
@@ -1172,7 +1297,7 @@
    "q": "A supplier certificate such as ISO 9001 is:",
    "o": [
     "Useful evidence but not a replacement for checking the product",
-    "A guarantee of every delivery",
+    "A guarantee that every delivery from that supplier will conform",
     "Never relevant",
     "A legal document for customs"
    ],
@@ -1185,7 +1310,7 @@
    "o": [
     "Rejected",
     "Approved with limits or additional controls",
-    "Approved without limits",
+    "Approved without any limits because the price was found acceptable",
     "Pending payment"
    ],
    "a": 1,
@@ -1387,7 +1512,7 @@
    "part": 4,
    "q": "Material is delivered without the required certificate. You should:",
    "o": [
-    "Use it anyway",
+    "Use it now and ask the supplier to send the certificate later",
     "Paint it",
     "Hold it until the certificate is received and checked",
     "Destroy it immediately"
@@ -1460,7 +1585,7 @@
    "q": "If a supplier's performance is poor, a good first step is:",
    "o": [
     "Discuss it and agree an improvement plan",
-    "Ignore it",
+    "Remove them from the approved list without any discussion",
     "Hide data",
     "Order double"
    ],
@@ -1519,7 +1644,7 @@
    "part": 6,
    "q": "Why are special processes at subcontractors critical?",
    "o": [
-    "They are cheap",
+    "Their price is usually low and easy to compare between bidders",
     "Their results cannot be fully verified later",
     "They are optional",
     "They have no records"
@@ -1591,7 +1716,7 @@
    "part": 6,
    "q": "The purpose of supplier control is:",
    "o": [
-    "To increase paperwork",
+    "To increase the number of documents exchanged with providers",
     "To reduce quality",
     "To avoid customers",
     "To ensure external provision meets requirements"

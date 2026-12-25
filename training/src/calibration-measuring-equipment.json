@@ -901,6 +901,130 @@
    "notes": "Traceability from record to instrument."
   },
   {
+   "id": "deep-1",
+   "title": "Why calibration matters to decisions",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Wrong reading, wrong decision",
+     "Good parts are rejected or bad parts accepted."
+    ],
+    [
+     "Drift",
+     "Instruments change with use, heat and shocks."
+    ],
+    [
+     "Traceability",
+     "A result must link back to a recognised standard."
+    ],
+    [
+     "Status",
+     "Users need to see at a glance whether an instrument may be used."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: dropped gauge (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A torque wrench falls from a platform"
+    ],
+    [
+     "What was missed",
+     "It returns to the toolbox"
+    ],
+    [
+     "Right action",
+     "Tag it, check it, review joints tightened after"
+    ],
+    [
+     "Lesson",
+     "A shock can change accuracy without visible damage"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: wrong range (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A large gauge is used to read a small pressure"
+    ],
+    [
+     "What was missed",
+     "Resolution too coarse for the tolerance"
+    ],
+    [
+     "Right action",
+     "Select range and accuracy for the measurement"
+    ],
+    [
+     "Lesson",
+     "Calibrated does not mean suitable"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: register entry",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Field",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "ID",
+     "PG-114 pressure gauge"
+    ],
+    [
+     "Range",
+     "0 to 25 bar"
+    ],
+    [
+     "Certificate",
+     "Traceable, as-found within tolerance"
+    ],
+    [
+     "Due date",
+     "Shown on label and register"
+    ],
+    [
+     "Location",
+     "Test bay 2, owner: QC lead"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 9001, clause 7.1.5",
+    "ISO 10012, Measurement management",
+    "ISO/IEC 17025, Competence of calibration laboratories",
+    "ILAC-G24 / OIML D 10, Calibration intervals"
+   ]
+  },
+  {
    "id": "golden",
    "layout": "rules",
    "title": "Golden rules for measuring equipment",
@@ -938,7 +1062,7 @@
    "part": 1,
    "q": "According to the VIM, what is calibration?",
    "o": [
-    "Adjusting an instrument until it reads correctly",
+    "Adjusting an instrument until its indication matches the value that is expected",
     "An operation that relates instrument indications to values from measurement standards with known uncertainty",
     "Checking that an instrument is clean",
     "Replacing worn parts of an instrument"
@@ -974,7 +1098,7 @@
    "part": 1,
    "q": "What is metrological traceability?",
    "o": [
-    "Knowing who bought the instrument",
+    "Knowing who bought the instrument and where it has been stored since then",
     "Relating a result to a reference through a documented unbroken chain of calibrations",
     "A GPS tag on the instrument",
     "Keeping instruments in a locked store"
@@ -986,7 +1110,7 @@
    "part": 1,
    "q": "Under ISO 9001 7.1.5.2, measuring equipment must be calibrated or verified against standards traceable to what?",
    "o": [
-    "The manufacturer's catalogue",
+    "The values published in the catalogue of the instrument manufacturer",
     "The last inspection report",
     "The client's specification",
     "International or national measurement standards"
@@ -998,7 +1122,7 @@
    "part": 1,
    "q": "What does ISO 9001 require when no international or national standard exists?",
    "o": [
-    "Calibration is not needed",
+    "Calibration may be omitted and the equipment used on the maker's word",
     "Keep evidence of the basis used for calibration or verification",
     "Use any similar instrument",
     "Ask the certification body to calibrate it"
@@ -1046,7 +1170,7 @@
    "part": 1,
    "q": "What does ISO 45001 clause 9.1.1 require for monitoring and measuring equipment?",
    "o": [
-    "That only the client may own it",
+    "That all monitoring equipment is replaced at fixed intervals of one year",
     "That it is replaced every year",
     "That it is calibrated or verified as applicable, and used and maintained as appropriate",
     "Nothing; it applies only to ISO 9001"
@@ -1166,7 +1290,7 @@
    "part": 3,
    "q": "Which information should a measuring equipment register include?",
    "o": [
-    "Only the purchase date",
+    "Only the purchase date, price and supplier of each item of equipment",
     "Unique ID, range, tolerance, interval, due date and status",
     "The user's home address",
     "The colour of the case"
@@ -1190,7 +1314,7 @@
    "part": 3,
    "q": "Which is part of metrological confirmation?",
    "o": [
-    "Checking the supplier's invoice",
+    "Checking that the invoice from the calibration laboratory has been paid",
     "Buying a new instrument every year",
     "Painting the instrument",
     "Comparing calibration results with the required tolerance and deciding on use"
@@ -1311,7 +1435,7 @@
    "q": "What is a bump test of a gas detector?",
    "o": [
     "A short exposure to known gas to confirm sensors and alarms respond",
-    "A full laboratory calibration",
+    "A full laboratory calibration carried out before each working shift",
     "A battery check",
     "Dropping it to test its case"
    ],
@@ -1370,7 +1494,7 @@
    "part": 5,
    "q": "What does ISO 9001 require when measuring equipment is found unfit?",
    "o": [
-    "Only buy a new instrument",
+    "Replace the equipment and file the failed certificate with the old records",
     "Nothing",
     "Inform the certification body within 24 hours",
     "Determine if the validity of previous results has been adversely affected and act"
@@ -1406,7 +1530,7 @@
    "part": 5,
    "q": "An instrument is found overdue after it was used for two weeks. What should be done?",
    "o": [
-    "Nothing, it was only two weeks",
+    "Nothing further, because two weeks is within a normal grace period",
     "Calibrate it and assess the work measured since the due date",
     "Change the due date",
     "Retire the user"
@@ -1454,7 +1578,7 @@
    "part": 5,
    "q": "An instrument is within tolerance only after adjustment by the lab. What does this mean for past results?",
    "o": [
-    "They are automatically valid",
+    "They are automatically valid, because the instrument now meets tolerance",
     "The as-found error must be assessed because it applied while in use",
     "They must all be destroyed",
     "Nothing; adjustment fixes the past"
@@ -1526,7 +1650,7 @@
    "part": 6,
    "q": "Which question would an auditor ask to test traceability of results?",
    "o": [
-    "What is the price of this caliper?",
+    "How much did this caliper cost and which supplier provided it?",
     "Which instrument was used on this record, and was it valid on that date?",
     "Who designed the logo?",
     "How many staff are on leave?"

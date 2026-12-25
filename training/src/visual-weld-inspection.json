@@ -970,6 +970,130 @@
    "notes": "Connect this to the project ITP and welding coordination plan. These documents define the points."
   },
   {
+   "id": "deep-1",
+   "title": "Why looking early pays off",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Before welding",
+     "Fit-up errors are cheap to correct before the arc starts."
+    ],
+    [
+     "Root pass",
+     "It disappears under later passes and cannot be seen again."
+    ],
+    [
+     "Light and angle",
+     "Small cracks and undercut hide in poor light."
+    ],
+    [
+     "Criteria first",
+     "Without an acceptance level, two inspectors give two answers."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: wet joint (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Porosity appears after rain on site welds"
+    ],
+    [
+     "What was missed",
+     "No shelter, damp edges and electrodes"
+    ],
+    [
+     "Right action",
+     "Remove defects, dry, protect, control consumables"
+    ],
+    [
+     "Lesson",
+     "Conditions are part of the procedure"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: oversize cap (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A very high cap is accepted as \"stronger\""
+    ],
+    [
+     "What was missed",
+     "Excess reinforcement raises stress at the toe"
+    ],
+    [
+     "Right action",
+     "Compare with the acceptance level and dress"
+    ],
+    [
+     "Lesson",
+     "Bigger is not better"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: visual inspection report",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Field",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Weld",
+     "Joint W-17, frame F2"
+    ],
+    [
+     "Stage",
+     "After welding, cleaned, unpainted"
+    ],
+    [
+     "Criteria",
+     "Project level from ISO 5817"
+    ],
+    [
+     "Finding",
+     "Undercut at toe, length marked"
+    ],
+    [
+     "Decision",
+     "Repair and re-inspect; signed and dated"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 17637, Visual testing of fusion-welded joints",
+    "ISO 5817, Quality levels for imperfections",
+    "ISO 6520-1, Classification of imperfections",
+    "ISO 3834, Quality requirements for fusion welding"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Ten rules for the weld inspector",
@@ -1008,7 +1132,7 @@
    "q": "What is the main purpose of a WPS?",
    "o": [
     "To give the welder the approved procedure for the joint",
-    "To record the welder's salary",
+    "To record the hours and qualifications of each welder working on the joint",
     "To list the material suppliers",
     "To replace the drawing"
    ],
@@ -1056,7 +1180,7 @@
    "q": "For direct visual testing the eye should be within:",
    "o": [
     "600 mm of the surface, at an angle of at least 30°",
-    "2 m, at any angle",
+    "Within 2 m of the surface, at any angle that the lighting allows",
     "100 mm, at 90° only",
     "1 m, at 10°"
    ],
@@ -1079,7 +1203,7 @@
    "part": 1,
    "q": "Welding is called a special process because:",
    "o": [
-    "It is dangerous",
+    "It is carried out only by people who hold a special licence to do it",
     "It is expensive",
     "Its quality cannot be fully verified in the finished product",
     "It is done outdoors"
@@ -1152,7 +1276,7 @@
    "q": "A welder's approval certificate should be checked for:",
    "o": [
     "Process, material group, thickness and position covered",
-    "Only the name",
+    "Only that the welder's name and photograph match the person on site",
     "Only the date of issue",
     "The photo only"
    ],
@@ -1235,7 +1359,7 @@
    "part": 3,
    "q": "Why is slag removed between runs?",
    "o": [
-    "To make the weld heavier",
+    "To increase the weight of weld metal deposited in each following run",
     "To save consumables",
     "To change the color",
     "To avoid slag inclusions and lack of fusion"
@@ -1331,7 +1455,7 @@
    "part": 4,
    "q": "Cracks are:",
    "o": [
-    "Allowed if short",
+    "Allowed at any level if they are shorter than the plate thickness",
     "Allowed in level D",
     "Allowed if painted",
     "Not accepted at any quality level of ISO 5817"
@@ -1392,7 +1516,7 @@
    "q": "Lack of fusion means:",
    "o": [
     "The weld metal does not bond to the parent metal or previous run",
-    "The weld is too large",
+    "The finished weld is larger than the size that the drawing requires",
     "The weld has cooled slowly",
     "The paint is thick"
    ],
@@ -1403,7 +1527,7 @@
    "part": 4,
    "q": "Before the final inspection, the weld should be:",
    "o": [
-    "Painted first",
+    "Painted with primer so that surface defects show up more clearly",
     "Cleaned of slag and spatter, and not yet coated",
     "Covered with insulation",
     "Left with slag"
@@ -1451,7 +1575,7 @@
    "part": 5,
    "q": "If a result is borderline, the inspector should:",
    "o": [
-    "Accept it without notes",
+    "Accept it without notes if the welder has a good record on the project",
     "Refer to the responsible person and record it",
     "Reject it silently",
     "Ask the welder to decide"
@@ -1475,7 +1599,7 @@
    "part": 5,
    "q": "A weld inspection report should include:",
    "o": [
-    "Only the date",
+    "Only the date of the inspection and the signature of the inspector",
     "Only the result",
     "Only the welder's name",
     "Weld ID, WPS, welder, method, result, inspector and date"

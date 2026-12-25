@@ -1063,6 +1063,130 @@
    "notes": "Ask the group first, then reveal the answer."
   },
   {
+   "id": "deep-1",
+   "title": "Why coatings fail early",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Contamination",
+     "Salt, oil or dust sit between steel and paint."
+    ],
+    [
+     "Moisture",
+     "Condensation forms when steel is colder than the dew point allows."
+    ],
+    [
+     "Thickness",
+     "Too little gives weak protection; too much can crack."
+    ],
+    [
+     "Edges",
+     "Paint pulls back from sharp edges and welds."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: rust at welds (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Rust spots appear only along welds"
+    ],
+    [
+     "What was missed",
+     "Spatter left and no stripe coat"
+    ],
+    [
+     "Right action",
+     "Dress welds, stripe coat, re-measure"
+    ],
+    [
+     "Lesson",
+     "Prepare details, not only flat plate"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: soft film (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Second coat is soft the next day"
+    ],
+    [
+     "What was missed",
+     "Wrong mixing ratio"
+    ],
+    [
+     "Right action",
+     "Remove and recoat; record batches"
+    ],
+    [
+     "Lesson",
+     "Two-pack paints need the full correct ratio"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: daily coating record",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Field",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Surface",
+     "Blasted to specified grade, profile checked"
+    ],
+    [
+     "Conditions",
+     "Air, steel, humidity, dew point logged"
+    ],
+    [
+     "Product",
+     "Batch numbers, mix time, pot life"
+    ],
+    [
+     "DFT",
+     "Readings listed by area, within limits"
+    ],
+    [
+     "Release",
+     "Inspector signature at hold point"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 8501 and ISO 8502, Surface preparation",
+    "ISO 8503, Surface profile",
+    "ISO 12944, Corrosion protection by paint systems",
+    "ISO 19840 and ISO 2808, Film thickness"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Ten rules to remember",
@@ -1101,7 +1225,7 @@
    "q": "Most coating failures start with:",
    "o": [
     "Poor surface preparation or wrong conditions",
-    "The colour of the paint",
+    "The colour and gloss level of the topcoat chosen by the client",
     "The brand of the brush",
     "The driver"
    ],
@@ -1220,7 +1344,7 @@
    "part": 2,
    "q": "Soluble salts on steel can cause:",
    "o": [
-    "Better adhesion",
+    "Better adhesion of the primer, because salt roughens the surface",
     "Faster drying only",
     "Blistering and rust under the coating",
     "No effect"
@@ -1352,7 +1476,7 @@
    "part": 4,
    "q": "Pot life is:",
    "o": [
-    "The time to clean the pot",
+    "The time needed to clean the mixing pot and tools after the shift",
     "The time a mixed two-pack paint can be used",
     "The paint price",
     "The storage life"
@@ -1412,7 +1536,7 @@
    "part": 4,
    "q": "DFT readings should be:",
    "o": [
-    "Taken only in one spot",
+    "Taken at one convenient spot that represents the whole structure",
     "Estimated",
     "Spread across areas and compared with the specification",
     "Guessed"
@@ -1556,7 +1680,7 @@
    "part": 6,
    "q": "The daily inspection report should include:",
    "o": [
-    "Only the date",
+    "Only the date of the work and the name of the painting foreman",
     "Only the weather",
     "Environmental readings, product batches and DFT readings",
     "Nothing"
@@ -1568,7 +1692,7 @@
    "part": 6,
    "q": "Acceptance criteria for DFT come from:",
    "o": [
-    "The inspector's opinion",
+    "The inspector's own judgement of what looks sufficient on the day",
     "The painter",
     "The driver",
     "The specification and referenced standards"
@@ -1604,7 +1728,7 @@
    "part": 6,
    "q": "The final coating dossier includes:",
    "o": [
-    "Only an invoice",
+    "Only the invoice, delivery notes and a few photographs of the work",
     "Only photos",
     "Data sheets, daily reports, DFT records and NCRs",
     "Only the brush"
@@ -1616,7 +1740,7 @@
    "part": 6,
    "q": "The theme of this course is:",
    "o": [
-    "Paint colour",
+    "The choice of paint colour decides how long the system will last",
     "Brush brand",
     "Speed over all",
     "Quality depends on preparation, conditions and records"

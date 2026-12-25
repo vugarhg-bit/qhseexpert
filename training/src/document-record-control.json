@@ -1060,6 +1060,130 @@
    "notes": "Ask the group first, then reveal the answer."
   },
   {
+   "id": "deep-1",
+   "title": "Why document control protects work",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "One truth",
+     "Everyone follows the same current instruction."
+    ],
+    [
+     "Safe change",
+     "Changes are reviewed before they reach the floor."
+    ],
+    [
+     "Evidence",
+     "Records show what was done, by whom and when."
+    ],
+    [
+     "Memory",
+     "Knowledge stays when people leave."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: old checklist (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A crew uses a printed checklist from last year"
+    ],
+    [
+     "What was missed",
+     "Copies not controlled after revision"
+    ],
+    [
+     "Right action",
+     "Replace copies, check work done with the old one"
+    ],
+    [
+     "Lesson",
+     "Control printed copies too"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: lost records (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Test results are stored on one personal laptop"
+    ],
+    [
+     "What was missed",
+     "No backup or defined location"
+    ],
+    [
+     "Right action",
+     "Move to controlled storage with access rights"
+    ],
+    [
+     "Lesson",
+     "A record you cannot find does not exist"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: master list entry",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Field",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Number and title",
+     "QP-07 Calibration"
+    ],
+    [
+     "Revision and date",
+     "Rev 3, date shown"
+    ],
+    [
+     "Owner and approver",
+     "QC lead, QA manager"
+    ],
+    [
+     "Location",
+     "Shared system, read only"
+    ],
+    [
+     "Change",
+     "Interval review rule added"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 9001, clause 7.5 Documented information",
+    "ISO 9000, definitions",
+    "ISO 15489, Records management",
+    "Legal and contract retention periods apply"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Ten rules to remember",
@@ -1146,7 +1270,7 @@
    "q": "The extent of documented information depends on:",
    "o": [
     "Size, activities, process complexity and competence of people",
-    "The preference of the auditor",
+    "The preferences of the auditor who performs the certification visit",
     "The number of managers",
     "A fixed list in ISO 9001"
    ],
@@ -1169,7 +1293,7 @@
    "part": 1,
    "q": "Which is a risk of poor document control?",
    "o": [
-    "Faster audits",
+    "Audits are completed faster because fewer documents need checking",
     "Lower costs for ever",
     "Staff use outdated instructions and repeat mistakes",
     "Better traceability"
@@ -1217,7 +1341,7 @@
    "part": 2,
    "q": "The master list of documents shows:",
    "o": [
-    "Only forms",
+    "Only the blank forms that staff may print from the shared folder",
     "Only old documents",
     "Every controlled document with its current revision",
     "The staff salary list"
@@ -1229,7 +1353,7 @@
    "part": 2,
    "q": "A good procedure is written:",
    "o": [
-    "In complex legal text",
+    "In formal legal language so that it cannot be questioned later",
     "Without responsibilities",
     "Only by external consultants",
     "In plain language, in the order of work, with roles"
@@ -1277,7 +1401,7 @@
    "part": 3,
    "q": "A change to a controlled document should:",
    "o": [
-    "Be written by hand on the copy",
+    "Be written by hand on the printed copy that is kept at the workplace",
     "Be agreed verbally",
     "Be hidden from users",
     "Follow the approved change route and create a new revision"
@@ -1349,7 +1473,7 @@
    "part": 4,
    "q": "Clause 7.5.3.1 requires documented information to be:",
    "o": [
-    "Hidden",
+    "Kept locked away so that users cannot change or damage the content",
     "Available and suitable for use where and when needed",
     "Only on paper",
     "Only in the manager's office"
@@ -1421,7 +1545,7 @@
    "part": 4,
    "q": "Which is a good practice for cloud tools?",
    "o": [
-    "Use personal accounts",
+    "Use personal accounts so that staff can work from any device at home",
     "Share links with anyone",
     "Disable version history",
     "Use approved company tools with role-based access"
@@ -1457,7 +1581,7 @@
    "part": 5,
    "q": "How is an error on a paper record corrected?",
    "o": [
-    "Correction fluid",
+    "Cover it with correction fluid and write the right value on top",
     "Tearing the page",
     "One line through it, correct entry, initials and date",
     "Overwriting"
@@ -1541,7 +1665,7 @@
    "part": 6,
    "q": "Which is a typical document control finding?",
    "o": [
-    "Too many safe records",
+    "Every record is complete, legible and stored in the correct place",
     "Obsolete documents found at the workplace",
     "A tidy master list",
     "Training completed"
@@ -1553,7 +1677,7 @@
    "part": 6,
    "q": "How does an auditor often check document control?",
    "o": [
-    "Counts the staff",
+    "Counts how many procedures exist and compares it with last year",
     "Reviews the price list",
     "Compares a document at the workplace with the master list",
     "Skips the workplace"
@@ -1613,7 +1737,7 @@
    "part": 6,
    "q": "What is the purpose of document and record control?",
    "o": [
-    "More paperwork",
+    "To produce more paperwork that shows how busy the organisation is",
     "Staff supervision",
     "Reducing training",
     "Right information at the right place and trustworthy evidence"

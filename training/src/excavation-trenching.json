@@ -834,6 +834,131 @@
    "notes": "Ask the question, give time to think, then reveal the answer."
   },
   {
+   "id": "deep-1",
+   "title": "Why soil surprises people",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "It looks firm",
+     "A face can stand for hours and then fail without warning."
+    ],
+    [
+     "Water weakens",
+     "Rain, leaks and pumping change the strength of the ground."
+    ],
+    [
+     "Old disturbance",
+     "Backfilled ground behaves worse than undisturbed ground."
+    ],
+    [
+     "Load and vibration",
+     "Spoil, vehicles and compaction near the edge push the wall in."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: quick joint (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A fitter steps into an unsupported trench \"for two minutes\""
+    ],
+    [
+     "What was missed",
+     "No protection, no ladder"
+    ],
+    [
+     "Right action",
+     "Install the trench box and ladder first"
+    ],
+    [
+     "Lesson",
+     "A collapse needs seconds, not minutes"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: unmarked cable (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "The bucket exposes a cable tile not on the drawing"
+    ],
+    [
+     "What was missed",
+     "No locator sweep of this section"
+    ],
+    [
+     "Right action",
+     "Stop machine, treat as live, locate and hand dig"
+    ],
+    [
+     "Lesson",
+     "Drawings guide; detection and care confirm"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: daily inspection record",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Check",
+    "Finding",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Sides and support",
+     "Box in place, no gaps",
+     "None"
+    ],
+    [
+     "Spoil",
+     "Too close at east end",
+     "Moved back before entry"
+    ],
+    [
+     "Water",
+     "Small amount at low point",
+     "Pump started, rechecked"
+    ],
+    [
+     "Access",
+     "Ladder within reach of crew",
+     "None"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "OSHA 29 CFR 1926 Subpart P, Excavations",
+    "UK HSE HSG47, Avoiding danger from underground services",
+    "UK Construction (Design and Management) Regulations 2015",
+    "Your site permit to dig procedure"
+   ]
+  },
+  {
    "id": "golden",
    "layout": "rules",
    "title": "Golden rules for excavations",
@@ -896,7 +1021,7 @@
    "part": 1,
    "q": "What does HSE say about ground standing unsupported?",
    "o": [
-    "Clay always stands unsupported",
+    "Firm clay can be relied on to stand unsupported for the whole working day",
     "Dry ground never collapses",
     "No ground can be relied upon to stand unsupported in all circumstances",
     "Only sand needs support"
@@ -1029,7 +1154,7 @@
    "q": "While the excavation is open, exposed underground installations must be…",
    "o": [
     "protected, supported or removed as necessary",
-    "left hanging unsupported",
+    "left unsupported so that any movement in them is easy to notice early",
     "used as steps",
     "painted"
    ],
@@ -1100,7 +1225,7 @@
    "part": 3,
    "q": "A 4 ft deep trench: when can it be left without a protective system?",
    "o": [
-    "Always",
+    "Always, because trenches shallower than five feet cannot cause injury",
     "Never",
     "Only at night",
     "When a competent person's examination shows no indication of potential cave-in"
@@ -1172,7 +1297,7 @@
    "part": 3,
    "q": "When may workers be inside a trench shield?",
    "o": [
-    "While it is being installed",
+    "While the shield is being lowered into position by the excavator",
     "Only when it is in place and not being moved vertically",
     "While it is being lifted vertically",
     "While it is being removed"
@@ -1196,7 +1321,7 @@
    "part": 3,
    "q": "How are support systems removed?",
    "o": [
-    "From the top down",
+    "From the top down, removing all supports before backfilling begins",
     "All at once",
     "By pulling with the excavator from inside",
     "From the bottom up, with backfill progressing as they are removed"
@@ -1268,7 +1393,7 @@
    "part": 4,
    "q": "What does OSHA require where a mobile equipment operator does not have a clear view of the edge?",
    "o": [
-    "Nothing",
+    "Nothing further, provided the operator sounds the horn when approaching",
     "Driving faster",
     "A warning system such as barricades, signals or stop logs",
     "Turning off the lights"
@@ -1316,7 +1441,7 @@
    "part": 4,
    "q": "What does HSE say about petrol or diesel engines in excavations?",
    "o": [
-    "Always allowed",
+    "They may be used freely, because exhaust gases rise out of the excavation",
     "Allowed if the engine is small",
     "Not to be used without ducted fumes or forced ventilation",
     "Only diesel is allowed"
@@ -1425,7 +1550,7 @@
    "q": "How often must a competent person inspect an excavation under OSHA?",
    "o": [
     "Weekly",
-    "Monthly",
+    "Once a month, or whenever the client's representative asks for a check",
     "Only once at the start",
     "Daily, before work and as needed, and after rainstorms"
    ],
@@ -1437,7 +1562,7 @@
    "q": "Which is a sign of distress in an excavation?",
    "o": [
     "A ladder within 25 ft",
-    "Spoil 2 ft back",
+    "A spoil heap placed more than 0.6 m back from the edge of the excavation",
     "Cracks in the ground parallel to the edge",
     "A dry trench bottom"
    ],

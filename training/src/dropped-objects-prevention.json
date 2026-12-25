@@ -881,6 +881,136 @@
    "notes": "Reinforce the reporting culture."
   },
   {
+   "id": "deep-1",
+   "title": "Why objects fall",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Vibration",
+     "Fasteners loosen slowly on cranes, engines and structures."
+    ],
+    [
+     "Corrosion",
+     "Brackets and pins weaken where nobody looks closely."
+    ],
+    [
+     "Modification",
+     "New equipment is added without secondary retention."
+    ],
+    [
+     "Human handling",
+     "Tools and parts are carried, passed and set down without a tether or container."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: the floodlight (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A floodlight hangs by one bolt after a storm"
+    ],
+    [
+     "What was missed",
+     "No safety wire and no post-storm check"
+    ],
+    [
+     "Right action",
+     "Barrier below, secure, replace fixings"
+    ],
+    [
+     "Lesson",
+     "Inspect after severe weather and fit secondary retention"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: the shackle pin (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A rigger passes a pin up by hand on a ladder"
+    ],
+    [
+     "What was missed",
+     "No bag or line for lifting parts"
+    ],
+    [
+     "Right action",
+     "Hoist parts in a closed bag"
+    ],
+    [
+     "Lesson",
+     "Hands are for the ladder"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: walk-down record",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Item",
+    "Location",
+    "Condition",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Camera bracket",
+     "Mast 2",
+     "No safety wire",
+     "Fit wire today"
+    ],
+    [
+     "Grating clip",
+     "Deck B",
+     "Two missing",
+     "Barrier, replace"
+    ],
+    [
+     "Cable tray cover",
+     "Pipe rack",
+     "Loose",
+     "Refix with locking nut"
+    ],
+    [
+     "Spare bolts",
+     "Platform 4",
+     "Left loose",
+     "Removed"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "UK Work at Height Regulations 2005, regulations 10 and 11",
+    "DROPS, Reliable Securing guidance",
+    "ANSI/ISEA 121, Dropped object prevention solutions",
+    "OSHA 29 CFR 1926.501(c) and 1926.502(j)"
+   ]
+  },
+  {
    "id": "golden",
    "layout": "rules",
    "title": "Golden rules for dropped objects prevention",
@@ -918,7 +1048,7 @@
    "part": 1,
    "q": "Which describes a static dropped object?",
    "o": [
-    "An object knocked off a beam by a swinging load",
+    "An object knocked from a beam when a swinging load strikes it during a lift",
     "An object blown off a deck by wind",
     "An object thrown from a scaffold",
     "An object that falls under its own weight with no applied force"
@@ -966,7 +1096,7 @@
    "part": 1,
    "q": "What does UK Work at Height Regulations 2005 Reg. 10(1) require first?",
    "o": [
-    "Issue hard hats to everyone on site",
+    "Issue head protection to every person who may pass below the work area",
     "Prevent, so far as reasonably practicable, the fall of any material or object",
     "Install debris nets on all structures",
     "Carry out a quarterly survey"
@@ -978,7 +1108,7 @@
    "part": 1,
    "q": "Under UK WAHR 2005 Reg. 10(3), what is not allowed?",
    "o": [
-    "Storing materials on scaffolds",
+    "Keeping materials on a scaffold platform while the work there is in progress",
     "Using tool bags at height",
     "Throwing or tipping material from height where it is liable to cause injury",
     "Lowering materials with a hoist"
@@ -1002,7 +1132,7 @@
    "part": 1,
    "q": "Why is a hard hat not enough protection against dropped objects on its own?",
    "o": [
-    "Hard hats are only for electrical work",
+    "Head protection is designed only to protect against electrical contact",
     "Hard hats are not designed to protect against heavy objects falling from great height",
     "Hard hats wear out within a week",
     "Hard hats block vision upwards"
@@ -1038,7 +1168,7 @@
    "part": 2,
    "q": "What is the main purpose of a dropped object survey (walk-down)?",
    "o": [
-    "To count the number of workers at height",
+    "To count the people working at height and confirm their access permits",
     "To measure noise at height",
     "To check permits are signed",
     "To find loose, damaged, corroded or unsecured items before they fall"
@@ -1099,7 +1229,7 @@
    "q": "When setting a zone below overhead work, why should it be larger than the area directly below?",
    "o": [
     "To give room for parking",
-    "Because the law sets a 50 m radius",
+    "Because client procedures always set a fixed fifty metre radius for any work",
     "To reduce paperwork",
     "Because objects can bounce, deflect off steel or be carried by wind"
    ],
@@ -1134,7 +1264,7 @@
    "part": 2,
    "q": "Wind is increasing during work on an open deck. What should be done first with loose light materials?",
    "o": [
-    "Leave them until the end of the shift",
+    "Leave them where they are and finish the planned task as quickly as possible",
     "Secure them or remove them before the wind lifts them",
     "Throw them to the ground quickly",
     "Cover them with a cloth only"
@@ -1146,7 +1276,7 @@
    "part": 3,
    "q": "Which is a primary fixing?",
    "o": [
-    "A safety wire",
+    "A steel safety wire fitted between the item and the supporting structure",
     "A bolt and nut holding a bracket",
     "A split pin",
     "A debris net"
@@ -1158,7 +1288,7 @@
    "part": 3,
    "q": "What is the purpose of secondary retention?",
    "o": [
-    "To catch the item after it falls",
+    "To catch the item and hold it if the primary fixing fails completely",
     "To make inspection unnecessary",
     "To stop the primary fixing from loosening or backing out",
     "To label the item"
@@ -1219,7 +1349,7 @@
    "q": "A new camera is to be installed on a mast. What process should control this?",
    "o": [
     "The fire permit",
-    "No process; it is a small item",
+    "No formal process, because a camera is too small an item to need review",
     "Only a verbal agreement with the electrician",
     "Management of change, including design of fixing and safety securing"
    ],
@@ -1243,7 +1373,7 @@
    "q": "Why should safety securing be kept as short as practical?",
    "o": [
     "To save material cost",
-    "Because long wires corrode faster",
+    "Because longer safety wires corrode faster in a marine environment",
     "To make it invisible",
     "So the item cannot swing far and strike people or equipment"
    ],
@@ -1254,7 +1384,7 @@
    "part": 4,
    "q": "Which four categories of equipment does ANSI/ISEA 121-2018 cover?",
    "o": [
-    "Nets, barricades, toeboards and signs",
+    "Debris nets, barricade systems, toe boards and overhead warning signs",
     "Hard hats, gloves, boots and glasses",
     "Anchor attachments, tool attachments, tool tethers and containers",
     "Cranes, hoists, slings and shackles"
@@ -1278,7 +1408,7 @@
    "part": 4,
    "q": "Where should a tool tether normally NOT be attached?",
    "o": [
-    "A tool anchor designed for tethering",
+    "A dedicated tool anchor point designed and rated by the tether manufacturer",
     "The fall-arrest D-ring of a harness, unless the harness maker allows it",
     "A structural anchor rated for the tool",
     "A wrist strap rated for the tool"
@@ -1305,7 +1435,7 @@
     "Throw it gently",
     "Lower it in a closed bag on a rope or hoist",
     "Drop it onto a mat",
-    "Slide it down a ladder"
+    "Carry it down the ladder in one hand while holding on with the other"
    ],
    "a": 1,
    "why": "Never throw items; lower them in a controlled way in a closed container."
@@ -1362,7 +1492,7 @@
    "part": 5,
    "q": "Which of these is an OSHA 1926.501(c) option for protecting workers from falling objects?",
    "o": [
-    "Post a lookout with no barrier",
+    "Post a lookout who warns people, without fitting any barrier or edge control",
     "Paint the edge yellow",
     "Barricade the area, prohibit entry and keep objects back from the edge",
     "Shorten the shift"
@@ -1434,7 +1564,7 @@
    "part": 5,
    "q": "Two crews need to work at different levels of the same structure. What is the preferred approach?",
    "o": [
-    "Let both work and rely on hard hats",
+    "Let both crews work at the same time and rely on hard hats below",
     "Ask the lower crew to look up often",
     "Re-schedule or separate them physically, coordinated through the permit system",
     "Speed up the upper crew"
@@ -1518,7 +1648,7 @@
    "part": 6,
    "q": "Which information is most useful in a dropped object report?",
    "o": [
-    "The weather forecast for next week",
+    "The names and home addresses of everyone who was working that day",
     "The brand of hard hat",
     "The worker's home address",
     "Mass, fall height, location, what it hit and who was near"

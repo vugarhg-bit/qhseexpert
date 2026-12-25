@@ -885,6 +885,130 @@
    "notes": "Ask the question, give time to think, then reveal the answer."
   },
   {
+   "id": "deep-1",
+   "title": "Why H2S is so unforgiving",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "It deadens smell",
+     "The warning odour disappears just when the gas becomes dangerous."
+    ],
+    [
+     "It settles low",
+     "Pits, drains and bunds can hold gas when the air above seems clear."
+    ],
+    [
+     "It acts fast",
+     "High levels can cause collapse before a person decides to leave."
+    ],
+    [
+     "It hides in residue",
+     "Sludge, scale and sour water release gas when disturbed."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: the drain pit (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A worker kneels to clear a drain; the monitor alarms"
+    ],
+    [
+     "What was missed",
+     "Low point not tested beforehand"
+    ],
+    [
+     "Right action",
+     "Leave at once, upwind, raise alarm"
+    ],
+    [
+     "Lesson",
+     "Test where you will breathe, not only where you stand"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: the second man (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A colleague collapses near a sample point"
+    ],
+    [
+     "What was missed",
+     "Helper wants to run in without breathing apparatus"
+    ],
+    [
+     "Right action",
+     "Alarm, stay out, rescue only with equipment and training"
+    ],
+    [
+     "Lesson",
+     "One casualty must not become two"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: pre-job H2S briefing",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Item",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Monitor",
+     "Personal monitor bump tested today"
+    ],
+    [
+     "Wind",
+     "From north west, wind sock checked"
+    ],
+    [
+     "Escape",
+     "West gate, then muster point 2"
+    ],
+    [
+     "Rescue",
+     "Standby pair with breathing apparatus"
+    ],
+    [
+     "Stop rule",
+     "Any alarm: leave, do not investigate"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "OSHA information on hydrogen sulphide",
+    "NIOSH Pocket Guide to Chemical Hazards",
+    "UK HSE EH40, Workplace exposure limits",
+    "Client H2S standard: apply the strictest limit"
+   ]
+  },
+  {
    "id": "golden",
    "layout": "rules",
    "title": "Golden rules for H2S",
@@ -1056,7 +1180,7 @@
    "q": "What is the NIOSH recommended exposure limit for H2S?",
    "o": [
     "50 ppm TWA",
-    "100 ppm STEL",
+    "100 ppm as an eight-hour time-weighted average for industrial work",
     "10 ppm ceiling for 10 minutes",
     "1 ppm ceiling"
    ],
@@ -1080,7 +1204,7 @@
    "q": "What does 'STEL' mean?",
    "o": [
     "Short-term exposure limit, usually over 15 minutes",
-    "Standard time exposure level",
+    "The standard time of exposure allowed during a normal working shift",
     "Safe total exposure for a lifetime",
     "Single test exposure level"
    ],
@@ -1091,7 +1215,7 @@
    "part": 2,
    "q": "According to OSHA, what can happen at 700–1,000 ppm H2S?",
    "o": [
-    "Mild headache after a day",
+    "A mild headache that appears only after several days of exposure",
     "Only a strong odour",
     "Slight eye irritation after 1 hour",
     "Knockdown within 1–2 breaths and death within minutes"
@@ -1103,7 +1227,7 @@
    "part": 2,
    "q": "Which organs does NIOSH list as targets of H2S?",
    "o": [
-    "Liver, kidneys and skin only",
+    "The liver and kidneys only, with effects appearing after many years",
     "Bones and joints",
     "Eyes, respiratory system and central nervous system",
     "Hearing only"
@@ -1271,7 +1395,7 @@
    "part": 4,
    "q": "Below 100 ppm, which respirator does OSHA guidance allow?",
    "o": [
-    "A paper dust mask",
+    "A disposable paper dust mask fitted closely over the nose and mouth",
     "A welding shield",
     "Air-purifying respirator with H2S-specific cartridges",
     "No protection at all"
@@ -1344,7 +1468,7 @@
    "q": "Which control is highest in the hierarchy for H2S exposure?",
    "o": [
     "Avoiding or isolating the release at source",
-    "Respiratory protection",
+    "Providing respiratory protection to every person who enters the area",
     "Warning signs",
     "Training only"
    ],
@@ -1452,7 +1576,7 @@
    "q": "What equipment does OSHA guidance list to protect rescuers?",
    "o": [
     "Positive-pressure SCBA and a safety line",
-    "A dust mask and gloves",
+    "A cartridge respirator, chemical gloves and a hard hat with chin strap",
     "A hard hat only",
     "A cartridge respirator"
    ],
@@ -1487,7 +1611,7 @@
    "part": 6,
    "q": "Which work permitting problem did the CSB identify?",
    "o": [
-    "Too many hold points",
+    "Too many hold points, which caused crews to skip steps to save time",
     "No permit system existed at all",
     "A broad permit for several jobs without clear hold points",
     "Permits were in the wrong language"
@@ -1524,7 +1648,7 @@
    "q": "Two identical flanges are untagged. What should you do?",
    "o": [
     "Open the nearest one",
-    "Open both slowly",
+    "Loosen both a little and see which one releases residual pressure",
     "Ask a colleague to guess",
     "Stop until the operator positively identifies and tags the correct one"
    ],

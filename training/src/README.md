@@ -20,7 +20,7 @@ Each course is one JSON file in this folder: `training/src/<slug>.json`.
 | status | `New` | `Pilot` or `New` until Vugar approves; then `Approved` |
 | date | `2026-12-04` | date the course was added |
 | plan | `{"1":3,"2":4,"3":5,"4":4,"5":2,"6":2}` | exam questions per part; must total 20 |
-| slides | list | 45–65 slides, first one `cover` |
+| slides | list | 45–90 slides, first one `cover` |
 | questions | list | at least 40, and per part at least twice the number in `plan` |
 
 ## Slide layouts

@@ -1073,6 +1073,130 @@
    "notes": "Ask the group first, then reveal the answer."
   },
   {
+   "id": "deep-1",
+   "title": "Linking risk, objectives and results",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Context first",
+     "Issues and interested parties show where risk comes from."
+    ],
+    [
+     "Actions in processes",
+     "A risk handled in daily work is better than a line in a file."
+    ],
+    [
+     "Objectives give direction",
+     "They say what must improve and by when."
+    ],
+    [
+     "Review closes the loop",
+     "Check whether actions changed the result."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: single supplier (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "One supplier provides all coating material"
+    ],
+    [
+     "Risk",
+     "Delay stops delivery to customers"
+    ],
+    [
+     "Action",
+     "Qualify a second supplier, hold minimum stock"
+    ],
+    [
+     "Check",
+     "On-time delivery trend"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: vague objective (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Before",
+     "\"Improve customer satisfaction\""
+    ],
+    [
+     "Problem",
+     "No measure, owner or date"
+    ],
+    [
+     "After",
+     "Reduce repeat complaints by an agreed share this year"
+    ],
+    [
+     "Plan",
+     "Owner, actions, monthly review"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: objective plan",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Field",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Objective",
+     "Fewer weld repairs this year"
+    ],
+    [
+     "Measure",
+     "Repair rate per month"
+    ],
+    [
+     "Actions",
+     "Welder coaching, fit-up check"
+    ],
+    [
+     "Resources and owner",
+     "Training time; welding coordinator"
+    ],
+    [
+     "Review",
+     "Monthly, and at management review"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 9001, clauses 4, 6.1 and 6.2",
+    "ISO 31000:2018, Risk management guidelines",
+    "IEC 60812, Failure modes and effects analysis",
+    "ISO 9000, Fundamentals and vocabulary"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Ten rules to remember",
@@ -1230,7 +1354,7 @@
    "part": 2,
    "q": "Relevant interested parties can include:",
    "o": [
-    "Only owners",
+    "Only the owners and shareholders who invest money in the company",
     "Only auditors",
     "Customers, employees, suppliers and regulators",
     "Only the quality team"
@@ -1278,7 +1402,7 @@
    "part": 3,
    "q": "A good source for identifying risks is:",
    "o": [
-    "Pure guesswork",
+    "The personal guess of the manager who is writing the register",
     "Only the internet",
     "Previous complaints, nonconformities and audit findings",
     "The weather"
@@ -1326,7 +1450,7 @@
    "part": 3,
    "q": "FMEA is:",
    "o": [
-    "A mandatory ISO 9001 requirement",
+    "A method that ISO 9001 makes mandatory for every organisation",
     "A customer survey",
     "An optional method to analyse failure modes and effects",
     "A supplier certificate"
@@ -1422,7 +1546,7 @@
    "part": 4,
    "q": "Integration of actions into the QMS means:",
    "o": [
-    "Keeping a separate file",
+    "Keeping a separate risk file that is opened before each audit",
     "Only informing the manager",
     "Building them into processes, objectives and training",
     "Adding a new logo"
@@ -1482,7 +1606,7 @@
    "part": 5,
    "q": "Which objective is better?",
    "o": [
-    "Improve quality",
+    "Improve quality across the whole company as much as possible",
     "Be better",
     "Work harder",
     "Reduce rework hours by a stated percentage this year"
@@ -1578,7 +1702,7 @@
    "part": 6,
    "q": "Which is a common problem?",
    "o": [
-    "Actions with owners",
+    "Actions that have named owners, dates and a check on the result",
     "Measured objectives",
     "Regular reviews",
     "A register written for the audit and never used"
@@ -1602,7 +1726,7 @@
    "part": 6,
    "q": "Which statement is correct?",
    "o": [
-    "Risk is only negative",
+    "Risk is only negative, so opportunities are outside its scope",
     "Risk-based thinking helps plan instead of only reacting",
     "Objectives do not need measurement",
     "Management review is optional"
@@ -1614,7 +1738,7 @@
    "part": 6,
    "q": "If an action did not work, you should:",
    "o": [
-    "Ignore it",
+    "Close it as done, because the planned activity was carried out",
     "Close it as done",
     "Review the cause and change the action",
     "Blame the operator"

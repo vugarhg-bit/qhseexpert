@@ -867,6 +867,136 @@
    "notes": "Link to the company's document control and audit programme."
   },
   {
+   "id": "deep-1",
+   "title": "Why a JSA works, or fails",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Steps reveal hazards",
+     "A job seen as one block hides the moment of danger; steps show where it happens."
+    ],
+    [
+     "The crew knows",
+     "People doing the job know the awkward access, the seized bolt and the usual shortcut."
+    ],
+    [
+     "Controls must be checkable",
+     "A control nobody can verify is a wish, not a control."
+    ],
+    [
+     "Change breaks it",
+     "The analysis describes one job in one set of conditions; new conditions need a new look."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: the pump cover (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Two fitters lift a pump cover with a JSA from last month"
+    ],
+    [
+     "What was missed",
+     "Today the crane is busy, so they lift by hand"
+    ],
+    [
+     "Right action",
+     "Stop, add the manual lift step, agree aid and hand places"
+    ],
+    [
+     "Lesson",
+     "A changed method means a changed JSA"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: work above work (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Painters start on a platform above a welding crew"
+    ],
+    [
+     "What was missed",
+     "Neither JSA mentions the other team"
+    ],
+    [
+     "Right action",
+     "Supervisors separate the jobs in time or place"
+    ],
+    [
+     "Lesson",
+     "Check what is above, below and next to the task"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: JSA extract for changing a valve",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Step",
+    "Hazard",
+    "Control",
+    "Who"
+   ],
+   "rows": [
+    [
+     "Isolate the line",
+     "Stored pressure",
+     "Close, lock, open drain, check zero",
+     "Operator"
+    ],
+    [
+     "Loosen bolts",
+     "Release of residue",
+     "Crack far side first, face shield",
+     "Fitter"
+    ],
+    [
+     "Lift valve out",
+     "Crushed hands",
+     "Rated sling, tag line, no hands under",
+     "Rigger"
+    ],
+    [
+     "Fit new valve",
+     "Manual strain",
+     "Two people, agreed signal",
+     "Fitters"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "OSHA 3071, Job Hazard Analysis",
+    "ISO 45001:2018, clauses 6.1.2 and 8.1",
+    "UK HSE guidance on managing risks and risk assessment",
+    "Your site procedure and client requirements take priority"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Ten rules for effective JSAs",
@@ -905,7 +1035,7 @@
    "q": "What does a job safety analysis (JSA) do?",
    "o": [
     "Identifies hazards in the steps of a job and sets controls",
-    "Replaces all safety rules",
+    "Replaces site safety procedures with a signed declaration from each worker",
     "Calculates the project budget",
     "Records employee salaries"
    ],
@@ -928,7 +1058,7 @@
    "part": 1,
    "q": "Which job is a priority for a JSA?",
    "o": [
-    "A routine desk task",
+    "A routine task the crew performs daily with stable hazards and proven controls",
     "A task that nobody does",
     "A new or infrequent job with high injury potential",
     "A task with no hazards"
@@ -940,7 +1070,7 @@
    "part": 1,
    "q": "Who should take part in a JSA?",
    "o": [
-    "Only the HSE advisor",
+    "The HSE advisor alone, who then issues the finished analysis to the crew",
     "Only senior managers",
     "Only visitors",
     "The people who do the job, with the supervisor"
@@ -966,7 +1096,7 @@
    "o": [
     "Never",
     "When the job, people, equipment or conditions change",
-    "Only after an audit",
+    "Only after an internal audit has raised a finding against that analysis",
     "Only at the end of the year"
    ],
    "a": 1,
@@ -976,7 +1106,7 @@
    "part": 1,
    "q": "The JSA focuses on the relationship between:",
    "o": [
-    "Price, quantity and time",
+    "Contract price, planned duration, resources and the delivery schedule",
     "Customer and supplier",
     "Worker, task, tools and environment",
     "Policy and objectives"
@@ -988,7 +1118,7 @@
    "part": 1,
    "q": "What is a toolbox talk, compared with a JSA?",
    "o": [
-    "The same as a permit",
+    "A formal permit that authorises the crew to start high-risk work that day",
     "A formal exam",
     "A weekly meeting for managers",
     "A short briefing that reminds the crew of the day's job and hazards"
@@ -1001,7 +1131,7 @@
    "q": "Which benefit is most directly linked to a JSA?",
    "o": [
     "Hazards are found and controlled before work starts",
-    "Higher fuel prices",
+    "The crew can begin sooner because no site inspection is needed beforehand",
     "Fewer customers",
     "Longer meetings"
    ],
@@ -1024,7 +1154,7 @@
    "part": 2,
    "q": "The second step is to:",
    "o": [
-    "Order materials",
+    "Order the materials and tools listed in the project method statement",
     "Assess the supervisor",
     "Break the job into a sequence of steps",
     "Close the permit"
@@ -1049,7 +1179,7 @@
    "q": "The last of the four steps is to:",
    "o": [
     "Determine controls to eliminate or reduce the hazards",
-    "Ignore minor hazards",
+    "Record the hazards in a register and leave controls to the workers' judgement",
     "Wait for an incident",
     "Cancel the work"
    ],
@@ -1060,7 +1190,7 @@
    "part": 2,
    "q": "Why should a job such as 'plant maintenance' be broken down?",
    "o": [
-    "It is too short",
+    "It is too short a task to justify gathering the whole crew for a discussion",
     "It is too broad to show specific steps and hazards",
     "It has no hazards",
     "Nobody does it"
@@ -1072,7 +1202,7 @@
    "part": 2,
    "q": "A good job step is written as:",
    "o": [
-    "A long paragraph",
+    "A detailed paragraph describing every movement, tool and possible outcome",
     "A description of the company",
     "A short action phrase, for example 'Isolate the pump'",
     "A list of names"
@@ -1097,7 +1227,7 @@
    "q": "Which item is a hazard-control column entry?",
    "o": [
     "Isolate and lock out the energy source before opening",
-    "Be careful",
+    "Be careful and stay alert to hazards while opening the equipment",
     "As needed",
     "Work quickly"
    ],
@@ -1193,7 +1323,7 @@
    "q": "Simultaneous work by another team above yours is:",
    "o": [
     "A hazard that should be considered in the JSA",
-    "Not relevant",
+    "Outside the scope, because each crew is responsible only for its own work",
     "Always safe",
     "The auditor's problem"
    ],
@@ -1216,7 +1346,7 @@
    "part": 4,
    "q": "Where is the best place to prepare a JSA?",
    "o": [
-    "Only in the office alone",
+    "In the office, using the analysis prepared for a similar job last year",
     "At home",
     "At the work location, with the crew",
     "After the job is done"
@@ -1228,7 +1358,7 @@
    "part": 4,
    "q": "Who should sign the JSA?",
    "o": [
-    "Only the manager",
+    "Only the supervisor, who signs on behalf of all members of the crew",
     "Nobody",
     "Only visitors",
     "Everyone who will do the job, after understanding it"
@@ -1252,7 +1382,7 @@
    "part": 4,
    "q": "What should happen if the job changes during work?",
    "o": [
-    "Continue and fix it later",
+    "Continue the work carefully and record the change when the job is finished",
     "Stop, update the JSA and re-brief the crew",
     "Ask the visitors",
     "Delete the JSA"
@@ -1264,7 +1394,7 @@
    "part": 4,
    "q": "Which is a good written control?",
    "o": [
-    "Be careful",
+    "Take extra care around the lifting area and keep an eye on other people",
     "Watch out",
     "Barricade the area below the lift and post a lookout before lifting",
     "Use common sense"
@@ -1277,7 +1407,7 @@
    "q": "At the end of the job, a good practice is to:",
    "o": [
     "Destroy the JSA",
-    "Never talk about it",
+    "File the signed sheet without discussion so that the record stays unchanged",
     "Ignore near misses",
     "Debrief and record lessons and new hazards"
    ],
@@ -1302,7 +1432,7 @@
    "o": [
     "It is more expensive",
     "It may not match the real conditions of the job",
-    "It is always better",
+    "It always gives a better result because it is prepared without interruptions",
     "It saves time"
    ],
    "a": 1,
@@ -1337,7 +1467,7 @@
    "q": "Which is a common JSA mistake?",
    "o": [
     "Copy-paste JSAs not adapted to the job",
-    "Involving the crew",
+    "Involving the people who will carry out the work in identifying hazards",
     "Specific controls",
     "Updating after changes"
    ],
@@ -1348,7 +1478,7 @@
    "part": 5,
    "q": "A JSA that lists 'be careful' as a control:",
    "o": [
-    "Is perfect",
+    "Is acceptable when the crew is experienced and has done the job before",
     "Needs a specific, checkable control",
     "Is required by law",
     "Should be filed"
@@ -1385,7 +1515,7 @@
    "q": "A supervisor asks workers to sign a JSA without reading it. This is:",
    "o": [
     "A weak practice that defeats the purpose of the JSA",
-    "Best practice",
+    "Acceptable practice when the crew has worked with the same JSA many times",
     "Required by law",
     "A time saver"
    ],
@@ -1411,7 +1541,7 @@
     "It is only paperwork",
     "It is only for managers",
     "It is a conversation first and a document second",
-    "It replaces training"
+    "It replaces competence training once every member of the crew has signed"
    ],
    "a": 2,
    "why": "The value lies in the crew thinking through the job."

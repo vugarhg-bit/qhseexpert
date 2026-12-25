@@ -899,6 +899,136 @@
    "notes": "Ask the question, give time to think, then reveal the answer."
   },
   {
+   "id": "deep-1",
+   "title": "Why isolation fails",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Wrong point",
+     "Labels and drawings can be wrong; only a test proves the circuit is dead."
+    ],
+    [
+     "Hidden energy",
+     "Capacitors, springs, raised parts and pressure stay after power is off."
+    ],
+    [
+     "Shared protection",
+     "One lock for a whole crew leaves people without control of their own safety."
+    ],
+    [
+     "Rushed restart",
+     "Energy returns while someone is still inside the machine."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: the second supply (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A panel is isolated; an indicator lamp stays lit"
+    ],
+    [
+     "What was missed",
+     "A separate control supply feeds the panel"
+    ],
+    [
+     "Right action",
+     "Stop, find and isolate the second source, test again"
+    ],
+    [
+     "Lesson",
+     "Test all conductors, not only the main feed"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: damaged lead (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A grinder lead has a cut wrapped with tape"
+    ],
+    [
+     "What was missed",
+     "No user check before use"
+    ],
+    [
+     "Right action",
+     "Tag out of use and send for repair"
+    ],
+    [
+     "Lesson",
+     "Tape hides damage, it does not repair it"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: isolation certificate extract",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Method",
+    "Lock no.",
+    "Verified by"
+   ],
+   "rows": [
+    [
+     "Breaker Q12",
+     "Open and lock",
+     "A-07",
+     "Electrician"
+    ],
+    [
+     "Control supply F3",
+     "Fuse removed, holder locked",
+     "A-08",
+     "Electrician"
+    ],
+    [
+     "Suction valve",
+     "Closed and chained",
+     "M-21",
+     "Operator"
+    ],
+    [
+     "Discharge valve",
+     "Closed and chained",
+     "M-22",
+     "Operator"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "OSHA 29 CFR 1910.147, Control of hazardous energy",
+    "OSHA 29 CFR 1910.333, Electrical work practices",
+    "UK Electricity at Work Regulations 1989 and HSE HSR25",
+    "UK HSE HSG85, Electricity at work: safe working practices"
+   ]
+  },
+  {
    "id": "golden",
    "layout": "rules",
    "title": "Golden rules for electrical safety and LOTO",
@@ -1009,7 +1139,7 @@
    "part": 1,
    "q": "Under EAWR regulation 14, live work is permitted only when…",
    "o": [
-    "the supervisor agrees",
+    "the supervisor gives verbal approval and remains nearby while the work is done",
     "all three conditions are met, including suitable precautions",
     "the voltage is below 400 V",
     "the job takes less than 10 minutes"
@@ -1033,7 +1163,7 @@
    "part": 1,
    "q": "What does the IOGP Life-Saving Rule on Energy Isolation require?",
    "o": [
-    "Work fast while the energy is low",
+    "Work quickly on live equipment so that exposure time stays as short as possible",
     "Isolate only electrical sources",
     "Use tags instead of locks",
     "Verify isolation and zero energy before work begins"
@@ -1083,7 +1213,7 @@
    "o": [
     "It reduces the likelihood of injury, but a shock can still be serious or fatal",
     "It makes electric shock impossible",
-    "It replaces the need for user checks",
+    "It removes the need for user checks and formal inspection of portable tools",
     "It may be bypassed if it trips often"
    ],
    "a": 0,
@@ -1117,7 +1247,7 @@
    "part": 2,
    "q": "What type of supply reduces shock risk for portable tools on construction sites?",
    "o": [
-    "400 V three-phase",
+    "A standard 400 V three-phase supply protected by a higher-rated circuit fuse",
     "Reduced voltage from a transformer centre-tapped to earth",
     "Direct 230 V without RCD",
     "A higher-rated fuse"
@@ -1153,7 +1283,7 @@
    "part": 3,
    "q": "What does lockout/tagout protect workers from?",
    "o": [
-    "Noise",
+    "Electromagnetic fields and noise produced by equipment running at full load",
     "Dust exposure",
     "Slips and trips",
     "Unexpected energisation, start-up or release of stored energy"
@@ -1177,7 +1307,7 @@
    "part": 3,
    "q": "Who is an 'affected employee' under OSHA 1910.147?",
    "o": [
-    "The person who fits the lock",
+    "The authorised person who applies the lock and performs the servicing work",
     "Someone who operates the equipment or works in the area",
     "The safety manager",
     "The equipment manufacturer"
@@ -1201,7 +1331,7 @@
    "part": 3,
    "q": "When may a tag be used without a lock under OSHA 1910.147?",
    "o": [
-    "Whenever the job is short",
+    "Whenever the task is short and the person stays within sight of the equipment",
     "When locks are in the store",
     "Always, tags are equivalent",
     "When the device cannot be locked, or full equivalent protection is shown"
@@ -1261,7 +1391,7 @@
    "part": 4,
    "q": "What is the first step in the OSHA 1910.147(d) sequence?",
    "o": [
-    "Apply locks",
+    "Apply a personal lock and tag to the control button on the machine itself",
     "Verify zero energy",
     "Remove guards",
     "Preparation for shutdown — know the energy types and hazards"
@@ -1273,7 +1403,7 @@
    "part": 4,
    "q": "After locks are applied, what must be done with stored energy?",
    "o": [
-    "Leave it, it will drain",
+    "Leave it to dissipate naturally while the work on the equipment gets started",
     "Record it only",
     "Relieve, disconnect, restrain or otherwise make it safe",
     "Ignore it if the power is off"
@@ -1298,7 +1428,7 @@
    "q": "Why do you prove the voltage tester before AND after testing?",
    "o": [
     "A faulty tester can show 'no voltage' on a live circuit",
-    "To warm it up",
+    "To allow the instrument to reach working temperature before the reading is taken",
     "To charge its battery",
     "It is only needed for HV"
    ],
@@ -1309,7 +1439,7 @@
    "part": 4,
    "q": "Which device is suitable for proving a circuit dead?",
    "o": [
-    "Non-contact voltage stick",
+    "A non-contact voltage indicator held close to the insulation of the conductor",
     "A multimeter on the resistance range",
     "The equipment's indicator lamp",
     "2-pole voltage detector suitable for the system voltage"
@@ -1381,7 +1511,7 @@
    "part": 5,
    "q": "In a lockbox system, when can the isolation keys be taken out?",
    "o": [
-    "At the end of each shift",
+    "At the end of each shift, even while some personal locks remain on the box",
     "When the supervisor decides",
     "When the last personal lock is removed from the box",
     "After one hour"
@@ -1406,7 +1536,7 @@
    "q": "What does OSHA 1910.147(f)(2) require when contractors work on site?",
    "o": [
     "Host and contractor inform each other of their LOTO procedures",
-    "Contractors use no locks",
+    "Contractors may work without locks if the host employer supervises the job",
     "Only the contractor's procedure applies",
     "Contractors use tags only"
    ],
@@ -1429,7 +1559,7 @@
    "part": 5,
    "q": "Which is part of the exception procedure for removing an absent worker's lock?",
    "o": [
-    "Cut the lock quickly to save time",
+    "Cut the lock at once so that production can restart without any further delay",
     "Ask a colleague to sign for him",
     "Verify the worker is not on site and make all reasonable efforts to contact them",
     "Leave a note on the panel only"
@@ -1455,7 +1585,7 @@
    "o": [
     "Another person could remove your protection while you are exposed",
     "Keys are expensive",
-    "It breaks the lock",
+    "The lock mechanism can be damaged when several different people handle the key",
     "It is a customs rule"
    ],
    "a": 0,
@@ -1501,7 +1631,7 @@
    "part": 6,
    "q": "Who conducts the periodic LOTO inspection?",
    "o": [
-    "The person using the procedure being inspected",
+    "The same authorised employee who is using the procedure under inspection",
     "An authorised employee other than those using that procedure",
     "Any visitor",
     "The equipment operator"
@@ -1526,7 +1656,7 @@
    "q": "When must authorised and affected employees be retrained under OSHA 1910.147?",
    "o": [
     "Never after initial training",
-    "Only when they ask",
+    "Only when an employee requests refresher training from the safety department",
     "Every ten years only",
     "When job assignments, equipment, processes or procedures change"
    ],

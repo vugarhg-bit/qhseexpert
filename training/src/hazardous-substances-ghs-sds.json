@@ -1000,6 +1000,130 @@
    "notes": "Ask the group first, then reveal the answer."
   },
   {
+   "id": "deep-1",
+   "title": "From label to safe work",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Hazard is in the substance",
+     "The label and safety data sheet tell what it can do."
+    ],
+    [
+     "Risk is in the task",
+     "Spraying, heating or sanding changes how much gets into the body."
+    ],
+    [
+     "Routes matter",
+     "Breathing, skin, swallowing and injection need different controls."
+    ],
+    [
+     "Delayed effects",
+     "Some harm appears years later, so feeling fine proves nothing."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: parts cleaning (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Solvent is used in an open tray in a small room"
+    ],
+    [
+     "What was missed",
+     "No ventilation, wrong gloves"
+    ],
+    [
+     "Right action",
+     "Less volatile cleaner, closed bath, extraction"
+    ],
+    [
+     "Lesson",
+     "Change the process before adding PPE"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: mixed waste (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Two unlabelled liquids are poured into one drum"
+    ],
+    [
+     "What was missed",
+     "Compatibility not checked"
+    ],
+    [
+     "Right action",
+     "Keep separate, label, check section 10 of each SDS"
+    ],
+    [
+     "Lesson",
+     "Mixing can create heat or toxic gas"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: task chemical assessment",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Field",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Product and task",
+     "Epoxy coating by brush, tank exterior"
+    ],
+    [
+     "Main hazards",
+     "Skin sensitiser, solvent vapour"
+    ],
+    [
+     "Controls",
+     "Open area, long gauntlets, eye protection"
+    ],
+    [
+     "Respirator",
+     "As SDS section 8 and exposure assessment"
+    ],
+    [
+     "Emergency",
+     "Eyewash nearby, spill kit, first aid"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "UN GHS, Globally Harmonized System",
+    "UK COSHH Regulations 2002 and HSE ACOP L5",
+    "UK HSE EH40, Workplace exposure limits",
+    "OSHA 29 CFR 1910.1200, Hazard Communication"
+   ]
+  },
+  {
    "id": "rules",
    "layout": "rules",
    "title": "Key rules for hazardous substances",
@@ -1074,7 +1198,7 @@
    "q": "An acute health effect is one that:",
    "o": [
     "Appears quickly after a short, often high exposure",
-    "Appears only after many years",
+    "Appears only after many years of repeated exposure at low concentrations",
     "Affects only the environment",
     "Is always reversible"
    ],
@@ -1181,7 +1305,7 @@
    "part": 2,
    "q": "The \"health hazard\" pictogram (GHS08) is used for hazards such as:",
    "o": [
-    "Mild skin irritation",
+    "Mild skin and eye irritation that disappears soon after washing",
     "Carcinogenicity and respiratory sensitisation",
     "Gases under pressure",
     "Corrosion of metals"
@@ -1217,7 +1341,7 @@
    "part": 2,
    "q": "Precautionary statements tell the user:",
    "o": [
-    "Who manufactured the product",
+    "Who manufactured the product and how to order further quantities of it",
     "The transport class",
     "How to prevent harm and respond, store and dispose",
     "The price and batch number"
@@ -1337,7 +1461,7 @@
    "part": 3,
    "q": "Which statement about the SDS and the risk assessment is correct?",
    "o": [
-    "The SDS replaces the risk assessment",
+    "The safety data sheet replaces the need for a task risk assessment",
     "The risk assessment is needed only if there is no SDS",
     "The SDS is an input; the assessment covers how the substance is used on your task",
     "Only the supplier needs to read the SDS"
@@ -1350,7 +1474,7 @@
    "q": "A worker cannot find the SDS for a solvent at the workplace. What is the best action?",
    "o": [
     "Use the solvent carefully anyway",
-    "Use the SDS of a similar product",
+    "Use the data sheet of a similar product from the same supplier instead",
     "Ask a colleague how they used it",
     "Stop and obtain the correct, current SDS before use"
    ],
@@ -1409,7 +1533,7 @@
    "part": 4,
    "q": "A substance is not on the national exposure limit list. This means:",
    "o": [
-    "It is safe in any amount",
+    "It can be used in any amount without assessment or exposure control",
     "It does not need assessment",
     "Only PPE is needed",
     "It is not necessarily safe; exposure must still be assessed and controlled"
@@ -1445,7 +1569,7 @@
    "part": 4,
    "q": "The main purpose of health surveillance is to:",
    "o": [
-    "Replace engineering controls",
+    "To replace engineering controls where they are difficult or costly to fit",
     "Select PPE",
     "Detect early signs of work-related ill health and review controls",
     "Measure noise"
@@ -1469,7 +1593,7 @@
    "part": 5,
    "q": "Which is the most effective control for a hazardous substance?",
    "o": [
-    "Respirator",
+    "Issuing respirators with the correct filters to everyone in the work area",
     "Eliminating the substance or process",
     "Warning signs",
     "Shorter shifts"
@@ -1565,7 +1689,7 @@
    "part": 5,
    "q": "How should chemical-resistant gloves be selected?",
    "o": [
-    "Any rubber glove is suitable",
+    "Any rubber glove will do, provided it fits the hand and has no holes",
     "By colour",
     "Leather gloves for all liquids",
     "From SDS section 8 and the glove maker's resistance data"
@@ -1625,7 +1749,7 @@
    "part": 6,
    "q": "Used absorbent pads from a solvent spill should be:",
    "o": [
-    "Put in general waste",
+    "Placed in the general waste skip once they have stopped dripping",
     "Burned on site",
     "Left to dry outside",
     "Placed in labelled containers as hazardous waste"

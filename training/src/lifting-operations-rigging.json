@@ -677,6 +677,130 @@
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M140 120 h20 v20 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M150 150 L90 380 M150 150 L210 380\" stroke=\"#22B38F\" stroke-width=\"9\"/><rect x=\"60\" y=\"380\" width=\"180\" height=\"80\" rx=\"8\" fill=\"#0E2F56\"/><path d=\"M150 380 A60 60 0 0 0 196 330\" fill=\"none\" stroke=\"#F5A623\" stroke-width=\"6\"/><path d=\"M440 120 h20 v20 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M450 150 L230 380 M450 150 L670 380\" stroke=\"#D64545\" stroke-width=\"9\"/><rect x=\"210\" y=\"380\" width=\"480\" height=\"80\" rx=\"8\" fill=\"#0E2F56\"/><path d=\"M610 380 A60 60 0 0 0 656 330\" fill=\"none\" stroke=\"#F5A623\" stroke-width=\"6\"/><path d=\"M150 500 l-22 30 h44 z\" fill=\"#22B38F\"/><path d=\"M430 500 l40 40 M470 500 l-40 40\" stroke=\"#D64545\" stroke-width=\"10\"/></svg>"
   },
   {
+   "id": "deep-1",
+   "title": "What makes a lift go wrong",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Unknown weight",
+     "An estimate hides water, sludge or attached parts that add load."
+    ],
+    [
+     "Off-centre hook",
+     "The load swings or tilts as soon as it leaves the ground."
+    ],
+    [
+     "Changing radius",
+     "Capacity falls as the load moves further from the crane."
+    ],
+    [
+     "Too many voices",
+     "Without one signaller the operator has to guess whom to follow."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: the full tank (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A small tank is lifted; it feels far too heavy"
+    ],
+    [
+     "What was missed",
+     "Liquid left inside"
+    ],
+    [
+     "Right action",
+     "Lower it, drain it, recalculate the lift"
+    ],
+    [
+     "Lesson",
+     "Confirm the weight, including contents"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: wind gust (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A large flat panel starts to swing in the wind"
+    ],
+    [
+     "What was missed",
+     "Surface area was not considered"
+    ],
+    [
+     "Right action",
+     "Land the load safely and stop until conditions improve"
+    ],
+    [
+     "Lesson",
+     "Wind limits depend on the load as well as the crane"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: lift plan summary",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Item",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Load",
+     "Pump skid with fittings, weight from data sheet"
+    ],
+    [
+     "Crane",
+     "Mobile crane, capacity checked at working radius"
+    ],
+    [
+     "Rigging",
+     "Four-leg sling and shackles, certificates checked"
+    ],
+    [
+     "Area",
+     "Barriered, one entry point"
+    ],
+    [
+     "People",
+     "Appointed person, signaller, operator, two riggers"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "UK LOLER 1998 and HSE ACOP L113",
+    "BS 7121, Code of practice for safe use of cranes",
+    "OSHA 29 CFR 1926 Subpart CC and 1910.184",
+    "IOGP Life-Saving Rule: Safe Mechanical Lifting"
+   ]
+  },
+  {
    "id": "rigging-rules",
    "layout": "rules",
    "title": "Sling rules from OSHA 1910.184(c)",
@@ -1212,7 +1336,7 @@
    "part": 2,
    "q": "What must be included in the total load the crane lifts?",
    "o": [
-    "Only the load itself",
+    "Only the weight of the load itself, as stated on the delivery documents",
     "The load minus the slings",
     "The load plus hook block, slings, shackles and spreader beam",
     "Half the weight of the rigging"
@@ -1260,7 +1384,7 @@
    "part": 2,
    "q": "What does OSHA 1926.1424 require around the crane's rotating superstructure?",
    "o": [
-    "Nothing, if the operator is careful",
+    "No physical measures, provided the operator checks the mirrors before slewing",
     "A second operator in the cab",
     "Barriers such as control lines or railings around the swing radius hazard area",
     "Green paint on the counterweight"
@@ -1332,7 +1456,7 @@
    "part": 3,
    "q": "Which finding requires a wire rope sling to be removed from service?",
    "o": [
-    "Light surface oil",
+    "A light film of surface oil along the whole length of the wire rope",
     "Five broken wires in one strand in one rope lay",
     "A legible tag",
     "A slight curve when stored"
@@ -1368,7 +1492,7 @@
    "part": 3,
    "q": "What should you do with a sling that fails its pre-use check?",
    "o": [
-    "Use it once more and then report it",
+    "Use it for one more lift under supervision and then report the defect",
     "Repair it with tape",
     "Remove it from service, quarantine it and report it",
     "Return it to the store unmarked"
@@ -1393,7 +1517,7 @@
    "q": "A shackle pin is lost. What is the correct action?",
    "o": [
     "Use the correct pin from the manufacturer or replace the shackle",
-    "Use a bolt of similar size",
+    "Use an ordinary bolt of similar size and secure it with a nut and washer",
     "Tie the shackle with wire",
     "Use the shackle without a pin for light loads"
    ],
@@ -1476,7 +1600,7 @@
    "part": 4,
    "q": "What is the main purpose of a tag line?",
    "o": [
-    "To pull the load towards you",
+    "To pull the suspended load sideways into a position outside the crane radius",
     "To take part of the weight",
     "To control spinning and guide the load from a safe position",
     "To tie the load to the crane"
@@ -1488,7 +1612,7 @@
    "part": 4,
    "q": "Why is a trial lift carried out?",
    "o": [
-    "To test the operator's reaction time",
+    "To measure how quickly the operator responds to signals from the ground",
     "To confirm balance, rigging and stability before lifting further",
     "To warm up the engine",
     "To measure the wind speed"
@@ -1501,7 +1625,7 @@
    "q": "A synthetic web sling must pass over a sharp steel edge. What is required?",
    "o": [
     "Edge protection or padding of sufficient strength",
-    "Nothing, web slings are strong",
+    "Nothing extra, because synthetic web slings resist cutting by steel edges",
     "Wetting the sling first",
     "A knot at the edge"
    ],
@@ -1524,7 +1648,7 @@
    "part": 5,
    "q": "Under OSHA 1926.1425, who may be in the fall zone while a load is suspended?",
    "o": [
-    "Anyone wearing a hard hat",
+    "Any worker wearing a hard hat who needs to walk past the lifting area",
     "Visitors with an escort",
     "Nobody, ever",
     "Only workers hooking, unhooking, guiding or first connecting the load"
@@ -1585,7 +1709,7 @@
    "q": "How should you treat an overhead power line near the lift?",
    "o": [
     "As dead unless it sparks",
-    "As safe if it is insulated",
+    "As safe to approach, because the conductors are covered with insulation",
     "As energised unless the owner confirms it is de-energised and visibly grounded",
     "As safe if it is higher than the crane"
    ],
@@ -1658,7 +1782,7 @@
    "o": [
     "The rigger's home address",
     "The date of examination, the next due date and any dangerous defects",
-    "Only the crane's colour",
+    "Only the crane identification and a verbal statement that it passed",
     "Nothing; a verbal report is enough"
    ],
    "a": 1,

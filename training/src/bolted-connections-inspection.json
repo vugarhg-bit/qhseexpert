@@ -935,6 +935,130 @@
    "notes": "Ask the group first, then reveal the answer."
   },
   {
+   "id": "deep-1",
+   "title": "How a preloaded joint holds",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Clamp force",
+     "Tension in the bolt presses the plates together."
+    ],
+    [
+     "Friction",
+     "Slip-resistant joints carry load through the faying surfaces."
+    ],
+    [
+     "Assembly",
+     "Bolt, nut and washer work as one tested set."
+    ],
+    [
+     "Method",
+     "Preload comes from the controlled method, not from how tight it feels."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: stored outside (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Bolt sets left in an open box are rusty"
+    ],
+    [
+     "Risk",
+     "Friction changes and preload is wrong"
+    ],
+    [
+     "Right action",
+     "Quarantine; use sets stored as supplied"
+    ],
+    [
+     "Lesson",
+     "Storage is part of the joint"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: mixed washers (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Washers from two systems are found on one joint"
+    ],
+    [
+     "Risk",
+     "The tested assembly is no longer the same"
+    ],
+    [
+     "Right action",
+     "Raise NCR and replace the assemblies"
+    ],
+    [
+     "Lesson",
+     "Keep sets together"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: bolting record",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Field",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Joint",
+     "C-04 beam splice"
+    ],
+    [
+     "Assembly",
+     "Grade, batch and certificate listed"
+    ],
+    [
+     "Method",
+     "Combined method, marks checked"
+    ],
+    [
+     "Tool",
+     "Wrench ID, calibration valid"
+    ],
+    [
+     "Result",
+     "All bolts marked, inspector signed"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "EN 1090-2, Execution of steel structures",
+    "EN 14399, Preloadable structural bolting assemblies",
+    "EN 15048, Non-preloaded structural bolting",
+    "EN 1993-1-8, Design of joints"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Ten rules to remember",
@@ -973,7 +1097,7 @@
    "q": "Preloaded joints are used to:",
    "o": [
     "Prevent slip and resist loosening or fatigue",
-    "Look nicer",
+    "Make the finished joint easier to paint and give it a cleaner appearance",
     "Save steel only",
     "Avoid inspection"
    ],
@@ -996,7 +1120,7 @@
    "part": 1,
    "q": "EN 14399 relates to:",
    "o": [
-    "Paint",
+    "Protective coating systems applied to structural steel after erection",
     "Welding procedure",
     "High-strength structural bolting assemblies for preloading",
     "NDT"
@@ -1008,7 +1132,7 @@
    "part": 1,
    "q": "EN 1090-2 covers:",
    "o": [
-    "Only paint",
+    "Only the painting and corrosion protection of steel structures on site",
     "Only aluminium",
     "Only design",
     "Execution of steel structures, including bolting"
@@ -1069,7 +1193,7 @@
    "q": "For preloaded joints the usual class is:",
    "o": [
     "10.9 (or 8.8 where allowed by the system)",
-    "4.6 only",
+    "4.6 for all joints, because softer bolts are easier to tighten evenly",
     "Anything",
     "No class"
    ],
@@ -1092,7 +1216,7 @@
    "part": 2,
    "q": "The k-class describes:",
    "o": [
-    "Colour",
+    "The colour coding used to separate the delivered batches in the store",
     "Length",
     "Friction behaviour of the assembly",
     "Cost"
@@ -1117,7 +1241,7 @@
    "q": "Mixing bolts and nuts from different systems is:",
    "o": [
     "Not allowed for preloaded assemblies",
-    "Always fine",
+    "Acceptable, provided the thread size and the pitch of the parts match",
     "Recommended",
     "Required"
    ],
@@ -1213,7 +1337,7 @@
    "q": "Mixed batches in one container cause:",
    "o": [
     "Loss of traceability and risk of wrong use",
-    "No problem",
+    "No difficulty, because bolts of the same diameter are interchangeable",
     "Better results",
     "Cheaper work"
    ],
@@ -1224,7 +1348,7 @@
    "part": 4,
    "q": "The snug-tight stage:",
    "o": [
-    "Is the final tightening",
+    "Is the final tightening that brings every bolt to its required preload",
     "Brings plies into firm contact before final tightening",
     "Is skipped",
     "Is for painting"
@@ -1296,7 +1420,7 @@
    "part": 4,
    "q": "Impact wrenches for final tightening are:",
    "o": [
-    "Always the best",
+    "Always preferred, because they apply the same preload on every bolt",
     "Recommended",
     "Required",
     "Allowed only if the specification permits"
@@ -1309,7 +1433,7 @@
    "q": "Marking finished bolts helps to:",
    "o": [
     "Show which ones are tightened and avoid missing or repeats",
-    "Decorate",
+    "Improve the appearance of the joint before the client walks the area",
     "Advertise",
     "Cool them"
    ],
@@ -1320,7 +1444,7 @@
    "part": 5,
    "q": "The torque method uses:",
    "o": [
-    "Guessing",
+    "The tightener's experience of how stiff the wrench feels at the end",
     "A calculated torque based on the k-class",
     "Hand feel only",
     "Welding"
@@ -1332,7 +1456,7 @@
    "part": 5,
    "q": "The combined method uses:",
    "o": [
-    "Only paint",
+    "A first pass with paint followed by a second pass with a sealant",
     "Only heat",
     "Torque followed by a turn angle",
     "Only weight"
@@ -1344,7 +1468,7 @@
    "part": 5,
    "q": "The DTI method uses:",
    "o": [
-    "A paint indicator",
+    "A spot of paint on the nut that changes colour when torque is reached",
     "A bell",
     "A thermometer",
     "A washer with protrusions that flatten as tension rises"
@@ -1416,7 +1540,7 @@
    "part": 6,
    "q": "Visual inspection of a joint checks:",
    "o": [
-    "The weather",
+    "Only that the steel surface around the joint has been painted evenly",
     "Parts present, right size and class, thread projection",
     "The price",
     "The colour of the hat"
@@ -1428,7 +1552,7 @@
    "part": 6,
    "q": "A missing washer is:",
    "o": [
-    "Normal",
+    "Acceptable if the bolt is tight and the joint is not slip resistant",
     "Ignored",
     "A nonconformity to be corrected",
     "Decorative"
@@ -1453,7 +1577,7 @@
    "q": "When bolts show no tightening evidence:",
    "o": [
     "Raise an NCR, correct and re-inspect",
-    "Ignore",
+    "Accept them if the bolts feel tight when checked by hand on site",
     "Paint over",
     "Hide"
    ],
@@ -1476,7 +1600,7 @@
    "part": 6,
    "q": "Bolting records belong in:",
    "o": [
-    "The trash",
+    "The crew's daily notebook, which is discarded when the job is complete",
     "Nowhere",
     "The final dossier of the structure",
     "Only an email"

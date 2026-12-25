@@ -861,6 +861,130 @@
    "notes": "Ask the question, give time to think, then reveal the answer."
   },
   {
+   "id": "deep-1",
+   "title": "Why assessments miss hazards",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Desk work",
+     "A form filled in the office describes the job as imagined."
+    ],
+    [
+     "Only obvious dangers",
+     "Noise, dust and strain harm slowly and are left out."
+    ],
+    [
+     "Routine blindness",
+     "People stop seeing what they pass every day."
+    ],
+    [
+     "Change",
+     "A new tool, person or neighbour appears after the assessment is signed."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: housekeeping (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Cables cross a walkway to a temporary pump"
+    ],
+    [
+     "What was missed",
+     "Assessment covered the pump only"
+    ],
+    [
+     "Right action",
+     "Reroute or protect cables, mark the area"
+    ],
+    [
+     "Lesson",
+     "Assess the area the job creates, not only the job"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: PPE as the answer (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Every dust risk line says \"wear mask\""
+    ],
+    [
+     "What was missed",
+     "Wet cutting and extraction not considered"
+    ],
+    [
+     "Right action",
+     "Work down the hierarchy before choosing masks"
+    ],
+    [
+     "Lesson",
+     "PPE comes after better controls, not instead"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: risk assessment line",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Field",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Hazard",
+     "Fall of pipe spool during fit-up"
+    ],
+    [
+     "Who",
+     "Fitters and people passing below"
+    ],
+    [
+     "Controls",
+     "Rated supports, barrier, no one under load"
+    ],
+    [
+     "Risk before / after",
+     "High / Medium"
+    ],
+    [
+     "Extra action and owner",
+     "Second support by supervisor, today"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 45001:2018, clause 6.1.2",
+    "UK HSE, Managing risks and risk assessment at work",
+    "OSHA Recommended Practices for Safety and Health Programs",
+    "ISO 31000:2018, Risk management guidelines"
+   ]
+  },
+  {
    "id": "golden",
    "layout": "rules",
    "title": "Golden rules for hazard identification and risk assessment",
@@ -1019,7 +1143,7 @@
    "part": 2,
    "q": "Which is the best way to find out how a job is really done?",
    "o": [
-    "Read the procedure only",
+    "Read the written procedure and assume the crew follows it exactly",
     "Ask the purchasing department",
     "Copy last year's assessment",
     "Watch the task and talk to the workers doing it"
@@ -1067,7 +1191,7 @@
    "part": 2,
    "q": "Why must emergency situations be included in hazard identification?",
    "o": [
-    "They are rare, so they can be skipped",
+    "Emergencies are rare events, so they can be left to the fire brigade",
     "Only the fire brigade needs them",
     "They only matter offshore",
     "OSHA guidance lists it as an action item, and responses carry their own hazards"
@@ -1175,7 +1299,7 @@
    "part": 3,
    "q": "What is true about risk matrices?",
    "o": [
-    "There is one international standard matrix",
+    "A single international matrix applies to every company and every site",
     "They replace the need for controls",
     "They are only used offshore",
     "Scales differ between companies; use your organisation's approved matrix"
@@ -1187,7 +1311,7 @@
    "part": 3,
    "q": "What does 'reasonably practicable' mean in UK guidance?",
    "o": [
-    "Do only what is cheap",
+    "Apply only those controls that cost less than the expected fine or claim",
     "Do whatever the worker wants",
     "Balance the risk against the money, time or trouble of control; act unless grossly disproportionate",
     "Eliminate every hazard regardless of cost"
@@ -1212,7 +1336,7 @@
    "q": "The residual risk of a task is still unacceptable. What should happen?",
    "o": [
     "Add controls, change the method or do not do the job",
-    "Start the job and watch carefully",
+    "Start the job and ask a supervisor to watch it closely for problems",
     "Lower the score",
     "Ask the workers to sign a waiver"
    ],
@@ -1320,7 +1444,7 @@
    "q": "Why is PPE the last line of defence?",
    "o": [
     "It protects only the wearer and only when worn correctly",
-    "It is too expensive",
+    "It costs more over time than engineering controls for the same hazard",
     "It is never effective",
     "It is not allowed by law"
    ],
@@ -1343,7 +1467,7 @@
    "part": 4,
    "q": "Which control description is best?",
    "o": [
-    "Take care near the edge",
+    "Take extra care near the open edge and stay alert while working there",
     "Be safe",
     "Guardrail with toe board on the open edge of deck 3 before work starts",
     "Use common sense"
@@ -1368,7 +1492,7 @@
    "q": "Workers are exposed to silica dust when cutting. Which control should be considered before dust masks?",
    "o": [
     "On-tool extraction or water suppression",
-    "A warning sign",
+    "A warning sign at the entrance asking people to avoid breathing dust",
     "Shorter breaks",
     "A toolbox talk only"
    ],
@@ -1403,7 +1527,7 @@
    "part": 5,
    "q": "Under OSHA 3071, which other job is a priority for a JHA?",
    "o": [
-    "Jobs done only by managers",
+    "Jobs carried out only by managers or by very experienced specialists",
     "Jobs that are already automated",
     "A job where one simple human error could cause severe injury",
     "Jobs with no written procedure needed"
@@ -1475,7 +1599,7 @@
    "part": 6,
    "q": "What should a risk assessment record include?",
    "o": [
-    "Only the signature of the manager",
+    "Only the signature of the manager who approved the work to start",
     "Hazards, who might be harmed, controls, risk level and actions with owners and dates",
     "Only a risk score",
     "Only the PPE list"
@@ -1499,7 +1623,7 @@
    "part": 6,
    "q": "After a near miss, the risk assessment should be…",
    "o": [
-    "left unchanged",
+    "left unchanged, because nobody was injured and no damage occurred",
     "deleted",
     "rated higher without changing controls",
     "reviewed to see if controls failed or hazards were missed"
@@ -1523,7 +1647,7 @@
    "part": 6,
    "q": "Who owns the risk of a task?",
    "o": [
-    "The HSE adviser alone",
+    "The HSE adviser alone, because they prepared and signed the assessment",
     "Line management and the people doing the work, supported by HSE",
     "The client only",
     "Nobody, once it is assessed"

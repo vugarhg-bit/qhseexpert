@@ -929,6 +929,130 @@
    "notes": "Ask the question, give time to think, then reveal the answer."
   },
   {
+   "id": "deep-1",
+   "title": "What a permit really does",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Makes people talk",
+     "Issuer and holder must meet at the job and agree what is safe and what is not."
+    ],
+    [
+     "Shows conflicts",
+     "One board of live permits reveals work that must not happen together."
+    ],
+    [
+     "Fixes limits",
+     "A permit covers one job, one place and one time, and nothing more."
+    ],
+    [
+     "Leaves a trace",
+     "Signatures show who checked, accepted, suspended and handed back."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: shift change (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A relief valve is removed; the job is not finished"
+    ],
+    [
+     "What was missed",
+     "Handover mentions only \"work ongoing\""
+    ],
+    [
+     "Right action",
+     "State the valve is off, tag the equipment, suspend permit"
+    ],
+    [
+     "Lesson",
+     "Handover must say what state the plant is in"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: the extra task (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Crew with a cold work permit starts to grind"
+    ],
+    [
+     "What was missed",
+     "Grinding creates sparks: it is hot work"
+    ],
+    [
+     "Right action",
+     "Stop, apply for a hot work permit, test gas"
+    ],
+    [
+     "Lesson",
+     "The permit limits the method, not only the place"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: permit summary",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Field",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Work",
+     "Replace gasket on line 4 flange"
+    ],
+    [
+     "Place and time",
+     "Pipe rack B, 08:00 to 17:00"
+    ],
+    [
+     "Isolations",
+     "Valves locked, line drained and blinded"
+    ],
+    [
+     "Precautions",
+     "Gas test, face shield, barrier below"
+    ],
+    [
+     "Hand back",
+     "Line reassembled, area clean, locks listed"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "UK HSE HSG250, Guidance on permit-to-work systems",
+    "The Public Inquiry into the Piper Alpha Disaster, 1990",
+    "ISO 45001:2018, clause 8.1",
+    "Your site permit procedure takes priority"
+   ]
+  },
+  {
    "id": "golden",
    "layout": "rules",
    "title": "Golden rules for permit to work",
@@ -981,7 +1105,7 @@
    "o": [
     "A formal written system to control certain types of potentially hazardous work",
     "A licence issued by the government to a contractor",
-    "A list of workers allowed to enter the site",
+    "A register of workers who have completed induction and may enter the site area",
     "A daily timesheet signed by the supervisor"
    ],
    "a": 0,
@@ -1004,7 +1128,7 @@
    "q": "Which is a main purpose of a permit-to-work system?",
    "o": [
     "Recording the hours worked by contractors",
-    "Replacing the need for supervision",
+    "Removing the need for supervision once the paperwork has been signed and filed",
     "Coordinating different work activities to avoid conflicts",
     "Allowing work without a site visit"
    ],
@@ -1015,7 +1139,7 @@
    "part": 1,
    "q": "At Piper Alpha in 1988, what permit failure contributed to the disaster?",
    "o": [
-    "A hot work permit was issued for the wrong platform",
+    "A hot work permit was issued for a platform module other than the one being used",
     "A suspended permit for relief valve work was not communicated at shift handover",
     "Gas tests were recorded in the wrong units",
     "The permit form had no space for signatures"
@@ -1111,7 +1235,7 @@
    "part": 2,
    "q": "What is the relationship between a risk assessment and a permit?",
    "o": [
-    "The permit replaces the risk assessment",
+    "The permit replaces the risk assessment whenever the work is of high-risk type",
     "The risk assessment is done after the work",
     "They are the same document with different names",
     "The risk assessment identifies controls; the permit confirms on site they are in place"
@@ -1123,7 +1247,7 @@
    "part": 2,
    "q": "What is the purpose of an isolation certificate attached to a permit?",
    "o": [
-    "To record the names of visitors on site",
+    "To record which visitors may pass the barriers while the equipment is isolated",
     "To replace the gas test",
     "To authorise overtime",
     "To record each isolation point, its method, locks and who applied and checked it"
@@ -1147,7 +1271,7 @@
    "part": 2,
    "q": "Why should permits not be required for every routine low-risk task?",
    "o": [
-    "Permits are too expensive to print",
+    "Printing and filing permits costs more than the small risk that they control",
     "Too many permits weaken attention to the truly hazardous jobs",
     "Routine tasks never cause injuries",
     "Law forbids permits for routine work"
@@ -1172,7 +1296,7 @@
    "q": "The location of the work changes to the next unit. What happens to the permit?",
    "o": [
     "It is no longer valid; a new or revised permit is needed",
-    "It stays valid if the job is the same",
+    "It stays valid because the task, the crew and the method have not changed at all",
     "The holder writes the new location on it",
     "It is valid until the end of the shift"
    ],
@@ -1196,7 +1320,7 @@
    "q": "What does the permit holder’s acceptance signature mean?",
    "o": [
     "The holder has completed the work",
-    "The holder approves the company budget",
+    "The holder confirms that the work has been completed safely and can be closed",
     "The holder understands the permit and will brief and control the work party",
     "The holder has applied all isolations personally"
    ],
@@ -1219,7 +1343,7 @@
    "part": 3,
    "q": "Who may carry out gas tests for a permit?",
    "o": [
-    "Any worker who has a gas detector",
+    "Any worker on the crew who has a gas detector and has seen it used before",
     "An authorised gas tester using a calibrated instrument",
     "The storekeeper who issues detectors",
     "The person with the longest experience"
@@ -1244,7 +1368,7 @@
    "q": "How should issuers and permit holders be authorised?",
    "o": [
     "Automatically, by job title",
-    "By the contractor without site involvement",
+    "Automatically through their job title once they have joined the site team",
     "Verbally by any supervisor",
     "Formally, by name, after training and competence assessment"
    ],
@@ -1339,7 +1463,7 @@
    "part": 4,
    "q": "What must happen before work restarts under a suspended permit?",
    "o": [
-    "Nothing; the permit is still valid",
+    "Nothing further, because the original signatures remain valid until the shift ends",
     "Revalidation: site check, gas test if needed and a new briefing",
     "Only the holder signs the back",
     "The fire watch decides alone"
@@ -1365,7 +1489,7 @@
    "o": [
     "No longer than the time needed to complete the task on the permit",
     "Always 24 hours",
-    "Until the end of the month",
+    "Until the end of the calendar month, provided the same team is doing the work",
     "Until the entry supervisor retires it"
    ],
    "a": 0,
@@ -1411,7 +1535,7 @@
    "part": 5,
    "q": "Which is a positive isolation of a process line?",
    "o": [
-    "Closing one valve without a lock",
+    "Closing a single block valve and asking the control room to leave it closed",
     "Inserting a spade or blind, or removing a spool piece",
     "Hanging a sign on the line",
     "Asking operators not to open the valve"
@@ -1459,7 +1583,7 @@
    "part": 5,
    "q": "Two permits share one isolation. When can the isolation be removed?",
    "o": [
-    "When the first job is finished",
+    "As soon as the first job is finished and its permit holder has signed it off",
     "At the end of the shift",
     "Only after both permits are handed back and cancelled",
     "When operations ask for the equipment"
@@ -1473,7 +1597,7 @@
    "o": [
     "To display safety posters",
     "To show all live and suspended permits by area so conflicts can be seen",
-    "To show the weekly menu",
+    "To show the planned overtime and the names of the supervisors for each crew",
     "To list workers’ salaries"
    ],
    "a": 1,
@@ -1496,7 +1620,7 @@
    "q": "What does an electronic permit system NOT replace?",
    "o": [
     "Paper filing",
-    "Manual conflict searches",
+    "The search for conflicting work by area that used to be done with paper permits",
     "Handwritten permit numbers",
     "The site visit, the crew briefing and the hand-back check"
    ],
@@ -1519,7 +1643,7 @@
    "part": 6,
    "q": "What is the purpose of active monitoring of live permits?",
    "o": [
-    "To count the number of permits issued",
+    "To count how many permits each issuer produces in a shift for the monthly report",
     "To replace the permit holder",
     "To compare the site with the permit and correct gaps before harm occurs",
     "To delay the work"
@@ -1531,7 +1655,7 @@
    "part": 6,
    "q": "During an audit, what should be checked against the authorisation register?",
    "o": [
-    "The colour of the permit forms",
+    "That the permit forms are printed in the current colour and numbered in order",
     "That the people who signed permits were authorised to do so",
     "The weather on the day",
     "The cost of the work"
@@ -1556,7 +1680,7 @@
    "q": "An issuer feels pressure to issue ten permits at 07:00 to start work quickly. What is the best practice?",
    "o": [
     "Plan permits the day before and never skip the site checks",
-    "Issue them all without visits to save time",
+    "Issue them all at once from the office and visit the sites later in the day",
     "Let holders issue their own permits",
     "Delay only the cold-work permits"
    ],
@@ -1567,7 +1691,7 @@
    "part": 6,
    "q": "You find a live permit kept in the site office during a field check. What do you do?",
    "o": [
-    "Ignore it because the crew knows the job",
+    "Note it for the next audit, because the crew already understands the conditions",
     "Take the permit away",
     "Cancel all permits on site",
     "Stop work, brief the crew, display the permit at the job and record the finding"

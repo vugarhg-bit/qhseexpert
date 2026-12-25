@@ -944,6 +944,136 @@
    "notes": "Discuss how to prevent missing records."
   },
   {
+   "id": "deep-1",
+   "title": "What makes an ITP useful",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Sequence",
+     "Lines follow the real order of work, so nothing is checked too late."
+    ],
+    [
+     "Measurable criteria",
+     "\"Per drawing limits\" can be tested; \"good quality\" cannot."
+    ],
+    [
+     "Clear release",
+     "Everyone knows who may lift a hold point."
+    ],
+    [
+     "Records",
+     "Each line names the evidence that will exist afterwards."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: covered welds (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Pipe is insulated before the pressure test"
+    ],
+    [
+     "What was missed",
+     "Hold point not shown on the daily plan"
+    ],
+    [
+     "Result",
+     "Insulation removed, rework and delay"
+    ],
+    [
+     "Lesson",
+     "Put holds into the schedule, not only the ITP"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: copied ITP (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "ITP from another project cites different codes"
+    ],
+    [
+     "What was missed",
+     "No review against this contract"
+    ],
+    [
+     "Right action",
+     "Revise, approve and reissue before work"
+    ],
+    [
+     "Lesson",
+     "An ITP is written for one scope"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: ITP lines",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Activity",
+    "Criteria",
+    "Record",
+    "Point"
+   ],
+   "rows": [
+    [
+     "Material receipt",
+     "Certificates match heat numbers",
+     "Receiving report",
+     "R"
+    ],
+    [
+     "Fit-up",
+     "WPS gap and alignment",
+     "Fit-up report",
+     "W"
+    ],
+    [
+     "Welding visual",
+     "Project acceptance level",
+     "VT report",
+     "S"
+    ],
+    [
+     "Pressure test",
+     "Test procedure",
+     "Signed chart",
+     "H"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 9001, clauses 8.5 and 8.6",
+    "ISO 10005, Guidelines for quality plans",
+    "EN 10204, Metallic products: inspection documents",
+    "Contract and specification requirements take priority"
+   ]
+  },
+  {
    "id": "golden",
    "layout": "rules",
    "title": "Golden rules for ITPs",
@@ -979,7 +1109,7 @@
    "part": 1,
    "q": "What is an Inspection and Test Plan (ITP)?",
    "o": [
-    "A list of employees qualified as inspectors",
+    "A list of the employees who are qualified to carry out inspections on site",
     "A report written after a nonconformity",
     "An agreed plan of inspections and tests for a scope of work, with criteria, records and responsibilities",
     "A calibration certificate"
@@ -1003,7 +1133,7 @@
    "part": 1,
    "q": "Which statement best describes quality assurance?",
    "o": [
-    "Repairing defects",
+    "Repairing defects that inspection has found before the item is handed over",
     "Painting finished items",
     "Testing every item twice",
     "Planned activities that give confidence that requirements will be met"
@@ -1075,7 +1205,7 @@
    "part": 1,
    "q": "Where does an ITP usually sit in the project document hierarchy?",
    "o": [
-    "Above the contract",
+    "Above the contract and the specification, which it replaces during the work",
     "It replaces the specification",
     "It is a financial document",
     "Under the project quality plan, above checklists and reports"
@@ -1112,7 +1242,7 @@
    "q": "Which acceptance criterion is best?",
    "o": [
     "The specific code or specification clause, with the limit where practical",
-    "Good workmanship",
+    "Good workmanship to the satisfaction of the inspector attending on the day",
     "As agreed on site",
     "Inspector's judgement"
    ],
@@ -1171,7 +1301,7 @@
    "part": 2,
    "q": "Which is typically the FIRST group of activities on a fabrication ITP?",
    "o": [
-    "Final coating",
+    "Final coating, packing and preparation of the items for shipment to site",
     "Document approval, material receipt and qualification of procedures and personnel",
     "Shipping",
     "Handover dossier"
@@ -1207,7 +1337,7 @@
    "part": 3,
    "q": "What is a hold point?",
    "o": [
-    "A point where the party may attend if convenient",
+    "A point the client may attend if convenient, while the work carries on",
     "A document review only",
     "A point beyond which work cannot proceed without release by the designated party",
     "A random site visit"
@@ -1219,7 +1349,7 @@
    "part": 3,
    "q": "What is a witness point?",
    "o": [
-    "A point where work must always stop",
+    "A point where work must stop until the client has signed the release",
     "A point for reviewing invoices",
     "A point where no record is made",
     "A point where the party is notified and may attend; work may proceed if absent as the contract allows"
@@ -1243,7 +1373,7 @@
    "part": 3,
    "q": "What does surveillance (S) mean on an ITP?",
    "o": [
-    "The work is stopped",
+    "The work is stopped until a named party has attended and signed the record",
     "The party monitors the work at random without formal notification",
     "The client performs all inspections",
     "No one checks the work"
@@ -1267,7 +1397,7 @@
    "part": 3,
    "q": "What happens if work passes a hold point without release?",
    "o": [
-    "Nothing, if the result was good",
+    "Nothing further is required, provided the later result proves acceptable",
     "The hold point becomes a witness point",
     "It is a nonconformity; the work may need to be opened up or retested",
     "The client loses the right to inspect"
@@ -1291,7 +1421,7 @@
    "part": 3,
    "q": "Why should clients avoid making every line a hold point?",
    "o": [
-    "Hold points are illegal",
+    "Contracts do not permit more than a fixed number of hold points per plan",
     "Hold points need no records",
     "Witness points are always better",
     "Too many holds delay the work without adding value"
@@ -1315,7 +1445,7 @@
    "part": 3,
    "q": "If the client waives attendance at a witness point, what should the record show?",
    "o": [
-    "Nothing",
+    "Nothing needs to be recorded, because the client chose not to attend",
     "That attendance was waived, with the inspection results",
     "That the client attended",
     "Only the date"
@@ -1531,7 +1661,7 @@
    "part": 5,
    "q": "When may an item be released to the next stage?",
    "o": [
-    "When the foreman says so",
+    "As soon as the foreman states that the work looks complete and acceptable",
     "When planned checks are complete and accepted, or release is approved by the authorised party",
     "When the paint is dry",
     "When the client is absent"
@@ -1544,7 +1674,7 @@
    "q": "Which is required to close out an ITP?",
    "o": [
     "All lines signed with records, holds released and NCRs closed or accepted",
-    "Only the final page signed",
+    "Only the final page signed by the client after payment has been agreed",
     "Payment of the invoice",
     "Removal of the ITP from the dossier"
    ],

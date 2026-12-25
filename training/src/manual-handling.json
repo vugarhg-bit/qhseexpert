@@ -1050,6 +1050,131 @@
    "notes": "Early action prevents long-term injury."
   },
   {
+   "id": "deep-1",
+   "title": "Why backs and shoulders are hurt",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Load away from body",
+     "Reaching multiplies the force on the lower back."
+    ],
+    [
+     "Twisting",
+     "Turning with a load strains discs more than turning the feet."
+    ],
+    [
+     "Repetition",
+     "Many light lifts can harm as much as one heavy one."
+    ],
+    [
+     "Poor layout",
+     "Floor level storage forces deep bending all day."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: the valve store (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Heavy valves are kept on the floor"
+    ],
+    [
+     "What was missed",
+     "Storage height ignored"
+    ],
+    [
+     "Right action",
+     "Move to waist height, provide a trolley"
+    ],
+    [
+     "Lesson",
+     "Design removes strain better than technique"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: two-person carry (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Two workers carry a long pipe and one drops early"
+    ],
+    [
+     "What was missed",
+     "No agreed leader or signal"
+    ],
+    [
+     "Right action",
+     "Name a leader, agree the command, check the route"
+    ],
+    [
+     "Lesson",
+     "Team lifting needs communication"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: quick TILE assessment",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Factor",
+    "Finding",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Task",
+     "Lifts from floor, twisting",
+     "Raise pallet, rotate layout"
+    ],
+    [
+     "Individual",
+     "New worker, no briefing",
+     "Train before the task"
+    ],
+    [
+     "Load",
+     "Bulky bags block view",
+     "Use smaller bags or trolley"
+    ],
+    [
+     "Environment",
+     "Wet ramp",
+     "Clean, cover, use level route"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "UK Manual Handling Operations Regulations 1992, HSE L23",
+    "Council Directive 90/269/EEC",
+    "ISO 11228 series, Ergonomics: manual handling",
+    "UK HSE MAC and RAPP assessment tools"
+   ]
+  },
+  {
    "id": "golden",
    "layout": "rules",
    "title": "Golden rules for manual handling",
@@ -1133,7 +1258,7 @@
    "part": 1,
    "q": "Under UK MHOR 1992, what is the employer's first duty for hazardous manual handling?",
    "o": [
-    "Provide back belts",
+    "Provide back support belts to everyone who lifts loads during the shift",
     "Avoid the need for it so far as reasonably practicable",
     "Train all workers in lifting technique",
     "Set a 25 kg weight limit"
@@ -1169,7 +1294,7 @@
    "part": 1,
    "q": "What is the employee's duty under Reg. 5 of MHOR 1992?",
    "o": [
-    "To carry out the risk assessment",
+    "To carry out and record the manual handling risk assessment for the task",
     "To buy their own handling aids",
     "To make full and proper use of the system of work provided",
     "To refuse all lifting"
@@ -1265,7 +1390,7 @@
    "part": 2,
    "q": "When does the HSE lifting filter say a more detailed assessment is needed?",
    "o": [
-    "Whenever the load is in a box",
+    "Whenever the load is packed in a box, carton or other closed container",
     "When lifts are more frequent than about one every two minutes",
     "Only when the load exceeds 50 kg",
     "Only for female workers"
@@ -1302,7 +1427,7 @@
    "q": "When must a manual handling assessment be reviewed?",
    "o": [
     "When there is reason to think it is no longer valid or there is a significant change",
-    "Only every five years",
+    "Only after a fatal or specified injury has been reported for the task",
     "Only after a fatality",
     "Never, once signed"
    ],
@@ -1349,7 +1474,7 @@
    "part": 3,
    "q": "A trolley is available but workers still carry loads by hand. What is the most likely fix?",
    "o": [
-    "Discipline the workers immediately",
+    "Start disciplinary action against anyone seen carrying loads by hand",
     "Check that the trolley is suitable, nearby and the route allows its use",
     "Remove the trolley",
     "Increase the load weight"
@@ -1409,7 +1534,7 @@
    "part": 3,
    "q": "Why should handling aids be inspected and maintained?",
    "o": [
-    "To meet the colour scheme",
+    "So that they match the site colour coding and are easy to recognise",
     "Defective aids can fail or need more force, increasing risk",
     "Because they are expensive",
     "Inspection is only needed for cranes"
@@ -1434,7 +1559,7 @@
    "q": "What should you do before lifting a load?",
    "o": [
     "Lift quickly to test it",
-    "Hold your breath and twist",
+    "Lift it a few times quickly to judge the weight by feel before planning",
     "Ask someone to throw it to you",
     "Plan the route, check the weight and the set-down place"
    ],
@@ -1518,7 +1643,7 @@
    "q": "Why is pushing usually preferred to pulling?",
    "o": [
     "Pulling is forbidden by law",
-    "Pushing needs no effort",
+    "Pushing requires no physical effort once the load has started to move",
     "Pushing usually allows better posture and a view of the route",
     "Pulling uses machines"
    ],
@@ -1590,7 +1715,7 @@
    "q": "How should a full gas cylinder be moved across the site?",
    "o": [
     "On a cylinder trolley with the cylinder secured",
-    "Rolled on its side",
+    "Rolled along the ground on its side by two people walking behind it",
     "Carried by the valve",
     "Dragged by the cap"
    ],
@@ -1625,7 +1750,7 @@
    "part": 5,
    "q": "Why does strong wind increase the risk of handling sheets and panels?",
    "o": [
-    "Wind makes them lighter",
+    "Wind reduces the effective weight of the panel and makes it unstable",
     "Wind cools the worker",
     "Large surfaces catch the wind and can pull the worker off balance",
     "Wind has no effect"
@@ -1674,7 +1799,7 @@
    "q": "What should a worker do if a load seems too heavy?",
    "o": [
     "Stop, ask for help or a handling aid",
-    "Lift it quickly",
+    "Lift it quickly so that the muscles are loaded for as little time as possible",
     "Drag it",
     "Lift it and twist"
    ],
@@ -1685,7 +1810,7 @@
    "part": 6,
    "q": "Which is part of the supervisor's role?",
    "o": [
-    "Ignoring complaints of discomfort",
+    "Recording complaints of discomfort and reviewing them at the year end",
     "Doing all lifting personally",
     "Removing handling aids to save time",
     "Checking aids are available and used, and correcting poor postures"

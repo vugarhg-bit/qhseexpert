@@ -1011,6 +1011,130 @@
    "notes": "Ask the question, give time to think, then reveal the answer."
   },
   {
+   "id": "deep-1",
+   "title": "Why problems come back",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Only the item is fixed",
+     "Rework removes the defect, not what produced it."
+    ],
+    [
+     "Cause is guessed",
+     "An unproven cause leads to an action that misses."
+    ],
+    [
+     "Action is weak",
+     "Reminders fade while the process stays the same."
+    ],
+    [
+     "No follow-up",
+     "Nobody checks whether it recurred."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: wrong bolts (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Bolts of a lower grade are found on a frame"
+    ],
+    [
+     "Containment",
+     "Stop, identify all frames from that batch"
+    ],
+    [
+     "Cause",
+     "Two grades stored in one bin"
+    ],
+    [
+     "Corrective action",
+     "Separate labelled bins and issue check"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: repeat paint defect (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Blistering appears on three deliveries"
+    ],
+    [
+     "Data",
+     "All coated in early morning shifts"
+    ],
+    [
+     "Cause",
+     "Dew point not measured before coating"
+    ],
+    [
+     "Corrective action",
+     "Mandatory condition record as hold point"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: NCR",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Field",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Requirement",
+     "Drawing: 6 mm fillet weld"
+    ],
+    [
+     "Finding",
+     "Joint W-21 to W-24 measured 4 mm"
+    ],
+    [
+     "Disposition",
+     "Rework to drawing, re-inspect"
+    ],
+    [
+     "Root cause",
+     "Outdated sketch used at the station"
+    ],
+    [
+     "Action and check",
+     "Controlled drawings; sample next 10 jobs"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 9001, clauses 8.7 and 10.2",
+    "ISO 9000, definitions of correction and corrective action",
+    "ASQ guidance on root cause analysis and 8D",
+    "Your contract defines when the client must be informed"
+   ]
+  },
+  {
    "id": "rules",
    "layout": "rules",
    "title": "Key rules for NCR and CAPA",
@@ -1084,7 +1208,7 @@
    "part": 1,
    "q": "In ISO 9000, corrective action is:",
    "o": [
-    "Action to eliminate a detected nonconformity",
+    "Action to eliminate a detected nonconformity in the item that was affected",
     "Repair of a defective item",
     "Re-inspection of a product",
     "Action to eliminate the cause of a nonconformity and prevent recurrence"
@@ -1156,7 +1280,7 @@
    "part": 1,
    "q": "Which is a \"requirement\" in ISO 9000 terms?",
    "o": [
-    "Only a clause written in a contract",
+    "Only a need that is written as a numbered clause in the signed contract",
     "A need or expectation that is stated, generally implied or obligatory",
     "Only a legal requirement",
     "Only the client's verbal instruction"
@@ -1180,7 +1304,7 @@
    "part": 2,
    "q": "Which nonconformity statement is best?",
    "o": [
-    "Welding quality is poor",
+    "The welding on this job is of poor quality and must be improved urgently",
     "Welder needs more training",
     "Undercut seen on some welds",
     "Weld W-14: undercut 1.2 mm; specification allows 0.5 mm maximum"
@@ -1252,7 +1376,7 @@
    "part": 2,
    "q": "Why might the client need to be informed of an NCR?",
    "o": [
-    "Clients must approve every internal memo",
+    "Clients must approve every internal memo that the quality team writes",
     "The contract may require it, and nonconforming output may already be delivered",
     "ISO forbids internal NCRs",
     "To transfer responsibility for the fix"
@@ -1372,7 +1496,7 @@
    "part": 3,
    "q": "A structural steel member is below specification but may be accepted. What is required before a concession?",
    "o": [
-    "The site supervisor's verbal agreement",
+    "The site supervisor's verbal agreement given at the daily coordination meeting",
     "Painting the member to hide the defect",
     "Nothing if the deviation is small",
     "A documented engineering justification and approval by the defined authority"
@@ -1384,7 +1508,7 @@
    "part": 3,
    "q": "When can a hold tag be removed from a reworked item?",
    "o": [
-    "As soon as the rework starts",
+    "As soon as the rework has started and the responsible person is assigned",
     "When the NCR is raised",
     "After re-inspection shows it is acceptable and the release is recorded",
     "When the shift ends"
@@ -1396,7 +1520,7 @@
    "part": 4,
    "q": "What does ISO 9001 clause 10.2 first require when a nonconformity occurs?",
    "o": [
-    "Start a full audit of the company",
+    "Start a full internal audit of every process before doing anything else",
     "React: take action to control and correct it and deal with the consequences",
     "Inform the certification body",
     "Update the quality policy"
@@ -1432,7 +1556,7 @@
    "part": 4,
    "q": "When is \"retrain the worker\" an effective corrective action?",
    "o": [
-    "Always",
+    "Always, because every nonconformity involves a person who can be trained",
     "Never",
     "Only when lack of knowledge or skill was the verified root cause",
     "Whenever a supplier is involved"
@@ -1492,7 +1616,7 @@
    "part": 4,
    "q": "A supplier delivers nonconforming goods. What else should be asked in the root cause analysis?",
    "o": [
-    "Nothing; it is the supplier's fault only",
+    "Nothing further, because responsibility rests entirely with the supplier",
     "Why our receiving inspection and supplier control did not catch it",
     "Who signed the purchase order",
     "How to hide it from the client"
@@ -1516,7 +1640,7 @@
    "part": 5,
    "q": "Which shows a corrective action was effective, not just done?",
    "o": [
-    "A signed revised procedure",
+    "A revised procedure that has been approved, signed and issued to the team",
     "An attendance sheet from a briefing",
     "An email saying the action is complete",
     "No recurrence of the problem in follow-up inspections over an agreed period"
@@ -1564,7 +1688,7 @@
    "part": 5,
    "q": "An NCR may be closed when:",
    "o": [
-    "The due date is reached",
+    "The planned due date has passed and no one has objected to closing it",
     "The client stops asking about it",
     "The action owner changes job",
     "The disposition and actions are complete with evidence and verification is done or scheduled"
@@ -1588,7 +1712,7 @@
    "part": 5,
    "q": "After corrective action, ISO 9001 also asks the organisation, if necessary, to:",
    "o": [
-    "Change certification body",
+    "Issue a new quality policy that mentions the nonconformity that occurred",
     "Update risks and opportunities and make changes to the QMS",
     "Issue a new quality policy each time",
     "Stop internal audits"
@@ -1625,7 +1749,7 @@
    "q": "Why is the root cause category recorded in the NCR register?",
    "o": [
     "To calculate salaries",
-    "To decide the disposition",
+    "To decide which disposition applies to the item that was found defective",
     "To find repeating system weaknesses across NCRs",
     "To identify the inspector"
    ],

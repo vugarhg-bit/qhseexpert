@@ -982,6 +982,130 @@
    "notes": "Ask the group first, then reveal the answer."
   },
   {
+   "id": "deep-1",
+   "title": "What makes an audit worth doing",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "It tests practice",
+     "Procedures show intent; observation and records show what happens."
+    ],
+    [
+     "It is fair",
+     "Criteria are known in advance and findings rest on evidence."
+    ],
+    [
+     "It finds systems",
+     "One missing record matters when it shows a weak process."
+    ],
+    [
+     "It leads to action",
+     "A report that changes nothing is a cost, not a control."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: training records (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "3 of 8 sampled welders lack a current approval on file"
+    ],
+    [
+     "Requirement",
+     "Procedure requires approval before production welding"
+    ],
+    [
+     "Finding",
+     "State the facts, the requirement and the sample"
+    ],
+    [
+     "Follow up",
+     "Check what these welders produced"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: friendly auditee (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "The manager explains for 30 minutes without showing records"
+    ],
+    [
+     "Risk",
+     "Time runs out with no evidence"
+    ],
+    [
+     "Right action",
+     "Politely ask to see examples and sample them"
+    ],
+    [
+     "Lesson",
+     "Listen, then verify"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: nonconformity report",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Field",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Requirement",
+     "QP-07 clause 5.2, calibration before use"
+    ],
+    [
+     "Evidence",
+     "Gauge PG-114 at bay 2, label expired"
+    ],
+    [
+     "Statement",
+     "Equipment in use beyond its calibration date"
+    ],
+    [
+     "Grade and owner",
+     "Minor; workshop supervisor"
+    ],
+    [
+     "Action due",
+     "Cause and plan within the agreed time"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 19011, Guidelines for auditing management systems",
+    "ISO 9001, clause 9.2 Internal audit",
+    "ISO 9000, Fundamentals and vocabulary",
+    "ISO/IEC 17021-1 for certification body terms"
+   ]
+  },
+  {
    "id": "rules",
    "layout": "rules",
    "title": "Key rules for internal auditors",
@@ -1031,7 +1155,7 @@
    "part": 1,
    "q": "According to ISO 19011, an audit is:",
    "o": [
-    "An inspection of equipment by the manufacturer",
+    "An inspection of equipment carried out by the manufacturer against its drawings",
     "A systematic, independent and documented process for obtaining and objectively evaluating evidence",
     "A meeting to review KPIs",
     "A risk assessment of a task"
@@ -1067,7 +1191,7 @@
    "part": 1,
    "q": "Audit criteria are:",
    "o": [
-    "The findings written in the report",
+    "The findings and grades that the audit team writes into the final report",
     "The auditor's personal opinion",
     "The audit team members",
     "The set of requirements used as a reference against which evidence is compared"
@@ -1091,7 +1215,7 @@
    "part": 1,
    "q": "Audit findings are:",
    "o": [
-    "The list of documents reviewed",
+    "The list of documents and records that the audit team sampled during the visit",
     "Results of evaluating the collected evidence against the audit criteria",
     "Corrective actions agreed by the auditee",
     "The audit plan"
@@ -1104,7 +1228,7 @@
    "q": "The audit conclusion is:",
    "o": [
     "The first finding raised",
-    "The closing meeting attendance list",
+    "The first nonconformity raised by the team, together with the evidence for it",
     "The outcome of the audit after considering the objectives and all findings",
     "The corrective action plan"
    ],
@@ -1151,7 +1275,7 @@
    "part": 2,
    "q": "Under ISO 9001 clause 9.2.2, the audit programme must take into account:",
    "o": [
-    "Only the certification body's schedule",
+    "Only the dates that the certification body has set for surveillance visits",
     "The importance of processes, changes and the results of previous audits",
     "The auditors' holiday plans only",
     "The number of employees only"
@@ -1212,7 +1336,7 @@
    "q": "In a small company, the only quality engineer wrote most procedures. A good way to keep audits impartial is to:",
    "o": [
     "Skip the internal audit",
-    "Let her audit her own procedures",
+    "Let the engineer audit those procedures herself, since she knows them best",
     "Swap with another trained person or use an external auditor",
     "Ask the client to approve findings"
    ],
@@ -1247,7 +1371,7 @@
    "part": 3,
    "q": "The audit scope defines:",
    "o": [
-    "Who will pay for the audit",
+    "The people who will pay for the audit and receive the invoice afterwards",
     "The extent and boundaries: processes, locations, time period",
     "The corrective actions",
     "The auditee's KPIs"
@@ -1308,7 +1432,7 @@
    "q": "A representative sample of permits should be:",
    "o": [
     "Spread across different dates, shifts and work types",
-    "Chosen by the auditee",
+    "A set chosen and prepared in advance by the auditee before the audit date",
     "All from the same day",
     "Only the newest ones"
    ],
@@ -1367,7 +1491,7 @@
    "part": 4,
    "q": "An auditee says all welders are qualified. How do you treat this statement?",
    "o": [
-    "Accept it as a conformity",
+    "Accept it as evidence of conformity, because the auditee is responsible for it",
     "Raise a nonconformity",
     "Verify it against welder qualification records",
     "Ignore it"
@@ -1404,7 +1528,7 @@
    "q": "During an audit you notice a problem outside the audit scope. You should:",
    "o": [
     "Raise a major nonconformity",
-    "Ignore it completely",
+    "Ignore it completely, because nothing outside the scope concerns the auditor",
     "Expand the audit without telling anyone",
     "Note it and pass it to the audit programme manager or relevant management"
    ],
@@ -1463,7 +1587,7 @@
    "part": 5,
    "q": "An opportunity for improvement is raised when:",
    "o": [
-    "A requirement is not met",
+    "A requirement is not met and objective evidence of the gap has been collected",
     "The requirement is met but the practice could be improved",
     "There is no evidence at all",
     "The auditee disagrees"
@@ -1499,7 +1623,7 @@
    "part": 5,
    "q": "In ISO/IEC 17021-1, a major nonconformity is one that:",
    "o": [
-    "Is found by the lead auditor",
+    "Is raised personally by the lead auditor rather than by a team member",
     "Costs more than a set amount",
     "Involves a contractor",
     "Affects the capability of the management system to achieve the intended results"
@@ -1513,7 +1637,7 @@
    "o": [
     "Be ignored",
     "Show a systemic failure and be graded as a major",
-    "Cancel each other out",
+    "Cancel one another out when the corrective actions overlap between them",
     "Be closed without action"
    ],
    "a": 1,
@@ -1595,7 +1719,7 @@
    "part": 6,
    "q": "Corrective action is action to:",
    "o": [
-    "Fix the item only",
+    "Repair or replace the affected item so that it meets the requirement again",
     "Eliminate the cause of a nonconformity and prevent recurrence",
     "Punish the person responsible",
     "Close the audit quickly"

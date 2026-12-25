@@ -987,6 +987,130 @@
    "notes": "These records support ISO 45001 clauses 6.1, 7.2, 8.1 and 8.2."
   },
   {
+   "id": "deep-1",
+   "title": "Why falls keep happening",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Short jobs",
+     "People skip the access equipment because the task takes only minutes."
+    ],
+    [
+     "Wrong equipment",
+     "A ladder or chair is used because it is close, not because it suits the work."
+    ],
+    [
+     "Harness without a plan",
+     "A harness helps only with a suitable anchor, enough clearance and a rescue."
+    ],
+    [
+     "Altered access",
+     "Boards or rails removed for one task are not put back for the next crew."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: the cable tray (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Electrician clips to a cable tray to reach a light"
+    ],
+    [
+     "What was missed",
+     "The tray is not an anchor"
+    ],
+    [
+     "Right action",
+     "Use a MEWP or an approved anchor point"
+    ],
+    [
+     "Lesson",
+     "Anchors are designed or approved, never guessed"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: the open hatch (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A floor hatch is opened and left while parts are fetched"
+    ],
+    [
+     "What was missed",
+     "No barrier and no cover"
+    ],
+    [
+     "Right action",
+     "Guard before opening, keep someone there or close it"
+    ],
+    [
+     "Lesson",
+     "An opening is a hazard from the first second"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: rescue plan on one page",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Item",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Task",
+     "Lamp change from boom MEWP, bay 3"
+    ],
+    [
+     "Alarm",
+     "Radio channel 2, site emergency number"
+    ],
+    [
+     "Method",
+     "Ground controls operated by trained person"
+    ],
+    [
+     "Equipment",
+     "MEWP ground control key, first aid kit"
+    ],
+    [
+     "Who",
+     "Ground person named on the permit"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "UK Work at Height Regulations 2005",
+    "OSHA 29 CFR 1926 Subpart M, Fall protection",
+    "EN 361, EN 355, EN 360, EN 795 product standards",
+    "ISO 45001:2018, clause 8.1"
+   ]
+  },
+  {
    "id": "golden",
    "layout": "rules",
    "title": "Golden rules for work at height",
@@ -1028,7 +1152,7 @@
    "part": 1,
    "q": "Which statement best defines work at height?",
    "o": [
-    "Any work more than 2 m above the ground",
+    "Only work carried out more than two metres above the surrounding ground level",
     "Any work where a person could fall a distance liable to cause injury",
     "Work on scaffolds and roofs only",
     "Work above the height stated in the permit"
@@ -1053,7 +1177,7 @@
    "q": "Which factor causes most falls from height?",
    "o": [
     "Lack of planning and unsuitable equipment",
-    "Equipment that is too new",
+    "Using new equipment that workers have not yet had time to become used to",
     "Too many guardrails",
     "Long training courses"
    ],
@@ -1064,7 +1188,7 @@
    "part": 1,
    "q": "Under the UK Work at Height Regulations, what must be done first?",
    "o": [
-    "Issue harnesses to everyone",
+    "Issue a full body harness to every worker before the job is planned",
     "Avoid work at height where reasonably practicable",
     "Install nets",
     "Write a toolbox talk"
@@ -1138,7 +1262,7 @@
    "o": [
     "It is not work at height because it is below 2 m",
     "It is work at height and a chair is unsuitable access equipment",
-    "It is allowed if the chair is strong",
+    "It is acceptable if a colleague holds the chair steady while it is used",
     "It is only a problem at night"
    ],
    "a": 1,
@@ -1162,7 +1286,7 @@
    "o": [
     "Using a harness",
     "Assembling a structure at ground level and lifting it into place",
-    "Using a ladder",
+    "Using a podium ladder with a guardrail instead of a leaning ladder",
     "Installing a safety net"
    ],
    "a": 1,
@@ -1184,7 +1308,7 @@
    "part": 2,
    "q": "Why is collective protection preferred to personal protection?",
    "o": [
-    "It is always cheaper",
+    "It is usually cheaper to install and can be removed with no inspection",
     "It does not depend on each worker using it correctly",
     "It needs no inspection",
     "It is required only by OSHA"
@@ -1220,7 +1344,7 @@
    "part": 2,
    "q": "Which item is NOT normally part of planning work at height?",
    "o": [
-    "Weather and wind limits",
+    "Choosing access equipment mainly because it is already nearest to the job",
     "Ground conditions",
     "Exclusion zone below",
     "Choosing equipment because it is nearest"
@@ -1246,7 +1370,7 @@
    "o": [
     "From a colleague's experience",
     "On the data plate and in the manufacturer's manual",
-    "In the weather forecast",
+    "In the daily weather forecast, which sets the limit for all equipment",
     "There is no limit"
    ],
    "a": 1,
@@ -1256,7 +1380,7 @@
    "part": 2,
    "q": "What is the purpose of a permit to work for work at height?",
    "o": [
-    "To record working hours",
+    "To record who is on site and how many hours each person has worked",
     "To confirm that hazards are controlled and the job is authorised before it starts",
     "To replace the risk assessment",
     "To order materials"
@@ -1280,7 +1404,7 @@
    "part": 2,
    "q": "Competence for work at height means:",
    "o": [
-    "Having worked on site for a long time",
+    "Several years on construction sites, whether or not skills were assessed",
     "Training, experience and knowledge, confirmed by assessment",
     "Owning your own harness",
     "Being physically strong"
@@ -1318,7 +1442,7 @@
    "o": [
     "For heavy work lasting several hours",
     "For short-duration, light work where other equipment is not justified",
-    "Whenever no scaffold is available",
+    "Whenever a scaffold would delay the job and a ladder is already on site",
     "For work in strong wind"
    ],
    "a": 1,
@@ -1376,7 +1500,7 @@
    "part": 3,
    "q": "Which action on a ladder is unsafe?",
    "o": [
-    "Carrying tools in a tool belt",
+    "Carrying small tools in a belt while keeping three points of contact",
     "Overreaching so your belt buckle is outside the stiles",
     "Inspecting the feet before use",
     "Securing the ladder at the top"
@@ -1401,7 +1525,7 @@
    "q": "Which three elements of edge protection should a scaffold working platform have?",
    "o": [
     "Top guardrail, intermediate guardrail and toe board",
-    "Net, sign and cone",
+    "A harness, a retractable lanyard and a certified anchor point for each user",
     "Harness, lanyard and anchor",
     "Rope, tape and chain"
    ],
@@ -1436,7 +1560,7 @@
    "part": 3,
    "q": "In the UK, how often must a scaffold be inspected as a minimum?",
    "o": [
-    "Every 30 days",
+    "At intervals of thirty days, and again when the scaffold is dismantled",
     "At intervals not exceeding 7 days, and after events affecting stability",
     "Only before first use",
     "Once a year"
@@ -1484,7 +1608,7 @@
    "part": 3,
    "q": "Why must a trained ground person be present when a MEWP is used?",
    "o": [
-    "To hold the ladder",
+    "To hold the base steady while the operator raises and lowers the platform",
     "To operate the emergency lowering controls if the operator is incapacitated or trapped",
     "To count materials",
     "To check the weather forecast"
@@ -1496,7 +1620,7 @@
    "part": 3,
    "q": "Which is a main fatal hazard when using a MEWP?",
    "o": [
-    "Noise",
+    "Hearing damage from the engine when the platform is used for long periods",
     "Entrapment against overhead structures and overturning",
     "Paint fumes",
     "Dust"
@@ -1558,7 +1682,7 @@
    "o": [
     "Loose for comfort",
     "Snug, so a flat hand fits under the strap",
-    "As tight as possible",
+    "As tight as possible, so that the straps cannot move at all during work",
     "They are optional"
    ],
    "a": 1,
@@ -1580,7 +1704,7 @@
    "part": 4,
    "q": "Where should the anchor point ideally be positioned?",
    "o": [
-    "At foot level",
+    "At foot level, so that the lanyard does not get in the way of the work",
     "Above the user's shoulder, close to directly overhead",
     "Far to one side",
     "Behind a sharp edge"
@@ -1592,7 +1716,7 @@
    "part": 4,
    "q": "What is fall clearance?",
    "o": [
-    "The distance between workers",
+    "The horizontal distance that must be kept between two workers on one line",
     "The free space needed below the anchor so the worker does not hit the ground or an obstruction",
     "The time to rescue",
     "The height of the guardrail"
@@ -1642,7 +1766,7 @@
    "o": [
     "Return them to the store",
     "Remove from service immediately and quarantine",
-    "Wash and reuse",
+    "Inspect it visually and return it to use if no damage can be seen on it",
     "Give them to a new worker"
    ],
    "a": 1,
@@ -1688,7 +1812,7 @@
    "part": 5,
    "q": "How should a floor opening be protected?",
    "o": [
-    "With a loose board",
+    "With a loose scaffold board laid across it and a colleague warning others",
     "With a secured, marked cover able to take the expected load, or guardrails",
     "With warning tape only",
     "It needs no protection if small"
@@ -1724,7 +1848,7 @@
    "part": 5,
    "q": "What is the correct way to get materials down from height?",
    "o": [
-    "Throw them into an exclusion zone",
+    "Throw them down into an exclusion zone while a colleague watches the area",
     "Lower them with suitable lifting equipment or a chute",
     "Drop them when the area below looks clear",
     "Slide them down the scaffold frame"
@@ -1738,7 +1862,7 @@
    "o": [
     "Move it and replace it later",
     "Leave it; ask the supervisor and get a permit with alternative protection",
-    "Cover it with a sheet",
+    "Lift it for a few minutes while a colleague stands nearby to warn people",
     "Stand on the edge"
    ],
    "a": 1,
@@ -1748,7 +1872,7 @@
    "part": 6,
    "q": "Why is fast rescue important for a worker suspended in a harness?",
    "o": [
-    "The harness may get dirty",
+    "The harness webbing loses its strength after a few minutes under load",
     "Suspension intolerance can cause loss of consciousness within minutes",
     "The permit expires",
     "It is not important"

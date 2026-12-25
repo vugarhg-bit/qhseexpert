@@ -1087,6 +1087,130 @@
    "notes": "Many companies run one integrated system rather than separate ones. Do not claim the standards are the same: only the structure is common."
   },
   {
+   "id": "deep-1",
+   "title": "What the standard means in your shift",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Know the requirement",
+     "Ask what \"right\" looks like before you start."
+    ],
+    [
+     "Use current information",
+     "Old copies cause new defects."
+    ],
+    [
+     "Record as you go",
+     "Memory is not evidence."
+    ],
+    [
+     "Speak up",
+     "A reported problem is an input to improvement."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: verbal change (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A client representative asks for a different finish"
+    ],
+    [
+     "Risk",
+     "The order and drawing still say otherwise"
+    ],
+    [
+     "Right action",
+     "Pass it to the order owner for written review"
+    ],
+    [
+     "Lesson",
+     "Changes go through the process"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: near miss in quality (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "You catch a wrong label just before shipping"
+    ],
+    [
+     "Temptation",
+     "Fix it and say nothing"
+    ],
+    [
+     "Right action",
+     "Fix it and report it so the cause is removed"
+    ],
+    [
+     "Lesson",
+     "Caught errors are free lessons"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: a good work record",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Field",
+    "Entry"
+   ],
+   "rows": [
+    [
+     "Job and item",
+     "Order 245, frame F2"
+    ],
+    [
+     "Instruction used",
+     "WI-12, current revision"
+    ],
+    [
+     "Check done",
+     "Dimensions within drawing limits"
+    ],
+    [
+     "By and when",
+     "Name, date, time"
+    ],
+    [
+     "Problem noted",
+     "Missing bolt reported to supervisor"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "ISO 9001:2026, Quality management systems: requirements",
+    "ISO 9000, Fundamentals and vocabulary",
+    "ISO 9004, Guidance for sustained success",
+    "Your company quality policy and procedures"
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Ten rules to remember",
@@ -1244,7 +1368,7 @@
    "part": 2,
    "q": "Clause 4.1 requires the organization to determine:",
    "o": [
-    "The names of all employees",
+    "The names and qualifications of all employees working for the company",
     "External and internal issues relevant to its purpose and strategy",
     "Only the legal requirements",
     "Only customer complaints"
@@ -1292,7 +1416,7 @@
    "part": 2,
    "q": "The quality policy must include a commitment to:",
    "o": [
-    "Reduce the number of employees",
+    "Reduce the number of employees needed to run each process over time",
     "Satisfy applicable requirements and continually improve the QMS",
     "Avoid all audits",
     "Stop recording results"
@@ -1304,7 +1428,7 @@
    "part": 2,
    "q": "Risk-based thinking in ISO 9001:2026 mainly means:",
    "o": [
-    "Writing a risk register for everything",
+    "Writing and maintaining a formal risk register for every single activity",
     "Avoiding all risk",
     "Considering risks and opportunities when planning and running the QMS",
     "Insuring every product"
@@ -1317,7 +1441,7 @@
    "q": "Quality objectives should be:",
    "o": [
     "Secret to avoid pressure",
-    "Identical in every company",
+    "Set at identical values by every company that holds a certificate",
     "Set only by the auditor",
     "Measurable, monitored and consistent with the quality policy"
    ],
@@ -1377,7 +1501,7 @@
    "q": "What was added to the planning of changes (clause 6.3) in 2026?",
    "o": [
     "Communicating the change, monitoring it and reviewing the result",
-    "Approval of each change by ISO",
+    "Obtaining approval from the certification body before any change is made",
     "A ban on changes between audits",
     "A fee for each change"
    ],
@@ -1400,7 +1524,7 @@
    "part": 3,
    "q": "Measuring equipment that gives results used as evidence should be:",
    "o": [
-    "Used until it fails",
+    "Used until it gives a result that someone on the job notices is wrong",
     "Replaced every year",
     "Kept only by the quality manager",
     "Calibrated or verified and protected from adjustments that invalidate results"
@@ -1413,7 +1537,7 @@
    "q": "What is the difference between documents and records?",
    "o": [
     "Documents are maintained and updated; records are evidence of results and are not changed",
-    "They are exactly the same",
+    "They are the same thing, and either may be edited when errors are found",
     "Records are only for auditors",
     "Documents are only on paper"
    ],
@@ -1424,7 +1548,7 @@
    "part": 3,
    "q": "ISO 9001:2026 requires a quality manual:",
    "o": [
-    "Yes, always",
+    "Yes, every certified organisation must issue and maintain a quality manual",
     "No, the organization decides what documented information it needs",
     "Yes, only for services",
     "Yes, for companies over 50 people"
@@ -1474,7 +1598,7 @@
    "o": [
     "Never",
     "It is a requirement, for example from the customer or standard",
-    "Only for imports",
+    "Only for imported materials that pass through customs before they are used",
     "Only in design"
    ],
    "a": 1,
@@ -1557,7 +1681,7 @@
    "q": "Customer satisfaction is monitored to:",
    "o": [
     "Understand whether customers' needs and expectations were met",
-    "Reduce the price",
+    "Find ways to lower the price offered to customers in the next contract",
     "Prove that no complaints exist",
     "Replace internal audit"
    ],
@@ -1628,7 +1752,7 @@
    "part": 5,
    "q": "How should an error in a paper record be corrected?",
    "o": [
-    "By erasing it",
+    "By erasing the wrong entry completely and writing the right one in place",
     "With a single line and initials, keeping the original readable",
     "By tearing the page",
     "By overwriting with correction fluid"
@@ -1640,7 +1764,7 @@
    "part": 5,
    "q": "During an audit you do not know the answer. What is best?",
    "o": [
-    "Make up an answer",
+    "Give the answer that you think the auditor would most like to hear",
     "Leave the room",
     "Say you do not know and find out from your supervisor",
     "Say there is no problem"
@@ -1688,7 +1812,7 @@
    "part": 5,
    "q": "Which statement about ISO 9001 and ISO 14001/45001 is correct?",
    "o": [
-    "They are identical standards",
+    "They are identical standards that differ only in their published titles",
     "They cannot be audited together",
     "They share the same high level structure and can be integrated",
     "ISO 9001 replaces them"

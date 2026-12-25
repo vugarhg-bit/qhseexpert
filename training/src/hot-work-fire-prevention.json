@@ -813,6 +813,131 @@
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"200\" y=\"150\" width=\"200\" height=\"140\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"225\" y=\"175\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"225\" y=\"201\" width=\"110\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"225\" y=\"227\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"225\" y=\"253\" width=\"110\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><g transform=\"translate(150,540) scale(1.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(300,540) scale(1.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"20\" y=\"-176\" width=\"14\" height=\"60\" rx=\"7\" fill=\"#F28C28\" transform=\"rotate(20 27 -120)\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(450,540) scale(1.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
   },
   {
+   "id": "deep-1",
+   "title": "How hot work starts fires",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Sparks travel",
+     "They roll, fall through gaps and lodge far from where the work is."
+    ],
+    [
+     "Heat conducts",
+     "Metal carries heat through walls and pipes to material you cannot see."
+    ],
+    [
+     "Vapour collects",
+     "A space that looked clean can release vapour when warmed."
+    ],
+    [
+     "Fires start late",
+     "Smouldering can last long after the crew has packed up."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: through the grating (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Welding on an upper deck; rags stored one level below"
+    ],
+    [
+     "What was missed",
+     "Only the welding level was checked"
+    ],
+    [
+     "Right action",
+     "Cover openings, clear below, post a second watch"
+    ],
+    [
+     "Lesson",
+     "Follow the sparks, not the job card"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: the clean drum (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A worker wants to cut an \"empty\" solvent drum"
+    ],
+    [
+     "What was missed",
+     "Residue and vapour inside"
+    ],
+    [
+     "Right action",
+     "Do not cut; clean to a written method and test, or replace"
+    ],
+    [
+     "Lesson",
+     "Empty does not mean safe"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: fire watch log",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Time",
+    "Check",
+    "Result"
+   ],
+   "rows": [
+    [
+     "13:00",
+     "Area cleared, extinguisher ready",
+     "OK"
+    ],
+    [
+     "14:10",
+     "Work finished, watch continues",
+     "No smoke"
+    ],
+    [
+     "14:40",
+     "Level below and wall side checked",
+     "No heat found"
+    ],
+    [
+     "14:45",
+     "Watch closed, permit handed back",
+     "Signed"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "OSHA 29 CFR 1910.252, Welding, cutting and brazing",
+    "UK HSE INDG297, Safety in gas welding and cutting",
+    "US CSB safety bulletin on hot work near flammables",
+    "NFPA 51B, Fire prevention during hot work"
+   ]
+  },
+  {
    "id": "lessons",
    "layout": "rules",
    "title": "CSB: seven key lessons for hot work",
@@ -898,7 +1023,7 @@
    "part": 1,
    "q": "According to the CSB, hot work is…",
    "o": [
-    "a rare cause of worker deaths",
+    "a rare cause of serious injury, seen mainly in small fabrication workshops",
     "only dangerous in refineries",
     "one of the most common causes of worker deaths in its investigations",
     "not covered by CSB investigations"
@@ -934,7 +1059,7 @@
    "part": 1,
    "q": "Why can a fire start after the hot work has finished?",
    "o": [
-    "Because the permit expired",
+    "Because the permit expires and the site loses its authorisation to keep watch",
     "Because extinguishers lose pressure",
     "It cannot happen",
     "Because materials can smoulder and break out later"
@@ -971,7 +1096,7 @@
    "q": "Which incident is listed in the CSB hot work bulletin?",
    "o": [
     "Packaging Corporation of America, Tomahawk, Wisconsin, 2008",
-    "Piper Alpha, North Sea, 1988",
+    "Piper Alpha platform fire and explosion in the British North Sea, 1988",
     "Buncefield, UK, 2005",
     "Texas City, 2005"
    ],
@@ -995,7 +1120,7 @@
    "q": "Under OSHA 1910.252(a)(1), if the object cannot be moved and fire hazards cannot be moved, what is next?",
    "o": [
     "Proceed carefully",
-    "Ask for a second welder",
+    "Continue with a second welder standing by to observe the direction of sparks",
     "Wet the welder's clothes",
     "Use guards to confine heat, sparks and slag"
    ],
@@ -1018,7 +1143,7 @@
    "part": 2,
    "q": "In which area does OSHA prohibit welding and cutting?",
    "o": [
-    "A designated welding workshop",
+    "A designated welding workshop built with non-combustible walls and floors",
     "A sprinklered building while sprinkler protection is impaired",
     "An open yard cleared of combustibles",
     "A booth with fire curtains"
@@ -1031,7 +1156,7 @@
    "q": "Who inspects the area and designates the precautions before hot work, per OSHA?",
    "o": [
     "The individual responsible for authorising the hot work",
-    "The welder alone",
+    "The welder who will carry out the job, acting alone before striking the arc",
     "The fire brigade",
     "The client's accountant"
    ],
@@ -1042,7 +1167,7 @@
    "part": 2,
    "q": "According to HSE INDG297, a permit should state…",
    "o": [
-    "only the welder's name",
+    "only the name of the welder, the equipment serial number and the job cost",
     "the cost of the job",
     "the weather forecast only",
     "what work, how and when, the precautions, and who checks start, progress and completion"
@@ -1054,7 +1179,7 @@
    "part": 2,
    "q": "Under OSHA 1910.119, when is a hot work permit required?",
    "o": [
-    "Never",
+    "Only for hot work carried out more than two metres above the working level",
     "Only for work above 2 m",
     "For hot work on or near a PSM-covered process",
     "Only in office buildings"
@@ -1066,7 +1191,7 @@
    "part": 2,
    "q": "Which is part of analysing hot work hazards?",
    "o": [
-    "Choosing the welder's favourite rod",
+    "Confirming that the welder has a preferred electrode type in sufficient stock",
     "Checking for vapour in nearby and connected tanks",
     "Counting the number of bolts",
     "Checking the canteen menu"
@@ -1102,7 +1227,7 @@
    "part": 3,
    "q": "Combustibles cannot be moved 35 ft away. What does OSHA require?",
    "o": [
-    "Nothing more",
+    "Nothing further, provided the welder keeps an eye on them during the work",
     "Paint them",
     "Ask the owner to watch them",
     "Protect them with flameproofed covers, guards or curtains"
@@ -1139,7 +1264,7 @@
    "q": "Before welding a drum that held a flammable liquid, it must be…",
    "o": [
     "cleaned so thoroughly that no flammable material or residue remains, and vented",
-    "rinsed once with water",
+    "rinsed once with water and left open to drain for a few minutes before welding",
     "turned upside down",
     "filled with air from a compressor"
    ],
@@ -1151,7 +1276,7 @@
    "q": "What does the CSB say about gas detectors for hot work?",
    "o": [
     "Any detector will do",
-    "Test only once a week",
+    "Testing once at the start of the week is enough if conditions stay the same",
     "Detectors are not needed outdoors",
     "Use a properly calibrated combustible gas detector before and during hot work"
    ],
@@ -1163,7 +1288,7 @@
    "q": "Where should the atmosphere be tested for hot work near a tank?",
    "o": [
     "Only at the welder's position",
-    "Only in the control room",
+    "Only in the control room, using the fixed detector readings from the plant",
     "Inside the equipment, at openings and in nearby areas",
     "Only at ground level far away"
    ],
@@ -1174,7 +1299,7 @@
    "part": 3,
    "q": "What is the purpose of welding curtains and fire-resistant blankets?",
    "o": [
-    "Decoration",
+    "To screen the work from passers-by so that nobody is distracted by the job",
     "To confine heat, sparks and slag and protect combustibles and people",
     "To keep the welder warm",
     "To replace the permit"
@@ -1234,7 +1359,7 @@
    "part": 4,
    "q": "Combustibles are on the other side of a metal wall being welded. What is required?",
    "o": [
-    "Nothing, the wall protects them",
+    "Nothing further, because a solid metal wall stops heat from reaching them",
     "A fire watch on the other side or relocation of the combustibles",
     "Faster welding",
     "Thicker gloves"
@@ -1258,7 +1383,7 @@
    "part": 4,
    "q": "What should a fire watcher NOT do?",
    "o": [
-    "Watch the spark path",
+    "Watching the path of sparks, including areas below floors and behind walls",
     "Check below gratings",
     "Stop the work if a fire starts",
     "Take on other tasks that distract from the watch"
@@ -1318,7 +1443,7 @@
    "part": 5,
    "q": "A hose is damaged. What does INDG297 advise?",
    "o": [
-    "Tape it",
+    "Wrap the damaged section tightly with adhesive tape and keep using the hose",
     "Use a jubilee clip",
     "Keep using it at low pressure",
     "Do not repair it; shorten and refit with proper crimped fittings or replace"
@@ -1366,7 +1491,7 @@
    "part": 5,
    "q": "When should cylinder valves be closed?",
    "o": [
-    "Only at the end of the week",
+    "Only at the end of the working week, to avoid wearing out the valve seats",
     "Never",
     "Only if a leak is found",
     "When the job is finished, the equipment is not in use, or before moving cylinders"
@@ -1379,7 +1504,7 @@
    "q": "During a long pause in a confined space, what should happen to the torch?",
    "o": [
     "Leave it inside with gas on",
-    "Hang it on the ladder",
+    "Hang the lit torch on a bracket outside the immediate working position",
     "Shut off the gas supply outside the space",
     "Keep it lit"
    ],
@@ -1415,7 +1540,7 @@
    "q": "Which is a supervisor duty under OSHA 1910.252(a)(2)(xiv)?",
    "o": [
     "Ensure fire watchers are available at the site",
-    "Weld the most difficult joints",
+    "Carry out the most difficult welds personally to reduce the chance of fire",
     "Approve their own overtime",
     "Order welding rods"
    ],
@@ -1450,7 +1575,7 @@
    "part": 6,
    "q": "Who decides where welding may be done without a specific permit, according to OSHA?",
    "o": [
-    "Each welder",
+    "Each welder, according to their own judgement of the surrounding area",
     "Management, by establishing designated areas based on fire potential",
     "The client's security guard",
     "Nobody"

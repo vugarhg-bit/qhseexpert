@@ -513,6 +513,126 @@
    "notes": "Memory fades and is influenced by talking to others, so interview early and separately."
   },
   {
+   "id": "deep-1",
+   "title": "What separates a useful investigation",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Early evidence",
+     "Memories fade and scenes change within hours."
+    ],
+    [
+     "Neutral questions",
+     "\"What made sense to you then?\" learns more than \"Why did you do that?\""
+    ],
+    [
+     "Depth",
+     "Stop only at causes the organisation can change."
+    ],
+    [
+     "Follow-through",
+     "An action not checked for effect may change nothing."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Practice case 1: the slip (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A worker slips on oil near a pump"
+    ],
+    [
+     "First answer",
+     "Worker did not watch the floor"
+    ],
+    [
+     "Deeper causes",
+     "Leaking seal reported twice, no work order"
+    ],
+    [
+     "Better action",
+     "Repair seal, fix how defects are prioritised"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Practice case 2: the near miss (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "A load brushes a scaffold during a lift"
+    ],
+    [
+     "First answer",
+     "Operator error"
+    ],
+    [
+     "Deeper causes",
+     "Route changed; plan not updated; view blocked"
+    ],
+    [
+     "Better action",
+     "Change control for lift plans, assign signaller"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Filled example: 5 Whys chain",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Why?",
+    "Because"
+   ],
+   "rows": [
+    [
+     "Why did the hand get cut?",
+     "Blade slipped while cutting a strap"
+    ],
+    [
+     "Why a knife?",
+     "Strap cutter was not available"
+    ],
+    [
+     "Why not available?",
+     "Broken one was not replaced"
+    ],
+    [
+     "Why not replaced?",
+     "No check or reorder for hand tools"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "References and further reading",
+   "notes": "",
+   "layout": "bullets",
+   "items": [
+    "UK HSE HSG245, Investigating accidents and incidents",
+    "ISO 45001:2018, clause 10.2",
+    "US CSB report, BP Texas City refinery, 2005",
+    "UK HSE HSG48, Reducing error and influencing behaviour"
+   ]
+  },
+  {
    "id": "interview-do",
    "layout": "rules",
    "title": "During the interview",
@@ -1153,7 +1273,7 @@
    "part": 1,
    "q": "What is the main purpose of an incident investigation?",
    "o": [
-    "To identify the person to discipline",
+    "To identify the person responsible so that disciplinary action can start",
     "To prevent the same or a similar event from happening again",
     "To complete the insurance claim",
     "To prove the company followed the law"
@@ -1262,7 +1382,7 @@
    "q": "What is the first priority after a serious incident?",
    "o": [
     "Make the area safe and give first aid to injured people",
-    "Take photographs of the scene",
+    "Take photographs of the scene before anyone or anything is disturbed",
     "Collect witness statements",
     "Inform the client representative"
    ],
@@ -1297,7 +1417,7 @@
    "part": 2,
    "q": "HSG245 bases the level of investigation on:",
    "o": [
-    "The actual injury only",
+    "Only the severity of the injury that actually happened on that day",
     "The worst potential consequence and the likelihood of recurrence",
     "The cost of the damage only",
     "The number of witnesses"
@@ -1310,7 +1430,7 @@
    "q": "Under HSG245, a high-level investigation is:",
    "o": [
     "Team-based, under the supervision of senior management or directors",
-    "Done by the supervisor alone",
+    "Carried out by the area supervisor alone as part of the daily routine",
     "Done only by an external lawyer",
     "A short conversation with the injured person"
    ],
@@ -1334,7 +1454,7 @@
    "q": "Why include a worker representative in the investigation team?",
    "o": [
     "To decide on discipline",
-    "To approve the budget for actions",
+    "To decide what disciplinary action should follow the investigation",
     "They bring the view of the people who do the job and build trust",
     "To replace the technical expert"
    ],
@@ -1406,7 +1526,7 @@
    "q": "When taking photographs at the scene, what should be done?",
    "o": [
     "Take overview, medium and close-up shots and log each photo",
-    "Take only close-ups of the damage",
+    "Take close-up pictures only of the parts that appear to be damaged",
     "Delete photos that do not show the cause",
     "Ask witnesses to pose next to equipment"
    ],
@@ -1429,7 +1549,7 @@
    "part": 3,
    "q": "Two witnesses give different accounts. What should the investigator do?",
    "o": [
-    "Accept the account of the more senior person",
+    "Accept the account given by the more senior or experienced witness",
     "Ignore both accounts",
     "Record both, cross-check with other evidence and note the conflict",
     "Ask them to agree one story"
@@ -1454,7 +1574,7 @@
    "q": "Which document shows what the crew was told about hazards before starting the job?",
    "o": [
     "The toolbox talk or pre-job briefing record",
-    "The purchase order",
+    "The purchase order for the materials and equipment used on the job",
     "The organisation chart",
     "The company annual report"
    ],
@@ -1562,7 +1682,7 @@
    "q": "Why is \"operator error\" rarely acceptable as the only cause?",
    "o": [
     "Operators never make errors",
-    "It is too difficult to prove",
+    "It is usually too difficult to prove that an operator made an error",
     "The law forbids naming operators",
     "It does not explain the conditions that made the error likely"
    ],
@@ -1622,7 +1742,7 @@
    "q": "When should a 5 Whys chain stop?",
    "o": [
     "After exactly five questions",
-    "When a person can be blamed",
+    "When the chain reaches a named person who can be held responsible",
     "At a cause the organisation can fix to prevent recurrence",
     "When the team runs out of time"
    ],
@@ -1681,7 +1801,7 @@
    "part": 5,
    "q": "What did the CSB find about previous blowdown release incidents at the BP Texas City ISOM unit?",
    "o": [
-    "All previous incidents had been fully investigated",
+    "All previous incidents had been investigated and their actions closed",
     "Only three of eight known previous incidents had been investigated",
     "There had been no previous incidents",
     "Previous incidents were investigated by OSHA"
@@ -1742,7 +1862,7 @@
    "q": "Which is the strongest action after a hand injury at an unguarded machine?",
    "o": [
     "Fit a fixed guard with an interlock to the machine",
-    "Tell operators to be more careful",
+    "Brief operators to be more careful when their hands are near the rollers",
     "Put up a warning sign",
     "Issue thicker gloves"
    ],
@@ -1790,7 +1910,7 @@
    "q": "What is the main purpose of a safety alert after an investigation?",
    "o": [
     "To share what happened, why, and what others should do now",
-    "To name the person responsible",
+    "To name the people involved so that others learn from their mistakes",
     "To report to the insurance company",
     "To replace the investigation report"
    ],
