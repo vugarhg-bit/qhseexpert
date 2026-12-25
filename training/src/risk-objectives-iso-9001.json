@@ -22,7 +22,7 @@
    "title": "Risk and Quality Objectives",
    "sub": "How to identify risks and opportunities and set measurable objectives under ISO 9001:2026",
    "meta": "QHSE Expert · Course QE-RBT-01",
-   "notes": "Welcome the group."
+   "notes": "You study this course on your own. Move through the slides and read the explanation under each one. It shows how a company thinks ahead about what could go wrong or go better, and how it turns that into objectives it can measure.\n\nA 20-question exam comes at the end."
   },
   {
    "id": "objectives",
@@ -35,7 +35,7 @@
     "Write quality objectives that are measurable and consistent with the policy",
     "Plan, monitor and review actions and objectives"
    ],
-   "notes": "Read the objectives aloud and ask what the group already knows."
+   "notes": "By the end you should be able to take one of your own processes and do five things: explain why risk matters there, name its main risks and opportunities, rate them, choose sensible actions and write an objective that can be checked.\n\nKeep one real process in mind while you read. It makes every slide easier."
   },
   {
    "id": "agenda",
@@ -83,21 +83,21 @@
      "30 min"
     ]
    ],
-   "notes": ""
+   "notes": "The course follows the order of the work itself: first the idea of risk, then the context it comes from, then identifying and rating, acting, setting objectives and finally checking whether it all worked.\n\nTimes are approximate. Take longer on the parts that match your job."
   },
   {
    "id": "p1",
    "layout": "divider",
    "title": "Part 1 — Risk-based thinking in ISO 9001",
    "num": "01",
-   "notes": "Introduce the part."
+   "notes": "This part explains what \"risk\" means in a quality system and what the standard really asks for. Many people expect heavy paperwork. In fact the requirement is mostly about thinking before acting."
   },
   {
    "id": "m1",
    "layout": "statement",
    "title": "Risk is the effect of uncertainty on the results you want",
    "sub": "In ISO 9000, risk means the effect of uncertainty. It can be negative or positive; positive effects create opportunities.",
-   "notes": "Definition follows ISO 9000. Many people think of risk only as danger, which is too narrow."
+   "notes": "Risk is the effect of uncertainty: you expect one result and you might get another. The difference is usually bad news, but not always.\n\nExample: you expect a delivery on Monday. It may come late, which stops the job. It may also come early, which lets you start sooner if there is room to store it. The bad side calls for protection, the good side for preparation."
   },
   {
    "id": "c2",
@@ -121,7 +121,7 @@
      "Operational control, evaluation and improvement"
     ]
    ],
-   "notes": "Since the 2015 edition risk-based thinking replaces the separate preventive action requirement. In 2026 risks and opportunities were split into two subclauses."
+   "notes": "Risk is not a separate chapter of the standard. It runs through the system: you discover it when you study your context, leaders are expected to encourage the habit, clause 6.1 turns it into planned actions, and later clauses check whether those actions work.\n\nIn the 2026 edition, actions on risks (6.1.2) and on opportunities (6.1.3) are described separately, so show both."
   },
   {
    "id": "b3",
@@ -134,7 +134,7 @@
     "Actions must be proportionate to the effect on conformity",
     "The organization decides the method"
    ],
-   "notes": "Options can include avoiding risk, taking risk to pursue an opportunity, removing the source, changing likelihood or consequences, sharing or retaining risk."
+   "notes": "The standard asks for results, not for a particular tool. You must determine risks and opportunities, plan proportionate actions, put them into your processes and judge whether they worked.\n\nA risk register or matrix is a free choice. A small workshop may manage with a one-page list; a complex project needs more. \"Proportionate\" means a minor nuisance gets a simple fix and a serious threat gets a serious one."
   },
   {
    "id": "c4",
@@ -158,7 +158,7 @@
      "Resources go where the risk is highest"
     ]
    ],
-   "notes": "Risk-based thinking is part of everyday management, not a separate paper exercise."
+   "notes": "The purpose is practical. It is cheaper to add a certificate check today than to replace a finished structure made of the wrong steel.\n\nThinking about risk also helps to spend limited time well. A team cannot control everything equally, so attention goes first to what would hurt the customer most."
   },
   {
    "id": "t5",
@@ -191,7 +191,7 @@
      "Guidance, not certifiable"
     ]
    ],
-   "notes": "ISO 31000 is a useful guideline if the organization wants a more formal approach."
+   "notes": "Two ideas are often mixed up. Risk-based thinking is the everyday habit ISO 9001 requires inside the quality system. ISO 31000 is a separate guideline that describes a full framework for managing risk across a whole organization.\n\nYou may borrow methods from ISO 31000, but ISO 9001 does not oblige you to, and nobody is certified to ISO 31000."
   },
   {
    "id": "b6",
@@ -204,7 +204,7 @@
     "Likelihood: how probable it is",
     "Control: what already reduces the risk"
    ],
-   "notes": "Use one simple format: because of cause, event, which leads to consequence."
+   "notes": "Clear words prevent muddled entries. Take a wet floor. The cause is a leaking seal. The event is a person slipping or a part being contaminated. The consequence is injury, scrap or delay. Likelihood is how often the leak happens. A control is what already helps, such as a daily check.\n\nWhen you write a risk, keep cause, event and consequence apart, because each suggests a different action."
   },
   {
    "id": "c7",
@@ -228,7 +228,7 @@
      "Set direction and provide resources"
     ]
    ],
-   "notes": ""
+   "notes": "Different people see different risks. The operator hears a strange noise first. The supervisor knows which step usually goes wrong. The manager sees that two large orders collide. Top management sees market changes.\n\nA system works when information moves both ways: problems go up, and priorities and resources come down."
   },
   {
    "id": "check1",
@@ -236,14 +236,14 @@
    "title": "Knowledge check — Part 1",
    "q": "Does ISO 9001:2026 require a documented risk register?",
    "a": "No. It requires actions to address risks and opportunities, but the method and documentation are up to the organization.",
-   "notes": ""
+   "notes": "The answer explains a common misunderstanding. No document called \"risk register\" is required. But you must be able to show that risks and opportunities were determined, that actions were planned and that their effect was evaluated.\n\nChoose the simplest record that lets you show this."
   },
   {
    "id": "p2",
    "layout": "divider",
    "title": "Part 2 — Context and interested parties",
    "num": "02",
-   "notes": "Introduce the part."
+   "notes": "Risks do not appear from nowhere. They come from the situation the company works in and from what people expect of it. This part shows how to read that situation."
   },
   {
    "id": "c8",
@@ -267,7 +267,7 @@
      "Monitor changes in these issues"
     ]
    ],
-   "notes": "Context is the main source of strategic risks and opportunities."
+   "notes": "External issues come from outside: a new law, a price rise, a competitor, extreme heat. Internal issues come from inside: skills, old equipment, habits, weak data.\n\nAsk of each issue: does it affect our ability to deliver what we promise? Climate change is one of the issues an organization must consider for relevance. Review the picture when something important changes."
   },
   {
    "id": "b9",
@@ -280,7 +280,7 @@
     "Audit, performance and incident data",
     "Workshops with managers and process owners"
    ],
-   "notes": "Use one method that managers will really use. Keep the output on one page."
+   "notes": "These are aids, not requirements. SWOT sorts facts into strengths and weaknesses inside, opportunities and threats outside. PESTLE is a checklist that stops you forgetting a whole area such as law or technology.\n\nThe richest source is often ordinary data: complaints, late orders, rework. Combine it with a short discussion with the people who run the processes."
   },
   {
    "id": "t10",
@@ -308,7 +308,7 @@
      "Price pressure from imports"
     ]
    ],
-   "notes": "Illustrative only. Real SWOT must come from the company's own situation."
+   "notes": "Read the example and notice what makes it useful: every line is specific. \"Dependence on one key supplier\" leads directly to an action. \"Some supply problems\" would not.\n\nA SWOT is only a starting point. Each important weakness or threat should lead to a risk, each opportunity to a decision, and someone should own them."
   },
   {
    "id": "c11",
@@ -332,7 +332,7 @@
      "Legal and permit compliance"
     ]
    ],
-   "notes": "Relevant interested parties are those that can affect the ability to provide conforming products."
+   "notes": "List the people and bodies whose expectations can affect your results, then note what each one actually expects.\n\nExample: a customer expects delivery on the agreed date with certificates. A regulator expects valid permits. An employee expects clear instructions. If an expectation can fail, you have found a risk worth looking at."
   },
   {
    "id": "b12",
@@ -345,7 +345,7 @@
     "Record the result in a simple table",
     "Review at least at management review"
    ],
-   "notes": "The link between context, interested parties and risks is the core of clause 6.1."
+   "notes": "This slide turns a list of names into useful work. For each party ask one question: what could stop us from meeting this need?\n\nCustomer needs traceable material. What could stop it? Lost heat numbers during cutting. That is a risk, and it has an obvious action: transfer the marking before cutting."
   },
   {
    "id": "c13",
@@ -369,7 +369,7 @@
      "Handovers between departments or suppliers"
     ]
    ],
-   "notes": "Walk through your process map and ask where it can fail."
+   "notes": "Follow one process from start to finish. Inputs can arrive late or wrong. Activities can fail through missing skills or broken equipment. Outputs can leave with defects. Interfaces lose information between people.\n\nInterfaces deserve special attention: each side often believes the other one is checking."
   },
   {
    "id": "s14",
@@ -393,7 +393,7 @@
      "Check results and update"
     ]
    ],
-   "notes": "This sequence is the practical flow behind clauses 4 and 6."
+   "notes": "The four steps form one chain. Context explains why a risk exists. The risk says what could happen. The action says what you will do. The review shows whether it helped and whether the context has changed.\n\nA break anywhere shows: a risk list with no link to context is guesswork, and actions never reviewed are only promises."
   },
   {
    "id": "check2",
@@ -401,14 +401,14 @@
    "title": "Knowledge check — Part 2",
    "q": "Why are interested parties relevant to risk?",
    "a": "Their needs and expectations can create risks to conformity and customer satisfaction if they are not met.",
-   "notes": ""
+   "notes": "Think of the link this way: a risk is a threat to a result, and many results are defined by what others expect. If you do not know the expectation, you cannot see that it is threatened.\n\nFor instance, not knowing that a customer requires third-party inspection is itself a serious risk."
   },
   {
    "id": "p3",
    "layout": "divider",
    "title": "Part 3 — Identifying and rating risks",
    "num": "03",
-   "notes": "Introduce the part."
+   "notes": "Now you learn to find risks and to compare them. The aim is not a precise number but a shared, honest view of what matters most."
   },
   {
    "id": "b15",
@@ -421,7 +421,7 @@
     "Supplier performance and delivery data",
     "Changes: new product, equipment, people, law"
    ],
-   "notes": "Real data is better than imagination. Start with what has already gone wrong."
+   "notes": "Start with what has already happened: nonconformities, complaints and audit findings show where the system is weak. Then walk through the process map and ask the people who do the work.\n\nLook hardest at changes. A new machine, material, worker or legal rule brings risks that old records cannot show."
   },
   {
    "id": "s16",
@@ -445,7 +445,7 @@
      "Keep the significant ones for rating"
     ]
    ],
-   "notes": "Keep the workshop short and involve people from different roles."
+   "notes": "Keep the workshop short and focused on one process. Bring facts so that the loudest voice does not win. First collect every idea without judging it, then merge duplicates, and only then choose what deserves rating.\n\nInvite those who do the work, the step before and the step after."
   },
   {
    "id": "c17",
@@ -469,7 +469,7 @@
      "Likelihood and consequence together give a rating"
     ]
    ],
-   "notes": "A simple 3 x 3 or 5 x 5 scale is enough for most companies."
+   "notes": "Rating combines two questions: how likely is it, and how serious would it be? Before answering, look at the controls that already exist and ask whether they really work. A checklist that is often skipped is a weak control.\n\nWrite down why you chose the rating. It helps the next review."
   },
   {
    "id": "t18",
@@ -501,7 +501,7 @@
      "Medium"
     ]
    ],
-   "notes": "The scale and ratings are examples. The organization defines its own and writes down what each level means."
+   "notes": "The matrix puts likelihood on one side and consequence on the other. The cell where they meet gives the priority. A high-likelihood, high-consequence risk needs action now; low and low may simply be watched.\n\nThis is an example. Your company chooses the size of the matrix and what each level means. Treat a very serious consequence with care even when it is rare."
   },
   {
    "id": "b19",
@@ -514,7 +514,7 @@
     "Keep the scale the same across processes",
     "Review the scale if it does not help decisions"
    ],
-   "notes": "If people do not understand the scale, ratings will be arbitrary."
+   "notes": "Without definitions, one person's \"likely\" is another's \"rare\". Define levels with examples from your work: rare means less than once in several years; high consequence means rejection by the customer or injury.\n\nAgree in advance what each rating obliges you to do. A rating that changes nothing is wasted effort."
   },
   {
    "id": "t20",
@@ -550,7 +550,7 @@
      "Make certificate check a hold point"
     ]
    ],
-   "notes": "This is an illustrative entry in plain language."
+   "notes": "Read the entry from top to bottom. It names the process, says exactly what could happen and why, rates it, records the existing control honestly and ends with an action.\n\nA hold point means the work cannot continue until the check is done and recorded. That is far stronger than an optional checklist."
   },
   {
    "id": "c21",
@@ -574,7 +574,7 @@
      "How do we prevent or detect it?"
     ]
    ],
-   "notes": "FMEA is a detailed method used for products and critical processes. It is optional under ISO 9001."
+   "notes": "FMEA, failure mode and effects analysis, goes step by step through a process or design and asks how each step could fail, what would follow, why and how it would be prevented or noticed.\n\nIt is useful where failures are costly. It takes time, so use it for key processes, not for everything."
   },
   {
    "id": "check3",
@@ -582,14 +582,14 @@
    "title": "Knowledge check — Part 3",
    "q": "Why do you need a clear definition for each level of likelihood and consequence?",
    "a": "So that people rate risks in the same way and the results can support decisions.",
-   "notes": ""
+   "notes": "Without shared definitions, ratings reflect personal mood. Two supervisors may score the same risk as low and high, and the results cannot be compared or used to set priorities.\n\nShort written definitions with examples solve this."
   },
   {
    "id": "p4",
    "layout": "divider",
    "title": "Part 4 — Treating risks and using opportunities",
    "num": "04",
-   "notes": "Introduce the part."
+   "notes": "Finding risks changes nothing by itself. This part is about choosing what to do, doing it inside normal work and using opportunities."
   },
   {
    "id": "c22",
@@ -613,7 +613,7 @@
      "Retain the risk knowingly, with monitoring"
     ]
    ],
-   "notes": "ISO 9001 clause 6.1.1 note lists similar options. Choose the one that suits the risk."
+   "notes": "You have four basic choices. Avoid: decline a job you cannot do safely or well. Reduce: add a check or train people. Share: insure or agree terms with a partner, knowing your duty to the customer remains. Accept: keep the risk on purpose, with someone watching it.\n\nAccepting is a decision, not forgetting."
   },
   {
    "id": "b23",
@@ -626,7 +626,7 @@
     "Improve equipment, tools or layout",
     "Use warnings and reminders only where nothing better is possible"
    ],
-   "notes": "Preventive and engineered controls are more reliable than reminders."
+   "notes": "Controls differ in strength. Removing the cause beats catching the error, and catching it beats reminding people to be careful.\n\nExample: two similar fasteners get mixed up. A warning sign is weak. Separate labelled bins are better. Using one type only removes the problem."
   },
   {
    "id": "s24",
@@ -650,7 +650,7 @@
      "Evaluate whether the action worked"
     ]
    ],
-   "notes": "Clause 6.1.2 requires planning how to integrate and implement actions and how to evaluate their effectiveness."
+   "notes": "An action needs four things: a decision on the approach, a plan with a person and a date, execution as part of daily work and a check of the result.\n\nThe last step is often forgotten. \"Training held\" proves the action was done, not that it worked. Look at what happened to errors afterwards."
   },
   {
    "id": "t25",
@@ -683,7 +683,7 @@
      "Technical manager"
     ]
    ],
-   "notes": "Examples only. Every action should have an owner and a date."
+   "notes": "Notice the pattern in each line: a specific risk, a specific action and a named role. \"Be more careful with drawings\" would not help anyone. \"Check the revision at the start of the job\" can be done and verified."
   },
   {
    "id": "c26",
@@ -707,7 +707,7 @@
      "Add services and improve loyalty"
     ]
    ],
-   "notes": "Clause 6.1.3 (new in 2026) covers opportunities separately from risks."
+   "notes": "Opportunities deserve the same attention as threats. They may come from a market, a new technology, a simpler process or a customer's new need.\n\nA practical source is staff suggestions: people often know how to do a task faster or with fewer errors."
   },
   {
    "id": "b27",
@@ -720,7 +720,7 @@
     "Who owns it and by when?",
     "How will you know it worked?"
    ],
-   "notes": "Treat opportunities like risks: assess and decide with data."
+   "notes": "Not every attractive idea is worth taking. Weigh the benefit against the cost and new risks. New software may speed planning but bring data loss and a learning period.\n\nGive the chosen idea an owner, a date and a measure of success, then check."
   },
   {
    "id": "c28",
@@ -744,7 +744,7 @@
      "Report in management review"
     ]
    ],
-   "notes": "A separate risk file that nobody opens is not integration."
+   "notes": "Actions belong inside the way people already work. Put the new check into the procedure, the new target into objectives, the new knowledge into training and the results into management review.\n\nA separate risk file that nobody opens protects nothing."
   },
   {
    "id": "check4",
@@ -752,14 +752,14 @@
    "title": "Knowledge check — Part 4",
    "q": "Which risk treatment is the most reliable, a warning sign or removing the cause?",
    "a": "Removing the cause. Controls that prevent the problem are more reliable than reminders.",
-   "notes": ""
+   "notes": "Removing the cause works whether people are tired, hurried or new. A sign works only when someone reads it and decides to obey.\n\nUse signs and reminders as extra support, not as the main protection."
   },
   {
    "id": "p5",
    "layout": "divider",
    "title": "Part 5 — Quality objectives and KPIs",
    "num": "05",
-   "notes": "Introduce the part."
+   "notes": "Objectives say where the organization wants to be. This part shows how to write them so that anyone can tell whether they were reached."
   },
   {
    "id": "c29",
@@ -783,7 +783,7 @@
      "Communicated to the people concerned"
     ]
    ],
-   "notes": "Objectives apply at relevant functions, levels and processes."
+   "notes": "An objective must agree with the policy, be measurable, relate to conforming products and customer satisfaction, be followed up, communicated and updated.\n\nTest it with a question: at the end of the period, can two people look at the same data and agree whether it was met?"
   },
   {
    "id": "b30",
@@ -796,7 +796,7 @@
     "Relevant: linked to customers and the strategy",
     "Time-bound: with a date or period"
    ],
-   "notes": "SMART is a helpful method, not a requirement of the standard."
+   "notes": "SMART is a memory aid, not a requirement of the standard. \"Reduce rework\" becomes \"Reduce rework hours in the welding shop by 15% by December compared with last year\". The figure is only an example.\n\nAchievable does not mean easy: it means possible with the resources you actually provide."
   },
   {
    "id": "t31",
@@ -824,7 +824,7 @@
      "All welders have valid qualifications before job release"
     ]
    ],
-   "notes": "Use real targets agreed by management. The table shows the style only."
+   "notes": "Compare the two columns. A weak objective expresses a wish. A better one names what will be counted and over what period.\n\nBefore fixing a target, find the current level. Without a starting value you cannot know what change is realistic or whether you improved."
   },
   {
    "id": "s32",
@@ -848,7 +848,7 @@
      "A named person who can influence the result"
     ]
    ],
-   "notes": "Check that data to measure it can be collected without a heavy effort."
+   "notes": "Start from the policy so that the objective matters. Choose a measure you can collect. Set the target from past performance and customer needs. Name an owner who can actually influence it.\n\nGiving an objective to someone who cannot affect the result only produces explanations."
   },
   {
    "id": "c33",
@@ -872,7 +872,7 @@
      "Where and how often it is collected"
     ]
    ],
-   "notes": "Not every KPI is an objective. Objectives are the few important results management is working on."
+   "notes": "Do not confuse the words. The objective is the aim: deliver reliably. The KPI is the measure: share of orders on time. The target is the value: for example 95%. The data is where the number comes from and how often.\n\nAgree what counts as \"on time\" before you start counting."
   },
   {
    "id": "b34",
@@ -885,7 +885,7 @@
     "When it will be completed",
     "How the results will be evaluated"
    ],
-   "notes": "The standard lists these five points. A simple action plan table is enough."
+   "notes": "An objective without a plan is a hope. Answer five questions: what will be done, with what, by whom, by when and how the result will be judged.\n\nCheck resources honestly. If the plan needs twenty hours a week and nobody has them, change the plan or provide help."
   },
   {
    "id": "t35",
@@ -921,7 +921,7 @@
      "Monthly on-time delivery report"
     ]
    ],
-   "notes": "Illustrative layout only."
+   "notes": "The example fits on a few lines, and that is enough. It shows the aim, the actions, the means, the owner, the review date and the evidence.\n\nUse the same simple format for all objectives so that managers can compare them quickly."
   },
   {
    "id": "check5",
@@ -929,14 +929,14 @@
    "title": "Knowledge check — Part 5",
    "q": "Name three requirements for quality objectives in ISO 9001 clause 6.2.1.",
    "a": "For example: consistent with the quality policy, measurable, monitored, communicated and updated as appropriate.",
-   "notes": ""
+   "notes": "You may name any three: consistent with the policy, measurable, taking applicable requirements into account, relevant to conformity and satisfaction, monitored, communicated, updated.\n\nThe most often missed are communication and updating."
   },
   {
    "id": "p6",
    "layout": "divider",
    "title": "Part 6 — Monitoring, review and common problems",
    "num": "06",
-   "notes": "Introduce the part."
+   "notes": "The last part closes the loop: watch the results, learn from them and correct course. It also shows the mistakes that turn good ideas into paperwork."
   },
   {
    "id": "c36",
@@ -960,7 +960,7 @@
      "Adjust actions, targets and risks"
     ]
    ],
-   "notes": "Review risks and objectives at management review (clause 9.3)."
+   "notes": "Set how often each measure is looked at. Weekly for things that change fast, quarterly for slow ones. Watch the trend: one bad month may be chance, four in a row is a signal.\n\nWhen off target, find the cause before changing the target."
   },
   {
    "id": "b37",
@@ -973,7 +973,7 @@
     "Effectiveness of actions on risks and, separately, on opportunities",
     "Opportunities for improvement"
    ],
-   "notes": "Clause 9.3.2 includes the effectiveness of actions taken to address risks and opportunities."
+   "notes": "Top management reviews these items at planned intervals. For risks and opportunities the question is simple: did the actions work?\n\nBring evidence, such as delivery data or repeat defects, and ask for a decision where resources or priorities must change."
   },
   {
    "id": "s38",
@@ -997,7 +997,7 @@
      "New risks from changes, events and audits"
     ]
    ],
-   "notes": "A register is a living tool. Date every review."
+   "notes": "A register is alive only when it changes. Check whether each risk is still real, rate it again with new facts, close what no longer applies and add what appeared.\n\nGood triggers for a review are a new customer, a new process, an incident or an audit finding."
   },
   {
    "id": "b39",
@@ -1010,7 +1010,7 @@
     "Rating scales that nobody understands",
     "No link to processes, objectives or management review"
    ],
-   "notes": ""
+   "notes": "These mistakes share one cause: the exercise was done for the auditor, not for the work.\n\nTest your own list: can you name one decision made in the last three months because of it? If not, shorten it and connect it to planning and meetings."
   },
   {
    "id": "b40",
@@ -1023,7 +1023,7 @@
     "Objectives not communicated to the people who affect them",
     "No review or update when the target is reached or unrealistic"
    ],
-   "notes": "Five to ten meaningful objectives are better than thirty."
+   "notes": "Fewer objectives, followed well, beat a long list. People remember three or four.\n\nExplain to staff how their work affects each one. A welder who knows the repair target understands why fit-up is checked before welding."
   },
   {
    "id": "t41",
@@ -1055,14 +1055,14 @@
      "Management review minutes"
     ]
    ],
-   "notes": "Prepare staff to answer in their own words using real examples."
+   "notes": "An auditor follows the chain: how you found risks, how they relate to your situation, what you aim for, how you measure it and what changed afterwards.\n\nPrepare by walking through one real example from start to finish instead of learning answers."
   },
   {
    "id": "m42",
    "layout": "statement",
    "title": "Risk-based thinking turns the QMS from a reaction system into a planned one",
    "sub": "Know your context, rate what matters, act in proportion, set measurable objectives and keep reviewing.",
-   "notes": "Close the course."
+   "notes": "A reacting company waits for complaints and then fixes them. A planning company expects weak points and prepares.\n\nThe method is short: know your situation, rate what matters, act in proportion, set measurable objectives and keep looking."
   },
   {
    "id": "check6",
@@ -1070,12 +1070,12 @@
    "title": "Knowledge check — Part 6",
    "q": "Where should the effectiveness of actions on risks and opportunities be reviewed?",
    "a": "In management review, as an input under clause 9.3.2, and in regular process monitoring.",
-   "notes": ""
+   "notes": "Effectiveness is reviewed where decisions can be made: in management review, and during routine monitoring of the processes concerned.\n\nWaiting a whole year is too long for a serious risk. Check important actions soon after they are introduced."
   },
   {
    "id": "deep-1",
    "title": "Linking risk, objectives and results",
-   "notes": "",
+   "notes": "This slide joins the whole course. Context shows where risks come from, actions place protection inside processes, objectives give direction and review tells you whether anything changed.\n\nIf one of these is missing in your area, start there.",
    "layout": "cards",
    "cards": [
     [
@@ -1099,7 +1099,7 @@
   {
    "id": "deep-2",
    "title": "Practice case 1: single supplier (illustrative)",
-   "notes": "",
+   "notes": "The case is common. One supplier is cheap and convenient until the day it cannot deliver. The company adds a second qualified source and a small stock.\n\nBoth cost money. That cost is compared with the cost of stopped work, and the delivery trend shows whether the choice was right.",
    "layout": "table",
    "head": [
     "Point",
@@ -1127,7 +1127,7 @@
   {
    "id": "deep-3",
    "title": "Practice case 2: vague objective (illustrative)",
-   "notes": "",
+   "notes": "\"Improve satisfaction\" sounds good but cannot be managed. Repeat complaints can be counted, so the team can look for their causes.\n\nNotice that the better version also has an owner, actions and a monthly look. Words alone do not make an objective work.",
    "layout": "table",
    "head": [
     "Point",
@@ -1155,7 +1155,7 @@
   {
    "id": "deep-4",
    "title": "Filled example: objective plan",
-   "notes": "",
+   "notes": "The filled example is the kind of record you could show to anyone. It states the aim, the measure, what will be done, who does it and when it is checked.\n\nTry writing the same five lines for one aim in your own work.",
    "layout": "table",
    "head": [
     "Field",
@@ -1187,7 +1187,7 @@
   {
    "id": "deep-5",
    "title": "References and further reading",
-   "notes": "",
+   "notes": "These publications give more depth. The first is the requirement itself; ISO 31000 and IEC 60812 offer methods; ISO 9000 explains the terms.\n\nStandards are protected by copyright and are obtained from ISO, IEC or your national body.",
    "layout": "bullets",
    "items": [
     "ISO 9001:2026, clauses 4, 6.1 and 6.2",
@@ -1199,14 +1199,14 @@
   {
    "id": "deep-6",
    "title": "Risk and objectives at work",
-   "notes": "",
+   "notes": "The next slides show the ideas working together in ordinary situations. For each one, ask where something similar happens in your work.",
    "layout": "statement",
    "sub": "Worked examples that link a risk, a control, an objective and a review."
   },
   {
    "id": "deep-7",
    "title": "Worked example: late deliveries (illustrative)",
-   "notes": "",
+   "notes": "Follow the line from risk to check. Late material has a cause, the cause suggests an action, the action supports an objective and the trend proves or disproves success.\n\nIf delivery does not improve, the cause was probably different. Go back and look again.",
    "layout": "table",
    "head": [
     "Item",
@@ -1238,7 +1238,7 @@
   {
    "id": "deep-8",
    "title": "Writing a clear risk",
-   "notes": "",
+   "notes": "A good risk statement can be understood by someone outside your team. Say what could happen, why and what it would do.\n\n\"Because the shift log is not filled in, the next shift may use old settings and produce scrap.\" One sentence, and the action is already visible.",
    "layout": "cards",
    "cards": [
     [
@@ -1262,7 +1262,7 @@
   {
    "id": "deep-9",
    "title": "Weak and strong risk statements",
-   "notes": "",
+   "notes": "The weak entries are only topics. The stronger ones describe an event and its effect, so people can judge likelihood and choose an action.\n\nRewrite one vague risk from your area in the stronger form.",
    "layout": "table",
    "head": [
     "Weak",
@@ -1290,7 +1290,7 @@
   {
    "id": "deep-10",
    "title": "Choosing a measure",
-   "notes": "",
+   "notes": "A measure should move when real performance moves. Be careful with numbers that can be improved on paper, for example closing complaints quickly without solving them.\n\nPrefer data that already exists and arrives early enough to act on.",
    "layout": "cards",
    "cards": [
     [
@@ -1314,7 +1314,7 @@
   {
    "id": "deep-11",
    "title": "Leading and lagging measures",
-   "notes": "",
+   "notes": "A lagging measure shows what has already happened. A leading measure shows whether the activity that prevents it is being done.\n\nUse both. Rework tells you the result; checks done at set points warn you before rework grows.",
    "layout": "table",
    "head": [
     "Aim",
@@ -1342,7 +1342,7 @@
   {
    "id": "deep-12",
    "title": "Practice case: the green dashboard (illustrative)",
-   "notes": "",
+   "notes": "Green indicators can hide an unhappy customer. Perhaps delivery is on time but documents are missing, and nobody measures that.\n\nCompare indicators with complaints and customer comments from time to time. If they disagree, question the measure, not the customer.",
    "layout": "table",
    "head": [
     "Point",
@@ -1370,7 +1370,7 @@
   {
    "id": "deep-13",
    "title": "Reviewing and closing risks",
-   "notes": "",
+   "notes": "Closing a risk needs evidence. Is the action finished and effective? Has the process changed? Is the old rating still true?\n\nRecord why a risk was retired. If it returns, you will know what was tried before.",
    "layout": "cards",
    "cards": [
     [
@@ -1407,21 +1407,21 @@
     "Monitor, review and update regularly",
     "Speak up when you see a risk"
    ],
-   "notes": "Read the rules together."
+   "notes": "These rules summarise the course. Read each one and recall the example that goes with it.\n\nIf you can apply them to one of your own processes, you have learned what matters."
   },
   {
    "id": "summary",
    "layout": "statement",
    "title": "Plan for what could go wrong and what could go better",
    "sub": "Proportionate actions and measurable objectives keep the QMS effective.",
-   "notes": "Close the course and remind the group about the exam."
+   "notes": "Good quality management prepares for what could go wrong and for what could go better. Actions stay in proportion, objectives can be measured and results are reviewed.\n\nSmall steps done regularly give more than a large plan left in a drawer."
   },
   {
    "id": "end",
    "layout": "end",
    "title": "Thank you",
    "sub": "Open the Exam tab to take the 20-question test. You need 80% to pass.",
-   "notes": ""
+   "notes": "Open the \"Exam\" tab: 20 questions, 80% to pass. If a part felt unclear, read it again first."
   }
  ]
 }
