@@ -1,0 +1,1046 @@
+{
+ "slug": "dropped-objects-prevention",
+ "code": "QE-DRO-01",
+ "title": "Əşyaların düşməsinin qarşısının alınması",
+ "subtitle": "Hündürlükdəki əşyaların müəyyən edilməsi, bərkidilməsi və nəzarəti — rəhbərlər və işçilər üçün kurs",
+ "summary": "Statik və dinamik düşmələr, enerji və qanun, baxışlar və risk qiymətləndirməsi, əsas bərkitmə, ikinci dərəcəli saxlama və təhlükəsizlik bağlaması, alət ipləri, düşmə zonaları, yoxlama və hesabat.",
+ "duration": "1 saat 10 dəq",
+ "status": "Approved",
+ "date": "2026-12-05",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 4,
+  "4": 4,
+  "5": 3,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Əşyaların düşməsinin qarşısının alınması",
+   "sub": "Düşə biləcək əşyaları müəyyən etmək, bərkitmək və nəzarətdə saxlamaq",
+   "meta": "QHSE Expert · QE-DRO-01 kursu",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Spanner falling from a platform edge towards a barricaded area below\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"40\" y=\"110\" width=\"330\" height=\"22\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"60\" y=\"132\" width=\"16\" height=\"408\" fill=\"#9AA9B8\"/><rect x=\"334\" y=\"132\" width=\"16\" height=\"408\" fill=\"#9AA9B8\"/><rect x=\"40\" y=\"40\" width=\"10\" height=\"70\" fill=\"#F5A623\"/><rect x=\"360\" y=\"40\" width=\"10\" height=\"70\" fill=\"#F5A623\"/><rect x=\"40\" y=\"40\" width=\"330\" height=\"10\" fill=\"#F5A623\"/><rect x=\"40\" y=\"96\" width=\"330\" height=\"14\" fill=\"#22B38F\"/><g transform=\"translate(470,230) rotate(35) scale(0.90)\"><rect x=\"-8\" y=\"-60\" width=\"16\" height=\"100\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M-22 -86 a24 24 0 1 0 44 0 l-10 0 l0 14 l-24 0 l0 -14 z\" fill=\"#9AA9B8\"/></g><path d=\"M470 120 l0 40 M450 140 l20 20 l20 -20\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"400\" y=\"470\" width=\"170\" height=\"16\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"410\" y=\"486\" width=\"12\" height=\"54\" fill=\"#0E2F56\"/><rect x=\"548\" y=\"486\" width=\"12\" height=\"54\" fill=\"#0E2F56\"/><path d=\"M430 470 l20 16 M470 470 l20 16 M510 470 l20 16\" stroke=\"#081B33\" stroke-width=\"8\"/></svg>",
+   "notes": "Bu kursu müstəqil öyrənirsiniz. O, əşyaların niyə düşdüyünü, düşməzdən əvvəl necə tapmağı və aşağıdakı adamları necə qorumağı göstərir. Hər slaydın altındakı izahı oxuyun.\n\nSonda 20 suallıq imtahan var."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə bacaracaqsınız",
+   "items": [
+    "Statik və dinamik düşən əşyaları, hündürlük və kütlənin əhəmiyyətini izah etmək",
+    "Baxışlar və iş risk qiymətləndirməsi ilə potensial düşən əşyaları tapmaq",
+    "Əsas bərkitmə, ikinci dərəcəli saxlama və təhlükəsizlik bağlaması tətbiq etmək",
+    "Hündürlükdə iş üçün alət iplərini, anker nöqtələrini və qabları seçmək",
+    "Düşmə zonaları, maneələr və kənar mühafizəsi qurmaq və onları saxlamaq",
+    "Düşən əşya hadisələrini yoxlamaq, bildirmək və onlardan öyrənmək"
+   ],
+   "notes": "Kursdan sonra statik və dinamik düşmələri tanıya, sahəni baxışdan keçirə, avadanlıq və alətləri bərkidə və düşmə zonaları qura biləcəksiniz."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Düşən əşyalar nədir və niyə öldürür",
+     "5 dəq"
+    ],
+    [
+     "2",
+     "Potensial düşən əşyaların tapılması",
+     "10 dəq"
+    ],
+    [
+     "3",
+     "Armatur və avadanlığın bərkidilməsi",
+     "5 dəq"
+    ],
+    [
+     "4",
+     "Hündürlükdə alət və materiallar",
+     "10 dəq"
+    ],
+    [
+     "5",
+     "Düşmə zonaları, maneələr və qaldırma",
+     "5 dəq"
+    ],
+    [
+     "6",
+     "Yoxlama, hesabat və liderlik",
+     "5 dəq"
+    ],
+    [
+     "—",
+     "Yekun imtahan: 20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Kurs düşmənin nə olduğundan onları tapmağa, avadanlıq və alətləri bərkitməyə, zonalar və qaldırmaya, yoxlama və hesabata doğru gedir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Düşən əşyalar nədir və niyə öldürür",
+   "num": "01",
+   "notes": "Uzaqdan düşən kiçik əşya öldürə bilər. Bu hissə niyəsini izah edir."
+  },
+  {
+   "id": "definition",
+   "layout": "statement",
+   "title": "Düşən əşya əvvəlki yerindən düşən istənilən əşyadır",
+   "sub": "Ona nəsə dəydiyi və ya sadəcə bərkitməsi sındığı üçün düşə bilər. Hər iki halda altda olan adam zərbə ala bilər, dəbilqə isə uzaqdan düşən ağır əşyanı saxlamaq üçün nəzərdə tutulmayıb.",
+   "notes": "Yerindən ayrılıb düşən hər şey sayılır. Dəbilqə kiçik əşyalardan kömək edir, hündürlükdən düşən ağır əşyalardan yox.\n\nAdamlar nəyinsə altında olan hər yerdə risk var: tirdə unudulmuş tək bir açar kifayətdir."
+  },
+  {
+   "id": "static-dynamic",
+   "layout": "cards",
+   "title": "Düşən əşyaların iki növü",
+   "cards": [
+    [
+     "Statik",
+     "Heç bir qüvvə tətbiq edilmədən öz çəkisi ilə yerindən düşür — məsələn, paslanmış fitinq və ya boşalmış bolt"
+    ],
+    [
+     "Dinamik",
+     "Üzərinə qüvvə təsir etdiyi üçün düşür — yüklə vurulur, xəttə ilişir, avadanlıqla toxunulur və ya küləklə sovrulur"
+    ],
+    [
+     "Niyə vacibdir",
+     "Statik düşmələr yaxşı layihə, bərkitmə və yoxlama ilə; dinamik düşmələr işin və hərəkətlərin planlaşdırılması ilə qarşısı alınır"
+    ],
+    [
+     "Hər ikisi",
+     "Bir baxış və bir iş planı nadir hallarda hər ikisini əhatə edir; yoxlama və iş nəzarəti birlikdə lazımdır"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"A corroded light fitting falling under its own weight and a pipe knocked off by a moving load\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"60\" width=\"200\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"110\" y=\"80\" width=\"10\" height=\"40\" fill=\"#9AA9B8\"/><rect x=\"200\" y=\"80\" width=\"10\" height=\"20\" fill=\"#F28C28\"/><rect x=\"90\" y=\"140\" width=\"140\" height=\"40\" rx=\"10\" fill=\"#9AA9B8\" transform=\"rotate(18 160 160)\"/><path d=\"M160 220 l0 60 M140 260 l20 20 l20 -20\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"350\" y=\"60\" width=\"16\" height=\"140\" fill=\"#9AA9B8\"/><rect x=\"320\" y=\"200\" width=\"90\" height=\"70\" rx=\"8\" fill=\"#0E2F56\"/><path d=\"M300 235 l-40 0 M280 220 l-20 15 l20 15\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"420\" y=\"300\" width=\"140\" height=\"18\" fill=\"#0E2F56\"/><rect x=\"440\" y=\"250\" width=\"110\" height=\"22\" rx=\"11\" fill=\"#22B38F\" transform=\"rotate(-25 495 260)\"/><path d=\"M500 340 l0 60 M480 380 l20 20 l20 -20\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+   "notes": "Biri nasazlıqdan sonra özü düşür; digəri vurulur və ya çəkilir. Onlar müxtəlif yoxlama tələb edir.\n\nVibrasiya baxışı statik riskləri tapır; qaldırma və boru ilə işi izləmək dinamikləri tapır."
+  },
+  {
+   "id": "where",
+   "layout": "cards",
+   "title": "Obyektlərimizdə düşən əşyalar haradan gəlir",
+   "cards": [
+    [
+     "Qazma və ofşor",
+     "Qazma qüllələri, yuxarı iş meydançaları, top drive-lar, kran oxları, işıq armaturları, şkivlər və boru ilə iş"
+    ],
+    [
+     "Tikinti",
+     "İskelələr, qəliblər, polad montajı, damlar, döşəmə kənarları, qaldırıcılar və qüllə kranları"
+    ],
+    [
+     "Qurğular və neft emalı zavodları",
+     "Boru estakadaları, kabel yolları, klapanlar, izolyasiya örtüyü, nərdivan və platformalar"
+    ],
+    [
+     "Sexlər və anbarlar",
+     "Stellajlar, körpülü kranlar, rəflər, yığılmış materiallar və yükləyicidəki yüklər"
+    ]
+   ],
+   "notes": "Öz iş yerinizdə yuxarı baxıb adamların üstündəki əşyaları adlandırın. Armaturlar, iskelələr və alətlər geniş yayılıb.\n\nTikintidən sonra əlavə edilən əşyalar, məsələn müvəqqəti işıqlar və kabel bağları, çox vaxt ən zəif olur."
+  },
+  {
+   "id": "energy",
+   "layout": "bullets",
+   "title": "Zərəri hündürlük və kütlə müəyyən edir",
+   "items": [
+    "Zərbə enerjisi təqribən kütlə × cazibə × hündürlükdür (E = m·g·h)",
+    "Hündürlüyü iki dəfə artırsanız, enerji iki dəfə artır; kütləni iki dəfə artırsanız, eyni",
+    "10 m-dən düşən 1 kq əşya təxminən 98 coul enerji ilə çatır",
+    "Qazma qurğularında, qüllələrdə və hündür konstruksiyalarda kiçik əşyalar uzaq düşür",
+    "İti və ya uclu əşyalar küt olanlardan az enerji ilə zərər vurur"
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Bars showing impact energy growing with drop height\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"460\" width=\"70\" height=\"60\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"200\" y=\"390\" width=\"70\" height=\"130\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"320\" y=\"270\" width=\"70\" height=\"250\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"440\" y=\"100\" width=\"70\" height=\"420\" rx=\"8\" fill=\"#F28C28\"/><g transform=\"translate(110,400) rotate(20) scale(0.50)\"><rect x=\"-8\" y=\"-60\" width=\"16\" height=\"100\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M-22 -86 a24 24 0 1 0 44 0 l-10 0 l0 14 l-24 0 l0 -14 z\" fill=\"#9AA9B8\"/></g><g transform=\"translate(230,330) rotate(20) scale(0.50)\"><rect x=\"-8\" y=\"-60\" width=\"16\" height=\"100\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M-22 -86 a24 24 0 1 0 44 0 l-10 0 l0 14 l-24 0 l0 -14 z\" fill=\"#9AA9B8\"/></g><g transform=\"translate(350,210) rotate(20) scale(0.50)\"><rect x=\"-8\" y=\"-60\" width=\"16\" height=\"100\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M-22 -86 a24 24 0 1 0 44 0 l-10 0 l0 14 l-24 0 l0 -14 z\" fill=\"#9AA9B8\"/></g><g transform=\"translate(470,60) rotate(20) scale(0.50)\"><rect x=\"-8\" y=\"-60\" width=\"16\" height=\"100\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M-22 -86 a24 24 0 1 0 44 0 l-10 0 l0 14 l-24 0 l0 -14 z\" fill=\"#9AA9B8\"/></g></svg>",
+   "notes": "Enerji həm kütlə, həm də hündürlüklə artır, ona görə çox hündürdən düşən yüngül əşya alçaqdan düşən ağır əşya qədər təhlükəli ola bilər.\n\nİti və ya nazik əşyalar qüvvəni kiçik sahəyə toplayır və az enerjidə belə xəsarət yetirə bilər."
+  },
+  {
+   "id": "wrench-chart",
+   "layout": "table",
+   "title": "Nümunə: hündürlükdən düşən 3,6 kq-lıq açar (istehsalçı məlumatı)",
+   "head": [
+    "Düşmə hündürlüyü",
+    "Zərbə sürəti",
+    "Zərbə qüvvəsi"
+   ],
+   "rows": [
+    [
+     "1.5 m",
+     "19 km/saat",
+     "təxminən 740 N"
+    ],
+    [
+     "3 m",
+     "27 km/saat",
+     "təxminən 1480 N"
+    ],
+    [
+     "7.6 m",
+     "43 km/saat",
+     "təxminən 3690 N"
+    ],
+    [
+     "15.2 m",
+     "63 km/saat",
+     "təxminən 7380 N"
+    ],
+    [
+     "30.5 m",
+     "88 km/saat",
+     "təxminən 14 770 N"
+    ]
+   ],
+   "notes": "Rəqəmləri oxuyun: eyni açar daha hündürdən çox güclü vurur. Bu rəqəmlər istehsalçıdandır və nümunə üçündür.\n\nAlətlə qalxanda ayağınızın altında nə olduğunu soruşun: keçid, qapı və ya idarəetmə paneli."
+  },
+  {
+   "id": "consequences",
+   "layout": "bullets",
+   "title": "Düşən əşya nəyə başa gələ bilər",
+   "items": [
+    "Ölümcül və ya həyatı dəyişən baş, boyun və çiyin xəsarətləri",
+    "Texnoloji avadanlığa, borulara, aparatlara və nəqliyyata zərər",
+    "Əşya işlək qurğuya dəyərsə, məhsulun sızması",
+    "İşin dayanması, araşdırma, cinayət təqibi və müqavilələrin itirilməsi",
+    "Növbəti hadisənin ölümcül ola biləcəyinə işarə edən az qala qəzalar"
+   ],
+   "notes": "Qiymət əvvəlcə xəsarət, sonra zədə, sızma, dayanan iş və hüquqi tədbirdir. Az qala qəzalar bunların hamısının xəbərdarlığıdır.\n\nAz qala qəzaya xəsarət qədər ciddi yanaşın: fərqi yalnız bəxt yaradıb."
+  },
+  {
+   "id": "law",
+   "layout": "table",
+   "title": "Layihələrdə tez-tez istifadə olunan hüquqi istinad nöqtələri",
+   "head": [
+    "Mənbə",
+    "Tələb"
+   ],
+   "rows": [
+    [
+     "UK WAHR 2005 10(1) qaydası",
+     "Mümkün qədər əşyaların düşməsinin qarşısını almaq"
+    ],
+    [
+     "UK WAHR 2005 10(2) qaydası",
+     "Mümkün deyilsə, adamları zərbədən qorumaq"
+    ],
+    [
+     "UK WAHR 2005 10(3) qaydası",
+     "Təhlükəli materialı hündürlükdən atmamaq"
+    ],
+    [
+     "UK WAHR 2005 10(4) qaydası",
+     "Uçmayacaq və sürüşməyəcək kimi saxlamaq"
+    ],
+    [
+     "UK WAHR 2005 11-ci qaydası",
+     "Təhlükəli sahələr: girişi bağlamaq, işarələmək"
+    ],
+    [
+     "OSHA 29 CFR 1926.501(c)",
+     "Dəbilqə və ayaq taxtası, ekran, talvar, maneə"
+    ]
+   ],
+   "notes": "Britaniya vəzifəsi: əşyaların düşməsinin, mümkün olmayanda isə adamlara dəyməsinin qarşısını almaq. Materialı atmayın.\n\nLayihənizin yerli qaydalarını yoxlayın: çox vaxt eyni şeyi tələb edirlər."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 1",
+   "q": "Paslanmış projektor kronşteyni sınır və lampa heç kim toxunmadan düşür. Bu hansı növ düşən əşyadır?",
+   "a": "Statik düşən əşya: heç bir qüvvə tətbiq edilmədən öz çəkisi ilə düşüb. Yoxlama və ikinci dərəcəli saxlama bunun qarşısını alardı.",
+   "notes": "Bu statik düşən əşyadır: heç kim tərpətmədən düşüb."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Potensial düşən əşyaların tapılması",
+   "num": "02",
+   "notes": "Təhlükələri düşməzdən əvvəl tapın."
+  },
+  {
+   "id": "hierarchy",
+   "layout": "steps",
+   "title": "Nəzarət iyerarxiyasını tətbiq edin",
+   "steps": [
+    [
+     "Aradan qaldırmaq",
+     "Əşyanı və ya hündürlükdəki işi aradan qaldırın: yerdə əvvəlcədən yığın, artıq əşyaları götürün"
+    ],
+    [
+     "Mühəndis tədbirləri",
+     "Əşyaları bərkidin, saxlayın və bağlayın; məhəccərlər, ayaq taxtaları, torlar, iplər və qapalı konteynerlər"
+    ],
+    [
+     "İnzibati tədbirlər",
+     "Düşmə zonaları, icazələr, baxışlar, yoxlamalar, iş planları və nəzarət"
+    ],
+    [
+     "FMV",
+     "Yaxında olmalı adamlar üçün çənə qayışlı dəbilqə — son müdafiə xətti"
+    ]
+   ],
+   "notes": "Əşyanı və ya hündürlükdəki işi aradan qaldırmaq ən yaxşısıdır. Sonra onu bərkidib saxlayın, sonra sahəyə nəzarət edin, sonra adamları qoruyun.\n\nNümunə: dirəkdəki işıqları yerdə yığın və hündürlükdə hissə quraşdırmaq əvəzinə hazır qovşağı qaldırın."
+  },
+  {
+   "id": "survey",
+   "layout": "bullets",
+   "title": "Düşən əşya baxışları (gəzintilər)",
+   "items": [
+    "Hündürlükdə quraşdırılmış və ya saxlanılan hər əşyanın planlı, sistemli yoxlanması",
+    "Boşalmış, paslanmış, zədəli, bağlanmamış və ya artıq əşyaları axtarın",
+    "Konstruksiyaları, işıqlandırmanı, nişanları, kameraları, kabel yollarını və boru dayaqlarını əhatə edin",
+    "Hər tapıntını yeri, fotosu, riski və məsulu ilə qeyd edin",
+    "Artıq əşyaları bərkitmək əvəzinə götürün"
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Magnifying glass over a fixture on a structure during a dropped object survey\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"80\" width=\"30\" height=\"460\" fill=\"#0E2F56\"/><rect x=\"80\" y=\"160\" width=\"300\" height=\"22\" fill=\"#0E2F56\"/><rect x=\"250\" y=\"182\" width=\"16\" height=\"70\" fill=\"#9AA9B8\"/><rect x=\"220\" y=\"252\" width=\"76\" height=\"50\" rx=\"8\" fill=\"#9AA9B8\"/><circle cx=\"330\" cy=\"300\" r=\"110\" fill=\"#FFFFFF\" opacity=\".55\" stroke=\"#22B38F\" stroke-width=\"18\"/><rect x=\"400\" y=\"380\" width=\"40\" height=\"150\" rx=\"18\" fill=\"#22B38F\" transform=\"rotate(-40 420 455)\"/><path d=\"M300 300 l22 22 l44 -50\" stroke=\"#22B38F\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "notes": "Sahəni məqsədli gəzin, yuxarı baxın və hər zəif nöqtəni yeri və tədbiri ilə yazın.\n\nTəzə baxış kömək edir: komandalar arasında sahələri dəyişin, çünki adamlar hər gün keçdiyi yeri görməz olur."
+  },
+  {
+   "id": "look-for",
+   "layout": "cards",
+   "title": "Baxış zamanı nəyə baxmaq lazımdır",
+   "cards": [
+    [
+     "Bərkitmələr",
+     "Çatışmayan və ya boşalmış boltlar, kilidsiz qaykalar, çatlamış qaynaqlar, paslanmış kronşteynlər"
+    ],
+    [
+     "Boş əşyalar",
+     "Tirlərdə, barmaqlıqlarda və çıxıntılarda qalmış alətlər, kəsik qırıntıları, boltlar, əsgilər və zibil"
+    ],
+    [
+     "Quraşdırılmış avadanlıq",
+     "Təhlükəsizlik bağlaması olmayan işıqlar, dinamiklər, kameralar, nişanlar və birləşmə qutuları"
+    ],
+    [
+     "Konstruksiyalar",
+     "Zədəli barmaqlıqlar, çatışmayan ayaq taxtaları, bərkidilməmiş lüklər və darvazalar"
+    ]
+   ],
+   "notes": "Çatışmayan və ya boşalmış bərkitmələri, unudulmuş və heç kimin planlamadığı əlavə əşyaları axtarın.\n\nTəhlükəsiz və icazəli olan yerdə əllə yüngülcə yoxlayın; kronşteynin arxasındakı korroziyanı gözlə qaçırmaq asandır."
+  },
+  {
+   "id": "task-risk",
+   "layout": "bullets",
+   "title": "İş risk qiymətləndirməsində düşən əşyalar",
+   "items": [
+    "Adamların üstündə hansı əşyalar istifadə ediləcək, daşınacaq və ya quraşdırılacaq?",
+    "Hansı hərəkətlər əşyaları sala bilər: qaldırma, fırlanma, boru ilə iş?",
+    "Kim aşağıda, yanında və ya keçib gedir — digər briqadalar daxil?",
+    "Əşya düşərsə nə olar: kütlə, hündürlük, forma, nəyə dəyər?",
+    "Hansı tədbirlər düşməni önləyəcək, hansılar adamları qoruyacaq?"
+   ],
+   "notes": "Nəyin yuxarı qalxdığını, nəyin onu sala biləcəyini, altda kimin olduğunu və nəticənin nə qədər pis olacağını soruşun.\n\nYaxın briqadalar və günün vaxtı barədə də soruşun; növbə dəyişəndə aşağıda daha çox adam gəzir."
+  },
+  {
+   "id": "drops-calc",
+   "layout": "cards",
+   "title": "Potensial nəticənin qiymətləndirilməsi",
+   "cards": [
+    [
+     "İlkin məlumatlar",
+     "Əşyanın kütləsi və adamların ola biləcəyi yerə düşmə məsafəsi"
+    ],
+    [
+     "Nəticə",
+     "İlk yardım halından ölümə qədər potensial nəticə səviyyəsi"
+    ],
+    [
+     "İstifadəsi",
+     "Baxış tapıntılarını sıralayıb haradan başlayacağına qərar vermək"
+    ],
+    [
+     "Hədlər",
+     "Bu yalnız istiqamət verir — forma, iti kənarlar və vurulan yer nəticəni dəyişir"
+    ]
+   ],
+   "notes": "Kütlə və hündürlük düşmənin nə qədər ciddi olacağı barədə təsəvvür verir. Bundan prioritet müəyyən etmək üçün istifadə edin, düşmənin zərərsiz olduğunu sübut etmək üçün yox.\n\nHəmişə ən ehtimal olunanı yox, mümkün ən ağır nəticəni qiymətləndirin."
+  },
+  {
+   "id": "red-zone",
+   "layout": "bullets",
+   "title": "Yüksək riskli işin ətrafındakı zonalar",
+   "items": [
+    "İş zamanı əşyaların düşə biləcəyi sahəni müəyyən edin",
+    "Yalnız iş üçün lazım olan və orada olmağa aydın səbəbi olan adamları buraxın",
+    "Zonanı maneə və nişanlarla işarələyin və hamını təlimatlandırın",
+    "Külək, sıçrayış və polada dəyib yön dəyişmə üçün zonanı genişləndirin",
+    "İş, hündürlük və ya avadanlıq dəyişəndə zonaya yenidən baxın"
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Barricaded drop zone under overhead work with workers kept outside\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"60\" width=\"300\" height=\"20\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"170\" y=\"80\" width=\"14\" height=\"80\" fill=\"#9AA9B8\"/><rect x=\"416\" y=\"80\" width=\"14\" height=\"80\" fill=\"#9AA9B8\"/><path d=\"M120 520 L480 520\" stroke=\"#F28C28\" stroke-width=\"10\" stroke-dasharray=\"30 18\"/><rect x=\"110\" y=\"440\" width=\"20\" height=\"100\" fill=\"#0E2F56\"/><rect x=\"470\" y=\"440\" width=\"20\" height=\"100\" fill=\"#0E2F56\"/><rect x=\"110\" y=\"440\" width=\"380\" height=\"18\" fill=\"#F5A623\"/><path d=\"M140 440 l24 18 M200 440 l24 18 M260 440 l24 18 M320 440 l24 18 M380 440 l24 18 M440 440 l24 18\" stroke=\"#081B33\" stroke-width=\"7\"/><path d=\"M300 180 l0 220 M270 370 l30 30 l30 -30\" stroke=\"#9AA9B8\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"20 14\" stroke-linecap=\"round\"/><g transform=\"translate(60,540) scale(1.40)\"><rect x=\"-20\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"5\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"76\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-26\" y=\"-104\" width=\"52\" height=\"8\" fill=\"#FFFFFF\" opacity=\".8\"/><circle cx=\"0\" cy=\"-150\" r=\"18\" fill=\"#E8B996\"/><path d=\"M-22 -154 a22 20 0 0 1 44 0 z\" fill=\"#F5A623\"/><rect x=\"-26\" y=\"-157\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#F5A623\"/></g><g transform=\"translate(545,540) scale(1.40)\"><rect x=\"-20\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"5\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"76\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-26\" y=\"-104\" width=\"52\" height=\"8\" fill=\"#FFFFFF\" opacity=\".8\"/><circle cx=\"0\" cy=\"-150\" r=\"18\" fill=\"#E8B996\"/><path d=\"M-22 -154 a22 20 0 0 1 44 0 z\" fill=\"#F5A623\"/><rect x=\"-26\" y=\"-157\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#F5A623\"/></g></svg>",
+   "notes": "Zona sıçrayış, külək və yön dəyişməni nəzərə almalıdır, ona görə onu birbaşa altdakı yerdən geniş edin.\n\nManeəni ilk alət qalxmazdan əvvəl qoyun və yalnız sonuncu endikdən sonra götürün."
+  },
+  {
+   "id": "wind-weather",
+   "layout": "bullets",
+   "title": "Külək, hava və vibrasiya",
+   "items": [
+    "Külək təbəqə, taxta, izolyasiya və qablaşdırmanı döşəmədən qaldırır",
+    "Maşınların vibrasiyası zamanla bərkitmələri boşaldır",
+    "Buz və qar toplanıb konstruksiyalardan düşə bilər",
+    "Külək güclənməzdən əvvəl yüngül materialları bərkidin və ya götürün",
+    "İş planındakı hədlərə çatanda hündürlükdə işi dayandırın"
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Wind blowing loose sheets and a light board off an elevated deck\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"40\" y=\"260\" width=\"300\" height=\"22\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"60\" y=\"282\" width=\"16\" height=\"258\" fill=\"#9AA9B8\"/><rect x=\"300\" y=\"282\" width=\"16\" height=\"258\" fill=\"#9AA9B8\"/><path d=\"M40 80 q60 -30 120 0 t120 0\" stroke=\"#9AA9B8\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M40 140 q60 -30 120 0 t120 0\" stroke=\"#9AA9B8\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M40 200 q60 -30 120 0 t120 0\" stroke=\"#9AA9B8\" stroke-width=\"8\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"380\" y=\"200\" width=\"120\" height=\"16\" rx=\"4\" fill=\"#F28C28\" transform=\"rotate(-20 440 208)\"/><rect x=\"420\" y=\"300\" width=\"90\" height=\"70\" rx=\"6\" fill=\"#FFFFFF\" transform=\"rotate(25 465 335)\"/><rect x=\"120\" y=\"230\" width=\"90\" height=\"30\" rx=\"4\" fill=\"#F5A623\"/></svg>",
+   "notes": "Boş təbəqələr küləkdə uçur, vibrasiya boltları boşaldır, buz düşür. Pis havadan sonra yoxlayın.\n\nTəbəqə materiallar üçün külək həddi qoyun və havaya kimin baxacağını razılaşdırın."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 2",
+   "q": "Baxış zamanı keçidin üstündə tək boltdan asılmış köhnə, istifadəsiz kronşteyn tapırsınız. Ən yaxşı tədbir nədir?",
+   "a": "Sahəni təhlükəsiz edin, sonra artıq kronşteyni götürün. Lazım olmayan əşyanı bərkitməkdənsə aradan qaldırmaq yaxşıdır. Tapıntını qeyd edin.",
+   "notes": "Sahəni təhlükəsiz edib lazım deyilsə kronşteyni götürün."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Armatur və avadanlığın bərkidilməsi",
+   "num": "03",
+   "notes": "Bu hissə armaturun aid olduğu yerdə qalması barədədir."
+  },
+  {
+   "id": "layers",
+   "layout": "cards",
+   "title": "Bərkitmənin qatları",
+   "cards": [
+    [
+     "Əsas bərkitmə",
+     "Əşyanı yerində saxlayan əsas üsul: boltlar, qaykalar, vintlər, sıxaclar, kronşteynlər və ya qaynaq"
+    ],
+    [
+     "İkinci dərəcəli saxlama",
+     "Əsas bərkitmənin boşalmasının və geri çıxmasının qarşısını alır: şplintlər, kilid qaykaları, kilid məftili, qulaqlı şaybalar"
+    ],
+    [
+     "Təhlükəsizlik bağlaması",
+     "Əsas bərkitmə sınarsa əşyanı tutur: təhlükəsizlik trosları, torlar, zəncirlər və ya nominal yüklü hissələri olan stroplar"
+    ],
+    [
+     "Layihə",
+     "Hər qat düzgün müəyyən edilib quraşdırılmalıdır — sahədə improvizasiya ilə yox"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Bolt with nut and split pin, and a lamp fitted with a safety wire\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"120\" width=\"220\" height=\"40\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"150\" y=\"70\" width=\"40\" height=\"230\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"120\" y=\"50\" width=\"100\" height=\"40\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"125\" y=\"190\" width=\"90\" height=\"44\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"110\" y=\"258\" width=\"120\" height=\"12\" rx=\"6\" fill=\"#F5A623\"/><circle cx=\"230\" cy=\"264\" r=\"12\" fill=\"none\" stroke=\"#F5A623\" stroke-width=\"6\"/><rect x=\"330\" y=\"80\" width=\"230\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"420\" y=\"100\" width=\"18\" height=\"90\" fill=\"#9AA9B8\"/><rect x=\"370\" y=\"190\" width=\"120\" height=\"70\" rx=\"12\" fill=\"#0E2F56\"/><rect x=\"390\" y=\"260\" width=\"80\" height=\"24\" rx=\"6\" fill=\"#FFE7A3\"/><path d=\"M370 225 C330 200 330 120 360 100\" stroke=\"#22B38F\" stroke-width=\"7\" fill=\"none\"/><circle cx=\"360\" cy=\"100\" r=\"9\" fill=\"#22B38F\"/><circle cx=\"372\" cy=\"228\" r=\"9\" fill=\"#22B38F\"/></svg>",
+   "notes": "Əsas bərkitmə əşyanı saxlayır, ikincisi boşalmanın qarşısını alır, təhlükəsizlik trosu isə hər ikisi sınarsa tutur.\n\nAdamların üstündəki hər əşya barədə soruşun: ilk bərkitmə sınarsa, onu nə saxlayar?"
+  },
+  {
+   "id": "primary",
+   "layout": "bullets",
+   "title": "Əsas bərkitmə — yaxşı praktika",
+   "items": [
+    "Layihəçinin və ya istehsalçının göstərdiyi bərkidicilərdən və dartma momentindən istifadə edin",
+    "Mühitə uyğun siniflii və materiallı bərkidicilər istifadə edin",
+    "Paslanmış və ya zədəli bərkidiciləri dəyişin; zədəliləri yenidən istifadə etməyin",
+    "Yivin qaykadan tam keçdiyini yoxlayın",
+    "Hündürlükdəki avadanlıq üçün əsas bərkitmə kimi heç vaxt kabel bağı istifadə etməyin"
+   ],
+   "notes": "Əsas bərkitmə düzgün olmalı, göstərildiyi kimi dartılmalı və yaxşı vəziyyətdə olmalıdır.\n\nHəddən artıq dartma yivi zədələyir və boltu az dartma qədər sındıra bilər."
+  },
+  {
+   "id": "secondary",
+   "layout": "table",
+   "title": "Geniş yayılmış ikinci dərəcəli saxlama üsulları",
+   "head": [
+    "Üsul",
+    "Tipik istifadə"
+   ],
+   "rows": [
+    [
+     "Tac qaykadan keçən şplint",
+     "Qarmaq barmaqları, şkivlər, birləşmələr"
+    ],
+    [
+     "Özü kilidlənən qayka",
+     "Titrəyən avadanlıq, kronşteynlər"
+    ],
+    [
+     "Kilid məftili",
+     "Fırlanmamalı bolt başlıqları"
+    ],
+    [
+     "Qulaqlı və ya kilidləyici şayba",
+     "Maşın və fırlanan avadanlıq"
+    ],
+    [
+     "İkinci qayka (kontrqayka)",
+     "Layihədə göstərilən yerdə"
+    ]
+   ],
+   "notes": "Kilid qaykaları, şplintlər və məftil vibrasiyanın bərkitməni açmasının qarşısını alır. Birləşməyə uyğun üsul seçin.\n\nDəfələrlə istifadə edilən kilid qaykası tutumunu itirə bilər; istehsalçının göstərişinə əməl edin."
+  },
+  {
+   "id": "safety-securing",
+   "layout": "bullets",
+   "title": "Təhlükəsizlik bağlaması — son maneə",
+   "items": [
+    "Əsas bərkitmə sınarsa zərər vura biləcək əşyalara quraşdırılır",
+    "Tipik əşyalar: işıqlar, dinamiklər, kameralar, şkivlər, qapaqlar və nişanlar",
+    "Eyni kronşteynə yox, ayrı konstruksiya nöqtəsinə bağlanır",
+    "Təchizatçının göstərdiyi kimi əşyanın düşmə zərbəsinə hesablanır",
+    "Əşya uzağa yellənməsin deyə mümkün qədər qısa saxlanılır"
+   ],
+   "notes": "Ayrı nöqtəyə bağlanan tros qalan hər şey sınarsa əşyanı tutur. O, zərbəyə tab gətirməlidir.\n\nÇox uzun tros əşyaya dayanmazdan əvvəl sürət qazanmağa imkan verir. Onu mümkün qədər qısa saxlayın."
+  },
+  {
+   "id": "fitted-items",
+   "layout": "cards",
+   "title": "Tez-tez düşən quraşdırılmış əşyalar",
+   "cards": [
+    [
+     "İşıqlandırma",
+     "Dirəklərdə, qüllələrdə və boru estakadalarında projektorlar və armaturlar"
+    ],
+    [
+     "Nişanlar və kameralar",
+     "Tikintidən sonra əlavə edilən nişanlar, CCTV, dinamiklər və siqnal işıqları"
+    ],
+    [
+     "Qapaqlar və lüklər",
+     "Baxış qapaqları, mühafizələr, lük qapaqları və barmaqlıq sıxacları"
+    ],
+    [
+     "Müvəqqəti əşyalar",
+     "İşdən sonra qalan şlanqlar, kabellər, kabel bağları, pazlar və bloklar"
+    ]
+   ],
+   "notes": "Sonradan əlavə edilən işıqlar, kameralar və nişanlar çox vaxt unudulur. Onları hər baxışda yoxlayın.\n\nHər biri üçün foto, yer və son yoxlama tarixi olan reyestr saxlayın."
+  },
+  {
+   "id": "mod-control",
+   "layout": "bullets",
+   "title": "Hündürlükdə avadanlıq əlavə edərkən və ya dəyişərkən",
+   "items": [
+    "Əlavəni dəyişiklik sayın: dəyişikliklərin idarə edilməsi prosesindən istifadə edin",
+    "Quraşdırmadan əvvəl bərkitmə, saxlama və təhlükəsizlik bağlamasını layihələndirin",
+    "Yeni əşyanı düşən əşya yoxlama reyestrinə əlavə edin",
+    "Köhnə əşyanı tam götürün; artıq kronşteynlər qoymayın",
+    "Sahəni istifadəyə qaytarmazdan əvvəl quraşdırmanı yoxlayın"
+   ],
+   "notes": "Hündürlükdəki hər yeni əşya dəyişiklikdir və layihə, bərkitmə və reyestrdə yer tələb edir.\n\nAntena və ya kamera quraşdıran podratçılara başlamazdan əvvəl bu qaydalar deyilməlidir."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 3",
+   "q": "Dirəkdəki kamera kilid qaykalı iki boltla saxlanılır. Hər iki bolt sınarsa, adamları hansı əlavə qat qoruyur?",
+   "a": "Təhlükəsizlik bağlaması — məsələn, kameranın kütləsi və düşməsinə hesablanmış, ayrı konstruksiya nöqtəsinə bağlanan sertifikatlı tros.",
+   "notes": "Tələb olunan ikinci dərəcəli saxlamanın mövcud və yaxşı vəziyyətdə olduğunu yoxlayın; kilid qaykaları tək kifayət etməyə bilər."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Hündürlükdə alət və materiallar",
+   "num": "04",
+   "notes": "Alət və materiallarla bütün gün işlənir, ona görə onlara ayrıca diqqət lazımdır."
+  },
+  {
+   "id": "tools-risk",
+   "layout": "bullets",
+   "title": "Alətlər niyə düşən əşyaların əsas mənbəyidir",
+   "items": [
+    "Alətlər bir növbədə yüzlərlə dəfə götürülüb qoyulur",
+    "Onlar əlçatan tirlərə, çıxıntılara və barmaqlıqlara qoyulur",
+    "Tutuşun sürüşməsi, ilişmə və ya qəfil hərəkət onları buraxa bilər",
+    "Aşağıdakı işçilər çox vaxt yuxarıda alətlərlə işləndiyini bilmir",
+    "Hər ölçüdə alət nərdivan və konstruksiyalarla yuxarı daşınır"
+   ],
+   "notes": "Tirə qoyulan aləti ayaqla asanlıqla salmaq olar. Aşağıdakılar onun gəldiyini görmür.\n\nVərdiş kömək edir: alət ya əldə, ya ipdə, ya da çantada olur, heç vaxt çıxıntıda yox."
+  },
+  {
+   "id": "tethering",
+   "layout": "steps",
+   "title": "Alət bağlama sistemi",
+   "steps": [
+    [
+     "Alətdəki bağlama",
+     "Alətə quraşdırılır: zavod nöqtəsi, tutucu halqa və ya manşet"
+    ],
+    [
+     "Alət ipi",
+     "Alət ilə anker arasındakı, alətin kütləsinə hesablanmış ip"
+    ],
+    [
+     "Anker bağlaması",
+     "İpi ankerə birləşdirir: bilək qayışı, kəmər və ya konstruksiya nöqtəsi"
+    ],
+    [
+     "Yoxlamaq",
+     "Hər istifadədən əvvəl bütün hissələri yoxlayın və istehsalçının nominalına əməl edin"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Spanner attached by a coiled tether to a wrist strap\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"70\" y=\"250\" width=\"210\" height=\"80\" rx=\"38\" fill=\"#E8B996\"/><rect x=\"230\" y=\"245\" width=\"60\" height=\"90\" rx=\"12\" fill=\"#22B38F\"/><path d=\"M290 290 c20 -30 40 30 60 0 c20 -30 40 30 60 0 c20 -30 40 30 60 0\" stroke=\"#F28C28\" stroke-width=\"8\" fill=\"none\"/><circle cx=\"470\" cy=\"290\" r=\"14\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"8\"/><g transform=\"translate(480,400) rotate(0) scale(1.00)\"><rect x=\"-8\" y=\"-60\" width=\"16\" height=\"100\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M-22 -86 a24 24 0 1 0 44 0 l-10 0 l0 14 l-24 0 l0 -14 z\" fill=\"#9AA9B8\"/></g></svg>",
+   "notes": "İp sisteminin üç hissəsi var: alətdəki nöqtə, ip və anker. Hər biri çəkiyə uyğun olmalıdır.\n\nİpləri qaldırma avadanlığı kimi yoxlayın; kəsilmiş və ya dartılmış ip dəyişdirilir."
+  },
+  {
+   "id": "tether-rules",
+   "layout": "bullets",
+   "title": "Alətlərin bağlanması qaydaları",
+   "items": [
+    "İpi və ankeri istehsalçının nominalına görə alətin kütləsinə uyğun seçin",
+    "Ağır alətləri bədənə yox, konstruksiyaya bağlayın — təchizatçıya əməl edin",
+    "Alət iplərini nəzərdə tutulmayıbsa, yıxılmadan mühafizə kəmərinə bağlamayın",
+    "Alət və iplərdə dəyişiklik etməyin; uyğun bağlama nöqtələrindən istifadə edin",
+    "İpin aləti adamlara və ya avadanlığa yellətməməsinə əmin olun"
+   ],
+   "notes": "Ağır alətlər konstruksiyaya bağlanır. Bunun üçün hazırlanmayıbsa, yıxılmadan mühafizə kəmərini alət ankeri kimi istifadə etməyin.\n\nZərbəni udan ip alət düşəndə ankerə düşən qüvvəni azaldır."
+  },
+  {
+   "id": "containers",
+   "layout": "cards",
+   "title": "Qablar və endirmə",
+   "cards": [
+    [
+     "Alət çantaları və kisələri",
+     "Daşınanda və ya əyiləndə alət və bərkidicilər düşməsin deyə bağlanan çantalar"
+    ],
+    [
+     "Vedrələr",
+     "Kiçik alət və hissələri qaldırmaq üçün qapaqlı, nominallı vedrələr"
+    ],
+    [
+     "Qaldırma",
+     "Nominal yüklü qaldırma ipi və qarmaq istifadə edin; əşyanı heç vaxt yuxarı və ya aşağı atmayın"
+    ],
+    [
+     "Kiçik hissələr",
+     "Qayka, bolt və barmaqlar qapalı kisələrdə, heç vaxt cibdə və ya çıxıntıda yox"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tools lowered in a closed bag on a rope from a platform\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"40\" y=\"80\" width=\"300\" height=\"22\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"40\" y=\"30\" width=\"10\" height=\"50\" fill=\"#F5A623\"/><rect x=\"40\" y=\"30\" width=\"300\" height=\"10\" fill=\"#F5A623\"/><rect x=\"40\" y=\"66\" width=\"300\" height=\"14\" fill=\"#22B38F\"/><rect x=\"370\" y=\"20\" width=\"14\" height=\"80\" fill=\"#9AA9B8\"/><rect x=\"310\" y=\"20\" width=\"200\" height=\"14\" fill=\"#9AA9B8\"/><circle cx=\"480\" cy=\"48\" r=\"20\" fill=\"#0E2F56\"/><rect x=\"478\" y=\"68\" width=\"4\" height=\"250\" fill=\"#081B33\"/><path d=\"M430 330 l100 0 l-10 110 l-80 0 z\" fill=\"#F28C28\"/><rect x=\"425\" y=\"318\" width=\"110\" height=\"18\" rx=\"6\" fill=\"#0E2F56\"/><path d=\"M440 320 L480 300 L520 320\" stroke=\"#081B33\" stroke-width=\"6\" fill=\"none\"/><g transform=\"translate(150,540) scale(1.80)\"><rect x=\"-20\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"5\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"76\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-26\" y=\"-104\" width=\"52\" height=\"8\" fill=\"#FFFFFF\" opacity=\".8\"/><circle cx=\"0\" cy=\"-150\" r=\"18\" fill=\"#E8B996\"/><path d=\"M-22 -154 a22 20 0 0 1 44 0 z\" fill=\"#F5A623\"/><rect x=\"-26\" y=\"-157\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#F5A623\"/></g></svg>",
+   "notes": "Qapalı çanta və vedrələr kiçik hissələrin düşməsinin qarşısını alır. Onları iplə qaldırın; heç vaxt atmayın.\n\nÇantaları həddən artıq doldurmayın; çanta yellənəndə üstdəkilər düşür."
+  },
+  {
+   "id": "tool-register",
+   "layout": "bullets",
+   "title": "Alətlərin uçotu",
+   "items": [
+    "Hündürlüyə aparılan alətlərin siyahısını tutun və tapşırığın sonunda geri yoxlayın",
+    "Qazma və texniki xidmət sahələrində kölgə lövhələri və ya alət siyahıları istifadə edin",
+    "İtmiş aləti dərhal bildirin və aşağıda işə yenidən başlamazdan əvvəl axtarın",
+    "Təmiz, səliqəli iş sahəsi saxlayın — bir iş, o işə aid alətlər",
+    "Alətləri heç vaxt məhəccərdə, tirdə və ya avadanlığın üstündə qoymayın"
+   ],
+   "notes": "Alətləri yuxarı sayın, aşağı sayın. Keçidin üstündə itmiş açar tapılana qədər təhlükədir.\n\nKölgə lövhəsi siyahı oxumadan boş yeri bir baxışda göstərir."
+  },
+  {
+   "id": "materials",
+   "layout": "bullets",
+   "title": "Hündürlükdə materiallar və səliqə-sahman",
+   "items": [
+    "Yalnız tapşırığa lazım olanı qaldırın",
+    "Materialları kənarlardan uzaqda saxlayın və küləyə qarşı bərkidin",
+    "Yığını uça, sürüşə və ya diyirlənə bilməyəcək kimi yığın",
+    "Kəsik qırıntıları, qablaşdırma və zibili iş gedişində yığışdırın",
+    "Tullantını qapalı konteyner və ya borularla endirin, heç vaxt atmayın"
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Tools stored in a closed box and materials secured on a platform\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"40\" y=\"380\" width=\"520\" height=\"24\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"60\" y=\"404\" width=\"16\" height=\"136\" fill=\"#9AA9B8\"/><rect x=\"524\" y=\"404\" width=\"16\" height=\"136\" fill=\"#9AA9B8\"/><rect x=\"80\" y=\"290\" width=\"170\" height=\"90\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"80\" y=\"280\" width=\"170\" height=\"20\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"150\" y=\"320\" width=\"30\" height=\"12\" rx=\"4\" fill=\"#081B33\"/><rect x=\"300\" y=\"300\" width=\"220\" height=\"80\" rx=\"4\" fill=\"#9AA9B8\"/><rect x=\"300\" y=\"330\" width=\"220\" height=\"8\" fill=\"#9AA9B8\"/><rect x=\"350\" y=\"296\" width=\"14\" height=\"88\" fill=\"#F28C28\"/><rect x=\"460\" y=\"296\" width=\"14\" height=\"88\" fill=\"#F28C28\"/></svg>",
+   "notes": "Yalnız lazım olanı gətirin, kənardan uzaqda saxlayın və tullantını iş gedişində təmizləyin.\n\nYüngül təbəqələri dərhal bağlayın və ya üstünə ağırlıq qoyun; külək qalxana qədər gözləməyin."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 4",
+   "q": "İskelə quraşdıran alət ipini yıxılmadan mühafizə kəmərinin D-halqasına bağlamaq istəyir. O nə etməlidir?",
+   "a": "Kəmər istehsalçısı icazə verməyibsə, etməməlidir. İp istehsalçısının göstərdiyi kimi alətlər üçün anker nöqtəsindən istifadə etməlidir.",
+   "notes": "İstehsalçı icazə verməyibsə, ora bağlamasın; uyğun anker istifadə etsin, çünki düşən alət kəmərə yük verə bilər."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Düşmə zonaları, maneələr və qaldırma",
+   "num": "05",
+   "notes": "Qarşısını almaq alınmadıqda aşağı sahə nəzarətdə saxlanmalıdır."
+  },
+  {
+   "id": "edge",
+   "layout": "bullets",
+   "title": "Əşyaları dayandıran kənar mühafizəsi",
+   "items": [
+    "Platforma və iskelələrin açıq kənarları boyu ayaq taxtaları",
+    "Materiallar ayaq taxtasından yuxarı yığılan yerdə kərpic mühafizəsi və ya tor",
+    "Barmaqlıqlarda, pilləkənlərdə və açılışların ətrafında ayaq plitələri",
+    "Keçidlərin üstündəki işin altında dağıntı torları və talvarlar",
+    "İstifadədən sonra lük və darvazaları bağlayıb kilidləyin"
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Platform edge with guardrails, toeboard and mesh brick guard\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"400\" width=\"480\" height=\"24\" rx=\"4\" fill=\"#0E2F56\"/><rect x=\"80\" y=\"160\" width=\"16\" height=\"240\" fill=\"#9AA9B8\"/><rect x=\"500\" y=\"160\" width=\"16\" height=\"240\" fill=\"#9AA9B8\"/><rect x=\"70\" y=\"160\" width=\"460\" height=\"14\" fill=\"#F5A623\"/><rect x=\"70\" y=\"270\" width=\"460\" height=\"14\" fill=\"#F5A623\"/><rect x=\"70\" y=\"350\" width=\"460\" height=\"50\" fill=\"#22B38F\"/><path d=\"M110 174 L110 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M140 174 L140 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M170 174 L170 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M200 174 L200 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M230 174 L230 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M260 174 L260 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M290 174 L290 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M320 174 L320 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M350 174 L350 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M380 174 L380 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M410 174 L410 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M440 174 L440 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M470 174 L470 350\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M96 200 L500 200\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M96 230 L500 230\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M96 260 L500 260\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M96 290 L500 290\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><path d=\"M96 320 L500 320\" stroke=\"#9AA9B8\" stroke-width=\"3\"/><rect x=\"140\" y=\"370\" width=\"60\" height=\"30\" rx=\"4\" fill=\"#F28C28\"/><rect x=\"60\" y=\"424\" width=\"16\" height=\"116\" fill=\"#9AA9B8\"/><rect x=\"524\" y=\"424\" width=\"16\" height=\"116\" fill=\"#9AA9B8\"/></svg>",
+   "notes": "Ayaq taxtaları, tor və şəbəkə əşyaların kənara çatmasının və ya uzağa düşməsinin qarşısını alır.\n\nBoru və barmaqlıqların ətrafındakı boşluqlardan kiçik hissələr keçir; onları döşəkcə və ya lövhə ilə örtün."
+  },
+  {
+   "id": "osha-options",
+   "layout": "table",
+   "title": "İşçilər düşən əşyalara məruz qaldıqda OSHA variantları",
+   "head": [
+    "Variant",
+    "Nə deməkdir"
+   ],
+   "rows": [
+    [
+     "Həmişə",
+     "Məruz qalan hər işçi dəbilqə taxır"
+    ],
+    [
+     "Variant 1",
+     "Yuxarı səviyyədə ayaq taxtaları, ekranlar və ya məhəccərlər"
+    ],
+    [
+     "Variant 2",
+     "Talvar quruluşu, əşyalar kənardan uzaqda saxlanılır"
+    ],
+    [
+     "Variant 3",
+     "Sahəni hasarlayın, girişi qadağan edin, əşyaları uzaqda saxlayın"
+    ]
+   ],
+   "notes": "Dəbilqə həmişə tələb olunur, üstəgəl düşən əşyalardan sadalanan mühafizələrdən biri.\n\nYuxarıdan əşya düşə biləndə tək dəbilqə tələbi ödəmir."
+  },
+  {
+   "id": "barriers",
+   "layout": "cards",
+   "title": "Düşmə zonasının qurulması",
+   "cards": [
+    [
+     "Ölçü",
+     "Sıçrayış, yön dəyişmə və külək sovurması daxil olmaqla əşyaların düşə biləcəyi yeri əhatə edin"
+    ],
+    [
+     "Maneə",
+     "Bütün giriş yollarında sərt və ya lent maneələr və nişanlar"
+    ],
+    [
+     "Tədbir",
+     "Yuxarıda iş gedərkən girişi dayandıran şəxs və ya sistem"
+    ],
+    [
+     "Ünsiyyət",
+     "Aşağıdakı, yaxındakı briqadaları və icazədə təlimat verin; lazım olarsa radio əlaqəsi"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Drop zone barrier and signs below work at height\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"60\" width=\"300\" height=\"20\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"170\" y=\"80\" width=\"14\" height=\"80\" fill=\"#9AA9B8\"/><rect x=\"416\" y=\"80\" width=\"14\" height=\"80\" fill=\"#9AA9B8\"/><path d=\"M120 520 L480 520\" stroke=\"#F28C28\" stroke-width=\"10\" stroke-dasharray=\"30 18\"/><rect x=\"110\" y=\"440\" width=\"20\" height=\"100\" fill=\"#0E2F56\"/><rect x=\"470\" y=\"440\" width=\"20\" height=\"100\" fill=\"#0E2F56\"/><rect x=\"110\" y=\"440\" width=\"380\" height=\"18\" fill=\"#F5A623\"/><path d=\"M140 440 l24 18 M200 440 l24 18 M260 440 l24 18 M320 440 l24 18 M380 440 l24 18 M440 440 l24 18\" stroke=\"#081B33\" stroke-width=\"7\"/><path d=\"M300 180 l0 220 M270 370 l30 30 l30 -30\" stroke=\"#9AA9B8\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"20 14\" stroke-linecap=\"round\"/><g transform=\"translate(60,540) scale(1.40)\"><rect x=\"-20\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"5\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"76\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-26\" y=\"-104\" width=\"52\" height=\"8\" fill=\"#FFFFFF\" opacity=\".8\"/><circle cx=\"0\" cy=\"-150\" r=\"18\" fill=\"#E8B996\"/><path d=\"M-22 -154 a22 20 0 0 1 44 0 z\" fill=\"#F5A623\"/><rect x=\"-26\" y=\"-157\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#F5A623\"/></g><g transform=\"translate(545,540) scale(1.40)\"><rect x=\"-20\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"5\" y=\"-60\" width=\"15\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-130\" width=\"52\" height=\"76\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-26\" y=\"-104\" width=\"52\" height=\"8\" fill=\"#FFFFFF\" opacity=\".8\"/><circle cx=\"0\" cy=\"-150\" r=\"18\" fill=\"#E8B996\"/><path d=\"M-22 -154 a22 20 0 0 1 44 0 z\" fill=\"#F5A623\"/><rect x=\"-26\" y=\"-157\" width=\"52\" height=\"6\" rx=\"3\" fill=\"#F5A623\"/></g></svg>",
+   "notes": "Maneələr, nişanlar, girişə nəzarət edən adam və aşağıdakı briqadalara təlimat zonanı real edir.\n\nYalnız bir tərəfdəki lent maneə deyil; qapı və pilləkənlər daxil olmaqla sahəyə hər yolu yoxlayın."
+  },
+  {
+   "id": "lifting",
+   "layout": "bullets",
+   "title": "Qaldırma əməliyyatlarında düşən əşyalar",
+   "items": [
+    "Asılmış yükün altında heç vaxt dayanmayın və gəzməyin",
+    "Qaldırmazdan əvvəl yükü boş əşyalar üzrə yoxlayın: alətlər, zibil, qablaşdırma",
+    "Konteynerlərin və skidlərin üstündəki əşyaları bərkidin və ya götürün",
+    "Konstruksiyalara dəyə biləcək yükləri idarə etmək üçün yönəldici iplərdən istifadə edin",
+    "Marşrutu elə planlaşdırın ki, yüklər adamların və işlək qurğuların üstündən keçməsin"
+   ],
+   "img": "falling",
+   "notes": "Yük unudulmuş alətlər daşıya bilər. Qaldırmazdan əvvəl yoxlayın və hamını altından uzaqda saxlayın.\n\nQaldırmadan əvvəl konteynerlərin, boru uclarının və skidlərin içinə və üstünə baxın."
+  },
+  {
+   "id": "mewp-scaffold",
+   "layout": "bullets",
+   "title": "MEWP-lər, iskelələr və qüllələr",
+   "items": [
+    "Alət və materialları səbətin içində və ya ayaq taxtalarının daxilində saxlayın",
+    "Torsuz materialları ayaq taxtasından yuxarı yığmayın",
+    "MEWP-i hərəkət etdirməzdən və ya döndərməzdən əvvəl aşağı sahəni yoxlayın",
+    "İskeleləri aşağı sahə hasarlanmış halda qurun və sökün",
+    "İskele hissələrini əllə ötürün və ya endirin; heç vaxt atmayın"
+   ],
+   "img": "mewp",
+   "notes": "Platforma və iskelələrin döşəməsi səliqəli, hərəkət və dəyişiklik zamanı aşağı sahə nəzarətdə olmalıdır.\n\nPlatformanı hərəkət etdirməzdən əvvəl məhəccərdə və ya döşəmə kənarında qalmış alətlərə baxın."
+  },
+  {
+   "id": "simops",
+   "layout": "bullets",
+   "title": "Digər briqadaların üstündə iş",
+   "items": [
+    "Birbaşa digər komandaların üstündə işləməkdən qaçın; mümkünsə vaxtını dəyişin",
+    "İş icazəsi və gündəlik iclas vasitəsilə əlaqələndirin",
+    "Səviyyələr arasında döşəmə, tor və ya ekran kimi fiziki maneə istifadə edin",
+    "Başlamazdan əvvəl və bitirəndə aşağıdakı briqadalara xəbər verin",
+    "Adamlar aşağı zonaya girərsə, işi dayandırın"
+   ],
+   "notes": "Ən yaxşısı başqalarının üstündə işləməməkdir. Məcbursunuzsa, səviyyələri fiziki olaraq ayırın və əlaqəni davam etdirin.\n\nBriqadalar arasında başlama və bitmə xəbərini razılaşdırın ki, heç kim digərinin bitirdiyini zənn etməsin."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 5",
+   "q": "İskelə quraşdıranlar keçidin yanındakı iskeləni sökürlər. Hansı iki tədbir aşağıdakıları qoruyur?",
+   "a": "Aşağı sahəni heç kimin girə bilməyəcəyi kimi hasarlayıb nişan qoymaq, hissə və boruları atmaq əvəzinə nəzarətli şəkildə endirmək.",
+   "notes": "Sahəni hasarlayın və nişan qoyun, əşyaları nəzarətli şəkildə endirin."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Yoxlama, hesabat və liderlik",
+   "num": "06",
+   "notes": "Sonda yoxlayın, bildirin və rəhbərlik edin."
+  },
+  {
+   "id": "inspection-regime",
+   "layout": "table",
+   "title": "Tipik düşən əşya yoxlama rejimi",
+   "head": [
+    "Yoxlamaq",
+    "Kim",
+    "Nə vaxt"
+   ],
+   "rows": [
+    [
+     "Tapşırıqdan əvvəl sahə yoxlaması",
+     "İşçi briqada",
+     "Hündürlükdə hər tapşırıqdan əvvəl"
+    ],
+    [
+     "Tapşırıqdan sonra yoxlama və alət sayımı",
+     "İşçi briqada",
+     "Hər tapşırığın sonunda"
+    ],
+    [
+     "Müntəzəm baxış",
+     "Sahə və ya qurğu heyəti",
+     "Riskə görə gündəlik və ya həftəlik"
+    ],
+    [
+     "Müstəqil baxış",
+     "Səlahiyyətli mütəxəssis",
+     "Riskə görə dövri"
+    ],
+    [
+     "Hadisələrdən sonra",
+     "İş rəhbəri",
+     "Fırtına, zərbə, ağır qaldırmalardan sonra"
+    ]
+   ],
+   "notes": "Tez-tez kiçik yoxlamalar və dövri müstəqil yoxlamalar müxtəlif şeyləri tutur.\n\nYalnız quş yox, tapıntını və düzəlişi qeyd edin; bu, qanunauyğunluqları göstərir."
+  },
+  {
+   "id": "reporting",
+   "layout": "bullets",
+   "title": "Hər düşən əşyanı bildirin — kiçikləri də",
+   "items": [
+    "Hər düşmə pulsuz dərsdir; növbətisi daha ağır və ya daha hündürdən ola bilər",
+    "Kütlə, hündürlük, yer, nəyə dəydiyi və yaxında kimin olduğunu yazın",
+    "Yalnız düşmələri yox, iş zamanı tapılan potensial düşən əşyaları da bildirin",
+    "Sahəni təhlükəsiz edin və oxşar əşyaları dərhal bərkidin",
+    "Dərsi digər briqada və növbələrlə bölüşün"
+   ],
+   "notes": "Xəsarətsiz olsa belə hər düşməni bildirin. O, növbəti dəfə kimisə vura biləcək zəifliyi göstərir.\n\nBildirməyi asanlaşdırın və bildirənə təşəkkür edin; əks halda kiçik düşmələr kənara atılıb unudulur."
+  },
+  {
+   "id": "investigate",
+   "layout": "cards",
+   "title": "Düşən əşyanın araşdırılması",
+   "cards": [
+    [
+     "Faktlar",
+     "Nəsə tərpədilməzdən əvvəl əşyanı və gəldiyi yeri fotoya çəkin"
+    ],
+    [
+     "Niyə düşdü",
+     "Bərkitmə sındı? Saxlama yox idi? İlişmə və ya zərbə? Külək?"
+    ],
+    [
+     "Niyə orada idi",
+     "Artıq əşya, zəif səliqə, layihə boşluğu, qaçırılmış yoxlama?"
+    ],
+    [
+     "Tədbirlər",
+     "Sistemi düzəldin: layihə, yoxlama, iş planlaşdırması və təlim"
+    ]
+   ],
+   "notes": "Niyə düşdüyünə və niyə orada olduğuna baxın. Yalnız əşyanı yox, sistemi düzəldin.\n\nEyni fitinqin başqa yerdə istifadə olunub-olunmadığını yoxlayın və hamısını nəzərdən keçirin."
+  },
+  {
+   "id": "supervisor",
+   "layout": "bullets",
+   "title": "Rəhbərin rolu",
+   "items": [
+    "Düşən əşyaları hər hündürlük iş planına və toolbox talk-a daxil edin",
+    "İş başlamazdan əvvəl iplərin, çantaların və maneələrin sahədə olduğunu yoxlayın",
+    "Tapşırıqdan əvvəl və sonra yuxarıda və aşağıda sahəni gəzin",
+    "Adamlar zonaya girəndə və ya tədbirlər olmayanda işi dayandırın",
+    "Potensial düşən əşyaları bildirən briqadaları qeyd edib tərifləyin"
+   ],
+   "notes": "Planlaşdırın, avadanlıq təmin edin, sahəni gəzin və tədbirlər olmayanda işi dayandırın.\n\nİşçilər rəhbərin qəbul etdiyini təkrarlayır. Bağlanmamış alətin yanından ötmək buna icazə olduğunu öyrədir."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 6",
+   "q": "Boru estakadasından kiçik bolt 20 m-dən düşür və heç kimə dəymir. Bildirilməlidirmi?",
+   "a": "Bəli. Bu hündürlükdən bolt ciddi xəsarət yetirə bilər. Bildirin, niyə düşdüyünü tapın və oxşar bərkitmələri yoxlayın.",
+   "notes": "Bəli. Bu hündürlükdən kiçik bolt ağır xəsarət yetirə bilər."
+  },
+  {
+   "id": "deep-1",
+   "title": "Əşyalar niyə düşür",
+   "notes": "Vibrasiya, korroziya, dəyişiklik və daşıma adi səbəblərdir.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Vibrasiya",
+     "Kranlarda, mühərriklərdə və konstruksiyalarda bərkidicilər yavaş-yavaş boşalır."
+    ],
+    [
+     "Korroziya",
+     "Heç kimin diqqətlə baxmadığı yerdə kronşteyn və barmaqlar zəifləyir."
+    ],
+    [
+     "Dəyişiklik",
+     "Yeni avadanlıq ikinci dərəcəli saxlama olmadan əlavə edilir."
+    ],
+    [
+     "İnsanın daşıması",
+     "Alət və hissələr ip və ya qab olmadan daşınır, ötürülür və qoyulur."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: projektor (şərti)",
+   "notes": "Şərti fırtınadan sonra lampa bir boltda qalıb. Pis havadan sonra yoxlayın və ikinci dərəcəli saxlama əlavə edin.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Fırtınadan sonra projektor bir boltdan asılıb"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Təhlükəsizlik məftili və fırtınadan sonra yoxlama yoxdur"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Aşağını hasarlamaq, bərkitmək, bərkidiciləri dəyişmək"
+    ],
+    [
+     "Dərs",
+     "Pis havadan sonra yoxlayın və ikinci dərəcəli saxlama quraşdırın"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: qarmaq barmağı (şərti)",
+   "notes": "Nərdivanda əllə ötürülən barmaq çanta və ip ehtiyacını göstərir.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Stropçu nərdivanda barmağı əllə yuxarı ötürür"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Hissələri qaldırmaq üçün çanta və ya ip yoxdur"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Hissələri qapalı çantada qaldırın"
+    ],
+    [
+     "Dərs",
+     "Əllər nərdivan üçündür"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: baxış qeydi",
+   "notes": "Qeyddə əşya, yer, vəziyyət və tədbir verilir.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Yer",
+    "Vəziyyət",
+    "Tədbir"
+   ],
+   "rows": [
+    [
+     "Kamera kronşteyni",
+     "2-ci dirək",
+     "Təhlükəsizlik məftili yoxdur",
+     "Bu gün məftil taxın"
+    ],
+    [
+     "Barmaqlıq sıxacı",
+     "B döşəməsi",
+     "İkisi çatışmır",
+     "Hasarlayın, dəyişin"
+    ],
+    [
+     "Kabel yolu qapağı",
+     "Boru estakadası",
+     "Boşdur",
+     "Kilid qaykası ilə yenidən bərkidin"
+    ],
+    [
+     "Ehtiyat boltlar",
+     "4-cü platforma",
+     "Boş qoyulub",
+     "Götürüldü"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "Qüvvədə olan yerli qaydalardan və sahə təlimatından istifadə edin.",
+   "layout": "bullets",
+   "items": [
+    "Böyük Britaniyanın Hündürlükdə İş Qaydaları 2005, 10 və 11-ci qaydalar",
+    "DROPS, Reliable Securing təlimatı",
+    "ANSI/ISEA 121-2018, düşən əşyaların qarşısını alan vasitələr",
+    "OSHA 29 CFR 1926.501(c) və 1926.502(j)"
+   ]
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Düşən əşyaların qarşısını almağın qızıl qaydaları",
+   "items": [
+    "Hündürlükdə lazım olmayanı götürün",
+    "Quraşdırılmış əşyaları bərkidin, saxlayın və bağlayın",
+    "Hündürlükdə alətləri bağlayın",
+    "Kiçik hissələri qapalı çantada daşıyın",
+    "Heç vaxt yuxarı və ya aşağı atmayın",
+    "Materialları kənardan uzaqda saxlayın",
+    "Düşmə zonasını hasarlayın",
+    "Asılmış yükün altında heç vaxt dayanmayın",
+    "Alətləri geri sayın",
+    "Hər düşməni bildirin"
+   ],
+   "notes": "Hündürlükdə işdən əvvəl oxunmalı on qayda."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Yuxarı bax, bərkit, adamları altdan uzaqda saxla",
+   "sub": "Potensial düşən əşyaları düşməzdən əvvəl tapın, hündürlükdə qalmalı olanları bərkidin və qarşısını almaq alınmadığı hallar üçün aşağı sahəyə nəzarət edin.",
+   "notes": "Yuxarı baxın, qalanı bərkidin, adamları altdan uzaqda saxlayın."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik — hər şeyi yerində saxlayın",
+   "sub": "20 suallıq yekun imtahana başlamaq üçün İmtahan bölməsini açın.",
+   "notes": "Hazır olduqda \"İmtahan\" bölməsini açın."
+  }
+ ]
+}
