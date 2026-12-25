@@ -97,7 +97,7 @@
    "layout": "statement",
    "title": "Non-destructive testing finds defects without damaging the part",
    "sub": "NDT methods examine welds, castings and materials so that parts can still be used afterwards.",
-   "notes": "The part is examined and stays usable. The result is only as reliable as the method, the person and the conditions."
+   "notes": "The part is examined and stays usable. The result is only as reliable as the method, the person and the conditions.\n\nCutting a weld open would show its inside but destroy it. NDT looks without cutting, so the tested part can go into service."
   },
   {
    "id": "c2",
@@ -121,7 +121,7 @@
      "Check welders and procedures with evidence"
     ]
    ],
-   "notes": "A flaw found in the workshop is repaired cheaply; the same flaw in service can cause failure."
+   "notes": "A flaw found in the workshop is repaired cheaply; the same flaw in service can cause failure.\n\nA test result also teaches: many defects from one welder or one process point to a cause that can be fixed."
   },
   {
    "id": "t3",
@@ -157,7 +157,7 @@
      "Surface defects, thickness, conductivity"
     ]
    ],
-   "notes": "Each method finds certain things. No single method finds everything."
+   "notes": "Each method finds certain things. No single method finds everything.\n\nNo single method finds everything. Two methods are often combined, for example one for the surface and one for the inside."
   },
   {
    "id": "b4",
@@ -170,7 +170,7 @@
     "Volumetric methods find internal lack of fusion, slag and porosity",
     "Many jobs use a combination"
    ],
-   "notes": "Surface methods look for openings at or near the surface; volumetric methods look inside."
+   "notes": "Surface methods look for openings at or near the surface; volumetric methods look inside.\n\nA crack that reaches the surface is usually the most dangerous, which is why surface testing is used even when ultrasonic testing is also required."
   },
   {
    "id": "c5",
@@ -194,7 +194,7 @@
      "Develops procedures and supervises"
     ]
    ],
-   "notes": "ISO 9712 describes certification levels. Level 1 works under instruction, level 2 performs and interprets, level 3 takes technical responsibility."
+   "notes": "ISO 9712 describes certification levels. Level 1 works under instruction, level 2 performs and interprets, level 3 takes technical responsibility.\n\nCheck that the certificate is for this method, this sector and is still valid. Qualification in one method does not cover another."
   },
   {
    "id": "t6",
@@ -230,7 +230,7 @@
      "Quality levels for imperfections"
     ]
    ],
-   "notes": "Standards give the general rules for each method and acceptance levels. The specification says which apply."
+   "notes": "Standards give the general rules for each method and acceptance levels. The specification says which apply.\n\nThe test standard says how to test; a separate acceptance standard says what is allowed. You need both."
   },
   {
    "id": "b7",
@@ -243,7 +243,7 @@
     "Review the report against acceptance criteria",
     "Raise NCRs and control repairs and retests"
    ],
-   "notes": "QA/QC orders the right test, checks qualifications and reviews results. It does not rewrite the technician's findings."
+   "notes": "QA/QC orders the right test, checks qualifications and reviews results. It does not rewrite the technician's findings.\n\nA signed report is not yet acceptance. Someone on the QA/QC side must read it and compare it with the weld map and criteria."
   },
   {
    "id": "check1",
@@ -282,7 +282,7 @@
      "ISO 17637 for fusion welds"
     ]
    ],
-   "notes": "Visual testing is done before, during and after welding. Many defects are prevented by looking at the joint before welding."
+   "notes": "Visual testing is done before, during and after welding. Many defects are prevented by looking at the joint before welding.\n\nVisual testing comes first because a weld that fails by eye should be repaired before money is spent on other methods."
   },
   {
    "id": "b9",
@@ -295,7 +295,7 @@
     "Use mirrors or cameras where access is limited",
     "Clean surface, free of coating that hides defects"
    ],
-   "notes": "Good light, short distance and a suitable angle decide what the eye can find."
+   "notes": "Good light, short distance and a suitable angle decide what the eye can find.\n\nA cheap light meter shows whether the lighting is enough; do not rely on how bright it feels."
   },
   {
    "id": "c10",
@@ -319,7 +319,7 @@
      "Cannot find internal defects; surface must be clean and open"
     ]
    ],
-   "notes": "Liquid creeps into open defects and is drawn out by a developer. It works on many non-porous materials."
+   "notes": "Liquid creeps into open defects and is drawn out by a developer. It works on many non-porous materials.\n\nPT cannot see anything closed or below the surface. Grinding can smear metal over a crack and hide it from penetrant."
   },
   {
    "id": "s11",
@@ -343,7 +343,7 @@
      "Apply developer, wait and inspect"
     ]
    ],
-   "notes": "Each step affects the result: cleaning, dwell time, removal, developing and viewing."
+   "notes": "Each step affects the result: cleaning, dwell time, removal, developing and viewing.\n\nEach step has a set time from the procedure. Shortening the dwell time to save minutes can make a real crack invisible."
   },
   {
    "id": "b12",
@@ -356,7 +356,7 @@
     "Colour contrast penetrant is seen in white light",
     "Mark and record indications before they fade"
    ],
-   "notes": "A line suggests a crack-like flaw, round spots suggest pores."
+   "notes": "A line suggests a crack-like flaw, round spots suggest pores.\n\nWatch how the indication grows during development: a fast, strong bleed often means a deeper opening."
   },
   {
    "id": "c13",
@@ -380,7 +380,7 @@
      "Faint indications are missed"
     ]
    ],
-   "notes": "Wiping too hard removes the penetrant from the defect; dirt stops it from entering."
+   "notes": "Wiping too hard removes the penetrant from the defect; dirt stops it from entering.\n\nIf in doubt about a result, clean and repeat the whole process rather than guessing."
   },
   {
    "id": "b14",
@@ -393,7 +393,7 @@
     "Protect eyes and skin from UV-A radiation",
     "Read the safety data sheet for each product"
    ],
-   "notes": "Chemicals need gloves, ventilation and safe disposal."
+   "notes": "Chemicals need gloves, ventilation and safe disposal.\n\nSpray cans in a tank or pit can build up flammable and harmful vapour quickly; ventilate first."
   },
   {
    "id": "check2",
@@ -432,7 +432,7 @@
      "A visible line shows the defect"
     ]
    ],
-   "notes": "A flaw interrupts the magnetic field; iron particles gather there and show it."
+   "notes": "A flaw interrupts the magnetic field; iron particles gather there and show it.\n\nThink of iron filings around a magnet: they collect where the field escapes, and a crack makes it escape."
   },
   {
    "id": "b16",
@@ -445,7 +445,7 @@
     "In-service inspection of structures",
     "Not for austenitic stainless steel or aluminium"
    ],
-   "notes": "It is common on welds and ground areas of carbon steel."
+   "notes": "It is common on welds and ground areas of carbon steel.\n\nA quick check with a magnet tells whether the material is attracted; if it is not, choose another method."
   },
   {
    "id": "c17",
@@ -469,7 +469,7 @@
      "Current through a bar inside a hollow part"
     ]
    ],
-   "notes": "A yoke is the usual site tool. Prods can leave arc marks."
+   "notes": "A yoke is the usual site tool. Prods can leave arc marks.\n\nThe yoke is popular because it passes no current through the part and so leaves no arc burns."
   },
   {
    "id": "b18",
@@ -482,7 +482,7 @@
     "Check field strength with a suitable method",
     "Use particles suitable for surface and lighting conditions"
    ],
-   "notes": "A crack parallel to the field may be missed, so magnetize in two directions."
+   "notes": "A crack parallel to the field may be missed, so magnetize in two directions.\n\nA crack lying along the field may give almost no indication, which is why the second direction is not optional."
   },
   {
    "id": "s19",
@@ -506,7 +506,7 @@
      "Inspect while the field is on, then repeat in the other direction"
     ]
    ],
-   "notes": "Clean, magnetize, apply particles, look while the method requires and demagnetize if needed."
+   "notes": "Clean, magnetize, apply particles, look while the method requires and demagnetize if needed.\n\nCheck the equipment at the start of the shift, for example the lifting power of the yoke, and record it."
   },
   {
    "id": "c20",
@@ -530,7 +530,7 @@
      "Edges, geometry, magnetic writing"
     ]
    ],
-   "notes": "Not every indication is a defect. Changes of section can also attract particles."
+   "notes": "Not every indication is a defect. Changes of section can also attract particles.\n\nNot every line is a defect. A sharp change of shape also collects particles; the inspector must judge, clean and retest."
   },
   {
    "id": "b21",
@@ -582,7 +582,7 @@
      "The operator judges location and size"
     ]
    ],
-   "notes": "The probe sends a pulse; echoes from boundaries and flaws show their position."
+   "notes": "The probe sends a pulse; echoes from boundaries and flaws show their position.\n\nIt works like an echo: the time taken for the sound to return shows how deep the reflector is."
   },
   {
    "id": "b23",
@@ -595,7 +595,7 @@
     "Angle probes for welds, straight probes for plates",
     "Scanning plan covering the whole weld volume"
    ],
-   "notes": "Set-up on calibration blocks makes distances and sizes meaningful."
+   "notes": "Set-up on calibration blocks makes distances and sizes meaningful.\n\nWithout calibration on a known block, the distance and size of an echo mean nothing."
   },
   {
    "id": "c24",
@@ -619,7 +619,7 @@
      "Smooth, clean, free of loose scale and paint"
     ]
    ],
-   "notes": "A straight probe looks down into the plate; an angle probe reaches the weld from the side."
+   "notes": "A straight probe looks down into the plate; an angle probe reaches the weld from the side.\n\nWithout couplant, a thin layer of air blocks the sound and nothing useful reaches the part."
   },
   {
    "id": "b25",
@@ -632,7 +632,7 @@
     "Less suited to very thin or coarse-grained materials",
     "Gives no permanent picture unless recorded with a system"
    ],
-   "notes": "It is good for planar flaws such as lack of fusion, but depends heavily on the operator and surface."
+   "notes": "It is good for planar flaws such as lack of fusion, but depends heavily on the operator and surface.\n\nA flat crack facing the sound gives a strong echo; the same crack at another angle may be missed, so several angles are used."
   },
   {
    "id": "s26",
@@ -656,7 +656,7 @@
      "Locate, size and classify indications; report"
     ]
    ],
-   "notes": "Mark the reference, calibrate, scan the whole zone, evaluate and report."
+   "notes": "Mark the reference, calibrate, scan the whole zone, evaluate and report.\n\nThe datum mark matters: without it nobody can find the indication again for repair."
   },
   {
    "id": "c27",
@@ -680,7 +680,7 @@
      "Parts of the weld not scanned"
     ]
    ],
-   "notes": "Weld shape gives echoes that can look like flaws. A skilled operator separates them."
+   "notes": "Weld shape gives echoes that can look like flaws. A skilled operator separates them.\n\nA rough, painted or spattered scanning surface is a frequent cause of poor results; prepare it before the operator arrives."
   },
   {
    "id": "b28",
@@ -693,7 +693,7 @@
     "Indications: location, length, amplitude, assessment",
     "Operator name, level, date and result"
    ],
-   "notes": "A report must say what was tested, how, what was not accessible and what was found."
+   "notes": "A report must say what was tested, how, what was not accessible and what was found.\n\nUnlike a radiograph, a manual ultrasonic test often leaves no picture, so the written report must be complete."
   },
   {
    "id": "check4",
@@ -732,7 +732,7 @@
      "Darker or lighter areas show defects"
     ]
    ],
-   "notes": "Radiation passes through the part; differences in thickness appear as light and dark areas."
+   "notes": "Radiation passes through the part; differences in thickness appear as light and dark areas.\n\nThe image is a shadow picture: thinner places, such as pores, let more radiation through and look darker on film."
   },
   {
    "id": "b30",
@@ -745,7 +745,7 @@
     "Good volumetric sensitivity for round defects",
     "Less sensitive to planar defects unless aligned with the beam"
    ],
-   "notes": "It shows volume defects such as porosity and slag well. A flat crack across the beam can be missed."
+   "notes": "It shows volume defects such as porosity and slag well. A flat crack across the beam can be missed.\n\nA tight crack lying across the beam direction may not show on film at all."
   },
   {
    "id": "c31",
@@ -769,7 +769,7 @@
      "Markers show weld, position and date"
     ]
    ],
-   "notes": "The image quality indicator shows that small details could be seen. Without adequate quality, do not judge the weld."
+   "notes": "The image quality indicator shows that small details could be seen. Without adequate quality, do not judge the weld.\n\nBefore reading defects, check that the image itself is acceptable; a poor film can hide them."
   },
   {
    "id": "b32",
@@ -782,7 +782,7 @@
     "Establish and mark a controlled area; keep people out",
     "Follow the regulator's rules and the company radiation procedure"
    ],
-   "notes": "Radiation cannot be seen or felt. Only authorised people perform the work under legal control."
+   "notes": "Radiation cannot be seen or felt. Only authorised people perform the work under legal control.\n\nYou cannot see or feel radiation. Never cross a radiography barrier, even to fetch a tool."
   },
   {
    "id": "c33",
@@ -806,7 +806,7 @@
      "Secure sources when not in use"
     ]
    ],
-   "notes": "Barriers, warnings, monitoring and timing keep others away."
+   "notes": "Barriers, warnings, monitoring and timing keep others away.\n\nRT is often done at night or at breaks so that fewer people are nearby. Plan it with other crews."
   },
   {
    "id": "s34",
@@ -830,7 +830,7 @@
      "Accept, reject or require re-shoot or repair"
     ]
    ],
-   "notes": "Check identity and quality first, then interpret."
+   "notes": "Check identity and quality first, then interpret.\n\nKeep films or files together with their reports, marked so that each image matches one weld position."
   },
   {
    "id": "b35",
@@ -843,7 +843,7 @@
     "Software tools must be validated",
     "Data storage and backup must be controlled"
    ],
-   "notes": "Digital images follow their own standard and must be stored without alteration."
+   "notes": "Digital images follow their own standard and must be stored without alteration.\n\nFaster results and no chemicals are advantages, but image settings must be controlled so that pictures cannot be altered."
   },
   {
    "id": "check5",
@@ -894,7 +894,7 @@
      "UT with straight probe"
     ]
    ],
-   "notes": "The table gives usual choices. The specification decides."
+   "notes": "The table gives usual choices. The specification decides.\n\nThe table is a starting point. The code, the drawing and the client may require a particular method."
   },
   {
    "id": "c37",
@@ -918,7 +918,7 @@
      "Contract, code and execution class"
     ]
    ],
-   "notes": "Material, access, expected flaw and thickness guide the choice."
+   "notes": "Material, access, expected flaw and thickness guide the choice.\n\nAsk first what defect you fear most, then which method can actually reach and see it."
   },
   {
    "id": "b38",
@@ -931,7 +931,7 @@
     "State the report and the record to keep",
     "Include retest rules after repairs"
    ],
-   "notes": "Plan method, extent, acceptance and timing for each weld group. Some steels need a waiting time before testing."
+   "notes": "Plan method, extent, acceptance and timing for each weld group. Some steels need a waiting time before testing.\n\nWriting this in advance prevents arguments later about how much should have been tested."
   },
   {
    "id": "s39",
@@ -955,7 +955,7 @@
      "Accepted welds released; rejects go to NCR and repair"
     ]
    ],
-   "notes": "Request with identification, test, report and act."
+   "notes": "Request with identification, test, report and act.\n\nGive the NDT team the real weld numbers and access details; wrong numbers make a correct test useless."
   },
   {
    "id": "t40",
@@ -1015,7 +1015,7 @@
      "All results and actions linked to the NCR"
     ]
    ],
-   "notes": "A repair is tested again, and the rules may require more welds to be tested."
+   "notes": "A repair is tested again, and the rules may require more welds to be tested.\n\nMany defects in one welder's work call for extra testing of their other welds; follow the code on how many."
   },
   {
    "id": "b42",
@@ -1028,7 +1028,7 @@
     "Failing to follow rejects through to closure",
     "Allowing coating before NDT is complete"
    ],
-   "notes": "These mistakes make a report worthless or misleading."
+   "notes": "These mistakes make a report worthless or misleading.\n\nTracking open rejections in one list, until each is closed, stops bad welds reaching the client."
   },
   {
    "id": "check6",
