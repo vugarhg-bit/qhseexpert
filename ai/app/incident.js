@@ -44,7 +44,7 @@ function blocks(o) {
   out.push({ h: "Sign-off" }, { head: ["Role", "Name", "Signature", "Date"], rows: [["Investigator", "", "", ""], ["Safety representative", "", "", ""], ["Responsible manager", "", "", ""]] });
   return out;
 }
-const NOTE = "Draft based on the information supplied. It does not establish fault. Confirm the facts and causes before approval.";
+const NOTE = "Based on the information supplied. It does not establish fault.";
 
 export function buildIncidentDocx(lib, o, accent = "1F4E79") {
   const { Document, Paragraph, TextRun, Table, TableRow, TableCell, WidthType } = lib;

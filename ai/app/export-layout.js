@@ -15,7 +15,7 @@ export function detailPairs(type, obj, intake) {
     [first, i.task || obj.title || TBC], ["Project / client", i.project || TBC],
     ["Location", i.location || TBC], ["Crew", i.people || TBC],
     ["Document no. / revision", i.document_no ? i.document_no + " / Rev " + (i.document_rev ?? 0) : ""], ["Date / review date", ""], ...(i.related_document ? [["Related document", i.related_document], ["Basis of the steps", "Same stages as the method statement"]] : []),
-    ["Permits", i.permits || TBC], ["Status", "DRAFT for review by a competent person. Not approved."]
+    ["Permits", i.permits || TBC]
   ];
 }
 // The four risk assessment formats differ in size, columns and extra tables, not only in name.
@@ -122,7 +122,6 @@ export function columnWidths(headers, rows, total, charUnit) {
 }
 export const riskFill = v => /Intolerable/.test(v) ? "F4B6B6" : /\(High\)/.test(v) ? "F9D3A8" : /\(Medium\)/.test(v) ? "FBEFA8" : /\(Low\)/.test(v) ? "CDEBC8" : undefined;
 export const signRows = [["Prepared by", "", "", "", ""], ["Reviewed by (competent person)", "", "", "", ""], ["Approved by", "", "", "", ""]];
-export const DRAFT_NOTE = "AI-generated draft. Verify site conditions, permits, isolations, controls and legal and client requirements. Do not use until reviewed and approved by competent persons.";
 
 const isLabel = t => /:$/.test(t) && t.length < 60;
 export function buildDocx(lib, { type, obj, intake, accent = "1F4E79", font = "Arial", images = [] }) {
@@ -170,7 +169,7 @@ export function buildDocx(lib, { type, obj, intake, accent = "1F4E79", font = "A
     styles: { default: { document: { run: { font, size: 16 } }, title: field ? hd(26, 0, 80) : hd(34, 0, 140), heading1: hd(26, 240, 100), heading2: field ? hd(19, 120, 50) : hd(22, 260, 100) } },
     numbering: { config: [{ reference: "dot", levels: [{ level: 0, format: LevelFormat.BULLET, text: "•", alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 200, hanging: 200 } } } }] }] },
     sections: [{ properties: { page: field ? { size: { width: 11906, height: 16838 }, margin: { top: 600, right: 600, bottom: 650, left: 600, footer: 300 } } : small ? { size: { width: 11906, height: 16838, orientation: PageOrientation.LANDSCAPE }, margin: { top: 620, right: 619, bottom: 620, left: 619, footer: 300 } } : { size: { width: 16838, height: 23811, orientation: PageOrientation.LANDSCAPE }, margin: { top: 700, right: 700, bottom: 700, left: 700, footer: 350 } } },
-      footers: { default: new Footer({ children: [new Paragraph({ children: [new TextRun({ text: DRAFT_NOTE + "   Page ", size: 14, color: "666666", font }), new TextRun({ children: [PageNumber.CURRENT, " of ", PageNumber.TOTAL_PAGES], size: 14, color: "666666", font })] })] }) }, children: kids }]
+      footers: { default: new Footer({ children: [new Paragraph({ children: [new TextRun({ text: "Page ", size: 14, color: "666666", font }), new TextRun({ children: [PageNumber.CURRENT, " of ", PageNumber.TOTAL_PAGES], size: 14, color: "666666", font })] })] }) }, children: kids }]
   });
 }
 // The built-in PDF fonts only cover Western characters; replace the symbols they lack.
@@ -213,7 +212,7 @@ export function buildPdf(jsPDF, autoTable, { type, obj, intake, accent = "1F4E79
   if (y > H - 68) { pdf.addPage(); y = 16; } h(no++ + ". Sign-off"); sign(["", "Name", "Position", "Signature", "Date"], signRows);
   if (type === "method_statement" || tpl === "RA-02") { if (y > H - 85) { pdf.addPage(); y = 16; } h(no++ + ". Crew briefing record"); sign(["Name", "Role", "Company", "Signature", "Date"], Array.from({ length: 6 }, () => ["", "", "", "", ""])); }
   }
-  const n = pdf.getNumberOfPages(); for (let i = 1; i <= n; i++) { pdf.setPage(i); pdf.setFont("helvetica", "normal"); pdf.setFontSize(6.5); pdf.setTextColor(100); pdf.text(pdf.splitTextToSize(pdfText(DRAFT_NOTE), W - 22), M, H - 7); pdf.text("Page " + i + " of " + n, M + W, H - 6, { align: "right" }); }
+  const n = pdf.getNumberOfPages(); for (let i = 1; i <= n; i++) { pdf.setPage(i); pdf.setFont("helvetica", "normal"); pdf.setFontSize(6.5); pdf.setTextColor(100); pdf.text("Page " + i + " of " + n, M + W, H - 6, { align: "right" }); }
   return pdf;
 }
 // Rows for a client's own Word table: numbered, with line breaks kept.

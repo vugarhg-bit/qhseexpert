@@ -36,7 +36,7 @@ function blocks(o, note) {
   if (!note) out.push({ h: "Sign-off" }, { head: ["Role", "Name", "Signature", "Date"], rows: [["Prepared by", "", "", ""], ["Approved by", "", "", ""]] });
   return out;
 }
-const NOTE = "Draft register. It is not legal advice and may not be complete. Verify every reference against the current official text before approval.";
+const NOTE = "It is not legal advice and may not be complete.";
 
 export function buildLegalDocx(lib, o, accent = "1F4E79", note = "") {
   const { Document, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, PageOrientation } = lib;

@@ -51,7 +51,7 @@ export function dcWidths(cols,groups,total,min){
 }
 const FILL={"A":"F9D3A8","R":"FBEFA8","I":"DCEBF7"},STATUS=[[/^(planned|draft)/i,"EEF1F4"],[/review|ifr|idc/i,"FBEFA8"],[/ifa|approval/i,"F9D3A8"],[/effective|ifc|ifu|accepted|as built/i,"CDEBC8"],[/obsolete|void|supersed|overdue/i,"F4B6B6"]];
 export function dcFill(key,v){v=S(v);if(key==="review_class")return FILL[v[0]]&&/^[ARI] -/.test(v)?FILL[v[0]]:undefined;if(key==="status"){const f=STATUS.find(([re])=>re.test(v));return f&&f[1]}return undefined}
-const infoRows=(obj,intake)=>[[/^Controlled/.test(S(obj.title))?"Company":"Project / client",intake.project||"To be confirmed"],["Location",intake.location||"To be confirmed"],["Register covers",S(obj.purpose_scope)],["Register status","DRAFT. Not approved. For review by a competent person."],["Register revision / date","Rev. ____   Date ____________"]];
+const infoRows=(obj,intake)=>[[/^Controlled/.test(S(obj.title))?"Company":"Project / client",intake.project||"To be confirmed"],["Location",intake.location||"To be confirmed"],["Register covers",S(obj.purpose_scope)],["Register revision / date","Rev. ____   Date ____________"]];
 const ruleRows=obj=>[["Numbering",arr(obj.document_numbering_rule)],["Revisions",arr(obj.revision_scheme)],["Submission dates",arr(obj.submission_rule)],["Approval route",arr(obj.approval_workflow).map((x,i)=>(i+1)+". "+S(x))],["Distribution",arr(obj.distribution_controls)],["Status and return codes",arr(obj.status_definitions)],["Discipline codes",arr(obj.discipline_codes).join("; ")?[arr(obj.discipline_codes).join("; ")]:[]],["Type codes",arr(obj.type_codes).join("; ")?[arr(obj.type_codes).join("; ")]:[]]].filter(r=>r[1].length);
 const openRows=obj=>[["To confirm",[...arr(obj.missing_information),...arr(obj.review_checks)]],["Assumptions",arr(obj.assumptions)],["Based on",arr(obj.references_and_basis)]].filter(r=>r[1].length);
 const sumRows=obj=>{const s=Array.isArray(obj.register_summary)?obj.register_summary:[];if(!s.length)return[];const t=k=>s.reduce((a,x)=>a+(Number(x[k])||0),0);return[...s.map(x=>[S(x.discipline),S(x.total),S(x.for_approval),S(x.for_review),S(x.for_information)]),["Total",String(t("total")),String(t("for_approval")),String(t("for_review")),String(t("for_information"))]]};
@@ -90,7 +90,7 @@ export function wordKit(lib,accent,W=22400){
  const kv=(rows,w1=3000)=>table([w1,W-w1],rows.map(([k,v])=>row([cell(k,w1,{bold:true,fill:"E8EEF5"}),cell(v,W-w1)])));
  const head=(hs,ws)=>new TableRow({tableHeader:true,cantSplit:true,children:hs.map((h,i)=>cell(h,ws[i],{head:true,bold:true,fill:accent,color:"FFFFFF",size:17}))});
  const sign=who=>{const sw=[4400,5200,5200,4400,3200];return table(sw,[head(["","Name","Position","Signature","Date"],sw),...who.map(x=>row([cell(x,sw[0],{bold:true}),...sw.slice(1).map(w=>cell(["",""],w))]))])};
- const doc=(name,description,children)=>new Document({creator:"QHSE Expert",title:name,description,styles:{default:{document:{run:{font:"Arial",size:18}}}},sections:[{properties:{page:{size:{width:16838,height:23811,orientation:PageOrientation.LANDSCAPE},margin:{top:700,right:700,bottom:700,left:700}}},footers:{default:new Footer({children:[new Paragraph({alignment:AlignmentType.RIGHT,children:["Draft for competent-person review. Page ",PageNumber.CURRENT," of ",PageNumber.TOTAL_PAGES].map(x=>new TextRun({size:15,color:"667788",children:[x]}))})]})},children}]});
+ const doc=(name,description,children)=>new Document({creator:"QHSE Expert",title:name,description,styles:{default:{document:{run:{font:"Arial",size:18}}}},sections:[{properties:{page:{size:{width:16838,height:23811,orientation:PageOrientation.LANDSCAPE},margin:{top:700,right:700,bottom:700,left:700}}},footers:{default:new Footer({children:[new Paragraph({alignment:AlignmentType.RIGHT,children:["Page ",PageNumber.CURRENT," of ",PageNumber.TOTAL_PAGES].map(x=>new TextRun({size:15,color:"667788",children:[x]}))})]})},children}]});
  return {W,cell,table,row,H,title,gap,kv,head,sign,doc};
 }
 export function buildDcDocx(lib,obj,intake,accent="1F4E79"){
@@ -108,7 +108,7 @@ export function buildDcDocx(lib,obj,intake,accent="1F4E79"){
  out.push(table(ws,[head(t.cols.map(c=>c[0]),ws),...t.groups.flatMap(g=>[new TableRow({cantSplit:true,children:[cell(g.name+" ("+g.cells.length+")",W,{span:t.cols.length,bold:true,fill:"D5E0EB",keep:true})]}),...g.cells.map(c=>new TableRow({cantSplit:true,children:c.map((v,i)=>cell(v,ws[i],{size:16,fill:dcFill(t.cols[i][1],v)}))}))])]));
  out.push(H(++n+". Open items before issue"));out.push(kv(s.open));
  out.push(H(++n+". Review and sign-off"));out.push(sign(["Prepared by","Checked by","Approved by"]));
- return doc(S(obj.title),"Document control register, draft for review",out);
+ return doc(S(obj.title),"Document control register",out);
 }
 
 // ---- Excel: a working register with filters, status list and frozen header ----

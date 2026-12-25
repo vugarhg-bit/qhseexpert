@@ -32,7 +32,7 @@ function model(obj,intake){
  for(const g of groups)g.cells=g.rows.map(r=>COLS.map(([,k])=>S(r[k])));
  const s=summary(obj),acts=actionRows(obj),i=intake||{};
  return {mode,groups,s,acts,count:rows.length,
-  info:[["Company",i.project||"To be confirmed"],["Site",i.location||"To be confirmed"],["Scope",S(obj.purpose_scope)],["Status","DRAFT. For use by a competent auditor. Not a certification decision."],["Auditors","____________________   Date ____________"]],
+  info:[["Company",i.project||"To be confirmed"],["Site",i.location||"To be confirmed"],["Scope",S(obj.purpose_scope)],["Status","Not a certification decision."],["Auditors","____________________   Date ____________"]],
   basis:[["Criteria",arr(obj.audit_criteria)],["Method",arr(obj.audit_method)],[mode==="audit"?"Grading":"Result scale",arr(obj.grading_guide)],["Transition steps",arr(obj.transition_steps)]].filter(r=>r[1].length),
   plan:(obj.audit_plan||[]).map(p=>[p.day,p.time,p.area,p.auditee,p.topics].map(S)),
   docs:(obj.document_status||[]).map(d=>[d.document,d.step,d.stated,d.due||""].map(S)),
@@ -57,7 +57,7 @@ export function buildAuditDocx(lib,obj,intake,accent="1F4E79"){
  out.push(H(++n+". Action plan"+(m.acts.length?" ("+m.acts.length+" open)":"")));
  const aw=[700,1500,5200,5400,2700,1700,2000,3200];out.push(grid(ACTH,aw,m.acts.length?m.acts.map(actCells):Array.from({length:6},()=>ACTH.map(()=>"\n")),(i,v)=>i===6?auditFill("result",v):undefined));
  out.push(H(++n+". Open items before use"),kv(m.open),H(++n+". Sign-off"),sign(m.mode==="audit"?["Lead auditor","Audited area","Management system manager"]:["Prepared by","Process owner","Top management"]));
- return doc(S(obj.title),"ISO audit working paper, draft for review",out);
+ return doc(S(obj.title),"ISO audit working paper",out);
 }
 export function buildAuditXlsx(ExcelJS,obj,intake){
  const wb=new ExcelJS.Workbook();wb.creator="QHSE Expert";const m=model(obj,intake),opt=RESULTS[m.mode],safe=v=>{v=S(v);return/^[=+@]/.test(v)?"'"+v:v},dt=v=>/^\d{4}-\d{2}-\d{2}$/.test(S(v))?new Date(S(v)+"T00:00:00Z"):S(v);

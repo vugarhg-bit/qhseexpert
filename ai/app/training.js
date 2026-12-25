@@ -67,6 +67,6 @@ export function restoreTraining(root, i) {
   const on = String(i.tm_activities || "").split(/\s*;\s*/);
   root.querySelectorAll("[data-tm-act]").forEach(e => { e.checked = on.includes(e.dataset.tmAct); });
 }
-const NOTE = "Draft matrix. Refresher periods are typical values, not legal limits. Confirm the requirements for your country, client and certificates before approval.";
+const NOTE = "Refresher periods are typical values, not legal limits.";
 export const buildTrainingDocx = (lib, o, accent) => buildLegalDocx(lib, o, accent, NOTE);
 export const buildTrainingPdf = (jsPDF, autoTable, o, accent) => buildLegalPdf(jsPDF, autoTable, o, accent, NOTE);
