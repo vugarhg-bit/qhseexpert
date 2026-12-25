@@ -328,7 +328,18 @@ sahə|ərazi|zona|yer = area
 avadanlı = equipment
 `);
 const VERB = /^(gas test|depressurise|start-up|isolate|prepare|plan|brief|obtain|inspect|check|test|measure|commission|drain|ventilate|set up|dismantle|open|disconnect|connect|install|assemble|lay|replace|repair|clean|abrasive|weld|cut|grind|drill|torque|lift|lower|load|unload|transport|carry|excavate|backfill|compact|clear|remove|hand over|reinstate|close)\b/;
-const AZ_MARK = /[əğışçöü]|(?:^|\s)(?:konveyer|reduktor|asfalt|hasar|bordür|bordur|anbar|obyekt|yanacaq|balon|nasos|boru|qaynaq|yoxla|klapan|kabel|qazma|montaj|hesabat|avadanl|kran|flans|beton|boya|foto|akt)\p{L}*/u;
+const AZ_MARK = /[əğışçöü]|(?:^|\s)(?:konveyer|reduktor|asfalt|hasar|bordür|bordur|anbar|obyekt|yanacaq|balon|nasos|boru|qaynaq|yoxla|klapan|kabel|qazma|montaj|hesabat|avadanl|kran|flans|beton|boya|foto|akt|rezervuar|sistern|silos|bunker|quyu|yuyul)\p{L}*/u;
+// The place and "inside it" decide whether people can suffocate, so they must never be lost in translation,
+// whatever words the rest of the step uses.
+const CONTAINERS = [
+  [/(?<!\p{L})(резервуар|емкост|цистерн)|(?<!\p{L})(rezervuar|sistern)|(?<!\p{L})çən(in|də|i|ə|lər\p{L}*)?(?!\p{L})/u, "tank"],
+  [/(?<!\p{L})колод(ец|ц[аеуы]|цем|цах)(?!\p{L})|(?<!\p{L})quyu/u, "manhole"],
+  [/(?<!\p{L})(силос|бункер|silos|bunker)/u, "silo"],
+  [/(?<!\p{L})(сосуд|кот(ел|ла|ле|лу|лом|лы)(?!\p{L})|qazan(?!c))/u, "vessel"],
+  [/(?<!\p{L})приям[ок]/u, "pit"]
+];
+const INSIDE = /внутри|изнутри|daxilin|daxili(?!\s*ol)|içind|içini|içərisin|içəridə|(?<!\p{L})в (резервуар|емкост|цистерн|колод|сосуд|бункер|силос|котл|приямк)|(rezervuar|çən|sistern|silos|bunker|quyu)\p{L}{0,3}?(da|də)(?!\p{L})/u;
+const HOLDS_PEOPLE = /\b(tank|vessel|manhole|pit|sewer|silo|chamber|boiler)\b/;
 export function english(step) {
   let text = String(step || "").replace(/İ/g, "i").toLowerCase().replace(/ё/g, "е");
   const ru = /[а-я]/.test(text);
@@ -339,10 +350,19 @@ export function english(step) {
     const list = /[а-я]/.test(w) ? RU : ru ? null : AZ, hit = list && list.find(([re]) => re.test(w));
     if (hit) out.push(hit[1]); else if (/^[a-z]+-?\d[a-z0-9-]*$/.test(w)) out.push(w.toUpperCase());
   }
-  if (!out.length) return String(step || "");
+  const original = String(step || "").replace(/İ/g, "i").toLowerCase().replace(/ё/g, "е");
+  const places = CONTAINERS.filter(([re]) => re.test(original)).map(c => c[1]);
+  if (!out.length && !places.length) return String(step || "");
   // Azerbaijani puts the verb last; the matching rules read it first.
   if (!ru && out.length > 1 && VERB.test(out[out.length - 1])) out.unshift(out.pop());
-  return out.join(" ");
+  let said = out.join(" ");
+  for (const p of places) if (!new RegExp("\\b" + p + "\\b").test(said)) said = (said + " " + p).trim();
+  if (HOLDS_PEOPLE.test(said) && !/\bpipe|\bline\b/.test(said)) {
+    // A tank is washed, not flushed: "flush" is the pipe-cleaning operation.
+    said = said.replace(/\bflush\b/g, "wash");
+    if (INSIDE.test(original) && !/\binside\b/.test(said)) said += " inside";
+  }
+  return said;
 }
 // A step that is only paperwork or photographs: the hazards of the work do not belong to it.
 export function isAdminStep(step) {

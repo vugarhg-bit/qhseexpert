@@ -97,8 +97,31 @@ const GUESS_T = [["MST", /method statement|технологическ\p{L}* ка
 const GUESS_D = [["HS", /hse|safety|emergency|permit|ppe|health|first aid|rescue|охран\p{L}* труда|безопасн|аварийн|təhlükəsizlik|əməyin/u], ["EV", /environment|waste|spill|emission|эколог|отход|окружающ|ekoloji|tullantı|ətraf mühit/u], ["QA", /quality|weld|ndt|inspection|\bitp\b|coating|calibration|nonconform|качеств|сварк|сварщик|калибровк|неразруш|keyfiyyət|qaynaq/u], ["FS", /fire|пожар|yanğın/u], ["EL", /electric|cable|switchgear|transformer|earthing|lighting|электр|кабел|подстанц|заземлен|elektrik|kabel/u], ["IN", /instrument|control system|loop|scada|кип(?!\p{L})|автоматик|avtomatika/u], ["PI", /piping|pipe|valve|isometric|трубопровод|арматур|boru/u], ["PS", /process|p&id|hazop|\bpfd\b/], ["ST", /steel|structur|металлоконструкц|конструктив|konstruksiya/u], ["CV", /civil|concrete|foundation|excavation|soil|road|drainage|бетон|фундамент|земляны|грунт|дренаж|beton|bünövrə/u], ["AR", /architect|facade|finish|архитектур|фасад|memarlıq/u], ["HV", /hvac|ventilation|duct|вентиляц|кондиционир|ventilyasiya/u], ["ME", /mechanic|pump|equipment|crane|vessel|tank|насос|оборудован|кран(?!\p{L})|резервуар|nasos|avadanlıq/u], ["CO", /commission|start-up|punch|пуско-?налад|ввод\p{L}* в эксплуатац|işəsalma/u], ["PU", /purchase|supplier|procure|vendor|закупк|поставщик|satınalma|təchizatçı/u], ["CN", /construction|erection|method|scaffold|site|строительств|монтаж|леса(?!\p{L})|tikinti|quraşdırma/u], ["PM", /schedule|progress|organi[sz]ation|meeting|contract|execution|организационн|совещан|layihə idarə/u]];
 const guess = (tbl, t, d) => (tbl.find(([, re]) => re.test(t)) || [d])[0];
 
+// Status and revision as people write them at the end of a row.
+const ROW_STATUS = /^(approved|for approval|issued(?: for \p{L}+)?|draft|in review|under review|for review|for information|planned|superseded|obsolete|cancelled|rejected|closed|ifr|ifa|ifc|ifi|afc|as[- ]built|утвержден\p{L}*|на (?:согласовании|утверждении|проверке)|проект|черновик|выпущен\p{L}*|отменен\p{L}*|təsdiq\p{L}*|layihə|qaralama|baxışda)$/iu;
+const ROW_REV = /^(?:(?:rev(?:ision)?|ред|редакция|reviziya)\.?\s*([A-ZА-Я0-9.]{1,4})|([A-Z]|[PC]\d{1,2}|\d{1,2}))$/iu;
+// Cells separated by commas, semicolons or bars, or "rev B Approved" at the end: taken apart from the end, so a comma inside a title stays.
+function typedRow(line) {
+  let cells = String(line).trim().split(/\s*[,;|]\s*/);
+  const tail = /^(.*?\S)\s+(?:rev(?:ision)?|ред|reviziya)\.?\s*([A-ZА-Я0-9.]{1,4})(?:\s+(\S.*))?$/iu.exec(cells[cells.length - 1]);
+  if (tail && (!tail[3] || ROW_STATUS.test(tail[3]))) cells.splice(-1, 1, tail[1], "rev " + tail[2], ...(tail[3] ? [tail[3]] : []));
+  const isNumber = x => /\d/.test(x) && /[-_/.]/.test(x) && !/\s/.test(x);
+  if (/^\d{1,4}\.?$/.test(cells[0]) && cells.length > 2) cells.shift();
+  const status = cells.length > 1 && ROW_STATUS.test(cells[cells.length - 1]) ? cells.pop() : "";
+  const rm = cells.length > 1 && ROW_REV.exec(cells[cells.length - 1]), revision = rm ? (rm[1] || rm[2]) : "";
+  if (rm) cells.pop();
+  let number = cells.length > 1 && isNumber(cells[0]) ? cells.shift() : "", title = cells.join(", ");
+  if (!number) {
+    const m = title.match(/^([A-ZА-ЯƏÖÜĞŞÇİ0-9]{1,12}(?:[-_/.][A-ZА-ЯƏÖÜĞŞÇİ0-9]{1,12}){1,8})\s*(?:[:–—-]\s*|\s+)(.{3,})$/);
+    if (m && /\d/.test(m[1]) && /\p{L}/u.test(m[1])) [number, title] = [m[1], m[2].trim()];
+  }
+  return { number, title, ...(revision ? { revision } : {}), ...(status ? { status } : {}) };
+}
+// One row per line; "a; b" on one line means two titles, unless the line is a numbered row with its cells.
+export const rowLines = v => String(v ?? "").split(/\n+/).flatMap(l => /^\s*(\d{1,4}\s*;\s*)?\S*\d\S*\s*;/.test(l) ? [l] : l.split(/\s*;\s*/)).map(x => x.trim()).filter(Boolean);
 // One line typed by the client, or a row pasted from Excel: number <tab> title <tab> revision <tab> status.
 export function parseUserRow(line) {
+  if (!String(line).includes("\t")) return typedRow(line);
   const cells = String(line).split("\t").map(x => x.trim());
   if (cells.length >= 3 || (cells.length === 2 && /\d/.test(cells[0]) && !/\s/.test(cells[0]))) {
     if (/^\d{1,4}\.?$/.test(cells[0]) && cells.length > 2) cells.shift();
@@ -106,8 +129,7 @@ export function parseUserRow(line) {
     const [number, title, revision, status] = numbered ? cells : ["", ...cells];
     return /^(document |doc\.? )?(no\.?|number|title)$/i.test(title || "") ? { number: "", title: "" } : { number, title: title || "", ...(revision && revision.length <= 6 ? { revision } : {}), ...(status && status.length <= 40 ? { status } : {}) };
   }
-  const m = String(line).trim().match(/^\s*([A-ZА-ЯƏÖÜĞŞÇİ0-9]{1,12}(?:[-_/.][A-ZА-ЯƏÖÜĞŞÇİ0-9]{1,12}){1,8})\s*(?:[:|,–—-]\s*|\s+)(.{3,})$/);
-  return m && /\d/.test(m[1]) && /\p{L}/u.test(m[1]) ? { number: m[1], title: m[2].trim() } : { number: "", title: String(line).trim() };
+  return typedRow(cells.join(" ").trim());
 }
 const TOK = { PROJECT: "P", PROJ: "P", PRJ: "P", CONTRACT: "P", ORIGINATOR: "O", ORIG: "O", ORG: "O", COMPANY: "O", CONTRACTOR: "O", DISCIPLINE: "D", DISC: "D", DEPARTMENT: "D", DEPT: "D", TYPE: "T", DOCTYPE: "T", DOC: "T", SEQUENCE: "S", SEQ: "S", SERIAL: "S", NUMBER: "S", NUM: "S", NO: "S" };
 // Turns "[PROJECT]-[DISCIPLINE]-[TYPE]-[0001]" (brackets optional) into a formatter; null when the rule is not a readable pattern.
@@ -139,7 +161,7 @@ export function finaliseRegister(doc, intake, lib, kind) {
   const seen = new Set();
   doc.register_rows = rows.filter(r => { const k = norm(r?.document_title); if (!k || seen.has(k)) return false; seen.add(k); return true; });
   const rule = own(intake.document_numbering) ? str(intake.document_numbering) : DC_DEFAULTS[kind].numbering;
-  const pat = numberPattern(rule), given = new Set(list(intake.register_rows).map(x => parseUserRow(x).number).filter(Boolean)), used = new Set(given), seq = {};
+  const pat = numberPattern(rule), given = new Set(rowLines(intake.register_rows).map(x => parseUserRow(x).number).filter(Boolean)), used = new Set(given), seq = {};
   const P = code(intake.project_code, "PRJ"), O = code(intake.originator_code, "ORG");
   const order = Object.keys(D), kept = new Set();
   doc.register_rows.forEach(r => { r._d = codeOf(D, r.discipline, guess(GUESS_D, norm(r.document_title), kind === "company" ? "MS" : "PM")); r._t = codeOf(T, r.document_type, guess(GUESS_T, norm(r.document_title), "DOS")); });
@@ -168,7 +190,7 @@ export function finaliseRegister(doc, intake, lib, kind) {
 export function buildRegister(lib, intake, templateId) {
   const pack = lib.packs[str(intake.library_id)] || null;
   const chosen = list(intake.dc_disciplines).map(x => x.toUpperCase()).filter(x => lib.disciplines[x]);
-  const extra = list(intake.register_rows).map(parseUserRow).filter(r => r.title.length > 2);
+  const extra = rowLines(intake.register_rows).map(parseUserRow).filter(r => r.title.length > 2);
   if (!pack && !chosen.length && !extra.length) return null;
   const kind = pack ? pack.kind : templateId === "DC-02" ? "company" : "project";
   let src = pack ? [...pack.modules.flatMap(m => lib.modules[m]), ...pack.rows] : Object.entries(lib.modules).filter(([k]) => kind === "company" ? k === "gate" : !["gate", "qms", "ohs", "ems", "weld", "coat", "off"].includes(k)).flatMap(([, r]) => r);

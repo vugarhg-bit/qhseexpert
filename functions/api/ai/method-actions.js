@@ -146,7 +146,8 @@ export const ACTIVITIES = [
     "Barrier off the controlled area at the calculated distance, post warning lights and signs and clear everyone out",
     "Monitor the dose rate at the boundary during every exposure and account for the source after it",
     "Survey the area, remove the barriers and record the results and doses"]],
-  ["flush", /\bflush(ing)?\b|\bblow(ing)? (through|down)\b/i, [
+  // Not for a tank or vessel without a pipe: that is cleaning, and "clean" below takes it.
+  ["flush", /^(?!(?=.*\b(tank|vessel|silo|manhole|chamber)\b)(?!.*(\bpip|\blines?\b|\bloop\b)))(?=.*(\bflush(ing)?\b|\bblow(ing)? (through|down)\b))/i, [
     "Agree the flushing medium, pressure, boundary and discharge point and remove sensitive items from the line",
     "Secure hoses with whip checks and barrier off the discharge end",
     "Raise the flow gradually and keep everyone clear of the outlet",

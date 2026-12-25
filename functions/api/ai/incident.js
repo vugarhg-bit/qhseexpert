@@ -29,18 +29,28 @@ const CAUSES = {
   ppe: ["Protective equipment not provided, unsuitable or not used", "Selection, supply and enforcement of protective equipment", "Provide suitable protective equipment and check its use; also examine why the hazard reached the person", "PPE"],
   fatigue: ["Fatigue, stress or time pressure", "Working hours, staffing and schedule pressure", "Review shift length, breaks and programme so that the work can be done without haste", "Administrative"]
 };
+// Words of harm to a person, and words that say there was none (EN, RU, AZ).
+const UNHARMED = /(nobody|no[ -]?one|none) (was |were )?(hurt|injured|harmed)|no (injur\w*|harm to)|without injur\w*|никто не (пострадал|травмирован|ранен)|без (травм|пострадавших)|(травм|пострадавших) (нет|не было)|xəsarət (alan olmayıb|alan yoxdur|yoxdur)|zərər çəkən (olmayıb|yoxdur)|heç kim (zədələnməyib|xəsarət almayıb)/gu;
+const HARMED = /\binjur|\bfractur|\bbroke (his|her|their|a|the)? ?(arm|leg|hand|finger|wrist|ankle|rib|back|foot|toe|nose)|\bbroken (arm|leg|hand|finger|wrist|ankle|rib|foot|bone)|unconscious|\bfaint|hospital|ambulance|first aid|\bburn(t|ed)\b|amputat|\bdied\b|fatal(ly)? injur|felt (ill|unwell|sick|dizzy)|\bbleed|травм|перелом|сломал\p{L}* (себе )?(руку|ногу|палец|ребро)|сознани|госпитал|больниц|скорую|скорая|получил\p{L}* ожог|порезал|ранен|кровотеч|погиб|стало плохо|почувствовал\p{L}* себя плохо|отравил|xəsarət|yaralan|sındı|sınıb|huşunu|xəstəxana|təcili yardım|yanıq|zəhərlən|halı pisləş|özünü pis|həlak/u;
 const pick = (v, map) => str(v, 600).split(/\s*[;,]\s*/).filter(k => Object.hasOwn(map, k));
 
 export function buildIncident({ intake = {} }) {
   const what = str(intake.ir_what, 4000);
   if (what.length < 15) return { code: 200, fail: { status: "needs_clarification", missing_fields: ["ir_what"], questions: [{ field: "ir_what", question: "Please describe what happened in a few sentences." }], message: "Please describe what happened." } };
-  const kind = Object.hasOwn(TYPES, intake.ir_type) ? intake.ir_type : "near_miss", [kindName, evidence] = TYPES[kind];
+  const told = (what + " . " + str(intake.ir_injury, 600)).replace(/İ/g, "i").toLowerCase().replace(/ё/g, "е");
+  const rest = told.replace(UNHARMED, " "), actual0 = str(intake.ir_actual);
+  const unharmed = actual0 === "none" || (rest !== told && !HARMED.test(rest)), harmed = !unharmed && HARMED.test(rest);
+  const chosen = Object.hasOwn(TYPES, intake.ir_type) ? intake.ir_type : "";
+  // A near miss has no injury by definition.
+  const kind = harmed && (!chosen || chosen === "near_miss") ? "injury" : chosen || "near_miss", [kindName, evidence] = TYPES[kind];
   const actual = Object.hasOwn(SEVERITY, intake.ir_actual) ? intake.ir_actual : "", potential = Object.hasOwn(SEVERITY, intake.ir_potential) ? intake.ir_potential : "";
   const worst = Math.max(RANK.indexOf(actual), RANK.indexOf(potential));
   const level = worst >= 3 ? "High: team led by a manager independent of the work, with safety and worker representation" : worst === 2 ? "Medium: supervisor with a safety representative" : worst >= 0 ? "Basic: supervisor, reviewed by the safety representative" : OPEN;
   const where = str(intake.location, 300), when = str(intake.ir_when, 200), people = str(intake.ir_people, 600), injury = str(intake.ir_injury, 600);
   const done = lines(intake.ir_actions), causes = pick(intake.ir_causes, CAUSES);
   const missing = [];
+  if (harmed && kind !== chosen) missing.push("The description mentions harm to a person, so the event is recorded as \"Injury or ill health\". If nobody was hurt, say so and generate the report again");
+  else if (!chosen) missing.push("Type of event: confirm it, none was chosen");
   if (!when) missing.push("Date and time of the event");
   if (!where) missing.push("Exact place of the event");
   if (!people) missing.push("People involved and witnesses");
@@ -62,7 +72,7 @@ export function buildIncident({ intake = {} }) {
     report_number: str(intake.document_no, 80) || "To be allocated",
     project: str(intake.project, 200) || OPEN,
     classification: [{ type_of_event: kindName, actual_severity: SEVERITY[actual] || OPEN, potential_severity: SEVERITY[potential] || OPEN, investigation_level: level }],
-    facts: [{ date_and_time: when || OPEN, place: where || OPEN, people_involved: people || OPEN, injury_or_damage: injury || (kind === "near_miss" ? "None reported" : OPEN) }],
+    facts: [{ date_and_time: when || OPEN, place: where || OPEN, people_involved: people || OPEN, injury_or_damage: injury || (unharmed && kind === "near_miss" ? "None reported" : OPEN) }],
     what_happened: what,
     immediate_actions: done.length ? done : ["To be confirmed: the work was stopped and the area made safe and barriered", "To be confirmed: people were checked and first aid given where needed", "To be confirmed: the scene and evidence were preserved and the event was reported"],
     timeline: [{ time: when || "", event: "Work before the event: task, permit, people and conditions" }, { time: "", event: "The event" }, { time: "", event: "Response, first aid and making the area safe" }, { time: "", event: "Reporting and preservation of evidence" }],

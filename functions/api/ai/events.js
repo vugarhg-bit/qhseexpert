@@ -29,7 +29,7 @@ const EVENTS = [
   ["back (pain|injur|strain)|strain(ed)?\\b|sprain|while (lifting|carrying) (by hand|a )|manual handling",
     ["Load too heavy or awkward for the way it was moved", "No mechanical aid available or used", "Task repeated or rushed without breaks"],
     [["Remove the need to carry by delivering to the point of use", "Elimination"], ["Provide trolleys, hoists or vacuum lifters for the load", "Engineering"], ["Assess the handling task and set two-person lifts and rotation", "Administrative"]]],
-  ["(object|board|tool|bolt|material|load|item|brick|pipe)s? (fell|dropped|fall)|dropped object|fell from (the )?(scaffold|roof|height|platform|crane)",
+  ["(object|board|tool|bolt|material|load|item|brick|pipe)s? (fell|dropped|fall)|dropped object|(?<!\\b(worker|man|woman|person|operator|employee|technician|welder|painter|scaffolder|fitter|he|she|they) )fell from (the )?(scaffold|roof|height|platform|crane)",
     ["Items at height not secured, tethered or contained", "Toe boards, brick guards or debris netting missing or incomplete", "Area below not barriered while work was going on above"],
     [["Fit toe boards, brick guards or netting and tether tools used at height", "Engineering"], ["Barrier the drop zone below before work at height starts and keep people out", "Engineering"], ["Add securing of loose items to the daily scaffold and housekeeping inspection", "Administrative"]]],
   ["(fell|fall) (from|off|through|into)|fall from height",
@@ -59,4 +59,18 @@ const EVENTS = [
 ];
 const WORDS = EVENTS.map(([words, causes, actions]) => ({ re: new RegExp("\\b(?:" + words + ")", "i"), causes, actions }));
 
-export const eventFor = text => WORDS.find(x => x.re.test(String(text || ""))) || null;
+// Russian and Azerbaijani words of an event, added as the English words the table above reads.
+const SAID = [
+  [/(?<!\p{L})(пар(ов|ами|ы)(?!\p{L})|растворител|пыл[ьи])|buxar|həlledici|(?<!\p{L})toz/u, "fume"],
+  [/сознани|удушь|задохнул|huşunu|boğul/u, "unconscious"],
+  [/(упал|сорвал)\p{L}* (с|со) |падени\p{L}* с высот|(dan|dən) yıxıl|hündürlükdən/u, "fall from height"],
+  [/пожар|загорел|возгоран|yanğın|alışdı/u, "fire"], [/ожог|обжег|yanıq/u, "burn"],
+  [/удар\p{L}* током|электротравм|cərəyan vur|elektrik vur/u, "electric shock"],
+  [/поскольз|споткнул|sürüşdü|büdrə/u, "slip"], [/разлив|утечк|sızma|dağıldı/u, "spill"],
+  [/машин|грузовик|погрузчик|самосвал|avtomobil|yük maşın|yükləyici/u, "vehicle"], [/(?<!\p{L})кран|строп|kran|sapan/u, "crane"]
+];
+export const eventFor = text => {
+  const t = String(text || ""), low = t.replace(/İ/g, "i").toLowerCase().replace(/ё/g, "е");
+  const all = t + " " + SAID.filter(([re]) => re.test(low)).map(x => x[1]).join(" ");
+  return WORDS.find(x => x.re.test(all)) || null;
+};
