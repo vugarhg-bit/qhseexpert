@@ -21,7 +21,7 @@
    "title": "Visual Weld Inspection Basics",
    "sub": "Before, during and after welding: what to check, how to judge it and how to record it",
    "meta": "QHSE Expert · Course QE-VWI-01",
-   "notes": "You study this course on your own. It shows what to check before, during and after welding with your eyes and simple gauges. Read the explanation under each slide.\n\nIt does not certify you as an inspector. A 20-question exam comes at the end."
+   "notes": "You study this course on your own. It shows what to check before, during and after welding, how to recognise imperfections and how to record results. Read the explanation under each slide.\n\nIt does not certify you as a visual testing inspector. A 20-question test comes at the end."
   },
   {
    "id": "objectives",
@@ -34,7 +34,7 @@
     "Recognise common weld imperfections and their usual causes",
     "Record results, raise NCRs and control repairs"
    ],
-   "notes": "After the course you should be able to check documents and fit-up, watch the welding, recognise common imperfections and report them."
+   "notes": "After the course you should know the inspector's role, the main documents and standards, the three stages of checking and the common imperfections."
   },
   {
    "id": "agenda",
@@ -77,21 +77,21 @@
      "30 min"
     ]
    ],
-   "notes": "The course follows a weld: documents, preparation, welding, the finished surface and acceptance."
+   "notes": "The course follows the job: documents first, then before, during and after welding, then acceptance, records and repair."
   },
   {
    "id": "p1",
    "layout": "divider",
    "title": "Part 1 — The inspector, the standards and the documents",
    "num": "01",
-   "notes": "This part explains your role and the papers you need."
+   "notes": "Know the rules before you look at a weld."
   },
   {
    "id": "why-vt",
    "layout": "statement",
    "title": "Welding is a special process: its quality cannot be fully checked in the finished product",
    "sub": "That is why control of the process, the people and the materials matters as much as the final look of the weld.",
-   "notes": "You cannot see inside a finished weld with your eyes, so control happens during the process."
+   "notes": "Looking at a finished weld cannot show everything inside it. So you control joint, procedure, welder and materials all the way."
   },
   {
    "id": "role",
@@ -115,7 +115,7 @@
      "Raise a nonconformity when requirements are not met"
     ]
    ],
-   "notes": "The inspector verifies against requirements and records. They do not redesign the joint or change the procedure."
+   "notes": "The inspector verifies, witnesses, records and reports. The inspector does not change the requirements."
   },
   {
    "id": "standards",
@@ -155,7 +155,7 @@
      "Execution of steel structures (where it applies)"
     ]
    ],
-   "notes": "Different standards cover quality system, imperfections and testing. The project specification names them."
+   "notes": "Each standard answers a different question: how to manage welding quality, how to look, how to name defects and what size is allowed."
   },
   {
    "id": "welding-docs",
@@ -191,7 +191,7 @@
      "Which inspections are done, when and by whom"
     ]
    ],
-   "notes": "The procedure says how to weld, the welder approval who may, certificates what material."
+   "notes": "Ask for these before welding starts. A missing or expired one means stop."
   },
   {
    "id": "coordination",
@@ -215,7 +215,7 @@
      "Qualified for the method used (ISO 9712 or client rule)"
     ]
    ],
-   "notes": "The welding coordinator is responsible for welding; the inspector verifies."
+   "notes": "Coordination, welding, inspection and testing are different jobs. Know whom to call for each."
   },
   {
    "id": "competence",
@@ -228,7 +228,7 @@
     "Understands welding processes and typical imperfections",
     "Is trained to use gauges and to report clearly"
    ],
-   "notes": "You need knowledge, good vision and practice. Some contracts require certified personnel."
+   "notes": "Good eyes, knowledge of the criteria and the required qualification matter. An untrained eye misses small defects."
   },
   {
    "id": "tools",
@@ -252,14 +252,14 @@
      "Marker, camera, weld map and report forms"
     ]
    ],
-   "notes": "Gauges, light, mirror and marker are enough for much of the work."
+   "notes": "A few gauges and a good light do most of the work. Keep gauges in good condition."
   },
   {
    "id": "conditions",
    "layout": "statement",
    "title": "Visual testing conditions: at least 350 lx at the surface, 500 lx recommended",
    "sub": "For direct inspection the eye should be within 600 mm of the surface and at an angle not less than 30°. Use mirrors, borescopes or cameras when access is limited.",
-   "notes": "Without good light and close view, fine defects are missed."
+   "notes": "Poor light hides cracks. Bring a lamp, get close enough and look at an angle that shows shadows."
   },
   {
    "id": "check1",
@@ -267,14 +267,14 @@
    "title": "Knowledge check — Part 1",
    "q": "Which document proves that the welding procedure was qualified by testing?",
    "a": "The WPQR (welding procedure qualification record). The WPS is the working instruction based on it.",
-   "notes": "The welding procedure qualification record supports the procedure specification."
+   "notes": "The WPQR proves the procedure was qualified by testing; the WPS is what the welder follows."
   },
   {
    "id": "p2",
    "layout": "divider",
    "title": "Part 2 — Checks before welding",
    "num": "02",
-   "notes": "Most defects are prevented before the arc."
+   "notes": "Most defects start before the arc: in documents, material, preparation or weather."
   },
   {
    "id": "before-steps",
@@ -298,7 +298,7 @@
      "Preheat, consumables and weather protection are in place"
     ]
    ],
-   "notes": "Work from documents to the joint to the welder."
+   "notes": "Follow the sequence so nothing is missed. It is far cheaper to fix fit-up now than a finished weld."
   },
   {
    "id": "material",
@@ -322,7 +322,7 @@
      "Material marks are transferred when cutting, if required"
     ]
    ],
-   "notes": "Check grade and heat against the certificate and look for damage."
+   "notes": "Match grade and marking to the certificate and look for damage near the joint. Unknown material is not welded."
   },
   {
    "id": "prep",
@@ -335,7 +335,7 @@
     "Weld start and stop areas are accessible",
     "Back gouging or backing is prepared where the WPS needs it"
    ],
-   "notes": "The joint must match the procedure: angle, face, gap and clean edges."
+   "notes": "A clean, correct bevel and gap make sound fusion possible. Paint, oil and water make pores."
   },
   {
    "id": "fitup",
@@ -359,7 +359,7 @@
      "Fixtures, sequence and tacks control movement"
     ]
    ],
-   "notes": "Too wide or narrow a gap and misalignment lead to defects."
+   "notes": "Check gap and offset against the allowed values. Cracked or poor tacks become part of the weld."
   },
   {
    "id": "welder",
@@ -383,7 +383,7 @@
      "Each welder has a personal stamp or ID for traceability"
     ]
    ],
-   "notes": "An approval covers a range. Check that this job is within it."
+   "notes": "The welder's approval must cover this process, material, thickness and position, and still be valid."
   },
   {
    "id": "consumables",
@@ -396,7 +396,7 @@
     "Wire and gas are suitable for the process and material",
     "Return unused and damaged consumables as instructed"
    ],
-   "notes": "Wrong or damp consumables cause cracks and pores."
+   "notes": "Damp electrodes add hydrogen and cause cracks. Store them dry and match the type to the WPS."
   },
   {
    "id": "preheat",
@@ -420,7 +420,7 @@
      "The welder can reach and see the joint in a safe position"
     ]
    ],
-   "notes": "Preheat slows cooling where needed. Measure it as instructed."
+   "notes": "Preheat slows cooling in some steels. Wind and rain disturb gas and temperature."
   },
   {
    "id": "check2",
@@ -428,14 +428,14 @@
    "title": "Knowledge check — Part 2",
    "q": "You find paint and moisture at the joint just before welding starts. What do you do?",
    "a": "Stop the work (hold point), have the joint cleaned and dried, then allow welding. Contamination can cause porosity and cracks.",
-   "notes": "Stop, clean and dry the joint before welding. Paint and water cause porosity."
+   "notes": "Hold the work until the joint is clean and dry. Welding over it hides the problem."
   },
   {
    "id": "p3",
    "layout": "divider",
    "title": "Part 3 — Checks during welding",
    "num": "03",
-   "notes": "Now watch the welding itself."
+   "notes": "During welding you can still correct; afterwards you can only repair."
   },
   {
    "id": "during",
@@ -459,7 +459,7 @@
      "Slag and spatter removed between runs"
     ]
    ],
-   "notes": "Check that current, voltage, speed and temperature stay within the procedure."
+   "notes": "Watch that settings, sequence and temperature between passes follow the WPS."
   },
   {
    "id": "root",
@@ -472,7 +472,7 @@
     "Do not cover a defective root run: stop and call the inspector",
     "Record the root inspection when it is a hold point"
    ],
-   "notes": "A faulty root is hidden by later passes, so look now."
+   "notes": "The first run is soon covered. Look at it, grind out defects and record."
   },
   {
    "id": "interpass",
@@ -496,7 +496,7 @@
      "Check interpass temperature before the next pass"
     ]
    ],
-   "notes": "Clean and look between passes. Slag left in becomes an inclusion."
+   "notes": "Clean, inspect, repair and measure temperature between runs. Slag left now becomes an inclusion."
   },
   {
    "id": "tack-seq",
@@ -520,7 +520,7 @@
      "Sound metal reached before welding the second side"
     ]
    ],
-   "notes": "Tacks and sequence control fit and distortion."
+   "notes": "Tacks and order of welding affect cracking and distortion. Follow the planned sequence."
   },
   {
    "id": "deviations",
@@ -533,7 +533,7 @@
     "Raise a nonconformity if requirements were not met",
     "Do not allow welding to continue until the cause is corrected"
    ],
-   "notes": "Stop politely, explain and check what has already been welded."
+   "notes": "If the procedure is not followed, stop, record and tell the coordinator. Decide about the part already welded."
   },
   {
    "id": "record-during",
@@ -569,7 +569,7 @@
      "Signed and dated"
     ]
    ],
-   "notes": "Record joint, welder, procedure and observations at the time."
+   "notes": "Records link each joint to welder, procedure and consumable. Without them nobody can trace a problem."
   },
   {
    "id": "check3",
@@ -577,14 +577,14 @@
    "title": "Knowledge check — Part 3",
    "q": "Why is the root pass often a hold point?",
    "a": "Because once the joint is closed up, a defective root can no longer be seen or easily repaired.",
-   "notes": "Later passes cover it, so it cannot be inspected afterwards."
+   "notes": "Because it is covered later and cannot then be seen or easily repaired."
   },
   {
    "id": "p4",
    "layout": "divider",
    "title": "Part 4 — The finished weld: imperfections and causes",
    "num": "04",
-   "notes": "This part teaches the imperfections."
+   "notes": "Now learn the faces of the common imperfections."
   },
   {
    "id": "after-steps",
@@ -608,7 +608,7 @@
      "Mark defects clearly and record the results"
     ]
    ],
-   "notes": "Clean, light, look, measure and record."
+   "notes": "Clean first, then look along both toes and measure. Do not judge a dirty weld."
   },
   {
    "id": "groups",
@@ -644,7 +644,7 @@
      "Arc strike, spatter"
     ]
    ],
-   "notes": "ISO 6520-1 groups imperfections so that everyone uses the same names."
+   "notes": "Grouping gives a shared language. Use the code or name consistently in reports."
   },
   {
    "id": "cracks",
@@ -668,7 +668,7 @@
      "Cracks are not permitted at levels B, C or D of ISO 5817"
     ]
    ],
-   "notes": "Cracks can grow under load. They are not accepted."
+   "notes": "A crack can grow under load and break a structure. It is the most serious finding."
   },
   {
    "id": "porosity",
@@ -692,7 +692,7 @@
      "Clean joint, dry consumables, shelter from draughts, good cleaning"
     ]
    ],
-   "notes": "Gas or slag trapped in metal, often from contamination or technique."
+   "notes": "Pores come from gas trapped in the metal; slag is trapped waste. Cleanliness and dry consumables prevent most."
   },
   {
    "id": "fusion",
@@ -716,7 +716,7 @@
      "They reduce strength and can start fatigue cracks"
     ]
    ],
-   "notes": "Metal lies against metal without bonding. Surface signs may be slight, so watch preparation and technique."
+   "notes": "The weld may look fine yet not be joined inside. Poor technique and low heat are typical causes and testing may be needed."
   },
   {
    "id": "shape",
@@ -740,7 +740,7 @@
      "Edges offset; poor fit-up or clamping"
     ]
    ],
-   "notes": "Undercut weakens the toe; excess metal and overlap create notches."
+   "notes": "Undercut thins the parent metal; overlap hides unfused metal; too much cap concentrates stress."
   },
   {
    "id": "fillet",
@@ -764,7 +764,7 @@
      "No cracks at the ends or craters; craters filled"
     ]
    ],
-   "notes": "Measure leg and throat with a gauge against the drawing size."
+   "notes": "Measure size with a gauge, look at the toes and check length and position against the drawing."
   },
   {
    "id": "other",
@@ -788,7 +788,7 @@
      "Weld and welder identification as specified"
     ]
    ],
-   "notes": "Arc strikes and spatter are not harmless on sensitive steels."
+   "notes": "Arc strikes and spatter are not harmless. Report them and follow the specification."
   },
   {
    "id": "check4",
@@ -796,14 +796,14 @@
    "title": "Knowledge check — Part 4",
    "q": "Which imperfection is not accepted at any quality level of ISO 5817?",
    "a": "Cracks. All quality levels (B, C and D) of ISO 5817 do not allow cracks.",
-   "notes": "Cracks."
+   "notes": "Cracks, at every quality level."
   },
   {
    "id": "p5",
    "layout": "divider",
    "title": "Part 5 — Acceptance, records, repairs and NDT",
    "num": "05",
-   "notes": "Finally judge, record and follow up."
+   "notes": "Deciding and recording are what make inspection useful."
   },
   {
    "id": "levels",
@@ -827,7 +827,7 @@
      "The design or specification states the level; the inspector does not choose"
     ]
    ],
-   "notes": "Level B is the strictest, D the most tolerant. The specification chooses."
+   "notes": "The designer chooses the level. B is strictest. Never change it to make a weld pass."
   },
   {
    "id": "accept",
@@ -851,7 +851,7 @@
      "Accept, repair or refer to the engineer; record the decision"
     ]
    ],
-   "notes": "Identify, measure, compare and decide. Do not judge by appearance alone."
+   "notes": "Find, measure, compare with the limit and decide. Refer unclear cases to the engineer."
   },
   {
    "id": "report",
@@ -887,7 +887,7 @@
      "Closes the loop"
     ]
    ],
-   "notes": "The report links the result to one weld, a stage, a criterion and a person."
+   "notes": "A report should let another person find the weld and understand the decision."
   },
   {
    "id": "ncr",
@@ -911,7 +911,7 @@
      "Inspect the repair by the same methods and record the result"
     ]
    ],
-   "notes": "Mark, record, repair by approved method and inspect again."
+   "notes": "Mark, report, repair by an approved method and re-inspect. Never repair quietly."
   },
   {
    "id": "ndt",
@@ -943,7 +943,7 @@
      "First method; always done before other NDT"
     ]
    ],
-   "notes": "Where surface viewing is not enough, other tests are ordered."
+   "notes": "Visual testing sees only the surface. Other methods find surface cracks or internal defects when required."
   },
   {
    "id": "itp",
@@ -967,12 +967,12 @@
      "Final documentation supports the dossier handed to the customer"
     ]
    ],
-   "notes": "The plan says when you must be there."
+   "notes": "Hold and witness points set the order. Do not pass a hold point without release."
   },
   {
    "id": "deep-1",
    "title": "Why looking early pays off",
-   "notes": "Errors are cheapest before welding.",
+   "notes": "Early looking saves cost: fit-up and root problems become hidden later.",
    "layout": "cards",
    "cards": [
     [
@@ -996,7 +996,7 @@
   {
    "id": "deep-2",
    "title": "Practice case 1: wet joint (illustrative)",
-   "notes": "Rain left moisture in the joint, and pores followed. Protect and dry before welding.",
+   "notes": "This illustrative joint shows how rain and damp consumables produce porosity.",
    "layout": "table",
    "head": [
     "Point",
@@ -1024,7 +1024,7 @@
   {
    "id": "deep-3",
    "title": "Practice case 2: oversize cap (illustrative)",
-   "notes": "A high cap is not extra strength; it creates a sharp change at the toe. Judge by the limits.",
+   "notes": "A high cap is not \"extra strength\"; it can raise stress at the toe. Compare with the limit.",
    "layout": "table",
    "head": [
     "Point",
@@ -1052,7 +1052,7 @@
   {
    "id": "deep-4",
    "title": "Filled example: visual inspection report",
-   "notes": "The filled report shows what a complete record looks like.",
+   "notes": "The example shows weld, stage, criteria, finding and decision.",
    "layout": "table",
    "head": [
     "Field",
@@ -1084,7 +1084,7 @@
   {
    "id": "deep-5",
    "title": "References and further reading",
-   "notes": "ISO 17637 and ISO 5817 are the core references.",
+   "notes": "Use the edition your contract names.",
    "layout": "bullets",
    "items": [
     "ISO 17637:2016, Visual testing of fusion-welded joints",
@@ -1109,21 +1109,21 @@
     "Repair only to an approved procedure",
     "Ask when unsure; do not guess"
    ],
-   "notes": "Read each rule and picture a weld you inspected."
+   "notes": "Ten rules to read before your next inspection."
   },
   {
    "id": "summary",
    "layout": "statement",
    "title": "A good weld starts before the arc is struck",
    "sub": "Prepared joints, approved procedures and qualified welders prevent most defects. Inspection confirms it, and records prove it.",
-   "notes": "A good weld starts with preparation, procedure and a qualified welder."
+   "notes": "Prepare well, control the process, look properly, measure and record."
   },
   {
    "id": "end",
    "layout": "end",
    "title": "Thank you",
    "sub": "Open the Exam tab to take the 20-question test. You need 80% to pass.",
-   "notes": "Open the \"Exam\" tab: 20 questions, 80% to pass."
+   "notes": "Open the \"Exam\" tab when you are ready. You need 80 percent to pass."
   }
  ]
 }
