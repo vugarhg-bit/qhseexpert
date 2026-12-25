@@ -15,7 +15,7 @@ input[readonly]{background:#F3F6F9;color:#4A5868}
 button{font:700 17px Inter,sans-serif;border:0;border-radius:8px;padding:13px 22px;background:#22B38F;color:#fff;cursor:pointer;margin-top:20px;width:100%}
 button[disabled]{opacity:.6}
 .chk{display:flex;gap:10px;align-items:flex-start;margin-top:16px;font-size:14px;color:#4A5868}.chk input{width:auto;margin-top:5px}
-.muted{color:#4A5868;font-size:14px}.err{color:#d64545;margin-top:12px}
+@media(max-width:900px){header .qs{flex-wrap:wrap}header .qs a{min-width:0}}.muted{color:#4A5868;font-size:14px}.err{color:#d64545;margin-top:12px}
 </style><style id="qn-fit">@media(max-width:900px){header .qn{box-sizing:border-box;max-width:100%}}</style><style id="qnav-css">
 header .w{position:relative;max-width:1500px!important;gap:12px!important}header .qn a{font-size:13.5px!important;padding:8px 4px!important}header .langs a{padding:10px 5px!important}
 header .qn,header .qa,header .qs{display:flex;align-items:center;gap:18px}header .qn{order:10;flex:0 0 100%;flex-wrap:wrap}header .qn .qt{display:inline-flex;flex-direction:column;line-height:1.15}header .qn .qt small{font-size:11px;font-weight:600;color:#FF9363;line-height:1.2}
@@ -34,33 +34,56 @@ header .qm .qd a.mo{display:none}
 </style><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon-96.png"><link rel="apple-touch-icon" href="/assets/apple-touch-icon.png"><style id="qbrand">.qtl+b::before{display:none!important}</style></head><body>
 <header><a class="qhome" href="/" title="Home" aria-label="Home"><img class="qlogo" src="/assets/brand/qhse-expert-badge.svg" alt="" width="34" height="34"><b>QHSE Expert</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5h13V10"/><path d="M10 19.5v-5h4v5"/></svg></a><span class="qn"><span class="qa"><a href="/services/">Services</a><a href="/#kits">ISO Document Packages</a><a href="/#training">Online Training & Certification</a><a href="https://app.qhseexpert.com">QHSE Platform</a></span><span class="qs"><a href="/#jobs">HSE Jobs</a><a class="qt" href="/#safetoon"><span>SafeToon</span><small>HSE animations</small></a><a href="/portal/">Client portal</a></span></span><details class="qm"><summary aria-label="Menu"><i></i><i></i><i></i></summary><div class="qd"><a href="/#contact">Contact</a><a href="/guides/">Guides</a><a href="/#kits">Template kits</a><a href="/#about">About</a></div></details></header>
 <main><div class="box">
-<h1>Get your certificate</h1>
+<h1 data-t="h1">Get your certificate</h1>
 <p id="intro">Loading…</p>
 <form id="f" hidden>
-<label>Course</label><input id="course" readonly>
-<label>Certificate number</label><input id="id" readonly>
-<label>Result</label><input id="res" readonly>
-<label for="name">Name on the certificate</label><input id="name" required minlength="3" autocomplete="name">
-<label for="comp">Company (optional)</label><input id="comp" autocomplete="organization">
+<label data-t="course">Course</label><input id="course" readonly>
+<label data-t="num">Certificate number</label><input id="id" readonly>
+<label data-t="res">Result</label><input id="res" readonly>
+<label for="name" data-t="name">Name on the certificate</label><input id="name" required minlength="3" autocomplete="name">
+<label for="comp" data-t="comp">Company (optional)</label><input id="comp" autocomplete="organization">
 <label>E-mail</label><input id="mail" readonly>
-<div class="chk"><input type="checkbox" id="terms" required><span>I accept the <a href="/terms/training/" target="_blank" rel="noopener">Training Terms</a>. The certificate is a Certificate of Completion, not an accredited or regulatory qualification.</span></div>
+<div class="chk"><input type="checkbox" id="terms" required><span data-t="terms">I accept the <a href="/terms/training/" target="_blank" rel="noopener">Training Terms</a>. The certificate is a Certificate of Completion, not an accredited or regulatory qualification.</span></div>
 <button id="pay" type="submit">Pay $20 and get my certificate</button>
 <div class="err" id="err" hidden></div>
 </form>
-<p class="muted" style="margin-top:20px">Secure card payment by Polar. After payment you return to this site and can print or save the official certificate as a PDF. Questions: info@qhseexpert.com</p>
+<p class="muted" style="margin-top:20px" data-t="foot">Secure card payment by Polar. After payment you return to this site and can print or save the official certificate as a PDF. Questions: info@qhseexpert.com</p>
 </div></main>
 <script>
 const API = "https://qhse-certs.vugarhg.workers.dev";
 const T = {"QE-IAS-01": "Internal Auditor: Professional Level (ISO 45001)", "QE-IAP-01": "Internal Auditor: Professional Level (ISO 9001:2026)", "QE-IAE-01": "Internal Auditor: Professional Level (ISO 14001)", "QE-VWI-01": "Visual Weld Inspection Basics", "QE-SUP-01": "Supplier Evaluation and Control", "QE-RBT-01": "Risk and Quality Objectives", "QE-NDT-01": "NDT Methods Awareness for QA/QC", "QE-MRV-01": "Management Review and KPIs", "QE-MRI-01": "Material Receiving and Traceability", "QE-JSA-01": "Job Safety Analysis (JSA)", "QE-ISO-01": "ISO 9001:2015 Awareness", "QE-QMS-01": "ISO 9001:2026 Awareness", "QE-FPC-01": "EN 1090 Classes and FPC", "QE-DOC-01": "Document and Record Control", "QE-CPI-01": "Coating Inspection Basics", "QE-BOL-01": "Bolted Connections Inspection", "QE-MAN-01": "Manual Handling", "QE-ITP-01": "Inspection and Test Plans (ITP)", "QE-INA-01": "Internal Audit Basics (ISO 19011)", "QE-GHS-01": "Hazardous Substances: GHS, SDS and COSHH", "QE-DRO-01": "Dropped Objects Prevention", "QE-CAL-01": "Calibration and Control of Measuring Equipment", "QE-PTW-01": "Permit to Work", "QE-NCR-01": "Nonconformance Reports (NCR) and CAPA", "QE-LOTO-01": "Electrical Safety and Lockout/Tagout (LOTO)", "QE-LFT-01": "Lifting Operations and Rigging", "QE-IIRCA-01": "Incident Investigation and Root Cause Analysis", "QE-HSA-01": "H2S Awareness", "QE-HOT-01": "Hot Work and Fire Prevention", "QE-HIRA-01": "Hazard Identification and Risk Assessment", "QE-EXC-01": "Excavation and Trenching", "QE-CSE-01": "Confined Space Entry", "QE-WAH-01": "Work at Height Safety"};
 const PRO = ["QE-IAS-01", "QE-IAP-01", "QE-IAE-01"];
 const q = new URLSearchParams(location.search);
+// The page follows the language of the course; the certificate itself is always in English.
+const LANG = ["ru", "az"].includes(q.get("lang")) ? q.get("lang") : "en";
+const L = {
+  en: { invalid: "This link is not valid. Please write to info@qhseexpert.com.", intro: (fee, pro) => `You passed the exam. Check the details below and pay $${fee} to receive your official, verifiable certificate${pro ? ", the course manual and the presentation" : ""}.`, pay: fee => `Pay $${fee} and get my certificate`, opening: "Opening payment…", unavailable: "payment unavailable", network: "network error", failed: m => `Payment could not be started: ${m}. Please try again or write to info@qhseexpert.com.` },
+  ru: { h1: "Получить сертификат", title: "Получить сертификат | QHSE Expert", course: "Курс", num: "Номер сертификата", res: "Результат", name: "Имя в сертификате (лучше латиницей)", comp: "Компания (необязательно)",
+    terms: 'Я принимаю <a href="/terms/training/#ru" target="_blank" rel="noopener">Условия обучения</a>. Это Certificate of Completion (сертификат о прохождении курса), а не аккредитованная или регуляторная квалификация. Сертификат выдаётся на английском языке.',
+    foot: "Безопасная оплата картой через Polar. После оплаты вы вернётесь на сайт и сможете распечатать официальный сертификат или сохранить его в PDF. Вопросы: info@qhseexpert.com",
+    invalid: "Эта ссылка недействительна. Напишите на info@qhseexpert.com.", intro: (fee, pro) => `Вы сдали экзамен. Проверьте данные и оплатите $${fee}, чтобы получить официальный проверяемый сертификат${pro ? ", пособие и презентацию курса" : ""}. Сертификат выдаётся на английском языке.`, pay: fee => `Оплатить $${fee} и получить сертификат`, opening: "Открываем оплату…", unavailable: "оплата недоступна", network: "ошибка сети", failed: m => `Не удалось начать оплату: ${m}. Попробуйте ещё раз или напишите на info@qhseexpert.com.`,
+    nav: ["Услуги", "Пакеты документов ISO", "Онлайн-обучение и сертификация", "QHSE-платформа", "Вакансии", "SafeToon", "Кабинет клиента", "Контакты", "Статьи", "Комплекты шаблонов", "О нас"] },
+  az: { h1: "Sertifikatınızı alın", title: "Sertifikatınızı alın | QHSE Expert", course: "Kurs", num: "Sertifikatın nömrəsi", res: "Nəticə", name: "Sertifikatdakı ad", comp: "Şirkət (məcburi deyil)",
+    terms: '<a href="/terms/training/#az" target="_blank" rel="noopener">Təlim şərtləri</a> ilə razıyam. Bu, Certificate of Completion (kursun başa çatdırılması sertifikatı) sənədidir, akkreditasiya olunmuş və ya tənzimləyici ixtisas deyil. Sertifikat ingilis dilində verilir.',
+    foot: "Polar vasitəsilə təhlükəsiz kart ödənişi. Ödənişdən sonra sayta qayıdırsınız və rəsmi sertifikatı çap edə və ya PDF kimi saxlaya bilərsiniz. Suallar: info@qhseexpert.com",
+    invalid: "Bu keçid etibarlı deyil. info@qhseexpert.com ünvanına yazın.", intro: (fee, pro) => `İmtahandan keçdiniz. Aşağıdakı məlumatları yoxlayın və yoxlanıla bilən rəsmi sertifikat${pro ? ", kurs vəsaiti və təqdimat" : ""} almaq üçün $${fee} ödəyin. Sertifikat ingilis dilində verilir.`, pay: fee => `$${fee} ödə və sertifikatı al`, opening: "Ödəniş açılır…", unavailable: "ödəniş əlçatan deyil", network: "şəbəkə xətası", failed: m => `Ödənişə başlamaq mümkün olmadı: ${m}. Yenidən cəhd edin və ya info@qhseexpert.com ünvanına yazın.`,
+    nav: ["Xidmətlər", "ISO sənəd paketləri", "Onlayn təlim və sertifikasiya", "QHSE Platforma", "Vakansiyalar", "SafeToon", "Müştəri kabineti", "Əlaqə", "Bələdçilər", "Şablon dəstləri", "Haqqımızda"] },
+}[LANG];
+if (LANG !== "en") {
+  document.documentElement.lang = LANG; document.title = L.title;
+  document.querySelectorAll("[data-t]").forEach(el => el.innerHTML = L[el.dataset.t]);
+  const links = [...document.querySelectorAll("header .qn a, header .qd a")];
+  links.forEach((a, i) => { const t = a.querySelector("span") || a; if (L.nav[i]) t.textContent = L.nav[i]; });
+  const small = document.querySelector("header .qt small"); if (small) small.textContent = LANG === "ru" ? "анимация по HSE" : "SƏTƏM animasiyası";
+  document.querySelectorAll('header a[href^="/"]').forEach(a => { const h = a.getAttribute("href"); if (/^\/($|#|services\/|guides\/)/.test(h)) a.setAttribute("href", "/" + LANG + h); });
+}
 const id = (q.get("id")||"").toUpperCase(), m = id.match(/^(QE-[A-Z]+)-(\d{4})(\d{2})(\d{2})-[A-Z0-9]{4}$/);
 const code = m ? m[1] + "-01" : "", FEE = PRO.includes(code) ? 88 : 20, date = m ? m[2]+"-"+m[3]+"-"+m[4] : "", course = T[code];
 const f = document.getElementById("f"), intro = document.getElementById("intro");
-if (!m || !course) { intro.textContent = "This link is not valid. Please write to info@qhseexpert.com."; }
+if (!m || !course) { intro.textContent = L.invalid; }
 else {
-  intro.textContent = `You passed the exam. Check the details below and pay $${FEE} to receive your official, verifiable certificate${FEE === 88 ? ", the course manual and the presentation" : ""}.`;
-  f.hidden = false; document.getElementById("pay").textContent = `Pay $${FEE} and get my certificate`;
+  intro.textContent = L.intro(FEE, FEE === 88);
+  f.hidden = false; document.getElementById("pay").textContent = L.pay(FEE);
   document.getElementById("course").value = course;
   document.getElementById("id").value = id;
   document.getElementById("res").value = (q.get("s")||"") + "%  ·  " + date;
@@ -69,12 +92,12 @@ else {
   document.getElementById("mail").value = q.get("e")||"";
   f.onsubmit = async ev => {
     ev.preventDefault();
-    const b = document.getElementById("pay"), er = document.getElementById("err"); er.hidden = true; b.disabled = true; b.textContent = "Opening payment…";
+    const b = document.getElementById("pay"), er = document.getElementById("err"); er.hidden = true; b.disabled = true; b.textContent = L.opening;
     try {
       const r = await fetch(API + "/checkout", {method:"POST", headers:{"Content-Type":"application/json"}, body: JSON.stringify({cert:{id, name:document.getElementById("name").value.trim(), company:document.getElementById("comp").value.trim(), email:document.getElementById("mail").value.trim(), course, code, date, score:(q.get("s")||"")+"%"}})});
       const d = await r.json();
-      if (d.url) location.href = d.url; else if (d.registered) location.href = d.verify; else throw new Error((d.error || "payment unavailable") + (d.status ? " (Polar HTTP " + d.status + ")" : ""));
-    } catch (e) { er.textContent = "Payment could not be started: " + (e && e.message ? e.message : "network error") + ". Please try again or write to info@qhseexpert.com."; er.hidden = false; b.disabled = false; b.textContent = `Pay $${FEE} and get my certificate`; }
+      if (d.url) location.href = d.url; else if (d.registered) location.href = d.verify; else throw new Error((d.error || L.unavailable) + (d.status ? " (Polar HTTP " + d.status + ")" : ""));
+    } catch (e) { er.textContent = L.failed(e && e.message ? e.message : L.network); er.hidden = false; b.disabled = false; b.textContent = L.pay(FEE); }
   };
 }
 </script>
