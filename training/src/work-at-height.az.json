@@ -1,0 +1,1156 @@
+{
+ "slug": "work-at-height",
+ "code": "QE-WAH-01",
+ "title": "Hündürlükdə işlərin təhlükəsizliyi",
+ "subtitle": "Planlaşdırma, nəzarət tədbirləri, avadanlıq və xilasetmə — rəhbərlər və işçilər üçün maarifləndirmə kursu",
+ "summary": "Planlaşdırma və nəzarət iyerarxiyası, nərdivanlar, iskelələr, qüllələr və MEWP-lər, yıxılmadan fərdi mühafizə, kənarlar və açıqlıqlar, xilasetmə.",
+ "duration": "1 saat 10 dəq",
+ "status": "Approved",
+ "date": "2026-12-03",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 5,
+  "4": 5,
+  "5": 1,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Hündürlükdə işlərin təhlükəsizliyi",
+   "sub": "Planlaşdırma, nəzarət tədbirləri, avadanlıq və xilasetmə",
+   "meta": "QHSE Expert · QE-WAH-01 kursu · QHSE Expert komandası tərəfindən hazırlanıb",
+   "notes": "Bu kursu müstəqil öyrənirsiniz. O, insanların niyə yıxıldığını, yıxılmasınlar deyə hündürlükdə işi necə planlaşdırmağı və asılı qalan adamı necə xilas etməyi izah edir. Hər slaydın altındakı izahı oxuyun.\n\nBu kurs kəmər, nərdivan, iskele və MEWP üzrə praktiki təlimi əvəz etmir. Sonda 20 suallıq imtahan var.",
+   "img": "hero"
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə bacaracaqsınız",
+   "items": [
+    "Hündürlükdə işi və yaratdığı təhlükələri tanımaq",
+    "Nəzarət iyerarxiyasını tətbiq etmək: qaçınmaq, qarşısını almaq, azaltmaq",
+    "İşi planlaşdırmaq, riski qiymətləndirmək və iş icazəsindən istifadə etmək",
+    "Nərdivan, iskele, qüllə və MEWP seçmək və yoxlamaq",
+    "Yıxılmanı dayandırma sistemindən, boşluq hesabı daxil olmaqla, düzgün istifadə etmək",
+    "Kimsə yıxılıb asılı qaldıqda nə edəcəyini bilmək"
+   ],
+   "notes": "Kursdan sonra hündürlükdə işi tanıya, onu görməyin ən təhlükəsiz yolunu seçə, giriş və yıxılma avadanlığını yoxlaya və xilasetməni başa düşə biləcəksiniz.\n\nGördüyünüz və ya etdiyiniz ən hündür işi düşünün və hər fikri onun üzərində sınayın."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Yıxılmalar niyə baş verir və qanun nə tələb edir",
+     "5 dəq"
+    ],
+    [
+     "2",
+     "Nəzarət iyerarxiyası və işin planlaşdırılması",
+     "10 dəq"
+    ],
+    [
+     "3",
+     "Nərdivanlar, iskelələr, qüllələr və MEWP-lər",
+     "10 dəq"
+    ],
+    [
+     "4",
+     "Yıxılmadan fərdi mühafizə sistemləri",
+     "10 dəq"
+    ],
+    [
+     "5",
+     "Kənarlar, açıqlıqlar, kövrək səthlər, düşən əşyalar",
+     "5 dəq"
+    ],
+    [
+     "6",
+     "Xilasetmə, nəzarət və qeydlər",
+     "5 dəq"
+    ],
+    [
+     "—",
+     "Yekun imtahan: 20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Kurs qanun və səbəblərdən planlaşdırmaya, giriş avadanlığına, fərdi mühafizəyə, kənar və açıqlıqlara və xilasetməyə keçir. Ən ətraflı hissələr 2–4-dür."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Yıxılmalar niyə baş verir və qanun nə tələb edir",
+   "num": "01",
+   "notes": "Yıxılma iş yerində ölümcül xəsarətin ən geniş yayılmış səbəblərindəndir. Bu hissə nəyin hündürlükdə iş sayıldığını və nə gözlənildiyini izah edir."
+  },
+  {
+   "id": "definition",
+   "layout": "statement",
+   "title": "Hündürlükdə iş — insanın xəsarət törədə biləcək məsafəyə yıxıla biləcəyi istənilən işdir",
+   "sub": "Buraya yer səviyyəsindən aşağıda, yer səviyyəsində açıqlıq və ya kənar yanında işlər, iş yerinə giriş və çıxış da daxildir. Bu tərifdə minimum hündürlük yoxdur.",
+   "notes": "Sual nə qədər hündür olduğunda deyil, yıxılmanın zərər verə biləcəyindədir. Açıq çalanın yanında, nəqliyyat vasitəsinin üstündə və ya iti polad üzərindəki alçaq platformada duran adam hündürlükdə işləyir.\n\nYuxarı qalxmaq və enmək də buraya daxildir.\n\nAlçaq platformadan yıxılmaq da ciddi xəsarət verə bilər, ona görə təkcə hündürlük həlledici deyil."
+  },
+  {
+   "id": "examples",
+   "layout": "cards",
+   "title": "Obyektlərimizdə tipik hündürlük işləri",
+   "cards": [
+    [
+     "Giriş",
+     "Nərdivanlar, açılan nərdivanlar, tikilməkdə olan pilləkənlər, nəqliyyat vasitələrinə və çənlərə çıxmaq"
+    ],
+    [
+     "Konstruksiyalar",
+     "İskelələr, səyyar qüllələr, polad montajı, boru estakadaları, damlar və platformalar"
+    ],
+    [
+     "Avadanlıq",
+     "MEWP-lər, kranlar və qaldırma səbətləri, teleskopik yükləyici platformaları"
+    ],
+    [
+     "Açıqlıqlar",
+     "Qazıntılar, çalalar, döşəmə açıqlıqları, lyuklar, plitə kənarları və yükləmə meydançaları"
+    ]
+   ],
+   "notes": "Siyahıda öz tapşırıqlarınızı tapın. Açıqlıqlar və qazıntılar asan unudulur, çünki işçi yerdə durur.\n\n\"Bir anlıq\" yük maşınının banına və ya boru estakadasına çıxmaq da hündürlükdə işdir."
+  },
+  {
+   "id": "why",
+   "layout": "cards",
+   "title": "İnsanlar niyə yıxılır",
+   "cards": [
+    [
+     "Plan yoxdur",
+     "İş qiymətləndirilməyib; səhv giriş avadanlığı istifadə edilib"
+    ],
+    [
+     "Təhlükəli avadanlıq",
+     "Zədəli nərdivanlar, natamam iskelələr, yoxlanılmamış kəmərlər"
+    ],
+    [
+     "Mühafizəsiz kənarlar",
+     "Məhəccər yoxdur, açıqlıqlar örtülməyib, dam təbəqələri kövrəkdir"
+    ],
+    [
+     "İnsan amili",
+     "Tələsmək, həddən çox əyilmək, qaydanı qısaltmaq, yorğunluq, nəzarətsizlik"
+    ]
+   ],
+   "notes": "Yıxılma adətən zəncir üzrə baş verir: əsl plan yoxdur, yaxında olduğu üçün seçilmiş avadanlıq, çatışmayan məhəccər və tələsən adam.\n\nİstənilən halqanı qırmaq kömək edir; planlaşdırma çoxunu qırır.\n\nYıxılmaların əksəriyyətinin işə başlamazdan əvvəl görünən adi səbəbi olur."
+  },
+  {
+   "id": "consequences",
+   "layout": "bullets",
+   "title": "Yıxılmanın qiyməti",
+   "items": [
+    "Ölümcül və ya həyatı dəyişən xəsarət: onurğa, baş, çoxsaylı sınıqlar",
+    "Kəmərdə asılı qalan işçidə asılma travması",
+    "Düşən alət və materiallardan aşağıdakı adamların xəsarət alması",
+    "İşin dayanması, araşdırma, cinayət təqibi və müqavilələrin itirilməsi",
+    "Komandanın etimadına və şirkətin nüfuzuna zərər"
+   ],
+   "notes": "Yıxılma bir saniyəyə həyatı dəyişir. O, aşağıdakı adamlara da zərər verir və işi dayandırır.\n\nKəmərdə asılı qalan adam hələ təhlükəsiz deyil: hərəkətsiz asılmaq tez bir zamanda təhlükəli ola bilər.\n\nTikintidə yıxılma ölümcül xəsarətin əsas səbəblərindən biri olaraq qalır."
+  },
+  {
+   "id": "law-uk",
+   "layout": "table",
+   "title": "Əsas vəzifələr — Böyük Britaniyanın 2005-ci il Hündürlükdə İş Qaydaları (nümunə model)",
+   "head": [
+    "Qayda",
+    "Praktikada vəzifə"
+   ],
+   "rows": [
+    [
+     "Reg. 4",
+     "Hündürlükdə iş hava nəzərə alınmaqla düzgün planlaşdırılır, nəzarətdə saxlanılır və təhlükəsiz görülür"
+    ],
+    [
+     "Reg. 5",
+     "İştirak edən hər kəs səriştəlidir və ya səriştəli şəxsin nəzarəti altındadır"
+    ],
+    [
+     "Reg. 6",
+     "Mümkün olduqda hündürlükdə işdən qaçınmaq; əks halda yıxılmanın qarşısını almaq və onu azaltmaq"
+    ],
+    [
+     "Reg. 7",
+     "Fərdi mühafizədən əvvəl kollektiv mühafizə verən iş avadanlığını seçmək"
+    ],
+    [
+     "Reg. 9",
+     "Kövrək səthlərə nəzarət etmək"
+    ],
+    [
+     "Reg. 10",
+     "Əşyaların düşməsinin qarşısını almaq; təhlükə zonalarını saxlamaq"
+    ],
+    [
+     "Reg. 12",
+     "Təhlükəsizliyi quraşdırılmasından asılı olan iş avadanlığını yoxlamaq"
+    ]
+   ],
+   "notes": "Britaniya qaydaları faydalı ardıcıllıq verir: planlaşdırmaq, səriştəli adamlardan istifadə etmək, mümkünsə hündürlükdən qaçınmaq, sonra yıxılmanın qarşısını almaq, sonra təsirini məhdudlaşdırmaq.\n\nBu qaydalarda ardıcıllıq belədir: qaçınmaq, qarşısını almaq, sonra yıxılmanın təsirini azaltmaq."
+  },
+  {
+   "id": "law-osha",
+   "layout": "table",
+   "title": "Beynəlxalq layihələrdə tez-tez istifadə olunan US OSHA istinad göstəriciləri",
+   "head": [
+    "Mövzu",
+    "OSHA tələbi"
+   ],
+   "rows": [
+    [
+     "Tikintidə hədd hündürlüyü",
+     "6 ft (1,8 m) hündürlükdən yıxılmadan mühafizə — 29 CFR 1926.501"
+    ],
+    [
+     "Ümumi sənaye üçün hədd",
+     "4 ft (1,2 m) hündürlükdən yıxılmadan mühafizə — 29 CFR 1910.28"
+    ],
+    [
+     "Məhəccərin yuxarı tiri",
+     "42 in (təxminən 1,07 m) ± 3 in, 200 lb (890 N) yükə davamlı — 1926.502(b)"
+    ],
+    [
+     "Yıxılmanı dayandırma lövbəri",
+     "Bir işçiyə 5000 lb (22,2 kN) və ya 2 ehtiyat əmsalı ilə layihələndirilmiş — 1926.502(d)(15)"
+    ],
+    [
+     "Daşınan nərdivanlar",
+     "Yan tirlər meydançadan 3 ft (0,9 m) yuxarı uzanır — 1926.1053(b)(1)"
+    ]
+   ],
+   "notes": "Beynəlxalq layihələr tez-tez Amerika rəqəmlərinə istinad edir. Onlardan istinad kimi istifadə edin; nəzərə alın ki, tikinti və ümumi sənaye üçün hədd hündürlükləri fərqlidir.\n\nHədd hündürlükləri fəaliyyət növündən və ölkədən asılı olaraq fərqlənir; hansının sizə tətbiq olunduğunu yoxlayın."
+  },
+  {
+   "id": "law-iso",
+   "layout": "cards",
+   "title": "Hündürlükdə iş ISO 45001-ə necə uyğun gəlir",
+   "cards": [
+    [
+     "6.1.2",
+     "Hündürlükdəki hər tapşırıq üçün təhlükələrin müəyyən edilməsi və SƏTƏM risklərinin qiymətləndirilməsi"
+    ],
+    [
+     "8.1.2",
+     "Nəzarət iyerarxiyası ilə təhlükələrin aradan qaldırılması və risklərin azaldılması"
+    ],
+    [
+     "7.2",
+     "Səriştə: işçilər və rəhbərlər üçün təlim, qiymətləndirmə və qeydlər"
+    ],
+    [
+     "8.2",
+     "Fövqəladə hallara hazırlıq: hər yıxılmanı dayandırma vəziyyəti üçün xilasetmə planı"
+    ]
+   ],
+   "notes": "ISO 45001-ə görə hündürlükdə iş istənilən təhlükə kimi idarə olunur: müəyyən etmək, qiymətləndirmək, nəzarət etmək, öyrətmək və fövqəladə hallara hazır olmaq.\n\nStandart hündürlük göstərmir; riski qiymətləndirib idarə etməyi tələb edir."
+  },
+  {
+   "id": "law-local",
+   "layout": "statement",
+   "title": "Yerli qanun və sifarişçinin qaydaları birinci yerdədir",
+   "sub": "Milli əmək və təhlükəsizlik qanunvericiliyini, sifarişçinin SƏTƏM standartlarını və layihənin HSE planını yoxlayın. Tələblər fərqlidirsə, ən sərtini tətbiq edin. [Ölkənizə aid istinadları bura əlavə edin]",
+   "notes": "Milli qanununuz və sifarişçi daha sərt hündürlük və ya qaydalar müəyyən edə bilər. Tələblər fərqlidirsə, daha sərtini tətbiq edin, əmin deyilsinizsə, soruşun.\n\nSifarişçi qanundakından daha alçaq hündürlükdən mühafizə tələb edə bilər. Sifarişçiyə əməl edin."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 1",
+   "q": "İşçi 1,5 m hündürlüyündə stulun üstündə durub işıq armaturunu təmir edir. Bu hündürlükdə işdirmi?",
+   "a": "Bəli. Hündürlükdə işdə minimum hündürlük yoxdur, üstəlik stul uyğun giriş vasitəsi deyil.",
+   "notes": "Bəli. Stuldan yıxılmaq xəsarət verə bilər. Stul həm də giriş avadanlığı deyil: işə uyğun açılan nərdivan və ya platforma istifadə edin."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Nəzarət iyerarxiyası və işin planlaşdırılması",
+   "num": "02",
+   "notes": "Ən təhlükəsiz yıxılma baş verə bilməyən yıxılmadır. Bu hissə necə seçməyi və planlaşdırmağı göstərir."
+  },
+  {
+   "id": "hierarchy",
+   "layout": "steps",
+   "title": "Hündürlükdə iş üçün iyerarxiya",
+   "steps": [
+    [
+     "Qaçınmaq",
+     "İşi yerdən görün: uzun dəstəkli alətlər, yerdə əvvəlcədən yığma, əşyaların aşağı endirilməsi"
+    ],
+    [
+     "Qarşısını alma",
+     "Yıxılmanın qarşısını alan təhlükəsiz mövcud yer və ya avadanlıq istifadə edin: məhəccər, iskele, qüllə, MEWP"
+    ],
+    [
+     "Azaltmaq",
+     "Yıxılmanın qarşısı alına bilmirsə, məsafəni və nəticəni azaldın: torlar, hava yastıqları, yıxılmanı dayandırma sistemi"
+    ]
+   ],
+   "notes": "Ardıcıllıqla üç sual verin. İşi yuxarı qalxmadan görmək olarmı? Olmazsa, yıxılmanın qarşısını almaq olarmı? Olmazsa, onun məsafəsini və zərərini necə azaltmaq olar?\n\nKəmər bu siyahının aşağı hissəsindədir.\n\nNövbəti səviyyəyə keçməzdən əvvəl hər səviyyədə bunun niyə mümkün olmadığını soruşun.",
+   "img": "pyramid"
+  },
+  {
+   "id": "collective",
+   "layout": "cards",
+   "title": "Kollektiv mühafizə fərdi mühafizədən əvvəl",
+   "cards": [
+    [
+     "Kollektiv",
+     "İşçidən hərəkət tələb etmədən hamını qoruyur: məhəccər, iskele, tor, qapaq"
+    ],
+    [
+     "Fərdi",
+     "Ondan düzgün istifadə etməli olan bir təlimli adamı qoruyur: kəmər, strop, SRL"
+    ],
+    [
+     "Niyə vacibdir",
+     "Kollektiv tədbirlər günün hər saniyəsində davranışdan asılı deyil"
+    ],
+    [
+     "Birləşdirmək",
+     "Kollektiv tədbirlər bütün tapşırığı əhatə edə bilmədikdə əlavə olaraq fərdi mühafizədən istifadə edin"
+    ]
+   ],
+   "notes": "Məhəccər oradakı hər kəsi dərhal qoruyur. Kəmər bir adamı qoruyur, o da yalnız hər dəfə düzgün geyinilib, tənzimlənib və bağlandıqda.\n\nKimsə unutsa da, məhəccər işləyir; strop isə yalnız bağlanıbsa işləyir."
+  },
+  {
+   "id": "avoid-examples",
+   "layout": "bullets",
+   "title": "Hündürlükdə işdən qaçmağın yolları",
+   "items": [
+    "Polad konstruksiyaları, boru kəmərlərini və dam hissələrini yerdə yığıb sonra qaldırmaq",
+    "Təmizləmə, boyama və yoxlama üçün teleskopik çubuqlardan istifadə",
+    "Operatorların yerdən oxuyub idarə etməsi üçün uzaq göstəricilər və klapan uzadıcıları quraşdırmaq",
+    "Yoxlamalar üçün dron və ya kameralardan istifadə",
+    "Layihədə aradan qaldırmaq: daimi platformalar, qəfəsli nərdivanlar və lövbər nöqtələri nəzərdə tutmaq"
+   ],
+   "notes": "Bir çox tapşırığı yerə köçürmək olar: qaldırmazdan əvvəl yığmaq, uzun alət işlətmək, göstəriciləri uzaqdan oxumaq, dronla baxmaq.\n\nBunu layihə və planlaşdırma mərhələsində həll etmək ən ucuzdur.\n\nUzadılan çubuqlar, kameralar və dronlar yoxlama və təmizləmə üçün qalxmağı əvəz edə bilər."
+  },
+  {
+   "id": "planning",
+   "layout": "bullets",
+   "title": "İşin planlaşdırılması",
+   "items": [
+    "Tapşırığı, yeri, hündürlüyü, müddəti və adam sayını müəyyən edin",
+    "Giriş avadanlığını yaxında olana görə deyil, iyerarxiyaya görə seçin",
+    "Torpağın vəziyyətini, hava xətlərini, havanı və külək həddini yoxlayın",
+    "Aşağıda qadağan zonaları və düşən əşyalardan mühafizəni planlaşdırın",
+    "İş başlamazdan əvvəl xilasetmə planını yazın",
+    "Səriştəni, icazələri və avadanlığın yoxlama qeydlərini təsdiq edin"
+   ],
+   "notes": "Giriş avadanlığını ətrafda olana görə deyil, tapşırığa görə seçin. Yeri, hava xətlərini və havanı yoxlayın, aşağıdakı adamları qoruyun və kimsə qalxmazdan əvvəl xilasetməni planlaşdırın.\n\nYalnız yuxarıdakı işi deyil, qalxıb-enmə yolunu da planlaşdırın."
+  },
+  {
+   "id": "risk-assessment",
+   "layout": "steps",
+   "title": "Hündürlükdə iş üçün risk qiymətləndirməsi",
+   "steps": [
+    [
+     "1. Təhlükələr",
+     "Kənarlar, açıqlıqlar, kövrək səthlər, qeyri-sabit avadanlıq, hava, düşən əşyalar"
+    ],
+    [
+     "2. Kim",
+     "Hündürlükdəki işçilər, aşağıdakı adamlar, ziyarətçilər, ictimaiyyət"
+    ],
+    [
+     "3. Qiymətləndirmək",
+     "Ehtimal və ağırlıq; mövcud tədbirləri yoxlayın"
+    ],
+    [
+     "4. Nəzarət",
+     "İyerarxiyanı tətbiq edin; tədbirləri iş metodunda qeyd edin"
+    ],
+    [
+     "5. Yenidən baxmaq",
+     "Tapşırıq, komanda, hava və ya avadanlıq dəyişəndə yenidən baxın"
+    ]
+   ],
+   "notes": "Təhlükələri, adamları, ehtimal və ağırlığı, tədbirləri və yenidən baxışı keçin. Aşağıdakıları da daxil edin. Hava, komanda və ya avadanlıq dəyişəndə yenidən baxın.\n\nXilasetməni sonradan ayrıca deyil, elə həmin qiymətləndirməyə daxil edin."
+  },
+  {
+   "id": "weather",
+   "layout": "cards",
+   "title": "Hava və mühit",
+   "cards": [
+    [
+     "Külək",
+     "MEWP və qüllələr üçün istehsalçının həddinə əməl edin; güclü və ya gurlayan küləkdə işi dayandırın"
+    ],
+    [
+     "Yağış və buz",
+     "Sürüşkən səthlər və pillələr; dayandırın və ya əlavə tədbir görün"
+    ],
+    [
+     "İsti",
+     "Yorğunluq və susuzlaşma diqqəti azaldır; istirahət və su planlaşdırın"
+    ],
+    [
+     "İşıq",
+     "Dan yeri, alaqaranlıq və gecə zəif görünmə; kifayət qədər işıqlandırma təmin edin"
+    ]
+   ],
+   "notes": "Külək, yağış, buz, isti və zəif işıq təhlükəsiz işi təhlükəliyə çevirir. Avadanlığınızın həddini bilin və dayanmağa hazır olun.\n\nYaş, buzlu və ya tozlu səthlər küləksiz də sürüşkən olur."
+  },
+  {
+   "id": "permit",
+   "layout": "bullets",
+   "title": "Yüksək riskli hündürlük işləri üçün iş icazəsi",
+   "items": [
+    "Əksər sifarişçilər hədd hündürlüyündən yuxarı və ya mühafizəsiz kənar yaxınlığındakı işlər üçün tələb edir",
+    "Tapşırığı, tədbirləri, avadanlığı, xilasetmə qaydasını və vaxt həddini müəyyən edir",
+    "Yerində yoxlamadan sonra icazə verən və icraçı tərəfindən imzalanır",
+    "İş yerində asılır və iş bitdikdə bağlanır",
+    "Şərait dəyişdikdə dayandırılır: hava, eyni vaxtda işlər, fövqəladə hallar"
+   ],
+   "notes": "Bir çox sifarişçi yüksək riskli hündürlük işi üçün icazə tələb edir. O, tədbirlərin və xilasetmənin yerində hazır olduğunu təsdiqləyir. Şəraitin dəyişməsi onu dayandırır.\n\nİcazənin durduğunuz yerə və vaxta uyğun olduğunu yoxlayın.",
+   "img": "permit"
+  },
+  {
+   "id": "competence",
+   "layout": "cards",
+   "title": "Səriştə",
+   "cards": [
+    [
+     "İşçilər",
+     "İstifadə etdikləri avadanlıq üzrə təlim keçib: kəmər, nərdivan, qüllə, MEWP"
+    ],
+    [
+     "Rəhbərlər",
+     "Planlaşdırmağı, tədbirləri yoxlamağı və təhlükəli işi dayandırmağı bacarır"
+    ],
+    [
+     "Müfəttişlər",
+     "İskele, qüllə, MEWP və yıxılmanı dayandırma avadanlığını yoxlamağa səriştəlidir"
+    ],
+    [
+     "Qeydlər",
+     "Təlim sertifikatları, kartlar və qiymətləndirmələr saxlanılır və yoxlanılır"
+    ]
+   ],
+   "notes": "Bir avadanlıq növü üzrə sertifikat başqasını əhatə etmir. Rəhbərlər təhlükəli işi tanımalı və onu dayandıra bilməlidir.\n\nSertifikat təlimi göstərir; rəhbər yenə də işin əslində necə görüldüyünə nəzarət edir."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 2",
+   "q": "2 günlük tapşırıq üçün ya məhəccərli səyyar qüllə, ya da kəmərlə nərdivan istifadə edə bilərsiniz. İyerarxiya hansına üstünlük verir?",
+   "a": "Səyyar qülləyə: o, kollektiv mühafizə ilə yıxılmanın qarşısını alır. Nərdivan yalnız qısa, az riskli iş üçündür.",
+   "notes": "Qülləyə. O, işçini bağlanmaqdan asılı olmadan qoruyur və iki günlük işə uyğundur. Nərdivan qısa, yüngül, az riskli tapşırıqlar üçündür."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Nərdivanlar, iskelələr, qüllələr və MEWP-lər",
+   "num": "03",
+   "notes": "İndi ümumi giriş avadanlığı: nərdivan, iskele, qüllə və mexaniki platformalar. Hər birinin öz yoxlamaları var."
+  },
+  {
+   "id": "ladders-when",
+   "layout": "bullets",
+   "title": "Nərdivanlar: yalnız əsaslandırıldıqda istifadə edin",
+   "items": [
+    "Qısa müddətli iş üçün, adətən bir mövqedə təxminən 30 dəqiqəyə qədər",
+    "Yüngül iş üçün: ağır və iri yüklər, güclü güc tətbiqi yoxdur",
+    "Üç nöqtəli təmasın saxlanıla bildiyi və ya nərdivanın yalnız çıxış üçün istifadə edildiyi yerdə",
+    "Nərdivanı bərkitmək mümkün olan möhkəm, düz zəmində",
+    "Risk qiymətləndirməsi başqa avadanlığın əsaslandırılmadığını göstərdikdə"
+   ],
+   "notes": "Nərdivan yalnız üç nöqtəli təmas saxlanıla bilən qısa, yüngül iş üçün qəbul ediləndir. Tapşırıq hər iki əl, güc və ya çox vaxt tələb edirsə, başqa vasitə seçin.\n\nAğır iş üçün hər iki əl lazımdırsa və ya iş uzun çəkirsə, platforma seçin."
+  },
+  {
+   "id": "ladders-setup",
+   "layout": "cards",
+   "title": "Söykənən nərdivanın qurulması",
+   "cards": [
+    [
+     "Bucaq",
+     "Hər 4 yuxarıya 1 kənara — təxminən 75°"
+    ],
+    [
+     "Meydançadan yuxarı hündürlük",
+     "Əl tutacağı yoxdursa, çıxış nöqtəsindən ən azı 1 m yuxarı uzanır"
+    ],
+    [
+     "Bərkitmə",
+     "Yuxarıda bağlanır, aşağıda ayaqla saxlanılır və ya sabitlik qurğusu quraşdırılır"
+    ],
+    [
+     "Zəmin",
+     "Möhkəm, düz, təmiz səth; heç vaxt qutu və ya boş material üzərində deyil"
+    ]
+   ],
+   "notes": "Təxminən 75 dərəcə bucaqda qoyulan nərdivan sabitdir: dörd yuxarıya bir kənara. O, möhkəm zəmində durmalı, bərkidilməli və tutmağa yer olsun deyə meydançadan yuxarı çıxmalıdır.\n\nAşağısının sürüşməyəcəyini, yuxarısının navalçaya və ya boruya deyil, möhkəm yerə söykəndiyini yoxlayın.",
+   "img": "ladder"
+  },
+  {
+   "id": "ladders-use",
+   "layout": "bullets",
+   "title": "Nərdivandan təhlükəsiz istifadə",
+   "items": [
+    "İstifadədən əvvəl baxın: yan tirlər, pillələr, ayaqlar, kilidlər və etiketlər",
+    "Qalxarkən üç nöqtəli təması saxlayın; alətləri kəmərdə daşıyın və ya iplə qaldırın",
+    "Həddən çox əyilməyin: kəmər tokanız yan tirlər arasında qalsın",
+    "Nərdivanda eyni vaxtda yalnız bir nəfər",
+    "Açılan nərdivanlar: kilidlər bağlanmaqla tam açın; əl tutacağı yoxdursa, yuxarı üç pilləyə çıxmayın",
+    "Zədəli nərdivanları istifadədən çıxarıb birkalayın"
+   ],
+   "notes": "Qalxmazdan əvvəl yoxlayın. Bədəninizi yan tirlər arasında saxlayın; kənara əyilmək lazımdırsa, nərdivanı yerini dəyişin. Zədəli nərdivan birkalanıb çıxarılır, lentlə təmir edilmir.\n\nKəmər tokanız yan tirlər arasında qalsın; daha uzağa uzanmaq nərdivanı aşırır."
+  },
+  {
+   "id": "scaffold-basics",
+   "layout": "cards",
+   "title": "İskelələr: təhlükəsiz iskeledə nə olur",
+   "cards": [
+    [
+     "Layihə",
+     "Standart konfiqurasiyaya və ya yük və hündürlüyə uyğun layihəyə əsasən qurulub"
+    ],
+    [
+     "Zəmin",
+     "Möhkəm zəmində dayaq lövhələri və altlıqlar; konstruksiyaya bağlantılar"
+    ],
+    [
+     "Kənar mühafizəsi",
+     "Hər iş platformasında yuxarı məhəccər, ara məhəccər və ayaq taxtası"
+    ],
+    [
+     "Giriş",
+     "Təhlükəsiz daxili nərdivan və ya pilləkən; çərçivəyə dırmaşmaq olmaz"
+    ]
+   ],
+   "notes": "Bütün sistemə baxın: möhkəm zəmin, bağlantılar, tam döşəmə, iki məhəccər, ayaq taxtası və təhlükəsiz giriş. Çatışmayan hissə qalxmamaq üçün səbəbdir.\n\nQalxmazdan əvvəl dayaq lövhələrini, bağlantıları, tam döşəməni və məhəccərləri axtarın.",
+   "img": "scaffold"
+  },
+  {
+   "id": "scaffold-tag",
+   "layout": "table",
+   "title": "İskelenin birkalanması və yoxlanması",
+   "head": [
+    "Nə vaxt",
+    "Yoxlama"
+   ],
+   "rows": [
+    [
+     "İlk istifadədən əvvəl",
+     "Səlahiyyətli şəxs yoxlayıb imzalayır; yaşıl birka asılır"
+    ],
+    [
+     "Müntəzəm aralıqlarla",
+     "Ən azı 7 gündə bir (Böyük Britaniya) və ya sifarişçinin tələb etdiyi kimi"
+    ],
+    [
+     "Sabitliyə təsir edən hər hadisədən sonra",
+     "Güclü külək, leysan, zərbə, dəyişiklik"
+    ],
+    [
+     "Qırmızı birka",
+     "İstifadə etməyin — natamam və ya təhlükəlidir"
+    ],
+    [
+     "Sarı birka",
+     "Birkada göstərilən xüsusi ehtiyat tədbirləri ilə istifadə edin (sifarişçinin sistemində varsa)"
+    ]
+   ],
+   "notes": "Birka son yoxlamanın nəticəsini göstərir. Birka yoxdursa, yoxlanılmayıb. İskelələr istifadədən əvvəl, aralıqlarla və onları zəiflədə biləcək hər şeydən sonra yoxlanılır.\n\nBirka yoxdursa və ya vaxtı keçibsə, sağlam görünsə belə, qalxmayın."
+  },
+  {
+   "id": "scaffold-donts",
+   "layout": "bullets",
+   "title": "İskeledə heç vaxt etməyin",
+   "items": [
+    "Məhəccər, bağlantı, çarpaz tir və ya taxtaları çıxarmaq — iskeleni yalnız iskele ustaları dəyişir",
+    "Platformaları materialla həddən artıq yükləmək",
+    "İskelenin xaricindən dırmaşmaq",
+    "Qırmızı birkalı və ya birkasız iskeledən istifadə etmək",
+    "Güclü küləkdə və ya fırtına zamanı iskeledə işləmək"
+   ],
+   "notes": "\"Keçmək üçün\" çarpaz tirin və ya taxtanın çıxarılması bütün iskeleni təhlükəli edə bilər. İskele ustasından dəyişiklik və yenidən yoxlama istəyin.\n\nNəsə yolunuza mane olursa, iskele ustasını çağırın; özünüz çıxarmayın."
+  },
+  {
+   "id": "towers",
+   "layout": "bullets",
+   "title": "Səyyar qüllələr",
+   "items": [
+    "İstehsalçının təlimatı üzrə təlimli adamlar tərəfindən qurulur",
+    "Dayaqlar və stabilizatorlar göstərildiyi kimi quraşdırılıb; təkərlər kilidlənib",
+    "İş platformasında tam məhəccər və ayaq taxtaları",
+    "Üzərində adam və ya material olan qülləni heç vaxt tərpətməyin",
+    "Yerini dəyişməzdən əvvəl hava xətlərini, çalaları və mailliyi yoxlayın",
+    "İstehsalçının maksimal hündürlük və külək həddinə əməl edin"
+   ],
+   "notes": "Səyyar qüllə yalnız təlimata uyğun qurulub, stabilizatorları quraşdırılıb və təkərləri kilidləndikdə təhlükəsizdir. Yerini dəyişməzdən əvvəl aşağı enin.\n\nÜzərində adam və ya sərbəst əşya olan qülləni heç vaxt hərəkət etdirməyin.",
+   "img": "tower"
+  },
+  {
+   "id": "mewp-types",
+   "layout": "cards",
+   "title": "MEWP — səyyar qaldırıcı iş platformaları",
+   "cards": [
+    [
+     "Qayçılı qaldırıcı",
+     "Şaquli hərəkət; düz zəmində tavan və fasadlar üçün yaxşıdır"
+    ],
+    [
+     "Boomlu qaldırıcı",
+     "Maneələrin üzərindən çatır; oynaqlı və ya teleskopik"
+    ],
+    [
+     "Avtomobil üzərində",
+     "Küçə və kommunal işlər üçün yük maşını və ya furqon platformaları"
+    ],
+    [
+     "Operator",
+     "Təlim keçib və model üzrə tanış edilib; tanınan kartı var"
+    ]
+   ],
+   "notes": "Maşını çatma məsafəsinə və zəminə görə seçin. Operatorlara həmin tip üzrə təlim və modellə tanışlıq lazımdır.\n\nYalnız əldə olana görə deyil, zəminə, çatmaya və yuxarıdakı maneələrə görə seçin."
+  },
+  {
+   "id": "mewp-safe",
+   "layout": "bullets",
+   "title": "MEWP-nin təhlükəsiz istismarı",
+   "items": [
+    "Hər növbədə istifadədən əvvəl yoxlama; qüsurlar bildirilir və maşın istismardan çıxarılır",
+    "Zəminin yükgötürmə qabiliyyətini, mailliyi, boşluqları və yuxarıdakı təhlükələri yoxlayın",
+    "Boomlu platformalarda təyin edilmiş lövbərə qısa saxlayıcı stropla kəmər",
+    "Lövhədəki təhlükəsiz iş yükünə və külək həddinə əməl edin",
+    "Fövqəladə endirmə idarəetməsini bilən təlimli yerdəki şəxs",
+    "Yuxarı konstruksiyalarla sıxılma təhlükəsinə diqqət edin"
+   ],
+   "notes": "Maşını hər növbədə yoxlayın, sıxılma və elektrik xətləri üçün yuxarı, yumşaq zəmin üçün aşağı baxın. Yerdə kimsə fövqəladə halda onu endirməyi bilməlidir.\n\nYuxarıdakı konstruksiyalara diqqət edin: insan səbət tiri ilə polad arasında sıxıla bilər.",
+   "img": "mewp"
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 3",
+   "q": "Nərdivanla meydançaya qədər 4 m-dir. Onun ayağı divardan nə qədər aralı olmalıdır?",
+   "a": "Təxminən 1 m — 1:4 qaydası təxminən 75° bucaq verir.",
+   "notes": "4 metrlik meydança üçün təxminən 1 metr kənara; bu, təxminən 75 dərəcəlik bucaq verir. Nərdivanın meydançadan yuxarı çıxmalı olduğunu da unutmayın."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Yıxılmadan fərdi mühafizə sistemləri",
+   "num": "04",
+   "notes": "Kollektiv mühafizə işi əhatə edə bilmədikdə fərdi sistemlər istifadə olunur. Onlar yalnız hər hissə düzgün olduqda işləyir."
+  },
+  {
+   "id": "restraint-arrest",
+   "layout": "cards",
+   "title": "Saxlama, yoxsa yıxılmanı dayandırma?",
+   "cards": [
+    [
+     "İş saxlaması",
+     "İşçinin kənara çatmasının qarşısını alır — üstün fərdi seçim"
+    ],
+    [
+     "İş mövqeləndirməsi",
+     "İşçini iş mövqeyində saxlayır, məsələn dirəyə dırmaşarkən; əlavə sığorta lazımdır"
+    ],
+    [
+     "Yıxılmanı dayandırma",
+     "Başlanmış yıxılmanı dayandırır; işçi asılı qalacaq və xilas edilməlidir"
+    ],
+    [
+     "Seçim",
+     "Quruluş imkan verdikcə saxlama sistemi"
+    ]
+   ],
+   "notes": "Saxlama sistemi kənara çatmağa imkan vermir, ona görə yıxılma olmur. Dayandırma sistemi yıxılmağa imkan verib sonra tutur; bunun üçün aşağıda boşluq və xilasetmə lazımdır.\n\nQuruluş imkan verən yerdə saxlamaya üstünlük verin.\n\nSaxlama yıxılmanın özünü aradan qaldırır, ona görə xilasetmə təşkil etməyə ehtiyac qalmır."
+  },
+  {
+   "id": "abc",
+   "layout": "cards",
+   "title": "Yıxılmanı dayandırma sisteminin ABC-si",
+   "cards": [
+    [
+     "A — Lövbər",
+     "Dayandırma qüvvəsinə davamlı; mümkünsə istifadəçidən yuxarıda (EN 795)"
+    ],
+    [
+     "B — Bədən dayağı",
+     "Düzgün geyinilmiş tam bədən kəməri (EN 361)"
+    ],
+    [
+     "C — Birləşdirici",
+     "Uyğun birləşdiricilərlə amortizatorlu strop və ya özüyığılan xilas xətti (EN 355, EN 360, EN 362)"
+    ],
+    [
+     "+ Xilasetmə",
+     "İnsanı tez xilas etmək üçün plan və avadanlıq"
+    ]
+   ],
+   "notes": "Lövbər, bədən kəməri və birləşdirici bir zəncir kimi işləyir, xilasetmə isə onu tamamlayır. Zəif lövbərdəki yaxşı kəmər heç kimi qorumur.\n\nSistem üç hissənin ən zəifi qədər möhkəmdir.",
+   "img": "abc"
+  },
+  {
+   "id": "anchors",
+   "layout": "bullets",
+   "title": "Lövbər nöqtələri",
+   "items": [
+    "Təyin edilmiş və sınaqdan keçmiş lövbərlərdən və ya səlahiyyətli şəxsin təsdiq etdiyi konstruksiya elementlərindən istifadə edin",
+    "Təsdiq olunmayıbsa, heç vaxt məhəccərə, boruya, kabel kanalına və ya yüngül konstruksiyaya bağlanmayın",
+    "Sərbəst yıxılmanı azaltmaq üçün lövbəri mümkün olduqda çiyindən yuxarıda yerləşdirin",
+    "Lövbərin sertifikatını və yoxlama tarixini yoxlayın",
+    "Müvəqqəti lövbərlər istehsalçının təlimatına uyğun quraşdırılıb sınaqdan keçirilir"
+   ],
+   "notes": "Yalnız layihələndirilmiş və ya təsdiq edilmiş nöqtələrdən istifadə edin. Məhəccər, boru və kabel kanalı möhkəm görünsə də, yıxılmanı saxlamaya bilər. Yıxılmanı qısaltmaq üçün yuxarıdan bağlanın.\n\nBorunun və ya məhəccərin möhkəmliyini təxmin etməyin; səlahiyyətli şəxsdən soruşun."
+  },
+  {
+   "id": "harness",
+   "layout": "steps",
+   "title": "Tam bədən kəmərinin geyinilməsi",
+   "steps": [
+    [
+     "Yoxlamaq",
+     "Lent, tikiş, toqqa, D-halqa, etiket və yoxlama tarixi"
+    ],
+    [
+     "Uyğunlaşdırmaq",
+     "Ayaq və sinə qayışları sıx: qayışın altından yastı əl keçir"
+    ],
+    [
+     "Bağlanmaq",
+     "Yıxılmanı dayandırma üçün arxa D-halqa; ön halqa yalnız istehsalçı icazə verdikdə"
+    ],
+    [
+     "Yoldaş yoxlaması",
+     "İşdən əvvəl həmkar geyimi və birləşmələri yoxlayır"
+    ]
+   ],
+   "notes": "Baxın, geyinin, tənzimləyin, sonra həmkarınız yoxlasın. Boş ayaq qayışı yıxılmada xəsarət verə bilər. İstehsalçı başqa cür icazə vermirsə, arxa halqaya bağlanın.\n\nGörmədiyiniz arxa nöqtəni və qayışları həmkarınıza yoxlatdırın."
+  },
+  {
+   "id": "lanyards",
+   "layout": "table",
+   "title": "Stroplar və özüyığılan xilas xətləri",
+   "head": [
+    "Qurğu",
+    "İstifadəsi və hədləri"
+   ],
+   "rows": [
+    [
+     "Amortizatorlu strop",
+     "Dayandırma qüvvəsini məhdudlaşdırır; aşağıda böyük boşluq tələb edir — çox vaxt 5–6 m-dən artıq"
+    ],
+    [
+     "Qoşa (Y) strop",
+     "Lövbərlər arasında keçərkən 100% bağlı qalmaq; istehsalçı icazə vermirsə, boş qolu kəmərin yan halqasına bağlamayın"
+    ],
+    [
+     "Özüyığılan xilas xətti (SRL)",
+     "Qısa sərbəst düşmə və daha az boşluq; kənarda istifadəyə uyğunluğunu yoxlayın"
+    ],
+    [
+     "Saxlayıcı strop",
+     "Kənara çatmağa imkan verməyən sabit qısa uzunluq"
+    ]
+   ],
+   "notes": "Müxtəlif qurğular aşağıda müxtəlif boşluq tələb edir və kənarda fərqli davranır. Etiketi və təlimatı oxuyun. Lövbərlər arasında keçərkən həmişə bağlı qalın.\n\nEtiketi oxuyun: bəzi qurğuları yastı damda və ya kənar üzərindən istifadə etmək olmaz."
+  },
+  {
+   "id": "clearance",
+   "layout": "steps",
+   "title": "Yıxılma boşluğu — yerə dəyəcəksinizmi?",
+   "steps": [
+    [
+     "Stropun uzunluğu",
+     "e.g. 2.0 m"
+    ],
+    [
+     "Amortizatorun açılması",
+     "məsələn, 1,75 m-ə qədər (təlimatdan)"
+    ],
+    [
+     "İşçinin D-halqadan aşağı boyu",
+     "təxminən 1,5 m"
+    ],
+    [
+     "Təhlükəsizlik ehtiyatı",
+     "təxminən 1,0 m"
+    ],
+    [
+     "Tələb olunan ümumi boşluq",
+     "bu nümunədə lövbərdən təxminən 6,25 m aşağı"
+    ]
+   ],
+   "notes": "Uzanan və sallanan hər şeyi toplayın: strop, amortizator, halqadan aşağı bədəniniz və ehtiyat. Nümunədə altı metrdən çox lazımdır.\n\nBundan az yer yerə dəyəcəyiniz deməkdir.\n\nBağlanmazdan əvvəl hesablayın. Aşağıdakı məsafə azdırsa, saxlama və ya başqa sistem seçin.",
+   "img": "clearance"
+  },
+  {
+   "id": "swing",
+   "layout": "bullets",
+   "title": "Yellənmə ilə yıxılma və iti kənarlar",
+   "items": [
+    "Lövbərdən yana uzaqda işləmək konstruksiyalara çırpan kəfkir yellənməsi yaradır",
+    "Lövbəri mümkün qədər işin düz üstündə saxlayın",
+    "İti kənar üzərindəki strop kəsilə bilər: kənarda istifadəyə uyğun avadanlıq götürün və ya kənarı qoruyun",
+    "Dayanma maneələrdən uzaqda baş versin deyə lövbər xəttini planlaşdırın"
+   ],
+   "notes": "Lövbərdən yana uzaqda işləsəniz, yıxılma sizi konstruksiyalara yellədər. İti kənarlar stropu kəsə bilər.\n\nYellənmə yerə çatmasanız belə sizi sütuna çırpa bilər.",
+   "img": "swing"
+  },
+  {
+   "id": "ppe-inspection",
+   "layout": "table",
+   "title": "Yıxılmadan mühafizə avadanlığının yoxlanması",
+   "head": [
+    "Yoxlamaq",
+    "Kim və nə vaxt"
+   ],
+   "rows": [
+    [
+     "İstifadədən əvvəl yoxlama",
+     "İstifadəçi, hər istifadədən əvvəl"
+    ],
+    [
+     "Ətraflı yoxlama",
+     "İstehsalçının və şirkətin müəyyən etdiyi aralıqlarla səlahiyyətli şəxs, adətən ən azı 6–12 ayda bir"
+    ],
+    [
+     "Yıxılmanı dayandırdıqdan sonra",
+     "Dərhal istifadədən çıxarın və ayrıca saxlayın"
+    ],
+    [
+     "Qeydlər",
+     "Unikal nömrə, yoxlama tarixləri, nəticə, növbəti tarix"
+    ]
+   ],
+   "notes": "Hər istifadədən əvvəl baxın, səlahiyyətli şəxs isə müəyyən edilmiş aralıqlarla yoxlasın. Yıxılmanı dayandırmış avadanlıq istifadədən çıxarılır.\n\nYıxılmanı saxlamış avadanlıq xidmətdən çıxarılır."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 4",
+   "q": "Lövbərdən aşağıda 3 m boşluq var. 2 m-lik amortizatorlu strop qəbul ediləndirmi?",
+   "a": "Xeyr. Ona adətən təxminən 6 m lazımdır. Boşluğa uyğun SRL, saxlama sistemi və ya kollektiv mühafizə istifadə edin.",
+   "notes": "Xeyr. Amortizator və bədəninizə 3 metrdən xeyli çox yer lazımdır. Bu boşluğa uyğunluğu yoxlanmış qısa özüyığılan qurğu, saxlama sistemi və ya platforma seçin."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Kənarlar, açıqlıqlar, kövrək səthlər və düşən əşyalar",
+   "num": "05",
+   "notes": "Kənarlar, deşiklər, zəif damlar və düşən əşyalar ən ağır hadisələrin çoxuna səbəb olur."
+  },
+  {
+   "id": "edges",
+   "layout": "bullets",
+   "title": "Kənarlar və açıqlıqlar",
+   "items": [
+    "İşə başlamazdan əvvəl kənar mühafizəsi quraşdırın və yerində saxlayın",
+    "Açıqlıqları gözlənilən yükü daşıyan, bərkidilmiş və işarələnmiş qapaqlarla örtün",
+    "İcazə və əvəzedici mühafizə olmadan heç vaxt qapağı və ya məhəccəri çıxarmayın",
+    "Qazıntı kənarlarını hasarlayın, torpaq yığınını və texnikanı kənardan uzaq saxlayın",
+    "Mühafizəni hər gün və dəyişikliklərdən sonra yoxlayın"
+   ],
+   "notes": "Mühafizə iş başlamazdan əvvəl qurulur. Qapaq bərkidilmiş, möhkəm və işarələnmiş olmalıdır. Məhəccəri çıxaran əvəzedici mühafizə təmin edib onu bərpa etməlidir.\n\nQapaq bərkidilmiş və işarələnmiş olmalıdır; deşiyin üstündəki boş taxta tələdir.",
+   "img": "opening"
+  },
+  {
+   "id": "fragile",
+   "layout": "cards",
+   "title": "Kövrək səthlər",
+   "cards": [
+    [
+     "Kövrək sayın",
+     "Dam təbəqələri, işıq pəncərələri, sement lövhələr və köhnə damlar əksi sübut olunana qədər kövrəkdir"
+    ],
+    [
+     "Girişin qarşısını alın",
+     "Kövrək sahələrin üzərində maneələr, qapaqlar və ya döşəmə"
+    ],
+    [
+     "Xəbərdarlıq nişanları",
+     "Kövrək damları hər giriş nöqtəsində işarələyin"
+    ],
+    [
+     "Aşağıdan mühafizə",
+     "İşin davam etməli olduğu kövrək sahələrin altında tor və ya örtük"
+    ]
+   ],
+   "notes": "İşıq pəncərələri və köhnə təbəqələr möhkəm görünə, amma ayaq altında sına bilər. Təhlükəsiz sistem olmadan adamları oraya buraxmayın.\n\nYükü paylayan platforma və tirlərdən istifadə edin və onlardan kənara addım atmayın."
+  },
+  {
+   "id": "falling-objects",
+   "layout": "bullets",
+   "title": "Düşən əşyalar",
+   "items": [
+    "Platformalarda ayaq taxtaları, qoruyucu sipərlər və torlar",
+    "Hündürlükdə əl alətləri üçün alət kəndirləri və bağlama",
+    "Materialları bərkidin; kənarda sərbəst əşya saxlamayın",
+    "İşin altında nişanlı qadağan zonaları və maneələr",
+    "Hündürlükdə işləyənlər üçün çənə qayışlı dəbilqələr",
+    "Materialları qaldırma vasitəsi ilə endirin — heç vaxt aşağı atmayın"
+   ],
+   "notes": "Aşağıdakıları qoruyun: ayaq taxtası, bağlanmış alət, maneə. Əşyaları endirin; heç vaxt atmayın.\n\nYuxarıda alət və materialla işləyərkən aşağı sahəni bağlı saxlayın.",
+   "img": "falling"
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 5",
+   "q": "Keçməli olduğunuz damdakı işıq pəncərəsinin qapağı yoxdur. Nə edirsiniz?",
+   "a": "Dayanın. İşıq pəncərəsi örtülüb və ya qorunub marşrut hasarlanmayana qədər keçməyin.",
+   "notes": "Keçməyin. Onun örtülməsini və ya qorunmasını və marşrutun işarələnməsini təmin edin. \"Ehtiyatla yanından keçəcəyəm\" nəzarət tədbiri deyil."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Xilasetmə, nəzarət və qeydlər",
+   "num": "06",
+   "notes": "Son hissə xilasetmə, nəzarət və sübutdan bəhs edir."
+  },
+  {
+   "id": "suspension",
+   "layout": "statement",
+   "title": "Kəmərdə asılı qalan işçi dəqiqələr ərzində xilas edilməlidir",
+   "sub": "Asılmaya dözümsüzlük huşun itməsinə səbəb ola bilər. Xilasetmə planlaşdırılmalı, məşq edilməli və təcili yardım xidmətlərinə güvənmədən mümkün olmalıdır.",
+   "notes": "Kəmərdə hərəkətsiz asılan adam huşunu itirə bilər. Xilasetmə tez olmalıdır, ona görə yalnız təcili xidməti çağırmağa güvənmək olmaz.\n\nBirinci adam qalxmazdan əvvəl kimin zəng edəcəyini, kimin hansı avadanlıqla xilas edəcəyini bilin."
+  },
+  {
+   "id": "rescue-plan",
+   "layout": "steps",
+   "title": "Xilasetmə planı",
+   "steps": [
+    [
+     "İşdən əvvəl",
+     "Xilasetmə üsulu, avadanlıq və təlimli komanda icazədə göstərilib"
+    ],
+    [
+     "Həyəcan siqnalı vermək",
+     "İşi dayandırın, xilasetmə komandasını və təcili nömrəni çağırın"
+    ],
+    [
+     "Çatmaq və xilas etmək",
+     "MEWP, xilasetmə dəsti və ya endirmə qurğusu; təlimsiz adamlarla heç vaxt improvizasiya etməyin"
+    ],
+    [
+     "Xilasetmədən sonra",
+     "İlk yardım və tibbi müayinə; avadanlıq ayrılır; hadisə barədə məlumat verilir"
+    ]
+   ],
+   "notes": "Kimin, nəyi, hansı avadanlıqla edəcəyini yazın və məşq edin. Xilasedicilər özlərini eyni təhlükəyə atmamalıdır.\n\nXilasetməni real avadanlıqla məşq edin; heç sınanmamış plan işləməyə bilər.",
+   "img": "rescue"
+  },
+  {
+   "id": "supervision",
+   "layout": "bullets",
+   "title": "Hündürlükdə işə nəzarət",
+   "items": [
+    "Komandaya plan, icazə, tədbirlər və xilasetmə qaydası barədə təlimat verin",
+    "İş başlamazdan əvvəl avadanlığın birkalarını və yoxlamalarını yoxlayın",
+    "Həddən çox əyilməyə, bağlanmamağa və çıxarılmış mühafizəyə diqqət edin",
+    "Şərait dəyişəndə və ya tədbirlər işləməyəndə işi dayandırın",
+    "Yaxşı davranışı qeyd edin və az qala qəzaları bildirin"
+   ],
+   "notes": "Nəzarət yerində olmaq deməkdir: komandaya təlimat vermək, birkaları yoxlamaq və işin əslində necə görüldüyünə baxmaq. Tədbirlər işləməyəndə dayandırın və özü dayananları tərifləyin.\n\nŞərait artıq plana uyğun gəlmirsə, işi dayandırın."
+  },
+  {
+   "id": "records",
+   "layout": "table",
+   "title": "Auditorun tələb edəcəyi qeydlər",
+   "head": [
+    "Qeyd etmək",
+    "Məqsəd"
+   ],
+   "rows": [
+    [
+     "Risk qiymətləndirməsi və iş metodu",
+     "İşin planlaşdırıldığını göstərir"
+    ],
+    [
+     "İş icazəsi",
+     "Tədbirlərin yerində yoxlandığını göstərir"
+    ],
+    [
+     "Təlim və səriştə qeydləri",
+     "Adamların səriştəli olduğunu sübut edir"
+    ],
+    [
+     "Yoxlama jurnalları və birkalar",
+     "Avadanlığın təhlükəsiz olduğunu sübut edir"
+    ],
+    [
+     "Xilasetmə planı və məşq qeydləri",
+     "Fövqəladə hallara hazırlığı sübut edir"
+    ]
+   ],
+   "notes": "Qeydlər planlaşdırmanı, səriştəni, yoxlamanı və xilasetməyə hazırlığı göstərir. Onlar sahədə baş verənlərə uyğun olmalıdır.\n\nQeydləri sahə komandasının tez göstərə biləcəyi yerdə saxlayın."
+  },
+  {
+   "id": "deep-1",
+   "title": "Yıxılmalar niyə davam edir",
+   "notes": "Dörd model təkrarlanır: qısa işlər, səhv avadanlıq, plansız kəmər və bərpa edilməyən dəyişdirilmiş giriş.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Qısa işlər",
+     "Tapşırıq cəmi bir neçə dəqiqə çəkdiyi üçün adamlar giriş avadanlığını buraxır."
+    ],
+    [
+     "Səhv avadanlıq",
+     "Nərdivan və ya stul işə uyğun olduğuna görə deyil, yaxında olduğu üçün istifadə edilir."
+    ],
+    [
+     "Plansız kəmər",
+     "Kəmər yalnız uyğun lövbər, kifayət qədər boşluq və xilasetmə olduqda kömək edir."
+    ],
+    [
+     "Dəyişdirilmiş giriş",
+     "Bir tapşırıq üçün çıxarılan taxta və tirlər növbəti komanda üçün yerinə qoyulmur."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: kabel kanalı (şərti)",
+   "notes": "Bu şərti hal göstərir ki, kabel kanalı lövbər deyil. Bağlanmağa yer axtarmaq əvəzinə giriş üsulunu dəyişin.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Elektrik işığa çatmaq üçün kabel kanalına bağlanır"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Kanal lövbər deyil"
+    ],
+    [
+     "Düzgün hərəkət",
+     "MEWP və ya təsdiq edilmiş lövbər nöqtəsi istifadə etmək"
+    ],
+    [
+     "Dərs",
+     "Lövbərlər layihələndirilir və ya təsdiq edilir, heç vaxt təxmin edilmir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: açıq lyuk (şərti)",
+   "notes": "Lyuk cəmi bir neçə dəqiqə açıq idi. Açmazdan əvvəl qoruyun və heç vaxt nəzarətsiz qoymayın.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Döşəmə lyuku açılıb və hissələr gətirilərkən açıq qalıb"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Nə maneə, nə qapaq var"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Açmazdan əvvəl qorumaq, orada adam saxlamaq və ya bağlamaq"
+    ],
+    [
+     "Dərs",
+     "Açıqlıq ilk saniyədən təhlükədir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: bir səhifəlik xilasetmə planı",
+   "notes": "Bir səhifəlik plan əsas suallara cavab verə bilər: tapşırıq, həyəcan, üsul, avadanlıq və şəxs. Komandanın onu bildiyinə əmin olun.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Tapşırıq",
+     "Boomlu MEWP-dən lampanın dəyişdirilməsi, 3-cü sahə"
+    ],
+    [
+     "Həyəcan",
+     "Radio kanalı 2, obyektin təcili nömrəsi"
+    ],
+    [
+     "Üsul",
+     "Yerdəki idarəetməni təlimli şəxs işlədir"
+    ],
+    [
+     "Avadanlıq",
+     "MEWP-nin yer idarəetmə açarı, ilk yardım dəsti"
+    ],
+    [
+     "Kim",
+     "İcazədə adı göstərilən yerdəki şəxs"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "Bu mənbələr daha ətraflı məlumat verir. Qüvvədə olan nəşrlərdən istifadə edin; yerli qanun və obyekt qaydaları birinci yerdədir.",
+   "layout": "bullets",
+   "items": [
+    "Böyük Britaniyanın 2005-ci il Hündürlükdə İş Qaydaları",
+    "OSHA 29 CFR 1926, Subpart M, yıxılmadan mühafizə",
+    "EN 361, EN 355, EN 360, EN 795 məhsul standartları",
+    "ISO 45001:2018, 8.1 bəndi"
+   ]
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Hündürlükdə işin qızıl qaydaları",
+   "items": [
+    "Mümkün olan hər halda hündürlükdə işdən qaçının",
+    "İcazə yoxdursa, plan yoxdursa, iş yoxdur",
+    "Əvvəlcə kollektiv mühafizə",
+    "Avadanlığı hər dəfə yoxlayın",
+    "Kəmər tələb olunduqda 100% bağlı olun",
+    "Boşluğu və xilasetmə planını bilin",
+    "Aşağıdakı adamları qoruyun",
+    "Nəsə dəyişəndə işi dayandırın"
+   ],
+   "notes": "Qalxmazdan əvvəl səkkiz qaydanı oxuyun. Biri çatışmırsa, başlamayın."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Yekun imtahan",
+   "items": [
+    "Kursun sual bankından təsadüfi seçilmiş 20 sual",
+    "Test: hər sualda bir düzgün cavab",
+    "30 dəqiqə; keçid balı 80% (20-dən 16)",
+    "İki cəhd; ikinci cəhddən əvvəl kursu təkrar edin",
+    "Uğur qazanan namizədlər işəgötürənin onlayn yoxlaya biləcəyi nömrəli sertifikat alır"
+   ],
+   "notes": "İmtahanda təsadüfi seçilmiş 20 sual, 30 dəqiqə və 80 faiz keçid balı var. İki cəhdiniz var."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik — hündürlükdə təhlükəsiz olun",
+   "sub": "QHSE Expert · qhseexpert.com",
+   "notes": "Hazır olduqda \"İmtahan\" bölməsini açın."
+  }
+ ]
+}
