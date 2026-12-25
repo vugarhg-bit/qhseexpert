@@ -2047,65 +2047,65 @@ summary|Change the job before asking the body to cope.
 end|Open the "Exam" tab to start the 20-question exam.
 
 # permit-to-work
-cover|You study this course on your own. It explains how a permit system controls dangerous work. Read the explanation under each slide.//It does not authorise you to issue permits. A 20-question exam comes at the end.
-objectives|After the course you should be able to explain the system, name the roles and follow the permit life cycle.
-agenda|The course covers purpose, permit types, roles, life cycle, isolations and monitoring.
-p1|Permits are about communication.
-definition|A formal written system to agree what is done, where, how and under what precautions.
-purposes|Control, communication and record.
-not-safe|A signed paper does nothing if nobody checks on site.
-piper|A disaster in which 167 people died; failures in the permit system and shift handover were among the causes identified.
-lessons|The status of equipment must be passed on clearly.
-frameworks|Permits fit into operational control in management systems.
-quiz1|No. The issuer must verify precautions at the site.
-p2|When a permit is needed.
-when|High-risk and non-routine work.
-types|Each type has its own checks.
-certs|Certificates add detail, such as isolation or gas test.
-ra-link|The assessment finds hazards, the permit authorises the work.
-routine|Too many permits make people stop reading them.
-valid|If anything differs, stop.
-quiz2|No. New scope needs a new or revised permit.
-p3|Who does what.
-roles|Each role checks something different.
-more-roles|Testers and isolators confirm specific controls.
-signatures|A signature says "I checked and accept", not "I saw paper".
-competence|Users are trained and appointed.
-contractors|Contractors need induction in your system.
-stop-authority|Anyone may stop work.
-quiz3|The people named in your procedure, typically the issuer and the holder, at the worksite.
-p4|The permit's life.
-cycle-1|Describe and assess before asking.
-cycle-2|Isolate, verify, issue and accept.
-during|Keep it at the job and watch for change.
-suspension|Suspension makes the site safe and needs checks before restart.
-handover|Both shifts must know live and suspended permits.
-closeout|Confirm work done, area safe and equipment returned.
-validity|Permits have limited time; check your rules.
-quiz4|Suspend or hand over formally and re-verify before the next shift works.
-p5|Isolation, gas and overlapping work.
-isolation|Identify, isolate, secure and verify every energy.
-isolation-rules|Positive physical separation is strongest.
-gas-test|Only authorised testers with calibrated instruments.
-hot-work|Fire precautions are written and checked.
-simops|Two safe jobs can be dangerous together.
-electronic|Electronic systems help but do not replace site checks.
-quiz5|Each job needs its own lock and record so that removing one does not energise the other.
-p6|Keep it honest.
-failures|Weak descriptions and unchecked precautions recur.
-monitoring|Visit live jobs and compare with the permit.
-audit|Sample closed permits and follow findings.
-culture|Take time; refusing a permit is acceptable.
-quiz6|Stop the work and find out why; it must be at the worksite as required.
-deep-1|It forces two sides to talk before work.
-deep-2|Information was lost at handover.
-deep-3|The added task was outside the permit.
-deep-4|The summary shows work, hazards and controls.
-deep-5|Use current editions.
-golden|Read each rule before signing anything.
-summary|Check, communicate and follow.
-exam-info|You have 30 minutes and two attempts.
-end|Open the "Exam" tab when ready.
+cover|You study this course on your own. It explains how a permit-to-work system controls dangerous jobs: who decides, what is checked, and how the plant is handed back safely. Move through the slides and read the explanation under each one.//The course does not authorise you to issue or accept permits. Your site does that after its own training. A 20-question exam comes at the end.
+objectives|By the end you should be able to say what a permit is and what it is not, recognise work that needs one, describe who does what and follow a permit from request to cancellation.//As you study, keep one real job from your workplace in mind. Ask at each step how it would be handled there.
+agenda|The course starts with why permits exist, then shows which jobs need them, who is involved and how a permit lives from planning to hand-back. It ends with isolations, gas tests and the common failures that audits find.//Parts 4 and 5 carry the most practical detail, so give them more time.
+p1|Permits exist because some jobs can kill if one person does not know what another is doing. This part explains the idea and shows what happened when it failed.
+definition|A permit is a written agreement for one particular job. It fixes what is to be done, where, when, what the hazards are and which precautions must be in place.//Think of it as a controlled conversation between the people who run the plant and the people who want to work on it. Example: before a fitter opens a pipe, both sides confirm that it is isolated, drained and safe to open.
+purposes|A permit does four things. It makes people check the hazards before work, it tells operations and the crew the same story, it prevents two jobs from endangering each other and it brings the plant back safely.//Hand-back is often forgotten: equipment must not be restarted until someone confirms that the work is finished, tools are out and guards are back.
+not-safe|A signed permit changes nothing on the plant. A valve is closed only if someone closed it; a gas level is safe only if someone measured it.//So do not ask "is there a permit?" only. Ask "are the things written in it really done?" Example: the permit says barriers are in place, but the area below the work is open. The job must not start.
+piper|In 1988 an oil and gas platform in the North Sea was destroyed. A pump had a safety valve removed for maintenance, with a temporary blank fitted. The information was not passed on, the pump was started at night and gas escaped.//Follow the chain on the slide. Each step was an ordinary weakness: a suspended permit, a short handover, two permits that did not refer to each other. Together they cost 167 lives.
+lessons|Four lessons from that night shape modern permit systems. Every live or suspended permit is passed on at shift change. Permits touching the same equipment refer to each other. Issuers check at the site. Everyone is trained.//Ask yourself at your workplace: how would the night shift know that a piece of equipment must not be started?
+frameworks|You will meet permits in several places. ISO 45001 asks for controlled operations, the IOGP Life-Saving Rule asks for a valid permit where required and the UK guidance HSG250 explains how to run a system.//These give the framework. The exact forms, limits and signatures come from your client, your site procedure and national law.
+quiz1|The issuer has not seen the job, so nobody has confirmed that the precautions exist. Signing at a desk is one of the most common failures. The issuer should walk to the job, check, and only then sign.
+p2|Not every job needs a permit. This part shows which jobs do, what types exist and which supporting papers come with them.
+when|A permit is used where a mistake could cause serious harm: fire, a confined space, release of a dangerous substance, live energy or digging near services.//The list on the slide is typical, not complete. Your site decides. If a job is unusual and you are unsure, ask the area authority before starting.
+types|Different dangers need different checks, so there are different permit types. A hot work permit looks at fuel and ignition; a confined space permit looks at air, access and rescue.//One job may need several. Welding inside a tank needs both hot work and confined space controls, and they must agree with each other.
+certs|A permit is short, so detailed checks are recorded on certificates attached to it: which points are isolated, what the gas readings were, whether buried services were located.//The permit refers to these certificates by number. If a certificate is missing or out of date, the permit is incomplete, even if it is signed.
+ra-link|These documents answer different questions. The risk assessment asks what can go wrong. The method statement says how the job will be done. The permit confirms that today, at this place, the controls are there.//The toolbox talk then puts it into the heads of the crew. A permit without a thought-through method only gives paper approval to a bad plan.
+routine|If every small task needs a permit, people stop reading them and the important ones are signed without thought.//Routine, low-risk work is better covered by a written procedure and training. And a permit never makes an unsafe method acceptable: if the method is wrong, change the method. In an emergency, follow the site emergency procedure.
+valid|A permit is valid only for the job it describes. A new location, extra task, different equipment, longer time, a gas alarm or a change of weather can make it invalid.//The right response is simple: stop, make safe and go back to the issuer. Carrying on "because the permit is signed" is exactly what the system exists to prevent.
+quiz2|The cold work permit did not allow sparks. Grinding brings a new hazard, ignition, and needs its own assessment, gas test and fire precautions. "Just one bracket" takes a few seconds and can be enough to start a fire.
+p3|A permit system works only when each person knows their own duty. This part describes the roles.
+roles|The area authority knows what is happening in the area. The issuing authority checks and issues. The holder leads the crew. The isolating authority makes the plant safe.//Names differ between companies, and one person may hold two roles where the procedure allows. What matters is that each duty has a named person who knows it is theirs.
+more-roles|Other people protect particular controls. The gas tester measures the air. The fire watch or standby stays alert and can raise the alarm. The crew follows the permit and reports change.//Site management owns the whole system: the procedure, the training, the list of authorised people and the audits.
+signatures|A signature is a personal statement. The issuer says "I checked on site". The holder says "I understand and will control my crew". Workers say "I was briefed".//Never sign to speed things up. Example: if you are asked to sign the briefing sheet but heard no briefing, say so and ask for it.
+competence|Only trained and named people may issue or accept permits, and often only for certain areas or permit types.//Training covers the site procedure, the hazards and practical exercises, and is refreshed. Before you accept a permit from someone, the site should be able to show that this person is on the authorised register.
+contractors|Contractors often work on several sites with different systems. They must learn this one before starting, not while the job is waiting.//A contractor supervisor may hold permits if the site has trained and authorised them. The host keeps control of the area and the isolations. Briefings must be in a language the crew understands.
+stop-authority|Anyone can stop a job, whatever their position. Reasons include a missing or expired permit, a control that is not in place or a change in conditions.//Stopping is not an accusation. Make the area safe, tell the issuer what you saw and wait for the permit to be reviewed. Good managers thank people for this.
+quiz3|Two people check. The issuer checks at the site before issuing, and the holder checks again before accepting and briefing. The second check catches what changed or was missed.
+p4|A permit has a life: it is requested, prepared, issued, used, sometimes suspended, and finally closed. This part follows each stage.
+cycle-1|Planning starts before the day of the job. The requester describes the work, the risk assessment is reviewed, isolations and tests are planned and the area authority checks for clashes.//A request such as "repair pump" is too vague. A good one names the equipment number, the task, the place, the time and the people.
+cycle-2|The order matters: isolate, test, visit, then sign. If people sign first, they approve something that does not yet exist.//At the site visit the issuer and holder point at the actual isolation points and barriers. After signing, the holder briefs the crew and the permit is displayed where the work is and in the control room.
+during|The permit stays at the job. The crew works only inside its limits: that place, that task, that time.//Gas tests are repeated at the stated intervals because air can change. The holder stays in contact with the crew, keeps barriers in place and calls the issuer as soon as something differs from the permit.
+suspension|A permit is suspended when work pauses: a break, shift end, an alarm or a clash with other work.//The job is left safe and the state is written down: what is done, what is open, what is isolated. Isolations normally remain. Before restarting, someone checks the site again, tests if needed and briefs the crew.
+handover|The incoming shift did not see the job, so they depend completely on the handover.//Use both writing and talking: a log listing every live and suspended permit, and a face-to-face explanation. Say the state of the plant in plain words, for example "valve removed, line open, do not start the pump".
+closeout|Closing is as important as issuing. The holder reports the work finished or stopped, the area is cleared, the issuer inspects and only then are isolations removed and the permit cancelled.//The order protects people: energy returns only after someone has confirmed that nobody and nothing is still in the way.
+validity|Each company sets limits, so check your own procedure: how long one permit may last, who may extend it, how often gas is retested and how long closed permits are kept.//Know the expiry time of your permit before you start. An expired permit is no permit.
+quiz4|The job is suspended and left safe, the status is passed on in writing and in person, and the incoming shift checks the site before restarting. Continuing on the day shift's signature alone would repeat a known cause of disasters.
+p5|Three things deserve special care: isolating energy, testing the atmosphere and managing jobs that affect each other.
+isolation|Energy may be electricity, pressure, a chemical in a line, a raised load or a spring. Find every source, isolate it, lock and tag it, then prove that nothing remains.//Proving matters. A pump may have a second power supply or a line may hold pressure. Try to start, check gauges and test with a suitable instrument.
+isolation-rules|A single closed valve can leak or be opened by mistake. A blind, spade or removed section of pipe gives a physical break.//Release what is stored: drain, vent, block. Each person at risk applies their own lock, often through a lockbox, so nobody else can restore energy while they work.
+gas-test|Gas testing is done by an authorised tester with a checked and calibrated instrument.//Test where people will breathe and where gas can collect, such as low points and inside equipment. A result is only true for the time and place of the test, so retest as the permit says and after breaks.
+hot-work|Fire needs fuel, oxygen and ignition, and hot work brings the ignition. So remove or cover fuel, have a fire watch and extinguishers, and test for flammable gas.//The slide gives OSHA's reference distance and fire watch time. Your site may require more. Remember the levels below: sparks fall through gratings and openings.
+simops|Two safe jobs can be dangerous together, for example welding near a tank that is being vented.//Daily coordination, a board showing all live permits and references between permits make the clash visible before it happens. When two permits share an isolation, it stays until both are closed.
+electronic|Software can warn of clashing jobs and show live isolations. Paper can work well if filing, display and logs are disciplined.//Neither one walks to the site. The visit, the briefing and the hand-back check remain human work.
+quiz5|Both permits refer to each other and to the same isolation certificate. If the seal change finishes first, the pump stays isolated because the pipe repair still depends on it.
+p6|The last part looks at where permit systems fail and how to notice it before an accident does.
+failures|Read each failure and its result. They are ordinary shortcuts: no site visit, a vague scope, a missing isolation, a weak handover, a permit that nobody closed.//None requires bad intentions, only hurry and habit. That is why someone has to check live jobs regularly.
+monitoring|Monitoring means visiting jobs while they are running. Compare what the permit says with what you see and ask the crew what the hazards are.//If they cannot answer, the briefing failed. Correct at once, record the finding and look for patterns across many visits.
+audit|An audit looks back and wider: were closed permits complete, were signers authorised, do isolation certificates match drawings, what do users think of the system?//Findings need owners and dates. An audit that finds the same problem every year shows that actions are not working.
+culture|A system is as strong as daily behaviour. Plan permits the day before, refuse a permit that does not fit the job, report near misses and expect managers to check in person.//The sign of a healthy site is that stopping a job to correct a permit is normal and nobody is blamed for it.
+quiz6|The crew at the job cannot see the limits and precautions. Stop, bring the permit to the worksite, brief the crew and record the finding. Then ask why it was left in the office.
+deep-1|In one line: a permit makes people meet, shows clashes, sets limits and leaves a record. If your system does not do these four things, it is paperwork, not control.
+deep-2|This is an illustrative case. "Work ongoing" tells the next shift nothing they can act on. They need the state of the equipment: what is removed, what is open and what must not be started.
+deep-3|The crew did not move to a new place, but they changed the method, and with it the hazard. A permit limits what you do, not only where you are.
+deep-4|Read the filled example line by line. Could a person who was not there understand the job, its limits, how it was made safe and how it must be handed back? That is the test of a good permit.
+deep-5|These sources give more depth. For daily work your site procedure comes first; if it conflicts with what you read elsewhere, ask the person who owns the procedure.
+golden|The ten rules summarise the course. Test yourself: cover the slide and try to say them in order, from planning to hand-back.
+summary|Plan the job, check on site, brief the crew, control every change and give the plant back safe. A permit is only as good as the people who do these things.
+exam-info|The exam has 20 questions chosen at random, 30 minutes and a pass mark of 80 percent. You have two attempts, so review the parts you were unsure of before starting.
+end|Open the "Exam" tab when you are ready. Take your time and read each question fully.
 
 # work-at-height
 cover|You study this course on your own. It explains how falls happen and how to prevent them. Read the explanation under each slide.//It does not replace practical harness, scaffold or MEWP training. A 20-question exam comes at the end.
