@@ -13,9 +13,11 @@ document.head.append(style);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
 const head = el("div", "wz-head"), count = el("div", "wz-count"), bar = el("div", "wz-bar"), fill = el("i");
 bar.append(fill); head.append(count, bar); count.setAttribute("aria-live", "polite");
+const note = el("p", "wz-end", "Optional details: fill in what you know, or press “Next”.");
 const end = el("p", "wz-end", "All steps are filled. Check with “Back” if needed, then press the button below.");
 const msg = el("div", "wz-msg"), nav = el("div", "wz-nav"), back = el("button", "secondary", "← Back"), next = el("button", "primary", "Next →");
 msg.setAttribute("role", "alert"); back.type = next.type = "button"; nav.append(back, next);
+head.append(note);
 format.before(head);
 actions.before(end, msg, nav);
 
@@ -39,7 +41,22 @@ function collect() {
   // The search box and the list it filters belong to one step.
   const find = steps.findIndex(s => s.key.id === "qp-find-field");
   if (find >= 0 && steps[find + 1]) steps.splice(find, 2, { key: steps[find].key, parts: [...steps[find].parts, ...steps[find + 1].parts] });
-  return steps;
+  return joinOptional(steps);
+}
+
+// Optional: marked so, kept under “More details”, or a free text field without the required star.
+function optional(step) {
+  const node = step.key;
+  if (node === panel || node.closest("details.more,#ms-data")) return true;
+  const label = node.querySelector("label")?.textContent || "";
+  if (label.trim().endsWith("*") || node.id === "qp-find-field") return false;
+  return label.includes("(optional") || !!node.querySelector("textarea,input:not([type]),input[type=text],input[type=date]");
+}
+// All optional fields are filled on one screen, the last one.
+function joinOptional(steps) {
+  const extra = steps.filter(optional);
+  if (extra.length < 2) return steps;
+  return [...steps.filter(s => !extra.includes(s)), { key: extra[0].key, extra: true, parts: extra.flatMap(s => s.parts) }];
 }
 
 function paint(node, parts) {
@@ -64,7 +81,8 @@ function render() {
   if (steps.length) roots.forEach(r => { if (!gone(r)) paint(r, parts); });
   else roots.forEach(r => { r.classList.remove("wz-off"); r.querySelectorAll(".wz-off").forEach(x => x.classList.remove("wz-off")); });
   document.querySelectorAll(".wz-step").forEach(x => x.classList.remove("wz-step"));
-  if (current) current.classList.add("wz-step");
+  parts.forEach(x => x.classList.add("wz-step"));
+  show(note, !last && !!steps[index].extra);
   [head, nav].forEach(n => show(n, !!steps.length));
   show(end, !!steps.length && last);
   show($("generate"), !steps.length || last);

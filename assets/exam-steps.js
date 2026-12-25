@@ -29,15 +29,14 @@
     }};
   }
 
-  /* ---- registration: name → company → e-mail → terms and start ---- */
+  /* ---- registration: name → e-mail and optional company → terms and start ---- */
   var field = function(id){ var i = $(id); return i ? i.closest(".field") : null; };
   var consents = Array.prototype.slice.call(start.querySelectorAll(".consent"));
   var warn = start.querySelector(".warn");
   var privacy = start.querySelectorAll("p.muted");
   var groups = [
     [warn, field("fname")],
-    [field("fcomp")],
-    [field("fmail")],
+    [field("fmail"), field("fcomp")],
     consents.concat([begin, $("startMsg")], Array.prototype.filter.call(privacy, function(p){ return p.id !== "startMsg"; }))
   ].map(function(g){ return g.filter(Boolean); });
   var reg = stepper(T.step), s = 0;
@@ -52,7 +51,7 @@
   }
   function nextReg(){
     if (s === 0 && $("fname").value.trim().length < 3) { reg.msg.textContent = T.name; return; }
-    if (s === 2 && !/^\S+@\S+\.\S+$/.test($("fmail").value.trim())) { reg.msg.textContent = T.mail; return; }
+    if (s === 1 && !/^\S+@\S+\.\S+$/.test($("fmail").value.trim())) { reg.msg.textContent = T.mail; return; }
     showReg(s + 1, true);
   }
   reg.next.addEventListener("click", nextReg);
