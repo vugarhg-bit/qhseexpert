@@ -83,6 +83,10 @@ def main():
     for x in cat:
         src, bank = ROOT / 'training' / 'src' / f"{x['slug']}.json", ROOT / 'training' / 'banks' / f"{x['slug']}.json"
         if src.exists(): x['slides'] = len(json.loads(src.read_text(encoding='utf-8'))['slides']) + live.get(x['slug'], 0)
+        for l in ('ru', 'az'):
+            page = ROOT / 'training' / x['slug'] / l / 'index.html'
+            m = page.exists() and re.search(r'const DATA = (\{.*?\});\n', page.read_text(encoding='utf-8'), re.S)
+            if m: x['title_' + l] = json.loads(m.group(1))['course']['title']
         if bank.exists(): x['questions'] = len(json.loads(bank.read_text(encoding='utf-8'))['questions'])
     cj.write_text(json.dumps(cat, indent=1, ensure_ascii=False), encoding='utf-8')
     print('patches applied')

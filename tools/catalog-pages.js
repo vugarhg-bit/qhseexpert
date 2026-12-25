@@ -45,7 +45,7 @@ const L = {
     howH: "How the free course and certificate work",
     steps: [["Study", "Open any course and go through the slides. Free, no registration."], ["Pass the exam", "20 questions, 30 minutes, pass mark 80%, two attempts. Free."], ["See your certificate", "A preview with a “Not registered” watermark appears at once. It cannot be printed."], ["Register it", "Registration fee $20: after payment you receive the official PDF certificate and the number becomes verifiable online."]],
     catH: "Course catalogue",
-    catP: "All courses are in English. Each one ends with a 20-question exam drawn from a larger question bank, so two people rarely get the same paper.",
+    catP: "Every course is available in English, Azerbaijani and Russian. Each one ends with a 20-question exam drawn from a larger question bank, so two people rarely get the same paper.",
     groups: { risk: "High-risk work and permits", health: "Health hazards", sys: "Risk assessment and investigation", qa: "Quality, QA/QC and audit", other: "Other courses" },
     meta: (c) => `${c.code} · ${c.duration} · ${c.slides} slides · ${c.questions} questions in the bank`,
     open: "Open course →", tpl: "Matching templates:",
@@ -61,7 +61,7 @@ const L = {
     co: "Many contractors use free online modules as pre-reading before a toolbox talk or classroom session, and keep the certificates in the training records. QHSE Expert can also deliver the same topics as live training for your crew, with attendance records, and supply the matching procedures, permits and checklists.",
     coBtn: "Ask about team training", kitsBtn: "See template kits", docsBtn: "Browse the document library",
     faqH: "Frequently asked questions",
-    faq: [["Are the courses really free?", "Yes. Studying, the exam and the result are free with no registration. You pay only if you want the registered PDF certificate ($20)."], ["Is the certificate accredited?", "No. It is a numbered QHSE Expert certificate of completion that employers can verify online. It is not a NEBOSH, IOSH or other awarding-body qualification."], ["What language are the courses in?", "English. The website is also available in Azerbaijani and Russian."], ["How many attempts do I have?", "Two attempts per course. The pass mark is 80%."], ["How does an employer check my certificate?", "They enter the certificate number on the verification page at qhseexpert.com/verify/."]],
+    faq: [["Are the courses really free?", "Yes. Studying, the exam and the result are free with no registration. You pay only if you want the registered PDF certificate ($20)."], ["Is the certificate accredited?", "No. It is a numbered QHSE Expert certificate of completion that employers can verify online. It is not a NEBOSH, IOSH or other awarding-body qualification."], ["What language are the courses in?", "English, Azerbaijani and Russian. Choose the language at the top of the course."], ["How many attempts do I have?", "Two attempts per course. The pass mark is 80%."], ["How does an employer check my certificate?", "They enter the certificate number on the verification page at qhseexpert.com/verify/."]],
     verify: "Verify a certificate", rel: [["/hse-training-baku/", "HSE training in Baku"], ["/iso-45001-documents/", "ISO 45001 and ISO 14001 HSE documents"], ["/guides/", "Practical HSE guides"]],
     home: "Home", contact: "Contact us",
   },
@@ -75,7 +75,7 @@ const L = {
     howH: "Pulsuz kurs və sertifikat necə işləyir",
     steps: [["Öyrənin", "İstənilən kursu açın və slaydlara baxın. Pulsuz, qeydiyyatsız."], ["İmtahan verin", "20 sual, 30 dəqiqə, keçid balı 80%, iki cəhd. Pulsuz."], ["Sertifikata baxın", "“Qeydiyyatdan keçməyib” su nişanlı nümunə dərhal görünür. Çap etmək olmur."], ["Qeydiyyatdan keçirin", "Qeydiyyat haqqı 20 $: ödənişdən sonra rəsmi PDF sertifikat alırsınız və nömrə onlayn yoxlanılır."]],
     catH: "Kurs kataloqu",
-    catP: "Bütün kurslar ingilis dilindədir. Hər kurs böyük sual bazasından seçilən 20 suallıq imtahanla bitir, ona görə iki nəfərə nadir hallarda eyni variant düşür.",
+    catP: "Bütün kurslar ingilis, Azərbaycan və rus dillərində var. Hər kurs böyük sual bazasından seçilən 20 suallıq imtahanla bitir, ona görə iki nəfərə nadir hallarda eyni variant düşür.",
     groups: { risk: "Yüksək riskli işlər və iş icazələri", health: "Sağlamlıq təhlükələri", sys: "Risklərin qiymətləndirilməsi və araşdırma", qa: "Keyfiyyət, QA/QC və audit", other: "Digər kurslar" },
     meta: (c) => `${c.code} · ${c.duration.replace("h", "saat").replace("min", "dəq")} · ${c.slides} slayd · bazada ${c.questions} sual`,
     open: "Kursu açın →", tpl: "Uyğun şablonlar:",
@@ -91,7 +91,7 @@ const L = {
     co: "Bir çox podratçılar pulsuz onlayn modullardan təlimat (toolbox talk) və ya sinif məşğələsindən əvvəl ilkin oxu materialı kimi istifadə edir və sertifikatları təlim qeydlərində saxlayır. QHSE Expert eyni mövzuları briqadanız üçün iştirak qeydləri ilə canlı təlim kimi də keçirə və uyğun prosedurları, iş icazələrini və yoxlama siyahılarını təqdim edə bilər.",
     coBtn: "Komanda təlimi haqqında soruşun", kitsBtn: "Şablon dəstlərinə baxın", docsBtn: "Sənəd kitabxanası",
     faqH: "Tez-tez verilən suallar",
-    faq: [["Kurslar həqiqətən pulsuzdur?", "Bəli. Öyrənmə, imtahan və nəticə pulsuzdur, qeydiyyat tələb olunmur. Yalnız qeydiyyatlı PDF sertifikat istəsəniz ödəyirsiniz (20 $)."], ["Sertifikat akkreditə olunub?", "Xeyr. Bu, işəgötürənlərin onlayn yoxlaya biləcəyi nömrəli QHSE Expert kurs bitirmə sertifikatıdır. NEBOSH, IOSH və ya digər təşkilatın ixtisası deyil."], ["Kurslar hansı dildədir?", "İngilis dilində. Sayt həmçinin Azərbaycan və rus dillərindədir."], ["Neçə cəhd var?", "Hər kurs üçün iki cəhd. Keçid balı 80%."], ["İşəgötürən sertifikatı necə yoxlayır?", "Sertifikat nömrəsini qhseexpert.com/verify/ yoxlama səhifəsinə daxil edir."]],
+    faq: [["Kurslar həqiqətən pulsuzdur?", "Bəli. Öyrənmə, imtahan və nəticə pulsuzdur, qeydiyyat tələb olunmur. Yalnız qeydiyyatlı PDF sertifikat istəsəniz ödəyirsiniz (20 $)."], ["Sertifikat akkreditə olunub?", "Xeyr. Bu, işəgötürənlərin onlayn yoxlaya biləcəyi nömrəli QHSE Expert kurs bitirmə sertifikatıdır. NEBOSH, IOSH və ya digər təşkilatın ixtisası deyil."], ["Kurslar hansı dildədir?", "İngilis, Azərbaycan və rus dillərində. Dil kurs səhifəsinin yuxarısında seçilir."], ["Neçə cəhd var?", "Hər kurs üçün iki cəhd. Keçid balı 80%."], ["İşəgötürən sertifikatı necə yoxlayır?", "Sertifikat nömrəsini qhseexpert.com/verify/ yoxlama səhifəsinə daxil edir."]],
     verify: "Sertifikatı yoxlayın", rel: [["/az/hse-training-baku/", "Bakıda SƏTƏM təlimləri"], ["/az/iso-45001-documents/", "ISO 45001 və ISO 14001 SƏTƏM sənədləri"], ["/az/guides/", "SƏTƏM bələdçiləri"]],
     home: "Ana səhifə", contact: "Əlaqə",
   },
@@ -105,7 +105,7 @@ const L = {
     howH: "Как работают бесплатный курс и сертификат",
     steps: [["Изучите", "Откройте любой курс и пройдите слайды. Бесплатно, без регистрации."], ["Сдайте экзамен", "20 вопросов, 30 минут, проходной балл 80%, две попытки. Бесплатно."], ["Посмотрите сертификат", "Сразу появляется образец с водяным знаком «Не зарегистрирован». Распечатать его нельзя."], ["Зарегистрируйте", "Регистрация — 20 $: после оплаты вы получите официальный PDF-сертификат, а номер можно будет проверить онлайн."]],
     catH: "Каталог курсов",
-    catP: "Все курсы на английском языке. Каждый заканчивается экзаменом из 20 вопросов, выбранных из большого банка, поэтому двум людям редко попадается одинаковый вариант.",
+    catP: "Все курсы доступны на английском, азербайджанском и русском языках. Каждый заканчивается экзаменом из 20 вопросов, выбранных из большого банка, поэтому двум людям редко попадается одинаковый вариант.",
     groups: { risk: "Работы повышенной опасности и наряды-допуски", health: "Вредные факторы и здоровье", sys: "Оценка рисков и расследование", qa: "Качество, QA/QC и аудит", other: "Другие курсы" },
     meta: (c) => `${c.code} · ${c.duration.replace("h", "ч").replace("min", "мин")} · ${c.slides} слайдов · ${c.questions} вопросов в банке`,
     open: "Открыть курс →", tpl: "Подходящие шаблоны:",
@@ -121,7 +121,7 @@ const L = {
     co: "Многие подрядчики используют бесплатные онлайн-модули как предварительное чтение перед toolbox talk или занятием в классе и хранят сертификаты в записях об обучении. QHSE Expert также может провести те же темы как очное обучение для вашей бригады с ведомостью посещения и предоставить соответствующие процедуры, наряды-допуски и чек-листы.",
     coBtn: "Спросить об обучении команды", kitsBtn: "Комплекты шаблонов", docsBtn: "Библиотека документов",
     faqH: "Частые вопросы",
-    faq: [["Курсы действительно бесплатные?", "Да. Обучение, экзамен и результат бесплатны и без регистрации. Платить нужно, только если вам нужен зарегистрированный PDF-сертификат (20 $)."], ["Сертификат аккредитован?", "Нет. Это номерной сертификат QHSE Expert о прохождении курса, который работодатель может проверить онлайн. Это не квалификация NEBOSH, IOSH или другой организации."], ["На каком языке курсы?", "На английском. Сайт также доступен на азербайджанском и русском."], ["Сколько попыток?", "Две попытки на курс. Проходной балл 80%."], ["Как работодатель проверит сертификат?", "Введёт номер сертификата на странице проверки qhseexpert.com/verify/."]],
+    faq: [["Курсы действительно бесплатные?", "Да. Обучение, экзамен и результат бесплатны и без регистрации. Платить нужно, только если вам нужен зарегистрированный PDF-сертификат (20 $)."], ["Сертификат аккредитован?", "Нет. Это номерной сертификат QHSE Expert о прохождении курса, который работодатель может проверить онлайн. Это не квалификация NEBOSH, IOSH или другой организации."], ["На каком языке курсы?", "На английском, азербайджанском и русском. Язык выбирается вверху страницы курса."], ["Сколько попыток?", "Две попытки на курс. Проходной балл 80%."], ["Как работодатель проверит сертификат?", "Введёт номер сертификата на странице проверки qhseexpert.com/verify/."]],
     verify: "Проверить сертификат", rel: [["/ru/hse-training-baku/", "Обучение по охране труда в Баку"], ["/ru/iso-45001-documents/", "Документы по охране труда ISO 45001"], ["/ru/guides/", "Руководства по HSE"]],
     home: "Главная", contact: "Связаться",
   },
@@ -143,18 +143,19 @@ module.exports = function build(DOCS) {
     const ld = [
       { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: t.home, item: SITE + LP[lang] }, { "@type": "ListItem", position: 2, name: t.h1, item: url }] },
       { "@context": "https://schema.org", "@type": "ItemList", name: t.h1, url, numberOfItems: n, itemListElement: courses.map((c, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}/training/${c.slug}/`,
-        item: { "@type": "Course", name: c.title, courseCode: c.code, description: c.summary, url: `${SITE}/training/${c.slug}/`, inLanguage: "en", isAccessibleForFree: true, provider: { "@type": "Organization", name: "QHSE Expert", url: SITE + "/" },
+        item: { "@type": "Course", name: c.title, courseCode: c.code, description: c.summary, url: `${SITE}/training/${c.slug}/`, inLanguage: ["en", "az", "ru"], isAccessibleForFree: true, provider: { "@type": "Organization", name: "QHSE Expert", url: SITE + "/" },
           hasCourseInstance: { "@type": "CourseInstance", courseMode: "online", ...(iso(c.duration) ? { courseWorkload: iso(c.duration) } : {}) } } })) },
       { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: t.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) },
     ];
-    const card = c => `<a class="cbtn" href="/training/${c.slug}/">${esc(c.title)}</a>`;
+    const href = c => `/training/${c.slug}/${lang === "en" ? "" : lang + "/"}`, name = c => c["title_" + lang] || c.title;
+    const card = c => `<a class="cbtn" href="${href(c)}">${esc(name(c))}</a>`;
     const share = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url + "?utm_source=linkedin&utm_medium=share&utm_campaign=free-courses")}`;
     const body = `<p class="meta" style="font-size:14px"><a href="${LP[lang]}">${esc(t.home)}</a> › ${esc(t.h1)}</p><span class="kick">${esc(t.kick)}</span><h1>${esc(t.h1)}</h1><p class="lead">${esc(t.lead(n))}</p><p class="meta">${esc(t.by)}</p>
 <p><a class="btn dark" href="#catalogue">${esc(t.start)}</a><a class="btn" href="${share}" target="_blank" rel="noopener">${esc(t.share)}</a><a class="btn" href="mailto:info@qhseexpert.com?subject=${encodeURIComponent("QHSE Expert: " + t.team)}">${esc(t.team)}</a></p>
 <h2>${esc(t.howH)}</h2><ol class="hc">${t.steps.map(([h, d]) => `<li><b>${esc(h)}.</b> ${esc(d)}</li>`).join("")}</ol><p><a href="/verify/">${esc(t.verify)} →</a></p>
 <h2 id="catalogue">${esc(t.catH)}</h2><p>${esc(t.catP)}</p>
 ${groups.map(g => `<h3 style="margin-top:28px">${esc(t.groups[g.id])} (${g.list.length})</h3><div class="cg">${g.list.map(card).join("")}</div>`).join("\n")}
-<h2>${esc(t.roleH)}</h2><p>${esc(t.roleP)}</p><div class="rl">${ROLES.map(([r, ss]) => { const ok = ss.filter(s => by[s]); return ok.length ? `<div class="rc"><h3>${esc(t.roles[r])}</h3><ol>${ok.map(s => `<li><a class="cbtn sm" href="/training/${s}/">${esc(by[s].title)}</a></li>`).join("")}</ol></div>` : ""; }).join("")}</div>
+<h2>${esc(t.roleH)}</h2><p>${esc(t.roleP)}</p><div class="rl">${ROLES.map(([r, ss]) => { const ok = ss.filter(s => by[s]); return ok.length ? `<div class="rc"><h3>${esc(t.roles[r])}</h3><ol>${ok.map(s => `<li><a class="cbtn sm" href="${href(by[s])}">${esc(name(by[s]))}</a></li>`).join("")}</ol></div>` : ""; }).join("")}</div>
 <h2>${esc(t.isH)}</h2><ul class="ck">${t.is.map(x => `<li>${esc(x)}</li>`).join("")}</ul>
 <h2>${esc(t.tipsH)}</h2><ol class="hc">${t.tips.map(x => `<li>${esc(x)}</li>`).join("")}</ol>
 <h2>${esc(t.coH)}</h2><p>${esc(t.co)}</p><p><a class="btn dark" href="mailto:info@qhseexpert.com?subject=${encodeURIComponent("QHSE Expert: " + t.coBtn)}">${esc(t.coBtn)}</a><a class="btn" href="${LP[lang]}#kits">${esc(t.kitsBtn)}</a><a class="btn" href="${p}/documents/">${esc(t.docsBtn)}</a></p>

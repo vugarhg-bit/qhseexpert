@@ -53,6 +53,21 @@
       s[0].textContent = t[k]; s[1].textContent = n + " " + t.n;
     });
   }
+  // Course links and titles follow the language of the site.
+  var catalogue = {};
+  function localise(){
+    var lang = document.documentElement.lang, sfx = lang === "ru" || lang === "az" ? lang + "/" : "";
+    document.querySelectorAll('a[href^="/training/"]').forEach(function(a){
+      var slug = a.getAttribute("href").split("/")[2], c = catalogue[slug];
+      if (!c) return;
+      a.setAttribute("href", "/training/" + slug + "/" + sfx);
+      if (a.classList.contains("trbtn")) a.textContent = (sfx && c["title_" + lang]) || c.title;
+    });
+  }
+  fetch("/training/courses.json", {cache:"no-store"}).then(function(r){ return r.json(); }).then(function(list){
+    list.forEach(function(c){ catalogue[c.slug] = c; }); localise();
+  }).catch(function(){});
+  new MutationObserver(localise).observe(document.documentElement, {attributes:true, attributeFilter:["lang"]});
   new MutationObserver(words).observe(document.documentElement, {attributes:true, attributeFilter:["lang"]});
   words(); show();
 })();
