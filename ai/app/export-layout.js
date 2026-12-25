@@ -150,7 +150,7 @@ export function buildDocx(lib, { type, obj, intake, accent = "1F4E79", font = "A
     kids.push(h2("4. Sign-off and crew briefing"), table(sw, [head(["", "Name", "Position", "Signature", "Date"], sw), ...signRows.map(r => line(r, sw, 360))]), para("", { size: 8, keepNext: true }), table(bw, [head(["Crew member", "Signature", "Crew member", "Signature"], bw), ...Array.from({ length: 4 }, () => line(["", "", "", ""], bw, 340))]));
   } else {
   const dp = detailPairs(type, obj, intake), dw = small ? [2300, 5500, 2300, 5500] : [3000, 8200, 3000, 8200], dr = [];
-  for (let i = 0; i < dp.length; i += 2) dr.push(new TableRow({ cantSplit: true, children: [dp[i], dp[i + 1]].flatMap(([k, v], j) => [cell([para(k, { bold: true })], dw[j * 2], { fill: "E8EEF5" }), cell([para(v, /^DRAFT/.test(v) ? { bold: true, color: "9B2C2C" } : {})], dw[j * 2 + 1])]) }));
+  for (let i = 0; i < dp.length; i += 2) dr.push(new TableRow({ cantSplit: true, children: [dp[i], dp[i + 1] || ["", ""]].flatMap(([k, v], j) => [cell([para(k, { bold: true })], dw[j * 2], { fill: "E8EEF5" }), cell([para(v)], dw[j * 2 + 1])]) }));
   kids.push(table(dw, dr), h2(type === "risk_assessment" ? "1. Activity and basis of the assessment" : "1. Scope, method and organisation"));
   const kw = [small ? 2300 : 3600, TOTAL - (small ? 2300 : 3600)];
   kids.push(table(kw, basisRows(type, obj, tpl).map(([k, v]) => new TableRow({ children: [cell([para(k, { bold: true })], kw[0], { fill: "E8EEF5" }), cell(body(v, true), kw[1])] }))));
@@ -198,7 +198,7 @@ export function buildPdf(jsPDF, autoTable, { type, obj, intake, accent = "1F4E79
     if (images.length) { h("Site drawing and photos"); pics(); }
     if (y > H - 78) { pdf.addPage(); y = 16; } h("4. Sign-off and crew briefing"); table({ head: [["", "Name", "Position", "Signature", "Date"]], body: signRows, styles: { ...st, minCellHeight: 7 }, columnStyles: Object.fromEntries([0.28, 0.24, 0.2, 0.18, 0.1].map((x, i) => [i, { cellWidth: x * W }])) }); table({ head: [["Crew member", "Signature", "Crew member", "Signature"]], body: Array.from({ length: 4 }, () => ["", "", "", ""]), styles: { ...st, minCellHeight: 7 } });
   } else {
-  const dp = detailPairs(type, obj, intake), dr = []; for (let i = 0; i < dp.length; i += 2) dr.push([...dp[i], ...dp[i + 1]].map(pdfText));
+  const dp = detailPairs(type, obj, intake), dr = []; for (let i = 0; i < dp.length; i += 2) dr.push([...dp[i], ...(dp[i + 1] || ["", ""])].map(pdfText));
   add({ body: dr, columnStyles: { 0: key(small ? 34 : 42), 1: { cellWidth: W / 2 - (small ? 34 : 42) }, 2: key(small ? 34 : 42), 3: { cellWidth: W / 2 - (small ? 34 : 42) } } });
   h(type === "risk_assessment" ? "1. Activity and basis of the assessment" : "1. Scope, method and organisation");
   add({ body: basisRows(type, obj, tpl).map(([k, v]) => [k, join(v, true)]), columnStyles: { 0: key(small ? 34 : 48), 1: { cellWidth: W - (small ? 34 : 48) } } });

@@ -92,6 +92,8 @@ jobs:
           print("AI type-specific RA/MS/Document Control templates, custom-template mapping, company-template persistence and provider detection: PASS")
           PY
           node ai/tests/template-mapping.test.mjs
+      - name: AI generator tests (documents and exports must build)
+        run: for t in ai/tests/*.test.mjs; do node --test "$t" || exit 1; done
       - name: Validate Cloudflare Pages function syntax
         run: |
           for file in functions/api/config.js functions/api/ai/generate.js functions/api/ai/documents.js; do
