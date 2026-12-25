@@ -134,7 +134,7 @@ def validate(c):
     if not re.fullmatch(r'[a-z0-9-]+', c['slug']): err.append('bad slug')
     if not re.fullmatch(r'QE-[A-Z]{2,5}-\d{2}', c['code']): err.append('code must look like QE-ABC-01')
     n = len(c['slides'])
-    if not 45 <= n <= 90: err.append(f'{n} slides; need 45-90')
+    if not 45 <= n <= 130: err.append(f'{n} slides; need 45-130')
     ids = [s.get('id') for s in c['slides']]
     if len(set(ids)) != n: err.append('duplicate slide ids')
     if c['slides'][0].get('layout') != 'cover': err.append('first slide must be cover')

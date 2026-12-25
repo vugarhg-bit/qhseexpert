@@ -4,7 +4,7 @@
  "title": "Internal Audit Basics (ISO 19011)",
  "subtitle": "Planning, conducting, reporting and following up internal audits — course for QHSE staff, engineers and supervisors",
  "summary": "Audit terms and the seven principles, risk-based audit programmes, audit plans and checklists, interviews and evidence, writing nonconformities, reports and follow-up.",
- "duration": "1 h 05 min",
+ "duration": "1 h 10 min",
  "status": "Approved",
  "date": "2026-12-05",
  "plan": {
@@ -1103,6 +1103,265 @@
     "ISO 9001:2026, clause 9.2 Internal audit",
     "ISO 9000:2026, Fundamentals and vocabulary",
     "ISO/IEC 17021-1:2015 for certification body terms"
+   ]
+  },
+  {
+   "id": "deep-6",
+   "title": "Advanced practice",
+   "notes": "",
+   "layout": "statement",
+   "sub": "From a correct audit to a useful one: preparation, interviews, evidence and follow-up in depth."
+  },
+  {
+   "id": "deep-7",
+   "title": "Prepare with a process picture",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Input",
+     "What starts the process and who sends it?"
+    ],
+    [
+     "Output",
+     "What leaves it and who depends on it?"
+    ],
+    [
+     "Controls",
+     "Which criteria, checks and records should exist?"
+    ],
+    [
+     "Risk",
+     "Where would failure hurt the customer or people most?"
+    ]
+   ]
+  },
+  {
+   "id": "deep-8",
+   "title": "Worked example: audit trail for purchasing",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Step",
+    "Ask to see",
+    "Compare with"
+   ],
+   "rows": [
+    [
+     "Need",
+     "Request with requirement",
+     "Order sent to supplier"
+    ],
+    [
+     "Order",
+     "Approved supplier status",
+     "Evaluation record"
+    ],
+    [
+     "Receipt",
+     "Inspection result",
+     "Order requirement"
+    ],
+    [
+     "Use",
+     "Identity on the job",
+     "Receipt record"
+    ]
+   ]
+  },
+  {
+   "id": "deep-9",
+   "title": "Listening during interviews",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Explain first",
+     "Say why you are there and that the process is audited, not the person."
+    ],
+    [
+     "One question",
+     "Ask one thing at a time and wait."
+    ],
+    [
+     "Repeat back",
+     "\\\"So the check is done before release, is that right?\\\""
+    ],
+    [
+     "Thank",
+     "End politely, even when you found a gap."
+    ]
+   ]
+  },
+  {
+   "id": "deep-10",
+   "title": "Choosing a sample",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Situation",
+    "Sampling idea",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Many similar records",
+     "Random picks across the period",
+     "Avoids hand-picked items"
+    ],
+    [
+     "Several shifts",
+     "Include nights and weekends",
+     "Practice differs"
+    ],
+    [
+     "Recent change",
+     "Before and after",
+     "Shows if change was controlled"
+    ],
+    [
+     "Past problem",
+     "Target the same area",
+     "Tests the corrective action"
+    ]
+   ]
+  },
+  {
+   "id": "deep-11",
+   "title": "Testing evidence",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Verify",
+     "Check an answer with a record or an observation."
+    ],
+    [
+     "Date it",
+     "Evidence must belong to the period audited."
+    ],
+    [
+     "Identify",
+     "Note job, item, equipment or document number."
+    ],
+    [
+     "Keep neutral",
+     "Write what you saw before what you think."
+    ]
+   ]
+  },
+  {
+   "id": "deep-12",
+   "title": "Exercise: finding or observation? (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Evidence",
+    "Best judgement",
+    "Reason"
+   ],
+   "rows": [
+    [
+     "Required review not done for 6 months",
+     "Nonconformity",
+     "Requirement not met"
+    ],
+    [
+     "Form is awkward but used correctly",
+     "Opportunity",
+     "Nothing is breached"
+    ],
+    [
+     "Old version at one workstation",
+     "Nonconformity",
+     "Wrong information in use"
+    ],
+    [
+     "One person unsure, records correct",
+     "Observation",
+     "Follow up, limited evidence"
+    ]
+   ]
+  },
+  {
+   "id": "deep-13",
+   "title": "Building the report",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Summary",
+     "Say whether the process achieves what it should."
+    ],
+    [
+     "Findings",
+     "Requirement, evidence and gap for each one."
+    ],
+    [
+     "Strengths",
+     "Name good practice worth copying."
+    ],
+    [
+     "Limits",
+     "State what was not covered and why."
+    ]
+   ]
+  },
+  {
+   "id": "deep-14",
+   "title": "From finding to closure",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Stage",
+    "Owner",
+    "Auditor checks"
+   ],
+   "rows": [
+    [
+     "Correction",
+     "Process owner",
+     "Immediate problem removed"
+    ],
+    [
+     "Cause analysis",
+     "Process owner",
+     "Cause explains the evidence"
+    ],
+    [
+     "Corrective action",
+     "Named person",
+     "Action matches the cause"
+    ],
+    [
+     "Effectiveness",
+     "Auditor or manager",
+     "No repeat in the agreed period"
+    ]
+   ]
+  },
+  {
+   "id": "deep-15",
+   "title": "Growing as an auditor",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Reflect",
+     "After each audit, note one question that worked and one that did not."
+    ],
+    [
+     "Pair up",
+     "Audit with a more experienced colleague."
+    ],
+    [
+     "Learn the process",
+     "Read the procedure and watch the work before judging it."
+    ],
+    [
+     "Ask feedback",
+     "Auditees can tell you whether the audit was fair and useful."
+    ]
    ]
   },
   {

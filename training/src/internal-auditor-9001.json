@@ -4,7 +4,7 @@
  "title": "Internal Auditor: Professional Level (ISO 9001:2026)",
  "subtitle": "Plan, conduct and report an internal audit with ISO 9001:2026 and ISO 19011:2026",
  "summary": "Audit principles, ISO 9001:2026 clauses 4–10, audit programme, preparation, evidence, findings, reports and corrective action.",
- "duration": "1 h 10 min",
+ "duration": "1 h 15 min",
  "status": "Approved",
  "date": "2026-12-17",
  "plan": {
@@ -51,32 +51,32 @@
     [
      "1",
      "Audit and the role of the internal auditor",
-     "5 min"
+     "10 min"
     ],
     [
      "2",
      "ISO 9001:2026 through the auditor's eyes: clauses 4–7",
-     "5 min"
+     "10 min"
     ],
     [
      "3",
      "Clauses 8–10: operation, evaluation, improvement",
-     "5 min"
+     "10 min"
     ],
     [
      "4",
      "The audit programme and preparation",
-     "5 min"
+     "10 min"
     ],
     [
      "5",
      "Conducting the audit, findings and report",
-     "5 min"
+     "10 min"
     ],
     [
      "6",
      "Corrective action, ethics and special cases",
-     "5 min"
+     "10 min"
     ],
     [
      "Exam",
@@ -1567,6 +1567,331 @@
    "notes": "",
    "layout": "statement",
    "sub": "A tidy file can hide a process that does not work. Follow the work."
+  },
+  {
+   "id": "deep-26",
+   "title": "Advanced practice",
+   "notes": "",
+   "layout": "statement",
+   "sub": "Eight audit situations in depth: what to ask, what to sample and how to judge what you find."
+  },
+  {
+   "id": "deep-27",
+   "title": "Auditing design and development",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Inputs",
+     "Are customer, legal and performance needs written down before design starts?"
+    ],
+    [
+     "Controls",
+     "Who reviewed, verified and validated, and where is the result?"
+    ],
+    [
+     "Outputs",
+     "Can production use them, with acceptance criteria stated?"
+    ],
+    [
+     "Changes",
+     "Pick one change and trace approval, impact and communication."
+    ]
+   ]
+  },
+  {
+   "id": "deep-28",
+   "title": "Design audit trail",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Sample",
+    "Evidence",
+    "Warning sign"
+   ],
+   "rows": [
+    [
+     "One recent design",
+     "Input list and review notes",
+     "Inputs written after design"
+    ],
+    [
+     "One review action",
+     "Closure record",
+     "Action still open at release"
+    ],
+    [
+     "One change",
+     "Approval and impact check",
+     "Drawing changed, stock not checked"
+    ],
+    [
+     "One handover",
+     "Acceptance criteria",
+     "\\\"As usual\\\" instead of a value"
+    ]
+   ]
+  },
+  {
+   "id": "deep-29",
+   "title": "Auditing purchasing and suppliers",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Criteria",
+     "How are suppliers selected, and against what?"
+    ],
+    [
+     "Information",
+     "Does the order state the requirement the supplier must meet?"
+    ],
+    [
+     "Verification",
+     "What is checked on receipt, and by whom?"
+    ],
+    [
+     "Performance",
+     "What happens when a supplier's results get worse?"
+    ]
+   ]
+  },
+  {
+   "id": "deep-30",
+   "title": "Auditing calibration and measuring resources",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Ask",
+    "Look at",
+    "Warning sign"
+   ],
+   "rows": [
+    [
+     "Which measurements decide acceptance?",
+     "List of instruments",
+     "Gauge in use is not on the list"
+    ],
+    [
+     "Is status visible?",
+     "Label or register",
+     "Due date passed"
+    ],
+    [
+     "Is traceability needed and shown?",
+     "Calibration certificate",
+     "Certificate with no results"
+    ],
+    [
+     "What if found out of tolerance?",
+     "Impact assessment",
+     "Gauge replaced, product ignored"
+    ]
+   ]
+  },
+  {
+   "id": "deep-31",
+   "title": "Auditing customer complaints",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Capture",
+     "Are complaints by phone or message recorded, or only formal letters?"
+    ],
+    [
+     "Response",
+     "Who owns the reply and by when?"
+    ],
+    [
+     "Cause",
+     "Is the cause analysed, or only the product replaced?"
+    ],
+    [
+     "Learning",
+     "Do repeated themes reach management review?"
+    ]
+   ]
+  },
+  {
+   "id": "deep-32",
+   "title": "Auditing competence and knowledge",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Ask",
+    "Look at",
+    "Warning sign"
+   ],
+   "rows": [
+    [
+     "What must this person be able to do?",
+     "Role requirements",
+     "Only a job title"
+    ],
+    [
+     "How was it confirmed?",
+     "Observation or test record",
+     "Attendance sheet only"
+    ],
+    [
+     "What if only one person knows?",
+     "Cover plan",
+     "Work stops in their absence"
+    ],
+    [
+     "How are lessons kept?",
+     "Records and updates",
+     "Same mistake by a new starter"
+    ]
+   ]
+  },
+  {
+   "id": "deep-33",
+   "title": "Auditing changes",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Trigger",
+     "New equipment, people, software, supplier or site."
+    ],
+    [
+     "Before",
+     "Was the effect on quality considered before the change?"
+    ],
+    [
+     "During",
+     "Who was told, trained and given new documents?"
+    ],
+    [
+     "After",
+     "Did anyone check that the change worked?"
+    ]
+   ]
+  },
+  {
+   "id": "deep-34",
+   "title": "Exercise: conformity or not? (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Evidence",
+    "Best judgement",
+    "Reason"
+   ],
+   "rows": [
+    [
+     "Procedure says weekly, done weekly, not signed",
+     "Look further",
+     "Other evidence may show it was done"
+    ],
+    [
+     "2 of 8 gauges overdue, both used for release",
+     "Nonconformity",
+     "Required control not maintained"
+    ],
+    [
+     "Operator explains steps without reading",
+     "Conformity so far",
+     "Verify against records"
+    ],
+    [
+     "Objective missed, actions under way",
+     "Usually not a breach",
+     "Check review and follow-up"
+    ]
+   ]
+  },
+  {
+   "id": "deep-35",
+   "title": "Exercise: improve the statement (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Draft",
+    "Problem",
+    "Better"
+   ],
+   "rows": [
+    [
+     "Calibration is bad",
+     "No facts",
+     "Gauge G-12 used 3 days after due date"
+    ],
+    [
+     "Supplier control missing",
+     "Too broad",
+     "No evaluation found for 2 of 5 suppliers"
+    ],
+    [
+     "Staff are careless",
+     "Blames people",
+     "Sign-off missing on 4 of 10 job cards"
+    ],
+    [
+     "Fix the system",
+     "No requirement",
+     "State the clause, evidence and gap"
+    ]
+   ]
+  },
+  {
+   "id": "deep-36",
+   "title": "Before you write the report",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Check facts",
+     "Would the auditee recognise every piece of evidence?"
+    ],
+    [
+     "Check requirement",
+     "Is each finding tied to something actually required?"
+    ],
+    [
+     "Check grade",
+     "Is the grade based on risk and extent, not on irritation?"
+    ],
+    [
+     "Check strengths",
+     "Record what works well, with the same care."
+    ]
+   ]
+  },
+  {
+   "id": "deep-37",
+   "title": "Judging effectiveness of an action",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Question",
+    "Weak evidence",
+    "Strong evidence"
+   ],
+   "rows": [
+    [
+     "Was the cause addressed?",
+     "\\\"Staff reminded\\\"",
+     "Process or tool changed"
+    ],
+    [
+     "Is it applied?",
+     "Memo sent",
+     "Seen in use on site"
+    ],
+    [
+     "Did it work?",
+     "No complaint yet",
+     "Data over an agreed period"
+    ],
+    [
+     "Could it recur elsewhere?",
+     "Not considered",
+     "Similar processes checked"
+    ]
+   ]
   },
   {
    "layout": "statement",

@@ -1197,6 +1197,201 @@
    ]
   },
   {
+   "id": "deep-6",
+   "title": "Risk və məqsədlər işdə",
+   "notes": "",
+   "layout": "statement",
+   "sub": "Riski, tədbiri, məqsədi və təhlili birləşdirən işlənmiş nümunələr."
+  },
+  {
+   "id": "deep-7",
+   "title": "İşlənmiş nümunə: gecikən tədarük (nümunə)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Risk",
+     "Material gecikir, sifariş vaxtında hazır olmur"
+    ],
+    [
+     "Səbəb",
+     "Tək tədarükçü, erkən xəbərdarlıq yoxdur"
+    ],
+    [
+     "Tədbir",
+     "İkinci tədarükçü və həftəlik nəzarət"
+    ],
+    [
+     "Məqsəd",
+     "Vaxtında təhvili keçən ilə nisbətən artırmaq"
+    ],
+    [
+     "Yoxlama",
+     "Təhlildə aylıq meyil"
+    ]
+   ]
+  },
+  {
+   "id": "deep-8",
+   "title": "Riski aydın yazmaq",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Hadisə",
+     "Nə baş verə bilər."
+    ],
+    [
+     "Səbəb",
+     "Niyə baş verə bilər."
+    ],
+    [
+     "Təsir",
+     "Nəticəyə nə edəcək."
+    ],
+    [
+     "Sınaq",
+     "İki oxucu onu eyni cür anlayarmı?"
+    ]
+   ]
+  },
+  {
+   "id": "deep-9",
+   "title": "Zəif və güclü risk ifadələri",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Zəif",
+    "Daha güclü"
+   ],
+   "rows": [
+    [
+     "Tədarükçü problemi",
+     "Polad vərəqin gecikməsi istehsalı dayandırır"
+    ],
+    [
+     "Kadr problemi",
+     "Vacib işi yalnız bir qaynaqçı görə bilir"
+    ],
+    [
+     "Keyfiyyət riski",
+     "Köhnə reviziya təkrar işə səbəb olur"
+    ],
+    [
+     "İT",
+     "Sifariş faylının itməsi göndərişi gecikdirir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-10",
+   "title": "Göstərici seçmək",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Bağlı",
+     "Məqsədə çatdıqca dəyişir."
+    ],
+    [
+     "Əlçatan",
+     "Məlumatı böyük əziyyət olmadan toplamaq olur."
+    ],
+    [
+     "Dürüst",
+     "Real yaxşılaşma olmadan rəqəmi yaxşılaşdırmaq çətindir."
+    ],
+    [
+     "Vaxtında",
+     "Hərəkət etmək üçün kifayət qədər tez gəlir."
+    ]
+   ]
+  },
+  {
+   "id": "deep-11",
+   "title": "Gecikən və qabaqlayıcı göstəricilər",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Hədəf",
+    "Gecikən",
+    "Qabaqlayıcı"
+   ],
+   "rows": [
+    [
+     "Az qüsur",
+     "Təkrar iş payı",
+     "Təyin edilmiş nöqtələrdə yoxlama"
+    ],
+    [
+     "Vaxtında təhvil",
+     "Gecikən sifarişlər",
+     "Materialı təsdiqlənmiş sifarişlər"
+    ],
+    [
+     "Tədarükçü keyfiyyəti",
+     "Rədd edilən partiyalar",
+     "Tamamlanmış qiymətləndirmələr"
+    ]
+   ]
+  },
+  {
+   "id": "deep-12",
+   "title": "Təlim nümunəsi: hər şey «yaşıl»dır (nümunə)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Göstəricilər yaşıldır, şikayətlər isə artır"
+    ],
+    [
+     "Sual",
+     "Göstəricilər müştəri təcrübəsini əks etdirirmi?"
+    ],
+    [
+     "Tədbir",
+     "Şikayət mövzuları üzrə göstərici əlavə etmək"
+    ],
+    [
+     "Dərs",
+     "Rəqəm yerinə yetə, məqsəd isə itə bilər"
+    ]
+   ]
+  },
+  {
+   "id": "deep-13",
+   "title": "Riskləri yenidən baxmaq və bağlamaq",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Status",
+     "Tədbir görülüb, gecikir, yoxsa işləmir?"
+    ],
+    [
+     "Dəyişiklik",
+     "Kontekst və ya proses dəyişibmi?"
+    ],
+    [
+     "Qiymət",
+     "Ümidə yox, faktlara əsasən yenidən qiymətləndirin."
+    ],
+    [
+     "Bağlama",
+     "Aktual olmayan riski bağlayın və səbəbini yazın."
+    ]
+   ]
+  },
+  {
    "id": "key-rules",
    "layout": "rules",
    "title": "Yadda saxlamalı on qayda",

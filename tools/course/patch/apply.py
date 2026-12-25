@@ -33,6 +33,7 @@ def main():
     for lang in ('en', 'ru', 'az'):
         S = blocks(f's-{lang}.txt')
         for k, v in blocks(f'y-{lang}.txt').items(): S[k] = S.get(k, []) + v      # extra slides
+        for k, v in blocks(f'z-{lang}.txt').items(): S[k] = S.get(k, []) + v
         for slug in sorted(S):
             src = ROOT / 'training' / 'src' / (slug + ('' if lang == 'en' else '.' + lang) + '.json')
             c = json.loads(src.read_text(encoding='utf-8'))
