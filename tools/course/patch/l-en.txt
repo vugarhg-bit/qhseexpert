@@ -1114,66 +1114,66 @@ summary|Trust a measurement only when you can show why.
 end|Open the "Exam" tab to start the 20-question exam.
 
 # inspection-test-plans-itp
-cover|You study this course on your own. It explains the inspection and test plan, the sheet that says what will be checked, when and by whom. Read the explanation under each slide.//A 20-question exam comes at the end.
-objectives|After the course you should be able to read and prepare an ITP, use inspection points correctly and close out the records.
-agenda|The course covers the role of the ITP, its contents, inspection points, preparation, execution and close-out.
-p1|This part places the ITP in the quality system.
-definition|The ITP lists activities in work order with the criteria, the method, the record and each party's involvement.
-qa-qc|QA builds confidence through planned methods; QC checks the actual product. The ITP connects them.
-inspection-test|Inspection looks and measures, a test makes the item respond, verification confirms by evidence that a requirement is met.
-iso|ISO 9001 asks for planned control and release; an ITP is a common way to show it.
-document-tree|The ITP sits under the contract and specifications and above checklists and reports. It may not weaken what is above it.
-parties|Contractor, main contractor, client and sometimes a third party each have defined points.
-benefits|Agreeing beforehand avoids arguments at the end about what should have been checked.
-check1|It is a quality control document supporting quality assurance: it plans specific checks.
-p2|This part shows the parts of an ITP.
-header|The header identifies project, scope and revision so that nobody uses the wrong plan.
-columns|Each line answers what, against what, how, how much, with which record and who attends.
-criteria|A criterion must let two inspectors reach the same answer. Quote the document and clause.
-sequence|Lines follow the order of work, so that nothing is covered before it is checked.
-frequency|State how much is checked. Sampling needs a defined rate and a rule for failures.
-examples|Each line leads to a record. No record means no proof.
-revisions|Changes to drawings or codes may change the plan. Only the approved revision is used.
-check2|"Accepted" has no criterion. State the standard and the level.
-p3|Inspection points control when work may continue.
-codes|Hold, witness, review and surveillance mean different rights. Read the definitions in your contract.
-hold|At a hold point work stops until release. It is used where later checking is impossible.
-witness|The party is invited. If properly notified and absent, work may usually continue under the contract rules.
-review|Documents are checked, or work is observed now and then.
-choose-points|The more serious and hidden the risk, the stronger the point.
-notification|Give notice early enough with the ITP line and location.
-hold-breach|A passed hold point is a nonconformity even if the work looks fine.
-check3|Proceed as the contract allows and record the notification and the results.
-p4|This part is about writing and agreeing the plan.
-inputs|Gather contract, codes, drawings and procedures first. A plan is only as correct as its sources.
-prepare|Break the work into steps, then give each criteria, method, record and point.
-approval|The client may add points. Work starts after approval.
-mistakes|A copied plan brings wrong codes. Read every line against this project.
-subcontract|Ask for the plan in the order, so that it does not arrive after work has begun.
-check4|Not before the ITP is approved for that scope.
-p5|This part is about carrying out the plan.
-before-insp|Check revision, previous lines and tools before inviting anyone.
-measuring|Use only instruments with valid status and record their identity.
-certificates|Match the document type required and the heat number on the material.
-visual|Judge against criteria and write actual values, not only "OK".
-report|A good report lets a stranger know what was checked, where, against what and with what result.
-nonconform|Mark, separate, record and do not release until decided.
-release|Release means every planned line is complete or formally dealt with.
-check5|Stop using it, record the problem and repeat measurements with a valid instrument.
-p6|This part closes the work.
-closeout|Sign every line with its record and clear all holds.
-dossier|The signed ITP is the index of the dossier.
-traceability|Each item links to its certificate and each weld to its records.
-lessons|Lines that often fail point to a process to improve.
-check6|Do not sign off. Find the evidence or inspect the weld and record a nonconformity if needed.
-deep-1|Correct order and measurable criteria make the plan useful.
-deep-2|Insulation hid the welds before the test. A hold point before insulation would have prevented it.
-deep-3|Criteria from another project may be weaker or stronger than required. Check the sources.
-deep-4|Read the lines as a chain from material to release.
-deep-5|ISO 9001 and ISO 10005 give the background for quality planning.
-golden|Read each rule and compare it with the last ITP you saw.
-summary|Plan carefully, agree before work and sign only what was checked.
-end|Open the "Exam" tab to start the 20-question exam.
+cover|You study this course on your own. It explains how an inspection and test plan says what will be checked, when, by whom and with what proof. Read the explanation under each slide.//A 20-question exam comes at the end.
+objectives|After the course you should be able to read an ITP, use the inspection point codes, prepare and follow a plan and close it with records.
+agenda|The course covers quality basics, the parts of the plan, the inspection points, preparation and approval, doing the inspections and close-out.
+p1|First see why a plan is needed before work starts.
+definition|Think of it as a map of checks: each activity has its rule, criteria, record and person. Agreed in advance, it avoids arguments later.
+qa-qc|Assurance builds confidence through planning and systems; control checks the actual product.
+inspection-test|Looking and measuring is inspection, running a procedure to get a result is a test and confirming with evidence is verification.
+iso|The standard asks to plan operations, check at suitable stages, use good instruments and keep records. The plan does that for one scope.
+document-tree|Contract on top, then quality plan, then plans and procedures, then records. Lower levels must not contradict higher ones.
+parties|Each party may add its own checks. Know who approves and who can release.
+benefits|Fewer surprises, checks before defects are hidden, planned client visits and complete records.
+check1|It is a plan, so assurance, which directs the control activities.
+p2|Now read the columns.
+header|The header tells which job and which version. Check it before using the sheet.
+columns|Read across one line: what, against which document, what is acceptable, which record, which point.
+criteria|"Good quality" cannot be judged. A clause or a number can.
+sequence|Arrange lines in the order work happens, so each check is possible at its time.
+frequency|The specification decides how many items to check. Do not assume.
+examples|These are illustrations; your codes and criteria come from your contract.
+revisions|Using an old revision is a common finding. Withdraw old copies.
+check2|There is no measurable limit. Add the clause or value that decides accept or reject.
+p3|The codes decide whether work may continue.
+codes|Learn these letters and check the legend, as companies may differ.
+hold|Nothing continues until written release. Typically before something covers the work or cannot be repeated.
+witness|The party is invited. If it does not come, work usually continues and the result is recorded.
+review|A review is a check of documents; surveillance is an unannounced visit.
+choose-points|Put holds where mistakes would be serious or impossible to find later.
+notification|Invite in writing, in time and to the right person, and keep proof.
+hold-breach|Passing a hold point is a serious nonconformity and may mean dismantling.
+check3|Usually yes if the contract allows, with the absence recorded.
+p4|A good plan is built from the contract before work starts.
+inputs|Gather contract, codes, drawings and procedures; a missing input means a weak plan.
+prepare|List the steps, add rules and records, propose points and check against the contract.
+approval|Comments are resolved and the approved version is used. Work waits for approval.
+mistakes|Copied, incomplete, vague or overloaded plans are the usual problems.
+subcontract|Ask suppliers for their plan early and mark your points before they build.
+check4|Follow the contract: normally approval comes first. Escalate the delay.
+p5|Now do the inspection properly and record it honestly.
+before-insp|Check the revision, previous releases, equipment and access before going.
+measuring|An uncalibrated instrument gives results nobody can trust.
+certificates|The four types differ in who confirms and what is shown. The contract says which one is required.
+visual|Judge against the criteria, write real values and identify the item.
+report|Another person should be able to find the item and understand the decision.
+nonconform|Mark, stop, report, decide, re-inspect. Do not just repair quietly.
+release|Do not let an item move on while lines, holds or reports are open.
+check5|Stop using it, report it and check which earlier results it affects.
+p6|The plan is closed only when the records are complete.
+closeout|Every line signed, every hold released and every report closed.
+dossier|The dossier is the proof handed to the client. Build it as you go, not at the end.
+traceability|You should be able to follow any item back to its material, people and equipment.
+lessons|Look at which lines fail and why, then improve.
+check6|A line was not closed with its record, so traceability failed.
+deep-1|A useful plan follows the real order, has measurable criteria and clear release.
+deep-2|This illustrative case shows that a hold point unknown to the crew gets passed. Put holds in the daily plan.
+deep-3|Copying brings wrong codes. Review against this contract.
+deep-4|The lines show activity, criteria, record and point.
+deep-5|Use current editions; the contract comes first.
+golden|Ten rules to read before the next inspection.
+summary|Plan, agree, follow in order and close with records.
+end|Open the "Exam" tab when you are ready.
 
 # ncr-capa-corrective-action
 cover|You study this course on your own. It shows how to record a quality problem, control it, fix it and stop it coming back. Read the explanation under each slide.//A 20-question exam comes at the end.
