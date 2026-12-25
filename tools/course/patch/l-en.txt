@@ -1051,3 +1051,247 @@ deep-5|The listed standards give the rules for qualification and methods.
 key-rules|Read each rule and check your last NDT report against them.
 summary|Method, people, procedure and review together make the result trustworthy.
 end|Open the "Exam" tab: 20 questions, 80% to pass.
+
+# calibration-measuring-equipment
+cover|You study this course on your own. It shows how to make sure that a reading can be trusted before you accept or reject work. Read the explanation under each slide.//A 20-question exam comes at the end.
+objectives|After the course you should be able to use the basic terms correctly, check a certificate, run an equipment register and react when an instrument is found wrong.
+agenda|The course goes from why measurement matters to traceability, equipment control, intervals, out-of-tolerance results and common field instruments.
+p1|This part explains what is at stake and the words you need.
+why|A decision is only as good as the number behind it. If a gauge reads low, a test pressure may really be far higher than you think.
+where|Look for measurements that decide pass or fail: pressure, torque, thickness, dimensions, temperature, gas level. Those instruments need control first.
+consequences|Wrong measurements fail in two directions: bad work passes, or good work is rejected. Both cost money and the first may harm people.
+terms|Calibration compares and reports the difference. Adjustment changes the instrument. Verification judges against a requirement. Traceability links the result to recognised standards.//A calibrated instrument is not automatically acceptable; someone must check the results.
+iso9001|Where traceability is required, equipment is calibrated or verified at intervals, identified and protected from changes that would spoil the result.
+iso9001-a|First ask whether the instrument suits the job: range, resolution and environment.
+other-iso|Safety and environmental systems also depend on measurements, such as gas detectors and water analysers.
+check1|Turning the screw is adjustment. It changes the instrument, so earlier calibration no longer describes it.
+p2|This part explains how a reading in your hand connects to national standards, and how to read a certificate.
+chain|Your instrument is compared with a better one, which was compared with a better one, up to national standards. Each link adds some doubt.
+elements|Traceability needs an unbroken documented chain, stated uncertainty and competent people. A sticker alone proves nothing.
+accreditation|ISO/IEC 17025 accreditation shows that a laboratory is competent for listed activities. Check that your quantity and range are within its scope.
+uncertainty|No measurement is exact. The uncertainty says how wide the doubt is. A result close to a limit may be neither clearly pass nor fail.
+tur|The check should be clearly better than the tolerance checked. A ratio such as four to one is a common aim, not a law.
+certificate|Do not just file the certificate. Match the serial number, read the as-found results, the uncertainty and the date, and compare with your limits.
+check2|Compare the errors with the allowed error of the gauge and of your use. Calibration reports; you decide.
+p3|A system keeps track of every instrument.
+register|The register answers where each instrument is, when it is due and what it may be used for.
+labels|A label lets the user see identity and status at a glance. The label must match the record.
+confirmation|Calibrate, compare with requirements, adjust or repair if needed, label and release.
+safeguard|Good calibration is lost by rough handling or an adjusted screw. Seals, cases and storage protect it.
+personal|A hired or personal tool that decides acceptance needs the same control as your own.
+records|Keep as-found and as-left results. As-found tells you whether past work was measured correctly.
+check3|No identity means no history. Do not use it until it is identified and calibrated.
+p4|How often should an instrument be checked? This part explains.
+initial|Start from the maker's advice, how much the instrument is used, conditions and the risk of a wrong result.
+methods|Intervals are reviewed with experience: longer if results stay good, shorter if they drift.
+drift|A line of as-found results shows where an instrument is heading before it goes out of limit.
+intermediate|A quick check against a reference between calibrations finds problems early. It does not replace calibration.
+gas|A bump test shows the detector responds and alarms. Calibration sets its accuracy. Both matter in confined spaces.
+pre-use|The user is the last barrier: label, date, damage and zero.
+check4|One good result is not a trend. Review use and history before extending.
+p5|When an instrument is found wrong, the question is what was accepted with it.
+oot-statement|Fixing the instrument is not enough. Results obtained with it may be wrong.
+oot-steps|Stop using it, find which jobs used it since the last good check, assess them and act.
+assess|Compare the error with how close results were to the limits. A result far from the limit may remain valid.
+decision|The response depends on the as-found result, not on the result after adjustment.
+overdue|After a fall or overload the label no longer guarantees anything. Set the instrument aside.
+root-cause|Ask why it drifted or broke, otherwise the next one will too.
+check5|Quarantine the gauge, list the tests since its last good check and assess whether those pressures were correct.
+p6|This part applies the rules to common instruments and audits.
+torque|ISO 6789 covers hand torque tools. Treat them as measuring instruments and follow the maker's care instructions.
+pressure|Choose a range so that the test pressure sits well inside the scale, and check the gauge before the test.
+dimensional|Clean faces and a zero check take seconds and prevent obvious errors.
+roles|The system needs a manager, a keeper of records and users who check before use.
+audit|An auditor follows a report to the instrument and its certificate. Try this yourself.
+check6|Find the instrument ID on the report, then its certificate valid on that date, then any later out-of-tolerance findings.
+deep-1|A measurement is a basis for a decision. Control of instruments protects the decision.
+deep-2|A fall can shift a torque wrench without visible damage. Stop using it and check what was tightened since the last check.
+deep-3|A small value on a large scale cannot be read accurately. Choose the range for the job.
+deep-4|The entry shows identity, range, certificate and due date in one place.
+deep-5|ISO 9001 gives the requirement and ISO 10012 guidance on measurement management. Use current editions.
+golden|Read each rule and check one instrument near you against them.
+summary|Trust a measurement only when you can show why.
+end|Open the "Exam" tab to start the 20-question exam.
+
+# inspection-test-plans-itp
+cover|You study this course on your own. It explains the inspection and test plan, the sheet that says what will be checked, when and by whom. Read the explanation under each slide.//A 20-question exam comes at the end.
+objectives|After the course you should be able to read and prepare an ITP, use inspection points correctly and close out the records.
+agenda|The course covers the role of the ITP, its contents, inspection points, preparation, execution and close-out.
+p1|This part places the ITP in the quality system.
+definition|The ITP lists activities in work order with the criteria, the method, the record and each party's involvement.
+qa-qc|QA builds confidence through planned methods; QC checks the actual product. The ITP connects them.
+inspection-test|Inspection looks and measures, a test makes the item respond, verification confirms by evidence that a requirement is met.
+iso|ISO 9001 asks for planned control and release; an ITP is a common way to show it.
+document-tree|The ITP sits under the contract and specifications and above checklists and reports. It may not weaken what is above it.
+parties|Contractor, main contractor, client and sometimes a third party each have defined points.
+benefits|Agreeing beforehand avoids arguments at the end about what should have been checked.
+check1|It is a quality control document supporting quality assurance: it plans specific checks.
+p2|This part shows the parts of an ITP.
+header|The header identifies project, scope and revision so that nobody uses the wrong plan.
+columns|Each line answers what, against what, how, how much, with which record and who attends.
+criteria|A criterion must let two inspectors reach the same answer. Quote the document and clause.
+sequence|Lines follow the order of work, so that nothing is covered before it is checked.
+frequency|State how much is checked. Sampling needs a defined rate and a rule for failures.
+examples|Each line leads to a record. No record means no proof.
+revisions|Changes to drawings or codes may change the plan. Only the approved revision is used.
+check2|"Accepted" has no criterion. State the standard and the level.
+p3|Inspection points control when work may continue.
+codes|Hold, witness, review and surveillance mean different rights. Read the definitions in your contract.
+hold|At a hold point work stops until release. It is used where later checking is impossible.
+witness|The party is invited. If properly notified and absent, work may usually continue under the contract rules.
+review|Documents are checked, or work is observed now and then.
+choose-points|The more serious and hidden the risk, the stronger the point.
+notification|Give notice early enough with the ITP line and location.
+hold-breach|A passed hold point is a nonconformity even if the work looks fine.
+check3|Proceed as the contract allows and record the notification and the results.
+p4|This part is about writing and agreeing the plan.
+inputs|Gather contract, codes, drawings and procedures first. A plan is only as correct as its sources.
+prepare|Break the work into steps, then give each criteria, method, record and point.
+approval|The client may add points. Work starts after approval.
+mistakes|A copied plan brings wrong codes. Read every line against this project.
+subcontract|Ask for the plan in the order, so that it does not arrive after work has begun.
+check4|Not before the ITP is approved for that scope.
+p5|This part is about carrying out the plan.
+before-insp|Check revision, previous lines and tools before inviting anyone.
+measuring|Use only instruments with valid status and record their identity.
+certificates|Match the document type required and the heat number on the material.
+visual|Judge against criteria and write actual values, not only "OK".
+report|A good report lets a stranger know what was checked, where, against what and with what result.
+nonconform|Mark, separate, record and do not release until decided.
+release|Release means every planned line is complete or formally dealt with.
+check5|Stop using it, record the problem and repeat measurements with a valid instrument.
+p6|This part closes the work.
+closeout|Sign every line with its record and clear all holds.
+dossier|The signed ITP is the index of the dossier.
+traceability|Each item links to its certificate and each weld to its records.
+lessons|Lines that often fail point to a process to improve.
+check6|Do not sign off. Find the evidence or inspect the weld and record a nonconformity if needed.
+deep-1|Correct order and measurable criteria make the plan useful.
+deep-2|Insulation hid the welds before the test. A hold point before insulation would have prevented it.
+deep-3|Criteria from another project may be weaker or stronger than required. Check the sources.
+deep-4|Read the lines as a chain from material to release.
+deep-5|ISO 9001 and ISO 10005 give the background for quality planning.
+golden|Read each rule and compare it with the last ITP you saw.
+summary|Plan carefully, agree before work and sign only what was checked.
+end|Open the "Exam" tab to start the 20-question exam.
+
+# ncr-capa-corrective-action
+cover|You study this course on your own. It shows how to record a problem, contain it, fix it and stop it coming back. Read the explanation under each slide.//A 20-question exam comes at the end.
+objectives|After the course you should be able to write a clear nonconformity report, choose a disposition, find a cause and prove that the action worked.
+agenda|The course follows one problem from discovery to closure and then looks at trends.
+p1|This part gives the words used in the rest of the course.
+why|A defect found in the workshop costs hours; found by the client it costs trust as well.
+terms|Nonconformity means a requirement is not met. Without a requirement there is no nonconformity.
+correction-vs|Correction treats the item, corrective action treats the cause. Usually both are needed.
+sources|Problems appear at inspections, audits, complaints and daily work. All deserve a route into the system.
+types|Categories help to see patterns later.
+iso-clauses|Clause 8.7 deals with the nonconforming item, 10.2 with learning from it.
+preventive|Prevention is part of risk-based planning, not a separate form.
+quiz1|Replacing the flange is correction. Finding why the wrong rating was fitted and changing that is corrective action.
+p2|This part is about raising the report and stopping the spread.
+when|Raise it when a requirement is not met, especially if the work has passed a control point.
+content|A good report states where, what is required, what was found and the evidence.
+statement|Give numbers and references. "Bad" cannot be acted on.
+containment|Before analysing, make sure nobody uses the item.
+extent|Ask where else the same cause could have acted.
+customer|Some contracts require notice and approval before any repair.
+raise-steps|Raise, dispose, correct, analyse, verify and close.
+quiz2|Hold and identify them so that they are not installed, then decide.
+p3|Now decide what happens to the item.
+dispositions|Rework, repair, use as is, scrap or return: each has different consequences.
+rework-repair|Rework restores full conformity. Repair makes it usable but it may still differ from the requirement.
+concession|A concession is a permission from someone with authority, for defined items.
+authority|The person who decides must be named. Technical and safety effects need engineering judgement.
+reinspect|Check again after correction and record it.
+records-87|Keep what was wrong, what was done, any concession and who decided.
+safety|Never accept a safety-related deviation without engineering approval.
+quiz3|It is rework: the item now meets the original requirement.
+p4|This part is about causes.
+clause102|React, evaluate the need to act, find causes, act, review and update.
+need|Effort follows the risk and recurrence. A trivial isolated case needs less.
+rca-tools|Tools help you ask better questions. Facts must support each answer.
+eightd|8D is a team method with containment, cause, action and prevention steps.
+retrain|"Human error" stops the search. Ask what made the error easy.
+example|Read how each step narrows from symptom to a changeable cause.
+quiz4|Warning a person does not remove what made the error possible, so it is likely to return.
+p5|This part is about proving the result.
+plan|State the change, owner, date and how you will check it.
+done-vs-effective|A new procedure shows activity. No repeat over suitable time shows effect.
+effectiveness|Choose the check when planning the action.
+closure|Close when item, action and verification are all complete.
+update|Feed lessons into risks, procedures and training.
+ageing|Old open reports show that the system does not follow through.
+quiz5|The action was closed before its effect could be seen, and apparently did not remove the cause. Reopen it.
+p6|This part uses many reports together.
+register|A register lets you count, sort and follow up.
+pareto|Start with the few categories that cause most of the trouble, weighing severity too.
+kpis|Watch open reports, their age and repeats.
+review|The data feed analysis and management review.
+culture|People report when the reaction is fair.
+quiz6|Analyse bolting as a system: method, tools, training and supervision, not one person.
+deep-1|Fixing only the item leaves the cause to produce the next one.
+deep-2|Replace the bolts, then find how lower-grade bolts reached the joint: ordering, storage or issue.
+deep-3|Three similar defects suggest a condition, such as humidity or recoat time. Check records.
+deep-4|The filled example shows requirement, finding, action and verification.
+deep-5|ISO 9001 gives the requirements and ISO 9000 the definitions.
+rules|Read each rule and check your last report against it.
+summary|Fix the item, fix the cause and prove it worked.
+exam-info|Read the conditions before starting; you have two attempts.
+end|Open the "Exam" tab when ready.
+
+# visual-weld-inspection
+cover|You study this course on your own. It shows what to check before, during and after welding with your eyes and simple gauges. Read the explanation under each slide.//It does not certify you as an inspector. A 20-question exam comes at the end.
+objectives|After the course you should be able to check documents and fit-up, watch the welding, recognise common imperfections and report them.
+agenda|The course follows a weld: documents, preparation, welding, the finished surface and acceptance.
+p1|This part explains your role and the papers you need.
+why-vt|You cannot see inside a finished weld with your eyes, so control happens during the process.
+role|The inspector verifies against requirements and records. They do not redesign the joint or change the procedure.
+standards|Different standards cover quality system, imperfections and testing. The project specification names them.
+welding-docs|The procedure says how to weld, the welder approval who may, certificates what material.
+coordination|The welding coordinator is responsible for welding; the inspector verifies.
+competence|You need knowledge, good vision and practice. Some contracts require certified personnel.
+tools|Gauges, light, mirror and marker are enough for much of the work.
+conditions|Without good light and close view, fine defects are missed.
+check1|The welding procedure qualification record supports the procedure specification.
+p2|Most defects are prevented before the arc.
+before-steps|Work from documents to the joint to the welder.
+material|Check grade and heat against the certificate and look for damage.
+prep|The joint must match the procedure: angle, face, gap and clean edges.
+fitup|Too wide or narrow a gap and misalignment lead to defects.
+welder|An approval covers a range. Check that this job is within it.
+consumables|Wrong or damp consumables cause cracks and pores.
+preheat|Preheat slows cooling where needed. Measure it as instructed.
+check2|Stop, clean and dry the joint before welding. Paint and water cause porosity.
+p3|Now watch the welding itself.
+during|Check that current, voltage, speed and temperature stay within the procedure.
+root|A faulty root is hidden by later passes, so look now.
+interpass|Clean and look between passes. Slag left in becomes an inclusion.
+tack-seq|Tacks and sequence control fit and distortion.
+deviations|Stop politely, explain and check what has already been welded.
+record-during|Record joint, welder, procedure and observations at the time.
+check3|Later passes cover it, so it cannot be inspected afterwards.
+p4|This part teaches the imperfections.
+after-steps|Clean, light, look, measure and record.
+groups|ISO 6520-1 groups imperfections so that everyone uses the same names.
+cracks|Cracks can grow under load. They are not accepted.
+porosity|Gas or slag trapped in metal, often from contamination or technique.
+fusion|Metal lies against metal without bonding. Surface signs may be slight, so watch preparation and technique.
+shape|Undercut weakens the toe; excess metal and overlap create notches.
+fillet|Measure leg and throat with a gauge against the drawing size.
+other|Arc strikes and spatter are not harmless on sensitive steels.
+check4|Cracks.
+p5|Finally judge, record and follow up.
+levels|Level B is the strictest, D the most tolerant. The specification chooses.
+accept|Identify, measure, compare and decide. Do not judge by appearance alone.
+report|The report links the result to one weld, a stage, a criterion and a person.
+ncr|Mark, record, repair by approved method and inspect again.
+ndt|Where surface viewing is not enough, other tests are ordered.
+itp|The plan says when you must be there.
+deep-1|Errors are cheapest before welding.
+deep-2|Rain left moisture in the joint, and pores followed. Protect and dry before welding.
+deep-3|A high cap is not extra strength; it creates a sharp change at the toe. Judge by the limits.
+deep-4|The filled report shows what a complete record looks like.
+deep-5|ISO 17637 and ISO 5817 are the core references.
+key-rules|Read each rule and picture a weld you inspected.
+summary|A good weld starts with preparation, procedure and a qualified welder.
+end|Open the "Exam" tab: 20 questions, 80% to pass.
