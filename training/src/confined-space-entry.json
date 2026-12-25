@@ -23,7 +23,7 @@
    "sub": "Hazards, permits, testing, attendants and rescue",
    "meta": "QHSE Expert · Course QE-CSE-01",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"200\" width=\"320\" height=\"340\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"260\" y=\"220\" width=\"280\" height=\"300\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><ellipse cx=\"400.0\" cy=\"200\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><rect x=\"330.0\" y=\"186\" width=\"140\" height=\"14\" rx=\"6\" fill=\"#0E2F56\"/><g transform=\"translate(140,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M300 90 L400 60 L500 90\" stroke=\"#9AA9B8\" stroke-width=\"10\" fill=\"none\"/><path d=\"M300 90 L330 200 M500 90 L470 200 M400 60 V170\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><path d=\"M400 120 V260\" stroke=\"#F5A623\" stroke-width=\"5\"/></svg>",
-   "notes": "Welcome. Confined spaces kill entrants and, too often, the people who try to rescue them. A 20-question exam follows the course."
+   "notes": "You study this course on your own. It explains why enclosed spaces kill and what must be in place before anyone goes in. Read the explanation under each slide.\n\nThe course does not replace site training, a permit or practical rescue drills. A 20-question exam comes at the end."
   },
   {
    "id": "objectives",
@@ -37,7 +37,7 @@
     "Describe the duties of entrants, attendants and entry supervisors",
     "Explain why rescue must be planned before anyone enters"
    ],
-   "notes": "Learning objectives. Each one is tested in the final exam."
+   "notes": "After the course you should be able to recognise a confined space, name its hazards, understand a permit and gas test and know why you never rush in to rescue."
   },
   {
    "id": "agenda",
@@ -85,20 +85,21 @@
      "30 min"
     ]
    ],
-   "notes": "Times are for online self-study (about 1 h 35 min). Practical entry and rescue training with equipment is separate and needed before entry."
+   "notes": "The course goes from recognition to hazards, planning, testing, roles and rescue."
   },
   {
    "id": "p1",
    "layout": "divider",
    "title": "Part 1 — What a confined space is and why it kills",
-   "num": "01"
+   "num": "01",
+   "notes": "The first step is to recognise the space. Many victims did not think of it as dangerous."
   },
   {
    "id": "definition",
    "layout": "statement",
    "title": "A confined space is enclosed and has a foreseeable serious risk",
    "sub": "UK HSE: a space that is enclosed or largely enclosed and has a reasonably foreseeable specified risk of fire, explosion, loss of consciousness, asphyxiation or drowning.",
-   "notes": "Source: HSE, hse.gov.uk/confinedspace (Confined Spaces Regulations 1997). The space does not have to be small or hard to enter."
+   "notes": "The key idea is an enclosed place with a foreseeable serious risk, such as lack of air, gas, fire, drowning or engulfment. Size does not decide it."
   },
   {
    "id": "osha-def",
@@ -122,7 +123,7 @@
      "A confined space with serious hazards needs a written entry permit (next slide)"
     ]
    ],
-   "notes": "Source: OSHA 29 CFR 1910.146(b), definition of confined space."
+   "notes": "OSHA looks at three things together: you can get in, getting out is limited and the space is not meant for continuous work."
   },
   {
    "id": "prcs",
@@ -146,7 +147,7 @@
      "Any other recognised serious safety or health hazard"
     ]
    ],
-   "notes": "Source: OSHA 29 CFR 1910.146(b). One characteristic is enough to make the space permit-required."
+   "notes": "A space needs a permit when it also has a serious hazard. One hazard is enough."
   },
   {
    "id": "examples",
@@ -170,7 +171,7 @@
      "Pipe ducts, ship holds, box girders, bunded areas"
     ]
    ],
-   "notes": "Some spaces become confined only during work, for example after a hatch is closed.",
+   "notes": "Tanks and vessels are obvious; pits, trenches, ducts and empty rooms can be just as dangerous.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"50\" y=\"230\" width=\"200\" height=\"310\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"70\" y=\"250\" width=\"160\" height=\"270\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><ellipse cx=\"150.0\" cy=\"230\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><rect x=\"80.0\" y=\"216\" width=\"140\" height=\"14\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"300\" y=\"430\" width=\"250\" height=\"110\" rx=\"10\" fill=\"#9AA9B8\"/><ellipse cx=\"425\" cy=\"430\" rx=\"50\" ry=\"14\" fill=\"#081B33\"/><path d=\"M290 140 H560 M290 200 H560\" stroke=\"#0E2F56\" stroke-width=\"40\"/><circle cx=\"420\" cy=\"170\" r=\"34\" fill=\"#081B33\"/></svg>"
   },
   {
@@ -184,7 +185,7 @@
     "Untrained colleagues enter to help and become victims too",
     "More than 60% of confined space deaths are would-be rescuers (NIOSH)"
    ],
-   "notes": "NIOSH Publication 86-110 (1986): more than 60% of confined space fatalities occur among would-be rescuers. CSB (Valero 2005): there is no warning before being overcome."
+   "notes": "Bad air usually gives no warning. A person loses consciousness in moments and cannot save themselves."
   },
   {
    "id": "valero",
@@ -197,7 +198,7 @@
     "Oxygen-deficient air can exist outside a confined space opening",
     "CSB: rescuers must strictly follow safe rescue procedures"
    ],
-   "notes": "Source: US Chemical Safety Board, Valero Delaware City Refinery Asphyxiation Incident, final report 2006 (csb.gov).",
+   "notes": "This real case shows how quickly nitrogen kills and how a second person can die trying to help. Notice that nothing looked or smelled wrong.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"260\" y=\"200\" width=\"300\" height=\"340\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"280\" y=\"220\" width=\"260\" height=\"300\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><ellipse cx=\"410.0\" cy=\"200\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><rect x=\"340.0\" y=\"186\" width=\"140\" height=\"14\" rx=\"6\" fill=\"#0E2F56\"/><path d=\"M40 470 H200 Q240 470 240 430 V250 Q240 220 270 220 H300\" stroke=\"#0E2F56\" stroke-width=\"18\" fill=\"none\"/><rect x=\"30\" y=\"300\" width=\"70\" height=\"230\" rx=\"30\" fill=\"#9AA9B8\"/><rect x=\"50\" y=\"280\" width=\"30\" height=\"28\" fill=\"#081B33\"/><circle cx=\"410\" cy=\"320\" r=\"60\" fill=\"#FFFFFF\" opacity=\".7\"/><path d=\"M380 290 L440 350 M440 290 L380 350\" stroke=\"#D64545\" stroke-width=\"12\" stroke-linecap=\"round\"/></svg>"
   },
   {
@@ -206,13 +207,14 @@
    "title": "Check your understanding",
    "q": "Your colleague collapses inside a tank. What must you NOT do?",
    "a": "Do not enter. Raise the alarm and start the planned rescue. Most confined space deaths are would-be rescuers.",
-   "notes": ""
+   "notes": "Do not enter. Raise the alarm and start the rescue plan. Entering without protection usually adds a second victim."
   },
   {
    "id": "p2",
    "layout": "divider",
    "title": "Part 2 — Confined space hazards",
-   "num": "02"
+   "num": "02",
+   "notes": "Now learn the hazards that hide inside."
   },
   {
    "id": "atmos",
@@ -244,7 +246,7 @@
      "Above the permissible exposure limit"
     ]
    ],
-   "notes": "Source: OSHA 29 CFR 1910.146(b), definition of hazardous atmosphere. Your client may set stricter entry limits."
+   "notes": "These reference values show when the air is unsafe. Your site may set stricter ones."
   },
   {
    "id": "oxygen",
@@ -268,7 +270,7 @@
      "You cannot see, smell or feel low oxygen before you collapse"
     ]
    ],
-   "notes": "CSB Valero lessons: an oxygen-deficient atmosphere rapidly overcomes the victim and there is no warning before being overcome."
+   "notes": "Inert gases push oxygen out. Rust and rotting material also consume it."
   },
   {
    "id": "enrichment",
@@ -292,7 +294,7 @@
      "Hot work, static, non-rated electrical equipment and tools can ignite them"
     ]
    ],
-   "notes": "Never ventilate a confined space with oxygen. Enrichment above 23.5% is a hazardous atmosphere under OSHA 1910.146."
+   "notes": "Too much oxygen makes materials burn fiercely. Never use oxygen to freshen air."
   },
   {
    "id": "toxic",
@@ -316,7 +318,7 @@
      "Gas from connected lines, drains, sewers or neighbouring plant"
     ]
    ],
-   "notes": "Toxic gases relevant to the plant must be identified in the risk assessment and included in testing. Exposure limits come from local law and the client standard."
+   "notes": "Residues can release gas when disturbed, even if the first test was clean."
   },
   {
    "id": "layers",
@@ -328,7 +330,7 @@
     "Pockets form behind baffles, trays and internal structures",
     "Test at the top, middle and bottom of the space"
    ],
-   "notes": "Gas density decides where gases collect. Test at several levels and behind internals; OSHA 1910.146(d)(5)(ii) requires testing or monitoring as necessary during entry.",
+   "notes": "Heavy gases sink and light ones rise, so test at several levels.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"120\" y=\"80\" width=\"360\" height=\"460\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"140\" y=\"100\" width=\"320\" height=\"420\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><rect x=\"140\" y=\"100\" width=\"320\" height=\"120\" rx=\"20\" fill=\"#F5A623\" opacity=\".55\"/><rect x=\"140\" y=\"230\" width=\"320\" height=\"140\" fill=\"#22B38F\" opacity=\".45\"/><rect x=\"140\" y=\"380\" width=\"320\" height=\"140\" rx=\"20\" fill=\"#D64545\" opacity=\".5\"/><circle cx=\"200\" cy=\"150\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"300\" cy=\"170\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"400\" cy=\"140\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"220\" cy=\"300\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"380\" cy=\"310\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"250\" cy=\"450\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"330\" cy=\"470\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/><circle cx=\"410\" cy=\"440\" r=\"12\" fill=\"#FFFFFF\" opacity=\".9\"/></svg>"
   },
   {
@@ -353,7 +355,7 @@
      "Ladders, wet surfaces, poor lighting and tight openings"
     ]
    ],
-   "notes": "HSE lists drowning and asphyxiation (including from dust, grain or other contaminants) among confined space risks (hse.gov.uk/confinedspace)."
+   "notes": "Not only gas: moving parts, flowing material, liquid, heat and falls."
   },
   {
    "id": "quiz2",
@@ -361,20 +363,21 @@
    "title": "Check your understanding",
    "q": "A tank was purged with nitrogen and smells of nothing. Is it safe to put your head in the manway?",
    "a": "No. Nitrogen gives no warning. Oxygen-deficient air can be at and outside the opening. Test first, ventilate and enter only under permit.",
-   "notes": ""
+   "notes": "No smell means nothing. Nitrogen has none. Test oxygen with an instrument."
   },
   {
    "id": "p3",
    "layout": "divider",
    "title": "Part 3 — Planning, isolation and the entry permit",
-   "num": "03"
+   "num": "03",
+   "notes": "The safest entry is the one that never happens."
   },
   {
    "id": "avoid",
    "layout": "statement",
    "title": "First question: can the work be done without entering?",
    "sub": "HSE key duties: avoid entry where possible; if entry is unavoidable, follow a safe system of work; put adequate emergency arrangements in place before work starts.",
-   "notes": "Source: HSE, Confined Spaces Regulations 1997 key duties (hse.gov.uk/confinedspace/legislation.htm)."
+   "notes": "Ask first whether the job can be done from outside."
   },
   {
    "id": "no-entry",
@@ -398,7 +401,7 @@
      "Do maintenance from outside through openings, or remove the item"
     ]
    ],
-   "notes": "Each avoided entry removes the risk completely. Challenge every planned entry at the planning stage."
+   "notes": "Cameras, long tools and cleaning from outside remove the risk altogether."
   },
   {
    "id": "plan",
@@ -426,7 +429,7 @@
      "Test the atmosphere; issue the permit"
     ]
    ],
-   "notes": "This sequence follows HSE confined space guidance and OSHA 1910.146(d) permit space programme elements."
+   "notes": "Assess, isolate, clean, ventilate, test, arrange rescue and only then permit."
   },
   {
    "id": "isolation",
@@ -450,7 +453,7 @@
      "Block drains, sewers and vents that could bring in gas or liquid"
     ]
    ],
-   "notes": "Positive isolation of process lines is good practice under most client standards; the permit references the isolation certificate.",
+   "notes": "A closed valve may leak or be opened. Physical separation is safer. Power and moving parts are locked off.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"270\" width=\"230\" height=\"60\" fill=\"#9AA9B8\"/><rect x=\"350\" y=\"270\" width=\"230\" height=\"60\" fill=\"#9AA9B8\"/><rect x=\"240\" y=\"240\" width=\"30\" height=\"120\" fill=\"#0E2F56\"/><rect x=\"330\" y=\"240\" width=\"30\" height=\"120\" fill=\"#0E2F56\"/><rect x=\"276\" y=\"200\" width=\"48\" height=\"200\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"286\" y=\"170\" width=\"28\" height=\"40\" fill=\"#F5A623\"/><path d=\"M300 120 l0 30\" stroke=\"#081B33\" stroke-width=\"4\"/><rect x=\"270\" y=\"150\" width=\"60\" height=\"90\" rx=\"8\" fill=\"#D64545\"/><rect x=\"280\" y=\"190\" width=\"40\" height=\"8\" rx=\"4\" fill=\"#FFFFFF\"/><rect x=\"280\" y=\"208\" width=\"30\" height=\"8\" rx=\"4\" fill=\"#FFFFFF\"/><circle cx=\"300\" cy=\"164\" r=\"6\" fill=\"#FFFFFF\"/><path d=\"M100 300 H200\" stroke=\"#D64545\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M180 285 l22 15 l-22 15\" stroke=\"#D64545\" stroke-width=\"10\" fill=\"none\"/><g transform=\"translate(470,460) scale(0.9)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g></svg>"
   },
   {
@@ -491,7 +494,7 @@
      "PPE, gas monitors, hot work permit"
     ]
    ],
-   "notes": "Source: OSHA 29 CFR 1910.146(f)(1)–(15), summarised."
+   "notes": "The permit records the space, hazards, controls, test results, people and time. It is a check, not a formality."
   },
   {
    "id": "permit-rules",
@@ -504,7 +507,7 @@
     "The permit is cancelled when the work is done or conditions change",
     "Cancelled permits are kept at least 1 year and reviewed"
    ],
-   "notes": "Source: OSHA 29 CFR 1910.146(e)(2), (e)(3), (e)(4), (e)(5) and (e)(6).",
+   "notes": "A permit is valid for one job and time. Changes or alarms end it.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(330,290) scale(0.95)\"><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"300\" rx=\"18\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"-50\" y=\"-168\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"-80\" y=\"-100\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -85 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-92\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"-44\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -29 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-36\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"12\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 27 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"20\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"68\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 83 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"76\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"124\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 139 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"132\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/></g><g transform=\"translate(120,420) scale(0.5)\"><rect x=\"-80\" y=\"-130\" width=\"160\" height=\"260\" rx=\"28\" fill=\"#F5A623\"/><rect x=\"-60\" y=\"-104\" width=\"120\" height=\"120\" rx=\"12\" fill=\"#081B33\"/><rect x=\"-46\" y=\"-92\" width=\"70\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-66\" width=\"62\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-40\" width=\"54\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-14\" width=\"46\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><circle cx=\"-30\" cy=\"70\" r=\"16\" fill=\"#0E2F56\"/><circle cx=\"30\" cy=\"70\" r=\"16\" fill=\"#0E2F56\"/><rect x=\"-20\" y=\"-160\" width=\"40\" height=\"34\" rx=\"8\" fill=\"#9AA9B8\"/></g><g transform=\"translate(500,470) scale(0.7)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g></svg>"
   },
   {
@@ -513,13 +516,14 @@
    "title": "Check your understanding",
    "q": "A vessel is isolated by closing the inlet valve only. Is this enough for entry?",
    "a": "Usually not. A valve can leak or be opened. Positive isolation (spade, blind or removed spool), locked and recorded, is the expected standard.",
-   "notes": ""
+   "notes": "A single valve is not secure isolation. Use blinds, spades or removal of a pipe section as the procedure requires."
   },
   {
    "id": "p4",
    "layout": "divider",
    "title": "Part 4 — Atmospheric testing and ventilation",
-   "num": "04"
+   "num": "04",
+   "notes": "The air must be measured, not judged."
   },
   {
    "id": "order",
@@ -539,7 +543,7 @@
      "H2S, CO and other gases identified in the assessment"
     ]
    ],
-   "notes": "Source: OSHA 29 CFR 1910.146(c)(5)(ii)(C) and (d)(5)(iii): oxygen, then combustible gases and vapours, then toxic gases and vapours."
+   "notes": "Oxygen first, because other sensors may read wrongly without it; then flammable gas, then toxic gas."
   },
   {
    "id": "how-test",
@@ -563,7 +567,7 @@
      "Results, time, instrument and tester written on the permit"
     ]
    ],
-   "notes": "OSHA 1910.146(d)(5) requires testing before entry and, as necessary, during entry. Follow the gas detector manufacturer for bump testing and calibration.",
+   "notes": "Sample from outside, at top, middle and bottom, and allow time for the sample to reach the sensor.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"300\" y=\"160\" width=\"260\" height=\"380\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"320\" y=\"180\" width=\"220\" height=\"340\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><ellipse cx=\"430.0\" cy=\"160\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><rect x=\"360.0\" y=\"146\" width=\"140\" height=\"14\" rx=\"6\" fill=\"#0E2F56\"/><g transform=\"translate(150,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(220,360) scale(0.42)\"><rect x=\"-80\" y=\"-130\" width=\"160\" height=\"260\" rx=\"28\" fill=\"#F5A623\"/><rect x=\"-60\" y=\"-104\" width=\"120\" height=\"120\" rx=\"12\" fill=\"#081B33\"/><rect x=\"-46\" y=\"-92\" width=\"70\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-66\" width=\"62\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-40\" width=\"54\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-14\" width=\"46\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><circle cx=\"-30\" cy=\"70\" r=\"16\" fill=\"#0E2F56\"/><circle cx=\"30\" cy=\"70\" r=\"16\" fill=\"#0E2F56\"/><rect x=\"-20\" y=\"-160\" width=\"40\" height=\"34\" rx=\"8\" fill=\"#9AA9B8\"/></g><path d=\"M240 330 Q330 150 430 160 V250 M430 250 V500\" stroke=\"#081B33\" stroke-width=\"6\" fill=\"none\" stroke-dasharray=\"14 8\"/><circle cx=\"430\" cy=\"220\" r=\"16\" fill=\"#22B38F\"/><circle cx=\"430\" cy=\"360\" r=\"16\" fill=\"#22B38F\"/><circle cx=\"430\" cy=\"500\" r=\"16\" fill=\"#22B38F\"/></svg>"
   },
   {
@@ -577,7 +581,7 @@
     "Evacuate at once if an alarm sounds or conditions change",
     "Re-test after every break before re-entry"
    ],
-   "notes": "OSHA 1910.146(d)(5)(ii) requires testing or monitoring during entry to confirm acceptable conditions are maintained."
+   "notes": "Air can change while people work, so monitoring continues."
   },
   {
    "id": "ventilation",
@@ -601,7 +605,7 @@
      "Keep blower intakes away from exhausts, vents and gas sources"
     ]
    ],
-   "notes": "Under OSHA 1910.146(c)(5)(ii)(E) continuous forced air ventilation must eliminate any hazardous atmosphere before entry and continue during entry when that procedure is used.",
+   "notes": "Supply fresh air from a clean place, away from exhausts.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"300\" y=\"200\" width=\"260\" height=\"340\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"320\" y=\"220\" width=\"220\" height=\"300\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><ellipse cx=\"430.0\" cy=\"200\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><rect x=\"360.0\" y=\"186\" width=\"140\" height=\"14\" rx=\"6\" fill=\"#0E2F56\"/><circle cx=\"120\" cy=\"420\" r=\"80\" fill=\"#0E2F56\"/><circle cx=\"120\" cy=\"420\" r=\"50\" fill=\"#9AA9B8\"/><path d=\"M120 370 L136 420 L120 470 L104 420 Z\" fill=\"#081B33\"/><path d=\"M190 380 Q240 260 330 200 Q430 160 430 230 V470\" stroke=\"#F5A623\" stroke-width=\"30\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M470 300 q20 -14 40 0\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\"/><path d=\"M470 360 q20 -14 40 0\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\"/><path d=\"M470 420 q20 -14 40 0\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\"/></svg>"
   },
   {
@@ -614,7 +618,7 @@
     "Test again after ventilating and before every entry",
     "If acceptable conditions cannot be reached, use breathing apparatus or do not enter"
    ],
-   "notes": "Entry in an atmosphere that is not acceptable needs a specific risk assessment, supplied-air breathing apparatus and trained teams. Many client standards prohibit it."
+   "notes": "Good ventilation can hide a leak until it stops. Keep testing."
   },
   {
    "id": "instrument",
@@ -627,7 +631,7 @@
     "Sampling pump and line checked for leaks and blockages",
     "Users trained on that model and its alarm settings"
    ],
-   "notes": "Follow the manufacturer’s instructions for bump testing and calibration intervals; do not use an instrument that fails a check."
+   "notes": "A detector out of calibration or not function-checked may show safe numbers in unsafe air."
   },
   {
    "id": "quiz4",
@@ -635,13 +639,14 @@
    "title": "Check your understanding",
    "q": "Why is oxygen tested before flammable gas?",
    "a": "Because many flammable gas sensors need oxygen to read correctly, and low oxygen is itself a deadly hazard. OSHA sets the order: oxygen, flammable, toxic.",
-   "notes": ""
+   "notes": "Because low oxygen can make the flammable gas reading wrong."
   },
   {
    "id": "p5",
    "layout": "divider",
    "title": "Part 5 — Entrants, attendants and entry supervisors",
-   "num": "05"
+   "num": "05",
+   "notes": "Each person has a clear role."
   },
   {
    "id": "entrant",
@@ -665,7 +670,7 @@
      "Leave at once on order, alarm, symptoms or any prohibited condition"
     ]
    ],
-   "notes": "Source: OSHA 29 CFR 1910.146(h), duties of authorised entrants, summarised."
+   "notes": "The entrant knows the hazards, uses the equipment and leaves at the first warning."
   },
   {
    "id": "attendant",
@@ -689,7 +694,7 @@
      "Order evacuation, summon rescue, keep others out; no other duties"
     ]
    ],
-   "notes": "Source: OSHA 29 CFR 1910.146(i)(4), (i)(7), (i)(8), (i)(10). The attendant does not enter to rescue unless trained, equipped and relieved by another attendant.",
+   "notes": "The attendant watches from outside and never leaves or enters.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"300\" y=\"460\" width=\"260\" height=\"80\" fill=\"#9AA9B8\"/><ellipse cx=\"430\" cy=\"460\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><g transform=\"translate(200,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(110,380) scale(0.3)\"><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"300\" rx=\"18\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"-50\" y=\"-168\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"-80\" y=\"-100\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -85 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-92\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"-44\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -29 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-36\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"12\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 27 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"20\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"68\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 83 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"76\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/></g><path d=\"M240 380 Q330 300 430 470\" stroke=\"#F5A623\" stroke-width=\"6\" fill=\"none\"/><path d=\"M250 200 q30 -30 60 0 M240 180 q40 -45 80 0\" stroke=\"#22B38F\" stroke-width=\"7\" fill=\"none\"/></svg>"
   },
   {
@@ -714,7 +719,7 @@
      "Terminate entry and cancel the permit when work ends or conditions change"
     ]
    ],
-   "notes": "Source: OSHA 29 CFR 1910.146(j)."
+   "notes": "The supervisor confirms that everything on the permit is really in place and cancels it when needed."
   },
   {
    "id": "communication",
@@ -726,7 +731,7 @@
     "Use an entry log or tag board at the entry point",
     "Barrier the entry point and post a warning sign"
    ],
-   "notes": "Communication between entrant and attendant is a permit item under OSHA 1910.146(f)(12)."
+   "notes": "Agree signals before entry and control who goes in and out."
   },
   {
    "id": "quiz5",
@@ -734,20 +739,21 @@
    "title": "Check your understanding",
    "q": "The attendant is asked to fetch a tool from the store while two people are inside. What should he do?",
    "a": "Refuse. The attendant must stay at the entry point and have no duties that interfere with watching the entrants.",
-   "notes": ""
+   "notes": "No. The attendant stays. Someone else brings the tool."
   },
   {
    "id": "p6",
    "layout": "divider",
    "title": "Part 6 — Emergency arrangements and rescue",
-   "num": "06"
+   "num": "06",
+   "notes": "Rescue must be planned before entry, because there is no time to invent it."
   },
   {
    "id": "rescue-first",
    "layout": "statement",
    "title": "No rescue plan, no entry",
    "sub": "Rescue arrangements must be in place and tested before anyone enters. Calling public emergency services is not a rescue plan on its own.",
-   "notes": "HSE: put adequate emergency arrangements in place before the work starts. OSHA 1910.146(k) and (j)(4) require rescue services to be available."
+   "notes": "If you cannot rescue, you may not enter."
   },
   {
    "id": "rescue-types",
@@ -771,7 +777,7 @@
      "First aid, oxygen resuscitation and transport arranged"
     ]
    ],
-   "notes": "Non-entry rescue keeps rescuers out of the hazard. OSHA 1910.146(k)(3) requires retrieval systems unless they would increase risk or not help the rescue.",
+   "notes": "Best is when the person gets out alone; next, pulling from outside; entry rescue only by trained team with breathing apparatus.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><path d=\"M300 70 L430 130 L490 260 L430 390 L300 450 L170 390 L110 260 L170 130 Z\" fill=\"#D64545\"/><path d=\"M230 260 H370\" stroke=\"#FFFFFF\" stroke-width=\"40\" stroke-linecap=\"round\"/><g transform=\"translate(100,540) scale(0.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"420\" y=\"490\" width=\"160\" height=\"50\" fill=\"#9AA9B8\"/><ellipse cx=\"500\" cy=\"490\" rx=\"40\" ry=\"10\" fill=\"#081B33\"/></svg>"
   },
   {
@@ -796,7 +802,7 @@
      "Device and line set up and checked before entry begins"
     ]
    ],
-   "notes": "Source: OSHA 29 CFR 1910.146(k)(3)(i) and (ii).",
+   "notes": "A harness with a line attached allows rescue without entering, unless the line would add danger.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"220\" y=\"480\" width=\"300\" height=\"60\" fill=\"#9AA9B8\"/><ellipse cx=\"370\" cy=\"480\" rx=\"60\" ry=\"14\" fill=\"#081B33\"/><path d=\"M370 90 L250 480 M370 90 L490 480 M370 90 L380 470\" stroke=\"#0E2F56\" stroke-width=\"14\" stroke-linecap=\"round\"/><rect x=\"282\" y=\"280\" width=\"50\" height=\"60\" rx=\"10\" fill=\"#F5A623\"/><circle cx=\"307\" cy=\"310\" r=\"14\" fill=\"#081B33\"/><path d=\"M370 96 V500\" stroke=\"#F5A623\" stroke-width=\"5\"/><g transform=\"translate(130,530) scale(0.95)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
   },
   {
@@ -821,7 +827,7 @@
      "First aid, then medical evacuation"
     ]
    ],
-   "notes": "Rehearse this sequence at every site where entry takes place."
+   "notes": "Alarm, call the team, try rescue from outside. Never rush in."
   },
   {
    "id": "drills",
@@ -834,7 +840,7 @@
     "Rescue equipment inspected and kept at the entry point",
     "Hospitals informed of hazards; safety data sheets ready"
    ],
-   "notes": "Source: OSHA 29 CFR 1910.146(k)(2)(iv): permit space rescue practice at least once every 12 months."
+   "notes": "A plan that was never practised may fail in the real minute."
   },
   {
    "id": "valero-lessons",
@@ -858,7 +864,7 @@
      "Permit issuers visit the job and audit permit practice"
     ]
    ],
-   "notes": "Based on the CSB recommendations in the Valero Delaware City report (csb.gov): permit refresher with jobsite visit, nitrogen purge marking, audit of work permit and purge procedures."
+   "notes": "Mark and barricade the hazard, make sure warnings are understood and train people not to reach in or enter to help."
   },
   {
    "id": "quiz6",
@@ -866,12 +872,12 @@
    "title": "Check your understanding",
    "q": "An entrant inside a 6 m deep vertical vessel stops answering. What is the first action of the attendant?",
    "a": "Raise the alarm and summon the rescue team, then start non-entry retrieval with the winch. Do not enter.",
-   "notes": ""
+   "notes": "Raise the alarm and use the retrieval system from outside. Do not climb down."
   },
   {
    "id": "deep-1",
    "title": "Why confined spaces defeat common sense",
-   "notes": "",
+   "notes": "Normal-looking air can be deadly. Only instruments tell.",
    "layout": "cards",
    "cards": [
     [
@@ -895,7 +901,7 @@
   {
    "id": "deep-2",
    "title": "Practice case 1: the lunch break (illustrative)",
-   "notes": "",
+   "notes": "After a break, conditions may have changed. Test again and re-confirm before re-entry.",
    "layout": "table",
    "head": [
     "Point",
@@ -923,7 +929,7 @@
   {
    "id": "deep-3",
    "title": "Practice case 2: the drain line (illustrative)",
-   "notes": "",
+   "notes": "An open line can bring gas or liquid back. Isolation covers drains too.",
    "layout": "table",
    "head": [
     "Point",
@@ -951,7 +957,7 @@
   {
    "id": "deep-4",
    "title": "Filled example: gas test record",
-   "notes": "",
+   "notes": "The record shows values by time and place, so changes can be seen.",
    "layout": "table",
    "head": [
     "Time",
@@ -994,7 +1000,7 @@
   {
    "id": "deep-5",
    "title": "References and further reading",
-   "notes": "",
+   "notes": "The listed rules are references. National law and the site procedure come first.",
    "layout": "bullets",
    "items": [
     "OSHA 29 CFR 1910.146, Permit-required confined spaces",
@@ -1019,14 +1025,14 @@
     "Never enter to rescue unless trained",
     "Get out at the first alarm or symptom"
    ],
-   "notes": "Summarise the course with the golden rules."
+   "notes": "Read each rule slowly. These are the ones that prevent deaths."
   },
   {
    "id": "summary",
    "layout": "statement",
    "title": "In a confined space the air can kill without warning",
    "sub": "Avoid entry, isolate, test, ventilate, watch and be ready to rescue from outside. Never let a colleague become the second victim.",
-   "notes": "Close the content part of the course."
+   "notes": "Avoid entry, isolate, test, watch and have rescue ready."
   },
   {
    "id": "exam-info",
@@ -1039,14 +1045,14 @@
     "Two attempts; review the course before the second attempt",
     "Successful candidates receive a numbered certificate of completion"
    ],
-   "notes": "This awareness certificate does not replace practical entry and rescue training."
+   "notes": "You have 30 minutes and two attempts."
   },
   {
    "id": "end",
    "layout": "end",
    "title": "Thank you — test before you enter",
    "sub": "Open the Exam tab to start your 20-question final exam.",
-   "notes": "Close the session and open the exam."
+   "notes": "Open the \"Exam\" tab when ready."
   }
  ]
 }
