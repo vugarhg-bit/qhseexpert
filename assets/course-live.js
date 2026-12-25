@@ -90,7 +90,7 @@
     var intro = document.querySelector(".intro");
     if (intro) intro.querySelectorAll("p").forEach(function(p){ p.innerHTML = p.innerHTML.replace(/\b\d+(?=\s+(slides|slayd|слайд))/i, slides.length); });
   }
-  fetch("/assets/course-extra/" + lang + ".txt?v=2").then(function(r){ return r.ok ? r.text() : ""; }).then(function(text){
+  fetch("/assets/course-extra/" + lang + ".txt?v=3").then(function(r){ return r.ok ? r.text() : ""; }).then(function(text){
     var block = text.split(/^# /m).filter(function(b){ return b.split("\n")[0].trim() === slug; })[0];
     if (!block) return;
     var made = block.split("\n").slice(1).filter(function(l){ return /^[FPCXSL]: /.test(l); }).map(function(l){

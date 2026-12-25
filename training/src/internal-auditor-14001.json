@@ -4,7 +4,7 @@
  "title": "Internal Auditor: Professional Level (ISO 14001)",
  "subtitle": "Plan, conduct and report an internal audit of an environmental management system with ISO 14001:2026 and ISO 19011:2026",
  "summary": "Audit principles, ISO 14001:2026 clauses 4–10, audit programme, preparation, evidence, findings, reports and corrective action.",
- "duration": "1 h 05 min",
+ "duration": "1 h 15 min",
  "status": "Approved",
  "date": "2026-12-17",
  "plan": {
@@ -51,32 +51,32 @@
     [
      "1",
      "Audit and the role of the internal auditor",
-     "5 min"
+     "10 min"
     ],
     [
      "2",
      "ISO 14001 through the auditor's eyes: clauses 4–7",
-     "5 min"
+     "10 min"
     ],
     [
      "3",
      "Clauses 8–10: operation, evaluation, improvement",
-     "5 min"
+     "10 min"
     ],
     [
      "4",
      "The audit programme and preparation",
-     "5 min"
+     "10 min"
     ],
     [
      "5",
      "Conducting the audit, findings and report",
-     "5 min"
+     "10 min"
     ],
     [
      "6",
      "Corrective action, ethics and special cases",
-     "5 min"
+     "10 min"
     ],
     [
      "Exam",
@@ -995,6 +995,581 @@
     "ISO 14004, General guidelines on implementation",
     "Your permits and legal register are audit criteria"
    ]
+  },
+  {
+   "id": "deep-6",
+   "title": "Planning an audit that finds something",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Start from risk",
+     "Give most time to processes where failure hurts most."
+    ],
+    [
+     "Use history",
+     "Past findings, complaints and changes show where to look."
+    ],
+    [
+     "Plan trails",
+     "Choose a few real jobs and follow them across functions."
+    ],
+    [
+     "Leave slack",
+     "Keep time to follow evidence you did not expect."
+    ]
+   ]
+  },
+  {
+   "id": "deep-7",
+   "title": "Worked example: one-day audit plan",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Time",
+    "Activity",
+    "Who"
+   ],
+   "rows": [
+    [
+     "08:30",
+     "Opening meeting and site orientation",
+     "All"
+    ],
+    [
+     "09:00",
+     "Process walk with the first trail",
+     "Audit team"
+    ],
+    [
+     "11:00",
+     "Interviews and record sampling",
+     "Auditor, staff"
+    ],
+    [
+     "14:00",
+     "Second trail across departments",
+     "Audit team"
+    ],
+    [
+     "16:00",
+     "Team review, then closing meeting",
+     "All"
+    ]
+   ]
+  },
+  {
+   "id": "deep-8",
+   "title": "Questions that open evidence",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Open",
+     "\"Show me how you do this\" invites a demonstration."
+    ],
+    [
+     "Specific",
+     "\"Which job did you finish last?\" leads to a real record."
+    ],
+    [
+     "What if",
+     "\"What happens when it fails?\" tests readiness."
+    ],
+    [
+     "Silence",
+     "Wait after the answer; people often add the useful part."
+    ]
+   ]
+  },
+  {
+   "id": "deep-9",
+   "title": "Weak and strong audit questions",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Weak",
+    "Why it fails",
+    "Stronger"
+   ],
+   "rows": [
+    [
+     "Do you follow the procedure?",
+     "Invites \"yes\"",
+     "Show me your last job"
+    ],
+    [
+     "Is everyone trained?",
+     "Too broad",
+     "How was this person checked?"
+    ],
+    [
+     "Any problems?",
+     "Easy to deny",
+     "What did you fix last month?"
+    ],
+    [
+     "You record this, right?",
+     "Leading",
+     "Where would I see the result?"
+    ]
+   ]
+  },
+  {
+   "id": "deep-10",
+   "title": "Sampling without fooling yourself",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "You choose",
+     "Pick the samples yourself, not the ones offered."
+    ],
+    [
+     "Spread them",
+     "Cover shifts, sites, people and busy periods."
+    ],
+    [
+     "Say the size",
+     "Report how many were checked and how many failed."
+    ],
+    [
+     "No proof of all",
+     "A clean sample never proves there are no problems."
+    ]
+   ]
+  },
+  {
+   "id": "deep-11",
+   "title": "From evidence to finding",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Evidence",
+    "Judgement",
+    "Record as"
+   ],
+   "rows": [
+    [
+     "Requirement met, record complete",
+     "Conformity",
+     "Conforming"
+    ],
+    [
+     "One isolated lapse, system works",
+     "Limited failure",
+     "Minor"
+    ],
+    [
+     "Control missing or not working at all",
+     "System failure",
+     "Major"
+    ],
+    [
+     "Works, but could fail later",
+     "Not a breach",
+     "Observation"
+    ]
+   ]
+  },
+  {
+   "id": "deep-12",
+   "title": "Writing a finding people can act on",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Requirement",
+     "Name the document or clause that applies."
+    ],
+    [
+     "Evidence",
+     "Give what, where, when and how many."
+    ],
+    [
+     "Gap",
+     "Say plainly how the evidence differs from the requirement."
+    ],
+    [
+     "No blame",
+     "Describe the process, not the person."
+    ]
+   ]
+  },
+  {
+   "id": "deep-13",
+   "title": "Weak and strong finding statements",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Weak",
+    "Stronger"
+   ],
+   "rows": [
+    [
+     "Training is poor",
+     "2 of 6 files lack the required check"
+    ],
+    [
+     "Documents are a mess",
+     "Line 2 uses a superseded instruction"
+    ],
+    [
+     "Nobody cares about records",
+     "3 of 10 forms have no sign-off"
+    ],
+    [
+     "Improve your process",
+     "Required step is not done in 4 of 8 cases"
+    ]
+   ]
+  },
+  {
+   "id": "deep-14",
+   "title": "Difficult moments in an audit",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Disagreement",
+     "Return to the evidence and the requirement, calmly."
+    ],
+    [
+     "\"Fixed now\"",
+     "Record what was found; note the correction."
+    ],
+    [
+     "Missing person",
+     "Ask who else can show it, or plan a return."
+    ],
+    [
+     "Pressure",
+     "Never trade a finding for goodwill."
+    ]
+   ]
+  },
+  {
+   "id": "deep-15",
+   "title": "Closing meeting and follow-up",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "No surprises",
+     "Raise concerns when you see them, not only at the end."
+    ],
+    [
+     "Clear facts",
+     "Read each finding with its evidence."
+    ],
+    [
+     "Agreed dates",
+     "Owners commit to a plan and a date."
+    ],
+    [
+     "Verify",
+     "Check that the action worked before closing."
+    ]
+   ]
+  },
+  {
+   "id": "deep-16",
+   "title": "Trail walk-through: a chemical from gate to waste",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Step",
+    "Ask to see",
+    "Look for"
+   ],
+   "rows": [
+    [
+     "Purchase",
+     "Approval and safety data sheet",
+     "New product not assessed"
+    ],
+    [
+     "Storage",
+     "Bunds, labels, compatibility",
+     "Open drains nearby"
+    ],
+    [
+     "Use",
+     "Instructions and spill kit",
+     "Staff cannot show response"
+    ],
+    [
+     "Waste",
+     "Segregation and transfer records",
+     "Mixed or unlabelled waste"
+    ]
+   ]
+  },
+  {
+   "id": "deep-17",
+   "title": "Practice case 3: the dry season drain (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Wash water runs to a surface drain"
+    ],
+    [
+     "Evidence",
+     "Drain plan, observation, interviews"
+    ],
+    [
+     "Judgement",
+     "Control of the aspect is not effective"
+    ],
+    [
+     "Deeper question",
+     "Does anyone know where this drain goes?"
+    ]
+   ]
+  },
+  {
+   "id": "deep-18",
+   "title": "Auditing clause 4: context",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Ask",
+    "Look at",
+    "Warning sign"
+   ],
+   "rows": [
+    [
+     "Which conditions affect you?",
+     "Issue review",
+     "Climate not considered"
+    ],
+    [
+     "Who has expectations?",
+     "Interested parties",
+     "Neighbours missing"
+    ],
+    [
+     "What is in scope?",
+     "Boundary and site",
+     "Yard or store excluded"
+    ],
+    [
+     "How do parts link?",
+     "Processes and owners",
+     "No owner named"
+    ]
+   ]
+  },
+  {
+   "id": "deep-19",
+   "title": "Auditing clause 5: leadership",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Ask",
+    "Look at",
+    "Warning sign"
+   ],
+   "rows": [
+    [
+     "How is performance led?",
+     "Decisions and resources",
+     "Left to one person"
+    ],
+    [
+     "What does the policy promise?",
+     "Policy and actions",
+     "No link to work"
+    ],
+    [
+     "Who is responsible?",
+     "Roles",
+     "Gaps at night or weekend"
+    ],
+    [
+     "How are staff involved?",
+     "Meetings and reports",
+     "No ideas collected"
+    ]
+   ]
+  },
+  {
+   "id": "deep-20",
+   "title": "Auditing clause 6: planning",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Ask",
+    "Look at",
+    "Warning sign"
+   ],
+   "rows": [
+    [
+     "Which aspects matter most?",
+     "Aspect evaluation",
+     "Abnormal cases missing"
+    ],
+    [
+     "What must you comply with?",
+     "Obligations register",
+     "Out of date"
+    ],
+    [
+     "What are you improving?",
+     "Objectives and plan",
+     "No baseline"
+    ],
+    [
+     "How are changes assessed?",
+     "A new activity",
+     "Assessed afterwards"
+    ]
+   ]
+  },
+  {
+   "id": "deep-21",
+   "title": "Auditing clause 7: support",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Ask",
+    "Look at",
+    "Warning sign"
+   ],
+   "rows": [
+    [
+     "Who can cause impact?",
+     "Competence evidence",
+     "Contractors forgotten"
+    ],
+    [
+     "Do people know the aspects?",
+     "Interviews",
+     "Only the manager knows"
+    ],
+    [
+     "What is told outside?",
+     "External messages",
+     "No record of concerns"
+    ],
+    [
+     "Which version is used?",
+     "Documents on site",
+     "Old contacts listed"
+    ]
+   ]
+  },
+  {
+   "id": "deep-22",
+   "title": "Auditing clause 8: operation",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Ask",
+    "Look at",
+    "Warning sign"
+   ],
+   "rows": [
+    [
+     "How is this aspect controlled?",
+     "Control at source",
+     "Paper only"
+    ],
+    [
+     "What do contractors do?",
+     "Requirements and checks",
+     "No oversight"
+    ],
+    [
+     "What if it spills?",
+     "Plan, kit, drill",
+     "Kit empty or locked"
+    ],
+    [
+     "What did the drill show?",
+     "Actions taken",
+     "No follow-up"
+    ]
+   ]
+  },
+  {
+   "id": "deep-23",
+   "title": "Auditing clause 9: performance",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Ask",
+    "Look at",
+    "Warning sign"
+   ],
+   "rows": [
+    [
+     "What do you monitor?",
+     "Results and limits",
+     "Exceedance ignored"
+    ],
+    [
+     "Are instruments reliable?",
+     "Calibration status",
+     "Unknown accuracy"
+    ],
+    [
+     "Do you meet obligations?",
+     "Compliance evaluation",
+     "List without verdict"
+    ],
+    [
+     "What did review decide?",
+     "Outputs",
+     "No decisions"
+    ]
+   ]
+  },
+  {
+   "id": "deep-24",
+   "title": "Auditing clause 10: improvement",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Ask",
+    "Look at",
+    "Warning sign"
+   ],
+   "rows": [
+    [
+     "What incidents occurred?",
+     "Reports and causes",
+     "Cleanup only"
+    ],
+    [
+     "Did it recur?",
+     "Trend",
+     "Same leak again"
+    ],
+    [
+     "What improved?",
+     "Performance data",
+     "Activity, no result"
+    ],
+    [
+     "How is closure checked?",
+     "Verification",
+     "Signed, not seen"
+    ]
+   ]
+  },
+  {
+   "id": "deep-25",
+   "title": "Walk the boundary",
+   "notes": "",
+   "layout": "statement",
+   "sub": "Drains, skips and tank areas often tell more than the procedure does."
   },
   {
    "layout": "statement",

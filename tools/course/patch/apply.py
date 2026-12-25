@@ -26,6 +26,8 @@ def mk(line, n):
     s = {'id': f'deep-{n}', 'title': p[0], 'notes': ''}
     if kind == 'K': s |= {'layout': 'cards', 'cards': [[x.strip() for x in c.split('::', 1)] for c in p[1:]]}
     elif kind == 'T': s |= {'layout': 'table', 'head': [x.strip() for x in p[1].split(';')], 'rows': [[x.strip() for x in r.split(';', len(p[1].split(';')) - 1)] for r in p[2:]]}; assert all(len(r) == len(s['head']) for r in s['rows']), line
+    elif kind == 'S':
+        title, sub = p[0].split('::', 1); s |= {'title': title, 'layout': 'statement', 'sub': sub}
     else: s |= {'layout': 'bullets', 'items': p[1:]}
     return s
 
@@ -35,6 +37,7 @@ def main():
         Q, S = blocks(f'q-{lang}.txt'), blocks(f's-{lang}.txt')
         for k, v in blocks(f'x-{lang}.txt').items(): Q[k] = Q.get(k, []) + v
         N = blocks(f'n-{lang}.txt')
+        for k, v in blocks(f'y-{lang}.txt').items(): S[k] = S.get(k, []) + v      # extra slides
         for slug in sorted(set(Q) | set(S) | set(N)):
             src = ROOT / 'training' / 'src' / (slug + ('' if lang == 'en' else '.' + lang) + '.json')
             c = json.loads(src.read_text(encoding='utf-8'))

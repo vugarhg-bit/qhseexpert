@@ -4,7 +4,7 @@
  "title": "Internal Auditor: Professional Level (ISO 45001)",
  "subtitle": "Plan, conduct and report an internal audit of an OH&S management system with ISO 45001:2018 and ISO 19011:2026",
  "summary": "Audit principles, ISO 45001:2018 clauses 4–10, audit programme, preparation, evidence, findings, reports and corrective action.",
- "duration": "1 h 05 min",
+ "duration": "1 h 15 min",
  "status": "Approved",
  "date": "2026-12-17",
  "plan": {
@@ -51,32 +51,32 @@
     [
      "1",
      "Audit and the role of the internal auditor",
-     "5 min"
+     "10 min"
     ],
     [
      "2",
      "ISO 45001 through the auditor's eyes: clauses 4–7",
-     "5 min"
+     "10 min"
     ],
     [
      "3",
      "Clauses 8–10: operation, evaluation, improvement",
-     "5 min"
+     "10 min"
     ],
     [
      "4",
      "The audit programme and preparation",
-     "5 min"
+     "10 min"
     ],
     [
      "5",
      "Conducting the audit, findings and report",
-     "5 min"
+     "10 min"
     ],
     [
      "6",
      "Corrective action, ethics and special cases",
-     "5 min"
+     "10 min"
     ],
     [
      "Exam",
@@ -992,9 +992,584 @@
    "items": [
     "ISO 45001:2018, Occupational health and safety",
     "ISO 19011:2026, Guidelines for auditing management systems",
-    "ISO 45002, General guidelines on implementation",
+    "ISO 45002:2023, General guidelines on implementation",
     "Legal requirements in your country are audit criteria"
    ]
+  },
+  {
+   "id": "deep-6",
+   "title": "Planning an audit that finds something",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Start from risk",
+     "Give most time to processes where failure hurts most."
+    ],
+    [
+     "Use history",
+     "Past findings, complaints and changes show where to look."
+    ],
+    [
+     "Plan trails",
+     "Choose a few real jobs and follow them across functions."
+    ],
+    [
+     "Leave slack",
+     "Keep time to follow evidence you did not expect."
+    ]
+   ]
+  },
+  {
+   "id": "deep-7",
+   "title": "Worked example: one-day audit plan",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Time",
+    "Activity",
+    "Who"
+   ],
+   "rows": [
+    [
+     "08:30",
+     "Opening meeting and site orientation",
+     "All"
+    ],
+    [
+     "09:00",
+     "Process walk with the first trail",
+     "Audit team"
+    ],
+    [
+     "11:00",
+     "Interviews and record sampling",
+     "Auditor, staff"
+    ],
+    [
+     "14:00",
+     "Second trail across departments",
+     "Audit team"
+    ],
+    [
+     "16:00",
+     "Team review, then closing meeting",
+     "All"
+    ]
+   ]
+  },
+  {
+   "id": "deep-8",
+   "title": "Questions that open evidence",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Open",
+     "\"Show me how you do this\" invites a demonstration."
+    ],
+    [
+     "Specific",
+     "\"Which job did you finish last?\" leads to a real record."
+    ],
+    [
+     "What if",
+     "\"What happens when it fails?\" tests readiness."
+    ],
+    [
+     "Silence",
+     "Wait after the answer; people often add the useful part."
+    ]
+   ]
+  },
+  {
+   "id": "deep-9",
+   "title": "Weak and strong audit questions",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Weak",
+    "Why it fails",
+    "Stronger"
+   ],
+   "rows": [
+    [
+     "Do you follow the procedure?",
+     "Invites \"yes\"",
+     "Show me your last job"
+    ],
+    [
+     "Is everyone trained?",
+     "Too broad",
+     "How was this person checked?"
+    ],
+    [
+     "Any problems?",
+     "Easy to deny",
+     "What did you fix last month?"
+    ],
+    [
+     "You record this, right?",
+     "Leading",
+     "Where would I see the result?"
+    ]
+   ]
+  },
+  {
+   "id": "deep-10",
+   "title": "Sampling without fooling yourself",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "You choose",
+     "Pick the samples yourself, not the ones offered."
+    ],
+    [
+     "Spread them",
+     "Cover shifts, sites, people and busy periods."
+    ],
+    [
+     "Say the size",
+     "Report how many were checked and how many failed."
+    ],
+    [
+     "No proof of all",
+     "A clean sample never proves there are no problems."
+    ]
+   ]
+  },
+  {
+   "id": "deep-11",
+   "title": "From evidence to finding",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Evidence",
+    "Judgement",
+    "Record as"
+   ],
+   "rows": [
+    [
+     "Requirement met, record complete",
+     "Conformity",
+     "Conforming"
+    ],
+    [
+     "One isolated lapse, system works",
+     "Limited failure",
+     "Minor"
+    ],
+    [
+     "Control missing or not working at all",
+     "System failure",
+     "Major"
+    ],
+    [
+     "Works, but could fail later",
+     "Not a breach",
+     "Observation"
+    ]
+   ]
+  },
+  {
+   "id": "deep-12",
+   "title": "Writing a finding people can act on",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Requirement",
+     "Name the document or clause that applies."
+    ],
+    [
+     "Evidence",
+     "Give what, where, when and how many."
+    ],
+    [
+     "Gap",
+     "Say plainly how the evidence differs from the requirement."
+    ],
+    [
+     "No blame",
+     "Describe the process, not the person."
+    ]
+   ]
+  },
+  {
+   "id": "deep-13",
+   "title": "Weak and strong finding statements",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Weak",
+    "Stronger"
+   ],
+   "rows": [
+    [
+     "Training is poor",
+     "2 of 6 files lack the required check"
+    ],
+    [
+     "Documents are a mess",
+     "Line 2 uses a superseded instruction"
+    ],
+    [
+     "Nobody cares about records",
+     "3 of 10 forms have no sign-off"
+    ],
+    [
+     "Improve your process",
+     "Required step is not done in 4 of 8 cases"
+    ]
+   ]
+  },
+  {
+   "id": "deep-14",
+   "title": "Difficult moments in an audit",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "Disagreement",
+     "Return to the evidence and the requirement, calmly."
+    ],
+    [
+     "\"Fixed now\"",
+     "Record what was found; note the correction."
+    ],
+    [
+     "Missing person",
+     "Ask who else can show it, or plan a return."
+    ],
+    [
+     "Pressure",
+     "Never trade a finding for goodwill."
+    ]
+   ]
+  },
+  {
+   "id": "deep-15",
+   "title": "Closing meeting and follow-up",
+   "notes": "",
+   "layout": "cards",
+   "cards": [
+    [
+     "No surprises",
+     "Raise concerns when you see them, not only at the end."
+    ],
+    [
+     "Clear facts",
+     "Read each finding with its evidence."
+    ],
+    [
+     "Agreed dates",
+     "Owners commit to a plan and a date."
+    ],
+    [
+     "Verify",
+     "Check that the action worked before closing."
+    ]
+   ]
+  },
+  {
+   "id": "deep-16",
+   "title": "Trail walk-through: a lifting job",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Step",
+    "Ask to see",
+    "Look for"
+   ],
+   "rows": [
+    [
+     "Planning",
+     "Lift plan and assessment",
+     "Plan copied from another job"
+    ],
+    [
+     "Equipment",
+     "Inspection and certificates",
+     "Expired or unmarked gear"
+    ],
+    [
+     "People",
+     "Competence and briefing",
+     "Night shift not briefed"
+    ],
+    [
+     "Site",
+     "Barriers and signaller",
+     "People inside the lift area"
+    ]
+   ]
+  },
+  {
+   "id": "deep-17",
+   "title": "Practice case 3: the quiet contractor (illustrative)",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Point",
+    "Detail"
+   ],
+   "rows": [
+    [
+     "Situation",
+     "Contractor staff say they cannot stop work"
+    ],
+    [
+     "Evidence",
+     "Interviews, induction, contract terms"
+    ],
+    [
+     "Judgement",
+     "Stop-work and consultation are not effective"
+    ],
+    [
+     "Immediate step",
+     "Raise it with site management at once"
+    ]
+   ]
+  },
+  {
+   "id": "deep-18",
+   "title": "Auditing clause 4: context",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Ask",
+    "Look at",
+    "Warning sign"
+   ],
+   "rows": [
+    [
+     "What affects safety here?",
+     "Issue review",
+     "Contractors ignored"
+    ],
+    [
+     "What do workers expect?",
+     "Consultation record",
+     "Never asked"
+    ],
+    [
+     "What is in scope?",
+     "Activities and sites",
+     "Remote work left out"
+    ],
+    [
+     "How do processes link?",
+     "Owners and interfaces",
+     "No owner named"
+    ]
+   ]
+  },
+  {
+   "id": "deep-19",
+   "title": "Auditing clause 5: leadership",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Ask",
+    "Look at",
+    "Warning sign"
+   ],
+   "rows": [
+    [
+     "How do leaders show it?",
+     "Visits and actions",
+     "Visits with no follow-up"
+    ],
+    [
+     "How are workers consulted?",
+     "Meetings and feedback",
+     "Office staff only"
+    ],
+    [
+     "Can people stop work?",
+     "Real examples",
+     "Never used, never told"
+    ],
+    [
+     "Who is accountable?",
+     "Roles",
+     "Blame moved to safety team"
+    ]
+   ]
+  },
+  {
+   "id": "deep-20",
+   "title": "Auditing clause 6: planning",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Ask",
+    "Look at",
+    "Warning sign"
+   ],
+   "rows": [
+    [
+     "Which hazards apply?",
+     "Assessment and observation",
+     "Non-routine work missing"
+    ],
+    [
+     "Why this control?",
+     "Hierarchy choice",
+     "PPE first"
+    ],
+    [
+     "Which legal duties apply?",
+     "Register and evaluation",
+     "Out of date"
+    ],
+    [
+     "What are the objectives?",
+     "Plan and owners",
+     "Only injury counts"
+    ]
+   ]
+  },
+  {
+   "id": "deep-21",
+   "title": "Auditing clause 7: support",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Ask",
+    "Look at",
+    "Warning sign"
+   ],
+   "rows": [
+    [
+     "Who does high-risk work?",
+     "Competence evidence",
+     "Card but no skill check"
+    ],
+    [
+     "Is equipment provided?",
+     "Stocks and condition",
+     "Shared or damaged"
+    ],
+    [
+     "Is it understood?",
+     "Briefings and languages",
+     "Signed without reading"
+    ],
+    [
+     "Which version is used?",
+     "Procedure at the job",
+     "Superseded copy"
+    ]
+   ]
+  },
+  {
+   "id": "deep-22",
+   "title": "Auditing clause 8: operation",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Ask",
+    "Look at",
+    "Warning sign"
+   ],
+   "rows": [
+    [
+     "How is this task controlled?",
+     "Permit and site",
+     "Paper differs from site"
+    ],
+    [
+     "How is change managed?",
+     "A recent change",
+     "Assessed after start"
+    ],
+    [
+     "How are contractors controlled?",
+     "Selection and supervision",
+     "Induction only"
+    ],
+    [
+     "What if someone is hurt?",
+     "Drill and rescue plan",
+     "Never practised"
+    ]
+   ]
+  },
+  {
+   "id": "deep-23",
+   "title": "Auditing clause 9: performance",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Ask",
+    "Look at",
+    "Warning sign"
+   ],
+   "rows": [
+    [
+     "What do you measure?",
+     "Leading and lagging data",
+     "Lagging only"
+    ],
+    [
+     "Are inspections effective?",
+     "Findings and closure",
+     "Same item repeated"
+    ],
+    [
+     "Do you meet duties?",
+     "Compliance evaluation",
+     "No verdict"
+    ],
+    [
+     "What did review decide?",
+     "Actions",
+     "No worker input"
+    ]
+   ]
+  },
+  {
+   "id": "deep-24",
+   "title": "Auditing clause 10: improvement",
+   "notes": "",
+   "layout": "table",
+   "head": [
+    "Ask",
+    "Look at",
+    "Warning sign"
+   ],
+   "rows": [
+    [
+     "Which events were reported?",
+     "Incidents and near misses",
+     "Silence for months"
+    ],
+    [
+     "Were workers involved?",
+     "Investigation team",
+     "Managers only"
+    ],
+    [
+     "Were causes removed?",
+     "Corrective actions",
+     "Retrain and close"
+    ],
+    [
+     "Did risk fall?",
+     "Effect check",
+     "No evidence"
+    ]
+   ]
+  },
+  {
+   "id": "deep-25",
+   "title": "Workers know",
+   "notes": "",
+   "layout": "statement",
+   "sub": "People closest to the risk often see the gap first. Ask them, and protect their answers."
   },
   {
    "layout": "statement",
