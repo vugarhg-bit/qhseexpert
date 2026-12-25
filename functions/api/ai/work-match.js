@@ -110,6 +110,16 @@ resin_flooring: "resin floor|epoxy floor|vinyl floor|floor covering|laminate|car
 plastering_works: "plaster|render|штукатур|suvaq|suvan",
 carpentry_joinery: "carpentry|joinery|timber|wood work|woodwork|wooden|furniture|cabinet|столяр|плотниц|мебел|деревян|dülgər|mebel",
 facade_cladding: "facade|façade|composite panel|rainscreen|фасад|композитн+панел|fasad",
+concrete_coring_sawing: "core drilling|concrete cutting|wall saw|diamond drilling|алмазн+бурен|резк+бетон|beton kəsmə",
+backfill_compaction: "backfill|compaction|plate compactor|обратн+засыпк|уплотнен+грунт|torpağın sıxlaşdırılması",
+dewatering_works: "dewatering|wellpoint|submersible pump|водопонижен|водоотлив|откачк+вод|su çəkmə",
+culvert_installation: "culvert|box culvert|pipe culvert|водопропускн+труб|монтаж+лотков|suburaxıcı boru",
+retaining_wall_construction: "retaining wall|подпорн+стен|istinad divarı",
+frp_strengthening: "carbon fibre|cfrp|frp strengthening|fibre reinforced polymer|bonded fibre|strengthening+concrete|усилен+углеволокн|внешн+армирован|karbon lif",
+container_unstuffing: "container loading|container unloading|freight+container|unloading+container|stuffing|destuffing|разгрузк+контейнер|выгрузк+контейнер|konteyner boşaltma",
+road_marking: "road marking|line marking|thermoplastic|дорожн+разметк|нанесен+разметк|yol nişanlanması",
+roof_truss_erection: "roof truss|trusses|монтаж+ферм|стропильн+ферм|ferma quraşdırılması",
+manhole_construction: "manhole|inspection chamber|колодец|монтаж+колодц|quyu tikintisi",
 pump_installation: "pump install|install+pump|pump set|new pump|монтаж+насос|установк+насос|nasos+quraşdır",
 plumbing_installation: "plumbing|sanitary|water supply pipe|water supply+drainage|bathroom+pipe|bathroom+fixture|сантех|водопровод|santexnik",
 ductwork_installation: "duct install|ductwork|ventilation install|install+ventilation|air duct|воздуховод|монтаж+вентил|ventilyasiya+quraşdır",
@@ -179,7 +189,12 @@ fire_extinguisher_service: "extinguisher|fire extinguisher|огнетушите�
 septic_tank_emptying: "septic|sewage sump|выгребн+ям|септик|откачк+канализац|septik|septic+tank|sewage+emptying",
 telecom_tower_work: "telecom tower|antenna|антенн|базов+станц|вышк+связи|rabitə qülləsi",
 machinery_moving: "machinery moving|skates|такелаж+оборудован|перемещени+станк|avadanlığın yerdəyişməsi",
-drum_handling: "drum handling|decanting|ibc|бочк+перелив|еврокуб|розлив+химик|çəllək"
+drum_handling: "drum handling|decanting|ibc|бочк+перелив|еврокуб|розлив+химик|çəllək",
+pipeline_hydrotest: "pipeline hydrotest|hydrostatic test|hydrostatic+pipeline|pressure+pipeline|гидроиспытан+трубопровод|опрессовк+трубопровод|hidrosınaq|hydrotest+pipeline",
+vacuum_truck_operation: "vacuum truck|vacuum tanker|sludge removal|вакуумн+машин|илосос|откачк+шлам|vakuum maşını",
+oil_spill_cleanup: "oil spill|spill cleanup|spill response|разлив+нефт|ликвидац+разлив|neft dağılması",
+steam_system_repair: "steam line|steam trap|condensate|паропровод|конденсатоотводчик|buxar xətti",
+sour_service_work: "h2s|sour service|hydrogen sulphide|sour gas|сероводород|hidrogen sulfid"
 };
 const lower = s => String(s || "").toLowerCase().replace(/ё/g, "е").replace(/i̇/g, "i");
 const RULES = Object.fromEntries(Object.entries(K).map(([id, v]) => [id, v.split("|").map(x => x.split("+").map(p => new RegExp((/^[a-z0-9]/.test(p) ? "(?<![a-z])" : "") + lower(p).replace(/\[её\]/g, "е"))))]));
