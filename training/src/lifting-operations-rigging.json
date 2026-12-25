@@ -22,7 +22,7 @@
    "title": "Lifting Operations and Rigging",
    "sub": "Planning, equipment, rigging and control of the lift",
    "meta": "QHSE Expert · Course QE-LFT-01",
-   "notes": "You study this course on your own. It explains how lifts are planned and controlled. Read the explanation under each slide.\n\nIt does not certify you as a crane operator, rigger or slinger. A 20-question exam comes at the end.",
+   "notes": "You study this course on your own. It explains how a lift is planned, rigged and controlled so that the load never falls on anyone. Read the explanation under each slide.\n\nIt does not certify you as a crane operator, rigger or signaller. A 20-question exam comes at the end.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"40\" y=\"446\" width=\"260\" height=\"60\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"190\" y=\"386\" width=\"90\" height=\"62\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"205\" y=\"398\" width=\"50\" height=\"30\" rx=\"5\" fill=\"#0E2F56\"/><circle cx=\"80\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><circle cx=\"150\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><circle cx=\"260\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><rect x=\"10\" y=\"476\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"24\" y=\"486\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"0\" y=\"526\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"300\" y=\"476\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"314\" y=\"486\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"290\" y=\"526\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><path d=\"M160 436 L450 90\" stroke=\"#0E2F56\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"436\" r=\"14\" fill=\"#9AA9B8\"/><path d=\"M450 100 V300\" stroke=\"#081B33\" stroke-width=\"5\"/><path d=\"M440 300 h20 v18 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M450 322 L400 380 M450 322 L500 380\" stroke=\"#F5A623\" stroke-width=\"6\"/><rect x=\"380\" y=\"380\" width=\"140\" height=\"70\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M520 420 Q560 470 545 520\" stroke=\"#9AA9B8\" stroke-width=\"4\" fill=\"none\" stroke-dasharray=\"8 6\"/><g transform=\"translate(545,540) scale(0.7)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
   },
   {
@@ -37,7 +37,7 @@
     "Control the area, communicate with the operator and stay out of the fall zone",
     "Know your role and when to stop the lift"
    ],
-   "notes": "After the course you should be able to understand a lift plan, check slings and tags, recognise angle effects and know when to stop a lift."
+   "notes": "After the course you should be able to understand a lift plan, check slings and fittings, see how sling angle changes the force and know when to stop.\n\nPicture a lift you have watched and check it against each part."
   },
   {
    "id": "agenda",
@@ -85,21 +85,21 @@
      "30 min"
     ]
    ],
-   "notes": "The course covers risk and law, planning, equipment, rigging, control and roles."
+   "notes": "The course goes from risk and law to planning, equipment, rigging and control of the lift. Parts 2 to 4 carry the technical detail."
   },
   {
    "id": "p1",
    "layout": "divider",
    "title": "Part 1 — Why lifts go wrong and what the law expects",
    "num": "01",
-   "notes": "Lifting stores a lot of energy above people."
+   "notes": "A suspended load stores energy above people. This part shows why lifts fail and what the rules require."
   },
   {
    "id": "what",
    "layout": "statement",
    "title": "A lifting operation is any operation to lift or lower a load",
    "sub": "It covers cranes, hoists, telehandlers, forklifts used for lifting, chain blocks and lifting beams, and the accessories that connect the load to them — slings, shackles, hooks and eyebolts.",
-   "notes": "Cranes, hoists, forklifts and even chain blocks count."
+   "notes": "Lifting is more than cranes: forklifts used to lift, chain blocks and beams count. The accessories between hook and load are part of the operation too."
   },
   {
    "id": "examples",
@@ -123,7 +123,7 @@
      "Telehandlers, loader cranes on trucks, forklifts with attachments"
     ]
    ],
-   "notes": "Think of your own site's lifts.",
+   "notes": "Note which of these you meet. Small workshop lifts deserve the same thought as large crane lifts.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"40\" rx=\"6\" fill=\"#C9B79C\"/><rect x=\"140\" y=\"440\" width=\"260\" height=\"60\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"290\" y=\"380\" width=\"90\" height=\"62\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"305\" y=\"392\" width=\"50\" height=\"30\" rx=\"5\" fill=\"#0E2F56\"/><circle cx=\"180\" cy=\"506\" r=\"20\" fill=\"#081B33\"/><circle cx=\"250\" cy=\"506\" r=\"20\" fill=\"#081B33\"/><circle cx=\"360\" cy=\"506\" r=\"20\" fill=\"#081B33\"/><rect x=\"110\" y=\"470\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"124\" y=\"480\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"100\" y=\"520\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"400\" y=\"470\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"414\" y=\"480\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"390\" y=\"520\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><path d=\"M260 430 L500 120\" stroke=\"#0E2F56\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"260\" cy=\"430\" r=\"14\" fill=\"#9AA9B8\"/><rect x=\"100\" y=\"532\" width=\"100\" height=\"16\" rx=\"3\" fill=\"#22B38F\"/><rect x=\"390\" y=\"532\" width=\"100\" height=\"16\" rx=\"3\" fill=\"#22B38F\"/><path d=\"M60 470 l24 -42 l24 42 z\" fill=\"#F5A623\"/><rect x=\"80\" y=\"440\" width=\"8\" height=\"18\" fill=\"#081B33\"/><circle cx=\"84\" cy=\"464\" r=\"4\" fill=\"#081B33\"/><path d=\"M30 580 H570\" stroke=\"#081B33\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/></svg>"
   },
   {
@@ -148,7 +148,7 @@
      "Workers under the load, no exclusion zone, unclear signals, power lines"
     ]
    ],
-   "notes": "Most failures start in planning: unknown weight, poor ground or wrong gear."
+   "notes": "Most failures begin before the load leaves the ground: unknown weight, wrong or damaged gear, poor rigging or people in the wrong place.\n\nEach of these can be checked."
   },
   {
    "id": "loler",
@@ -184,7 +184,7 @@
      "Dangerous defects reported; equipment not used until fixed"
     ]
    ],
-   "notes": "The British regulations require planning, competence, supervision and examination."
+   "notes": "The British rules ask for planning by a competent person, supervision suited to the risk, marked equipment and regular thorough examination."
   },
   {
    "id": "osha",
@@ -216,7 +216,7 @@
      "Plan if any part could come within 20 ft — 1926.1408(a)(2)"
     ]
    ],
-   "notes": "These references are often used on international projects."
+   "notes": "International projects often use these American references. Note that slings are inspected daily and only limited tasks are allowed under the load."
   },
   {
    "id": "lsr",
@@ -240,14 +240,14 @@
      "I never walk under a suspended load"
     ]
    ],
-   "notes": "The rule asks you to confirm key points before the lift."
+   "notes": "This life-saving rule turns the main controls into personal promises. If you cannot say \"yes\" to each, do not proceed."
   },
   {
    "id": "law-local",
    "layout": "statement",
    "title": "Local law and the client's rules come first",
    "sub": "Check national legislation, the client's lifting standard and the project lifting plan. Where requirements differ, apply the most stringent one. [Add your country-specific references here]",
-   "notes": "National and client rules come first."
+   "notes": "National law and the client's lifting standard come first. Where they differ, follow the stricter one."
   },
   {
    "id": "quiz1",
@@ -255,21 +255,21 @@
    "title": "Check your understanding",
    "q": "The crane is ready but nobody knows the exact weight of the load. Should the lift go ahead?",
    "a": "No. The weight must be known or reliably determined before the lift. Without it, the crane duty and the accessories cannot be checked.",
-   "notes": "Do not lift. Find the weight from drawings or weighing first."
+   "notes": "No. Without the weight nobody can check the crane capacity or the slings. Find it from documents or weigh it."
   },
   {
    "id": "p2",
    "layout": "divider",
    "title": "Part 2 — Planning the lift",
    "num": "02",
-   "notes": "A good lift starts with a plan."
+   "notes": "A good lift is decided on paper before it happens in the yard."
   },
   {
    "id": "plan-why",
    "layout": "statement",
    "title": "Every lift needs a plan — the depth of planning matches the risk",
    "sub": "A routine lift may be covered by a generic plan that the slinger and operator apply. A complex lift, such as a tandem lift with two cranes, needs a written plan by a person with specific competence.",
-   "notes": "Routine lifts need a simple plan, complex ones a detailed one."
+   "notes": "The plan can be short for a repeated simple lift and detailed for a complex one, but it must exist and the team must know it."
   },
   {
    "id": "plan-content",
@@ -282,7 +282,7 @@
     "Where: set-up position, ground, route, landing area, nearby hazards",
     "Who: operator, rigger, signaller, lift supervisor — and how they talk"
    ],
-   "notes": "Load, gear, crane, radius, route, people and emergencies.",
+   "notes": "The plan answers five questions: what, with what, how, where and who. If one is unanswered, the lift is not ready.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"150\" y=\"60\" width=\"300\" height=\"470\" rx=\"20\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"230\" y=\"40\" width=\"140\" height=\"50\" rx=\"12\" fill=\"#0E2F56\"/><path d=\"M190 250 L250 140 L330 140\" stroke=\"#0E2F56\" stroke-width=\"10\" fill=\"none\"/><rect x=\"180\" y=\"250\" width=\"60\" height=\"26\" rx=\"4\" fill=\"#F5A623\"/><rect x=\"310\" y=\"170\" width=\"40\" height=\"30\" fill=\"#22B38F\"/><path d=\"M330 140 V170\" stroke=\"#081B33\" stroke-width=\"4\"/><rect x=\"190\" y=\"310\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M197 325 l8 8 l14 -17\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\"/><rect x=\"235\" y=\"318\" width=\"170\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"360\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M197 375 l8 8 l14 -17\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\"/><rect x=\"235\" y=\"368\" width=\"130\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"410\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M197 425 l8 8 l14 -17\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\"/><rect x=\"235\" y=\"418\" width=\"170\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"460\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M197 475 l8 8 l14 -17\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\"/><rect x=\"235\" y=\"468\" width=\"130\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/></svg>"
   },
   {
@@ -311,7 +311,7 @@
      "Detailed written plan"
     ]
    ],
-   "notes": "Clients classify lifts to set the level of approval."
+   "notes": "The category decides how much planning and approval is needed. If a routine lift changes, such as a new landing place, it is no longer routine."
   },
   {
    "id": "weight",
@@ -335,7 +335,7 @@
      "Liquids, sand, loose parts and sea fastenings change the weight"
     ]
    ],
-   "notes": "Include rigging weight and contents. Centre of gravity matters too."
+   "notes": "Use documents or measurement, not a guess. Add water, sludge, fittings and rigging.\n\nThe hook must sit above the centre of gravity or the load will swing and tilt."
   },
   {
    "id": "capacity",
@@ -348,7 +348,7 @@
     "Check the duty at the pick-up point, along the route and at landing",
     "Do not override or ignore the load moment or rated capacity indicator"
    ],
-   "notes": "Capacity falls as radius grows. Read the chart for this configuration."
+   "notes": "A crane does not have one capacity. It falls as radius grows. Read the chart for the actual set-up and include the weight of hook block and slings."
   },
   {
    "id": "ground",
@@ -372,7 +372,7 @@
      "Clear swing radius; barriers around the rotating superstructure"
     ]
    ],
-   "notes": "An outrigger on weak ground can tip the crane.",
+   "notes": "A heavy point load under an outrigger can break through soft or hollow ground. Check for trenches and drains and use mats.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"40\" rx=\"6\" fill=\"#C9B79C\"/><rect x=\"140\" y=\"440\" width=\"260\" height=\"60\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"290\" y=\"380\" width=\"90\" height=\"62\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"305\" y=\"392\" width=\"50\" height=\"30\" rx=\"5\" fill=\"#0E2F56\"/><circle cx=\"180\" cy=\"506\" r=\"20\" fill=\"#081B33\"/><circle cx=\"250\" cy=\"506\" r=\"20\" fill=\"#081B33\"/><circle cx=\"360\" cy=\"506\" r=\"20\" fill=\"#081B33\"/><rect x=\"110\" y=\"470\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"124\" y=\"480\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"100\" y=\"520\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"400\" y=\"470\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"414\" y=\"480\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"390\" y=\"520\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><path d=\"M260 430 L500 120\" stroke=\"#0E2F56\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"260\" cy=\"430\" r=\"14\" fill=\"#9AA9B8\"/><rect x=\"100\" y=\"532\" width=\"100\" height=\"16\" rx=\"3\" fill=\"#22B38F\"/><rect x=\"390\" y=\"532\" width=\"100\" height=\"16\" rx=\"3\" fill=\"#22B38F\"/><path d=\"M60 470 l24 -42 l24 42 z\" fill=\"#F5A623\"/><rect x=\"80\" y=\"440\" width=\"8\" height=\"18\" fill=\"#081B33\"/><circle cx=\"84\" cy=\"464\" r=\"4\" fill=\"#081B33\"/><path d=\"M30 580 H570\" stroke=\"#081B33\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/></svg>"
   },
   {
@@ -386,7 +386,7 @@
     "Public roads and other work crews near the lift path",
     "Offshore: vessel motion, deck space and weather windows"
    ],
-   "notes": "Wind, weather, lines and nearby work affect the lift."
+   "notes": "Wind, darkness, power lines, roads and waves can all change a lift. Large flat loads act like sails."
   },
   {
    "id": "permit",
@@ -414,7 +414,7 @@
      "Trial lift, then the lift under control"
     ]
    ],
-   "notes": "The permit links the plan to authorisation."
+   "notes": "From plan to lift: approval, permit where required, briefing, checks and then a trial lift. Each step catches what the previous one missed."
   },
   {
    "id": "quiz2",
@@ -422,14 +422,14 @@
    "title": "Check your understanding",
    "q": "The same 2-tonne skid has been lifted every day for a month. Does it still need a plan?",
    "a": "Yes. A routine lift can use a generic plan, but it must exist, be known by the team and be reviewed when anything changes.",
-   "notes": "Repetition does not remove risk. Check conditions, gear and people each time."
+   "notes": "Yes. Routine does not mean unplanned: a generic plan, known and reviewed, covers it. Weather, gear or people may still differ today."
   },
   {
    "id": "p3",
    "layout": "divider",
    "title": "Part 3 — Lifting equipment and accessories",
    "num": "03",
-   "notes": "The gear between hook and load."
+   "notes": "The gear between hook and load is the weakest link if it is damaged or wrong."
   },
   {
    "id": "accessories",
@@ -453,7 +453,7 @@
      "Must be rated, marked and matched to the sling and the load"
     ]
    ],
-   "notes": "Each type has strengths and limits.",
+   "notes": "Wire rope, chain and synthetic slings have different strengths and enemies. Choose for the load: sharp edges, heat and delicate surfaces matter.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><path d=\"M110 120 C80 260 140 380 110 470\" stroke=\"#9AA9B8\" stroke-width=\"14\" fill=\"none\"/><ellipse cx=\"110\" cy=\"105\" rx=\"22\" ry=\"30\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><ellipse cx=\"110\" cy=\"490\" rx=\"22\" ry=\"30\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"96\" y=\"134\" width=\"28\" height=\"30\" rx=\"5\" fill=\"#081B33\"/><rect x=\"280\" y=\"110\" width=\"40\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"286\" y=\"152\" width=\"28\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"280\" y=\"194\" width=\"40\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"286\" y=\"236\" width=\"28\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"280\" y=\"278\" width=\"40\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"286\" y=\"320\" width=\"28\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"280\" y=\"362\" width=\"40\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"286\" y=\"404\" width=\"28\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"280\" y=\"446\" width=\"40\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><path d=\"M300 490 v20 a24 24 0 1 1 -30 0\" stroke=\"#0E2F56\" stroke-width=\"12\" fill=\"none\"/><circle cx=\"300\" cy=\"90\" r=\"22\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"10\"/><rect x=\"460\" y=\"90\" width=\"44\" height=\"420\" rx=\"18\" fill=\"#22B38F\"/><rect x=\"470\" y=\"110\" width=\"24\" height=\"380\" rx=\"10\" fill=\"#1B8F72\"/><rect x=\"460\" y=\"260\" width=\"44\" height=\"40\" fill=\"#F5A623\"/></svg>"
   },
   {
@@ -467,7 +467,7 @@
     "Missing or unreadable tag: remove the sling from use",
     "A colour code may show the current inspection period on site"
    ],
-   "notes": "No legible capacity means do not use."
+   "notes": "The tag tells the rated capacity and identity. Without a readable tag you cannot know what it can carry, so it is not used."
   },
   {
    "id": "exam",
@@ -495,7 +495,7 @@
      "Before first use, after installation, after damage"
     ]
    ],
-   "notes": "Competent persons examine equipment at set intervals."
+   "notes": "A thorough examination is a detailed check by a competent person at set intervals, in addition to daily looks. Keep the reports."
   },
   {
    "id": "preuse",
@@ -519,7 +519,7 @@
      "Tell the supervisor; record per the site system"
     ]
    ],
-   "notes": "Look before each use."
+   "notes": "Identify, inspect, decide, report. Look along the whole sling in good light. A doubtful sling is set aside, not used \"just this once\"."
   },
   {
    "id": "wire",
@@ -543,7 +543,7 @@
      "Heat damage, corrosion, or cracked, deformed or worn end fittings"
     ]
    ],
-   "notes": "Broken wires, kinks, crushing or corrosion beyond limits mean remove."
+   "notes": "These are removal limits for wire rope slings. Run a gloved hand carefully and look at every section, including near the fittings."
   },
   {
    "id": "web-chain",
@@ -567,7 +567,7 @@
      "Acid or caustic burns, melting or charring, distorted fittings"
     ]
    ],
-   "notes": "Cuts, burns, stretched links or missing tags mean remove."
+   "notes": "Chain stretches and cracks; synthetic slings cut and burn. Any damage on the list means out of service."
   },
   {
    "id": "hooks",
@@ -580,7 +580,7 @@
     "Remove a hook twisted more than 10° from the plane of the unbent hook",
     "Load the hook in its seat, never on the point"
    ],
-   "notes": "Use the correct rated pin and check the hook latch.",
+   "notes": "A bolt is not a shackle pin. An open or twisted hook has been overloaded. The load sits in the bowl of the hook.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M120 380 V230 A80 80 0 0 1 280 230 V380\" stroke=\"#0E2F56\" stroke-width=\"30\" fill=\"none\"/><rect x=\"90\" y=\"380\" width=\"220\" height=\"30\" rx=\"15\" fill=\"#9AA9B8\"/><circle cx=\"90\" cy=\"395\" r=\"26\" fill=\"#9AA9B8\"/><circle cx=\"310\" cy=\"395\" r=\"18\" fill=\"#081B33\"/><rect x=\"170\" y=\"440\" width=\"60\" height=\"18\" rx=\"4\" fill=\"#F5A623\"/><rect x=\"430\" y=\"80\" width=\"40\" height=\"60\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M450 140 V300 A70 70 0 1 1 380 330\" stroke=\"#0E2F56\" stroke-width=\"32\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M455 210 L392 320\" stroke=\"#22B38F\" stroke-width=\"10\" stroke-linecap=\"round\"/></svg>"
   },
   {
@@ -589,14 +589,14 @@
    "title": "Check your understanding",
    "q": "A web sling has a small cut on its edge but the tag is fine. The lift is light. Can you use it?",
    "a": "No. Cuts and tears are removal criteria. Remove the sling from service, quarantine it and report it.",
-   "notes": "Do not use it. A cut reduces strength."
+   "notes": "No. A small cut greatly weakens a web sling and can tear suddenly. Remove it, tag it and report it, however light the load."
   },
   {
    "id": "p4",
    "layout": "divider",
    "title": "Part 4 — Rigging practice and sling angles",
    "num": "04",
-   "notes": "Now the angles and hitches."
+   "notes": "The same sling can be safe or overloaded depending on how it is used."
   },
   {
    "id": "hitches",
@@ -620,7 +620,7 @@
      "Use the capacity on the tag for the hitch you actually use"
     ]
    ],
-   "notes": "The hitch changes the capacity.",
+   "notes": "Vertical gives full capacity, a choker reduces it and a basket needs a balanced load. Read the tag for the hitch you actually use.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M100 90 h20 v20 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M290 90 h20 v20 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M480 90 h20 v20 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M110 120 V330\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"70\" y=\"330\" width=\"80\" height=\"120\" rx=\"8\" fill=\"#F5A623\"/><path d=\"M300 120 L300 300 L250 330 L250 450 M300 300 L350 330 L350 450\" stroke=\"#0E2F56\" stroke-width=\"9\" fill=\"none\"/><rect x=\"230\" y=\"330\" width=\"140\" height=\"110\" rx=\"55\" fill=\"#F5A623\"/><path d=\"M250 330 Q300 300 350 330\" stroke=\"#0E2F56\" stroke-width=\"9\" fill=\"none\"/><path d=\"M490 120 L430 340 Q490 470 550 340 L490 120\" stroke=\"#0E2F56\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"490\" cy=\"380\" r=\"60\" fill=\"#F5A623\"/><path d=\"M430 340 Q490 470 550 340\" stroke=\"#0E2F56\" stroke-width=\"9\" fill=\"none\"/><rect x=\"30\" y=\"500\" width=\"540\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/></svg>"
   },
   {
@@ -628,7 +628,7 @@
    "layout": "statement",
    "title": "The flatter the sling, the higher the tension in each leg",
    "sub": "With two legs at 30° to the horizontal, each leg carries a force equal to the whole load. Avoid horizontal angles below 30° unless the sling manufacturer or a qualified person approves.",
-   "notes": "As slings flatten, each leg carries far more than half the load."
+   "notes": "As the legs spread and flatten, each must pull harder to hold the same weight. At 30 degrees to the horizontal each of two legs carries the whole load."
   },
   {
    "id": "angle-table",
@@ -661,7 +661,7 @@
      "1.00"
     ]
    ],
-   "notes": "The figures show how tension rises as the angle to horizontal falls."
+   "notes": "Compare the rows: the load stays 1,000 kg, but the force in each leg doubles from vertical to 30 degrees. Angles flatter than that rise even faster."
   },
   {
    "id": "angle-pic",
@@ -673,13 +673,13 @@
     "Never estimate a flat angle as 'good enough'",
     "Remember angled legs also squeeze the load inwards"
    ],
-   "notes": "Use longer slings or a spreader to keep a steeper angle.",
+   "notes": "A longer sling or a spreader beam keeps the angle steep. Also remember the legs squeeze the load inwards.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M140 120 h20 v20 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M150 150 L90 380 M150 150 L210 380\" stroke=\"#22B38F\" stroke-width=\"9\"/><rect x=\"60\" y=\"380\" width=\"180\" height=\"80\" rx=\"8\" fill=\"#0E2F56\"/><path d=\"M150 380 A60 60 0 0 0 196 330\" fill=\"none\" stroke=\"#F5A623\" stroke-width=\"6\"/><path d=\"M440 120 h20 v20 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M450 150 L230 380 M450 150 L670 380\" stroke=\"#D64545\" stroke-width=\"9\"/><rect x=\"210\" y=\"380\" width=\"480\" height=\"80\" rx=\"8\" fill=\"#0E2F56\"/><path d=\"M610 380 A60 60 0 0 0 656 330\" fill=\"none\" stroke=\"#F5A623\" stroke-width=\"6\"/><path d=\"M150 500 l-22 30 h44 z\" fill=\"#22B38F\"/><path d=\"M430 500 l40 40 M470 500 l-40 40\" stroke=\"#D64545\" stroke-width=\"10\"/></svg>"
   },
   {
    "id": "deep-1",
    "title": "What makes a lift go wrong",
-   "notes": "Unknown weight, poor ground, wrong rigging and poor communication.",
+   "notes": "Four things upset lifts: unknown weight, hook off centre, changing radius and too many people giving signals.",
    "layout": "cards",
    "cards": [
     [
@@ -703,7 +703,7 @@
   {
    "id": "deep-2",
    "title": "Practice case 1: the full tank (illustrative)",
-   "notes": "A tank assumed empty may hold liquid. Verify weight.",
+   "notes": "This illustrative tank was heavier than expected because liquid remained. Lower it and find out, do not \"see if the crane can manage\".",
    "layout": "table",
    "head": [
     "Point",
@@ -731,7 +731,7 @@
   {
    "id": "deep-3",
    "title": "Practice case 2: wind gust (illustrative)",
-   "notes": "A large surface catches wind. Know the limit and stop.",
+   "notes": "A flat panel catches wind. Wind limits must consider the load's surface, not only the crane.",
    "layout": "table",
    "head": [
     "Point",
@@ -759,7 +759,7 @@
   {
    "id": "deep-4",
    "title": "Filled example: lift plan summary",
-   "notes": "The summary records load, gear and controls.",
+   "notes": "A short plan summary shows load, crane, rigging, area and people on one page. Everyone in the team should recognise it.",
    "layout": "table",
    "head": [
     "Item",
@@ -791,7 +791,7 @@
   {
    "id": "deep-5",
    "title": "References and further reading",
-   "notes": "Use current editions.",
+   "notes": "These sources give detail. Use current editions and the site standard.",
    "layout": "bullets",
    "items": [
     "UK LOLER 1998 and HSE ACOP L113",
@@ -815,7 +815,7 @@
     "No shock loading",
     "Never pull a sling from under a resting load"
    ],
-   "notes": "These rules protect the sling and the people."
+   "notes": "Each of these rules exists because of past accidents. Read them before touching a sling."
   },
   {
    "id": "protect",
@@ -839,7 +839,7 @@
      "Check with the manufacturer before use near acids or alkalis"
     ]
    ],
-   "notes": "Sharp edges can cut a sling under load."
+   "notes": "A sharp edge can cut a loaded sling. Use proper protectors, avoid dragging and respect temperature and chemical limits."
   },
   {
    "id": "tagline",
@@ -851,7 +851,7 @@
     "Near power lines tag lines must be non-conductive",
     "Do not reach for a moving load; let it settle, then guide it"
    ],
-   "notes": "Control rotation from a safe distance."
+   "notes": "A tag line steers and steadies from a distance. It does not pull the load into place, and it must not be wrapped round a hand."
   },
   {
    "id": "trial",
@@ -875,7 +875,7 @@
      "Any doubt: land the load and re-rig"
     ]
    ],
-   "notes": "Lift slightly first, check balance and stop to correct."
+   "notes": "Lift a few centimetres and stop. Check balance, slings and stability. Lowering to re-rig costs minutes and may prevent a disaster."
   },
   {
    "id": "quiz4",
@@ -883,14 +883,14 @@
    "title": "Check your understanding",
    "q": "A two-leg sling makes a 30° angle with the horizontal. Each leg is rated 1 t. Can it lift a 1.6 t load?",
    "a": "No. At 30° each leg carries a force equal to the whole load — 1.6 t per leg, above its 1 t rating. Use longer slings or a beam.",
-   "notes": "At 30° to horizontal, each leg of two carries a tension about equal to the whole load, if shared equally."
+   "notes": "No. At 30 degrees each leg carries the full 1.6 t, more than its 1 t rating. Longer slings or a beam reduce the force."
   },
   {
    "id": "p5",
    "layout": "divider",
    "title": "Part 5 — Controlling the lift: area, signals, power lines",
    "num": "05",
-   "notes": "Keep people clear and communication simple."
+   "notes": "The area around a lift must be controlled so that a failure harms no one."
   },
   {
    "id": "zone",
@@ -903,7 +903,7 @@
     "Plan hoisting routes that keep loads away from people",
     "Keep clear of the crane's swing radius"
    ],
-   "notes": "Barrier off the fall area.",
+   "notes": "Barrier the whole load path, not only under the hook, and keep people out who have no task there.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"20\" y=\"446\" width=\"260\" height=\"60\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"170\" y=\"386\" width=\"90\" height=\"62\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"185\" y=\"398\" width=\"50\" height=\"30\" rx=\"5\" fill=\"#0E2F56\"/><circle cx=\"60\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><circle cx=\"130\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><circle cx=\"240\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><rect x=\"-10\" y=\"476\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"4\" y=\"486\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"-20\" y=\"526\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"280\" y=\"476\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"294\" y=\"486\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"270\" y=\"526\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><path d=\"M140 436 L420 100\" stroke=\"#0E2F56\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"436\" r=\"14\" fill=\"#9AA9B8\"/><path d=\"M420 110 V250\" stroke=\"#081B33\" stroke-width=\"5\"/><path d=\"M420 250 L380 300 M420 250 L460 300\" stroke=\"#F5A623\" stroke-width=\"6\"/><rect x=\"360\" y=\"300\" width=\"120\" height=\"60\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M330 540 L340 360 L500 360 L510 540\" fill=\"#D64545\" opacity=\".15\"/><path d=\"M320 540 l16 -60 l16 60 z\" fill=\"#F28C28\"/><rect x=\"325\" y=\"505\" width=\"22\" height=\"7\" fill=\"#FFFFFF\"/><path d=\"M400 540 l16 -60 l16 60 z\" fill=\"#F28C28\"/><rect x=\"405\" y=\"505\" width=\"22\" height=\"7\" fill=\"#FFFFFF\"/><path d=\"M480 540 l16 -60 l16 60 z\" fill=\"#F28C28\"/><rect x=\"485\" y=\"505\" width=\"22\" height=\"7\" fill=\"#FFFFFF\"/><path d=\"M560 540 l16 -60 l16 60 z\" fill=\"#F28C28\"/><rect x=\"565\" y=\"505\" width=\"22\" height=\"7\" fill=\"#FFFFFF\"/><rect x=\"320\" y=\"488\" width=\"272\" height=\"7\" fill=\"#D64545\"/><path d=\"M480 330 Q560 400 540 470\" stroke=\"#9AA9B8\" stroke-width=\"4\" fill=\"none\" stroke-dasharray=\"8 6\"/></svg>"
   },
   {
@@ -928,7 +928,7 @@
      "Rigging done by a qualified rigger"
     ]
    ],
-   "notes": "Only those who must hook or guide, and briefly."
+   "notes": "Sometimes someone must hook or guide. Then the rigging must be secure, hooks latched and the person qualified, and they stay no longer than needed."
   },
   {
    "id": "signals",
@@ -941,7 +941,7 @@
     "Radio: dedicated channel, test before the lift, stop if contact is lost",
     "Signaller stays visible, out of the load path and has a clear view"
    ],
-   "notes": "One signaller, clear signals. Loss of contact means stop.",
+   "notes": "One signaller avoids confusion. Agree signals or radio before starting, and stop if the operator loses sight or contact.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(300,540) scale(1.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"333\" y=\"220\" width=\"22\" height=\"110\" rx=\"11\" fill=\"#F28C28\"/><circle cx=\"344\" cy=\"212\" r=\"16\" fill=\"#E0A878\"/><rect x=\"340\" y=\"180\" width=\"8\" height=\"30\" rx=\"4\" fill=\"#E0A878\"/><path d=\"M344 160 m-34 0 a34 34 0 1 1 68 0\" stroke=\"#F5A623\" stroke-width=\"6\" fill=\"none\"/><rect x=\"200\" y=\"290\" width=\"40\" height=\"70\" rx=\"10\" fill=\"#081B33\"/><rect x=\"208\" y=\"300\" width=\"24\" height=\"20\" rx=\"3\" fill=\"#22B38F\"/></svg>"
   },
   {
@@ -949,7 +949,7 @@
    "layout": "statement",
    "title": "Anyone can signal STOP — the operator obeys it at once",
    "sub": "If you see a person in the danger zone, a sling slipping or a load approaching a hazard, signal stop. The lift resumes only when the lift supervisor is satisfied.",
-   "notes": "Anyone may stop the lift."
+   "notes": "Anyone who sees danger signals stop, and the operator obeys without discussion. Restart only after the supervisor is satisfied."
   },
   {
    "id": "powerline-table",
@@ -985,7 +985,7 @@
      "45 ft (13.7 m)"
     ]
    ],
-   "notes": "The table shows OSHA minimum distances by voltage."
+   "notes": "Higher voltage needs greater distance, because electricity can jump a gap. These are minimums; the line owner or local rules may require more."
   },
   {
    "id": "powerline-controls",
@@ -1009,7 +1009,7 @@
      "And never place any part of the crane under the line"
     ]
    ],
-   "notes": "Plan, keep distance and use a spotter.",
+   "notes": "Plan with the line owner where possible, mark limits, use a spotter or limiter and assume the line is live.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"392\" y=\"80\" width=\"16\" height=\"460\" fill=\"#9AA9B8\"/><rect x=\"360\" y=\"90\" width=\"80\" height=\"12\" fill=\"#9AA9B8\"/><rect x=\"552\" y=\"80\" width=\"16\" height=\"460\" fill=\"#9AA9B8\"/><rect x=\"520\" y=\"90\" width=\"80\" height=\"12\" fill=\"#9AA9B8\"/><path d=\"M370 100 Q480 130 590 100\" stroke=\"#081B33\" stroke-width=\"5\" fill=\"none\"/><path d=\"M370 104 Q480 134 590 104\" stroke=\"#D64545\" stroke-width=\"150\" fill=\"none\" opacity=\".10\"/><rect x=\"20\" y=\"446\" width=\"260\" height=\"60\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"170\" y=\"386\" width=\"90\" height=\"62\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"185\" y=\"398\" width=\"50\" height=\"30\" rx=\"5\" fill=\"#0E2F56\"/><circle cx=\"60\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><circle cx=\"130\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><circle cx=\"240\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><rect x=\"-10\" y=\"476\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"4\" y=\"486\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"-20\" y=\"526\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"280\" y=\"476\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"294\" y=\"486\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"270\" y=\"526\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><path d=\"M140 436 L250 170\" stroke=\"#0E2F56\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"436\" r=\"14\" fill=\"#9AA9B8\"/><path d=\"M250 180 V330\" stroke=\"#081B33\" stroke-width=\"4\"/><rect x=\"220\" y=\"330\" width=\"60\" height=\"40\" rx=\"4\" fill=\"#22B38F\"/><path d=\"M268 170 H330\" stroke=\"#F5A623\" stroke-width=\"6\"/><path d=\"M284 158 l-16 12 l16 12 M314 158 l16 12 l-16 12\" stroke=\"#F5A623\" stroke-width=\"6\" fill=\"none\"/><path d=\"M345 200 V540\" stroke=\"#D64545\" stroke-width=\"6\" stroke-dasharray=\"16 10\"/><path d=\"M345 260 l30 10 l-30 10 z\" fill=\"#F5A623\"/><path d=\"M345 360 l30 10 l-30 10 z\" fill=\"#F5A623\"/><path d=\"M345 460 l30 10 l-30 10 z\" fill=\"#F5A623\"/></svg>"
   },
   {
@@ -1018,14 +1018,14 @@
    "title": "Check your understanding",
    "q": "A colleague crosses under a load to save walking round the barrier. What do you do?",
    "a": "Signal the operator to stop, tell the colleague to get out of the zone and report it. Nobody walks under a suspended load.",
-   "notes": "Stop them and explain. Nobody passes under a load."
+   "notes": "Signal stop, move them out and report. A shortcut under a load can be fatal, and tolerating it teaches others to do it."
   },
   {
    "id": "p6",
    "layout": "divider",
    "title": "Part 6 — Roles, stopping the job and records",
    "num": "06",
-   "notes": "Roles, stopping and records."
+   "notes": "Finally, who does what, when to stop and what proves it."
   },
   {
    "id": "roles",
@@ -1049,7 +1049,7 @@
      "Directs the operator with agreed signals and watches the load path"
     ]
    ],
-   "notes": "Each role must be named."
+   "notes": "Each role has a name on the plan. One person may hold two roles only where the procedure allows and it does not split attention."
   },
   {
    "id": "crane-insp",
@@ -1062,7 +1062,7 @@
     "Thorough examination at LOLER intervals, with a written report",
     "Defects reported at once; equipment not used until made safe"
    ],
-   "notes": "Inspections before use and periodically."
+   "notes": "Daily checks find obvious problems; periodic and thorough examinations find hidden ones. A defect stops use."
   },
   {
    "id": "stop",
@@ -1086,7 +1086,7 @@
      "Radio contact or sight of the signaller is lost"
     ]
    ],
-   "notes": "Stop if conditions or plan change."
+   "notes": "Stop for changed conditions, unexpected movement, a plan that no longer fits or lost communication. Resuming needs a new decision."
   },
   {
    "id": "after",
@@ -1099,7 +1099,7 @@
     "Close the permit; report incidents and near misses",
     "Share lessons in the next toolbox talk"
    ],
-   "notes": "Set down safely and check."
+   "notes": "The lift ends when the load is stable, the gear checked and lessons shared. Never drag slings from under a resting load."
   },
   {
    "id": "records",
@@ -1131,7 +1131,7 @@
      "Operators, riggers, signallers, supervisors"
     ]
    ],
-   "notes": "Records show planning and examination."
+   "notes": "Records show the lift was planned, the equipment examined and the people competent. Keep the register of accessories current."
   },
   {
    "id": "quiz6",
@@ -1139,7 +1139,7 @@
    "title": "Check your understanding",
    "q": "Halfway through the lift the wind picks up and the load starts to spin. What should happen?",
    "a": "Stop. Control the load with tag lines from a safe position, land it if it is safe to do so, and re-assess before continuing.",
-   "notes": "Land the load safely if possible and stop until wind is within limits."
+   "notes": "Stop, control with tag lines from a safe place, land the load if possible and reassess. Carrying on to \"finish quickly\" is how loads fall."
   },
   {
    "id": "golden",
@@ -1157,14 +1157,14 @@
     "Trial lift first",
     "Report and quarantine damaged gear"
    ],
-   "notes": "Read each rule before the next lift."
+   "notes": "Ten rules that summarise the course. Read them before the next lift."
   },
   {
    "id": "summary",
    "layout": "statement",
    "title": "A load in the air is energy waiting to be released",
    "sub": "Plan it, rig it right, control the area and stop when anything changes. Nobody stands where the load can fall.",
-   "notes": "Plan, rig correctly, keep people out."
+   "notes": "Plan it, rig it correctly, control the area and stop when something changes."
   },
   {
    "id": "exam-info",
@@ -1177,14 +1177,14 @@
     "Two attempts; review the course before the second attempt",
     "Successful candidates receive a numbered certificate of completion"
    ],
-   "notes": "You have 30 minutes and two attempts."
+   "notes": "The exam has 20 questions chosen at random, 30 minutes and a pass mark of 80 percent. You have two attempts."
   },
   {
    "id": "end",
    "layout": "end",
    "title": "Thank you — plan every lift",
    "sub": "Open the Exam tab to start your 20-question final exam.",
-   "notes": "Open the \"Exam\" tab when ready."
+   "notes": "Open the \"Exam\" tab when you are ready."
   }
  ]
 }
