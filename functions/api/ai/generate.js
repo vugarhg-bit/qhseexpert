@@ -126,7 +126,7 @@ export const AI_PLANS = {
   free: { limit: 1, period: "lifetime", premium: false, label: "Free", engine: "QHSE Expert AI Agent" }, // one document of each kind per user
   standard: { limit: 20, period: "month", premium: false, label: "Pro", engine: "QHSE Expert AI Agent" }, // sold as "Pro"; the stored name stays
   premium: { limit: 50, period: "month", premium: false, label: "Premium", engine: "QHSE Expert AI Agent" },
-  gold: { limit: 30, period: "month", premium: true, label: "Gold", engine: "QHSE Expert AI Gold \u00b7 advanced AI (Claude)" },
+  gold: { limit: 60, period: "month", premium: true, label: "Gold", engine: "QHSE Expert AI Gold \u00b7 advanced AI (Claude)" },
   pro15: { limit: 15, period: "month", premium: true, label: "Pro 15", engine: "QHSE Expert AI Pro \u00b7 Claude" },
   pro: { limit: 30, period: "month", premium: true, label: "Pro 30", engine: "QHSE Expert AI Pro \u00b7 Claude" },
   pro50: { limit: 50, period: "month", premium: true, label: "Pro 50", engine: "QHSE Expert AI Pro \u00b7 Claude" },
@@ -191,7 +191,7 @@ export async function onRequestPost({ request, env }) {
     if (type === "legal_register" && planInfo.plan === "free" && !planInfo.unlimited) return json({ status: "error", plan: planInfo, error: "The Legal Register is available on the paid plans (Pro, Premium and Gold). It is not part of the Free plan." }, 403);
     if (type === "document_review" && !planInfo.premium) return json({ status: "error", pro_only: true, plan: planInfo, error: PRO_ONLY }, 403);
     if (planInfo.used >= planInfo.limit)
-      return json({ status: "error", plan: planInfo, error: planInfo.plan === "free" ? "The free plan includes one document of each kind, and you have already made this one. Choose Pro ($10, 20 documents a month), Premium ($20, 50 a month) or Gold ($80, 30 a month, advanced AI)." : "The " + planInfo.label + " plan allows " + planInfo.limit + " documents " + (planInfo.period === "month" ? "per month" : "in total") + " and the limit has been reached. Upgrade your plan or contact QHSE Expert for an extra document pack." }, 402);
+      return json({ status: "error", plan: planInfo, error: planInfo.plan === "free" ? "The free plan includes one document of each kind, and you have already made this one. Choose Pro ($10, 20 documents a month), Premium ($20, 50 a month) or Gold ($80, 60 a month, advanced AI)." : "The " + planInfo.label + " plan allows " + planInfo.limit + " documents " + (planInfo.period === "month" ? "per month" : "in total") + " and the limit has been reached. Upgrade your plan or contact QHSE Expert for an extra document pack." }, 402);
     const writable = await supabase(base + "/rest/v1/rpc/ai_org_is_writable", token, env.SUPABASE_ANON_KEY, "POST", { org: orgId });
     if (writable !== true) return json({ error: "This organisation's workspace is read-only or its subscription is inactive. Update the subscription before generating documents." }, 402);
     let useClaude = planInfo.premium && !!env.ANTHROPIC_API_KEY; // switched off below when our library already covers the request
