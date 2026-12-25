@@ -1,0 +1,1171 @@
+{
+ "slug": "hazardous-substances-ghs-sds",
+ "code": "QE-GHS-01",
+ "title": "Təhlükəli maddələr: GHS, SDS və COSHH",
+ "subtitle": "Etiketlər, təhlükəsizlik məlumat vərəqləri, təsir hədləri, nəzarət tədbirləri və dağılmalar — rəhbərlər və işçilər üçün kurs",
+ "summary": "Orqanizmə daxil olma yolları, GHS piktoqramları və etiketləri, 16 bölməli təhlükəsizlik vərəqləri, təsir hədləri və COSHH qiymətləndirməsi, yerli sorucu və tənəffüs mühafizəsi, saxlama, dağılma və tullantı.",
+ "duration": "1 saat 10 dəq",
+ "status": "Approved",
+ "date": "2026-12-05",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 4,
+  "4": 3,
+  "5": 4,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Təhlükəli maddələr: GHS, SDS və COSHH",
+   "sub": "Etiketlər, təhlükəsizlik vərəqləri, təsir hədləri və nəzarət tədbirləri",
+   "meta": "QHSE Expert · QE-GHS-01 kursu",
+   "notes": "Bu kursu müstəqil öyrənirsiniz. O, kimyəvi maddələrin adamlara necə zərər verdiyini, etiket və təhlükəsizlik vərəqlərinin necə oxunduğunu və təsirə necə nəzarət edildiyini göstərir. Hər slaydın altındakı izahı oxuyun.\n\nSonda 20 suallıq imtahan var.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Chemical drums and a gas cylinder with a hazard pictogram\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"120\" y=\"330\" width=\"140\" height=\"210\" rx=\"12\" fill=\"#0E2F56\"/><rect x=\"120\" y=\"393.0\" width=\"140\" height=\"8\" fill=\"#081B33\" opacity=\".5\"/><rect x=\"120\" y=\"466.5\" width=\"140\" height=\"8\" fill=\"#081B33\" opacity=\".5\"/><ellipse cx=\"190.0\" cy=\"330\" rx=\"70.0\" ry=\"12\" fill=\"#9AA9B8\"/><rect x=\"290\" y=\"370\" width=\"120\" height=\"170\" rx=\"12\" fill=\"#22B38F\"/><rect x=\"290\" y=\"421.0\" width=\"120\" height=\"8\" fill=\"#081B33\" opacity=\".5\"/><rect x=\"290\" y=\"480.5\" width=\"120\" height=\"8\" fill=\"#081B33\" opacity=\".5\"/><ellipse cx=\"350.0\" cy=\"370\" rx=\"60.0\" ry=\"12\" fill=\"#9AA9B8\"/><path d=\"M190 384 L236 430 L190 476 L144 430 Z\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M190 402.0 C214.0 426.0 212.4 456.4 190 458.0 C167.6 456.4 166.0 434 183.6 422.8 C185.2 434 193.2 435.6 190 402.0 Z\" fill=\"#081B33\"/><rect x=\"420\" y=\"250\" width=\"70\" height=\"290\" rx=\"10\" fill=\"#9AA9B8\"/><rect x=\"432\" y=\"230\" width=\"46\" height=\"30\" rx=\"6\" fill=\"#081B33\"/><path d=\"M360 70 L470 180 L360 290 L250 180 Z\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"15\" stroke-linejoin=\"round\"/><path d=\"M330 150 L390 150 L405 240 L315 240 Z\" fill=\"#081B33\"/><rect x=\"345\" y=\"120\" width=\"30\" height=\"34\" fill=\"#081B33\"/><path d=\"M322 205 H398\" stroke=\"#FFFFFF\" stroke-width=\"8\"/></svg>"
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə bacaracaqsınız",
+   "items": [
+    "Təhlükəli maddələrin orqanizmə necə daxil olub zərər verdiyini izah etmək",
+    "GHS etiketini oxumaq: piktoqramlar, siqnal sözü, təhlükə və ehtiyat ifadələri",
+    "16 bölməli təhlükəsizlik vərəqində lazım olan məlumatı tapmaq",
+    "İş yerində təsir hədlərini və COSHH risk qiymətləndirməsini başa düşmək",
+    "Yerli sorucu və tənəffüs mühafizəsi daxil olmaqla nəzarət iyerarxiyasını tətbiq etmək",
+    "Kimyəvi maddələri təhlükəsiz saxlamaq, işlətmək, təmizləmək və dağılmalara reaksiya vermək"
+   ],
+   "notes": "Kursdan sonra etiketi oxuya, təhlükəsizlik vərəqində lazım olanı tapa, təsir hədlərini başa düşə və nəzarət tədbirləri seçə biləcəksiniz."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Təhlükəli maddələr və onların zərəri",
+     "5 dəq"
+    ],
+    [
+     "2",
+     "GHS təsnifatı və etiketlər",
+     "10 dəq"
+    ],
+    [
+     "3",
+     "Təhlükəsizlik məlumat vərəqləri",
+     "5 dəq"
+    ],
+    [
+     "4",
+     "Təsir hədləri və COSHH qiymətləndirməsi",
+     "5 dəq"
+    ],
+    [
+     "5",
+     "Təsirə nəzarət",
+     "10 dəq"
+    ],
+    [
+     "6",
+     "Saxlama, dağılma, ilk yardım və tullantı",
+     "5 dəq"
+    ],
+    [
+     "—",
+     "Yekun imtahan: 20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Kurs maddələrin zərərindən etiket və təhlükəsizlik vərəqlərinə, hədlərə və qiymətləndirməyə, nəzarətə, sonra saxlama, dağılma, ilk yardım və tullantıya doğru gedir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Təhlükəli maddələr və onların zərəri",
+   "num": "01",
+   "notes": "Kimyəvi maddələrin zərəri çox vaxt yavaş və görünməzdir. Bu hissə necə baş verdiyini göstərir."
+  },
+  {
+   "id": "what",
+   "layout": "statement",
+   "title": "Təhlükəli maddələr: sağlamlığa zərər verə bilən istənilən kimyəvi maddə və ya amil",
+   "sub": "O, ətraf mühitə də zərər verə bilər. Etiketlə aldığınız məhsul və ya işin yaratdığı bir şey ola bilər: qaynaq tüstüsü, silisium tozu, dizel işlənmiş qazı, həlledici buxarı və ya prosesdən ayrılan qaz.",
+   "notes": "Daş kəsməkdən gələn toz və ya qaynaq tüstüsü barabandakı maye qədər təhlükəli maddədir.\n\nHər tapşırıq barədə soruşun: nə əlavə edirik və nə yaradırıq?"
+  },
+  {
+   "id": "forms",
+   "layout": "cards",
+   "title": "Maddənin ola biləcəyi formalar",
+   "cards": [
+    [
+     "Toz və liflər",
+     "Kəsmə, daşlama, qumlama və sement, silisium qumu kimi tozlarla işdən yaranan bərk hissəciklər"
+    ],
+    [
+     "Tüstü",
+     "Metal qızdırılanda, məsələn qaynaq və isti kəsmədə, yaranan çox narın hissəciklər"
+    ],
+    [
+     "Duman və buxar",
+     "Püskürtmədən maye damcıları və həlledici, yanacaq və boyaların buraxdığı buxar"
+    ],
+    [
+     "Qaz",
+     "H2S, karbon monoksid, azot və proseslərdən, mühərriklərdən, rezervuarlardan gələn digər qazlar"
+    ]
+   ],
+   "notes": "Forma onun necə yayıldığını müəyyən edir. Narın toz və tüstü havada uzun qalır və ağciyərin dərinliyinə çatır.\n\nƏn çox zərər verən tozu görməyə bilərsiniz; ən narın hissəciklər görünməzdir."
+  },
+  {
+   "id": "routes",
+   "layout": "cards",
+   "title": "Orqanizmə daxil olma yolları",
+   "cards": [
+    [
+     "Nəfəsalma",
+     "Toz, tüstü, buxar və ya qazı nəfəslə almaq — işdə əsas yol"
+    ],
+    [
+     "Dəri və gözlər",
+     "Sıçrantılar, çirklənmiş əlcək və geyim; bəzi maddələr dəridən keçir"
+    ],
+    [
+     "Udma",
+     "Çirkli əllə yemək, içmək və ya siqaret çəkmək"
+    ],
+    [
+     "Dəri altına yeridilmə",
+     "Yüksək təzyiqli mayelər, iti çirklənmiş əşyalar"
+    ]
+   ],
+   "notes": "Nəfəsalma əsas yoldur, amma dəri, ağız və yeridilmə də vacibdir. Yeməkdən əvvəl yuyunmaq sadə bir yolu bağlayır.\n\nTərsinə taxılmış və ya çirkli halda təkrar istifadə edilən əlcək kimyəvi maddəni dəriyə sıxa bilər.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Routes of entry: inhalation, ingestion, eye and skin contact\"><circle cx=\"300\" cy=\"190\" r=\"90\" fill=\"#E0A878\"/><rect x=\"200\" y=\"290\" width=\"200\" height=\"250\" rx=\"40\" fill=\"#F28C28\"/><rect x=\"200\" y=\"380\" width=\"200\" height=\"12\" fill=\"#FFFFFF\" opacity=\".85\"/><circle cx=\"268\" cy=\"175\" r=\"10\" fill=\"#081B33\"/><circle cx=\"332\" cy=\"175\" r=\"10\" fill=\"#081B33\"/><path d=\"M290 205 q10 10 20 0\" stroke=\"#081B33\" stroke-width=\"6\" fill=\"none\"/><rect x=\"280\" y=\"232\" width=\"40\" height=\"10\" rx=\"5\" fill=\"#081B33\"/><line x1=\"70\" y1=\"210\" x2=\"270\" y2=\"215\" stroke=\"#F5A623\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M270 215 L247 227 L248 202 Z\" fill=\"#F5A623\"/><line x1=\"70\" y1=\"280\" x2=\"280\" y2=\"238\" stroke=\"#22B38F\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M280 238 L260 255 L255 230 Z\" fill=\"#22B38F\"/><line x1=\"540\" y1=\"170\" x2=\"350\" y2=\"175\" stroke=\"#0E2F56\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M350 175 L372 162 L373 187 Z\" fill=\"#0E2F56\"/><line x1=\"540\" y1=\"450\" x2=\"410\" y2=\"450\" stroke=\"#D64545\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M410 450 L433 438 L433 462 Z\" fill=\"#D64545\"/><circle cx=\"60\" cy=\"190\" r=\"7\" fill=\"#9AA9B8\"/><circle cx=\"74\" cy=\"208\" r=\"7\" fill=\"#9AA9B8\"/><circle cx=\"88\" cy=\"190\" r=\"7\" fill=\"#9AA9B8\"/><circle cx=\"102\" cy=\"208\" r=\"7\" fill=\"#9AA9B8\"/><circle cx=\"116\" cy=\"190\" r=\"7\" fill=\"#9AA9B8\"/><circle cx=\"130\" cy=\"208\" r=\"7\" fill=\"#9AA9B8\"/></svg>"
+  },
+  {
+   "id": "effects",
+   "layout": "cards",
+   "title": "Kəskin və xroniki təsirlər",
+   "cards": [
+    [
+     "Kəskin",
+     "Qısa, çox vaxt yüksək təsirdən sonra sürətli nəticə: yanıq, zəhərlənmə, başgicəllənmə, yıxılma"
+    ],
+    [
+     "Xroniki",
+     "Aylarla və illərlə təkrar təsirdən sonra yavaş nəticə: peşə astması, ağciyər xəstəliyi, xərçəng"
+    ],
+    [
+     "Yerli",
+     "Maddənin bədənə toxunduğu yerdə zərər: dəri yanığı, dermatit, göz zədəsi"
+    ],
+    [
+     "Sistemli",
+     "Daxil olma yerindən uzaq orqanlara zərər: qaraciyər, böyrək, sinir sistemi, qan"
+    ]
+   ],
+   "notes": "Bəzi zərər dərhal, digəri illər sonra görünür, ona görə bu gün simptomun olmaması təhlükəsizlik demək deyil.\n\nSəpki, öskürək və ya sinə sıxıntısı kimi erkən əlamətləri bildirin."
+  },
+  {
+   "id": "examples",
+   "layout": "table",
+   "title": "Obyektlərimizdə geniş yayılmış təhlükəli maddələr",
+   "head": [
+    "Maddə",
+    "Harada tapılır",
+    "Əsas təhlükə"
+   ],
+   "rows": [
+    [
+     "Nəfəslə alınan kristal silisium dioksid",
+     "Beton kəsmə, qumlama, daşlama",
+     "Ağciyər xəstəliyi"
+    ],
+    [
+     "Qaynaq tüstüsü",
+     "Qaynaq və isti kəsmə",
+     "Ağciyər zədəsi, xərçəng"
+    ],
+    [
+     "Dizel mühərriki işlənmiş qazı",
+     "Qapalı sahələrdə generatorlar, nəqliyyat",
+     "Tənəffüs təsirləri, xərçəng"
+    ],
+    [
+     "Həlledicilər və boyalar",
+     "Örtük, təmizləmə, yağsızlaşdırma",
+     "Narkotik təsir, dəri və orqan təsirləri"
+    ],
+    [
+     "Qələvilər və turşular",
+     "Su təmizləmə, laboratoriyalar, akkumulyatorlar",
+     "Ağır yanıqlar"
+    ],
+    [
+     "Yanacaq və karbohidrogenlər",
+     "Rezervuarlar, yanacaq doldurma, texnoloji qurğu",
+     "Yanğın, buxar nəfəsalma"
+    ],
+    [
+     "İzosianatlar",
+     "İkikomponentli boyalar və köpüklər",
+     "Peşə astması"
+    ]
+   ],
+   "notes": "Bu cədvəldə öz tapşırıqlarınızı tapın. Silisium, qaynaq tüstüsü və işlənmiş qaz geniş yayılıb və çox vaxt kifayət qədər qiymətləndirilmir.\n\nTapşırığınız siyahıda yoxdursa, təhlükəsizlik vərəqini və prosesin özünü yoxlayın."
+  },
+  {
+   "id": "who",
+   "layout": "bullets",
+   "title": "Kim risk altındadır",
+   "items": [
+    "Tapşırığı yerinə yetirən və yaxında işləyənlər",
+    "Qalıqlarla sonradan rastlaşan təmizləyicilər və texniki heyət",
+    "Rezervuara, çuxura və digər qapalı məkanlara daxil olanlar",
+    "Astma və ya dəri problemləri olan işçilər",
+    "Təhlükələri bilməyən ziyarətçi və yeni işçilər"
+   ],
+   "notes": "Yalnız işi görəni yox, yanındakıları və sonra gələnləri də düşünün.\n\nQuru tozu sonradan süpürmək işi görməmiş adamları təsirə məruz qoya bilər."
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 1",
+   "q": "İşdə zərərli təsirlərin əksəriyyəti hansı daxil olma yolu ilə baş verir?",
+   "a": "Nəfəsalma — toz, tüstü, buxar və ya qazı nəfəslə almaq.",
+   "notes": "Toz, tüstü, buxar və ya qazı nəfəslə almaq."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — GHS təsnifatı və etiketlər",
+   "num": "02",
+   "notes": "Etiket ilk xəbərdarlığınızdır. Bu hissə onun dilini öyrədir."
+  },
+  {
+   "id": "ghs",
+   "layout": "statement",
+   "title": "GHS: kimyəvi maddələrin təsnifatı və təhlükələrin bildirilməsi üzrə BMT sistemi",
+   "sub": "Qlobal Uyğunlaşdırılmış Sistem təsnifat, etiket və təhlükəsizlik vərəqləri üçün ümumi qaydalar verir. Ölkələr onu öz qanunları ilə tətbiq edir, məsələn Aİ CLP və ABŞ Təhlükə Kommunikasiyası Standartı.",
+   "notes": "Ümumi sistem simvolun müxtəlif ölkələrdə eyni mənaya gəlməsi deməkdir, baxmayaraq ki, hər ölkə onu öz qanununa yazır.\n\nİdxal qabların etiketi köhnə və ya xarici dildə ola bilər; istifadədən əvvəl cari vərəqi alın."
+  },
+  {
+   "id": "hazard-groups",
+   "layout": "cards",
+   "title": "Üç təhlükə qrupu",
+   "cards": [
+    [
+     "Fiziki",
+     "Partlayıcı, alışan, oksidləşdirici, təzyiq altında qazlar, metalları korroziyaya uğradan və digərləri"
+    ],
+    [
+     "Sağlamlıq",
+     "Kəskin toksiklik, dəri korroziyası, göz zədəsi, sensibilizasiya, kanserogenlik, orqan toksikliyi"
+    ],
+    [
+     "Ətraf mühit",
+     "Su mühiti və ozon təbəqəsi üçün təhlükəli"
+    ],
+    [
+     "Kateqoriyalar",
+     "Hər təhlükə sinfi kateqoriyalara bölünür; 1-ci kateqoriya ən ağırdır"
+    ]
+   ],
+   "notes": "Fiziki təhlükələr yana və ya partlaya bilər, sağlamlıq təhlükələri bədənə, ekoloji təhlükələr təbiətə zərər verir.\n\nBir məhsul eyni anda hər üç qrupa aid ola bilər."
+  },
+  {
+   "id": "pictograms",
+   "layout": "table",
+   "title": "Doqquz GHS piktoqramı",
+   "head": [
+    "Kod",
+    "Simvol",
+    "Adi mənası"
+   ],
+   "rows": [
+    [
+     "GHS01 / GHS02",
+     "Partlayan bomba / alov",
+     "Partlayıcı / alışan"
+    ],
+    [
+     "GHS03 / GHS04",
+     "Dairə üzərində alov / qaz balonu",
+     "Oksidləşdirici / təzyiq altında qaz"
+    ],
+    [
+     "GHS05",
+     "Korroziya",
+     "Dəri, göz və ya metal üçün aşındırıcı"
+    ],
+    [
+     "GHS06",
+     "Kəllə və çarpaz sümüklər",
+     "Kəskin toksiklik (ağır)"
+    ],
+    [
+     "GHS07",
+     "Nida işarəsi",
+     "Qıcıqlandırıcı, zərərli, dəri sensibilizatoru"
+    ],
+    [
+     "GHS08",
+     "Sağlamlıq təhlükəsi",
+     "Kanserogen, tənəffüs sensibilizatoru, orqan toksikliyi"
+    ],
+    [
+     "GHS09",
+     "Mühit",
+     "Su mühiti üçün təhlükəli"
+    ]
+   ],
+   "notes": "Simvolları görünüşdən tanımağı öyrənin. Bir məhsulda bir neçəsi ola bilər.\n\nQırmızı haşiyəli romb çərçivədir; içindəki simvol təhlükənin növünü bildirir."
+  },
+  {
+   "id": "signal",
+   "layout": "cards",
+   "title": "Siqnal sözləri",
+   "cards": [
+    [
+     "Danger (Təhlükə)",
+     "Daha ağır təhlükə kateqoriyaları üçün istifadə olunur"
+    ],
+    [
+     "Warning (Xəbərdarlıq)",
+     "Daha yüngül təhlükə kateqoriyaları üçün istifadə olunur"
+    ],
+    [
+     "Yalnız biri",
+     "Etiketdə \"Danger\" varsa, \"Warning\" əlavə istifadə edilmir"
+    ],
+    [
+     "Siqnal sözü yoxdur",
+     "Bəzi az təhlükəli kateqoriyaların siqnal sözü ümumiyyətlə yoxdur"
+    ]
+   ],
+   "notes": "Danger Warning-dən ağırdır. Bəzi məhsullarda heç biri yoxdur, bu isə zərərsiz demək deyil.\n\nEhtiyat tədbirlərini yalnız siqnal sözünə görə seçməyin; ifadələri oxuyun."
+  },
+  {
+   "id": "statements",
+   "layout": "cards",
+   "title": "Təhlükə və ehtiyat ifadələri",
+   "cards": [
+    [
+     "H-ifadələri",
+     "Təhlükəni təsvir edir, məsələn \"Udulduqda zəhərlidir\". H2xx fiziki, H3xx sağlamlıq, H4xx ətraf mühit"
+    ],
+    [
+     "P-ifadələri",
+     "Nə etməli olduğunuzu deyir: qarşısını alma, reaksiya, saxlama və utilizasiya"
+    ],
+    [
+     "Hər ikisini oxuyun",
+     "H-ifadəsi səbəbini, P-ifadəsi necə təhlükəsiz qalmağı deyir"
+    ],
+    [
+     "Əlavə ifadələr",
+     "Bəzi regionlar öz ifadələrini əlavə edir, məsələn Aİ CLP üzrə EUH ifadələri"
+    ]
+   ],
+   "notes": "Təhlükə ifadələri maddənin nə etdiyini, ehtiyat ifadələri isə sizin nə etməli olduğunuzu izah edir. İşdən əvvəl hər ikisini oxuyun.\n\nƏsas kimyəvi maddələrinizin kodlarını qeyd edib toolbox talk-da müzakirə edin."
+  },
+  {
+   "id": "label",
+   "layout": "cards",
+   "title": "Təchizatçı etiketində nə göstərilir",
+   "cards": [
+    [
+     "Kimlik",
+     "Məhsul identifikatoru və təchizatçının adı, ünvanı, telefonu"
+    ],
+    [
+     "Warning (Xəbərdarlıq)",
+     "Piktoqramlar və siqnal sözü"
+    ],
+    [
+     "İfadələr",
+     "Təhlükə və ehtiyat ifadələri"
+    ],
+    [
+     "Oxunaqlı saxlayın",
+     "Etiketi heç vaxt çıxarmayın və örtməyin; zədəlini dərhal dəyişin"
+    ]
+   ],
+   "notes": "Adı, təchizatçını, simvolları, sözü və ifadələri yoxlayın. Etiketi olmayan və ya zədələnmiş qab naməlum sayılır.\n\nGötürmədən oxunsun deyə rəflərdə etiketi bayıra baxan saxlayın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Supplier label with identifier, signal word, pictograms and statements\"><rect x=\"60\" y=\"90\" width=\"480\" height=\"420\" rx=\"22\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"90\" y=\"120\" width=\"260\" height=\"26\" rx=\"13\" fill=\"#081B33\"/><rect x=\"90\" y=\"164\" width=\"150\" height=\"22\" rx=\"11\" fill=\"#D64545\"/><path d=\"M150 222 L208 280 L150 338 L92 280 Z\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M150 248.0 C177.0 275.0 175.2 309.2 150 311.0 C124.8 309.2 123.0 284 142.8 271.4 C144.6 284 153.6 285.8 150 248.0 Z\" fill=\"#081B33\"/><path d=\"M280 222 L338 280 L280 338 L222 280 Z\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"8\" stroke-linejoin=\"round\"/><rect x=\"252\" y=\"250\" width=\"56\" height=\"16\" rx=\"6\" fill=\"#081B33\"/><path d=\"M262 266 L298 266 L290 310 L270 310 Z\" fill=\"#081B33\"/><rect x=\"370\" y=\"224\" width=\"140\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"254\" width=\"110\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"284\" width=\"140\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"314\" width=\"110\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"344\" width=\"140\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"380\" width=\"400\" height=\"12\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"90\" y=\"410\" width=\"340\" height=\"12\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"90\" y=\"440\" width=\"400\" height=\"12\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"90\" y=\"470\" width=\"180\" height=\"16\" rx=\"8\" fill=\"#0E2F56\"/></svg>"
+  },
+  {
+   "id": "secondary",
+   "layout": "bullets",
+   "title": "Başqa qaba tökmə və iş yeri qabları",
+   "items": [
+    "Kimyəvi maddəni heç vaxt içki butulkasına və ya işarəsiz qaba tökməyin",
+    "Tökdüyünüz hər qabı məhsulun adı və təhlükələri ilə etiketləyin",
+    "Prosedurunuzla təsdiq edilmiş sahə etiketləmə sistemindən istifadə edin",
+    "Boş qablarda hələ də təhlükəli qalıq və buxar ola bilər",
+    "Etiketsiz qab: dayanın, təcrid edin və bildirin — təxmin etməyin"
+   ],
+   "notes": "Etiketsiz butulka tələdir. Tökdüyünüz qabı etiketləyin və heç vaxt qida və ya içki qablarından istifadə etməyin.\n\nİşarəsiz qab tapsanız, açmayın və iyləməyin; təcrid edib bildirin."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 2",
+   "q": "Etiketdə \"Danger\" siqnal sözü var. \"Warning\" ilə müqayisədə bu nəyi bildirir?",
+   "a": "Məhsul daha ağır təhlükə kateqoriyasına aiddir.",
+   "notes": "Məhsul Warning işarəlidən daha ağır kateqoriyadadır."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Təhlükəsizlik məlumat vərəqləri",
+   "num": "03",
+   "notes": "Təhlükəsizlik vərəqi etiketə sığmayan təfərrüatı verir."
+  },
+  {
+   "id": "sds-what",
+   "layout": "statement",
+   "title": "Təhlükəsizlik məlumat vərəqi etiketin arxasındakı tam texniki hekayədir",
+   "sub": "Təchizatçılar təhlükəli məhsullar üçün SDS təqdim etməlidir. O, eyni məlumatı hər dəfə eyni yerdə tapa biləsiniz deyə sabit 16 bölməli formata əməl edir.",
+   "notes": "Sabit ardıcıllıqla on altı bölmə, beləcə fövqəladə halda yanğın, dağılma və ya ilk yardımı tez tapa bilirsiniz.\n\nVərəq yoxdursa, təchizatçıdan istəyin; naməlum mənbədən yüklənənindən istifadə etməyin."
+  },
+  {
+   "id": "sds-1-8",
+   "layout": "table",
+   "title": "SDS-in 1–8-ci bölmələri",
+   "head": [
+    "Bölmə",
+    "Məzmun"
+   ],
+   "rows": [
+    [
+     "1",
+     "İdentifikasiya"
+    ],
+    [
+     "2",
+     "Təhlükənin müəyyən edilməsi"
+    ],
+    [
+     "3",
+     "Tərkib / inqrediyentlər barədə məlumat"
+    ],
+    [
+     "4",
+     "İlk yardım tədbirləri"
+    ],
+    [
+     "5",
+     "Yanğınsöndürmə tədbirləri"
+    ],
+    [
+     "6",
+     "Qəzalı yayılma zamanı tədbirlər"
+    ],
+    [
+     "7 / 8",
+     "Daşıma və saxlama / Təsirə nəzarət, FMV"
+    ]
+   ],
+   "notes": "Birinci yarı bunun nə olduğunu, nəsə səhv gedərsə nə edəcəyinizi və necə davranacağınızı əhatə edir.\n\n8-ci bölmə tədbir və mühafizə vasitələrini göstərir; onu real mövcud olanla tutuşdurun."
+  },
+  {
+   "id": "sds-9-16",
+   "layout": "table",
+   "title": "SDS-in 9–16-cı bölmələri",
+   "head": [
+    "Bölmə",
+    "Məzmun"
+   ],
+   "rows": [
+    [
+     "9",
+     "Fiziki və kimyəvi xüsusiyyətlər"
+    ],
+    [
+     "10",
+     "Sabitlik və reaktivlik"
+    ],
+    [
+     "11",
+     "Toksikoloji məlumat"
+    ],
+    [
+     "12",
+     "Ekoloji məlumat"
+    ],
+    [
+     "13",
+     "Utilizasiya"
+    ],
+    [
+     "14 / 15",
+     "Nəqliyyat məlumatı / Tənzimləyici məlumat"
+    ],
+    [
+     "16",
+     "Digər məlumat, son yenilənmə tarixi daxil"
+    ]
+   ],
+   "notes": "İkinci yarı əsasən mütəxəssislər üçündür: xüsusiyyətlər, sağlamlıq və mühit məlumatı, nəqliyyat və qanun.\n\n9-cu bölmədəki alışma temperaturu və 10-cu bölmədəki uyğunsuz maddələr saxlama və odlu iş üçün vacibdir."
+  },
+  {
+   "id": "sds-use",
+   "layout": "cards",
+   "title": "İş zamanı hara baxmalı",
+   "cards": [
+    [
+     "Tapşırıqdan əvvəl",
+     "2, 7 və 8-ci bölmələr: təhlükələr, təhlükəsiz davranış, lazımi FMV və tədbirlər"
+    ],
+    [
+     "Kimsə təsirə məruz qalarsa",
+     "4-cü bölmə: ilk yardım tədbirləri və simptomlar"
+    ],
+    [
+     "Dağılma və ya sızma",
+     "6-cı bölmə: saxlama, təmizləmə və mühafizə vasitələri"
+    ],
+    [
+     "Yanğın",
+     "5-ci bölmə: uyğun söndürmə vasitələri və xüsusi təhlükələr"
+    ]
+   ],
+   "notes": "İşdən əvvəl 2, 7 və 8-ci bölmələri oxuyun; fövqəladə hal üçün 4, 5 və 6-nın yerini bilin.\n\nƏn çox istifadə olunan məhsullar üçün istifadə yerində qısa xülasə kartı saxlayın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Safety data sheet pages with section tabs\"><rect x=\"110\" y=\"120\" width=\"260\" height=\"360\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"130\" y=\"142\" width=\"143.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"130\" y=\"182\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"212\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"242\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"272\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"302\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"332\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"362\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"392\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"422\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"90\" width=\"260\" height=\"360\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"170\" y=\"112\" width=\"143.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"170\" y=\"152\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"182\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"212\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"242\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"272\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"302\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"332\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"362\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"392\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"60\" width=\"260\" height=\"360\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"210\" y=\"82\" width=\"143.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"210\" y=\"122\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"210\" y=\"152\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"210\" y=\"182\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"210\" y=\"212\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"210\" y=\"242\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"210\" y=\"272\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"210\" y=\"302\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"210\" y=\"332\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"210\" y=\"362\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"460\" y=\"110\" width=\"56\" height=\"50\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"460\" y=\"180\" width=\"56\" height=\"50\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"460\" y=\"250\" width=\"56\" height=\"50\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"460\" y=\"320\" width=\"56\" height=\"50\" rx=\"8\" fill=\"#D64545\"/><circle cx=\"170\" cy=\"430\" r=\"60\" fill=\"#F3F6F9\" fill-opacity=\".6\" stroke=\"#0E2F56\" stroke-width=\"16\"/><line x1=\"213.2\" y1=\"473.2\" x2=\"266.0\" y2=\"526.0\" stroke=\"#0E2F56\" stroke-width=\"24\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "sds-check",
+   "layout": "bullets",
+   "title": "SDS-ə etibar etməzdən əvvəl onu yoxlayın",
+   "items": [
+    "Qabdakı məhsulun dəqiq adı və təchizatçısı ilə uyğundur",
+    "Cari reviziyadır (16-cı bölməyə baxın) və oxuya bildiyiniz dildədir",
+    "Yalnız ofisdə yox, istifadə yerində də əlçatandır",
+    "8-ci bölmədəki təsir hədləri yerli hədlərlə müqayisə olunur",
+    "Məlumat çatışmır və ya aydın deyilsə, təchizatçıdan soruşun"
+   ],
+   "notes": "Başqa məhsulun və ya köhnə versiyanın vərəqi sizi çaşdıra bilər. Adı, təchizatçını və tarixi yoxlayın.\n\nÇox köhnə reviziya tarixi təchizatçıdan yenilənmə istəmək üçün səbəbdir."
+  },
+  {
+   "id": "sds-limits",
+   "layout": "bullets",
+   "title": "SDS sizə nəyi demir",
+   "items": [
+    "Tapşırığınız maddənin nə qədərini buraxacaq",
+    "Maddə işinizdə qızdırılanda, qarışdırılanda və ya püskürdüləndə necə davranır",
+    "Eyni iş sahəsində daha nə var",
+    "Sahənizdə artıq hansı tədbirlər var",
+    "Ona görə SDS risk qiymətləndirməsini qidalandırır — onu əvəz etmir"
+   ],
+   "notes": "Vərəq işinizi bilmir: qızdırma, püskürtmə və ya qapalı otaq təsiri dəyişir.\n\nNümunə: açıq havada fırça ilə işlədilən həlledici rezervuarda püskürdülən eyni həlledicidən tamamilə fərqlidir."
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 3",
+   "q": "İşçinin gözünə kimyəvi maddə sıçrayır. İlk yardım tədbirləri SDS-in hansı bölməsindədir?",
+   "a": "4-cü bölmə — İlk yardım tədbirləri.",
+   "notes": "4-cü bölmə, ilk yardım tədbirləri."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Təsir hədləri və COSHH qiymətləndirməsi",
+   "num": "04",
+   "notes": "Hədlər və qiymətləndirmə tədbirlərin kifayət olub-olmadığını göstərir."
+  },
+  {
+   "id": "wel",
+   "layout": "cards",
+   "title": "İş yerində təsir hədləri",
+   "cards": [
+    [
+     "Nədir",
+     "Qanun və ya qurumların təyin etdiyi, istinad dövrü üzrə orta maksimum hava konsentrasiyaları"
+    ],
+    [
+     "Uzunmüddətli",
+     "8 saatlıq vaxt üzrə orta (TWA)"
+    ],
+    [
+     "Qısamüddətli",
+     "Göz qıcıqlanması kimi təsirlərin qarşısını almaq üçün 15 dəqiqəlik orta (STEL)"
+    ],
+    [
+     "STEL göstərilməyib",
+     "UK EH40 istiqamət kimi uzunmüddətli həddin üç qatını götürməyi deyir"
+    ]
+   ],
+   "notes": "Hədd vaxt üzrə orta hava konsentrasiyasıdır. Uzunmüddətli növbə boyu, qısamüddətli dəqiqələr ərzində qoruyur.\n\nQaz monitorları indiki qiyməti göstərir; növbə üzrə orta üçün nümunə götürülməlidir."
+  },
+  {
+   "id": "wel-use",
+   "layout": "bullets",
+   "title": "Təsir hədlərindən düzgün istifadə",
+   "items": [
+    "Siyahıda olmayan maddə avtomatik təhlükəsiz deyil",
+    "Təsiri yalnız həddən aşağı yox, əsaslı şəkildə mümkün qədər aşağı saxlayın",
+    "Hədlər işçinin üzərində ölçülən nəfəs zonasındakı havaya aiddir",
+    "Müxtəlif ölkələr fərqli hədlər dərc edir — yerli qanuni olanı istifadə edin",
+    "Hədlər fərqlənirsə, sifarişçi və ya layihə daha sərtini tələb edə bilər"
+   ],
+   "notes": "Məqsəd hədddən aşağı qalmaq deyil; təsiri əsaslı şəkildə mümkün qədər aşağı saxlayın. Həddin olmaması təhlükəsiz demək deyil.\n\nQarışıqlar toplanır: hər biri həddən aşağı bir neçə həlledici birlikdə çox ola bilər."
+  },
+  {
+   "id": "coshh",
+   "layout": "table",
+   "title": "UK COSHH Qaydaları 2002 — əsas vəzifələr (istinad modeli)",
+   "head": [
+    "Qayda",
+    "Praktikada vəzifə"
+   ],
+   "rows": [
+    [
+     "Reg. 6",
+     "İş başlamazdan əvvəl riski qiymətləndirin"
+    ],
+    [
+     "Reg. 7",
+     "Təsirin qarşısını alın, mümkün deyilsə, ona nəzarət edin"
+    ],
+    [
+     "8-ci qayda",
+     "Nəzarət tədbirlərinin istifadə olunmasını təmin edin"
+    ],
+    [
+     "Reg. 9",
+     "Nəzarət tədbirlərini saxlayın, yoxlayın və sınayın"
+    ],
+    [
+     "10 / 11-ci qayda",
+     "Lazım olan yerdə təsirin monitorinqi və sağlamlıq nəzarəti"
+    ],
+    [
+     "Reg. 12",
+     "Məlumat, təlimat və təlim"
+    ],
+    [
+     "13-cü qayda",
+     "Qəza, hadisə və fövqəladə hallar üçün tədbirlər"
+    ]
+   ],
+   "notes": "Britaniya qaydaları vəzifələrin aydın ardıcıllığını verir: qiymətləndirin, qarşısını alın və ya nəzarət edin, tədbirlərdən istifadə edib saxlayın, izləyin, sağlamlığı yoxlayın və öyrədin.\n\nDigər ölkələrdə oxşar vəzifələr başqa adlarla mövcuddur."
+  },
+  {
+   "id": "assess",
+   "layout": "steps",
+   "title": "Kimyəvi risk qiymətləndirməsinin beş addımı",
+   "steps": [
+    [
+     "İşarələmək",
+     "İstifadə olunan və yaranan maddələri sadalayın; hər biri üçün SDS toplayın"
+    ],
+    [
+     "Kim və necə",
+     "Kimin, hansı yolla, nə qədər tez-tez və nə qədər müddət məruz qaldığını müəyyən edin"
+    ],
+    [
+     "Qiymətləndirmək",
+     "Ehtimal olunan təsiri hədlərlə müqayisə edin; tədbirlərin kifayət olub-olmadığına qərar verin"
+    ],
+    [
+     "Qeyd edin və tədbir görün",
+     "Nəticələri yazın, tədbirləri qoyun, işçiləri öyrədin"
+    ],
+    [
+     "Yenidən baxış",
+     "Dəyişiklik, hadisə, monitorinq nəticəsi və ya şikayətdən sonra yenidən baxın"
+    ]
+   ],
+   "notes": "Maddələri sadalayın, kim və necə olduğunu düşünün, təsiri qiymətləndirin, tədbir görün və qeyd edin. Nəsə dəyişəndə yenidən baxın.\n\nQısa və istifadəyə yararlı saxlayın: çox vaxt hər tapşırığa bir səhifə kifayətdir."
+  },
+  {
+   "id": "monitoring",
+   "layout": "cards",
+   "title": "Təsirin monitorinqi",
+   "cards": [
+    [
+     "Fərdi nümunə götürmə",
+     "Tapşırıq və ya növbə boyu nəfəs zonasında daşınan nasos və nümunə götürən"
+    ],
+    [
+     "Birbaşa göstərən cihazlar",
+     "Qaz detektorları və toz monitorları qısa tapşırıqlar üçün ani göstərici verir"
+    ],
+    [
+     "Niyə ölçmək lazımdır",
+     "Tədbirlərin işlədiyini və hədlərin aşılmadığını yoxlamaq üçün"
+    ],
+    [
+     "Səriştə",
+     "Təlim keçmiş adamlar və akkreditə olunmuş laboratoriyalar tərəfindən nümunə götürmə və analiz"
+    ]
+   ],
+   "notes": "Nəfəs zonasında ölçmə tədbirlərin işlədiyini göstərir. Səlahiyyətli şəxs onu planlaşdırır və şərh edir.\n\nNəticələr nümunə götürəni daşımış işçilərə izah edilməlidir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Personal air sampling pump compared against an exposure limit\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(220,540) scale(1.9)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"268\" y=\"300\" width=\"60\" height=\"90\" rx=\"12\" fill=\"#081B33\"/><rect x=\"278\" y=\"312\" width=\"40\" height=\"30\" rx=\"4\" fill=\"#22B38F\"/><path d=\"M290 300 Q270 250 236 262\" stroke=\"#081B33\" stroke-width=\"7\" fill=\"none\"/><rect x=\"380\" y=\"150\" width=\"170\" height=\"130\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M400 250 L440 220 L470 235 L520 180\" stroke=\"#0E2F56\" stroke-width=\"8\" fill=\"none\"/><path d=\"M400 200 H530\" stroke=\"#D64545\" stroke-width=\"5\" stroke-dasharray=\"12 8\"/></svg>"
+  },
+  {
+   "id": "surveillance",
+   "layout": "cards",
+   "title": "Sağlamlıq nəzarəti",
+   "cards": [
+    [
+     "Məqsəd",
+     "Dermatit və ya astma kimi işdən yaranan xəstəliyin erkən əlamətlərini aşkar etmək"
+    ],
+    [
+     "Nə vaxt",
+     "Məlum xəstəlik təsirlə bağlı və aşkar edilə bilən olduqda"
+    ],
+    [
+     "Necə",
+     "Sorğu vərəqləri, dəri yoxlaması, səlahiyyətli xidmət tərəfindən ağciyər funksiyası testi"
+    ],
+    [
+     "Qeydlər",
+     "İşçi üçün saxlanılır; nəticələr tədbirlərə yenidən baxmaq üçün istifadə olunur"
+    ]
+   ],
+   "notes": "Sağlamlıq yoxlaması dəri səpkisi və ya xışıltı kimi erkən əlamətləri tapır ki, davamlı zədədən əvvəl tədbir görülsün.\n\nBu, nəzarəti əvəz etmir; xəstəliyin tapılması nəzarətin artıq uğursuz olduğunu göstərir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Health surveillance record for an exposed worker\"><rect x=\"310\" y=\"120\" width=\"220\" height=\"300\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"330\" y=\"142\" width=\"121.00000000000001\" height=\"18\" rx=\"9\" fill=\"#22B38F\"/><rect x=\"330\" y=\"182\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"330\" y=\"212\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"330\" y=\"242\" width=\"120\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"330\" y=\"272\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"330\" y=\"302\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"330\" y=\"332\" width=\"120\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"330\" y=\"362\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><g transform=\"translate(170,540) scale(1.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><path d=\"M340 460 h50 l20 -40 l25 80 l20 -40 h60\" stroke=\"#D64545\" stroke-width=\"8\" fill=\"none\" stroke-linejoin=\"round\"/></svg>"
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 4",
+   "q": "Qısamüddətli təsir həddi (STEL) hansı müddət üzrə orta götürülür?",
+   "a": "15 dəqiqə. Uzunmüddətli hədd 8 saatlıq vaxt üzrə ortadır.",
+   "notes": "On beş dəqiqə; uzunmüddətli hədd səkkiz saat üzrədir."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Təsirə nəzarət",
+   "num": "05",
+   "notes": "İndi nəzarət tədbirləri, ən güclüsündən başlayaraq."
+  },
+  {
+   "id": "hierarchy",
+   "layout": "steps",
+   "title": "Təhlükəli maddələr üçün nəzarət iyerarxiyası",
+   "steps": [
+    [
+     "Aradan qaldırmaq",
+     "Maddəni və ya onu yaradan prosesi aradan qaldırın"
+    ],
+    [
+     "Əvəz etmək",
+     "Daha az təhlükəli məhsul və ya forma istifadə edin: toz əvəzinə pasta, su əsaslı boya"
+    ],
+    [
+     "Mühəndis tədbirləri",
+     "Prosesi örtün, mənbədə sorun, havalandırın"
+    ],
+    [
+     "Təşkil etmək və qorumaq",
+     "Təhlükəsiz sistemlər, az vaxt və adam, gigiyena — sonra son xətt kimi FMV"
+    ]
+   ],
+   "notes": "Mümkündürsə təhlükəni yaratmayın, sonra onu dəyişin, tutun, işi təşkil edin və yalnız sonra adamı qoruyun.\n\nSatınalandan növbəti sifarişdə daha təhlükəsiz məhsul axtarmasını istəyin.",
+   "img": "pyramid"
+  },
+  {
+   "id": "substitution",
+   "layout": "cards",
+   "title": "Əvəzetmə nümunələri",
+   "cards": [
+    [
+     "Kəsmə",
+     "Betonu quru kəsmək əvəzinə yaş kəsmə və ya alətdə su ilə boğma"
+    ],
+    [
+     "Təmizləmə",
+     "İşi gördüyü yerdə həlledici yağsızlaşdırıcı əvəzinə su əsaslı təmizləyicilər"
+    ],
+    [
+     "Örtük",
+     "Dumanı azaltmaq üçün püskürtmə əvəzinə fırça və ya diyircək"
+    ],
+    [
+     "Forma",
+     "Narın toz əvəzinə qranul, pasta və ya əvvəlcədən qarışdırılmış məhsullar"
+    ]
+   ],
+   "notes": "Üsulda kiçik dəyişikliklər təsirin çoxunu aradan qaldıra bilər, məsələn yaş kəsmə və ya diyircəklə boyama.\n\nƏvəzləyicini sınayın: o, işi görməli və alışqanlıq kimi yeni təhlükə gətirməməlidir."
+  },
+  {
+   "id": "lev",
+   "layout": "cards",
+   "title": "Yerli sorucu havalandırma (LEV)",
+   "cards": [
+    [
+     "Mənbədə tutmaq",
+     "Sorucu ağzı toz, tüstü və ya buxarın ayrıldığı yerə yaxın yerləşdirilir"
+    ],
+    [
+     "Düzgün istifadə",
+     "Tutma zonası daxilində işləyin; iş irəlilədikcə sorucu ağzını yaxın saxlayın"
+    ],
+    [
+     "Yoxlamaq",
+     "Hava axını göstəricisi işləyir; zədə və tıxanmaları bildirin"
+    ],
+    [
+     "Tam yoxlamaq",
+     "Ən azı 14 ayda bir tam yoxlama və sınaq; qeydləri 5 il saxlayın"
+    ]
+   ],
+   "notes": "Sorucu mənbəyə yaxın və yoxlanmış olanda işləyir. Uzaqdakı ağız az tutur.\n\nSadə tüstü və ya kağız sınağı havanın ağıza çəkildiyini göstərir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Local exhaust ventilation hood capturing fume at source\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"400\" width=\"300\" height=\"20\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"110\" y=\"420\" width=\"16\" height=\"120\" fill=\"#9AA9B8\"/><rect x=\"354\" y=\"420\" width=\"16\" height=\"120\" fill=\"#9AA9B8\"/><path d=\"M150 260 L330 260 L360 330 L120 330 Z\" fill=\"#0E2F56\"/><rect x=\"215\" y=\"80\" width=\"50\" height=\"185\" fill=\"#0E2F56\"/><rect x=\"215\" y=\"60\" width=\"300\" height=\"50\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"470\" y=\"60\" width=\"50\" height=\"160\" rx=\"10\" fill=\"#0E2F56\"/><circle cx=\"495\" cy=\"250\" r=\"44\" fill=\"#22B38F\"/><path d=\"M495 222 V278 M467 250 H523\" stroke=\"#FFFFFF\" stroke-width=\"8\"/><path d=\"M170 395 q-12 -20 0 -40 q12 -20 0 -32\" stroke=\"#9AA9B8\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M240 395 q-12 -20 0 -40 q12 -20 0 -32\" stroke=\"#9AA9B8\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M310 395 q-12 -20 0 -40 q12 -20 0 -32\" stroke=\"#9AA9B8\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"240\" x2=\"240\" y2=\"130\" stroke=\"#F5A623\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M240 130 L252 153 L228 153 Z\" fill=\"#F5A623\"/><g transform=\"translate(450,540) scale(0.95)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "ppe-gloves",
+   "layout": "cards",
+   "title": "Əlcək, göz və dəri mühafizəsi",
+   "cards": [
+    [
+     "Əlcəklər",
+     "Materialı SDS-in 8-ci bölməsinə və istehsalçıya görə kimyəvi maddəyə və təmas müddətinə uyğun seçin"
+    ],
+    [
+     "Göz mühafizəsi",
+     "Sıçrantı riskində qapalı eynək və ya üz sipəri; adi qoruyucu eynək sıçrantıdan qorumur"
+    ],
+    [
+     "Geyim",
+     "Sıçrantı ehtimalı olan yerdə kimyaya davamlı kombinezon və ya önlüklər"
+    ],
+    [
+     "Gigiyena",
+     "Əlcəyi düzgün çıxarın, yemək, içmək və siqaretdən əvvəl əlləri yuyun"
+    ]
+   ],
+   "notes": "Heç bir əlcək bütün kimyəvi maddələrdən qorumur. Təhlükəsizlik vərəqinə görə seçin və vaxt, zədə tələb edəndə dəyişin.\n\nYaşlığı hiss edəndə yox, keçmə vaxtından əvvəl dəyişin."
+  },
+  {
+   "id": "rpe",
+   "layout": "cards",
+   "title": "Tənəffüs mühafizə vasitələri (RPE)",
+   "cards": [
+    [
+     "Düzgün növ",
+     "Filtr növü təhlükəyə uyğun olmalıdır: hissəcik filtri qazı tutmur"
+    ],
+    [
+     "Oturma sınağı (fit test)",
+     "Sıx oturan maskalar seçim zamanı səlahiyyətli şəxs tərəfindən oturma sınağı tələb edir"
+    ],
+    [
+     "Təmiz üz qırxımı",
+     "Saqqal və tükləşmə sıx bağlanmanı pozur; əvəzinə boş oturan başlıqlı RPE istifadə edin"
+    ],
+    [
+     "Hər istifadədə",
+     "Hər dəfə oturmanı yoxlayın; istifadədən əvvəl baxın; təmiz saxlayın"
+    ]
+   ],
+   "notes": "Səhv filtr heç bir mühafizə vermir; saqqal üzərindəki sıx maska sızır. Oturma sınağı və təlim tələb olunur.\n\nAçılmış qaz filtrlərinin ömrü məhduddur; üzərinə tarixi yazın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Worker wearing a tight-fitting respirator, goggles and chemical gloves\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(300,540) scale(2.2)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M262 220 Q300 196 338 220 L330 262 Q300 284 270 262 Z\" fill=\"#9AA9B8\"/><circle cx=\"262\" cy=\"252\" r=\"20\" fill=\"#081B33\"/><circle cx=\"338\" cy=\"252\" r=\"20\" fill=\"#081B33\"/><rect x=\"250\" y=\"190\" width=\"100\" height=\"22\" rx=\"10\" fill=\"#081B33\" opacity=\".8\"/><rect x=\"200\" y=\"330\" width=\"40\" height=\"70\" rx=\"16\" fill=\"#22B38F\"/><rect x=\"360\" y=\"330\" width=\"40\" height=\"70\" rx=\"16\" fill=\"#22B38F\"/></svg>"
+  },
+  {
+   "id": "admin",
+   "layout": "bullets",
+   "title": "Təhlükəsiz sistemlər və nəzarət",
+   "items": [
+    "Yüksək riskli kimyəvi işlər və xətt açma üçün iş icazəsi",
+    "Təsir sahəsində adam sayını və vaxtı məhdudlaşdırın",
+    "İstirahət yerlərini, qida və içkiləri çirklənmiş zonalardan uzaqda saxlayın",
+    "İşçiləri təhlükələr, tədbirlər və nəsə səhv gedərsə nə ediləcəyi üzrə öyrədin",
+    "Rəhbərlər tədbirlərin hər dəfə istifadə olunduğunu yoxlayır (COSHH 8-ci qayda)"
+   ],
+   "notes": "İcazələr, az adam, qısa müddət və ayrı yemək yerləri təsiri azaldır.\n\nİşə yaxın yuyunma vasitələri adamların onlardan istifadə etməsinə səbəb olur."
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 5",
+   "q": "Saqqallı işçi daşlama üçün RPE taxmalıdır. Düzgün seçim nədir?",
+   "a": "Boş oturan motorlu və ya başlıqlı RPE — sıx oturan maska saqqal üzərində bağlana bilməz.",
+   "notes": "Sıx oturan maska saqqal üzərində bağlanmır. Motorlu başlıq kimi uyğun alternativdən istifadə edin."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Saxlama, dağılma, ilk yardım və tullantı",
+   "num": "06",
+   "notes": "Son hissə işin ətrafında baş verənləri əhatə edir: saxlama, dağılma, ilk yardım və tullantı."
+  },
+  {
+   "id": "storage",
+   "layout": "cards",
+   "title": "Təhlükəsiz saxlama",
+   "cards": [
+    [
+     "Ayırmaq",
+     "Uyğunsuz maddələri ayrı saxlayın, məsələn oksidləşdiriciləri alışanlardan, turşuları qələvilərdən"
+    ],
+    [
+     "Saxlamaq",
+     "Mayeləri sızmanı tutan sədlər və ya damcı tavaları üzərində saxlayın"
+    ],
+    [
+     "Havalandırmaq",
+     "Alışan maddə anbarları havalandırılır, alışma mənbələrindən uzaqdadır"
+    ],
+    [
+     "Minimum saxlayın",
+     "İş yerində yalnız növbəyə lazım olan miqdar"
+    ]
+   ],
+   "notes": "Uyğunsuz kimyəvi maddələri ayrı saxlayın və sızmaları tutun. Yalnız lazım olanı saxlayın.\n\nƏlifba və ya qab ölçüsünə görə yox, vərəqin tövsiyəsinə görə yerləşdirin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Segregated cabinets for flammable and corrosive substances\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"50\" y=\"200\" width=\"230\" height=\"340\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"62\" y=\"220\" width=\"206\" height=\"300\" rx=\"6\" fill=\"#FFFFFF\" opacity=\".25\"/><rect x=\"320\" y=\"200\" width=\"230\" height=\"340\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"332\" y=\"220\" width=\"206\" height=\"300\" rx=\"6\" fill=\"#FFFFFF\" opacity=\".15\"/><rect x=\"62\" y=\"360\" width=\"206\" height=\"10\" fill=\"#081B33\"/><rect x=\"75\" y=\"280\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"140\" y=\"280\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"205\" y=\"280\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#F28C28\"/><rect x=\"62\" y=\"500\" width=\"206\" height=\"10\" fill=\"#081B33\"/><rect x=\"75\" y=\"420\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"140\" y=\"420\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"205\" y=\"420\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#F28C28\"/><rect x=\"332\" y=\"360\" width=\"206\" height=\"10\" fill=\"#081B33\"/><rect x=\"345\" y=\"280\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"410\" y=\"280\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"475\" y=\"280\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#F28C28\"/><rect x=\"332\" y=\"500\" width=\"206\" height=\"10\" fill=\"#081B33\"/><rect x=\"345\" y=\"420\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"410\" y=\"420\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"475\" y=\"420\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#F28C28\"/><path d=\"M300 180 V540\" stroke=\"#D64545\" stroke-width=\"8\" stroke-dasharray=\"20 14\"/><path d=\"M165 96 L209 140 L165 184 L121 140 Z\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M165 114.0 C187.5 136.5 186.0 165.0 165 166.5 C144.0 165.0 142.5 144 159.0 133.5 C160.5 144 168.0 145.5 165 114.0 Z\" fill=\"#081B33\"/><path d=\"M435 96 L479 140 L435 184 L391 140 Z\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M415 130 h40 l-8 30 h-24 Z\" fill=\"#081B33\"/></svg>"
+  },
+  {
+   "id": "spill",
+   "layout": "steps",
+   "title": "Dağılmaya reaksiya",
+   "steps": [
+    [
+     "Dayandırmaq və xəbərdar etmək",
+     "İşi dayandırın, digərlərini xəbərdar edin, adamları uzaqlaşdırın və alışma mənbələrini götürün"
+    ],
+    [
+     "Qiymətləndirmək",
+     "Məhsulu müəyyən edin; SDS-in 6-cı bölməsini oxuyun; orada göstərilən FMV-ni taxın"
+    ],
+    [
+     "Saxlamaq",
+     "Təhlükəsizdirsə mənbəni dayandırın; drenajları qorumaq üçün bonlar və absorbentlərdən istifadə edin"
+    ],
+    [
+     "Təmizləmək və bildirmək",
+     "Tullantını etiketli qablara yığın; dağılmanı bildirin"
+    ]
+   ],
+   "notes": "Dayandırın, xəbərdar edin, müəyyənləşdirin, saxlayın, düzgün mühafizə ilə təmizləyin və bildirin. Başa düşmədiyiniz dağılmanı təmizləməyin.\n\nDağılma dəsti yalnız saxlanılan kimyəvi maddələrə uyğun olub doldurulduqda faydalıdır.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Spill contained with an absorbent boom next to a spill kit\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><ellipse cx=\"230\" cy=\"500\" rx=\"170\" ry=\"40\" fill=\"#081B33\" opacity=\".85\"/><path d=\"M60 500 Q230 420 400 500\" stroke=\"#F5A623\" stroke-width=\"22\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"300\" width=\"110\" height=\"170\" rx=\"12\" fill=\"#0E2F56\"/><rect x=\"150\" y=\"351.0\" width=\"110\" height=\"8\" fill=\"#081B33\" opacity=\".5\"/><rect x=\"150\" y=\"410.5\" width=\"110\" height=\"8\" fill=\"#081B33\" opacity=\".5\"/><ellipse cx=\"205.0\" cy=\"300\" rx=\"55.0\" ry=\"12\" fill=\"#9AA9B8\"/><rect x=\"430\" y=\"330\" width=\"120\" height=\"210\" rx=\"14\" fill=\"#22B38F\"/><rect x=\"430\" y=\"370\" width=\"120\" height=\"16\" fill=\"#FFFFFF\"/><rect x=\"470\" y=\"310\" width=\"40\" height=\"26\" rx=\"6\" fill=\"#081B33\"/><path d=\"M265 420 q20 30 10 60\" stroke=\"#081B33\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "first-aid",
+   "layout": "cards",
+   "title": "İlk yardım prinsipləri",
+   "cards": [
+    [
+     "Özünüzü qoruyun",
+     "İkinci qurban olmayın; kömək etməzdən əvvəl FMV taxın"
+    ],
+    [
+     "4-cü bölməyə əməl edin",
+     "SDS hər təsir yolu üçün ilk yardım tədbirlərini verir"
+    ],
+    [
+     "Gözlər və dəri",
+     "Dərhal təmiz su ilə yuyun; çirklənmiş geyimi çıxarın"
+    ],
+    [
+     "Tibbi yardım alın",
+     "SDS və ya etiketi zərərçəkənlə birlikdə tibb heyətinə verin"
+    ]
+   ],
+   "notes": "Əvvəlcə özünüzü qoruyun, sonra 4-cü bölməyə əməl edin. Göz və dəri üçün ən vacibi dərhal su ilə yumaqdır.\n\nVərəqi və ya etiketi həkimə aparın."
+  },
+  {
+   "id": "waste",
+   "layout": "bullets",
+   "title": "Kimyəvi tullantı",
+   "items": [
+    "Utilizasiyada SDS-in 13-cü bölməsinə və yerli tullantı qanunvericiliyinə əməl edin",
+    "Kimyəvi maddəni heç vaxt kanalizasiyaya, torpağa və ya suya tökməyin",
+    "Etiketli, qapalı tullantı qabları istifadə edin; tullantı axınlarını qarışdırmayın",
+    "Çirklənmiş absorbentlər, əsgilər və FMV də təhlükəli tullantıdır",
+    "Lisenziyalı tullantı podratçılarından istifadə edin və ötürmə qeydlərini saxlayın"
+   ],
+   "notes": "Tullantı hələ də təhlükəlidir. Onu etiketli və ayrı saxlayın, səlahiyyətli utilizasiyaya verin.\n\nÖtürmə sənədini istəyin; o, tullantının hara getdiyini göstərir."
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 6",
+   "q": "Oksidləşdiricilər niyə alışan mayelərdən uzaqda saxlanmalıdır?",
+   "a": "Oksidləşdiricilər alışan materiallarla yanğını gücləndirə və ya başlada bilər — uyğunsuzdurlar.",
+   "notes": "Oksidləşdiricilər yanğını başlada və ya xeyli gücləndirə bilər."
+  },
+  {
+   "id": "deep-1",
+   "title": "Etiketdən təhlükəsiz işə",
+   "notes": "Etiket təhlükəni deyir, tapşırıq riski yaradır, yol tədbiri müəyyən edir, zərər isə gecikə bilər.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Təhlükə maddədədir",
+     "Etiket və təhlükəsizlik vərəqi onun nə edə biləcəyini deyir."
+    ],
+    [
+     "Risk tapşırıqdadır",
+     "Püskürtmə, qızdırma və ya zımparalama bədənə nə qədər girdiyini dəyişir."
+    ],
+    [
+     "Yol vacibdir",
+     "Nəfəsalma, dəri, udma və yeridilmə fərqli tədbirlər tələb edir."
+    ],
+    [
+     "Gecikən təsirlər",
+     "Bəzi zərər illər sonra üzə çıxır, ona görə yaxşı hiss etmək heç nəyi sübut etmir."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: hissələrin təmizlənməsi (şərti)",
+   "notes": "Kiçik otaqdakı şərti tava göstərir ki, əlcək və maskadan əvvəl prosesi dəyişmək və havalandırmaq lazımdır.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Həlledici kiçik otaqda açıq tavada istifadə olunur"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Havalandırma yoxdur, əlcək səhvdir"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Az uçucu təmizləyici, qapalı vanna, sorucu"
+    ],
+    [
+     "Dərs",
+     "FMV əlavə etməzdən əvvəl prosesi dəyişin"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: qarışıq tullantı (şərti)",
+   "notes": "Qarışdırılmış naməlum mayelər reaksiya verə bilər. Ayrı saxlayın və təhlükəsizlik vərəqlərini yoxlayın.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "İki etiketsiz maye bir çəlləyə tökülür"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Uyğunluq yoxlanılmayıb"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Ayrı saxlayın, etiketləyin, hər SDS-in 10-cu bölməsini yoxlayın"
+    ],
+    [
+     "Dərs",
+     "Qarışdırma istilik və ya zəhərli qaz yarada bilər"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: tapşırıq üzrə kimyəvi qiymətləndirmə",
+   "notes": "Doldurulmuş sətir təhlükələrin, tədbirlərin və fövqəladə halın bir qeydə necə sığdığını göstərir.",
+   "layout": "table",
+   "head": [
+    "Sahə",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Məhsul və tapşırıq",
+     "Rezervuarın xarici səthinə fırça ilə epoksi örtük"
+    ],
+    [
+     "Əsas təhlükələr",
+     "Dəri sensibilizatoru, həlledici buxarı"
+    ],
+    [
+     "Tədbirlər",
+     "Açıq sahə, uzun boğazlı əlcək, göz mühafizəsi"
+    ],
+    [
+     "Respirator",
+     "SDS-in 8-ci bölməsinə və təsir qiymətləndirməsinə görə"
+    ],
+    [
+     "Fövqəladə hal",
+     "Yaxında gözyuyan, dağılma dəsti, ilk yardım"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "Cari nəşrlərdən və milli qaydalarınızdan istifadə edin.",
+   "layout": "bullets",
+   "items": [
+    "BMT GHS, Qlobal Uyğunlaşdırılmış Sistem",
+    "UK COSHH Qaydaları 2002 və HSE ACOP L5",
+    "UK HSE EH40, İş yerində təsir hədləri",
+    "OSHA 29 CFR 1910.1200, Təhlükə Kommunikasiyası"
+   ]
+  },
+  {
+   "id": "rules",
+   "layout": "rules",
+   "title": "Təhlükəli maddələr üçün əsas qaydalar",
+   "items": [
+    "Hər hansı kimyəvi maddədən əvvəl etiketi və SDS-i oxuyun",
+    "Etiketsiz qabdan heç vaxt istifadə etməyin",
+    "Risk qiymətləndirməsinə və onun tədbirlərinə əməl edin",
+    "LEV istifadə edin və sorucu ağzını mənbəyə yaxın saxlayın",
+    "Düzgün əlcək, göz mühafizəsi və RPE taxın",
+    "Sıx oturan maskalar üçün üzünüzü təmiz qırxın",
+    "İş sahələrində yeməyin, içməyin, siqaret çəkməyin",
+    "Uyğunsuz maddələri ayrı saxlayın, mayeləri tutun",
+    "Dağılmaları, simptomları və zədəli tədbirləri dərhal bildirin"
+   ],
+   "notes": "İstifadədən əvvəl oxuyun, qabları etiketli saxlayın və qiymətləndirməyə əməl edin."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Bil, nəzarət et, yoxla",
+   "sub": "Təhlükəni etiket və SDS-dən öyrənin, iyerarxiya ilə təsirə nəzarət edin və tədbirlərin işlədiyini yoxlayın.",
+   "notes": "Təhlükəni bilin, təsirə nəzarət edin və tədbirlərin işlədiyini yoxlayın."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Yekun imtahan",
+   "items": [
+    "Kursun sual bankından təsadüfi seçilmiş 20 sual",
+    "Test: hər sualda bir düzgün cavab",
+    "30 dəqiqə; keçid balı 80% (20-dən 16)",
+    "İki cəhd; ikinci cəhddən əvvəl kursu təkrar edin",
+    "Uğur qazanan namizədlər nömrələnmiş bitirmə sertifikatı alır"
+   ],
+   "notes": "İmtahanda təsadüfi seçilmiş 20 sual, 30 dəqiqə və 80 faiz keçid balı var. İki cəhdiniz var."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik — kimyəvi maddələrlə ehtiyatlı davranın",
+   "sub": "20 suallıq yekun imtahana başlamaq üçün İmtahan bölməsini açın.",
+   "notes": "Hazır olduqda \"İmtahan\" bölməsini açın."
+  }
+ ]
+}
