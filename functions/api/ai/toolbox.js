@@ -84,7 +84,7 @@ export function fromKnowledge(own, ctx) {
   return d;
 }
 // The client's own words are matched with the titles of the reviewed topics, so that Claude gets our text as the base.
-const SKIP = new Set("and the for with our your work safety safe toolbox talk about before after when use using near site job check new old of on in at to a an or".split(" "));
+const SKIP = new Set("working only awareness and the for with our your work safety safe toolbox talk about before after when use using site job check new old of on in at to a an or".split(" "));
 const words = s => new Set((str(s, 600).toLowerCase().match(/[a-z0-9]+/g) || []).filter(w => w.length > 1 && !SKIP.has(w)).map(w => w.length > 3 ? w.replace(/(ings|ing|es|s)$/, "").slice(0, 6) : w));
 export function findTopic(topics, own) {
   const asked = words(english(str(own, 300))); let best = null;
