@@ -1,0 +1,1057 @@
+{
+ "slug": "h2s-awareness",
+ "code": "QE-HSA-01",
+ "title": "H2S üzrə maarifləndirmə",
+ "subtitle": "Hidrogen sulfid təhlükələri, aşkarlanma, nəzarət və fövqəladə reaksiya — rəhbərlər və işçilər üçün tanışlıq kursu",
+ "summary": "H2S xüsusiyyətləri və harada rast gəlindiyi, konsentrasiyaya görə sağlamlıq təsirləri, təsir hədləri, qaz aşkarlama, ayırma, icazələr, havalandırma, tənəffüs mühafizəsi, siqnala reaksiya, qaçış, xilasetmə və CSB dərsləri.",
+ "duration": "1 saat 10 dəq",
+ "status": "Approved",
+ "date": "2026-12-04",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 3,
+  "4": 4,
+  "5": 4,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "H2S üzrə maarifləndirmə",
+   "sub": "Hidrogen sulfid: təhlükələr, aşkarlama, nəzarət və fövqəladə reaksiya",
+   "meta": "QHSE Expert · QE-HSA-01 kursu",
+   "notes": "Bu kursu müstəqil öyrənirsiniz. O, hidrogen sulfidi, necə zərər verdiyini, onu necə aşkar etməyi və oradan sağ çıxmağı izah edir. Hər slaydın altındakı izahı oxuyun.\n\nO, sahənizin H2S təlimini, tənəffüs aparatı məşqini və ya təlim-məşqlərini əvəz etmir. Sonda 20 suallıq imtahan var.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"70\" y=\"200\" width=\"70\" height=\"340\" rx=\"10\" fill=\"#9AA9B8\"/><rect x=\"62\" y=\"190\" width=\"86\" height=\"20\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"170\" y=\"300\" width=\"160\" height=\"240\" rx=\"60\" fill=\"#9AA9B8\"/><path d=\"M140 300 H170 M330 400 H420 V540\" stroke=\"#0E2F56\" stroke-width=\"16\" fill=\"none\"/><rect x=\"405\" y=\"380\" width=\"30\" height=\"40\" rx=\"4\" fill=\"#F5A623\"/><g transform=\"translate(420,470) scale(0.9)\" opacity=\".55\"><circle cx=\"-60\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><circle cx=\"0\" cy=\"-15\" r=\"65\" fill=\"#B8C94A\"/><circle cx=\"65\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><rect x=\"-110\" y=\"10\" width=\"225\" height=\"50\" rx=\"25\" fill=\"#B8C94A\"/></g><g transform=\"translate(520,540) scale(0.8)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə bacaracaqsınız",
+   "items": [
+    "H2S xüsusiyyətlərini və sahədə harada ola biləcəyini təsvir etmək",
+    "Onun sağlamlıq təsirlərini və əsas təsir hədlərini izah etmək",
+    "Niyə qoxu hissinə yox, qaz detektorlarına güvənməli olduğunu izah etmək",
+    "Tədbirləri tətbiq etmək: ayırma, icazələr, havalandırma və tənəffüs mühafizəsi",
+    "H2S siqnalına düzgün reaksiya verib təhlükəsiz xilasetməyə dəstək olmaq",
+    "CSB-nin araşdırdığı real H2S buraxılmasının dərslərini tətbiq etmək"
+   ],
+   "notes": "Kursdan sonra qazı və harada gizləndiyini, qoxu hissinin niyə uğursuz olduğunu, monitordan istifadəni, siqnalda nə etməyi və zərərçəkənə niyə tələsməməyi bilməlisiniz."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "H2S nədir və harada rast gəlinir",
+     "5 dəq"
+    ],
+    [
+     "2",
+     "Sağlamlıq təsirləri və təsir hədləri",
+     "10 dəq"
+    ],
+    [
+     "3",
+     "Aşkarlama və qaz monitorinqi",
+     "5 dəq"
+    ],
+    [
+     "4",
+     "H2S sahələrində tədbirlər və təhlükəsiz iş",
+     "10 dəq"
+    ],
+    [
+     "5",
+     "Siqnallar, qaçış və xilasetmə",
+     "5 dəq"
+    ],
+    [
+     "6",
+     "Real buraxılmadan dərslər və əsas qaydalar",
+     "5 dəq"
+    ],
+    [
+     "—",
+     "Yekun imtahan: 20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Kurs qazı, sağlamlıq təsirləri və hədləri, aşkarlamanı, tədbirləri, fövqəladə reaksiyanı və real buraxılmanı əhatə edir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — H2S nədir və harada rast gəlinir",
+   "num": "01",
+   "notes": "Özünüzü qorumazdan əvvəl qazın nə olduğunu və harada gözləməli olduğunuzu bilməlisiniz."
+  },
+  {
+   "id": "what",
+   "layout": "statement",
+   "title": "Hidrogen sulfid zəhərli və alışan qazdır",
+   "sub": "Rəngsizdir, aşağı səviyyədə lax yumurta qoxusu verir, havadan ağırdır və yüksək konsentrasiyada bir-iki nəfəsdə yıxa bilər.",
+   "notes": "H2S zəhərli və alışandır. Aşağı səviyyədə lax yumurta qoxusu verir; yüksək səviyyədə adamı bir-iki nəfəsdə yıxa bilər.\n\nYandığı və zəhərlədiyi üçün H2S buraxılmasında alışma mənbələri vacibdir."
+  },
+  {
+   "id": "properties",
+   "layout": "table",
+   "title": "H2S-in əsas xüsusiyyətləri",
+   "head": [
+    "Xüsusiyyət",
+    "Qiymət və ya davranış"
+   ],
+   "rows": [
+    [
+     "Rəng və qoxu",
+     "Rəngsiz; güclü lax yumurta qoxusu"
+    ],
+    [
+     "Qazın nisbi sıxlığı",
+     "1,19 — havadan ağır"
+    ],
+    [
+     "Havada alışma diapazonu (NIOSH)",
+     "LEL 4,0 % – UEL 44,0 %"
+    ],
+    [
+     "Digər adları",
+     "Hidrosulfid turşusu, kanalizasiya qazı, kükürdlü hidrogen"
+    ],
+    [
+     "Necə daşınır",
+     "Mayeləşdirilmiş sıxılmış qaz"
+    ],
+    [
+     "Təsir yolları",
+     "Nəfəsalma, dəri və göz təması"
+    ]
+   ],
+   "notes": "İki xüsusiyyət ən vacibdir: havadan ağırdır, ona görə çökür, və geniş konsentrasiya diapazonunda yanır. Gözlər və dəri ilə də bədənə çata bilər.\n\nSızmadan uzaqda alçaq yerlərdə toplana bilər, ona görə mənbə siqnalın çaldığı yerdə olmaya bilər."
+  },
+  {
+   "id": "where",
+   "layout": "cards",
+   "title": "H2S harada ola bilər",
+   "cards": [
+    [
+     "Neft və qaz",
+     "Turş quyular və hasilat, emal zavodları, amin qurğuları kimi NEZ blokları"
+    ],
+    [
+     "Kanalizasiya və tullantı suları",
+     "NIOSH \"kanalizasiya qazı\"nı H2S-in geniş yayılmış adı kimi göstərir"
+    ],
+    [
+     "Qapalı məkanlar",
+     "Qazın toplandığı rezervuarlar, aparatlar, çuxurlar, zirzəmilər və toplayıcılar"
+    ],
+    [
+     "Yeraltı işlər",
+     "OSHA yeraltı tikinti üçün H2S normalarını sadalayır (1926.800)"
+    ]
+   ],
+   "notes": "Neft və qazın turş olduğu, kanalizasiya və tullantı suları, maddələrin çürüdüyü qapalı və ya alçaq yerlərdə gözləyin. Sahənizdə varsa, məhz harada olduğunu soruşun.\n\nLil qarışdırmaq və ya bəzi tullantıya turşu əlavə etmək zərərsiz görünəndən qəfil qaz buraxa bilər."
+  },
+  {
+   "id": "heavy",
+   "layout": "bullets",
+   "title": "Havadan ağır: H2S aşağıda toplanır",
+   "items": [
+    "Alçaq yerlərdə toplanmağa meyllidir",
+    "Çuxurlar, xəndəklər, zirzəmilər, toplayıcılar və sədlər qaz saxlaya bilər",
+    "Sakit havada toplanır; külək buludu aparır",
+    "Buraxılma yaxınlığındakı alçaq sahəyə qaz testi olmadan girməyin"
+   ],
+   "notes": "Sakit havada qaz çuxur və drenajlarda toplanır. Çuxurun yanında dayanmaq təhlükəsiz, içinə əyilmək isə təhlükəli ola bilər.\n\nİsti qaz əvvəlcə qalxıb soyuduqca çökə bilər, ona görə bir neçə hündürlükdə yoxlayın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"430\" width=\"200\" height=\"14\" fill=\"#C9D3DE\"/><rect x=\"380\" y=\"430\" width=\"200\" height=\"14\" fill=\"#C9D3DE\"/><path d=\"M220 430 V560 H380 V430\" fill=\"#D9CDB8\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><rect x=\"228\" y=\"470\" width=\"144\" height=\"86\" fill=\"#B8C94A\" opacity=\".7\"/><path d=\"M300 170 V300\" stroke=\"#B8C94A\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M270 270 l30 40 l30 -40\" stroke=\"#B8C94A\" stroke-width=\"14\" fill=\"none\" stroke-linecap=\"round\"/><g transform=\"translate(300,140) scale(0.7)\" opacity=\".45\"><circle cx=\"-60\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><circle cx=\"0\" cy=\"-15\" r=\"65\" fill=\"#B8C94A\"/><circle cx=\"65\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><rect x=\"-110\" y=\"10\" width=\"225\" height=\"50\" rx=\"25\" fill=\"#B8C94A\"/></g><g transform=\"translate(110,430) scale(0.75)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M480 300 l30 -52 l30 52 z\" fill=\"#F5A623\"/><rect x=\"506\" y=\"266\" width=\"8\" height=\"18\" fill=\"#081B33\"/><circle cx=\"510\" cy=\"292\" r=\"4\" fill=\"#081B33\"/><rect x=\"506\" y=\"300\" width=\"8\" height=\"130\" fill=\"#9AA9B8\"/></svg>"
+  },
+  {
+   "id": "smell",
+   "layout": "statement",
+   "title": "Burnunuza heç vaxt güvənməyin",
+   "sub": "H2S çox aşağı səviyyədə qoxu ilə hiss olunur, amma qoxu hissi tez yorulur və yüksək konsentrasiyada itir. Qoxunun olmaması qazın olmaması demək deyil.",
+   "notes": "Qoxu detektor deyil. Burun yorulur, sonra işləməyi dayandırır. Qoxunun olmaması heç nə demir.\n\nHeç vaxt \"yoxlamaq üçün iyləməyin\". Cihazdan istifadə edin."
+  },
+  {
+   "id": "smell-pic",
+   "layout": "cards",
+   "title": "Xəbərdarlıq qoxusu necə yox olur",
+   "cards": [
+    [
+     "Çox aşağı səviyyə",
+     "HSE: adamların yarısı qoxunu təxminən 0,0047 ppm-də tanıyır"
+    ],
+    [
+     "Qoxu yorğunluğu",
+     "OSHA: təxminən 100 ppm-də qoxu hissi 2–15 dəqiqədən sonra itir"
+    ],
+    [
+     "Qoxu iflici",
+     "HSE: 150–250 ppm-də qoxu siniri bir neçə nəfəsdə iflic olur"
+    ],
+    [
+     "Tələ",
+     "Qaz \"gedib\" kimi görünür, konsentrasiya isə artır"
+    ]
+   ],
+   "notes": "Ardıcıllığı izləyin: qoxunu erkən hiss edirsiniz, sonra səviyyə təhlükəli olanda onu itirirsiniz. Bu tələdir.\n\nHəmkarınız \"qoxu getdi\" deyirsə, bunu xəbərdarlıq sayın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><circle cx=\"260\" cy=\"300\" r=\"150\" fill=\"#E0A878\"/><path d=\"M260 240 C230 320 220 350 260 360 C280 365 290 350 280 340\" stroke=\"#B07A50\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\"/><circle cx=\"205\" cy=\"250\" r=\"14\" fill=\"#081B33\"/><circle cx=\"315\" cy=\"250\" r=\"14\" fill=\"#081B33\"/><path d=\"M210 410 Q260 390 310 410\" stroke=\"#081B33\" stroke-width=\"10\" fill=\"none\"/><g transform=\"translate(470,330) scale(0.6)\" opacity=\".55\"><circle cx=\"-60\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><circle cx=\"0\" cy=\"-15\" r=\"65\" fill=\"#B8C94A\"/><circle cx=\"65\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><rect x=\"-110\" y=\"10\" width=\"225\" height=\"50\" rx=\"25\" fill=\"#B8C94A\"/></g><circle cx=\"470\" cy=\"160\" r=\"70\" fill=\"none\" stroke=\"#D64545\" stroke-width=\"14\"/><path d=\"M420 210 L520 110\" stroke=\"#D64545\" stroke-width=\"14\"/><path d=\"M448 160 q22 -30 44 0\" stroke=\"#0E2F56\" stroke-width=\"8\" fill=\"none\"/></svg>"
+  },
+  {
+   "id": "rules-ref",
+   "layout": "cards",
+   "title": "Layihələrdə tez-tez istifadə olunan qaydalar və standartlar",
+   "cards": [
+    [
+     "OSHA",
+     "Təsir hədləri; qapalı məkanlar 1910.146; tənəffüs mühafizəsi 1910.134"
+    ],
+    [
+     "OSHA PSM",
+     "1910.119 Appendix A H2S-i yüksək təhlükəli kimyəvi maddə kimi sadalayır"
+    ],
+    [
+     "IOGP Həyatqoruyan Qaydaları",
+     "Etibarlı icazə ilə işləyin; işdən əvvəl ayırma və sıfır enerjini yoxlayın"
+    ],
+    [
+     "Birləşmiş Krallıq",
+     "H2S üzrə iş yeri təsir hədləri: 8 saat üçün 5 ppm, 15 dəqiqə üçün 10 ppm"
+    ]
+   ],
+   "notes": "Bunlar layihələrdə tez-tez istifadə olunan istinadlardır. Sahənizdə hansının tətbiq olunduğunu bilin.\n\nDetektorunuzun siqnal qiymətləri sahə prosedurunda yazılmalıdır."
+  },
+  {
+   "id": "law-local",
+   "layout": "statement",
+   "title": "Yerli qanun və sifarişçinin H2S standartı birincidir",
+   "sub": "Milli təsir hədlərini, sifarişçinin H2S prosedurunu, detektor siqnal qiymətlərini və sahənin fövqəladə planını yoxlayın. Fərqlənəndə ən sərtini tətbiq edin. [Ölkənizə aid istinadları əlavə edin]",
+   "notes": "Milli hədlər və sifarişçi standartı birincidir. Siqnal qiymətlərinizi qeyd edin; onlar qanuni hədlərdən aşağı ola bilər."
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Toplayıcı yanındakı lax yumurta qoxusu bir neçə dəqiqədən sonra itib. Sahə indi təhlükəsizdirmi?",
+   "a": "Xeyr. H2S qoxu hissini tez korlaşdırır. Konsentrasiya arta bilər. Çıxın və qaz detektoru ilə yoxlayın.",
+   "notes": "Xeyr. Səviyyə artarkən burun işləməyi dayandırmış ola bilər. Çıxın və detektorla yoxlayın."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Sağlamlıq təsirləri və təsir hədləri",
+   "num": "02",
+   "notes": "Bu hissə qazın bədənə nə etdiyini və hədd rəqəmlərinin nə demək olduğunu izah edir."
+  },
+  {
+   "id": "how",
+   "layout": "cards",
+   "title": "H2S bədənə necə zərər verir",
+   "cards": [
+    [
+     "Gözlər",
+     "Qıcıqlanma, \"qaz gözü\" konyunktiviti, ağrı, yaşarma, işığa həssaslıq"
+    ],
+    [
+     "Tənəffüs sistemi",
+     "Qıcıqlanma, öskürək; yüksək səviyyədə ağciyərdə maye"
+    ],
+    [
+     "Sinir sistemi",
+     "Baş ağrısı, başgicəllənmə, əsəbilik; yüksək səviyyədə yıxılma və nəfəsin dayanması"
+    ],
+    [
+     "Maye H2S",
+     "Mayeləşdirilmiş qazla təmas donma zədəsinə səbəb ola bilər"
+    ]
+   ],
+   "notes": "Aşağı səviyyələr göz və tənəffüsü qıcıqlandırır. Yüksək səviyyələr bədənin oksigendən istifadəsini dayandırır və beyinə təsir edir.\n\nƏvvəlcə simptomlar yüngül görünə bilər; turş sahədə işdən sonra baş ağrısı bildirilməlidir."
+  },
+  {
+   "id": "effects",
+   "layout": "table",
+   "title": "Konsentrasiyaya görə təsirlər — OSHA",
+   "head": [
+    "Konsentrasiya (ppm)",
+    "Təsir"
+   ],
+   "rows": [
+    [
+     "0.01 – 1.5",
+     "Qoxu həddi"
+    ],
+    [
+     "2 – 5",
+     "Uzun təsir: ürəkbulanma, yaşarma, baş ağrısı"
+    ],
+    [
+     "20",
+     "Yorğunluq, baş ağrısı, başgicəllənmə, zəif yaddaş mümkündür"
+    ],
+    [
+     "50 – 100",
+     "1 saatdan sonra göz və tənəffüs qıcıqlanması"
+    ],
+    [
+     "100",
+     "Öskürək, göz qıcıqlanması, 2–15 dəqiqədə qoxu itkisi"
+    ],
+    [
+     "500 – 700",
+     "Səndirləmə, 5 dəqiqədə yıxılma"
+    ],
+    [
+     "700 – 1,000",
+     "1–2 nəfəsdə yıxılma; dəqiqələr ərzində ölüm"
+    ]
+   ],
+   "notes": "Cədvəli yuxarıdan aşağı oxuyun: simptomlar qoxu və qıcıqlanmadan yıxılma və ölümə doğru gedir. Rəqəmlər təxminidir; onları ehtiyat kimi istifadə etməyin.\n\nTəsirlər adamdan adama və yükə görə fərqlənir; ağır iş sürətli nəfəs və böyük doza deməkdir."
+  },
+  {
+   "id": "speed",
+   "layout": "bullets",
+   "title": "Konsentrasiya nə qədər yüksəkdirsə, təsir o qədər sürətlidir",
+   "items": [
+    "Aşağı səviyyə: saatlar ərzində qıcıqlanma və baş ağrısı",
+    "Təxminən 100 ppm: qoxu itir; həyat üçün dərhal təhlükəli",
+    "Yüzlərlə ppm: dəqiqələr ərzində yıxılma",
+    "Yıxılma çox vaxt düşmə və əlavə zədələrə səbəb olur",
+    "1000 ppm-dən yuxarı: tək nəfəsdən sonra yıxılma (HSE)"
+   ],
+   "notes": "Qaz nə qədər güclüdürsə, reaksiya vaxtı bir o qədər azdır. Yıxılma sonrası düşmə əlavə zədə gətirir.\n\nAdam nəyin səhv olduğunu başa düşməzdən əvvəl yıxıla bilər.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"120\" y=\"480\" width=\"120\" height=\"66\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"120\" y=\"408\" width=\"120\" height=\"66\" rx=\"8\" fill=\"#8FC15A\"/><rect x=\"120\" y=\"336\" width=\"120\" height=\"66\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"120\" y=\"264\" width=\"120\" height=\"66\" rx=\"8\" fill=\"#F28C28\"/><rect x=\"120\" y=\"192\" width=\"120\" height=\"66\" rx=\"8\" fill=\"#D64545\"/><rect x=\"120\" y=\"120\" width=\"120\" height=\"66\" rx=\"8\" fill=\"#8E1F1F\"/><path d=\"M280 500 V90\" stroke=\"#0E2F56\" stroke-width=\"10\"/><path d=\"M262 116 l18 -30 l18 30\" fill=\"#0E2F56\"/><g transform=\"translate(430,540) scale(0.9)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"rotate(-70 470 300)\"><g transform=\"translate(470,300) scale(0.7)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></g><rect x=\"360\" y=\"545\" width=\"200\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/></svg>"
+  },
+  {
+   "id": "terms",
+   "layout": "cards",
+   "title": "Təsir həddi terminləri",
+   "cards": [
+    [
+     "TWA",
+     "İş günü üzrə vaxt orta qiyməti, adətən 8 saat"
+    ],
+    [
+     "STEL",
+     "Qısamüddətli hədd, adətən 15 dəqiqə üzrə orta"
+    ],
+    [
+     "Tavan (Ceiling)",
+     "Heç vaxt aşılmamalı olan səviyyə"
+    ],
+    [
+     "IDLH",
+     "Həyat və sağlamlıq üçün dərhal təhlükəli — H2S üçün 100 ppm (NIOSH)"
+    ]
+   ],
+   "notes": "Vaxt orta qiyməti bütün növbəni, qısamüddətli hədd dəqiqələri əhatə edir, tavan heç vaxt aşılmır, IDLH isə qaçışın təhlükədə olduğunu bildirir.\n\nNümunə: qısa pik səkkiz saatlıq orta daxilində qala, amma qısamüddətli həddi aşa bilər."
+  },
+  {
+   "id": "limits",
+   "layout": "table",
+   "title": "H2S üçün təsir hədləri",
+   "head": [
+    "Qurum",
+    "Hədd"
+   ],
+   "rows": [
+    [
+     "OSHA PEL, ümumi sənaye",
+     "20 ppm tavan; 10 dəqiqəyə qədər bir dəfə 50 ppm pik"
+    ],
+    [
+     "OSHA PEL, tikinti",
+     "10 ppm TWA"
+    ],
+    [
+     "NIOSH REL",
+     "10 ppm tavan (10 dəqiqə)"
+    ],
+    [
+     "ACGIH TLV",
+     "1 ppm TWA; 5 ppm STEL"
+    ],
+    [
+     "UK WEL",
+     "8 saat üçün 5 ppm TWA; 15 dəqiqə üçün 10 ppm STEL"
+    ],
+    [
+     "NIOSH IDLH",
+     "100 ppm"
+    ]
+   ],
+   "notes": "Təşkilatlar müxtəlif məqsədlər üçün fərqli rəqəmlər təyin edir. Nə qədər uzaq olduqlarına diqqət edin.\n\nİki hədd tətbiq olunursa, aşağısı təhlükəsiz bələdçidir."
+  },
+  {
+   "id": "which",
+   "layout": "statement",
+   "title": "Hədlər fərqlənir — sizə aid ən sərtinə əməl edin",
+   "sub": "Qanuni həddi milli qanun təyin edir. Bir çox neft-qaz sifarişçisi aşağı qiymət götürüb detektor siqnalını ondan aşağı qurur. Sahənizin siqnal səviyyələrini və hər birinin mənasını bilin.",
+   "notes": "Sizə aid ən sərtini tətbiq edin və siqnalınızın nə demək olduğunu bilin: xəbərdarlıq, çıxmaq və ya təxliyə."
+  },
+  {
+   "id": "symptoms",
+   "layout": "bullets",
+   "title": "Xəbərdaredici əlamətlər — görsəniz dayanıb çıxın",
+   "items": [
+    "Göz qıcıqlanması, yaşarma və ya yanma",
+    "Öskürək, boğaz ağrısı və ya çətin nəfəsalma",
+    "Baş ağrısı, başgicəllənmə, ürəkbulanma və ya çaşqınlıq",
+    "Həmkarın səndirləməsi, çaşması və ya yıxılması",
+    "Hər hansı detektor siqnalı — özünüzü yaxşı hiss etsəniz də"
+   ],
+   "notes": "Əmin olmağı gözləməyin. Bu əlamətlərdən biri və ya hər siqnal dayanıb çıxmaq deməkdir.\n\nBir-birinizə göz qoyun: təsirlənən adam öz çaşqınlığını hiss etməyə bilər."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "NIOSH H2S-in hansı konsentrasiyasını həyat və sağlamlıq üçün dərhal təhlükəli sayır?",
+   "a": "100 ppm. Bu səviyyədə qoxu hissi də dəqiqələr ərzində itir, ona görə yeganə xəbərdarlıq cihazlardır.",
+   "notes": "100 ppm. Bu səviyyədə qoxu da tez itir, yalnız cihazlar xəbərdar edir."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Aşkarlama və qaz monitorinqi",
+   "num": "03",
+   "notes": "Burnunuzun edə bilmədiyini cihazlar edir. Bu hissə hansını və necə istifadə etməyi izah edir."
+  },
+  {
+   "id": "detect",
+   "layout": "statement",
+   "title": "H2S-i cihazlarla aşkar edin — heç vaxt qoxu ilə yox",
+   "sub": "H2S ola biləcək sahəyə girməzdən əvvəl havanı kənardan yoxlayın, sonra adamlar orada işləyərkən fasiləsiz izləyin.",
+   "notes": "Girməzdən əvvəl yoxlayın və monitorinqi davam etdirin, çünki iş zamanı şərait dəyişir.\n\nTest nəticəsi yalnız götürüldüyü anı və yeri təsvir edir."
+  },
+  {
+   "id": "types",
+   "layout": "cards",
+   "title": "Aşkarlama avadanlığının növləri",
+   "cards": [
+    [
+     "Birbaşa göstərən monitorlar",
+     "Konsentrasiyanı göstərir və təyin edilmiş həddə siqnal verir; taxılan və ya əldə tutulan"
+    ],
+    [
+     "Yalnız siqnal verən monitorlar",
+     "Göstəricisiz xəbərdarlıq edən fərdi cihazlar"
+    ],
+    [
+     "Detektor borular",
+     "Nöqtəvi yoxlama üçün nasosla istifadə olunan rəng dəyişən borular"
+    ],
+    [
+     "Stasionar sistemlər",
+     "Mayak, siren və idarəetmə otağı ilə bağlı stasionar detektorlar"
+    ]
+   ],
+   "notes": "Fərdi və əl monitorları konsentrasiyanı göstərir, borular nöqtəvi yoxlama, stasionar sistemlər sahəni qoruyur. Hər birinin öz işi var.\n\nBorular və monitorlar düzgün diapazon tələb edir; şkaladan kənar göstərici çıxmaq deməkdir."
+  },
+  {
+   "id": "personal",
+   "layout": "bullets",
+   "title": "Fərdi H2S monitorları",
+   "items": [
+    "Onu nəfəs zonanızda, işlək vəziyyətdə, bütün növbə daşıyın",
+    "İstehsalçı və sahənin tələb etdiyi kimi bump test və kalibrləmə aparın",
+    "Cihazınızdakı siqnal səviyyələrini bilin",
+    "Siqnalı heç vaxt örtməyin, söndürməyin və ya görməzlikdən gəlməyin",
+    "Siqnalda: işi dayandırıb öyrədildiyi kimi çıxın"
+   ],
+   "notes": "Onu üzünüzün yaxınlığında, işlək taxın. Sensorun reaksiya verdiyini bilmək üçün bump test aparın. Siqnal heç vaxt görməzlikdən gəlinmir və susdurulmur.\n\nCibdə və ya gödəkçə altında monitor gec göstərir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"200\" y=\"120\" width=\"200\" height=\"320\" rx=\"36\" fill=\"#F5A623\"/><rect x=\"230\" y=\"160\" width=\"140\" height=\"110\" rx=\"12\" fill=\"#081B33\"/><rect x=\"250\" y=\"190\" width=\"100\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"250\" y=\"220\" width=\"70\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><circle cx=\"300\" cy=\"330\" r=\"34\" fill=\"#0E2F56\"/><circle cx=\"300\" cy=\"330\" r=\"14\" fill=\"#9AA9B8\"/><rect x=\"220\" y=\"100\" width=\"160\" height=\"30\" rx=\"12\" fill=\"#D64545\"/><path d=\"M300 70 l-40 -40\" stroke=\"#D64545\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M300 70 l-20 -40\" stroke=\"#D64545\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M300 70 l20 -40\" stroke=\"#D64545\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M300 70 l40 -40\" stroke=\"#D64545\" stroke-width=\"8\" stroke-linecap=\"round\"/><rect x=\"270\" y=\"440\" width=\"60\" height=\"70\" rx=\"10\" fill=\"#9AA9B8\"/></svg>"
+  },
+  {
+   "id": "fixed",
+   "layout": "bullets",
+   "title": "Stasionar detektorlar, siqnallar və külək göstəriciləri",
+   "items": [
+    "Hər mayak rəngi və siren tonunun mənasını öyrənin",
+    "Stasionar detektorlar qazın sıza və ya toplana biləcəyi yerlərə qoyulur",
+    "Külək kisələri qaçış üçün küləyin istiqamətini göstərir",
+    "Nasaz və ya bloklanmış detektorları dərhal bildirin"
+   ],
+   "notes": "Sahənizdəki rəng və tonları lazım olmazdan əvvəl öyrənin. Gələndə külək kisələrinə baxın.\n\nStasionar detektorlar yalnız seçilmiş nöqtələri əhatə edir; fərdi monitor olduğunuz yeri.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"120\" y=\"140\" width=\"16\" height=\"400\" fill=\"#9AA9B8\"/><rect x=\"96\" y=\"120\" width=\"64\" height=\"40\" rx=\"8\" fill=\"#D64545\"/><circle cx=\"128\" cy=\"140\" r=\"12\" fill=\"#F5A623\"/><path d=\"M128 110 l-30 -36\" stroke=\"#F5A623\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M128 110 l0 -36\" stroke=\"#F5A623\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M128 110 l30 -36\" stroke=\"#F5A623\" stroke-width=\"6\" stroke-linecap=\"round\"/><rect x=\"136\" y=\"430\" width=\"50\" height=\"40\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"146\" y=\"470\" width=\"30\" height=\"16\" rx=\"4\" fill=\"#081B33\"/><path d=\"M260 540 V260 H460 V540\" stroke=\"#0E2F56\" stroke-width=\"16\" fill=\"none\"/><rect x=\"420\" y=\"300\" width=\"80\" height=\"60\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"520\" y=\"90\" width=\"10\" height=\"450\" fill=\"#9AA9B8\"/><path d=\"M530 96 L590 110 L590 136 L530 150 Z\" fill=\"#F28C28\"/><path d=\"M552 101 V145 M572 106 V140\" stroke=\"#FFFFFF\" stroke-width=\"6\"/></svg>"
+  },
+  {
+   "id": "right-sensor",
+   "layout": "cards",
+   "title": "Düzgün sensoru düzgün yerdə istifadə edin",
+   "cards": [
+    [
+     "Xüsusi H2S sensorları",
+     "HSE: axında 500 ppm-dən çox H2S olduqda xüsusi H2S aşkarlaması lazımdır"
+    ],
+    [
+     "Karbohidrogen detektorları",
+     "Alışan qazı aşkarlayır; H2S tapmaq üçün təkcə onlara güvənməyin"
+    ],
+    [
+     "Alçaq nöqtələri yoxlayın",
+     "H2S havadan ağırdır — aşağı səviyyədə və çuxurlarda yoxlayın"
+    ],
+    [
+     "İxtisaslı test aparan",
+     "OSHA: monitorinq ixtisaslı şəxs tərəfindən aparılmalıdır"
+    ]
+   ],
+   "notes": "Alışan qaz detektoru zərərli səviyyədə H2S barədə xəbərdarlıq etməyə bilər. H2S sensoru istifadə edib alçaq yerləri yoxlayın.\n\nCihazın etiketindən hansı qazları real ölçdüyünə baxın."
+  },
+  {
+   "id": "test-entry",
+   "layout": "steps",
+   "title": "İşdən və ya girişdən əvvəl qaz testi",
+   "steps": [
+    [
+     "Kənardan",
+     "Kimsə sahəyə və ya məkana girməzdən əvvəl test edin"
+    ],
+    [
+     "Düzgün ardıcıllıq",
+     "Qapalı məkanlarda: oksigen, sonra alışan, sonra zəhərli"
+    ],
+    [
+     "Bütün səviyyələr",
+     "Yuxarı, orta və aşağı; daxili hissələrin arxası"
+    ],
+    [
+     "Qeyd edin və izləyin",
+     "Nəticələri yazın; iş zamanı fasiləsiz izləyin"
+    ]
+   ],
+   "notes": "Kənardan, bütün hündürlüklərdə test edin, qiymətləri yazın və izləməyə davam edin. Təmiz nəticə yalnız həmin an üçün keçərlidir.\n\nSadəcə \"təhlükəsiz\" yox, qiymətləri yazın."
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Fərdi monitorunuz siqnal verir, amma heç nə hiss etmirsiniz. Nə edirsiniz?",
+   "a": "Monitora güvənin. İşi dayandırın, başqalarını xəbərdar edin və öyrədildiyi kimi çıxın. Qoxunun olmaması heç nəyi sübut etmir.",
+   "notes": "Monitora güvənin. Çıxın, başqalarını xəbərdar edin və bildirin."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — H2S sahələrində tədbirlər və təhlükəsiz iş",
+   "num": "04",
+   "notes": "Tədbirlər qazı sistemin içində saxlayır. Tənəffüsün qorunması son təbəqədir."
+  },
+  {
+   "id": "hierarchy",
+   "layout": "steps",
+   "title": "H2S təsirinə nəzarət",
+   "steps": [
+    [
+     "Qaçınmaq",
+     "H2S sistemləri lazım olmayanda açılmasın deyə işi planlaşdırın"
+    ],
+    [
+     "Təcrid etmək",
+     "Açmazdan əvvəl müsbət ayırma, boşaltma və üfləmə"
+    ],
+    [
+     "Havalandırmaq",
+     "Mühəndis tədbirləri qazı iş sahəsindən çıxarır"
+    ],
+    [
+     "İzləmək",
+     "İş davam edərkən fasiləsiz aşkarlama"
+    ],
+    [
+     "Qorumaq",
+     "Konsentrasiyaya uyğun tənəffüs mühafizəsi"
+    ]
+   ],
+   "notes": "Lazım olmayanı açmayın. Açmalısınızsa, ayırın, boşaldın, üfləyin, havalandırın, izləyin və sonra qorunun.\n\nTəsiri aradan qaldırmaq üçün ən yaxşı vaxt xətt açılmazdan əvvəl, layihə və planlaşdırmadadır."
+  },
+  {
+   "id": "permit",
+   "layout": "bullets",
+   "title": "H2S işi üçün icazə və ayırma",
+   "items": [
+    "H2S sistemlərində yalnız etibarlı iş icazəsi ilə işləyin",
+    "Açılacaq dəqiq flans, klapan və ya aparatı müsbət müəyyən edin",
+    "Ayırın, boşaldın, üfləyin; açmazdan əvvəl sıfır enerjini yoxlayın",
+    "Tələb olunarsa qaz testi aparın və xətt açılışında operator olsun",
+    "İcazədəki hər saxlama nöqtəsində götürülənə qədər dayanın"
+   ],
+   "notes": "İcazə dəqiq hansı flans və ya klapanı, yoxlanılmış ayırmanı və saxlama nöqtələrini göstərməlidir. Qeyri-müəyyən icazə təhlükəlidir.\n\nBolta toxunmazdan əvvəl flansdakı etiketi icazə ilə tutuşdurun.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"150\" y=\"70\" width=\"300\" height=\"440\" rx=\"20\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"230\" y=\"50\" width=\"140\" height=\"50\" rx=\"12\" fill=\"#0E2F56\"/><rect x=\"190\" y=\"150\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M198 167 l9 9 l17 -19\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\"/><rect x=\"240\" y=\"158\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"216\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M198 233 l9 9 l17 -19\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\"/><rect x=\"240\" y=\"224\" width=\"130\" height=\"16\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"282\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"203\" y=\"290\" width=\"8\" height=\"18\" fill=\"#FFFFFF\"/><rect x=\"240\" y=\"290\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"348\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M198 365 l9 9 l17 -19\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\"/><rect x=\"240\" y=\"356\" width=\"130\" height=\"16\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"414\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M198 431 l9 9 l17 -19\" stroke=\"#FFFFFF\" stroke-width=\"6\" fill=\"none\"/><rect x=\"240\" y=\"422\" width=\"170\" height=\"16\" rx=\"8\" fill=\"#C9D3DE\"/><g transform=\"translate(470,420) scale(0.8)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g></svg>"
+  },
+  {
+   "id": "ventilation",
+   "layout": "cards",
+   "title": "H2S üçün havalandırma",
+   "cards": [
+    [
+     "Qığılcımsız",
+     "Ventilyator və sorucu sistemlər alışan qazı yandırmamalıdır"
+    ],
+    [
+     "Partlayışdan mühafizəli",
+     "Partlayış təhlükəli mühitə uyğun, torpaqlanmış avadanlıq"
+    ],
+    [
+     "Korroziyaya davamlı",
+     "H2S bir çox materiala hücum edir; sistemlər ayrı saxlanılır"
+    ],
+    [
+     "Fasiləsiz",
+     "Qapalı məkanlarda havalandırma fasiləsiz işləyir"
+    ]
+   ],
+   "notes": "Ventilyatorlar qazı uzaqlaşdırır, amma onu yandırmamalıdır. Qapalı məkanlarda daim işləyir.\n\nQazın hara getdiyini düşünün: onu başqa adamların üstünə üfürməyin."
+  },
+  {
+   "id": "confined",
+   "layout": "bullets",
+   "title": "H2S ola biləcək qapalı məkanlar",
+   "items": [
+    "İcazə tələb edən qapalı məkan proseduruna əməl edin",
+    "Girməzdən əvvəl kənardan test edin, sonra fasiləsiz izləyin",
+    "Kənarda içəridəkilərlə əlaqədə olan təlimli müşahidəçi",
+    "Girişdən əvvəl xilasetmə proseduru, adamlar və SCBA hazır"
+   ],
+   "notes": "H2S ola biləcək rezervuar tam qapalı məkan sistemi, o cümlədən müşahidəçi və hazır xilasetmə tələb edir.\n\nİçəridə qarışdırılan lil səviyyəni tez artıra bilər, ona görə monitorinq davam edir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"220\" width=\"320\" height=\"320\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"260\" y=\"240\" width=\"280\" height=\"280\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><ellipse cx=\"400\" cy=\"220\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><g transform=\"translate(150,540) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"186\" y=\"380\" width=\"40\" height=\"64\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"194\" y=\"390\" width=\"24\" height=\"18\" rx=\"3\" fill=\"#081B33\"/><path d=\"M206 380 C220 300 330 200 400 240 V420\" stroke=\"#081B33\" stroke-width=\"5\" fill=\"none\"/><circle cx=\"400\" cy=\"430\" r=\"10\" fill=\"#D64545\"/></svg>"
+  },
+  {
+   "id": "rpe",
+   "layout": "table",
+   "title": "Tənəffüs mühafizəsi — H2S üçün OSHA təlimatı",
+   "head": [
+    "Vəziyyət",
+    "Respirator"
+   ],
+   "rows": [
+    [
+     "100 ppm-dən aşağı",
+     "H2S patronlu hava təmizləyən respiratorlar"
+    ],
+    [
+     "Göz mühafizəsi lazımdır",
+     "Tam üz maskalı hava təmizləyən respirator"
+    ],
+    [
+     "100 ppm və yuxarı (IDLH)",
+     "Tam üz maskalı təzyiqli SCBA, ən azı 30 dəq"
+    ],
+    [
+     "IDLH-də alternativ",
+     "Köməkçi SCBA ilə təzyiqli hava xətti"
+    ],
+    [
+     "Qaçış",
+     "Qaçış tipli SCBA və ya tam üz qaz maskası (NIOSH)"
+    ]
+   ],
+   "notes": "Konsentrasiya nə qədər yüksəkdirsə, mühafizə bir o qədər güclü olmalıdır. Patronlu maskalar 100 ppm və yuxarı və ya naməlum səviyyə üçün deyil.\n\nSaqqal üz kipləşməsini pozur; oturma sınağı lazımdır."
+  },
+  {
+   "id": "scba",
+   "layout": "bullets",
+   "title": "Tənəffüs aparatı: yalnız təlim keçmisinizsə",
+   "items": [
+    "Yalnız öyrəndiyiniz və sizə uyğunlaşdırılan növü istifadə edin",
+    "İstifadədən əvvəl dəsti öyrədildiyi kimi yoxlayın",
+    "Qaçış dəstləri iş üçün yox, qaçış üçündür",
+    "Real avadanlıqla praktik təlim tələb olunur"
+   ],
+   "notes": "Tənəffüs dəsti yalnız onu yoxlayan təlimli və uyğunlaşdırılmış istifadəçini qoruyur. Qaçış dəsti çıxmaq üçündür, işləmək üçün yox.\n\nDəstinizin müddətini bilin və aşağı təzyiq siqnalı təcili olmazdan əvvəl çıxın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(300,540) scale(1.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(300,540) scale(1.6)\"><rect x=\"-36\" y=\"-150\" width=\"16\" height=\"72\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"-14\" y=\"-172\" width=\"28\" height=\"30\" rx=\"10\" fill=\"#081B33\"/><circle cx=\"0\" cy=\"-152\" r=\"8\" fill=\"#9AA9B8\"/><path d=\"M-6 -146 C-20 -120 -40 -120 -30 -150\" stroke=\"#081B33\" stroke-width=\"4\" fill=\"none\"/></g><rect x=\"420\" y=\"330\" width=\"70\" height=\"140\" rx=\"30\" fill=\"#9AA9B8\"/><rect x=\"438\" y=\"310\" width=\"34\" height=\"24\" rx=\"6\" fill=\"#081B33\"/><circle cx=\"455\" cy=\"380\" r=\"18\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"5\"/><path d=\"M455 380 L466 370\" stroke=\"#22B38F\" stroke-width=\"4\"/></svg>"
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "300 ppm H2S ola biləcək xətt açılmalıdır. Patronlu respirator kifayətdirmi?",
+   "a": "Xeyr. 100 ppm və yuxarıda (IDLH) OSHA təlimatı tam üz maskalı təzyiqli SCBA və ya köməkçi SCBA ilə hava xətti tələb edir — xətt də əvvəlcə ayrılıb üflənməlidir.",
+   "notes": "Xeyr. 300 ppm-də patron kifayət deyil. Xətt ayrılıb üflənməli, hava verilən mühafizəni təlimli adamlar istifadə etməlidir."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Siqnallar, qaçış və xilasetmə",
+   "num": "05",
+   "notes": "Siqnal çalındı. İndi saniyələr vacibdir və düzgün hərəkət sadədir."
+  },
+  {
+   "id": "alarm",
+   "layout": "statement",
+   "title": "Siqnal çalanda araşdırmayın — çıxın",
+   "sub": "İşi dayandırın, dərhal edə bilirsinizsə təhlükəsiz hala gətirin, başqalarını xəbərdar edin və buraxılmadan küləyə köndələn və ya qarşı toplanma nöqtəsinə gedin.",
+   "notes": "Sızmanı axtarmayın. Dayanın, xəbərdar edin və gedin.\n\nÇıxarkən razılaşdırılmış siqnalla və səslə xəbərdar edin."
+  },
+  {
+   "id": "escape",
+   "layout": "steps",
+   "title": "Qaçış ardıcıllığı",
+   "steps": [
+    [
+     "Həyəcan",
+     "İşi dayandırın; verilib və öyrədilibsə qaçış dəstini taxın"
+    ],
+    [
+     "Külək",
+     "Külək kisəsinə baxın; küləyə köndələn və ya qarşı gedin"
+    ],
+    [
+     "Alçaq sahələrdən qaçın",
+     "Çuxur, xəndək və alçaq yerlərdən uzaq durun"
+    ],
+    [
+     "Toplanma",
+     "Sayım üçün toplanma nöqtəsinə gedib bildirin"
+    ]
+   ],
+   "notes": "Küləyi yoxlayın, ona köndələn və ya qarşı gedin, alçaq yerlərdən qaçın və heç kimi boş yerə axtarmasınlar deyə toplanmaya bildirin.\n\nBulud toplanma nöqtəsi ilə sizin aranızdadırsa, ehtiyat marşrutu seçin."
+  },
+  {
+   "id": "muster",
+   "layout": "bullets",
+   "title": "Getməzdən əvvəl bilin",
+   "items": [
+    "Külək kisələri haradadır və necə oxunur",
+    "Əsas və ehtiyat toplanma nöqtələri",
+    "Qaçış dəstləri və təhlükəsizlik duşları harada saxlanılır",
+    "Kimə zəng etməli və həyəcanı necə qaldırmalı"
+   ],
+   "notes": "Marşrut və yerləri obyektdəki ilk gündə və sahə dəyişəndə öyrənin.\n\nSayan adama demədən toplanma nöqtəsindən getməyin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"70\" y=\"200\" width=\"70\" height=\"340\" rx=\"10\" fill=\"#9AA9B8\"/><rect x=\"62\" y=\"190\" width=\"86\" height=\"20\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"170\" y=\"300\" width=\"160\" height=\"240\" rx=\"60\" fill=\"#9AA9B8\"/><path d=\"M140 300 H170 M330 400 H420 V540\" stroke=\"#0E2F56\" stroke-width=\"16\" fill=\"none\"/><g transform=\"translate(200,380) scale(0.9)\" opacity=\".55\"><circle cx=\"-60\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><circle cx=\"0\" cy=\"-15\" r=\"65\" fill=\"#B8C94A\"/><circle cx=\"65\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><rect x=\"-110\" y=\"10\" width=\"225\" height=\"50\" rx=\"25\" fill=\"#B8C94A\"/></g><rect x=\"480\" y=\"90\" width=\"10\" height=\"450\" fill=\"#9AA9B8\"/><path d=\"M490 96 L560 104 L560 130 L490 150 Z\" fill=\"#F28C28\"/><path d=\"M512 99 V146 M534 102 V136\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><path d=\"M560 230 H380\" stroke=\"#0E2F56\" stroke-width=\"10\"/><path d=\"M400 210 l-30 20 l30 20\" fill=\"#0E2F56\"/><path d=\"M330 330 C330 420 520 420 520 470\" stroke=\"#22B38F\" stroke-width=\"10\" fill=\"none\" stroke-dasharray=\"20 12\"/><rect x=\"440\" y=\"470\" width=\"120\" height=\"60\" rx=\"8\" fill=\"#22B38F\"/><path d=\"M470 500 l20 18 l34 -36\" stroke=\"#FFFFFF\" stroke-width=\"8\" fill=\"none\"/><g transform=\"translate(395,540) scale(0.65)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "second-victim",
+   "layout": "statement",
+   "title": "İkinci qurban olmayın",
+   "sub": "H2S sahəsində yıxılan həmkarı yalnız təlimli və müsbət təzyiqli tənəffüs aparatı taxmış adamlar xilas etməlidir. Əvvəlcə həyəcan verin.",
+   "notes": "Bir çox qurban kömək etməyə çalışarkən ölür. Həyəcan verin və xilasetməni tənəffüs aparatı olanlara buraxın.\n\nBu qayda real həyatda çətindir, ona görə təlimlərdə məşq edilir."
+  },
+  {
+   "id": "rescue",
+   "layout": "cards",
+   "title": "Təhlükəsiz H2S xilasetməsi",
+   "cards": [
+    [
+     "Həyəcan siqnalı vermək",
+     "Fövqəladə komandanı çağırın; yeri və küləyi deyin"
+    ],
+    [
+     "Xilasediciləri qoruyun",
+     "Müsbət təzyiqli SCBA və təhlükəsizlik ipi; komandada işləyin"
+    ],
+    [
+     "Zərərçəkəni çıxarın",
+     "Onu buraxılmadan küləyə qarşı təmiz havaya aparın"
+    ],
+    [
+     "Təhvil verin",
+     "Təlimli ilk yardımçılar və tibb xidməti öhdəsinə götürür"
+    ]
+   ],
+   "notes": "Təhlükəsiz xilasetmədə komanda, aparat, ip və sonradan tibbi yardım olur. Ən faydalı işiniz çağırmaq və yönəltməkdir.\n\nCavab verənlərə zərərçəkən sayını, yeri, küləyi və qazı deyin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(170,430) scale(1.0)\" opacity=\".5\"><circle cx=\"-60\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><circle cx=\"0\" cy=\"-15\" r=\"65\" fill=\"#B8C94A\"/><circle cx=\"65\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><rect x=\"-110\" y=\"10\" width=\"225\" height=\"50\" rx=\"25\" fill=\"#B8C94A\"/></g><g transform=\"rotate(-80 170 520)\"><g transform=\"translate(170,520) scale(0.8)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></g><g transform=\"translate(390,540) scale(1.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(390,540) scale(1.1)\"><rect x=\"-36\" y=\"-150\" width=\"16\" height=\"72\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"-14\" y=\"-172\" width=\"28\" height=\"30\" rx=\"10\" fill=\"#081B33\"/><circle cx=\"0\" cy=\"-152\" r=\"8\" fill=\"#9AA9B8\"/><path d=\"M-6 -146 C-20 -120 -40 -120 -30 -150\" stroke=\"#081B33\" stroke-width=\"4\" fill=\"none\"/></g><g transform=\"translate(500,540) scale(1.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(500,540) scale(1.1)\"><rect x=\"-36\" y=\"-150\" width=\"16\" height=\"72\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"-14\" y=\"-172\" width=\"28\" height=\"30\" rx=\"10\" fill=\"#081B33\"/><circle cx=\"0\" cy=\"-152\" r=\"8\" fill=\"#9AA9B8\"/><path d=\"M-6 -146 C-20 -120 -40 -120 -30 -150\" stroke=\"#081B33\" stroke-width=\"4\" fill=\"none\"/></g><path d=\"M560 420 C600 470 590 520 560 540\" stroke=\"#F5A623\" stroke-width=\"5\" fill=\"none\"/><path d=\"M260 470 H330\" stroke=\"#D64545\" stroke-width=\"8\"/></svg>"
+  },
+  {
+   "id": "first-aid",
+   "layout": "bullets",
+   "title": "Təsirdən sonra ilk yardım",
+   "items": [
+    "Yalnız təmiz havada, zərərçəkən təhlükəsiz çıxarıldıqdan sonra",
+    "Tənəffüs dəstəyi: lazım olsa, təlimli ilk yardımçı ÜAR-a başlayır",
+    "Göz qıcıqlanması: ilk yardım təlimində öyrədildiyi kimi yuyun",
+    "Maye H2S-dən donma: soyuq zədəsi kimi müalicə edin",
+    "Təsirə məruz qalan hər kəs tibbi qiymətləndirmə alır"
+   ],
+   "notes": "Yalnız təmiz havada müalicə edin. Öyrədildiyi kimi ilk yardım göstərin və hər təsirlənəni tibbi qiymətləndirməyə göndərin.\n\nSizi qaza məruz qoya bilərsə, ağızdan-ağıza nəfəs verməyin; öyrəndiyiniz avadanlıqdan istifadə edin."
+  },
+  {
+   "id": "drills",
+   "layout": "bullets",
+   "title": "Təlimlər və hazırlıq",
+   "items": [
+    "Siqnal, qaçış və toplanmanı müntəzəm məşq edin",
+    "Xilasetmə komandası SCBA və real avadanlıqla məşq edir",
+    "Detektorların, qaçış dəstlərinin və siqnalların işlək olduğunu yoxlayın",
+    "Təlim, dəyişiklik və hadisələrdən sonra planı nəzərdən keçirin"
+   ],
+   "notes": "Məşq düşünmək çətin olanda düzgün hərəkəti avtomatik edir.\n\nHər təlimdən sonra nəyin yavaş və ya aydın olmadığını soruşub düzəldin."
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Sızan klapanın yanında həmkarınız yıxılır. Tənəffüs aparatınız yoxdur. Nə edirsiniz?",
+   "a": "Yaxınlaşmayın. Həyəcan verin, başqalarını xəbərdar edin, küləyə qarşı və ya köndələn çəkilin və SCBA-lı təlimli xilasedici komandanı zərərçəkənə yönəldin.",
+   "notes": "Yaxınlaşmayın. Həyəcan verin, başqalarını xəbərdar edin, küləyə qarşı və ya köndələn qalın və xilasedici komandanı yönəldin."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Real buraxılmadan dərslər və əsas qaydalar",
+   "num": "06",
+   "notes": "Real buraxılma adi zəifliklərin necə birləşdiyini göstərir."
+  },
+  {
+   "id": "pemex",
+   "layout": "bullets",
+   "title": "CSB: PEMEX Deer Park NEZ, Texas, 10 oktyabr 2024",
+   "items": [
+    "Amin qurğusunda texniki xidmət; işçilər səhv flansı açdı",
+    "Düzgün flans təxminən 1,5 m aralıda idi",
+    "Təxminən bir saat ərzində 27 000 funtdan artıq H2S buraxıldı",
+    "İki podratçı işçi öldü; 13 nəfər xəstəxanaya aparıldı",
+    "Yaxın icmalara sığınacaqda qalmaq əmri verildi"
+   ],
+   "notes": "Düzgün olandan bir neçə addım aralıdakı səhv flans açıldı. İki adam öldü. Faktları oxuyub sahənizdə avadanlığın necə müəyyən edildiyini düşünün.\n\nBir səhv flans kifayət etdi. Dəqiq müəyyənləşdirmə bir neçə dəqiqəlik işdir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"40\" y=\"178\" width=\"520\" height=\"44\" fill=\"#9AA9B8\"/><rect x=\"270\" y=\"150\" width=\"20\" height=\"100\" rx=\"4\" fill=\"#0E2F56\"/><rect x=\"310\" y=\"150\" width=\"20\" height=\"100\" rx=\"4\" fill=\"#0E2F56\"/><rect x=\"262\" y=\"159\" width=\"76\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"262\" y=\"195\" width=\"76\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"262\" y=\"231\" width=\"76\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"380\" y=\"120\" width=\"90\" height=\"46\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"40\" y=\"378\" width=\"520\" height=\"44\" fill=\"#9AA9B8\"/><rect x=\"270\" y=\"350\" width=\"20\" height=\"100\" rx=\"4\" fill=\"#0E2F56\"/><rect x=\"310\" y=\"350\" width=\"20\" height=\"100\" rx=\"4\" fill=\"#0E2F56\"/><rect x=\"262\" y=\"359\" width=\"76\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"262\" y=\"395\" width=\"76\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"262\" y=\"431\" width=\"76\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"380\" y=\"320\" width=\"90\" height=\"46\" rx=\"8\" fill=\"#D64545\"/><path d=\"M405 143 l14 14 l30 -28\" stroke=\"#FFFFFF\" stroke-width=\"8\" fill=\"none\"/><path d=\"M410 328 l30 30 M440 328 l-30 30\" stroke=\"#FFFFFF\" stroke-width=\"8\"/><g transform=\"translate(300,490) scale(0.55)\" opacity=\".55\"><circle cx=\"-60\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><circle cx=\"0\" cy=\"-15\" r=\"65\" fill=\"#B8C94A\"/><circle cx=\"65\" cy=\"10\" r=\"50\" fill=\"#B8C94A\"/><rect x=\"-110\" y=\"10\" width=\"225\" height=\"50\" rx=\"25\" fill=\"#B8C94A\"/></g></svg>"
+  },
+  {
+   "id": "issues",
+   "layout": "cards",
+   "title": "CSB-nin tapdığı təhlükəsizlik problemləri",
+   "cards": [
+    [
+     "Avadanlığın müəyyən edilməsi",
+     "Açılacaq düzgün flansı dəqiq müəyyən etməyin səmərəli üsulu yox idi"
+    ],
+    [
+     "İcazə verilməsi",
+     "Geniş bir icazə aydın saxlama nöqtəsi olmadan bir neçə işi əhatə edirdi"
+    ],
+    [
+     "Podratçıların idarə edilməsi",
+     "İşləyən H2S qurğusuna köçürülən işçilərə risklər deyilməmişdi"
+    ],
+    [
+     "İşin aparılması",
+     "Yazılı prosedurlarla real təcrübə arasında boşluq"
+    ]
+   ],
+   "notes": "Qeyri-müəyyən identifikasiya, geniş icazə, xəbərsiz podratçılar və praktikaya uyğun olmayan prosedurlar. Hər biri bu gün yoxlanıla bilər.\n\nBu həftə öz sahənizə həmin dörd sualı verin."
+  },
+  {
+   "id": "lessons",
+   "layout": "bullets",
+   "title": "Obyektlərimizdə nə tətbiq edirik",
+   "items": [
+    "İşdən əvvəl açılacaq dəqiq avadanlığı işarələyib etiketləyin",
+    "İcazəyə saxlama nöqtələri daxil edin; götürülənə qədər dayanın",
+    "Hər köçürülən və ya yeni işçiyə H2S təhlükələri barədə təlimat verin",
+    "Prosedurları praktikaya uyğunlaşdırın və onlara əməl edin",
+    "Əksi sübut olunana qədər H2S xidmətindəki hər xətti canlı sayın"
+   ],
+   "notes": "Bu tədbirlər sadədir: etiket, saxlama, təlimat, prosedurun praktikaya uyğunlaşdırılması və xətti canlı saymaq.\n\nSaxlama nöqtəsi növbəti addımdan əvvəl adamın yoxlayıb imzalaması deməkdir."
+  },
+  {
+   "id": "roles",
+   "layout": "cards",
+   "title": "H2S sahəsində kim nə edir",
+   "cards": [
+    [
+     "Hər işçi",
+     "Monitor taxır, siqnalları, qaçış yollarını və toplanma nöqtələrini bilir"
+    ],
+    [
+     "İş rəhbəri",
+     "İşdən əvvəl icazəni, ayırmanı, qaz testlərini və təlimatları yoxlayır"
+    ],
+    [
+     "Qaz testçisi",
+     "Atmosferi test edib qeyd edən ixtisaslı şəxs"
+    ],
+    [
+     "Xilasetmə komandası",
+     "Təlimli və müsbət təzyiqli SCBA ilə təchiz olunmuş"
+    ]
+   ],
+   "notes": "Hər kəsin rolu var — monitor taxmaqdan işi dayandırmağa qədər.\n\nZiyarətçi də daxildir: girməzdən əvvəl ona siqnal və toplanma barədə təlimat verin."
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "İki flans eyni görünür və heç biri etiketlənməyib. İcazədə \"amin xəttindəki flansı açın\" yazılıb. Nə edirsiniz?",
+   "a": "Dayanın. Operator düzgün flansı dəqiq müəyyən edib etiketləsin, ayırmanı və qaz testini təsdiq etsin, sonra davam edin.",
+   "notes": "Düzgün flans müəyyən edilib etiketlənənə, ayırma və test təsdiqlənənə qədər dayanın. Təxmin variant deyil."
+  },
+  {
+   "id": "deep-1",
+   "title": "H2S niyə belə amansızdır",
+   "notes": "Qaz xəbərdarlığı götürür, aşağı çökür, tez təsir edir və lildə gizlənir.",
+   "layout": "cards",
+   "cards": [
+    [
+     "O, qoxu hissini öldürür",
+     "Xəbərdaredici qoxu qaz təhlükəli olanda yox olur."
+    ],
+    [
+     "Aşağıya çökür",
+     "Yuxarıdakı hava təmiz görünəndə çuxur, drenaj və sədlər qaz saxlaya bilər."
+    ],
+    [
+     "Tez təsir edir",
+     "Yüksək səviyyələr adam çıxmağa qərar verməzdən əvvəl yıxa bilər."
+    ],
+    [
+     "Qalıqda gizlənir",
+     "Lil, ərp və turş su qarışdırılanda qaz buraxır."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: drenaj çuxuru (şərti)",
+   "notes": "Bu şərti işçi nəfəs aldığı alçaq nöqtəni yoxlamamışdı. Başınızın olacağı yeri yoxlayın.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "İşçi drenajı təmizləmək üçün diz çökür; monitor siqnal verir"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Alçaq nöqtə əvvəlcədən yoxlanılmayıb"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Dərhal küləyə qarşı çıxın, həyəcan verin"
+    ],
+    [
+     "Dərs",
+     "Yalnız durduğunuz yeri yox, nəfəs alacağınız yeri yoxlayın"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: ikinci adam (şərti)",
+   "notes": "Köməkçi içəri qaçmaq istəyir. Dayandırın, həyəcan verin və təchiz olunmuş adamları gözləyin.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Nümunə nöqtəsinin yanında həmkar yıxılır"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Köməkçi tənəffüs aparatsız içəri qaçmaq istəyir"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Həyəcan verin, kənarda qalın, yalnız avadanlıq və təlimlə xilas edin"
+    ],
+    [
+     "Dərs",
+     "Bir zərərçəkən iki olmamalıdır"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: işdən əvvəl H2S təlimatı",
+   "notes": "Təlimat monitor, külək, qaçış, xilasetmə və dayanma qaydasını əhatə edir. Onu hər işdə keçirin.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "İzləmək",
+     "Fərdi monitor bu gün bump testdən keçib"
+    ],
+    [
+     "Külək",
+     "Şimal-qərbdən, külək kisəsi yoxlanılıb"
+    ],
+    [
+     "Qaçış",
+     "Qərb darvazası, sonra 2-ci toplanma nöqtəsi"
+    ],
+    [
+     "Xilasetmə",
+     "Tənəffüs aparatlı növbətçi cüt"
+    ],
+    [
+     "Dayanma qaydası",
+     "İstənilən siqnal: çıxın, araşdırmayın"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "Cari nəşrlərdən istifadə edin və ən sərt həddi tətbiq edin.",
+   "layout": "bullets",
+   "items": [
+    "Hidrogen sulfid üzrə OSHA məlumatı",
+    "NIOSH Kimyəvi Təhlükələr Cib Bələdçisi",
+    "UK HSE EH40, İş yerində təsir hədləri",
+    "Sifarişçi H2S standartı: ən sərt həddi tətbiq edin"
+   ]
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "H2S üçün qızıl qaydalar",
+   "items": [
+    "Burnunuza heç vaxt güvənməyin",
+    "Monitoru işlək taxın",
+    "Siqnalları və küləyi bilin",
+    "İcazəsiz xətt açılmır",
+    "Dəqiq flans və ya klapanı müəyyən edin",
+    "Əvvəlcə ayırın, üfləyin, qaz testi edin",
+    "Səviyyəyə uyğun respirator",
+    "Siqnalda küləyə köndələn və ya qarşı çıxın",
+    "SCBA olmadan heç vaxt xilas etməyin",
+    "Hər siqnalı və təsiri bildirin"
+   ],
+   "notes": "H2S ola biləcək yerdə işləməzdən əvvəl əzbər bilməli on qayda."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "H2S bir xəbərdarlıq verir — sonra onu geri alır",
+   "sub": "Cihazlarla aşkar edin, sistemdə saxlayın, tənəffüsü qoruyun və qaçışı bilin. Tənəffüs aparatsız heç kim zərərçəkənin ardınca girmir.",
+   "notes": "Cihazlarla aşkar edin, qazı sistemdə saxlayın, tənəffüsü qoruyun və mühafizəsiz xilasetməyə girməyin."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Yekun imtahan",
+   "items": [
+    "Kursun sual bankından təsadüfi seçilmiş 20 sual",
+    "Test: hər sualda bir düzgün cavab",
+    "30 dəqiqə; keçid balı 80% (20-dən 16)",
+    "İki cəhd; ikinci cəhddən əvvəl kursu təkrar edin",
+    "Uğur qazanan namizədlər nömrələnmiş bitirmə sertifikatı alır"
+   ],
+   "notes": "İmtahanda təsadüfi seçilmiş 20 sual, 30 dəqiqə və 80 faiz keçid balı var. İki cəhdiniz var."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik — detektora güvənin",
+   "sub": "20 suallıq yekun imtahana başlamaq üçün İmtahan bölməsini açın.",
+   "notes": "Hazır olduqda \"İmtahan\" bölməsini açın."
+  }
+ ]
+}
