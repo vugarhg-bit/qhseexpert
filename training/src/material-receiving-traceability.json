@@ -22,7 +22,7 @@
    "title": "Material Receiving and Traceability",
    "sub": "How to check materials and certificates on arrival, store them correctly and keep traceability through fabrication",
    "meta": "QHSE Expert · Course QE-MRI-01",
-   "notes": "Welcome the group."
+   "notes": "You study this course on your own. It shows how to check material when it arrives and keep its identity until the finished product. Read the explanation under each slide.\n\nA 20-question exam comes at the end."
   },
   {
    "id": "objectives",
@@ -35,7 +35,7 @@
     "Transfer markings and keep traceability through cutting and fabrication",
     "Handle nonconforming material and build a traceable dossier"
    ],
-   "notes": "Read the objectives aloud and ask what the group already knows."
+   "notes": "After the course you should be able to receive material step by step, read a certificate, mark and store correctly and trace a part back to its heat."
   },
   {
    "id": "agenda",
@@ -83,21 +83,21 @@
      "30 min"
     ]
    ],
-   "notes": ""
+   "notes": "The course follows the material: arrival, documents, physical checks, identification and storage, traceability in fabrication and handling of problems."
   },
   {
    "id": "p1",
    "layout": "divider",
    "title": "Part 1 — Why receiving inspection matters",
    "num": "01",
-   "notes": "Introduce the part."
+   "notes": "Receiving is where mistakes are cheapest to catch. This part explains why."
   },
   {
    "id": "m1",
    "layout": "statement",
    "title": "Wrong material discovered after welding costs many times more than at receiving",
    "sub": "Receiving inspection is the first control point: it stops nonconforming material before value is added.",
-   "notes": "Rework, scrap and customer claims after fabrication are far more costly than a check at the gate."
+   "notes": "A wrong plate rejected at the gate costs a phone call. The same plate found after welding costs cutting, rework, testing and delay."
   },
   {
    "id": "c2",
@@ -121,7 +121,7 @@
      "No damage, corrosion or contamination"
     ]
    ],
-   "notes": "Link to ISO 9001 clause 8.4.2 (verification of external provision) and 8.5.2 (identification and traceability)."
+   "notes": "Receiving answers four questions: is it what we ordered, is it proven, can we identify it and is it undamaged?"
   },
   {
    "id": "s3",
@@ -145,7 +145,7 @@
      "Mark accepted material and move it to stock"
     ]
    ],
-   "notes": "Do not issue material to production until released."
+   "notes": "The steps are prepare, check, decide and release. Preparing means having the order at hand before the truck arrives."
   },
   {
    "id": "b4",
@@ -158,7 +158,7 @@
     "Production: uses only released material",
     "Technical: decides on deviations and concessions"
    ],
-   "notes": "Define who has the authority to release and who can approve a concession."
+   "notes": "Each role has its part. A storekeeper may count and protect, but accepting a certificate needs someone who can read it."
   },
   {
    "id": "b5",
@@ -171,7 +171,7 @@
     "Damaged, corroded or wet material",
     "Mixed stock where grades cannot be told apart"
    ],
-   "notes": "Share any example from the workplace."
+   "notes": "These failures pass unnoticed when receiving means only signing the delivery note."
   },
   {
    "id": "c6",
@@ -195,7 +195,7 @@
      "Documents, marking, testing and delivery"
     ]
    ],
-   "notes": "If requirements are missing in the order, the supplier may deliver something different from what you need."
+   "notes": "Requirements come from several documents. When they differ, ask for a decision instead of choosing the easier one."
   },
   {
    "id": "t7",
@@ -231,7 +231,7 @@
      "Date, place, packing"
     ]
    ],
-   "notes": "Illustration of the headings to include in the order."
+   "notes": "A complete order line is the basis of the check: grade, size, quantity, certificate type and marking."
   },
   {
    "id": "check1",
@@ -239,14 +239,14 @@
    "title": "Knowledge check — Part 1",
    "q": "Why is receiving the cheapest point to stop nonconforming material?",
    "a": "Because no value has been added yet. After cutting and welding, scrap and rework are much more costly.",
-   "notes": ""
+   "notes": "No work has been added yet, so returning the material loses little."
   },
   {
    "id": "p2",
    "layout": "divider",
    "title": "Part 2 — Documents and EN 10204 certificates",
    "num": "02",
-   "notes": "Introduce the part."
+   "notes": "The certificate is the material's passport. This part teaches you to read it."
   },
   {
    "id": "c8",
@@ -270,7 +270,7 @@
      "Declarations, safety data, conformity documents"
     ]
    ],
-   "notes": "Check that documents refer to the order and to the delivered items."
+   "notes": "Each document has a different job. A delivery note says what was shipped; only an inspection document reports test results."
   },
   {
    "id": "t9",
@@ -303,7 +303,7 @@
      "3.1 content plus validation by the purchaser's or an independent inspector"
     ]
    ],
-   "notes": "Source: EN 10204:2004 Metallic products — Types of inspection documents. The purchaser must state the required type in the order."
+   "notes": "EN 10204 defines document types. 2.1 and 2.2 are manufacturer statements based on non-specific inspection. 3.1 and 3.2 report tests on the delivered material.\n\nType 3.2 is also validated by an independent or purchaser's representative."
   },
   {
    "id": "b10",
@@ -316,7 +316,7 @@
     "Types 3.1 and 3.2 come from specific inspection",
     "Choose the type according to the risk and requirement"
    ],
-   "notes": "Structural steel often uses 3.1, but the specification decides."
+   "notes": "Specific means the tested products are the ones you receive or their lot. That is why critical material usually needs 3.1 or 3.2."
   },
   {
    "id": "c11",
@@ -340,7 +340,7 @@
      "Compliance with the order, authorised signature"
     ]
    ],
-   "notes": "Check which values are required by the product standard and order."
+   "notes": "A 3.1 certificate links the manufacturer, the heat number, the chemistry, the mechanical results and a signed statement."
   },
   {
    "id": "b12",
@@ -353,7 +353,7 @@
     "Delivery condition and dimensions are consistent",
     "Signature and stamp of the manufacturer's authorised person"
    ],
-   "notes": "A certificate that does not match the marking is not valid for that material."
+   "notes": "Check line by line. The heat number on the paper must be found on the steel.\n\nCompare values with the limits of the standard, not only with a \"passed\" stamp."
   },
   {
    "id": "c13",
@@ -377,7 +377,7 @@
      "Values required by the standard are absent"
     ]
    ],
-   "notes": "Doubt a certificate?"
+   "notes": "Altered text, mismatched numbers or an untraceable copy are warnings. Do not accept; verify with the source."
   },
   {
    "id": "b14",
@@ -390,7 +390,7 @@
     "Store electronic copies as controlled records",
     "Check that the certificate matches the physical lot"
    ],
-   "notes": "Counterfeit certificates exist. Verification reduces risk."
+   "notes": "Electronic certificates are normal. Make sure you can show where they came from and that they are not changed."
   },
   {
    "id": "check2",
@@ -398,14 +398,14 @@
    "title": "Knowledge check — Part 2",
    "q": "What is the difference between EN 10204 types 3.1 and 3.2?",
    "a": "Both are based on specific inspection. Type 3.2 is also validated by the purchaser's representative or an independent inspector.",
-   "notes": ""
+   "notes": "Both report specific tests. The difference is the second validation in 3.2."
   },
   {
    "id": "p3",
    "layout": "divider",
    "title": "Part 3 — Checking the material",
    "num": "03",
-   "notes": "Introduce the part."
+   "notes": "Documents alone do not prove what is on the truck. This part covers the physical check."
   },
   {
    "id": "s15",
@@ -429,7 +429,7 @@
      "Surface and condition"
     ]
    ],
-   "notes": "Record each step on the receiving report."
+   "notes": "Compare, identify, measure, inspect. Do it before the material disappears into stock."
   },
   {
    "id": "c16",
@@ -453,7 +453,7 @@
      "Number of pieces or mass"
     ]
    ],
-   "notes": "Use calibrated measuring tools and record values."
+   "notes": "Look for correct size, sound surface, readable marking and right count. Laminations or deep pitting may make a plate unusable."
   },
   {
    "id": "b17",
@@ -466,7 +466,7 @@
     "Torch and magnifier for surface inspection",
     "Hardness tester or PMI device where specified"
    ],
-   "notes": "Measuring tools must be within calibration."
+   "notes": "Use suitable, verified tools. A damaged gauge gives false confidence."
   },
   {
    "id": "c18",
@@ -490,7 +490,7 @@
      "Reading, instrument and operator"
     ]
    ],
-   "notes": "PMI is not needed for all carbon steel. It is required when the specification calls for it."
+   "notes": "PMI reads the alloy composition with a handheld instrument. It is used where mixing alloys would be dangerous.\n\nIt does not replace the certificate, and some elements, such as carbon, need a suitable method."
   },
   {
    "id": "b19",
@@ -503,7 +503,7 @@
     "Matching assemblies: bolt, nut and washer from the same system",
     "Condition: no rust, damage or wrong coating"
    ],
-   "notes": "For structural bolting see the bolted connections course."
+   "notes": "Bolts, nuts and washers belong together as specified. Check property class, maker's mark and batch."
   },
   {
    "id": "c20",
@@ -527,7 +527,7 @@
      "Within date where applicable"
     ]
    ],
-   "notes": "Store consumables according to the manufacturer's instructions after receipt."
+   "notes": "Welding consumables must be the type in the welding procedure, sealed and in date."
   },
   {
    "id": "b21",
@@ -540,7 +540,7 @@
     "Store at the temperature given by the manufacturer",
     "Record the batch used on each job"
    ],
-   "notes": "Batch traceability for paint is often required by coating specifications."
+   "notes": "Coatings and chemicals have expiry dates and storage limits. Record batches so that a failure can be traced."
   },
   {
    "id": "check3",
@@ -548,14 +548,14 @@
    "title": "Knowledge check — Part 3",
    "q": "When is PMI normally required?",
    "a": "When the specification calls for it, for example for stainless or alloy steels and critical service, to confirm the composition.",
-   "notes": ""
+   "notes": "PMI is done when the specification or risk calls for it, typically for stainless and alloy steels."
   },
   {
    "id": "p4",
    "layout": "divider",
    "title": "Part 4 — Identification, marking and storage",
    "num": "04",
-   "notes": "Introduce the part."
+   "notes": "Identity is easy to lose and hard to recover. This part shows how to keep it."
   },
   {
    "id": "c22",
@@ -579,7 +579,7 @@
      "Grade identified by a colour system"
     ]
    ],
-   "notes": "Check the specification for allowed methods. Some materials must not be hard-stamped."
+   "notes": "Choose a marking method suited to the material. Some stamps or paints are not allowed on some surfaces or services."
   },
   {
    "id": "b23",
@@ -592,7 +592,7 @@
     "Offcuts keep their identification",
     "Never mark material without authority"
    ],
-   "notes": "A piece without identification should not enter production."
+   "notes": "Every piece must stay connected to its heat. Never mark from memory or guess."
   },
   {
    "id": "s24",
@@ -616,7 +616,7 @@
      "Second person checks the transfer"
     ]
    ],
-   "notes": "Transfer errors are a leading cause of lost traceability."
+   "notes": "The golden moment is before cutting. Write the heat number on each new piece while the original mark is still there."
   },
   {
    "id": "c25",
@@ -640,7 +640,7 @@
      "Layout lets stock be found and moved safely"
     ]
    ],
-   "notes": "Poor storage turns good material into nonconforming material."
+   "notes": "Good storage protects both material and identity. Carbon steel contamination can spoil stainless steel."
   },
   {
    "id": "b26",
@@ -653,7 +653,7 @@
     "Return unused material to storage and record",
     "Keep paints and chemicals in suitable, labelled areas"
    ],
-   "notes": "Do not quote baking or storage figures from memory. Use the data sheet."
+   "notes": "Damp electrodes can cause cracks. Follow the maker's storage and drying instructions."
   },
   {
    "id": "c27",
@@ -677,7 +677,7 @@
      "Segregated and labelled"
     ]
    ],
-   "notes": "Use clear tags or zones and a stock register."
+   "notes": "A visible status tells everyone what may be used. Unmarked means not released."
   },
   {
    "id": "b28",
@@ -690,7 +690,7 @@
     "Return surplus with markings intact",
     "Report damage and loss immediately"
    ],
-   "notes": "Good stock control supports traceability and cost control."
+   "notes": "Issue records show where each heat went. Returned offcuts need their marks intact."
   },
   {
    "id": "check4",
@@ -698,14 +698,14 @@
    "title": "Knowledge check — Part 4",
    "q": "Why must marks be transferred before cutting a plate?",
    "a": "Because the original mark may be cut off. Without transfer, the heat and grade of the pieces can no longer be proved.",
-   "notes": ""
+   "notes": "Cutting can remove the only mark. After that the piece is just unknown steel."
   },
   {
    "id": "p5",
    "layout": "divider",
    "title": "Part 5 — Traceability in fabrication",
    "num": "05",
-   "notes": "Introduce the part."
+   "notes": "Now the identity travels into fabrication."
   },
   {
    "id": "c29",
@@ -729,7 +729,7 @@
      "Find the origin and use of any item"
     ]
    ],
-   "notes": "ISO 9001 clause 8.5.2 requires traceability where it is a requirement."
+   "notes": "Traceability lets you go from a finished part to its certificate and from a heat to all parts made from it."
   },
   {
    "id": "b30",
@@ -742,7 +742,7 @@
     "It is essential for CE marking and quality dossiers",
     "It builds customer confidence"
    ],
-   "notes": "In structural steel work, EN 1090 requires material traceability appropriate to the execution class."
+   "notes": "If a batch turns out defective, traceability limits the problem to the parts concerned instead of the whole project."
   },
   {
    "id": "t31",
@@ -770,7 +770,7 @@
      "Components linked to the as-built record"
     ]
    ],
-   "notes": "The specification, such as execution class, indicates the level required."
+   "notes": "The required level depends on contract and code. Know which applies before work starts, because it cannot be rebuilt later."
   },
   {
    "id": "s32",
@@ -794,7 +794,7 @@
      "As-built records and dossier"
     ]
    ],
-   "notes": "Add records at each step so the chain is complete."
+   "notes": "Each step adds a link: receipt, cutting list, weld records, final dossier."
   },
   {
    "id": "c33",
@@ -818,7 +818,7 @@
      "Reports linked to part and weld IDs"
     ]
    ],
-   "notes": "A weld log that includes consumable batch numbers supports full traceability."
+   "notes": "These records together form the chain. A missing link breaks it."
   },
   {
    "id": "b34",
@@ -831,7 +831,7 @@
     "Certificates not linked to the delivery",
     "Records filled in after the work"
    ],
-   "notes": "Prevent by clear rules, training and periodic checks."
+   "notes": "Breaks happen at handovers: offcuts, issues from store, substitutions. Watch those points."
   },
   {
    "id": "b35",
@@ -844,7 +844,7 @@
     "Check that the grade and values match the drawing",
     "Find the weld records for that part"
    ],
-   "notes": "Do this in internal audits and before customer inspections."
+   "notes": "A spot check takes minutes. Pick a part and try to reach its certificate. Where you stop is your weak point."
   },
   {
    "id": "check5",
@@ -852,14 +852,14 @@
    "title": "Knowledge check — Part 5",
    "q": "A fabricated part has no heat number marking. What does that do to traceability?",
    "a": "The link to the certificate is lost, so material conformity cannot be proved. It must be held until the material is re-identified through an approved method.",
-   "notes": ""
+   "notes": "No mark means no proof. Hold the part and investigate; do not invent a number."
   },
   {
    "id": "p6",
    "layout": "divider",
    "title": "Part 6 — Nonconforming material and records",
    "num": "06",
-   "notes": "Introduce the part."
+   "notes": "When something is wrong, control and records matter most."
   },
   {
    "id": "s36",
@@ -883,7 +883,7 @@
      "Verify action and record"
     ]
    ],
-   "notes": "ISO 9001 clause 8.7 requires control of nonconforming outputs."
+   "notes": "Separate, record, decide, verify. The order protects against accidental use."
   },
   {
    "id": "c37",
@@ -907,7 +907,7 @@
      "Material that cannot be used"
     ]
    ],
-   "notes": "A concession needs authorization by the right people and, where required, by the customer."
+   "notes": "Returning, testing or using with a concession are possible. A concession needs technical authority and often the client."
   },
   {
    "id": "b38",
@@ -920,7 +920,7 @@
     "Records decisions and reasons",
     "Informs the customer where the contract requires"
    ],
-   "notes": "Some companies call it MRB. Keep the decision record in the project file."
+   "notes": "A small review team considers safety, code and customer requirements together and writes down why."
   },
   {
    "id": "c39",
@@ -944,7 +944,7 @@
      "What was used where"
     ]
    ],
-   "notes": "Retain according to contract and law."
+   "notes": "Keep receiving reports, certificates, nonconformities and issue records for as long as contracts and law require."
   },
   {
    "id": "t40",
@@ -980,7 +980,7 @@
      "Conformity statement as required"
     ]
    ],
-   "notes": "Build the dossier during the job, not at the end."
+   "notes": "The dossier lets a customer follow any part. Build it during the job, not at the end."
   },
   {
    "id": "b41",
@@ -993,14 +993,14 @@
     "No separation of rejected material",
     "Storage that damages or mixes materials"
    ],
-   "notes": "Use these as a self-check list."
+   "notes": "Each of these findings can be prevented by a simple routine at the gate and at cutting."
   },
   {
    "id": "m42",
    "layout": "statement",
    "title": "Good materials control is invisible when it works and very costly when it fails",
    "sub": "Check on arrival, identify, store, transfer markings and keep records so that every part tells its story.",
-   "notes": "Close the course."
+   "notes": "Check on arrival, identify, store, transfer marks and record. Then every part can tell its story."
   },
   {
    "id": "check6",
@@ -1008,12 +1008,12 @@
    "title": "Knowledge check — Part 6",
    "q": "Who may approve use-as-is for nonconforming material?",
    "a": "Only the persons with the defined authority, with customer approval where the contract requires it, and the decision must be recorded.",
-   "notes": ""
+   "notes": "Only those with defined authority may accept a deviation, with customer approval where required."
   },
   {
    "id": "deep-1",
    "title": "Why traceability is worth the effort",
-   "notes": "",
+   "notes": "Traceability pays off on the bad day: it finds affected parts and proves the rest are sound.",
    "layout": "cards",
    "cards": [
     [
@@ -1037,7 +1037,7 @@
   {
    "id": "deep-2",
    "title": "Practice case 1: offcut (illustrative)",
-   "notes": "",
+   "notes": "An unmarked offcut looks useful, but nobody can prove its grade. Identify it by test or do not use it.",
    "layout": "table",
    "head": [
     "Point",
@@ -1065,7 +1065,7 @@
   {
    "id": "deep-3",
    "title": "Practice case 2: mixed delivery (illustrative)",
-   "notes": "",
+   "notes": "Three heats on the plates and two certificates: one heat is unproven. Quarantine those plates and ask the supplier.",
    "layout": "table",
    "head": [
     "Point",
@@ -1093,7 +1093,7 @@
   {
    "id": "deep-4",
    "title": "Filled example: receiving record",
-   "notes": "",
+   "notes": "The record shows order, heat match, physical check and status. Anyone can see why the plate was accepted.",
    "layout": "table",
    "head": [
     "Field",
@@ -1125,7 +1125,7 @@
   {
    "id": "deep-5",
    "title": "References and further reading",
-   "notes": "",
+   "notes": "EN 10204 defines certificate types, ISO 9001 the control requirements, EN 10025 steel grades. The project specification comes first.",
    "layout": "bullets",
    "items": [
     "EN 10204, Types of inspection documents",
@@ -1150,21 +1150,21 @@
     "Segregate and record nonconforming material",
     "Build the dossier as you work"
    ],
-   "notes": "Read the rules together."
+   "notes": "Read each rule and picture your own store and workshop."
   },
   {
    "id": "summary",
    "layout": "statement",
    "title": "Materials control protects safety and reputation",
    "sub": "Right material, right certificate, right identification, every time.",
-   "notes": "Close the course and remind the group about the exam."
+   "notes": "Right material, right certificate, right identification, every time."
   },
   {
    "id": "end",
    "layout": "end",
    "title": "Thank you",
    "sub": "Open the Exam tab to take the 20-question test. You need 80% to pass.",
-   "notes": ""
+   "notes": "Open the \"Exam\" tab: 20 questions, 80% to pass."
   }
  ]
 }
