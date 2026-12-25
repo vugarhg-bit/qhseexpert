@@ -22,7 +22,7 @@
    "title": "Hazardous Substances: GHS, SDS and COSHH",
    "sub": "Labels, safety data sheets, exposure limits and controls",
    "meta": "QHSE Expert · Course QE-GHS-01",
-   "notes": "You study this course on your own. It shows how to know a chemical's dangers from its label and safety data sheet and how to protect yourself. Read the explanation under each slide.\n\nA 20-question exam comes at the end.",
+   "notes": "You study this course on your own. It shows how chemicals harm people, how to read labels and safety data sheets and how to control exposure. Read the explanation under each slide.\n\nA 20-question exam comes at the end.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Chemical drums and a gas cylinder with a hazard pictogram\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"120\" y=\"330\" width=\"140\" height=\"210\" rx=\"12\" fill=\"#0E2F56\"/><rect x=\"120\" y=\"393.0\" width=\"140\" height=\"8\" fill=\"#081B33\" opacity=\".5\"/><rect x=\"120\" y=\"466.5\" width=\"140\" height=\"8\" fill=\"#081B33\" opacity=\".5\"/><ellipse cx=\"190.0\" cy=\"330\" rx=\"70.0\" ry=\"12\" fill=\"#9AA9B8\"/><rect x=\"290\" y=\"370\" width=\"120\" height=\"170\" rx=\"12\" fill=\"#22B38F\"/><rect x=\"290\" y=\"421.0\" width=\"120\" height=\"8\" fill=\"#081B33\" opacity=\".5\"/><rect x=\"290\" y=\"480.5\" width=\"120\" height=\"8\" fill=\"#081B33\" opacity=\".5\"/><ellipse cx=\"350.0\" cy=\"370\" rx=\"60.0\" ry=\"12\" fill=\"#9AA9B8\"/><path d=\"M190 384 L236 430 L190 476 L144 430 Z\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M190 402.0 C214.0 426.0 212.4 456.4 190 458.0 C167.6 456.4 166.0 434 183.6 422.8 C185.2 434 193.2 435.6 190 402.0 Z\" fill=\"#081B33\"/><rect x=\"420\" y=\"250\" width=\"70\" height=\"290\" rx=\"10\" fill=\"#9AA9B8\"/><rect x=\"432\" y=\"230\" width=\"46\" height=\"30\" rx=\"6\" fill=\"#081B33\"/><path d=\"M360 70 L470 180 L360 290 L250 180 Z\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"15\" stroke-linejoin=\"round\"/><path d=\"M330 150 L390 150 L405 240 L315 240 Z\" fill=\"#081B33\"/><rect x=\"345\" y=\"120\" width=\"30\" height=\"34\" fill=\"#081B33\"/><path d=\"M322 205 H398\" stroke=\"#FFFFFF\" stroke-width=\"8\"/></svg>"
   },
   {
@@ -37,7 +37,7 @@
     "Apply the hierarchy of control, including LEV and RPE",
     "Store, handle and clean up chemicals and respond to spills safely"
    ],
-   "notes": "After the course you should be able to read labels and data sheets, understand exposure limits and choose controls."
+   "notes": "After the course you should be able to read a label, find what you need in a data sheet, understand exposure limits and choose controls."
   },
   {
    "id": "agenda",
@@ -85,21 +85,21 @@
      "30 min"
     ]
    ],
-   "notes": "The course goes from harm to labels, data sheets, limits, control, storage and emergencies."
+   "notes": "The course goes from how substances harm, to labels and data sheets, limits and assessment, control, then storage, spills, first aid and waste."
   },
   {
    "id": "p1",
    "layout": "divider",
    "title": "Part 1 — Hazardous substances and how they harm",
    "num": "01",
-   "notes": "Start with how chemicals harm."
+   "notes": "Harm from chemicals is often slow and unseen. This part shows how it happens."
   },
   {
    "id": "what",
    "layout": "statement",
    "title": "Hazardous substances: any chemical or agent that can harm health",
    "sub": "It can also harm the environment. It may be a product you buy with a label, or something the work creates: welding fume, silica dust, diesel exhaust, solvent vapour or a gas released from a process.",
-   "notes": "Not only bottled chemicals: dust and fume made by the work count too."
+   "notes": "The dust from cutting stone or the fume from welding is as much a hazardous substance as the liquid in a drum."
   },
   {
    "id": "forms",
@@ -123,7 +123,7 @@
      "H2S, carbon monoxide, nitrogen and other gases from processes, engines and tanks"
     ]
    ],
-   "notes": "The form decides how it reaches you."
+   "notes": "The form decides how it travels. Fine dust and fume stay in the air a long time and reach deep into the lungs."
   },
   {
    "id": "routes",
@@ -147,7 +147,7 @@
      "High-pressure fluids, sharp contaminated objects"
     ]
    ],
-   "notes": "Breathing is the most common route at work; skin and mouth also matter.",
+   "notes": "Breathing is the main route, but skin, mouth and injection matter too. Washing before eating stops a simple route.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Routes of entry: inhalation, ingestion, eye and skin contact\"><circle cx=\"300\" cy=\"190\" r=\"90\" fill=\"#E0A878\"/><rect x=\"200\" y=\"290\" width=\"200\" height=\"250\" rx=\"40\" fill=\"#F28C28\"/><rect x=\"200\" y=\"380\" width=\"200\" height=\"12\" fill=\"#FFFFFF\" opacity=\".85\"/><circle cx=\"268\" cy=\"175\" r=\"10\" fill=\"#081B33\"/><circle cx=\"332\" cy=\"175\" r=\"10\" fill=\"#081B33\"/><path d=\"M290 205 q10 10 20 0\" stroke=\"#081B33\" stroke-width=\"6\" fill=\"none\"/><rect x=\"280\" y=\"232\" width=\"40\" height=\"10\" rx=\"5\" fill=\"#081B33\"/><line x1=\"70\" y1=\"210\" x2=\"270\" y2=\"215\" stroke=\"#F5A623\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M270 215 L247 227 L248 202 Z\" fill=\"#F5A623\"/><line x1=\"70\" y1=\"280\" x2=\"280\" y2=\"238\" stroke=\"#22B38F\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M280 238 L260 255 L255 230 Z\" fill=\"#22B38F\"/><line x1=\"540\" y1=\"170\" x2=\"350\" y2=\"175\" stroke=\"#0E2F56\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M350 175 L372 162 L373 187 Z\" fill=\"#0E2F56\"/><line x1=\"540\" y1=\"450\" x2=\"410\" y2=\"450\" stroke=\"#D64545\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M410 450 L433 438 L433 462 Z\" fill=\"#D64545\"/><circle cx=\"60\" cy=\"190\" r=\"7\" fill=\"#9AA9B8\"/><circle cx=\"74\" cy=\"208\" r=\"7\" fill=\"#9AA9B8\"/><circle cx=\"88\" cy=\"190\" r=\"7\" fill=\"#9AA9B8\"/><circle cx=\"102\" cy=\"208\" r=\"7\" fill=\"#9AA9B8\"/><circle cx=\"116\" cy=\"190\" r=\"7\" fill=\"#9AA9B8\"/><circle cx=\"130\" cy=\"208\" r=\"7\" fill=\"#9AA9B8\"/></svg>"
   },
   {
@@ -172,7 +172,7 @@
      "Harm to organs away from the point of entry: liver, kidneys, nervous system, blood"
     ]
    ],
-   "notes": "Some effects appear at once, others years later."
+   "notes": "Some harm is immediate; other harm appears after years, so lack of symptoms today does not mean safety."
   },
   {
    "id": "examples",
@@ -220,7 +220,7 @@
      "Occupational asthma"
     ]
    ],
-   "notes": "Notice which of these your work produces."
+   "notes": "Find your own tasks in this table. Silica, welding fume and exhaust are common and often underrated."
   },
   {
    "id": "who",
@@ -233,7 +233,7 @@
     "Workers with existing conditions such as asthma or skin problems",
     "Visitors and new starters who do not know the hazards"
    ],
-   "notes": "Nearby workers and cleaners can be exposed too."
+   "notes": "Think of people beside the task and those who come later, not only the person doing it."
   },
   {
    "id": "quiz1",
@@ -241,21 +241,21 @@
    "title": "Knowledge check — Part 1",
    "q": "Which route of entry causes most harmful exposures at work?",
    "a": "Inhalation — breathing in dust, fume, vapour or gas.",
-   "notes": "Inhalation."
+   "notes": "Breathing in dust, fume, vapour or gas."
   },
   {
    "id": "p2",
    "layout": "divider",
    "title": "Part 2 — GHS classification and labels",
    "num": "02",
-   "notes": "Labels give a quick warning."
+   "notes": "Labels are your first warning. This part teaches their language."
   },
   {
    "id": "ghs",
    "layout": "statement",
    "title": "GHS: the UN system to classify chemicals and communicate hazards",
    "sub": "The Globally Harmonized System gives common rules for classification, labels and safety data sheets. Countries adopt it through their own laws, such as EU CLP and the US Hazard Communication Standard.",
-   "notes": "A common system helps people read hazards in the same way worldwide, though countries adopt it differently."
+   "notes": "A shared system means a symbol means the same thing in different countries, though each country writes it into its own law."
   },
   {
    "id": "hazard-groups",
@@ -279,7 +279,7 @@
      "Each hazard class is split into categories; category 1 is the most severe"
     ]
    ],
-   "notes": "Physical, health and environmental."
+   "notes": "Physical hazards can burn or explode, health hazards harm the body and environmental hazards harm nature."
   },
   {
    "id": "pictograms",
@@ -327,7 +327,7 @@
      "Hazardous to the aquatic environment"
     ]
    ],
-   "notes": "Each picture points to a kind of hazard. Read the text too."
+   "notes": "Learn the symbols by sight. One product may carry several of them."
   },
   {
    "id": "signal",
@@ -351,7 +351,7 @@
      "Some low-hazard categories carry no signal word at all"
     ]
    ],
-   "notes": "\"Danger\" is more severe than \"Warning\"."
+   "notes": "Danger is more severe than Warning. Some products have neither, which does not mean harmless."
   },
   {
    "id": "statements",
@@ -375,7 +375,7 @@
      "Some regions add their own statements, e.g. EUH phrases under EU CLP"
     ]
    ],
-   "notes": "H-statements describe the hazard, P-statements what to do."
+   "notes": "The hazard statements explain what it does; the precautionary statements tell you what to do. Read both before the task."
   },
   {
    "id": "label",
@@ -399,7 +399,7 @@
      "Never remove or cover a label; replace damaged labels at once"
     ]
    ],
-   "notes": "The label identifies product and supplier and gives warnings.",
+   "notes": "Check the name, supplier, symbols, word and statements. A missing or damaged label makes a container unknown.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Supplier label with identifier, signal word, pictograms and statements\"><rect x=\"60\" y=\"90\" width=\"480\" height=\"420\" rx=\"22\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"90\" y=\"120\" width=\"260\" height=\"26\" rx=\"13\" fill=\"#081B33\"/><rect x=\"90\" y=\"164\" width=\"150\" height=\"22\" rx=\"11\" fill=\"#D64545\"/><path d=\"M150 222 L208 280 L150 338 L92 280 Z\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"8\" stroke-linejoin=\"round\"/><path d=\"M150 248.0 C177.0 275.0 175.2 309.2 150 311.0 C124.8 309.2 123.0 284 142.8 271.4 C144.6 284 153.6 285.8 150 248.0 Z\" fill=\"#081B33\"/><path d=\"M280 222 L338 280 L280 338 L222 280 Z\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"8\" stroke-linejoin=\"round\"/><rect x=\"252\" y=\"250\" width=\"56\" height=\"16\" rx=\"6\" fill=\"#081B33\"/><path d=\"M262 266 L298 266 L290 310 L270 310 Z\" fill=\"#081B33\"/><rect x=\"370\" y=\"224\" width=\"140\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"254\" width=\"110\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"284\" width=\"140\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"314\" width=\"110\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"344\" width=\"140\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"380\" width=\"400\" height=\"12\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"90\" y=\"410\" width=\"340\" height=\"12\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"90\" y=\"440\" width=\"400\" height=\"12\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"90\" y=\"470\" width=\"180\" height=\"16\" rx=\"8\" fill=\"#0E2F56\"/></svg>"
   },
   {
@@ -413,7 +413,7 @@
     "Empty containers may still hold dangerous residues and vapour",
     "Unlabelled containers: stop, isolate and report — do not guess"
    ],
-   "notes": "Every container needs a label. Never use drink bottles."
+   "notes": "A bottle without a label is a trap. Label what you pour into and never use food or drink containers."
   },
   {
    "id": "quiz2",
@@ -421,21 +421,21 @@
    "title": "Knowledge check — Part 2",
    "q": "A label shows the signal word \"Danger\". What does that tell you compared with \"Warning\"?",
    "a": "The product falls in a more severe hazard category.",
-   "notes": "A more severe hazard category."
+   "notes": "The product is in a more severe category than one marked Warning."
   },
   {
    "id": "p3",
    "layout": "divider",
    "title": "Part 3 — Safety data sheets",
    "num": "03",
-   "notes": "The data sheet gives the details."
+   "notes": "The data sheet gives the detail that does not fit on a label."
   },
   {
    "id": "sds-what",
    "layout": "statement",
    "title": "The safety data sheet is the full technical story behind the label",
    "sub": "Suppliers must provide an SDS for hazardous products. It follows a fixed 16-section format so that you can find the same information in the same place every time.",
-   "notes": "It is the supplier's full information, in sixteen sections."
+   "notes": "Sixteen sections in a fixed order, so you can find fire, spill or first aid quickly in an emergency."
   },
   {
    "id": "sds-1-8",
@@ -475,7 +475,7 @@
      "Handling and storage / Exposure controls, PPE"
     ]
    ],
-   "notes": "The first half covers identification, hazards, first aid, spills, handling and protection."
+   "notes": "The first half covers what it is, what to do if something goes wrong and how to handle it."
   },
   {
    "id": "sds-9-16",
@@ -515,7 +515,7 @@
      "Other information, including date of last revision"
     ]
    ],
-   "notes": "The rest covers properties, stability, toxicity, disposal and more."
+   "notes": "The second half is mostly for specialists: properties, health and environment data, transport and law."
   },
   {
    "id": "sds-use",
@@ -539,7 +539,7 @@
      "Section 5: suitable extinguishing media and special hazards"
     ]
    ],
-   "notes": "Before the job, read the hazards, handling and protection sections; in an emergency, first aid and fire.",
+   "notes": "Read sections 2, 7 and 8 before work; know where 4, 5 and 6 are for emergencies.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Safety data sheet pages with section tabs\"><rect x=\"110\" y=\"120\" width=\"260\" height=\"360\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"130\" y=\"142\" width=\"143.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"130\" y=\"182\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"212\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"242\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"272\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"302\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"332\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"362\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"392\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"130\" y=\"422\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"90\" width=\"260\" height=\"360\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"170\" y=\"112\" width=\"143.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"170\" y=\"152\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"182\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"212\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"242\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"272\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"302\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"332\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"362\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"392\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"60\" width=\"260\" height=\"360\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"210\" y=\"82\" width=\"143.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"210\" y=\"122\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"210\" y=\"152\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"210\" y=\"182\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"210\" y=\"212\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"210\" y=\"242\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"210\" y=\"272\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"210\" y=\"302\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"210\" y=\"332\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"210\" y=\"362\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"460\" y=\"110\" width=\"56\" height=\"50\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"460\" y=\"180\" width=\"56\" height=\"50\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"460\" y=\"250\" width=\"56\" height=\"50\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"460\" y=\"320\" width=\"56\" height=\"50\" rx=\"8\" fill=\"#D64545\"/><circle cx=\"170\" cy=\"430\" r=\"60\" fill=\"#F3F6F9\" fill-opacity=\".6\" stroke=\"#0E2F56\" stroke-width=\"16\"/><line x1=\"213.2\" y1=\"473.2\" x2=\"266.0\" y2=\"526.0\" stroke=\"#0E2F56\" stroke-width=\"24\" stroke-linecap=\"round\"/></svg>"
   },
   {
@@ -553,7 +553,7 @@
     "Exposure limits in section 8 are compared with the local limits",
     "Ask the supplier when information is missing or unclear"
    ],
-   "notes": "Check that the sheet matches the product and is current."
+   "notes": "A sheet for a different product or an old version may mislead you. Check the name, supplier and date."
   },
   {
    "id": "sds-limits",
@@ -566,7 +566,7 @@
     "Which controls your site already has in place",
     "That is why the SDS feeds the risk assessment — it does not replace it"
    ],
-   "notes": "It does not know your task. You must assess how much and for how long."
+   "notes": "The sheet does not know your job: heating, spraying or a closed room change the exposure."
   },
   {
    "id": "quiz3",
@@ -574,14 +574,14 @@
    "title": "Knowledge check — Part 3",
    "q": "A worker gets a chemical splash in the eye. Which SDS section gives the first-aid measures?",
    "a": "Section 4 — First-aid measures.",
-   "notes": "Section 4, first aid; start rinsing immediately."
+   "notes": "Section 4, first-aid measures."
   },
   {
    "id": "p4",
    "layout": "divider",
    "title": "Part 4 — Exposure limits and COSHH assessment",
    "num": "04",
-   "notes": "Limits and assessment turn information into control."
+   "notes": "Limits and assessment tell whether your controls are enough."
   },
   {
    "id": "wel",
@@ -605,7 +605,7 @@
      "UK EH40 says use three times the long-term limit as a guide"
     ]
    ],
-   "notes": "A limit is a concentration that should not be exceeded over a stated time."
+   "notes": "A limit is a concentration in the air averaged over a time. Long-term protects over a shift; short-term protects over minutes."
   },
   {
    "id": "wel-use",
@@ -618,7 +618,7 @@
     "Different countries publish different limits — use the local legal one",
     "Where limits differ, the client or project may require the stricter value"
    ],
-   "notes": "A missing limit does not mean safe. Keep exposure as low as possible."
+   "notes": "Staying under a limit is not the goal; keep exposure as low as reasonably practicable. No limit does not mean safe."
   },
   {
    "id": "coshh",
@@ -658,7 +658,7 @@
      "Arrangements for accidents, incidents and emergencies"
     ]
    ],
-   "notes": "The British regulations are a model of duties."
+   "notes": "The British rules give a clear order of duties: assess, prevent or control, use and maintain controls, monitor, check health and train."
   },
   {
    "id": "assess",
@@ -686,7 +686,7 @@
      "Review after changes, incidents, monitoring results or complaints"
     ]
    ],
-   "notes": "List, assess, control, inform and review."
+   "notes": "List substances, think who and how, judge exposure, act and record. Review when something changes."
   },
   {
    "id": "monitoring",
@@ -710,7 +710,7 @@
      "Sampling and analysis by trained people and accredited laboratories"
     ]
    ],
-   "notes": "Measurement shows whether controls work.",
+   "notes": "Measuring at the breathing zone shows whether controls work. A competent person plans and interprets it.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Personal air sampling pump compared against an exposure limit\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(220,540) scale(1.9)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"268\" y=\"300\" width=\"60\" height=\"90\" rx=\"12\" fill=\"#081B33\"/><rect x=\"278\" y=\"312\" width=\"40\" height=\"30\" rx=\"4\" fill=\"#22B38F\"/><path d=\"M290 300 Q270 250 236 262\" stroke=\"#081B33\" stroke-width=\"7\" fill=\"none\"/><rect x=\"380\" y=\"150\" width=\"170\" height=\"130\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M400 250 L440 220 L470 235 L520 180\" stroke=\"#0E2F56\" stroke-width=\"8\" fill=\"none\"/><path d=\"M400 200 H530\" stroke=\"#D64545\" stroke-width=\"5\" stroke-dasharray=\"12 8\"/></svg>"
   },
   {
@@ -735,7 +735,7 @@
      "Kept for the worker; results used to review the controls"
     ]
    ],
-   "notes": "Health checks find early harm; they are not a control.",
+   "notes": "Checking health finds early signs such as skin rash or wheeze, so action can come before lasting damage.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Health surveillance record for an exposed worker\"><rect x=\"310\" y=\"120\" width=\"220\" height=\"300\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"330\" y=\"142\" width=\"121.00000000000001\" height=\"18\" rx=\"9\" fill=\"#22B38F\"/><rect x=\"330\" y=\"182\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"330\" y=\"212\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"330\" y=\"242\" width=\"120\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"330\" y=\"272\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"330\" y=\"302\" width=\"150\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"330\" y=\"332\" width=\"120\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"330\" y=\"362\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><g transform=\"translate(170,540) scale(1.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><path d=\"M340 460 h50 l20 -40 l25 80 l20 -40 h60\" stroke=\"#D64545\" stroke-width=\"8\" fill=\"none\" stroke-linejoin=\"round\"/></svg>"
   },
   {
@@ -744,14 +744,14 @@
    "title": "Knowledge check — Part 4",
    "q": "Over what period is a short-term exposure limit (STEL) averaged?",
    "a": "15 minutes. The long-term limit is an 8-hour time-weighted average.",
-   "notes": "Usually 15 minutes."
+   "notes": "Fifteen minutes; the long-term limit is over eight hours."
   },
   {
    "id": "p5",
    "layout": "divider",
    "title": "Part 5 — Controlling exposure",
    "num": "05",
-   "notes": "Control at source first."
+   "notes": "Now the controls, strongest first."
   },
   {
    "id": "hierarchy",
@@ -775,7 +775,7 @@
      "Safe systems, reduced time and people, hygiene — then PPE as the last line"
     ]
    ],
-   "notes": "Remove or replace the substance before relying on masks.",
+   "notes": "Do not create the hazard if you can avoid it, then change it, capture it, organise work and only then protect the person.",
    "img": "pyramid"
   },
   {
@@ -800,7 +800,7 @@
      "Pellets, pastes or pre-mixed products instead of fine powders"
     ]
    ],
-   "notes": "A safer product or method often solves the problem."
+   "notes": "Small changes in method can remove most of the exposure, such as cutting wet or painting by roller."
   },
   {
    "id": "lev",
@@ -824,7 +824,7 @@
      "Thorough examination and test at least every 14 months; keep records 5 years"
     ]
    ],
-   "notes": "Extraction works only if placed close and maintained.",
+   "notes": "Extraction works when it is close to the source and checked. A hood far away catches little.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Local exhaust ventilation hood capturing fume at source\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"400\" width=\"300\" height=\"20\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"110\" y=\"420\" width=\"16\" height=\"120\" fill=\"#9AA9B8\"/><rect x=\"354\" y=\"420\" width=\"16\" height=\"120\" fill=\"#9AA9B8\"/><path d=\"M150 260 L330 260 L360 330 L120 330 Z\" fill=\"#0E2F56\"/><rect x=\"215\" y=\"80\" width=\"50\" height=\"185\" fill=\"#0E2F56\"/><rect x=\"215\" y=\"60\" width=\"300\" height=\"50\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"470\" y=\"60\" width=\"50\" height=\"160\" rx=\"10\" fill=\"#0E2F56\"/><circle cx=\"495\" cy=\"250\" r=\"44\" fill=\"#22B38F\"/><path d=\"M495 222 V278 M467 250 H523\" stroke=\"#FFFFFF\" stroke-width=\"8\"/><path d=\"M170 395 q-12 -20 0 -40 q12 -20 0 -32\" stroke=\"#9AA9B8\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M240 395 q-12 -20 0 -40 q12 -20 0 -32\" stroke=\"#9AA9B8\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M310 395 q-12 -20 0 -40 q12 -20 0 -32\" stroke=\"#9AA9B8\" stroke-width=\"7\" fill=\"none\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"240\" x2=\"240\" y2=\"130\" stroke=\"#F5A623\" stroke-width=\"9\" stroke-linecap=\"round\"/><path d=\"M240 130 L252 153 L228 153 Z\" fill=\"#F5A623\"/><g transform=\"translate(450,540) scale(0.95)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
   },
   {
@@ -849,7 +849,7 @@
      "Remove gloves correctly, wash hands before eating, drinking and smoking"
     ]
    ],
-   "notes": "Gloves must suit the chemical; no glove stops everything."
+   "notes": "No glove protects against every chemical. Choose by the data sheet and change them when time or damage require."
   },
   {
    "id": "rpe",
@@ -873,7 +873,7 @@
      "Do a fit check each time; inspect before use; store clean"
     ]
    ],
-   "notes": "The right filter and a tight fit are essential.",
+   "notes": "Wrong filters give no protection; a tight mask over a beard leaks. Fit testing and training are required.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Worker wearing a tight-fitting respirator, goggles and chemical gloves\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(300,540) scale(2.2)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M262 220 Q300 196 338 220 L330 262 Q300 284 270 262 Z\" fill=\"#9AA9B8\"/><circle cx=\"262\" cy=\"252\" r=\"20\" fill=\"#081B33\"/><circle cx=\"338\" cy=\"252\" r=\"20\" fill=\"#081B33\"/><rect x=\"250\" y=\"190\" width=\"100\" height=\"22\" rx=\"10\" fill=\"#081B33\" opacity=\".8\"/><rect x=\"200\" y=\"330\" width=\"40\" height=\"70\" rx=\"16\" fill=\"#22B38F\"/><rect x=\"360\" y=\"330\" width=\"40\" height=\"70\" rx=\"16\" fill=\"#22B38F\"/></svg>"
   },
   {
@@ -887,7 +887,7 @@
     "Train workers on the hazards, controls and what to do if things go wrong",
     "Supervisors check that controls are used every time (COSHH Reg. 8)"
    ],
-   "notes": "Permits, training and supervision support the physical controls."
+   "notes": "Permits, fewer people, short times and separate food areas reduce exposure."
   },
   {
    "id": "quiz5",
@@ -895,14 +895,14 @@
    "title": "Knowledge check — Part 5",
    "q": "A worker with a beard must wear RPE for grinding. What is the right choice?",
    "a": "Loose-fitting powered or hooded RPE — a tight-fitting mask cannot seal on facial hair.",
-   "notes": "A tight-fitting mask does not seal over a beard. Use a suitable alternative such as a powered hood."
+   "notes": "A hooded or powered unit that does not need a tight face seal."
   },
   {
    "id": "p6",
    "layout": "divider",
    "title": "Part 6 — Storage, spills, first aid and waste",
    "num": "06",
-   "notes": "Storage and emergencies."
+   "notes": "The last part covers what happens around the work: storage, spills, first aid and waste."
   },
   {
    "id": "storage",
@@ -926,7 +926,7 @@
      "Only the quantity needed for the shift at the workplace"
     ]
    ],
-   "notes": "Keep incompatible substances apart and containers closed.",
+   "notes": "Keep incompatible chemicals apart and contain leaks. Store only what you need.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Segregated cabinets for flammable and corrosive substances\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"50\" y=\"200\" width=\"230\" height=\"340\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"62\" y=\"220\" width=\"206\" height=\"300\" rx=\"6\" fill=\"#FFFFFF\" opacity=\".25\"/><rect x=\"320\" y=\"200\" width=\"230\" height=\"340\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"332\" y=\"220\" width=\"206\" height=\"300\" rx=\"6\" fill=\"#FFFFFF\" opacity=\".15\"/><rect x=\"62\" y=\"360\" width=\"206\" height=\"10\" fill=\"#081B33\"/><rect x=\"75\" y=\"280\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"140\" y=\"280\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"205\" y=\"280\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#F28C28\"/><rect x=\"62\" y=\"500\" width=\"206\" height=\"10\" fill=\"#081B33\"/><rect x=\"75\" y=\"420\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"140\" y=\"420\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"205\" y=\"420\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#F28C28\"/><rect x=\"332\" y=\"360\" width=\"206\" height=\"10\" fill=\"#081B33\"/><rect x=\"345\" y=\"280\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"410\" y=\"280\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"475\" y=\"280\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#F28C28\"/><rect x=\"332\" y=\"500\" width=\"206\" height=\"10\" fill=\"#081B33\"/><rect x=\"345\" y=\"420\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"410\" y=\"420\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"475\" y=\"420\" width=\"50\" height=\"80\" rx=\"8\" fill=\"#F28C28\"/><path d=\"M300 180 V540\" stroke=\"#D64545\" stroke-width=\"8\" stroke-dasharray=\"20 14\"/><path d=\"M165 96 L209 140 L165 184 L121 140 Z\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M165 114.0 C187.5 136.5 186.0 165.0 165 166.5 C144.0 165.0 142.5 144 159.0 133.5 C160.5 144 168.0 145.5 165 114.0 Z\" fill=\"#081B33\"/><path d=\"M435 96 L479 140 L435 184 L391 140 Z\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M415 130 h40 l-8 30 h-24 Z\" fill=\"#081B33\"/></svg>"
   },
   {
@@ -951,7 +951,7 @@
      "Collect waste in labelled containers; report the spill"
     ]
    ],
-   "notes": "Only clean what you are trained and equipped for.",
+   "notes": "Stop, warn, identify, contain and clean with the right protection, then report. Do not clean a spill you do not understand.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Spill contained with an absorbent boom next to a spill kit\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><ellipse cx=\"230\" cy=\"500\" rx=\"170\" ry=\"40\" fill=\"#081B33\" opacity=\".85\"/><path d=\"M60 500 Q230 420 400 500\" stroke=\"#F5A623\" stroke-width=\"22\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"150\" y=\"300\" width=\"110\" height=\"170\" rx=\"12\" fill=\"#0E2F56\"/><rect x=\"150\" y=\"351.0\" width=\"110\" height=\"8\" fill=\"#081B33\" opacity=\".5\"/><rect x=\"150\" y=\"410.5\" width=\"110\" height=\"8\" fill=\"#081B33\" opacity=\".5\"/><ellipse cx=\"205.0\" cy=\"300\" rx=\"55.0\" ry=\"12\" fill=\"#9AA9B8\"/><rect x=\"430\" y=\"330\" width=\"120\" height=\"210\" rx=\"14\" fill=\"#22B38F\"/><rect x=\"430\" y=\"370\" width=\"120\" height=\"16\" fill=\"#FFFFFF\"/><rect x=\"470\" y=\"310\" width=\"40\" height=\"26\" rx=\"6\" fill=\"#081B33\"/><path d=\"M265 420 q20 30 10 60\" stroke=\"#081B33\" stroke-width=\"18\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
   },
   {
@@ -976,7 +976,7 @@
      "Take the SDS or label with the casualty to the medical team"
     ]
    ],
-   "notes": "Protect yourself, then help, and take the data sheet information."
+   "notes": "Protect yourself first, then follow section 4. Flushing with water at once matters most for eyes and skin."
   },
   {
    "id": "waste",
@@ -989,7 +989,7 @@
     "Contaminated absorbents, rags and PPE are hazardous waste too",
     "Use licensed waste contractors and keep the transfer records"
    ],
-   "notes": "Chemical waste follows rules; never pour it away."
+   "notes": "Waste is still hazardous. Keep it labelled and separate and use authorised disposal."
   },
   {
    "id": "quiz6",
@@ -997,12 +997,12 @@
    "title": "Knowledge check — Part 6",
    "q": "Why must oxidisers be stored away from flammable liquids?",
    "a": "Oxidisers can intensify or start a fire with flammable materials — they are incompatible.",
-   "notes": "They can make a fire much more violent."
+   "notes": "Oxidisers can make a fire start or grow much stronger."
   },
   {
    "id": "deep-1",
    "title": "From label to safe work",
-   "notes": "The label and sheet tell the hazard; your task decides the risk.",
+   "notes": "The label tells the hazard, the task creates the risk, the route decides the control and harm may be delayed.",
    "layout": "cards",
    "cards": [
     [
@@ -1026,7 +1026,7 @@
   {
    "id": "deep-2",
    "title": "Practice case 1: parts cleaning (illustrative)",
-   "notes": "Cleaning parts with solvent: ventilate, choose a safer cleaner and protect skin.",
+   "notes": "The illustrative tray in a small room shows that changing the process and ventilating come before gloves and masks.",
    "layout": "table",
    "head": [
     "Point",
@@ -1054,7 +1054,7 @@
   {
    "id": "deep-3",
    "title": "Practice case 2: mixed waste (illustrative)",
-   "notes": "Mixing wastes can produce gas or heat. Keep them separate and labelled.",
+   "notes": "Unknown liquids mixed can react. Keep them separate and check the data sheets.",
    "layout": "table",
    "head": [
     "Point",
@@ -1082,7 +1082,7 @@
   {
    "id": "deep-4",
    "title": "Filled example: task chemical assessment",
-   "notes": "The entry links product, task, exposure and controls.",
+   "notes": "The filled line shows how hazards, controls and emergency fit on one entry.",
    "layout": "table",
    "head": [
     "Field",
@@ -1114,7 +1114,7 @@
   {
    "id": "deep-5",
    "title": "References and further reading",
-   "notes": "Use current editions.",
+   "notes": "Use current editions and your national rules.",
    "layout": "bullets",
    "items": [
     "UN GHS, Globally Harmonized System",
@@ -1138,14 +1138,14 @@
     "Store incompatibles apart and contain liquids",
     "Report spills, symptoms and damaged controls at once"
    ],
-   "notes": "Read each rule before opening a container."
+   "notes": "Read before you use, keep containers labelled and follow the assessment."
   },
   {
    "id": "summary",
    "layout": "statement",
    "title": "Know it, control it, check it",
    "sub": "Know the hazard from the label and SDS, control exposure through the hierarchy, and check that controls keep working.",
-   "notes": "Know it, control it, check it."
+   "notes": "Know the hazard, control exposure and check that controls keep working."
   },
   {
    "id": "exam-info",
@@ -1158,14 +1158,14 @@
     "Two attempts; review the course before the second attempt",
     "Successful candidates receive a numbered certificate of completion"
    ],
-   "notes": "You have 30 minutes and two attempts."
+   "notes": "The exam has 20 questions chosen at random, 30 minutes and a pass mark of 80 percent. You have two attempts."
   },
   {
    "id": "end",
    "layout": "end",
    "title": "Thank you — handle chemicals with care",
    "sub": "Open the Exam tab to start your 20-question final exam.",
-   "notes": "Open the \"Exam\" tab when ready."
+   "notes": "Open the \"Exam\" tab when you are ready."
   }
  ]
 }
