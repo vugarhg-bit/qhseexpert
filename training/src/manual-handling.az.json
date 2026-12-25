@@ -1,0 +1,1214 @@
+{
+ "slug": "manual-handling",
+ "code": "QE-MAN-01",
+ "title": "Yüklərin əl ilə daşınması",
+ "subtitle": "Qaldırma, daşıma, itələmə və çəkmə risklərinin qiymətləndirilməsi və azaldılması — rəhbərlər və işçilər üçün kurs",
+ "summary": "Zədələr və qanun, TILE risk amilləri, HSE risk filtrləri və MAC/RAPP alətləri, kömək vasitələri və işin yenidən qurulması, düzgün qaldırma texnikası, komanda ilə daşıma və sahə yükləri.",
+ "duration": "1 saat 15 dəq",
+ "status": "Approved",
+ "date": "2026-12-05",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 4,
+  "4": 4,
+  "5": 3,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Yüklərin əl ilə daşınması",
+   "sub": "Yükləri qiymətləndirin, riski azaldın və təhlükəsiz daşıyın",
+   "meta": "QHSE Expert · QE-MAN-01 kursu",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Worker lifting a box held close to the waist with knees slightly bent\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(260,540) scale(2.3)\"><path d=\"M-18 0 L-10 -30 L-20 -58\" stroke=\"#0E2F56\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 0 L22 -30 L8 -58\" stroke=\"#0E2F56\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-30\" y=\"-130\" width=\"54\" height=\"76\" rx=\"16\" fill=\"#F28C28\" transform=\"rotate(-10 0 -90)\"/><rect x=\"-30\" y=\"-104\" width=\"54\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\" transform=\"rotate(-10 0 -90)\"/><circle cx=\"-6\" cy=\"-152\" r=\"21\" fill=\"#E0A878\"/><path d=\"M-31 -156 A25 23 0 0 1 19 -156 Z\" fill=\"#FFFFFF\"/><rect x=\"-35\" y=\"-158\" width=\"58\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/><rect x=\"14\" y=\"-100\" width=\"50\" height=\"44\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"14\" y=\"-81.52\" width=\"50\" height=\"5.279999999999999\" fill=\"#081B33\" opacity=\".25\"/><path d=\"M8 -118 L28 -70\" stroke=\"#F28C28\" stroke-width=\"13\" stroke-linecap=\"round\"/></g><path d=\"M430 250 l40 40 l70 -90\" stroke=\"#22B38F\" stroke-width=\"22\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",
+   "notes": "Bu kursu müstəqil öyrənirsiniz. O, yüklər daşınmalı olanda belinizi, çiyinlərinizi və əllərinizi necə qorumağı, ən əsası isə onları əl ilə daşımamağı göstərir. Hər slaydın altındakı izahı oxuyun.\n\nSonda 20 suallıq imtahan var."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə bacaracaqsınız",
+   "items": [
+    "Əl ilə daşıma işlərini və onların yaratdığı zədələri tanımaq",
+    "Qanunun gözləntisini izah etmək: çəkinmək, qiymətləndirmək, azaltmaq",
+    "İşi tapşırıq, yük, mühit və fərdi amillərə görə qiymətləndirmək",
+    "HSE risk filtrləri ilə ətraflı qiymətləndirmənin nə vaxt lazım olduğuna qərar vermək",
+    "Riski azaltmaq üçün mexaniki vasitələr seçib işi yenidən qurmaq",
+    "Düzgün texnika ilə qaldırmaq, daşımaq, itələmək və çəkmək"
+   ],
+   "notes": "Kursdan sonra daşıma işlərini görə, onları qiymətləndirə, qaldırma ehtiyacını azalda və qaldırma qalanda daha təhlükəsiz texnikadan istifadə edə bilməlisiniz.\n\nTez-tez gördüyünüz bir işi seçin və gedişdə onu necə dəyişmək olduğunu soruşun."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Əl ilə daşıma, zədələr və qanun",
+     "5 dəq"
+    ],
+    [
+     "2",
+     "Əl ilə daşıma riskinin qiymətləndirilməsi",
+     "10 dəq"
+    ],
+    [
+     "3",
+     "Riskin azaldılması: çəkinmək, kömək, yenidən qurmaq",
+     "5 dəq"
+    ],
+    [
+     "4",
+     "Düzgün daşıma texnikası",
+     "10 dəq"
+    ],
+    [
+     "5",
+     "Tipik sahə yükləri və komanda ilə daşıma",
+     "5 dəq"
+    ],
+    [
+     "6",
+     "Sağlamlıq, bildirmə və nəzarət",
+     "5 dəq"
+    ],
+    [
+     "—",
+     "Yekun imtahan: 20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Ardıcıllıq qəsdəndir: əvvəlcə zərər və qanun, sonra qiymətləndirmə, sonra işi dəyişmək və yalnız bundan sonra qaldırma texnikası. Texnika gec gəlir, çünki yaxşı dizayndan az qoruyur."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Əl ilə daşıma, zədələr və qanun",
+   "num": "01",
+   "notes": "Daşıma zədələrinin çoxu dramatik olmur. Aylarla yığılır. Bu hissə əl ilə daşımanın nə olduğunu və qanunun nə gözlədiyini izah edir."
+  },
+  {
+   "id": "definition",
+   "layout": "statement",
+   "title": "Əl ilə daşıma: yükü əl və ya bədən gücü ilə hərəkət etdirmək və ya saxlamaq",
+   "sub": "Bura qaldırmaq, endirmək, itələmək, çəkmək, köçürmək və daşımaq daxildir. Yük əşya, adam və ya heyvan ola bilər; yükü tərpətmədən saxlamaq da sayılır.",
+   "notes": "Əl ilə daşıma yükü bədən gücü ilə hər hansı hərəkət etdirmək və ya saxlamaqdır. Arabanı itələmək də, kimsə bərkidərkən detalı tutmaq da sayılır.\n\nYük əşya, heyvan və ya adam ola bilər."
+  },
+  {
+   "id": "examples",
+   "layout": "cards",
+   "title": "Sahələrimizdə əl ilə daşıma",
+   "cards": [
+    [
+     "Tikinti",
+     "Sement kisələri, bloklar, armatur, qəlib panelləri, iskele boruları və taxtaları"
+    ],
+    [
+     "Neft və qaz",
+     "Klapanlar, flanslar, boru qovşaqları, çəlləklər, qaz balonları, əl klapanları və volanlar"
+    ],
+    [
+     "Emalatxanalar",
+     "Nasos, mühərrik, alət, reduktor və dəzgah və rəflərdəki ehtiyat hissələri"
+    ],
+    [
+     "Ofis və anbarlar",
+     "Kağız qutuları, su butulkaları, qovluqlar, mebel və çatdırılmalar"
+    ]
+   ],
+   "notes": "Nümunələrə baxıb öz iş sahənizi tapın. Daşıma adi işlərdə gizlənir: yük boşaltma, sərt klapanı açmaq, qovluq köçürmək və ya su butulkasını dispenserə qaldırmaq.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Stacked bags beside a pallet on a construction site\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"330\" y=\"480\" width=\"76\" height=\"50\" rx=\"14\" fill=\"#C9D3DE\"/><rect x=\"410\" y=\"480\" width=\"76\" height=\"50\" rx=\"14\" fill=\"#9AA9B8\"/><rect x=\"490\" y=\"480\" width=\"76\" height=\"50\" rx=\"14\" fill=\"#C9D3DE\"/><rect x=\"370\" y=\"428\" width=\"76\" height=\"50\" rx=\"14\" fill=\"#9AA9B8\"/><rect x=\"450\" y=\"428\" width=\"76\" height=\"50\" rx=\"14\" fill=\"#C9D3DE\"/><rect x=\"410\" y=\"376\" width=\"76\" height=\"50\" rx=\"14\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"430\" width=\"200\" height=\"110\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"80\" y=\"390\" width=\"160\" height=\"40\" rx=\"8\" fill=\"#F5A623\"/><circle cx=\"100\" cy=\"545\" r=\"0\" fill=\"none\"/><g transform=\"translate(300,540) scale(1.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "injuries",
+   "layout": "cards",
+   "title": "Zəif əl ilə daşıma bədənə nə edir",
+   "cards": [
+    [
+     "Bel zədələri",
+     "Dartılmalar və disk zədələri, çox vaxt beldə"
+    ],
+    [
+     "Yuxarı ətraflar",
+     "Təkrarlanan və ya yöndəmsiz işdən çiyin, boyun, qol və bilək pozuntuları"
+    ],
+    [
+     "Kəskin zədələr",
+     "Kəsiklər, əzilmiş barmaq və ayaq, düşən yükdən sınıqlar"
+    ],
+    [
+     "Yığılan zərər",
+     "Bir çox pozuntu bir qaldırmadan yox, təkrarlanan daşımadan zaman keçdikcə yaranır"
+    ]
+   ],
+   "notes": "Ən çox bel, sonra çiyin, qol, əl və ayaqlar təsirlənir.\n\nBəzi zədələr saniyədə baş verir, əzilmiş barmaq kimi. Çoxu yavaş böyüyür: hər gün təkrarlanan kiçik gərginlik davamlı pozuntuya çevrilə bilər.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Common sites of strain: lower back, neck and shoulders\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(300,540) scale(3.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><circle cx=\"300\" cy=\"360\" r=\"34\" fill=\"#D64545\" opacity=\".35\"/><circle cx=\"300\" cy=\"360\" r=\"14\" fill=\"#D64545\"/><circle cx=\"300\" cy=\"210\" r=\"34\" fill=\"#D64545\" opacity=\".35\"/><circle cx=\"300\" cy=\"210\" r=\"14\" fill=\"#D64545\"/><circle cx=\"380\" cy=\"260\" r=\"34\" fill=\"#D64545\" opacity=\".35\"/><circle cx=\"380\" cy=\"260\" r=\"14\" fill=\"#D64545\"/></svg>"
+  },
+  {
+   "id": "why",
+   "layout": "bullets",
+   "title": "Daşıma zədələri niyə baş verir",
+   "items": [
+    "Yük həddən artıq ağır, iri, qeyri-sabit və ya tutulması çətindir",
+    "İş burulma, əyilmə, uzanma və ya yükü bədəndən uzaq saxlamaq tələb edir",
+    "Daşıma çox tez-tez təkrarlanır, istirahət və bərpa vaxtı azdır",
+    "Döşəmə qeyri-hamar və ya sürüşkəndir, yer dardır və ya işıq zəifdir",
+    "Adamlar təlim keçməyib, işə uyğun deyil və ya bitirməyə tələsir"
+   ],
+   "notes": "Səbəbləri dörd yerdə axtarın: yük, hərəkətlər, tezlik və ətraf, üstəgəl işi görən adam.\n\nYüngül yükü burulmuş halda, saatda dəfələrlə, yaş döşəmədə qaldırsanız, yenə zədə ala bilərsiniz."
+  },
+  {
+   "id": "law-uk",
+   "layout": "table",
+   "title": "Böyük Britaniya MHOR 1992 (nümunə model)",
+   "head": [
+    "Qayda",
+    "Praktikada vəzifə"
+   ],
+   "rows": [
+    [
+     "Qayda 4(1)(a)",
+     "Praktik mümkün olduğu qədər təhlükəli daşımadan çəkinmək"
+    ],
+    [
+     "Qayda 4(1)(b)(i)",
+     "Qarşısı alınmayan işin uyğun və kifayət qədər qiymətləndirilməsi"
+    ],
+    [
+     "Qayda 4(1)(b)(ii)",
+     "Riski praktik mümkün olan ən aşağı səviyyəyə endirmək"
+    ],
+    [
+     "Qayda 4(1)(b)(iii)",
+     "Yükün çəkisi və ən ağır tərəfi barədə məlumat vermək"
+    ],
+    [
+     "Qayda 4(2)",
+     "Qiymətləndirmə artıq etibarlı ola bilməyəndə yenidən baxmaq"
+    ],
+    [
+     "Reg. 5",
+     "İşçilər iş sistemindən tam və düzgün istifadə edir"
+    ]
+   ],
+   "notes": "Britaniya qaydaları aydın ardıcıllıq qoyur. Əvvəlcə praktik mümkün olan yerdə təhlükəli daşımadan çəkinin. Qalanı qiymətləndirin. Sonra riski azaldıb işçilərə çəki və ağır tərəf barədə deyin.\n\nİşçilərin də vəzifələri var: verilən vasitələrdən istifadə etmək və təhlükəsiz sistemə əməl etmək."
+  },
+  {
+   "id": "law-eu",
+   "layout": "cards",
+   "title": "Aİ 90/269/EEC Direktivi və beynəlxalq standartlar",
+   "cards": [
+    [
+     "3-cü maddə",
+     "Təşkilati tədbirlər və ya mexaniki avadanlıqla əl daşımasından çəkinin; mümkün deyilsə, riski azaldın"
+    ],
+    [
+     "6-cı maddə",
+     "İşçilərə yükün çəkisi və ağırlıq mərkəzi barədə məlumat və düzgün təlim verin"
+    ],
+    [
+     "ISO 11228-1:2021",
+     "Qaldırma, endirmə və daşıma üçün tövsiyə olunan hədlər verən erqonomika standartı"
+    ],
+    [
+     "ISO 11228-2:2007",
+     "Bütün bədənlə itələmə və çəkmə üçün tövsiyə olunan hədlər verən erqonomika standartı"
+    ]
+   ],
+   "notes": "Avropa qanunu eyni ideyaya əsaslanır, ISO 11228 isə qaldırma, daşıma və itələmə üçün erqonomik istinad qiymətləri verir.\n\nBunları işi qiymətləndirmək üçün istiqamət kimi istifadə edin, bir rəqəmə qədər qaldırmağa icazə kimi yox."
+  },
+  {
+   "id": "law-iso",
+   "layout": "cards",
+   "title": "Əl ilə daşıma ISO 45001-ə necə uyğun gəlir",
+   "cards": [
+    [
+     "6.1.2",
+     "Daşıma təhlükələrini müəyyən edib hər işin SƏTƏM risklərini qiymətləndirin"
+    ],
+    [
+     "8.1.2",
+     "İyerarxiya ilə təhlükələri aradan qaldırın və riskləri azaldın"
+    ],
+    [
+     "7.2",
+     "Səriştə: təhlükəsiz daşıma və kömək vasitələrindən istifadə üzrə təlim"
+    ],
+    [
+     "5.4",
+     "İşçilərlə məsləhətləşin və onları cəlb edin: hansı yükün çətin olduğunu onlar bilir"
+    ]
+   ],
+   "notes": "ISO 45001 sistemində daşıma digər təhlükələrdən biridir: müəyyən edin, qiymətləndirin, nəzarət iyerarxiyasını tətbiq edin, adamları öyrədib onlarla məsləhətləşin.\n\nİşçilər forma göstərməzdən xeyli əvvəl hansı yükün narahat olduğunu bilir."
+  },
+  {
+   "id": "law-local",
+   "layout": "statement",
+   "title": "Britaniya qanununda heç bir çəki \"təhlükəsiz\" deyil — risk bütün işdən asılıdır",
+   "sub": "Qaydalarda konkret çəki həddi yoxdur. Döşəmədən burularaq tez-tez qaldırılan 10 kq yük bel hündürlüyündə bir dəfə qaldırılan 20 kq-dan riskli ola bilər. Milli qanun və sifarişçi standartlarını yoxlayıb sərtini tətbiq edin.",
+   "notes": "İnsanlar \"neçə kq-a icazə var?\" deyə soruşur. Tək cavab yoxdur. Hündürlük, məsafə, tezlik, burulma və adam təhlükəsizliyi dəyişir.\n\nNümunə: gün boyu döşəmədən qaldırılan kiçik qutu bel hündürlüyündə bir dəfə qaldırılan ağır qutudan çox zərər verə bilər."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 1",
+   "q": "Həmkarı boltlayarkən işçi ağır klapanı mövqedə saxlayır. Bu əl ilə daşımadırmı?",
+   "a": "Bəli. Yükü əl və ya bədən gücü ilə saxlamaq, yük tərpənməsə də, əl ilə daşımadır.",
+   "notes": "Bəli. Yükü saxlamaq hərəkətsiz də bədəni yükləyir, hərəkətsiz saxlamaq isə yorucudur. İş dayaq, stend və ya qaldırma vasitəsi ilə planlaşdırılmalıdır."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Əl ilə daşıma riskinin qiymətləndirilməsi",
+   "num": "02",
+   "notes": "Qiymətləndirmə hansı işlərin həqiqətən vacib olduğunu göstərir. Bu hissə dörd amili və yoxlama alətlərini verir."
+  },
+  {
+   "id": "tile",
+   "layout": "cards",
+   "title": "Dörd əsas risk amili (TILE)",
+   "cards": [
+    [
+     "Tapşırıq",
+     "Burulma, əyilmə, uzanma, bədəndən uzaq saxlama, uzun daşıma, tez-tez təkrarlanma"
+    ],
+    [
+     "Fərdi (Individual)",
+     "Güc, boy, sağlamlıq, hamiləlik, yeni və ya gənc işçilər, təlim"
+    ],
+    [
+     "Yük",
+     "Ağır, iri, qeyri-sabit, iti, isti, tutulması çətin, ağırlıq mərkəzi kənarda"
+    ],
+    [
+     "Mühit",
+     "Sahə, qeyri-hamar və ya sürüşkən döşəmə, pillə, yamac, isti, soyuq, külək, işıq"
+    ]
+   ],
+   "notes": "TILE heç nəyi unutmamağa kömək edir: Tapşırıq, Fərd, Yük, Mühit.\n\nBir iş üçün dördünü də keçin. Problem adətən birdən çoxundadır və hər hansı birini yaxşılaşdırmaq riski azaldır.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Four risk factors: task, individual, load and environment\"><rect x=\"60\" y=\"60\" width=\"220\" height=\"220\" rx=\"28\" fill=\"#0E2F56\"/><rect x=\"320\" y=\"60\" width=\"220\" height=\"220\" rx=\"28\" fill=\"#22B38F\"/><rect x=\"60\" y=\"320\" width=\"220\" height=\"220\" rx=\"28\" fill=\"#F5A623\"/><rect x=\"320\" y=\"320\" width=\"220\" height=\"220\" rx=\"28\" fill=\"#F28C28\"/><path d=\"M110 170 a60 60 0 1 1 60 60\" stroke=\"#FFFFFF\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M170 210 l0 40 l-34 -20 z\" fill=\"#FFFFFF\"/><circle cx=\"430\" cy=\"130\" r=\"30\" fill=\"#FFFFFF\"/><rect x=\"390\" y=\"170\" width=\"80\" height=\"80\" rx=\"24\" fill=\"#FFFFFF\"/><rect x=\"110\" y=\"380\" width=\"120\" height=\"100\" rx=\"6\" fill=\"#FFFFFF\"/><rect x=\"110\" y=\"422.0\" width=\"120\" height=\"12.0\" fill=\"#081B33\" opacity=\".25\"/><circle cx=\"430\" cy=\"400\" r=\"34\" fill=\"#FFFFFF\"/><rect x=\"350\" y=\"470\" width=\"160\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\"/></svg>"
+  },
+  {
+   "id": "task-q",
+   "layout": "bullets",
+   "title": "Tapşırıq barədə verilən suallar",
+   "items": [
+    "Yük gövdədən uzaq saxlanmalı və ya daşınmalıdırmı?",
+    "İş burulma, əyilmə və ya yuxarı uzanma tələb edirmi?",
+    "Böyük şaquli hərəkətlər varmı, məsələn, döşəmədən çiyinə?",
+    "Uzun daşıma məsafəsi və ya gərgin itələmə, çəkmə varmı?",
+    "Daşıma tez-tez və ya uzunmüddətlidirmi, istirahət azdırmı?",
+    "İşin tempi proses, maşın və ya müddətlə tələb olunurmu?"
+   ],
+   "notes": "Bədənin nə etdiyinə baxın. Yük gövdədən uzaqdırmı, burulma və ya uzanma varmı, nə qədər tez-tez, nə qədər uzağa və işçi tempi seçə bilirmi?\n\nHər \"bəli\" işdə nəyi dəyişmək lazım olduğuna işarədir."
+  },
+  {
+   "id": "load-env",
+   "layout": "table",
+   "title": "Yük və mühit barədə suallar",
+   "head": [
+    "Əmsal",
+    "Soruşmaq"
+   ],
+   "rows": [
+    [
+     "Yük",
+     "O ağır, iri, yöndəmsiz və ya tutulması çətindirmi?"
+    ],
+    [
+     "Yük",
+     "Qeyri-sabitdirmi və ya içindəkilər sürüşə bilərmi?"
+    ],
+    [
+     "Yük",
+     "İti, isti və ya toxunmaq üçün başqa cür zərərlidirmi?"
+    ],
+    [
+     "Mühit",
+     "Düzgün duruşa mane olan yer məhdudiyyəti varmı?"
+    ],
+    [
+     "Mühit",
+     "Döşəmələr qeyri-hamar, sürüşkən və ya müxtəlif səviyyədədirmi?"
+    ],
+    [
+     "Mühit",
+     "Temperatur, rütubət, külək və ya işıq problem yaradırmı?"
+    ]
+   ],
+   "notes": "İndi əşyaya və yerə baxın. İri yük döşəməni gizlədir, sürüşən yük müvazinəti pozur, iti kənarlar pis tutmağa məcbur edir.\n\nAlçaq tavan, pillə, isti və külək düzgün duruş və tutumu məhdudlaşdırır."
+  },
+  {
+   "id": "individual",
+   "layout": "cards",
+   "title": "Fərdi imkanlar",
+   "cards": [
+    [
+     "Qeyri-adi tələblər",
+     "İş qeyri-adi güc və ya boy tələb edirmi?"
+    ],
+    [
+     "Risk altında olanlar",
+     "Hamilə və ya yeni ana olanlar, gənc işçilər, yenilər, yaxın zədə və ya sağlamlıq problemi olanlar"
+    ],
+    [
+     "Biliklər",
+     "İşi təhlükəsiz görmək üçün xüsusi məlumat və ya təlim lazımdırmı?"
+    ],
+    [
+     "FMV və geyim",
+     "Əlcək, iş geyimi və ya tənəffüs aparatı hərəkəti və tutmanı məhdudlaşdırırmı?"
+    ]
+   ],
+   "notes": "İnsanlar fərqlidir. Yeni işçi, hamilə qadın, yaxın zamanda zədə almış və ya iri mühafizə geyimində olan adam başqa nizam tələb edə bilər.\n\nŞəxsi və hörmətlə soruşun; hər kəsin ən güclünün edəbildiyini edə biləcəyini güman etməyin."
+  },
+  {
+   "id": "filter-intro",
+   "layout": "bullets",
+   "title": "HSE risk filtrləri: sürətli ilk yoxlama",
+   "items": [
+    "Filtrlər aşağı riskli işləri ayırır ki, səy vacib işlərə yönəlsin",
+    "Qaldırma-endirmə, daşıma, itələmə-çəkmə və oturaq daşıma üçün filtrlər var",
+    "İş filtr daxilindədirsə, adətən aşağı risklidir — bunu qeyd edin",
+    "Filtrdən kənardadırsa və ya əmin deyilsinizsə, ətraflı qiymətləndirmə aparın",
+    "Filtrlər təhlükəsiz hədd deyil və hər kəsə aid deyil"
+   ],
+   "notes": "Filtr sürətli süzgəcdir. İş açıq-aydın onun daxilindədirsə, qeyd edib davam edin. Deyilsə və ya şübhə varsa, ətraflı qiymətləndirin.\n\nFiltr təhlükəsiz çəki deyil və hər adamı qorumur."
+  },
+  {
+   "id": "filter-lift",
+   "layout": "table",
+   "title": "HSE qaldırma-endirmə filtri (istiqamətverici çəkilər)",
+   "head": [
+    "Əl hündürlüyü zonası",
+    "Kişi: yaxın / uzanmış",
+    "Qadın: yaxın / uzanmış"
+   ],
+   "rows": [
+    [
+     "Çiyindən tam uzanmaya",
+     "10 kq / 5 kq",
+     "7 kq / 3 kq"
+    ],
+    [
+     "Dirsəkdən çiyinə",
+     "20 kq / 10 kq",
+     "13 kq / 7 kq"
+    ],
+    [
+     "Yumruqdan dirsəyə",
+     "25 kq / 15 kq",
+     "16 kq / 10 kq"
+    ],
+    [
+     "Baldırın ortasından yumruğa",
+     "20 kq / 10 kq",
+     "13 kq / 7 kq"
+    ],
+    [
+     "Döşəmədən baldırın ortasına",
+     "10 kq / 5 kq",
+     "7 kq / 3 kq"
+    ]
+   ],
+   "notes": "Əllərin harada olduğunu tapın: hündürlük və bədəndən məsafə süzgəc qiymətini verir. Qollar uzananda, əllər döşəmə yanında və ya çiyindən yuxarı olanda necə azaldığına diqqət edin.\n\nBunlar süzgəc rəqəmləridir, həmişə qaldıra biləcəyiniz hədd deyil."
+  },
+  {
+   "id": "zones",
+   "layout": "bullets",
+   "title": "Qaldırma filtrini necə oxumaq",
+   "items": [
+    "\"Yaxın\" yükün bədənə yaxın tutulması, \"uzanmış\" isə qolların irəli uzanması deməkdir",
+    "Ən yüksək qiymətlər yumruq və dirsək hündürlüyü arasında, bədənə yaxındır",
+    "Əllər zonalar arasında hərəkət edirsə, ən kiçik qiyməti götürün",
+    "Burulma, tez-tez qaldırma və ya komanda ilə daşıma: ətraflı qiymətləndirmə aparın",
+    "Oturaq daşıma filtri: kişi 5 kq, qadın 3 kq, iki əllə, bədənə yaxın"
+   ],
+   "notes": "Qaldırma bir neçə zonadan keçirsə, ən kiçik rəqəmi götürün. Burulma, tez-tez və komanda ilə qaldırma ətraflı qiymətləndirmə tələb edir.\n\nƏn rahat sahə bədənə yaxın, yumruq və dirsək hündürlüyü arasıdır.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Lifting zones from floor to above shoulder, close to the body and with arms extended\"><rect x=\"330\" y=\"70\" width=\"110\" height=\"94\" rx=\"8\" fill=\"#9AA9B8\" opacity=\".9\"/><rect x=\"450\" y=\"70\" width=\"110\" height=\"94\" rx=\"8\" fill=\"#9AA9B8\" opacity=\".45\"/><rect x=\"330\" y=\"170\" width=\"110\" height=\"74\" rx=\"8\" fill=\"#F5A623\" opacity=\".9\"/><rect x=\"450\" y=\"170\" width=\"110\" height=\"74\" rx=\"8\" fill=\"#F5A623\" opacity=\".45\"/><rect x=\"330\" y=\"250\" width=\"110\" height=\"74\" rx=\"8\" fill=\"#22B38F\" opacity=\".9\"/><rect x=\"450\" y=\"250\" width=\"110\" height=\"74\" rx=\"8\" fill=\"#22B38F\" opacity=\".45\"/><rect x=\"330\" y=\"330\" width=\"110\" height=\"94\" rx=\"8\" fill=\"#F5A623\" opacity=\".9\"/><rect x=\"450\" y=\"330\" width=\"110\" height=\"94\" rx=\"8\" fill=\"#F5A623\" opacity=\".45\"/><rect x=\"330\" y=\"430\" width=\"110\" height=\"104\" rx=\"8\" fill=\"#9AA9B8\" opacity=\".9\"/><rect x=\"450\" y=\"430\" width=\"110\" height=\"104\" rx=\"8\" fill=\"#9AA9B8\" opacity=\".45\"/><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(180,540) scale(3.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><line x1=\"60\" y1=\"167\" x2=\"320\" y2=\"167\" stroke=\"#0E2F56\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/><line x1=\"60\" y1=\"247\" x2=\"320\" y2=\"247\" stroke=\"#0E2F56\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/><line x1=\"60\" y1=\"327\" x2=\"320\" y2=\"327\" stroke=\"#0E2F56\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/><line x1=\"60\" y1=\"427\" x2=\"320\" y2=\"427\" stroke=\"#0E2F56\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/></svg>"
+  },
+  {
+   "id": "filter-carry-push",
+   "layout": "table",
+   "title": "Daşıma və itələmə-çəkmə filtrləri",
+   "head": [
+    "Filtr",
+    "Aşağı risk şərti"
+   ],
+   "rows": [
+    [
+     "Daşıma",
+     "Yük bədənə söykənib, istirahətsiz təxminən 10 m və ya az"
+    ],
+    [
+     "Çiyində daşıma",
+     "Əvvəlcə qaldırma lazım deyilsə, filtr 20 m-ə qədər tətbiq oluna bilər"
+    ],
+    [
+     "İtələmə / çəkmə",
+     "Qüvvə əllə verilir, gövdə düz və burulmamış"
+    ],
+    [
+     "İtələmə / çəkmə",
+     "Əllər omba və çiyin arasında, təxminən 20 m və ya az"
+    ],
+    [
+     "İstənilən filtr",
+     "Əmin deyilsinizsə, yamac, qeyri-hamar döşəmə, dar yer: tam qiymətləndirin"
+    ]
+   ],
+   "notes": "Daşımanın öz şərtləri var: bədənə yaxın və qısa məsafə. İtələmə-çəkmə duruşdan, əl hündürlüyündən və məsafədən asılıdır.\n\nYamac, kələ-kötür döşəmə və dar yer daha diqqətlə baxmaq deməkdir."
+  },
+  {
+   "id": "tools",
+   "layout": "cards",
+   "title": "Ətraflı qiymətləndirmə alətləri",
+   "cards": [
+    [
+     "MAC aləti",
+     "HSE qaldırma, daşıma və komanda daşıması üçün MAC cədvəlləri (INDG383)"
+    ],
+    [
+     "RAPP aləti",
+     "HSE itələmə və çəkmə riskinin qiymətləndirilməsi (INDG478)"
+    ],
+    [
+     "Tam yoxlama siyahısı",
+     "Mürəkkəb işlər üçün L23-ə əsaslanan HSE yoxlama siyahısı"
+    ],
+    [
+     "NIOSH tənliyi",
+     "Qaldırma üçün ABŞ üsulu; NIOSH 1,0 və ya daha az qaldırma indeksi tövsiyə edir"
+    ]
+   ],
+   "notes": "Filtr kifayət etməyəndə strukturlaşdırılmış alət istifadə edin. MAC qaldırma və daşıma, RAPP itələmə və çəkmə üçündür. Hər biri ən pis amili göstərən rəng və bal verir.\n\nƏvvəlcə həmin amili dəyişin."
+  },
+  {
+   "id": "assess-steps",
+   "layout": "steps",
+   "title": "Qiymətləndirmənin aparılması",
+   "steps": [
+    [
+     "Müşahidə edin",
+     "Real işi onu görənlərlə izləyin; foto və ya video çəkin"
+    ],
+    [
+     "Faktları toplayın",
+     "Çəki, məsafə, hündürlük, tezlik, müddət, döşəmə və sahə"
+    ],
+    [
+     "Qiymətləndirmək",
+     "Filtri, sonra lazım olan yerdə MAC, RAPP və ya yoxlama siyahısını tətbiq edin"
+    ],
+    [
+     "Qeyd edin və tədbir görün",
+     "Nəticə və tədbirləri yazın, işçilərə deyin, dəyişiklikdə yenidən baxın"
+    ]
+   ],
+   "notes": "Real işi gedib izləyin; masa arxasından qiymətləndirməyin. Çəki, hündürlük, məsafə və tezliyi qeyd edin, tədbir seçin, yazın və komandaya deyin.\n\nİş, yük və ya adamlar dəyişəndə yenidən baxın."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 2",
+   "q": "Anbardar döşəmədən rəfə burularaq 12 kq-lıq qutuları dəqiqədə 3 dəfə qaldırır. Filtr kifayətdirmi?",
+   "a": "Xeyr. Əllər döşəmə zonasından keçir, gövdə burulur və qaldırma iki dəqiqədə birdən çoxdur — ətraflı qiymətləndirmə aparın, məsələn MAC aləti ilə.",
+   "notes": "Filtr kifayət deyil: qutu döşəmə səviyyəsindən başlayır, bədən burulur və qaldırmalar tez-tezdir. Ətraflı qiymətləndirmə nəyi dəyişmək olduğunu, məsələn paleti qaldırmağı göstərər."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Riskin azaldılması: çəkinmək, kömək, yenidən qurmaq",
+   "num": "03",
+   "notes": "Ən dəyərli hissə budur: işi bədən daha az iş görəcək şəkildə dəyişmək."
+  },
+  {
+   "id": "hierarchy",
+   "layout": "steps",
+   "title": "Nəzarət ardıcıllığı",
+   "steps": [
+    [
+     "Qaçınmaq",
+     "Yükü əl ilə daşımaq ehtiyacını aradan qaldırın: istifadə yerinə çatdırma, avtomatlaşdırma, mexanikləşdirmə"
+    ],
+    [
+     "Qiymətləndirmək",
+     "Qarşısı alınmayan hər təhlükəli işi qiymətləndirin"
+    ],
+    [
+     "Azaltmaq",
+     "Kömək vasitələrindən istifadə edin, işi yenidən qurun, yükü və iş yerini yaxşılaşdırın"
+    ],
+    [
+     "Məlumatlandırın və öyrədin",
+     "Yük çəkisini deyin, adamları öyrədin və iş sisteminə nəzarət edin"
+    ]
+   ],
+   "notes": "Yuxarıdan başlayın. Yük maşınla daşına və ya ümumiyyətlə daşınmaya bilərmi? Yalnız qalanını qiymətləndirin, azaldın və öyrədin.\n\nSiyahının altındakı tək təlim yükdə heç nəyi dəyişmir.",
+   "img": "pyramid"
+  },
+  {
+   "id": "avoid",
+   "layout": "bullets",
+   "title": "Əl ilə daşımadan çəkinmək yolları",
+   "items": [
+    "Materialları kran, yükləyici və ya teleskopik yükləyici ilə birbaşa iş sahəsinə çatdırın",
+    "Sement və doldurucuları kiçik kisə yox, böyük kisə və ya hazır qarışıq sifariş edin",
+    "Qabları daşımaq əvəzinə maye üçün nasos istifadə edin",
+    "Klapan və avadanlıq düzümünü mexaniki qaldırmaya imkan verəcək şəkildə layihələndirin",
+    "Komponentləri quraşdırılacağı yerdə yığın"
+   ],
+   "notes": "Materiallar sifariş ediləndə və çertyojlar hazırlananda erkən soruşun. Birbaşa iş nöqtəsinə çatdırma, iri təchizat və nasoslar çox qaldırmanı aradan qaldırır.\n\nPlanlaşdırma mərhələsində ucuz olan dəyişiklik sonradan mümkünsüz ola bilər."
+  },
+  {
+   "id": "aids",
+   "layout": "cards",
+   "title": "Mexaniki kömək vasitələri",
+   "cards": [
+    [
+     "Arabalar",
+     "Platforma arabaları, kisə arabaları, çəllək və balon arabaları"
+    ],
+    [
+     "Qaldırma cihazları",
+     "Telferlər, zəncir blokları, vakuum qaldırıcılar, qaldırıcı masalar, konsol kranlar"
+    ],
+    [
+     "Palet avadanlığı",
+     "Palet arabaları və istifləyicilər; yükləyicilər lisenziyalı operatorlarla"
+    ],
+    [
+     "Konveyerlər və novlar",
+     "Yüklərin təkrar köçürülməsi üçün diyircəkli konveyer və novlar"
+    ]
+   ],
+   "notes": "Demək olar ki, hər yük üçün vasitə var: araba, telfer, qaldırıcı masa, palet arabası, konveyer. Yük, marşrut və sahəyə görə seçin.\n\nYükləyici kimi mühərrikli avadanlıq təlimli və səlahiyyətli operator tələb edir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Load lifted with an overhead hoist instead of by hand\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"60\" width=\"480\" height=\"20\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"80\" y=\"80\" width=\"18\" height=\"460\" fill=\"#9AA9B8\"/><rect x=\"502\" y=\"80\" width=\"18\" height=\"460\" fill=\"#9AA9B8\"/><rect x=\"270\" y=\"72\" width=\"70\" height=\"40\" rx=\"8\" fill=\"#22B38F\"/><line x1=\"305\" y1=\"112\" x2=\"305\" y2=\"300\" stroke=\"#081B33\" stroke-width=\"6\"/><path d=\"M305 300 q-18 0 -18 18 q0 18 18 18\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\"/><rect x=\"240\" y=\"336\" width=\"130\" height=\"90\" rx=\"10\" fill=\"#0E2F56\"/><ellipse cx=\"305\" cy=\"336\" rx=\"65\" ry=\"10\" fill=\"#9AA9B8\"/><g transform=\"translate(160,540) scale(1.8)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"196\" y=\"300\" width=\"18\" height=\"60\" rx=\"6\" fill=\"#081B33\"/><line x1=\"205\" y1=\"300\" x2=\"290\" y2=\"112\" stroke=\"#081B33\" stroke-width=\"3\"/></svg>"
+  },
+  {
+   "id": "aids-use",
+   "layout": "bullets",
+   "title": "Kömək vasitələrinin həqiqətən istifadə olunmasını təmin edin",
+   "items": [
+    "Vasitələri onlardan istifadə edəcək işçilərlə birlikdə seçin",
+    "Onları işin görüldüyü yerə yaxın saxlayın",
+    "Adamları öyrədin və vasitəni iş metodu sənədinə daxil edin",
+    "Yoxlayıb qulluq edin; nasaz avadanlığı etiketləyib çıxarın",
+    "Döşəmə, rampa və qapıların təkər və arabalara uyğunluğunu yoxlayın"
+   ],
+   "notes": "Uzaqda saxlanan və ya sınıq vasitə istifadə olunmayacaq. Seçimdə istifadəçiləri cəlb edin, işin olduğu yerdə saxlayın, qulluq edin və qapı, döşəmənin təkərlərə uyğunluğunu yoxlayın."
+  },
+  {
+   "id": "redesign-task",
+   "layout": "cards",
+   "title": "İşi yenidən qurun",
+   "cards": [
+    [
+     "İş hündürlüyü",
+     "Yükləri yumruqla dirsək hündürlüyü arasına qaldırın; dayaq və qaldırıcı masa istifadə edin"
+    ],
+    [
+     "Uzanmanı azaldın",
+     "Yük bədənə yaxın tutulsun deyə maneələri götürün"
+    ],
+    [
+     "Burulmanı azaldın",
+     "Ayaqlarla dönün; yüklər düz xətlə hərəkət etsin deyə düzümü təşkil edin"
+    ],
+    [
+     "Temp və istirahət",
+     "Tapşırıqları növbələşdirin, fasilə planlaşdırın, məcburi sürətli tempdən çəkinin"
+    ]
+   ],
+   "notes": "İşi bədənə gətirin: aşağı yükləri qaldırın, sizinlə yük arasındakı maneələri götürün, burulmamaq üçün sahəni düzün və təkrarlanan işi bölüşün.\n\nQısa fasilələr əzələlərin bərpasına kömək edir."
+  },
+  {
+   "id": "redesign-load",
+   "layout": "cards",
+   "title": "Yükü yaxşılaşdırın",
+   "cards": [
+    [
+     "Daha yüngül",
+     "Təchizatçılardan kiçik qablaşdırma istəyin və ya yükü bölün"
+    ],
+    [
+     "Tutması asan",
+     "Tutacaqlar, əl yerləri, qaldırma nöqtələri və sürüşməyən səthlər"
+    ],
+    [
+     "Sabit",
+     "İçindəkiləri bərkidin; ağır tərəfi bilib işarələyin"
+    ],
+    [
+     "Etiketli",
+     "Çəki yükün üzərində və ya çatdırılma sənədlərində göstərilib"
+    ]
+   ],
+   "notes": "Bəzən yükü dəyişmək olur: kiçik qablar, tutacaqlar, bərkidilmiş tərkib və işarələnmiş çəki.\n\nQaldırmazdan əvvəl çəkini və ağır tərəfi bilsəniz, gözlənilməzlik yox, plan qurarsınız."
+  },
+  {
+   "id": "environment-fix",
+   "layout": "bullets",
+   "title": "İş mühitini yaxşılaşdırın",
+   "items": [
+    "Təmiz yollar və düzgün duruş üçün kifayət qədər yer",
+    "Hamar, təmiz, quru döşəmə; arabalar gedən yerdə pillə əvəzinə rampa",
+    "Marşrutlarda və götürmə-qoyma nöqtələrində yaxşı işıq",
+    "İsti, soyuq və küləkdə sığınacaq və istirahət; ağır işi sərin saatlara planlaşdırın",
+    "Kimsə daşıyarkən materialların üstündən keçməsin deyə səliqə"
+   ],
+   "notes": "Yaxşı marşrut tədbirin bir hissəsidir: kifayət qədər yer, təmiz quru döşəmə, işıq və pillə əvəzinə rampa.\n\nYolu daşıyarkən yox, əşyanı götürməzdən əvvəl təmizləyin."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 3",
+   "q": "Bənnalar bütün gün yerdən 25 kq-lıq sement kisələri qaldırır. İyerarxiyada təlimdən yüksək bir tədbir adlandırın.",
+   "a": "Çəkinmək və ya azaltmaq: böyük kisə və ya hazır qarışıq istifadə etmək, paletləri maşınla iş hündürlüyünə çatdırmaq və ya kiçik kisə sifariş etmək.",
+   "notes": "Təlimdən yaxşı tədbirlər qaldırmanı aradan qaldıran və ya azaldanlardır: böyük kisə və ya hazır qarışıq, maşınla iş hündürlüyünə qoyulan paletlər və ya kiçik kisələr."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Düzgün daşıma texnikası",
+   "num": "04",
+   "notes": "Qaldırma yenə qalanda yaxşı texnika gərginliyi azaldır. O, pis işi təhlükəsiz etmir."
+  },
+  {
+   "id": "before",
+   "layout": "bullets",
+   "title": "Qaldırmazdan əvvəl düşünün",
+   "items": [
+    "Yük hara gedir? Yol təmizdirmi və qoyma yeri hazırdırmı?",
+    "Nə qədər ağırdır? Etiketə baxın və ya yoxlamaq üçün bir küncü əyin",
+    "Kömək vasitəsi istifadə oluna bilərmi? Həmkardan kömək lazımdırmı?",
+    "Uzun daşımada istirahət nöqtəsi lazımdırmı?",
+    "İti, isti və ya kələ-kötür səthlər üçün əlcək lazımdırmı?"
+   ],
+   "notes": "Qaldırmazdan əvvəl bir an dayanın. Yükün hara gedəcəyini bilin, yolu açın, küncü əyib çəkini yoxlayın və kömək və ya vasitə lazım olub-olmadığına qərar verin."
+  },
+  {
+   "id": "lift-steps",
+   "layout": "steps",
+   "title": "Yükü qaldırmaq",
+   "steps": [
+    [
+     "Sabit mövqe",
+     "Ayaqlar aralı, bir ayaq bir az qabaqda, yükə yaxın"
+    ],
+    [
+     "Yaxşı tutum",
+     "Yükü bədənə yaxın qucaqlayın; əllərlə möhkəm tutun"
+    ],
+    [
+     "Düzgün duruş",
+     "Bel, omba və dizi bir az əyin; əyilib büzülməyin və tam çöməlməyin"
+    ],
+    [
+     "Hamar qaldırın",
+     "Yükü belə yaxın, başı dik saxlayın, silkələməyin"
+    ]
+   ],
+   "notes": "Yaxın və sabit ayaqlarla durun. Möhkəm tutun, bel, omba və dizi bir az əyib yükü belə yaxın saxlayaraq hamar qaldırın.\n\nHəm dərin çöməlməkdən, həm də yalnız beli əyməkdən çəkinin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Worker lifting a box held close to the waist with knees slightly bent\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(260,540) scale(2.3)\"><path d=\"M-18 0 L-10 -30 L-20 -58\" stroke=\"#0E2F56\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M14 0 L22 -30 L8 -58\" stroke=\"#0E2F56\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"-30\" y=\"-130\" width=\"54\" height=\"76\" rx=\"16\" fill=\"#F28C28\" transform=\"rotate(-10 0 -90)\"/><rect x=\"-30\" y=\"-104\" width=\"54\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\" transform=\"rotate(-10 0 -90)\"/><circle cx=\"-6\" cy=\"-152\" r=\"21\" fill=\"#E0A878\"/><path d=\"M-31 -156 A25 23 0 0 1 19 -156 Z\" fill=\"#FFFFFF\"/><rect x=\"-35\" y=\"-158\" width=\"58\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/><rect x=\"14\" y=\"-100\" width=\"50\" height=\"44\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"14\" y=\"-81.52\" width=\"50\" height=\"5.279999999999999\" fill=\"#081B33\" opacity=\".25\"/><path d=\"M8 -118 L28 -70\" stroke=\"#F28C28\" stroke-width=\"13\" stroke-linecap=\"round\"/></g><path d=\"M430 250 l40 40 l70 -90\" stroke=\"#22B38F\" stroke-width=\"22\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>"
+  },
+  {
+   "id": "during",
+   "layout": "bullets",
+   "title": "Yükü daşıyarkən",
+   "items": [
+    "Yükün ağır tərəfini bədənə yaxın saxlayın",
+    "Beli burmaq və ya yana əymək olmaz — ayaqlarla dönün",
+    "Aşağı, yükə yox, qabağa baxın",
+    "Nəzarəti saxlayın: hamar hərəkət edin, tələsməyin",
+    "Asanlıqla idarə edə bildiyinizdən artığını qaldırmayın"
+   ],
+   "notes": "Ağır tərəfi yaxın saxlayın. Onurğa ilə yox, ayaqlarla dönün. Hara getdiyinizə baxın və tələsməyin.\n\nHəddən artıq ağır gəlirsə, yerə qoyub kömək çağırın."
+  },
+  {
+   "id": "setdown",
+   "layout": "cards",
+   "title": "Yükü yerə qoymaq",
+   "cards": [
+    [
+     "Qaldırmanın əksi",
+     "Diz və ombanı bir az əyin; beli düz saxlayın"
+    ],
+    [
+     "Sonra düzəldin",
+     "Əvvəlcə yükü yerə qoyun, sonra dəqiq yerinə sürüşdürün"
+    ],
+    [
+     "Barmaqları qoruyun",
+     "Qoyarkən barmaqları alt tərəfdən uzaq saxlayın"
+    ],
+    [
+     "Rəflər",
+     "Ağır əşyalar orta rəflərdə, yüngüllər yuxarı və aşağıda"
+    ]
+   ],
+   "notes": "Qaldırdığınız qədər ehtiyatla yerə qoyun. Son yerin yaxınlığına qoyub sonra sürüşdürün, barmaqları altdan uzaq saxlayın.\n\nAğır əşyaları orta hündürlükdə saxlayın."
+  },
+  {
+   "id": "carrying",
+   "layout": "bullets",
+   "title": "Daşıma",
+   "items": [
+    "Yükü bədənə söykəyib qabağı görərək tutun",
+    "Daşımaları qısa edin — HSE filtri istirahətsiz təxminən 10 m nəzərdə tutur",
+    "Ağır yükü iki ələ və ya iki səfərə bölün",
+    "Pillələrdə bir əl məhəccərdə olsun və ya telfer istifadə edin",
+    "Döşəməni görməyinizə mane olan yükü heç vaxt daşımayın"
+   ],
+   "notes": "Yaxın, görüşü açıq və qısa məsafəyə daşıyın. Pillədə bir əli boş saxlayın və ya telfer istifadə edin.\n\nYük görüşü kəsirsə, az götürün və ya arabadan istifadə edin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Worker carrying a load held against the body along a short clear route\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(220,540) scale(2.4)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"255\" y=\"300\" width=\"90\" height=\"80\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"255\" y=\"333.6\" width=\"90\" height=\"9.6\" fill=\"#081B33\" opacity=\".25\"/><path d=\"M330 540 H560\" stroke=\"#F5A623\" stroke-width=\"8\" stroke-dasharray=\"18 12\"/><path d=\"M540 520 l20 20 l-20 20\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\"/></svg>"
+  },
+  {
+   "id": "push-pull",
+   "layout": "cards",
+   "title": "İtələmək və çəkmək",
+   "cards": [
+    [
+     "Çəkmək yox, itələmək",
+     "İtələmək adətən daha yaxşı duruş və yola daha yaxşı baxış verir"
+    ],
+    [
+     "Əl hündürlüyü",
+     "Tutacaqlar omba və çiyin arasında; gövdə düz"
+    ],
+    [
+     "Təkər və döşəmə",
+     "Təkərlərə qulluq edin; yamac, pillə, kabel və yumşaq torpaqdan çəkinin"
+    ],
+    [
+     "Başlanğıc qüvvə",
+     "Başlamaq və dayandırmaq ən çox qüvvə tələb edir; kömək alın və ya mühərrikli vasitə istifadə edin"
+    ]
+   ],
+   "notes": "İtələmək adətən çəkməkdən yaxşıdır. Rahat hündürlükdə tutacaq və saz təkərlər böyük fərq yaradır.\n\nBaşlamaq və dayandırmaq ən çox güc tələb edir, harada dayanacağınızı planlaşdırın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Worker pushing a loaded cart with hands between hip and shoulder height\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"250\" y=\"360\" width=\"270\" height=\"130\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"270\" y=\"290\" width=\"100\" height=\"70\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"270\" y=\"319.4\" width=\"100\" height=\"8.4\" fill=\"#081B33\" opacity=\".25\"/><rect x=\"390\" y=\"300\" width=\"110\" height=\"60\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"390\" y=\"325.2\" width=\"110\" height=\"7.199999999999999\" fill=\"#081B33\" opacity=\".25\"/><circle cx=\"290\" cy=\"515\" r=\"24\" fill=\"#081B33\"/><circle cx=\"480\" cy=\"515\" r=\"24\" fill=\"#081B33\"/><path d=\"M250 380 L215 380\" stroke=\"#9AA9B8\" stroke-width=\"12\" stroke-linecap=\"round\"/><g transform=\"translate(150,540) scale(2.2)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M190 285 L215 380\" stroke=\"#F28C28\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M70 200 H170 M150 180 L172 200 L150 220\" stroke=\"#22B38F\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "gloves",
+   "layout": "table",
+   "title": "Əl ilə daşıma üçün FMV",
+   "head": [
+    "FMV",
+    "Məqsəd"
+   ],
+   "rows": [
+    [
+     "Əlcəklər",
+     "Tutum və kəsik, sürtülmə, isti və soyuqdan mühafizə"
+    ],
+    [
+     "Təhlükəsizlik ayaqqabısı",
+     "Barmaqları düşən yükdən qoruyur; sürüşməyən altlıq"
+    ],
+    [
+     "Uzun qol və ya qol qoruyucu",
+     "Vərəq və çubuqların iti kənarlarından mühafizə"
+    ],
+    [
+     "Ölçünü yoxlayın",
+     "İri əlcək və ya geyim tutumu və hərəkəti azalda bilər"
+    ]
+   ],
+   "notes": "Mühafizə vasitəsi əl, ayaq və qolları kəsik, əzilmə və istidən qoruyur. Beli qorumur və yükü yüngülləşdirmir.\n\nƏlcəklərin tutmağa imkan verdiyini yoxlayın."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 4",
+   "q": "Ağır qutunu dəqiq divara söykəməlisiniz. Daha təhlükəsiz yol nədir?",
+   "a": "Əvvəlcə qutunu divarın yaxınlığına qoyun, sonra yerinə sürüşdürün. Onu əldə tutarkən dəqiq yerləşdirməyə cəhd etməyin.",
+   "notes": "Qutunu divarın yaxınlığına qoyub sonra sürüşdürün. Dəqiq qoymaq üçün uzadılmış qollarda tutmaq belə böyük gərginlik salır və barmaqları əzir."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Tipik sahə yükləri və komanda ilə daşıma",
+   "num": "05",
+   "notes": "Müəyyən yüklər sahələrdə təkrar-təkrar gəlir. Bu hissə onları necə daşımağı göstərir."
+  },
+  {
+   "id": "team",
+   "layout": "bullets",
+   "title": "Komanda ilə daşıma",
+   "items": [
+    "Komanda ilə qaldırmanı yalnız vasitələr praktik mümkün olmayanda istifadə edin",
+    "Komanda hər üzvün təkbaşına qaldırdığının cəmindən az qaldıra bilər",
+    "Boy və imkanları oxşar adamlar seçin",
+    "Bir nəfər aparır və aydın komandalar verir: \"hazır, qaldır\", \"dayan\", \"endir\"",
+    "Qaldırmazdan əvvəl marşrut və qoyma nöqtəsini planlaşdırın"
+   ],
+   "notes": "İki və daha çox adam tam toplanmır: bir-birinə mane ola bilər. Adamları uyğunlaşdırın, bir aparıcı və aydın sözlər razılaşdırın, qaldırmazdan əvvəl marşrut və qoyma yerini müəyyən edin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Two workers carrying a pipe together at the same height\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"330\" width=\"440\" height=\"34\" rx=\"17\" fill=\"#9AA9B8\"/><ellipse cx=\"80\" cy=\"347\" rx=\"10\" ry=\"17\" fill=\"#081B33\"/><g transform=\"translate(170,540) scale(2.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(430,540) scale(2.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "pipes",
+   "layout": "cards",
+   "title": "Borular, çubuqlar və uzun yüklər",
+   "cards": [
+    [
+     "Marşrutu planlaşdırın",
+     "Künc, qapı, adamlar və yuxarıdakı maneələri yoxlayın"
+    ],
+    [
+     "Birlikdə qaldırın",
+     "Eyni çiyində və ya eyni hündürlükdə daşıyıb addımlarınızı uyğunlaşdırın"
+    ],
+    [
+     "Uzun yüklər",
+     "Çox adam əvəzinə boru arabası, diyircək və ya qaldırma avadanlığı istifadə edin"
+    ],
+    [
+     "Uclar",
+     "Dönərkən uzun yükün uclarına baxın; sıx sahələrdə siqnalçı istifadə edin"
+    ]
+   ],
+   "notes": "Uzun yüklərin ucları yellənir və geniş dönmə tələb edir. Marşrutu yoxlayın, birlikdə daşıyın, diyircək və ya arabadan istifadə edin.\n\nSıx sahələrdə kimsə uclara baxsın."
+  },
+  {
+   "id": "drums",
+   "layout": "cards",
+   "title": "Çəlləklər, qablar və mayelər",
+   "cards": [
+    [
+     "Çəlləklər",
+     "Çəllək arabası, qaldırıcı və ya palet arabası istifadə edin; dolu çəlləkləri əl ilə qaldırmayın"
+    ],
+    [
+     "Konteynerlər",
+     "Qapaqları bağlayın; maye yerini dəyişib yükü qeyri-sabit edir"
+    ],
+    [
+     "Nasoslar",
+     "Əyib tökmək və ya daşımaq əvəzinə çəllək nasosu ilə köçürün"
+    ],
+    [
+     "Kimyəvi maddələr",
+     "Davranış və dağılma ehtiyatları üçün təhlükəsizlik məlumat vərəqinə (SDS) baxın"
+    ]
+   ],
+   "notes": "Maye hərəkət edib qabı gözlənilmədən dartır. Çəllək avadanlığı və nasos istifadə edib qapaqları bağlayın.\n\nKimyəvi maddə üçün qaba toxunmazdan əvvəl SDS-i oxuyun."
+  },
+  {
+   "id": "cylinders",
+   "layout": "bullets",
+   "title": "Qaz balonları",
+   "items": [
+    "Balonları bərkidilmiş halda xüsusi balon arabasında daşıyın",
+    "Daşıma zamanı klapanı qapağı və ya qoruyucusu ilə qoruyun",
+    "Balonu heç vaxt klapanından və ya klapan qapağından qaldırmayın",
+    "Balonları salmayın və bir-birinə vurmağa qoymayın",
+    "Saxlayarkən və istifadədə balonları şaquli bərkidin"
+   ],
+   "notes": "Balon ağırdır və təzyiq altında qaz saxlayır. Düzgün arabadan istifadə edib bərkidin, klapanı qoruyun, qapaq və ya klapandan heç vaxt qaldırmayın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Gas cylinder moved on a cylinder trolley\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"300\" y=\"190\" width=\"18\" height=\"350\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"330\" y=\"210\" width=\"90\" height=\"300\" rx=\"40\" fill=\"#22B38F\"/><rect x=\"355\" y=\"175\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#081B33\"/><path d=\"M318 260 H330 M318 440 H330\" stroke=\"#081B33\" stroke-width=\"10\"/><circle cx=\"330\" cy=\"520\" r=\"22\" fill=\"#081B33\"/><circle cx=\"440\" cy=\"520\" r=\"22\" fill=\"#081B33\"/><rect x=\"300\" y=\"505\" width=\"150\" height=\"12\" fill=\"#9AA9B8\"/><g transform=\"translate(170,540) scale(2.2)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M210 290 L300 200\" stroke=\"#F28C28\" stroke-width=\"14\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "valves",
+   "layout": "cards",
+   "title": "Klapanlar, flanslar və qurğu hissələri",
+   "cards": [
+    [
+     "Əvvəlcə çəki",
+     "Daşımazdan əvvəl çəkini datasheet və ya ad lövhəsindən yoxlayın"
+    ],
+    [
+     "Bağlama nöqtələri",
+     "Ağır əşyalar üçün nəzərdə tutulan qaldırma nöqtələrindən və avadanlıqdan istifadə edin"
+    ],
+    [
+     "Yöndəmsiz yerlər",
+     "Boru rəfləri və çuxurlarda girişi planlaşdırın; yükü uzadılmış qollarda saxlamaqdan çəkinin"
+    ],
+    [
+     "Volanlar",
+     "Sərt klapanlar üçün volanı silkələmək yox, klapan açarı və ya aktuator istifadə edin"
+    ]
+   ],
+   "notes": "Qurğu hissələri əslindən yüngül görünür. Əvvəlcə çəkini yoxlayıb qaldırma nöqtəsi və avadanlıqdan istifadə edin.\n\nSərt volan üçün silkələmək yox, düzgün açar istifadə edin və ya texniki xidmət istəyin."
+  },
+  {
+   "id": "site-hot",
+   "layout": "bullets",
+   "title": "Hava və sahə şəraiti",
+   "items": [
+    "İsti yorğunluğu artırır: ağır işi sərin saatlara planlaşdırın, su və istirahət verin",
+    "Soyuq tutumu və çevikliyi azaldır: uyğun əlcək geyinin və isinin",
+    "Külək vərəq və panelləri yelkən edir: yönəldici ip istifadə edin və ya işi dayandırın",
+    "Palçıq, yağış və yamac: marşrutu yaxşılaşdırın və ya mexaniki daşıma istifadə edin"
+   ],
+   "notes": "İsti yorur, soyuq barmaqları keyidir, külək vərəqi tutur, palçıq ayağı sürüşdürür. Planı havaya görə dəyişin, yükü idarə edə bilmirsinizsə dayanın."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 5",
+   "q": "Dörd işçi sıx bir anbar meydanından 6 metrlik polad boru daşımaq istəyir. Əvvəlcə nə olmalıdır?",
+   "a": "Əvvəlcə mexaniki daşımanı nəzərdən keçirin. Komanda ilə daşıma yenə lazımdırsa, marşrutu planlaşdırın, komanda üçün bir aparıcı seçin və sahəni boşaldın.",
+   "notes": "Əvvəlcə maşın və ya arabanın borunu daşıya bilib-bilmədiyini soruşun. Adamlar daşımalıdırsa, marşrut planlaşdırın, bir aparıcı seçin və başqalarını yoldan uzaqlaşdırın."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Sağlamlıq, bildirmə və nəzarət",
+   "num": "06",
+   "notes": "Son hissə sağlamlıq əlamətləri, vəzifələr və qeydləri əhatə edir."
+  },
+  {
+   "id": "symptoms",
+   "layout": "cards",
+   "title": "Erkən əlamətləri bildirin",
+   "cards": [
+    [
+     "Nişanlar",
+     "Bel, boyun, çiyin, qol və ya əllərdə ağrı, sərtlik, qarışqalanma və ya keyimə"
+    ],
+    [
+     "Niyə erkən",
+     "Erkən bildiriş zədə daimi olmazdan əvvəl işi dəyişməyə imkan verir"
+    ],
+    [
+     "Nə etməli",
+     "Rəhbərinizə deyin; varsa, peşə sağlamlığı xidmətindən istifadə edin"
+    ],
+    [
+     "İşə qayıtma",
+     "Zədədən sonra bərpa müddətində iş uyğunlaşdırılmalı ola bilər"
+    ]
+   ],
+   "notes": "Ağrı, sərtlik və ya qarışqalanma erkən xəbərdarlıqdır. Erkən bildirmək zərər daimi olmazdan əvvəl işi dəyişməyə imkan verir.\n\nDemək zəiflik deyil; gizlətmək bərpanı uzadır."
+  },
+  {
+   "id": "employees",
+   "layout": "bullets",
+   "title": "İşçi kimi vəzifələriniz",
+   "items": [
+    "Təhlükəsiz iş sisteminə əməl edin və verilən kömək vasitələrindən istifadə edin",
+    "Çətin yük və işlər barədə rəhbərinizə deyin",
+    "Həddən artıq ağır saydığınız yükü qaldırmağa cəhd etməyin — kömək və ya vasitə istəyin",
+    "Zədə, az qala qəza və zədəli daşıma avadanlığı barədə bildirin",
+    "Təlimlərdə və öz işlərinizin qiymətləndirilməsində iştirak edin"
+   ],
+   "notes": "Sizin payınız: vasitələrdən istifadə edin, razılaşdırılmış üsula əməl edin, kömək istəyin, zədəli avadanlıq və problemləri bildirin.\n\nİşi yaxşı bilirsiniz, onu asanlaşdırmaq üçün ideyalarınızı paylaşın."
+  },
+  {
+   "id": "supervisor",
+   "layout": "bullets",
+   "title": "Rəhbərin rolu",
+   "items": [
+    "Hər daşıma işinin qiymətləndirməsi və razılaşdırılmış tədbirləri olduğuna əmin olun",
+    "Vasitələrin mövcud, saz və istifadə olunduğunu yoxlayın",
+    "Əyilmə, burulma, həddən artıq uzanma və tələsməyə göz qoyun; düzəldin",
+    "Təkrarlanan işləri növbələşdirin, istidə istirahət planlaşdırın",
+    "Narahatlıq şikayətlərinə hərəkət edin və işə yenidən baxın"
+   ],
+   "notes": "Rəhbər vaxt və avadanlıq verir, işin real necə görüldüyünə baxır və şikayətlərə reaksiya verir.\n\nArabanı gətirmək üçün dayananı tərifləmək plakatdan çox öyrədir."
+  },
+  {
+   "id": "records",
+   "layout": "table",
+   "title": "Auditorun tələb edəcəyi qeydlər",
+   "head": [
+    "Qeyd etmək",
+    "Məqsəd"
+   ],
+   "rows": [
+    [
+     "Əl ilə daşıma qiymətləndirmələri",
+     "İşlərin qiymətləndirildiyini və tədbirlərin seçildiyini göstərir"
+    ],
+    [
+     "İş metodu sənədləri və toolbox talk",
+     "Tədbirlərin çatdırıldığını göstərir"
+    ],
+    [
+     "Təlim qeydləri",
+     "İşçilərin daşıma və vasitələr üzrə öyrədildiyini göstərir"
+    ],
+    [
+     "Kömək vasitələrinin yoxlanması",
+     "Avadanlığın istifadəyə təhlükəsiz olduğunu göstərir"
+    ],
+    [
+     "Hadisə və xəstəlik hesabatları",
+     "Meylləri göstərib işlərin yenidən baxılmasına səbəb olur"
+    ]
+   ],
+   "notes": "Qeydlər işlərin qiymətləndirildiyini, adamların öyrədildiyini, avadanlığın yoxlandığını və bildirişlərə reaksiya verildiyini göstərir. Qısa və real olsun: heç kimin istifadə etmədiyi qiymətləndirmə heç kimi qorumur."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 6",
+   "q": "İşçi deyir ki, başdan yuxarı rəflərə bir həftə yük qoyandan sonra çiyni ağrıyır. Rəhbər nə etməlidir?",
+   "a": "Bildirişi ciddi qəbul edin, işi nəzərdən keçirin (saxlama hündürlüyünü aşağı salın, pilləli platforma əlavə edin və ya işi növbələşdirin) və varsa, peşə sağlamlığına yönləndirin.",
+   "notes": "Şikayəti ciddi qəbul edin. İşi indi dəyişin, məsələn, rəfləri aşağı salın və ya pillə verin, işi növbələşdirin və peşə sağlamlığı məsləhəti təşkil edin."
+  },
+  {
+   "id": "deep-1",
+   "title": "Bel və çiyinlər niyə zədələnir",
+   "notes": "Dörd səbəbi xatırlayın: bədəndən məsafə, burulma, təkrar və pis düzüm. Hər birini adətən az xərclə yaxşılaşdırmaq olar.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Yük bədəndən uzaqda",
+     "Uzanmaq aşağı belə düşən qüvvəni qat-qat artırır."
+    ],
+    [
+     "Burulma",
+     "Yüklə dönmək ayaqla dönməkdən çox disklərə gərginlik salır."
+    ],
+    [
+     "Təkrar",
+     "Çox yüngül qaldırma bir ağır qaldırma qədər zərər verə bilər."
+    ],
+    [
+     "Pis düzüm",
+     "Döşəmə səviyyəsində saxlama bütün gün dərin əyilməyə məcbur edir."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: klapan anbarı (şərti)",
+   "notes": "Bu şərti halda ən yaxşı həll qaldırma kursu yox, klapanları bel hündürlüyündə arabayla saxlamaq idi.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Ağır klapanlar döşəmədə saxlanılır"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Saxlama hündürlüyü nəzərə alınmayıb"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Bel hündürlüyünə qaldırın, araba verin"
+    ],
+    [
+     "Dərs",
+     "Dizayn gərginliyi texnikadan yaxşı aradan qaldırır"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: iki nəfərlə daşıma (şərti)",
+   "notes": "Bir aparıcı olmasa, iki adam fərqli anlarda qaldırır və endirir. Yükə toxunmazdan əvvəl sözləri razılaşdırın.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "İki işçi uzun boru daşıyır və biri erkən buraxır"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Razılaşdırılmış aparıcı və ya siqnal yoxdur"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Aparıcı təyin edin, komandanı razılaşdırın, yolu yoxlayın"
+    ],
+    [
+     "Dərs",
+     "Komanda ilə qaldırma ünsiyyət tələb edir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: sürətli TILE qiymətləndirməsi",
+   "notes": "Hər amili, tapıntısını və tədbirini oxuyun. Öz işinizi sürətli qiymətləndirmək üçün bu nümunədən istifadə edin.",
+   "layout": "table",
+   "head": [
+    "Əmsal",
+    "Tapıntı",
+    "Tədbir"
+   ],
+   "rows": [
+    [
+     "Tapşırıq",
+     "Döşəmədən qaldırma, burulma",
+     "Paleti qaldırın, düzümü döndərin"
+    ],
+    [
+     "Fərdi (Individual)",
+     "Yeni işçi, təlimat yoxdur",
+     "İşdən əvvəl öyrədin"
+    ],
+    [
+     "Yük",
+     "İri kisələr görüşü kəsir",
+     "Kiçik kisə və ya araba"
+    ],
+    [
+     "Mühit",
+     "Yaş rampa",
+     "Təmizləyin, örtün, düz yoldan istifadə edin"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "Bu mənbələr qaydaları və alətləri verir. Milli qanun və sahə proseduru birincidir.",
+   "layout": "bullets",
+   "items": [
+    "UK Manual Handling Operations Regulations 1992, HSE L23",
+    "90/269/EEC Şura Direktivi",
+    "ISO 11228 seriyası, Erqonomika: əl ilə daşıma",
+    "UK HSE MAC və RAPP qiymətləndirmə alətləri"
+   ]
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Əl ilə daşıma üçün qızıl qaydalar",
+   "items": [
+    "Maşın edə bilirsə, əl ilə daşımadan çəkinin",
+    "Tapşırığı, yükü, yeri və adamı qiymətləndirin",
+    "Verilən kömək vasitəsindən istifadə edin",
+    "Marşrutu və qoyma nöqtəsini planlaşdırın",
+    "Yükü belə yaxın saxlayın",
+    "Burulmayın — ayaqlarla dönün",
+    "Ağır və yöndəmsiz yüklərdə kömək istəyin",
+    "Ağrını erkən bildirin"
+   ],
+   "notes": "Səkkiz qayda kursun ardıcıllığını izləyir: çəkinin, qiymətləndirin, vasitə istifadə edin, planlaşdırın, yaxın saxlayın, burulmayın, kömək istəyin və erkən bildirin."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Bədəndən öhdəsindən gəlməyi istəməzdən əvvəl işi dəyişin",
+   "sub": "Əvvəlcə daşımadan çəkinin, vasitələrdən istifadə edib işləri yenidən qurun. Yaxşı texnika sizi qoruyur, amma pis qurulmuş işi təhlükəsiz etmir.",
+   "notes": "Əvvəlcə işi dəyişin, sonra yaxşı texnikadan istifadə edin. Beliniz pis qurulmuş işin bədəlini ödəməməlidir."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik — ağılla qaldırın, sağlam qalın",
+   "sub": "20 suallıq yekun imtahana başlamaq üçün İmtahan bölməsini açın.",
+   "notes": "20 suallıq yekun imtahanı başlamaq üçün \"Exam\" bölməsini açın."
+  }
+ ]
+}
