@@ -3,7 +3,7 @@
 import json, re, html, pathlib, sys
 ROOT = pathlib.Path(__file__).resolve().parents[3]
 SRC = ROOT / 'training' / 'src'
-TAG = '<script src="/assets/course-live.js?v=4" defer></script>\n'
+TAG = '<script src="/assets/course-live.js?v=5" defer></script>\n'
 UNIT = {'en': ('h', 'min'), 'ru': ('ч', 'мин'), 'az': ('saat', 'dəq')}
 
 def words(c):

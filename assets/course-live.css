@@ -126,10 +126,8 @@
   main.app{padding:8px 8px 40px!important}
   .intro h1{font-size:20px!important;margin:0!important;display:inline;vertical-align:middle}
   .intro .about{display:inline-block;margin-left:8px;vertical-align:middle;font:600 12px Inter,sans-serif;border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:999px;padding:4px 10px;cursor:pointer}
-  .intro .pill,.intro p{display:none}
-  .intro.open .pill{display:inline-block;margin-top:8px}
+  .intro p{display:none}
   .intro.open p{display:block;margin:8px 0 0;font-size:13px;line-height:1.45}
-  .intro.open p.fine{font-size:11px}
   .tabs{margin:8px 0!important}
   .tabs button{padding:6px 14px!important;font-size:13px!important}
   .controls{padding:8px 10px!important;gap:8px!important}
