@@ -1,5 +1,5 @@
 // "Report an error" under a finished document. Writes to ai_error_reports (qhse-platform migration 0029); the document text is not sent.
-import { KINDS, placesOf, reportRow } from "./report-core.js?v=1";
+import { KINDS, placesOf, reportRow } from "./report-core.js?v=2";
 export function initReport(host, { supabase, state }) {
   host.innerHTML = `<button type="button" class="secondary" data-r="open" aria-expanded="false" style="min-height:44px">Report an error in this document</button>
 <form class="panel2 quick hidden" data-r="form" style="margin-top:10px"><h3>Report an error</h3>

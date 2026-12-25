@@ -1,4 +1,6 @@
 import { buildToolbox } from "./toolbox.js";
+import { buildPlan } from "./plans.js";
+import { MIGRATION_0030 } from "./documents.js";
 import { getMaster, masterForSteps, masterForGeneral, assembleStep, conditionRows, buildGeneral } from "./library.js";
 import { checkWork, SPECIALIST } from "./work-match.js";
 import { getMsLibrary, pickMsTemplate, templateFromMaster, buildMsDocument, finaliseMs, stageOf } from "./ms-library.js";
@@ -15,7 +17,7 @@ import { getDcLibrary, buildRegister, finaliseRegister, registerChunks, complete
 const JSON_HEADERS = { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" };
 const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: JSON_HEADERS });
 const MAX_BODY = 96_000;
-const TYPES = new Set(["risk_assessment", "method_statement", "document_control", "iso_audit", "document_review", "toolbox_talk"]);
+const TYPES = new Set(["risk_assessment", "method_statement", "document_control", "iso_audit", "document_review", "toolbox_talk", "hse_plan", "emergency_plan"]);
 const REQUIRED = {
   risk_assessment: ["task", "location", "work_steps"],
   method_statement: ["task", "location", "work_steps"],
@@ -208,6 +210,18 @@ export async function onRequestPost({ request, env }) {
         await supabase(base + "/rest/v1/ai_document_audit_events", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, document_id:row.id, actor_id:profile.id, event_type:"ai_draft_generated", details:{ document_type:type, model:tb.model } });
       }
       return json({ status:"draft_ready", plan:{ ...planInfo, used:planInfo.used + 1 }, document_id:row?.id, revision:0, document:tb.doc, open_items:tb.doc.missing_information.length, quality_issues:[], message:tb.note || "The talk is ready." });
+    }
+    if (type === "hse_plan" || type === "emergency_plan") {
+      if (!MIGRATION_0030 && env.AI_MIGRATION_0030 !== "yes") return json({ status: "error", error: "This kind of document is not available yet." }, 409);
+      const pl = await buildPlan({ env, type, intake });
+      if (pl.fail) return json(pl.fail, pl.code);
+      const facts = Object.fromEntries(Object.entries(intake).filter(([k, v]) => /^(plan_|project$|location$|document_no$|document_template_id$|document_format$|start_date$)/.test(k) && typeof v === "string").map(([k, v]) => [k, safeText(v, 3000)]));
+      const row = (await supabase(base + "/rest/v1/ai_documents", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, project_id:input.project_id || null, document_type:type, title:safeText(pl.doc.title, 240), status:"draft", intake:facts, missing_information:pl.doc.missing_information, generated_content:pl.doc, rendered_text:JSON.stringify(pl.doc, null, 2), created_by:profile.id, model_metadata:{ model:"library", generation_mode:"library", expert_library:type, schema_version:"1.9", generated_at:new Date().toISOString() } }))?.[0];
+      if (row) {
+        await supabase(base + "/rest/v1/ai_document_versions", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, document_id:row.id, revision:0, content:pl.doc, created_by:profile.id, change_note:"Created from the library" });
+        await supabase(base + "/rest/v1/ai_document_audit_events", token, env.SUPABASE_ANON_KEY, "POST", { organization_id:orgId, document_id:row.id, actor_id:profile.id, event_type:"ai_draft_generated", details:{ document_type:type, model:"library" } });
+      }
+      return json({ status:"draft_ready", plan:{ ...planInfo, used:planInfo.used + 1 }, document_id:row?.id, revision:0, document:pl.doc, open_items:pl.doc.missing_information.length, quality_issues:[], message:"The plan is ready." });
     }
     const gaps = missingFields(type, intake);
     if (gaps.length) {
