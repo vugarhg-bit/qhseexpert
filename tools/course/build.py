@@ -180,10 +180,8 @@ def build(c, lang='en', avail=('en',)):
     slides = [re.sub(r'<aside>.*?</aside>', '', slide(s, i), flags=re.S) for i, s in enumerate(c['slides'])]
     data = {'course': {k: c[k] for k in ('code','title','subtitle','duration')} | {'pass': 80},
             'slides': slides, 'notes': [s.get('notes', '') for s in c['slides']], 'titles': [s['title'] for s in c['slides']]}
-    b64 = base64.b64encode(json.dumps(c['questions']).encode()).decode()
     t = (HERE / 'page-template.html').read_text(encoding='utf-8')
-    rep = {'__DECKCSS__': scoped_css(), '__COURSE__': json.dumps(data), '__QB__': b64,
-           '__PLAN__': json.dumps({int(k): v for k, v in c['plan'].items()}),
+    rep = {'__DECKCSS__': scoped_css(), '__COURSE__': json.dumps(data), '__PLAN__': json.dumps({int(k): v for k, v in c['plan'].items()}),
            '__TITLE__': e(c['title']), '__CODE__': e(c['code']), '__SLUG__-attempts': c.get('attempts', c['slug']) + '-attempts', '__SLUG__': c['slug'],
            '__NS__': str(len(slides)), '__NP__': str(len(c['plan'])), '__STATUS__': e({'New': {'ru': 'Новый', 'az': 'Yeni'}.get(lang, 'New')}.get(c['status'], c['status']) if False else ({'ru': 'Новый', 'az': 'Yeni'}.get(lang, c['status']) if c['status'] == 'New' else c['status'])),
            '__LANG__': lang, '__PARTWORD__': T.PART_WORD[lang], '__LANGS__': langlinks(c['slug'], lang, avail)}
@@ -238,6 +236,13 @@ def cards(cat):
         out.append(CARD.format(**d))
     return '\n'.join(out)
 
+def load(f):
+    """Course source plus its private question bank (training/banks, see banks.mjs)."""
+    c = json.loads(f.read_text(encoding='utf-8'))
+    bank = ROOT / 'training' / 'banks' / f.name
+    if bank.exists(): c['questions'] = json.loads(bank.read_text(encoding='utf-8'))['questions']
+    return c
+
 def parity(en, tr, lang):
     """A translation must keep the structure of the English source (ids, layouts, answer positions)."""
     err = []
@@ -256,14 +261,14 @@ def main():
         if m: langs.setdefault(m.group(1), {})[m.group(2)] = f
     for f in sorted(src.glob('*.json')):
         if re.fullmatch(r'.+\.(ru|az)\.json', f.name): continue
-        try: c = json.loads(f.read_text(encoding='utf-8'))
+        try: c = load(f)
         except Exception as x: bad += 1; print('SKIPPED', f.name, 'invalid JSON:', x); continue
         err = validate(c)
         if err:
             bad += 1; print('SKIPPED', f.name, '\n  - ' + '\n  - '.join(err[:20])); continue
         trs = {}
         for lg, tf in langs.get(c['slug'], {}).items():
-            try: tc = json.loads(tf.read_text(encoding='utf-8'))
+            try: tc = load(tf)
             except Exception as x: bad += 1; print('SKIPPED', tf.name, 'invalid JSON:', x); continue
             err = validate(tc) + parity(c, tc, lg)
             if err: bad += 1; print('SKIPPED', tf.name, '\n  - ' + '\n  - '.join(err[:20])); continue

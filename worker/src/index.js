@@ -3,8 +3,16 @@
 //  POST /checkout  {cert}  -> creates a Polar checkout ($20) that carries the certificate data, returns {url}
 //  POST /webhook           -> Polar "order.paid": registers the certificate in KV
 //  GET  /cert?id=ID        -> returns the registered certificate (used by /verify/ and the exam page)
-import BANKS from "./banks.js";
+import SEALED from "./banks.enc.js";
+import { open } from "./vault.js";
 import { start, submit } from "./exam.js";
+
+let banks;                                   // decrypted once per Worker instance
+const loadBanks = async env => env.BANKS || (banks ||= await open(SEALED, env.BANK_KEY));
+
+// Passes from before the server-side exam (2026-12-25) have no server record; honour them for two weeks.
+const LEGACY_LAST_ID_DATE = "20261225", LEGACY_UNTIL = Date.parse("2027-01-09T00:00:00Z");
+const isLegacy = id => Date.now() < LEGACY_UNTIL && ID_RE.test(id) && id.split("-").at(-2) <= LEGACY_LAST_ID_DATE;
 
 const ID_RE = /^[A-Z0-9]{2,8}(-[A-Z0-9]{2,12}){1,2}-\d{8}-[A-Z0-9]{4}$/;
 const cors = (env, req) => {
@@ -42,13 +50,14 @@ export default {
 
     // Safe configuration diagnostic: reports presence only, never secret values.
     if (url.pathname === "/health" && req.method === "GET") {
-      const checks = { kv: !!env.CERTS, polarToken: !!env.POLAR_TOKEN, polarWebhookSecret: !!env.POLAR_WEBHOOK_SECRET, certificateProduct: !!env.CERT_PRODUCT_ID };
+      let exam = false; try { exam = Object.keys(await loadBanks(env)).length > 0; } catch {}
+      const checks = { exam, kv: !!env.CERTS, polarToken: !!env.POLAR_TOKEN, polarWebhookSecret: !!env.POLAR_WEBHOOK_SECRET, certificateProduct: !!env.CERT_PRODUCT_ID };
       return json(env, req, { service: "qhse-certs", ok: Object.values(checks).every(Boolean), checks });
     }
 
     if ((url.pathname === "/exam/start" || url.pathname === "/exam/submit") && req.method === "POST") {
       let b; try { b = await req.json(); } catch { return json(env, req, { error: "bad json" }, 400); }
-      const [data, status] = url.pathname === "/exam/start" ? await start(env, BANKS, b || {}) : await submit(env, b || {});
+      const [data, status] = url.pathname === "/exam/start" ? await start(env, await loadBanks(env), b || {}) : await submit(env, b || {});
       return json(env, req, data, status);
     }
 
@@ -58,9 +67,11 @@ export default {
       const passed = await env.CERTS.get("pass:" + clip(c?.id, 40).toUpperCase());
       const registered = !passed && await env.CERTS.get("cert:" + clip(c?.id, 40).toUpperCase());
       if (registered) return json(env, req, { registered: true, verify: `${env.SITE}/verify/?id=${clip(c.id, 40).toUpperCase()}` });
-      if (!passed) return json(env, req, { error: "no passed exam for this number" }, 403);
-      const p = JSON.parse(passed);
-      c = { ...p, name: clip(c?.name, 120) || p.name, company: clip(c?.company, 120), email: clip(c?.email, 160) || p.email };
+      if (!passed && !isLegacy(clip(c?.id, 40).toUpperCase())) return json(env, req, { error: "no passed exam for this number" }, 403);
+      if (passed) {
+        const p = JSON.parse(passed);
+        c = { ...p, name: clip(c?.name, 120) || p.name, company: clip(c?.company, 120), email: clip(c?.email, 160) || p.email };
+      }
       const cert = { id: clip(c?.id, 40).toUpperCase(), name: clip(c?.name, 120), company: clip(c?.company, 120), email: clip(c?.email, 160),
         course: clip(c?.course, 160), code: clip(c?.code, 30), date: clip(c?.date, 10), score: clip(c?.score, 10) };
       if (!ID_RE.test(cert.id) || cert.name.length < 3 || !/^\S+@\S+\.\S+$/.test(cert.email) || !/^\d{4}-\d{2}-\d{2}$/.test(cert.date) || !cert.course)

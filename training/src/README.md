@@ -72,6 +72,11 @@ Text limits so slides do not overflow: title ≤ 70 characters, bullet ≤ 90, c
 - Courses are "Certificate of Completion" courses. Never claim accreditation, licensing or equivalence to NEBOSH, IOSH, OSHA cards or lead auditor certification.
 - Course pages carry `noindex` (from the page template) while the status is not `Approved`.
 
-## Exam
+## Exam and question banks
 
-The question banks are bundled into the certificate Worker (worker/src/banks.js) and marked there; the pages hold no answers. After adding a course or a translation run `python3 -I tools/course/patch/banks.py`. Pushing to main redeploys the Worker. Test with `node worker/test/exam.test.mjs`.
+This repository is public, so question banks are not stored here in the clear. They live in `training/banks/<name>.json`
+(`{title, code, plan, questions}`, ignored by git) and, encrypted, in `worker/src/banks.enc.js`. The Worker marks the exam
+and the pages hold no questions or answers. The key is the Worker secret `BANK_KEY`.
+
+To change questions: `BANK_KEY=... node tools/course/banks.mjs unpack`, edit, `... pack`, commit, push to main.
+Test with `node worker/test/exam.test.mjs`.
