@@ -1,0 +1,1060 @@
+{
+ "slug": "calibration-measuring-equipment",
+ "code": "QE-CAL-01",
+ "title": "Ölçmə avadanlığının kalibrlənməsi və idarə edilməsi",
+ "subtitle": "İzlənilmə, intervallar və hədddən kənar hallarda tədbirlər — QA/QC işçiləri, texniklər və rəhbərlər üçün kurs",
+ "summary": "Kalibrləmə, təsdiqləmə və izlənilmə, ISO 9001 7.1.5 tələbləri, sertifikatlar və qeyri-müəyyənlik, avadanlıq reyestrləri və etiketlər, kalibrləmə intervalları, hədddən kənar təsirin qiymətləndirilməsi və sahə cihazları.",
+ "duration": "1 saat 10 dəq",
+ "status": "Approved",
+ "date": "2026-12-05",
+ "plan": {
+  "1": 4,
+  "2": 4,
+  "3": 3,
+  "4": 3,
+  "5": 4,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Ölçmə avadanlığının kalibrlənməsi və idarə edilməsi",
+   "sub": "Etibar edə biləcəyiniz, izlənilən və məqsədə uyğun ölçmələr",
+   "meta": "QHSE Expert · QE-CAL-01 kursu",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Pressure gauge with a green calibration label\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"440\" width=\"60\" height=\"100\" fill=\"#9AA9B8\"/><rect x=\"200\" y=\"510\" width=\"200\" height=\"30\" rx=\"6\" fill=\"#0E2F56\"/><circle cx=\"300\" cy=\"260\" r=\"188\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"260\" r=\"170\" fill=\"#FFFFFF\"/><path d=\"M190 370 L208 352\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M152 308 L176 300\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M146 236 L172 240\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M174 168 L195 184\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M229 121 L241 144\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M300 104 L300 130\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M371 121 L359 144\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M426 168 L405 184\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M454 236 L428 240\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M448 308 L424 300\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M410 370 L392 352\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M300 260 L360 156\" stroke=\"#F28C28\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"300\" cy=\"260\" r=\"18\" fill=\"#081B33\"/><rect x=\"420\" y=\"60\" width=\"130\" height=\"80\" rx=\"10\" fill=\"#22B38F\" transform=\"rotate(12 485 100)\"/><path d=\"M450 100 l20 20 l40 -40\" stroke=\"#FFFFFF\" stroke-width=\"12\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\" transform=\"rotate(12 485 100)\"/></svg>",
+   "notes": "Bu kursu müstəqil öyrənirsiniz. O, ölçmə cihazına etibar edib-etməyəcəyinizi necə bilməyi və edə bilməyəndə nə etməyi izah edir. Hər slaydın altındakı izahı oxuyun.\n\nSonda 20 suallıq imtahan var."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə bacaracaqsınız",
+   "items": [
+    "Kalibrləmə, təsdiqləmə, tənzimləmə və izlənilməni izah etmək",
+    "Ölçmə avadanlığı üçün ISO 9001 və ISO 45001 tələblərini təsvir etmək",
+    "Kalibrləmə sertifikatını oxuyub cihazın yararlılığını qiymətləndirmək",
+    "İdentifikasiya və status etiketli avadanlıq reyestri aparmaq",
+    "Kalibrləmə intervallarını və aralıq yoxlamaları təyin edib yenidən baxmaq",
+    "Cihaz hədddən kənar tapılanda düzgün hərəkət etmək"
+   ],
+   "notes": "Kursdan sonra əsas terminlərdən istifadə edə, sertifikatı yoxlaya, avadanlığa nəzarət edə və uğursuz kalibrləməyə reaksiya verə biləcəksiniz."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Ölçmə niyə vacibdir: terminlər və tələblər",
+     "10 dəq"
+    ],
+    [
+     "2",
+     "İzlənilmə, qeyri-müəyyənlik və sertifikatlar",
+     "10 dəq"
+    ],
+    [
+     "3",
+     "Avadanlığa nəzarət sistemi",
+     "5 dəq"
+    ],
+    [
+     "4",
+     "Kalibrləmə intervalları və aralıq yoxlamalar",
+     "5 dəq"
+    ],
+    [
+     "5",
+     "Hədddən kənar nəticələr və təsirin qiymətləndirilməsi",
+     "5 dəq"
+    ],
+    [
+     "6",
+     "Sahə cihazları və auditə hazırlıq",
+     "5 dəq"
+    ],
+    [
+     "—",
+     "Yekun imtahan: 20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Kurs ölçmənin vacibliyini, izlənilmə və sertifikatları, nəzarət sistemini, intervallar və yoxlamaları, uğursuz nəticələri və sahə cihazlarını əhatə edir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Ölçmə niyə vacibdir: terminlər və tələblər",
+   "num": "01",
+   "notes": "Qəbul və ya rədd barədə hər qərar rəqəmə söykənir. Bu hissə rəqəmin niyə etibarlı olmalı olduğunu göstərir."
+  },
+  {
+   "id": "why",
+   "layout": "statement",
+   "title": "Qəbul və ya rədd qərarı yalnız ölçmə qədər yaxşıdır",
+   "sub": "Təzyiq sınağı, bolt sıxma momenti, örtük qalınlığı və ya qaz göstəricisi, cihaz səhvdirsə, işi, məhsulu və ya adamları təhlükəyə buraxa bilər.",
+   "notes": "Qərar yalnız arxasındakı rəqəm qədər yaxşıdır. Manometr az göstərirsə, sınaq təzyiqi əslində düşündüyünüzdən xeyli yüksək ola bilər.\n\nNümunə: 4 faiz az göstərən hidrosınaq manometri o deməkdir ki, \"100 barda sınanmış\" xətt əslində təxminən 104 bar görüb. Qeyd mükəmməl görünür, amma yenə də səhvdir. Ona görə nəticəyə inanmazdan əvvəl cihaz yoxlanılır."
+  },
+  {
+   "id": "where",
+   "layout": "cards",
+   "title": "Layihələrimizdə qəbulu müəyyən edən ölçmələr",
+   "cards": [
+    [
+     "Təzyiq",
+     "Hidrostatik və pnevmatik təzyiq sınaqlarında manometr və qeydedicilər, qoruyucu klapanın ayar təzyiqi sınağı"
+    ],
+    [
+     "Mexaniki",
+     "Flans və konstruksiya boltlarında dinamometrik açarlar və bolt gəriciləri"
+    ],
+    [
+     "Ölçü",
+     "Yoxlamada istifadə olunan ştangenpərgar, mikrometr, lent, səviyyəölçən və qaynaq şablonları"
+    ],
+    [
+     "Təhlükəsizlik və proses",
+     "Qaz detektorları, termometrlər, multimetrlər, izolyasiya sınaqçıları və örtük qalınlığı ölçənləri"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vernier caliper measuring a pipe fitting\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"120\" width=\"480\" height=\"50\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"80\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"100\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"120\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"140\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"160\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"180\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"200\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"220\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"240\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"260\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"280\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"300\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"320\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"340\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"360\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"380\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"400\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"420\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"440\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"460\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"480\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"500\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"60\" y=\"120\" width=\"40\" height=\"230\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"330\" y=\"100\" width=\"90\" height=\"90\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"380\" y=\"190\" width=\"40\" height=\"160\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"100\" y=\"240\" width=\"280\" height=\"110\" rx=\"14\" fill=\"#22B38F\"/><rect x=\"100\" y=\"270\" width=\"280\" height=\"50\" fill=\"#1C9A7A\"/></svg>",
+   "notes": "Keçdi-keçmədi qərarını verən ölçmələri axtarın: təzyiq, moment, qalınlıq, ölçü, temperatur, qaz səviyyəsi. Həmin cihazlara nəzarət birinci lazımdır.\n\nÖz işiniz üçün qısa siyahı tutun: cihaz, nəyi həll edir, sahibi kimdir. Cihaz heç nəyi həll etmirsə, qəbul üçün istifadə olunmasın deyə \"yalnız göstərici üçün\" işarələnə bilər."
+  },
+  {
+   "id": "consequences",
+   "layout": "bullets",
+   "title": "Səhv ölçmə nəyə səbəb ola bilər",
+   "items": [
+    "Qüsurlu iş qəbul edilib sonradan istismarda sıradan çıxır",
+    "Yaxşı iş rədd edilir, təkrar iş, gecikmə və xərc yaranır",
+    "Qaz və ya təzyiq kimi təhlükəli şərait aşkarlanmır",
+    "Məhsulun geri çağırılması və ölçülən hər şeyin təkrar yoxlanması",
+    "Audit tapıntıları və sifarişçi etibarının itməsi"
+   ],
+   "notes": "Səhv ölçmə iki istiqamətdə uğursuz olur: pis iş keçir və ya yaxşı iş rədd edilir. İkisi də pula başa gəlir, birincisi adamlara zərər verə bilər.\n\nGizli qiymət şübhədir. Bir cihaz səhv tapılanda onun verdiyi hər nəticə, bəzən aylarla iş, sual altında qalır, təkrar sınaq və sifarişçi ilə mübahisələr yaranır."
+  },
+  {
+   "id": "terms",
+   "layout": "cards",
+   "title": "Qarışdırmamalı olduğunuz dörd termin (VIM)",
+   "cards": [
+    [
+     "Kalibrləmə",
+     "Cihazı qeyri-müəyyənliyi məlum etalonla müqayisə edib əlaqəni qeyd edir"
+    ],
+    [
+     "Verifikasiya",
+     "Obyektin müəyyən tələblərə, məsələn icazə verilən maksimum xətaya uyğun olduğuna obyektiv sübut"
+    ],
+    [
+     "Tənzimləmə",
+     "Cihazın göstəricisini həqiqi qiymətə yaxınlaşdıran əməliyyatlar; bu kalibrləmə deyil"
+    ],
+    [
+     "İzlənmə",
+     "Nəticə fasiləsiz, sənədləşdirilmiş kalibrləmə zənciri ilə etalona bağlanır"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Instrument compared against a reference standard\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><circle cx=\"170\" cy=\"260\" r=\"128\" fill=\"#9AA9B8\"/><circle cx=\"170\" cy=\"260\" r=\"110\" fill=\"#FFFFFF\"/><path d=\"M102 328 L121 309\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M79 290 L103 282\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M75 245 L101 249\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M92 204 L113 219\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M126 174 L138 198\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M170 164 L170 190\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M214 174 L202 198\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M248 204 L227 219\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M265 245 L239 249\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M261 290 L237 282\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M238 328 L219 309\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M170 260 L180 201\" stroke=\"#F28C28\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"170\" cy=\"260\" r=\"18\" fill=\"#081B33\"/><circle cx=\"430\" cy=\"260\" r=\"128\" fill=\"#9AA9B8\"/><circle cx=\"430\" cy=\"260\" r=\"110\" fill=\"#E3F6F0\"/><path d=\"M362 328 L381 309\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M339 290 L363 282\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M335 245 L361 249\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M352 204 L373 219\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M386 174 L398 198\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M430 164 L430 190\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M474 174 L462 198\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M508 204 L487 219\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M525 245 L499 249\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M521 290 L497 282\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M498 328 L479 309\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M430 260 L440 201\" stroke=\"#F28C28\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"430\" cy=\"260\" r=\"18\" fill=\"#081B33\"/><rect x=\"70\" y=\"420\" width=\"200\" height=\"30\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"330\" y=\"420\" width=\"200\" height=\"30\" rx=\"8\" fill=\"#22B38F\"/><path d=\"M285 260 L315 260 M300 245 L300 275\" stroke=\"#F5A623\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>",
+   "notes": "Kalibrləmə müqayisə edib fərqi bildirir. Tənzimləmə cihazı dəyişir. Təsdiqləmə tələbə görə qərar verir. İzlənilmə nəticəni tanınmış etalonlara bağlayır.\n\nKalibrlənmiş cihaz avtomatik yararlı deyil; kimsə nəticələri yoxlamalıdır.\n\nVanna otağındakı tərəzini düşünün. Onu məlum 10 kq çəki ilə müqayisə etmək kalibrləmədir. 10 kq göstərməsi üçün çarxı fırlatmaq tənzimləmədir. Məqsədiniz üçün kifayət olduğuna qərar vermək təsdiqləmədir."
+  },
+  {
+   "id": "iso9001",
+   "layout": "table",
+   "title": "ISO 9001 7.1.5.2 bəndi — ölçmə izlənilməsi",
+   "head": [
+    "Tələb",
+    "Praktikada"
+   ],
+   "rows": [
+    [
+     "İntervallarla və ya istifadədən əvvəl kalibrləyin və ya təsdiqləyin",
+     "Kalibrləmə qrafiki və istifadədən əvvəl yoxlamalar"
+    ],
+    [
+     "Milli və ya beynəlxalq etalonlara bağlanan etalonlarla",
+     "Səriştəli laboratoriyaların sertifikatları"
+    ],
+    [
+     "Belə etalon yoxdursa: istifadə edilən əsası qeyd edin",
+     "Sənədləşdirilmiş üsul faylda saxlanılır"
+    ],
+    [
+     "Kalibrləmə statusunu göstərmək üçün identifikasiya edilir",
+     "Unikal nömrə və status etiketi"
+    ],
+    [
+     "Tənzimləmə, zədə və korlanmadan qorunur",
+     "Plomb, qutu, saxlama, davranış"
+    ],
+    [
+     "Yararsız tapılarsa: əvvəlki nəticələrin etibarlılığını yoxlayın",
+     "Təsirin qiymətləndirilməsi və tədbirlər"
+    ]
+   ],
+   "notes": "İzlənilmə tələb olunan yerdə avadanlıq intervallarla kalibrlənir və ya təsdiqlənir, identifikasiya edilir və nəticəni pozacaq dəyişikliklərdən qorunur.\n\nPraktikada bu, reyestr, hər cihazda son tarix, etiket və ya başqa status işarəsi və hədddən kənar tapılanda nə baş verəcəyi haqqında qayda deməkdir."
+  },
+  {
+   "id": "iso9001-a",
+   "layout": "bullets",
+   "title": "ISO 9001 7.1.5.1 bəndi — resurslar məqsədə uyğun olmalıdır",
+   "items": [
+    "Ölçmə resursları monitorinq və ölçmə növünə uyğun olmalıdır",
+    "Məqsədinə uyğun qalması üçün saxlanılmalıdır",
+    "Uyğunluğun sübutu kimi sənədləşdirilmiş məlumat saxlanılır",
+    "İzlənilmə tələb olunanda və ya etibar üçün vacib olanda tətbiq edilir",
+    "Hansı cihazların kalibrləmə tələb etdiyini təşkilat müəyyən edir"
+   ],
+   "notes": "Əvvəlcə işə uyğun cihaz, sonra onu yararlı saxlamaq və sübut saxlamaq.\n\nGeniş yayılmış səhv səhv cihazdan düzgün istifadədir: çertyoj onda bir millimetr dözüm tələb edəndə lent. Ölçməzdən əvvəl diapazon və həlledicilik yoxlayın."
+  },
+  {
+   "id": "other-iso",
+   "layout": "cards",
+   "title": "Ölçmə avadanlığına toxunan digər standartlar",
+   "cards": [
+    [
+     "ISO 45001 9.1.1",
+     "Monitorinq və ölçmə avadanlığı tətbiq olunan qaydada kalibrlənir və ya təsdiqlənir, istifadə olunur və saxlanılır"
+    ],
+    [
+     "ISO 14001 9.1.1",
+     "Kalibrlənmiş və ya təsdiqlənmiş monitorinq avadanlığı uyğun qaydada istifadə olunur və saxlanılır"
+    ],
+    [
+     "ISO 10012:2026",
+     "Ölçmə idarəetmə sisteminə tələblər; 2003-cü il nəşrini əvəz edib"
+    ],
+    [
+     "ISO/IEC 17025:2017",
+     "Sınaq və kalibrləmə laboratoriyalarının səriştəsi; 2023-də təsdiq edilib"
+    ]
+   ],
+   "notes": "Təhlükəsizlik və ekoloji sistemlər də qaz detektorları və su analizatorları kimi ölçmələrdən asılıdır.\n\nSəs ölçən, işıq ölçən və ya pH zondu adamların qorunub-qorunmadığını və ya tullantının qanuni olub-olmadığını həll edə bilər. Onları emalatxana alətləri ilə eyni reyestrə daxil edin."
+  },
+  {
+   "id": "check1",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 1",
+   "q": "Texnik manometrin sıfır vintini fırladır ki, sıfır göstərsin. O, onu kalibrlədimi?",
+   "a": "Xeyr. Bu tənzimləmədir. Kalibrləmə manometri etalonla müqayisə edib nəticələri qeyri-müəyyənliyi ilə qeyd edir.",
+   "notes": "Xeyr. Vinti fırlatmaq tənzimləmədir. Kalibrləmə etalondan fərqi qeyd edir."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — İzlənilmə, qeyri-müəyyənlik və sertifikatlar",
+   "num": "02",
+   "notes": "Bu hissə əlinizdəki göstəricinin milli etalonlarla necə bağlandığını və sertifikatı necə oxumağı izah edir."
+  },
+  {
+   "id": "chain",
+   "layout": "steps",
+   "title": "İzlənilmə zənciri",
+   "steps": [
+    [
+     "SI və milli etalonlar",
+     "Milli metrologiya institutları SI vahidlərini həyata keçirib milli etalonları saxlayır"
+    ],
+    [
+     "Akkreditə olunmuş kalibrləmə laboratoriyası",
+     "Etalonları milli etalonlara qarşı göstərilmiş qeyri-müəyyənliklə kalibrləyir"
+    ],
+    [
+     "Daxili etalon",
+     "Akkreditə olunmuş laboratoriyanın kalibrlədiyi etalon manometr, çəki və ya plitələriniz"
+    ],
+    [
+     "İşçi cihaz",
+     "Etalona qarşı kalibrlənmiş sahə manometri və ya açarı"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Chain of linked calibrations from a reference down to a working instrument\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><circle cx=\"300\" cy=\"80\" r=\"46\" fill=\"#081B33\"/><circle cx=\"300\" cy=\"200\" r=\"52\" fill=\"#0E2F56\"/><circle cx=\"300\" cy=\"330\" r=\"58\" fill=\"#22B38F\"/><circle cx=\"300\" cy=\"465\" r=\"64\" fill=\"#F28C28\"/><path d=\"M300 126 L300 148\" stroke=\"#9AA9B8\" stroke-width=\"12\"/><path d=\"M300 252 L300 272\" stroke=\"#9AA9B8\" stroke-width=\"12\"/><path d=\"M300 388 L300 401\" stroke=\"#9AA9B8\" stroke-width=\"12\"/><rect x=\"420\" y=\"60\" width=\"120\" height=\"40\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"60\" y=\"440\" width=\"140\" height=\"50\" rx=\"8\" fill=\"#9AA9B8\"/></svg>",
+   "notes": "Cihazınız daha yaxşısı ilə, o da daha yaxşısı ilə, milli etalonlara qədər müqayisə olunur. Hər halqa bir az şübhə əlavə edir.\n\nBir addım yoxdursa, məsələn emalatxana manometrinizi öz yoxlanılmamış manometri ilə müqayisə edirsə, zəncir qırılıb və nəticəni müdafiə etmək olmur."
+  },
+  {
+   "id": "elements",
+   "layout": "bullets",
+   "title": "Kalibrləməni nə izlənilən edir",
+   "items": [
+    "Milli və ya beynəlxalq ölçmə etalonuna fasiləsiz zəncir",
+    "Hər addım üçün sənədləşdirilmiş ölçmə qeyri-müəyyənliyi",
+    "Sənədləşdirilmiş ölçmə proseduru",
+    "Laboratoriyanın adətən akkreditasiya ilə göstərilən texniki səriştəsi",
+    "SI vahidlərinə izlənilmə və uyğun kalibrləmə intervalları"
+   ],
+   "notes": "İzlənilmə fasiləsiz sənədləşdirilmiş zəncir, göstərilmiş qeyri-müəyyənlik və səriştəli adamlar tələb edir. Təkcə stiker heç nəyi sübut etmir.\n\nKalibrləmə sifariş edəndə dördünü də yazılı istəyin. Yalnız stiker qaytaran ucuz xidmət auditdə sizi sübutsuz qoyur."
+  },
+  {
+   "id": "accreditation",
+   "layout": "cards",
+   "title": "Kalibrləmə laboratoriyasının seçilməsi",
+   "cards": [
+    [
+     "Akkreditasiya",
+     "Tanınmış akkreditasiya orqanının ISO/IEC 17025 akkreditasiyasını axtarın"
+    ],
+    [
+     "Əhatə dairəsi",
+     "Cihaz növü, diapazon və qeyri-müəyyənliyin laboratoriyanın akkreditə dairəsinə daxil olduğunu yoxlayın"
+    ],
+    [
+     "Qarşılıqlı tanınma",
+     "Beynəlxalq razılaşmalardakı akkreditasiya orqanları bir-birinin laboratoriyalarını tanıyır"
+    ],
+    [
+     "Sifarişçi qaydaları",
+     "Bəzi sifarişçilər təsdiqlənmiş laboratoriya göstərir və ya yalnız akkreditə sertifikat tələb edir"
+    ]
+   ],
+   "notes": "ISO/IEC 17025 akkreditasiyası laboratoriyanın sadalanan fəaliyyətlərdə səriştəli olduğunu göstərir. Ölçdüyünüz kəmiyyət və diapazonun onun dairəsində olduğunu yoxlayın.\n\nSertifikatda akkreditasiya nişanına baxın və laboratoriyanın dərc etdiyi dairəni açın. Akkreditə laboratoriya dairədən kənar iş üçün akkreditəsiz sertifikat da verə bilər."
+  },
+  {
+   "id": "uncertainty",
+   "layout": "bullets",
+   "title": "Ölçmə qeyri-müəyyənliyi sadə dildə",
+   "items": [
+    "Hər ölçmənin şübhəsi var: nəticə qiymət üstəgəl-çıx aralıqdır",
+    "Sertifikatlar genişlənmiş qeyri-müəyyənliyi və əhatə əmsalını göstərir, çox vaxt k = 2",
+    "Qeyri-müəyyənlik yoxladığınız dözümlə müqayisədə kiçik olmalıdır",
+    "Həddə yaxın göstərici içəridə və ya kənarda ola bilər — qeyri-müəyyənlik həll edir",
+    "Sahədə istifadədən yaranan qeyri-müəyyənlik kalibrləmə qeyri-müəyyənliyinə əlavə olunur"
+   ],
+   "notes": "Heç bir ölçmə dəqiq deyil. Qeyri-müəyyənlik şübhənin nə qədər geniş olduğunu deyir. Həddə yaxın nəticə nə aydın keçmiş, nə aydın uğursuz ola bilər.\n\nNümunə: hədd 100, göstərici 99,5, qeyri-müəyyənlik ±1. Həqiqi qiymət 100,5, yəni hədddən yuxarı ola bilər. Prosedurunuz belə sərhəd nəticələri ilə nə edəcəyinizi deməlidir."
+  },
+  {
+   "id": "tur",
+   "layout": "bullets",
+   "title": "Sınaq qeyri-müəyyənliyi nisbəti (TUR)",
+   "items": [
+    "TUR yoxlanan dözümü yoxlamanın qeyri-müəyyənliyi ilə müqayisə edir",
+    "Nisbət nə qədər yüksəkdirsə, səhv qəbul qərarının riski bir o qədər az olur",
+    "Bir çox kalibrləmə proqramı ən azı 4:1 TUR hədəfləyir",
+    "Aşağı TUR-da qoruyucu zolaq tətbiq edin və ya daha yaxşı etalondan istifadə edin",
+    "Kalibrləmədən əvvəl qərar qaydasını laboratoriya ilə razılaşdırın"
+   ],
+   "notes": "Yoxlama yoxlanan dözümdən aydın şəkildə yaxşı olmalıdır. Dördə bir kimi nisbət geniş yayılmış hədəfdir, qanun deyil.\n\nNümunə: ±4 vahid dözümü yoxlamaq üçün təxminən 1 vahid qeyri-müəyyənlik təxminən dördə bir verir. Laboratoriya buna çata bilmirsə, əlavə riskin necə idarə olunacağını razılaşdırın."
+  },
+  {
+   "id": "certificate",
+   "layout": "table",
+   "title": "Kalibrləmə sertifikatının yoxlanması",
+   "head": [
+    "Yoxlamaq",
+    "Nə üçün"
+   ],
+   "rows": [
+    [
+     "Cihazın nömrəsi və seriya nömrəsi",
+     "Onun sizin cihaz olduğunu sübut edir"
+    ],
+    [
+     "Tarix və laboratoriya, akkreditasiya nişanı",
+     "Səriştə və izlənilmə"
+    ],
+    [
+     "Tənzimləmədən əvvəlki və sonrakı nəticələr",
+     "Sürüşməni və tənzimləməni göstərir"
+    ],
+    [
+     "Qeyri-müəyyənlik və əhatə əmsalı",
+     "Dözümünüz üçün yararlılığı qiymətləndirin"
+    ],
+    [
+     "Diapazon və kalibrlənmiş nöqtələr",
+     "İstifadə etdiyiniz diapazonu əhatə edirmi?"
+    ],
+    [
+     "Uyğunluq bəyanatı, varsa",
+     "Hansı qərar qaydası istifadə olunub"
+    ]
+   ],
+   "notes": "Sertifikatı sadəcə arxivə qoymayın. Seriya nömrəsini uyğunlaşdırın, \"əvvəlki\" nəticələri, qeyri-müəyyənliyi və tarixi oxuyub hədlərinizlə müqayisə edin.\n\nKalibrləmə nöqtələrinə də baxın: onlar real istifadə etdiyiniz qiymətləri əhatə etməlidir. Sertifikatı dəqiqələr içində tapılsın deyə cihazın nömrəsi altında saxlayın."
+  },
+  {
+   "id": "check2",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 2",
+   "q": "Manometr sertifikatı yalnız 100 bara qədər göstəriciləri göstərir. 150 barda sınamalısınız. Manometri istifadə edə bilərsinizmi?",
+   "a": "Xeyr. Manometr sizə lazım olan diapazonda kalibrlənməyib. Sınaq diapazonu boyu kalibrlənmiş cihazdan istifadə edin.",
+   "notes": "Xeyr. 100 bardan yuxarı diapazon sübut olunmayıb. 150 baradək kalibrlənmiş cihazdan istifadə edin."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Avadanlığa nəzarət sistemi",
+   "num": "03",
+   "notes": "Avadanlığa nəzarət ardıcıl icra olunan sadə sistemdir."
+  },
+  {
+   "id": "register",
+   "layout": "table",
+   "title": "Ölçmə avadanlığının reyestri",
+   "head": [
+    "Sahə",
+    "Nümunə"
+   ],
+   "rows": [
+    [
+     "Unikal nömrə",
+     "PG-0147"
+    ],
+    [
+     "Təsvir, diapazon, həlledicilik",
+     "0–250 bar manometr, 2 bar"
+    ],
+    [
+     "Yer və sahib",
+     "Hidrosınaq briqadası, B sahəsi"
+    ],
+    [
+     "Tələb olunan dəqiqlik və ya dözüm",
+     "Prosedur və ya ITP-dən"
+    ],
+    [
+     "Kalibrləmə intervalı və son tarix",
+     "6 ay, son tarix 2027-03-15"
+    ],
+    [
+     "Status",
+     "İstifadədə / karantində / silinib"
+    ]
+   ],
+   "notes": "Kimlik, diapazon, sahib, son tarix və sertifikatla vahid siyahı. Onsuz cihazın nəyi ölçdüyünü tapa bilməzsiniz.\n\nYenilənirsə, elektron cədvəl kifayətdir. Hər həftə son tarixə görə sıralayıb cihazları bitməzdən əvvəl göndərin."
+  },
+  {
+   "id": "labels",
+   "layout": "cards",
+   "title": "İdentifikasiya və status etiketləri",
+   "cards": [
+    [
+     "Unikal nömrə",
+     "Cihazı qeydləri ilə bağlayan oyulmuş və ya davamlı nişan"
+    ],
+    [
+     "Kalibrləmə etiketi",
+     "Nömrə, kalibrləmə tarixi, son tarix və kimin kalibrlədiyini göstərir"
+    ],
+    [
+     "İstifadə etməyin",
+     "Uğursuz, vaxtı keçmiş, zədəli və ya statusu itmiş cihazlar üçün qırmızı etiket"
+    ],
+    [
+     "Məhdud istifadə",
+     "Məhdudiyyəti, məsələn azaldılmış diapazonu göstərən etiket"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Calibration status labels: valid, out of service and limited use\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"80\" width=\"300\" height=\"130\" rx=\"18\" fill=\"#22B38F\"/><path d=\"M110 145 l30 30 l60 -60\" stroke=\"#FFFFFF\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"230\" y=\"120\" width=\"100\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\" opacity=\".8\"/><rect x=\"230\" y=\"150\" width=\"70\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\" opacity=\".8\"/><rect x=\"160\" y=\"240\" width=\"300\" height=\"130\" rx=\"18\" fill=\"#D64545\"/><path d=\"M210 270 l70 70 M280 270 l-70 70\" stroke=\"#FFFFFF\" stroke-width=\"16\" stroke-linecap=\"round\"/><rect x=\"330\" y=\"280\" width=\"100\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\" opacity=\".8\"/><rect x=\"260\" y=\"400\" width=\"300\" height=\"130\" rx=\"18\" fill=\"#F5A623\"/><path d=\"M330 430 l0 50 M330 505 l0 4\" stroke=\"#081B33\" stroke-width=\"16\" stroke-linecap=\"round\"/><rect x=\"400\" y=\"450\" width=\"120\" height=\"14\" rx=\"7\" fill=\"#FFFFFF\" opacity=\".8\"/></svg>",
+   "notes": "Etiket istifadəçiyə bir baxışda deyir. Etiket yoxdur və ya qırmızı etiket — istifadə etməyin.\n\nEtiket reyestrin dediyini təkrarlayır. Uyğun gəlmirlərsə, kimsə həll edənə qədər cihazı təsdiqlənməmiş sayın."
+  },
+  {
+   "id": "confirmation",
+   "layout": "steps",
+   "title": "Metroloji təsdiq dövrü",
+   "steps": [
+    [
+     "Kalibrləyin",
+     "İzlənilən etalona qarşı tənzimləmədən əvvəlki nəticələri alın"
+    ],
+    [
+     "Müqayisə etmək",
+     "Nəticələri istifadə üçün tələb olunan dözümlə tutuşdurun"
+    ],
+    [
+     "Qərar vermək",
+     "Qəbul edin, tənzimləyib təkrar kalibrləyin, məhdudlaşdırın, təmir edin və ya silin"
+    ],
+    [
+     "Qeyd edib etiketləyin",
+     "Reyestri, sertifikat faylını və status etiketini yeniləyin"
+    ]
+   ],
+   "notes": "Kalibrləyin, işinizin tələbi ilə müqayisə edin, qərar verin və qeyd edin.\n\nQərar addımı çox vaxt unudulur: sertifikat yalnız xətaları bildirir. Səlahiyyətli şəxs onları işinizin tələbi ilə müqayisə edib qəbul və ya rədd qeyd etməlidir."
+  },
+  {
+   "id": "safeguard",
+   "layout": "bullets",
+   "title": "Kalibrləmələr arasında avadanlığın qorunması",
+   "items": [
+    "İstifadəçilər tənzimləməni dəyişməsin deyə tənzimləmə nöqtələrini plombalayın və ya kilidləyin",
+    "Cihazları qutularında, təmiz və quru saxlayın",
+    "İstifadə və daşınmada zərbə, həddindən artıq yüklənmə, istilik və vibrasiyadan qoruyun",
+    "Hər düşmə, artıq yüklənmə və ya zədəni dərhal bildirin",
+    "Cihazları nəzarət sistemindən kənar heç vaxt borc verməyin"
+   ],
+   "notes": "Yaxşı kalibrləmə düşmə və ya səliqəsiz saxlama ilə itir. Qoruyun və zədəni bildirin.\n\nCihazları qutuda daşıyın, manometrləri maşın döşəməsində diyirlənməyə qoymayın və biri düşəndə dərhal deyin. Bildirmək qüsur deyil; gizlətmək qüsurdur."
+  },
+  {
+   "id": "personal",
+   "layout": "bullets",
+   "title": "İcarəyə götürülmüş, sifarişçi və şəxsi avadanlıq",
+   "items": [
+    "İcarə cihazlarının etibarlı sertifikatı gələndə yoxlanılmalıdır",
+    "Sahədə olduqları müddətə onları reyestrə əlavə edin",
+    "Sifarişçinin verdiyi cihazlar istifadə müddətində özünüzünkü kimi idarə olunur",
+    "Qəbul üçün istifadə olunan şəxsi alətlər eyni sistemə daxil olmalıdır",
+    "İcarə əşyalarını zədə və ya düşmə qeydi ilə qaytarın"
+   ],
+   "notes": "İcarə və ya şəxsi cihaz qəbulu həll edirsə, özünüzünkü kimi idarə olunur.\n\nİcarə cihazı istifadə edilməzdən əvvəl sertifikat istəyin, hesabat yazılan gün yox. Sertifikatsız şəxsi alətlər qəbul üçün istifadə edilməməlidir."
+  },
+  {
+   "id": "records",
+   "layout": "bullets",
+   "title": "Saxlamalı olduğunuz qeydlər",
+   "items": [
+    "Reyestr və kalibrləmə qrafiki",
+    "Əvvəlki və sonrakı nəticələrlə sertifikatlar",
+    "Aralıq və istifadədən əvvəl yoxlama qeydləri",
+    "Hədddən kənar hesabatlar və təsir qiymətləndirmələri",
+    "Təmir, tənzimləmə və silinmə qeydləri"
+   ],
+   "notes": "\"Əvvəlki\" qiymətlər daxil tarixçəni saxlayın. Nəsə uğursuz olanda onlar lazımdır.\n\nQeydləri müqavilənin tələb etdiyi qədər saxlayın ki, illər sonra bir qaynaq və ya sınaq barədə suala cavab verilə bilsin."
+  },
+  {
+   "id": "check3",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 3",
+   "q": "Müfəttiş alət qutusunda nömrəsi və etiketi olmayan dinamometrik açar tapır. Nə baş verməlidir?",
+   "a": "Onu istifadədən çıxarın, \"istifadə etməyin\" nişanı asın və reyestrdə olub-olmadığını yoxlayın. Müəyyən edilib kalibrlənənə qədər qəbul üçün istifadə oluna bilməz.",
+   "notes": "Çıxarın, etiketləyin və reyestri yoxlayın. Onunla iş qəbul edilə bilməz."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Kalibrləmə intervalları və aralıq yoxlamalar",
+   "num": "04",
+   "notes": "Nə qədər tez-tez kalibrləmək qərardır, adət deyil."
+  },
+  {
+   "id": "initial",
+   "layout": "bullets",
+   "title": "İlk kalibrləmə intervalının təyin edilməsi",
+   "items": [
+    "Tələb olunan qeyri-müəyyənlik və icazə verilən xətanın aşılma riski",
+    "İstehsalçı tövsiyələri, avadanlıq növü, aşınma və sürüşmə",
+    "Nə qədər tez-tez və ağır istifadə edildiyi və mühit",
+    "Eyni və ya oxşar avadanlıq barədə məlumat və aralıq yoxlama nəticələri",
+    "Daşıma, istifadəçi təlimi və qanuni tələblər"
+   ],
+   "notes": "İstehsalçı tövsiyəsindən, cihazın nə qədər istifadə edildiyindən, şəraitdən və səhv nəticə riskindən başlayın.\n\nPalçıqlı sahədə bütün gün işlədilən dinamometrik açar yeşikdə saxlanan etalon blokdan qısa intervala layiqdir. İntervalı niyə seçdiyinizi yazın."
+  },
+  {
+   "id": "methods",
+   "layout": "table",
+   "title": "İntervallara yenidən baxış üsulları (ILAC-G24 / OIML D 10)",
+   "head": [
+    "Üsul",
+    "İdeya"
+   ],
+   "rows": [
+    [
+     "1 Avtomatik və ya pilləkən",
+     "Dözüm daxilindədirsə uzadın, deyilsə qısaldın"
+    ],
+    [
+     "2 Nəzarət xəritəsi",
+     "Nəticələri zaman üzrə qurub sürüşməni proqnozlaşdırın"
+    ],
+    [
+     "3 İstifadə müddəti",
+     "Təqvimlə yox, istifadə saatı ilə interval"
+    ],
+    [
+     "4 İstismarda yoxlama (\"qara qutu\")",
+     "Tez-tez yoxlamalar nə vaxt kalibrləməyi müəyyən edir"
+    ],
+    [
+     "5 Digər statistik yanaşmalar",
+     "Cihaz qrupunun etibarlılıq təhlili"
+    ]
+   ],
+   "notes": "Bunlar nəticələrə görə intervalı uzatmaq və ya qısaltmaq üsullarıdır. Birini istifadə edib niyəsini yazın.\n\nƏn sadə üsulda keçid bir az uzun, uğursuzluq qısa intervala aparır. Tədricən dəyişin və əsaslandıran tarixçəni saxlayın."
+  },
+  {
+   "id": "drift",
+   "layout": "bullets",
+   "title": "Kalibrləmə tarixçəsindən istifadə edin",
+   "items": [
+    "Kalibrləmədən kalibrləməyə \"əvvəlki\" nəticələri müqayisə edin",
+    "Həddə doğru sabit sürüşmə intervalın çox uzun ola biləcəyini göstərir",
+    "Dözüm daxilində təkrar nəticələr daha uzun intervalı əsaslandıra bilər",
+    "Bir uğursuzluq yalnız intervalı qısaltmaq yox, araşdırma tələb edir",
+    "Hər interval dəyişikliyini və səbəbini sənədləşdirin"
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Control chart of calibration results drifting towards a limit\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"60\" width=\"480\" height=\"420\" rx=\"12\" fill=\"#FFFFFF\"/><path d=\"M80 120 L520 120 M80 420 L520 420\" stroke=\"#D64545\" stroke-width=\"6\" stroke-dasharray=\"20 12\"/><path d=\"M80 270 L520 270\" stroke=\"#9AA9B8\" stroke-width=\"4\"/><path d=\"M100 280 L170 260 L240 250 L310 230 L380 200 L450 170 L500 150\" stroke=\"#0E2F56\" stroke-width=\"8\" fill=\"none\"/><circle cx=\"100\" cy=\"280\" r=\"12\" fill=\"#22B38F\"/><circle cx=\"170\" cy=\"260\" r=\"12\" fill=\"#22B38F\"/><circle cx=\"240\" cy=\"250\" r=\"12\" fill=\"#22B38F\"/><circle cx=\"310\" cy=\"230\" r=\"12\" fill=\"#22B38F\"/><circle cx=\"380\" cy=\"200\" r=\"12\" fill=\"#22B38F\"/><circle cx=\"450\" cy=\"170\" r=\"12\" fill=\"#F28C28\"/><circle cx=\"500\" cy=\"150\" r=\"12\" fill=\"#F28C28\"/></svg>",
+   "notes": "Nəticələri illər üzrə müqayisə edin. Həddə doğru sabit hərəkət daha qısa interval tələb edir.\n\nNümunə: hədd 0,6 olanda üç il ərzində 0,1, 0,3 və 0,5 xətalar növbəti dəfə yəqin keçməyəcəyini göstərir. İntervalı indi qısaldın."
+  },
+  {
+   "id": "intermediate",
+   "layout": "cards",
+   "title": "Aralıq yoxlamalar",
+   "cards": [
+    [
+     "Məqsəd",
+     "Cihazın tam kalibrləmələr arasında hələ işlədiyini təsdiq edir"
+    ],
+    [
+     "Nümunələr",
+     "Mikrometr üçün etalon plitə, tərəzi üçün yoxlama çəkisi, etalon manometrlə müqayisə"
+    ],
+    [
+     "Prosedur",
+     "Yazılı üsul, qəbul meyarları və hər yoxlamanın qeydi"
+    ],
+    [
+     "Uğursuzluq",
+     "Cihazdan istifadəni dayandırın və hədddən kənar sayın"
+    ]
+   ],
+   "notes": "Kalibrləmələr arasında sürətli yoxlama problemləri erkən tutur, məsələn tərəzidə etalon çəki.\n\nHər yoxlamanı tarix, qiymət və inisialla yazın. Yoxlama uğursuz olarsa, problemin son yaxşı yoxlamadan sonra başladığını bilirsiniz, bu da araşdırmanı xeyli kiçildir."
+  },
+  {
+   "id": "gas",
+   "layout": "cards",
+   "title": "Qaz detektorları: bump test və kalibrləmə",
+   "cards": [
+    [
+     "Bump test",
+     "Sensor və siqnalların reaksiya verdiyini təsdiq etmək üçün məlum qazın qısa verilməsi"
+    ],
+    [
+     "Kalibrləmə",
+     "Göstəriciləri sertifikatlı qaz konsentrasiyasına qarşı qurur və yoxlayır"
+    ],
+    [
+     "Tezlik",
+     "İstehsalçının və şirkət qaydalarının dediyi kimi; çoxları hər iş günündən əvvəl bump test tələb edir"
+    ],
+    [
+     "Uğursuzluq",
+     "Xidmətdən çıxarın, kalibrləyin və ya təmir edin; sahəyə daxil olmayın"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Portable gas detector connected to a bump test cylinder\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"120\" y=\"120\" width=\"170\" height=\"300\" rx=\"30\" fill=\"#0E2F56\"/><rect x=\"145\" y=\"150\" width=\"120\" height=\"80\" rx=\"10\" fill=\"#E3F6F0\"/><rect x=\"160\" y=\"170\" width=\"70\" height=\"14\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"160\" y=\"196\" width=\"50\" height=\"14\" rx=\"6\" fill=\"#22B38F\"/><circle cx=\"205\" cy=\"300\" r=\"26\" fill=\"#F5A623\"/><rect x=\"380\" y=\"200\" width=\"100\" height=\"320\" rx=\"40\" fill=\"#F5A623\"/><rect x=\"410\" y=\"160\" width=\"40\" height=\"50\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M430 160 C430 80 260 70 230 120\" stroke=\"#081B33\" stroke-width=\"10\" fill=\"none\"/></svg>",
+   "notes": "Bump test detektorun reaksiya verib siqnal verdiyini göstərir. Kalibrləmə dəqiqliyini təyin edir. Qapalı məkanlarda hər ikisi vacibdir.\n\nSensor zəhərlənmiş və ya tıxanmış ola bilər və yenə sıfır göstərə bilər, bu isə təmiz hava kimi görünür. Yalnız konsentrasiyası məlum qaz onun reaksiya verdiyini sübut edir."
+  },
+  {
+   "id": "pre-use",
+   "layout": "bullets",
+   "title": "İstifadəçinin istifadədən əvvəl yoxlamaları",
+   "items": [
+    "Etiket var və kalibrləmə vaxtı keçməyib",
+    "Görünən zədə, boş hissə və ya qırılmış plomb yoxdur",
+    "İstifadədən əvvəl sıfır və ya istinad göstəricisi düzgündür",
+    "Diapazon və həlledicilik ediləcək ölçməyə uyğundur",
+    "Batareya, kabel və birləşmələr yaxşı vəziyyətdədir"
+   ],
+   "notes": "İstifadədən əvvəl: etiket, zədə, sıfır, diapazon və enerji. Bir dəqiqə çəkir.\n\nNəsə səhvdirsə, başınızda \"nəzərə almayın\". Cihazı etiketləyin, başqasını götürüb bildirin."
+  },
+  {
+   "id": "check4",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 4",
+   "q": "Mikrometr son altı kalibrləmədə demək olar sürüşmədən dözüm daxilində tapılıb. Sahibi nəyi nəzərdən keçirə bilər?",
+   "a": "İntervalı sənədləşdirilmiş üsulla, məsələn pilləkən və ya nəzarət xəritəsi ilə uzatmaq və səbəbi yazmaq.",
+   "notes": "İntervalı sənədləşdirilmiş üsulla, sübutu saxlayaraq uzatmaq."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Hədddən kənar nəticələr və təsirin qiymətləndirilməsi",
+   "num": "05",
+   "notes": "Yaxşı sistemlər dəyərini burada göstərir: cihaz sıradan çıxanda."
+  },
+  {
+   "id": "oot-statement",
+   "layout": "statement",
+   "title": "Cihaz yararsız tapıldı? Onunla nəyi qəbul etdiyinizi soruşun",
+   "sub": "ISO 9001 təşkilatdan əvvəlki ölçmə nəticələrinin təsirlənib-təsirlənmədiyini müəyyən edib tədbir görməyi tələb edir.",
+   "notes": "Sual yalnız \"cihazı düzəldə bilərikmi?\" deyil, həm də \"onunla nəyi qəbul etdik?\"dir.\n\nOna görə hər yoxlama qeydində cihazın nömrəsi göstərilməlidir. Onsuz hər işin təsirlənə biləcəyini güman etməlisiniz."
+  },
+  {
+   "id": "oot-steps",
+   "layout": "steps",
+   "title": "Hədddən kənar nəticəyə reaksiya",
+   "steps": [
+    [
+     "Karantin",
+     "İstifadəni dayandırın, etiketləyin və cihazı ayırın"
+    ],
+    [
+     "İzləmək",
+     "Son yaxşı kalibrləmə və ya yoxlamadan sonra ölçülən işləri sadalayın"
+    ],
+    [
+     "Qiymətləndirmək",
+     "Tənzimləmədən əvvəlki xətaya görə qəbul qərarlarının səhv olub-olmadığını müəyyən edin"
+    ],
+    [
+     "Tədbir görmək",
+     "Təkrar yoxlayın, NCR açın, tələb olunarsa sifarişçiyə bildirin, səbəbi düzəldin"
+    ]
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Measuring instruments in a red quarantine box\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"100\" y=\"260\" width=\"400\" height=\"260\" rx=\"16\" fill=\"#D64545\"/><rect x=\"80\" y=\"230\" width=\"440\" height=\"50\" rx=\"12\" fill=\"#A83232\"/><circle cx=\"220\" cy=\"190\" r=\"88\" fill=\"#9AA9B8\"/><circle cx=\"220\" cy=\"190\" r=\"70\" fill=\"#FFFFFF\"/><path d=\"M180 230 L199 211\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M167 207 L191 199\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M165 181 L190 185\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M175 157 L196 172\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M195 140 L206 163\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M220 134 L220 160\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M245 140 L234 163\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M265 157 L244 172\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M275 181 L250 185\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M273 207 L249 199\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M260 230 L241 211\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M220 190 L210 173\" stroke=\"#F28C28\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"220\" cy=\"190\" r=\"18\" fill=\"#081B33\"/><rect x=\"330\" y=\"110\" width=\"40\" height=\"150\" rx=\"10\" fill=\"#9AA9B8\" transform=\"rotate(20 350 185)\"/><path d=\"M240 340 l120 120 M360 340 l-120 120\" stroke=\"#FFFFFF\" stroke-width=\"24\" stroke-linecap=\"round\"/></svg>",
+   "notes": "İstifadəni dayandırın, son yaxşı yoxlamadan sonra cihazdan istifadə edən işləri tapın, qiymətləndirin və tədbir görün.\n\nArdıcıl işləyib hər addımı yazın. Nəticələr təhlükəli ola bilərsə, tam hesabatı gözləmədən sifarişçiyə və ya operatora tez bildirin."
+  },
+  {
+   "id": "assess",
+   "layout": "bullets",
+   "title": "Təsir qiymətləndirməsi sualları",
+   "items": [
+    "Xəta nə qədər böyük və hansı istiqamətdə idi?",
+    "Hansı nəticələr təsirlənəcək qədər həddə yaxın idi?",
+    "Hansı partiyalar, qaynaqlar, birləşmələr və ya sınaqlar bu cihazdan istifadə edib?",
+    "İş başqa cihazla da yoxlanılıbmı?",
+    "Təsirlənmiş məhsul artıq çatdırılıb və ya istismardadırmı?"
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Instrument found out of tolerance traced back to the products it measured\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><circle cx=\"130\" cy=\"150\" r=\"98\" fill=\"#9AA9B8\"/><circle cx=\"130\" cy=\"150\" r=\"80\" fill=\"#FFFFFF\"/><path d=\"M83 197 L102 178\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M67 170 L92 162\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M65 140 L90 144\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M77 111 L98 126\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M100 91 L112 114\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M130 84 L130 110\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M160 91 L148 114\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M183 111 L162 126\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M195 140 L170 144\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M193 170 L168 162\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M177 197 L158 178\" stroke=\"#0E2F56\" stroke-width=\"8\" stroke-linecap=\"round\"/><path d=\"M130 150 L125 120\" stroke=\"#F28C28\" stroke-width=\"12\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"150\" r=\"18\" fill=\"#081B33\"/><path d=\"M110 130 l40 40 M150 130 l-40 40\" stroke=\"#D64545\" stroke-width=\"12\" stroke-linecap=\"round\"/><path d=\"M220 150 L300 150\" stroke=\"#F5A623\" stroke-width=\"10\"/><rect x=\"320\" y=\"70\" width=\"100\" height=\"70\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"450\" y=\"70\" width=\"100\" height=\"70\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"320\" y=\"190\" width=\"100\" height=\"70\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"450\" y=\"190\" width=\"100\" height=\"70\" rx=\"10\" fill=\"#9AA9B8\"/><path d=\"M300 150 L320 105 M300 150 L320 225\" stroke=\"#F5A623\" stroke-width=\"8\"/><rect x=\"100\" y=\"360\" width=\"400\" height=\"120\" rx=\"14\" fill=\"#FFFFFF\"/><rect x=\"130\" y=\"390\" width=\"300\" height=\"14\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"130\" y=\"420\" width=\"240\" height=\"14\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"130\" y=\"450\" width=\"280\" height=\"14\" rx=\"7\" fill=\"#9AA9B8\"/></svg>",
+   "notes": "Xətanı nəticələrin hədlərə nə qədər yaxın olması ilə müqayisə edin. Hədddən uzaq nəticə etibarlı qala bilər.\n\nNümunə: qalınlıq ölçən 10 mikrometr yüksək göstərir. Minimumdan xeyli yuxarı ölçülən örtüklər qəbul edilən qalır; minimumdan 10 daxilindəki göstəricilər yenidən ölçülməlidir."
+  },
+  {
+   "id": "decision",
+   "layout": "table",
+   "title": "\"Əvvəlki\" nəticələr və tədbirlər",
+   "head": [
+    "Tənzimləmədən əvvəlki nəticə",
+    "Adi tədbir"
+   ],
+   "rows": [
+    [
+     "Dözüm daxilində",
+     "İstifadəyə qaytarın; sürüşürsə intervala yenidən baxın"
+    ],
+    [
+     "Dözüm daxilində, amma laboratoriya tənzimləyib",
+     "\"Əvvəlki\" nəticəni yazın; sürüşmə meylini izləyin"
+    ],
+    [
+     "Dözümdən kənar",
+     "Karantin, təsir qiymətləndirməsi, lazım olsa NCR"
+    ],
+    [
+     "Kalibrlənə bilmir",
+     "Təmir və ya silmə; təsir qiymətləndirməsi"
+    ],
+    [
+     "İtib və ya vaxtı keçib",
+     "Son nəticələri təsdiqlənməmiş sayıb qiymətləndirin"
+    ]
+   ],
+   "notes": "Dözüm daxilindədirsə istifadəyə qaytarın; kənardadırsa karantin, qiymətləndirmə və qeyd.\n\nTənzimləmə keçmişi silmir: \"əvvəlki\" qiymət cihazın işlərinizdə nə etdiyini hələ də təsvir edir. Laboratoriyadan onu həmişə bildirməsini istəyin."
+  },
+  {
+   "id": "overdue",
+   "layout": "bullets",
+   "title": "Vaxtı keçmiş, düşmüş və ya artıq yüklənmiş avadanlıq",
+   "items": [
+    "Vaxtı keçmiş avadanlıq qəbul üçün istifadə edilməməlidir",
+    "Hər düşmə və ya artıq yüklənmə: istifadəni dayandırıb yoxlamaya göndərin",
+    "İstifadədən sonra vaxtı keçmiş tapılarsa, son tarixdən ölçülən işi qiymətləndirin",
+    "Vaxtın keçməsinin qarşısını almaq üçün reyestrin son tarix hesabatından istifadə edin",
+    "Hadisəni və səbəbini yazın"
+   ],
+   "notes": "Düşmə və ya artıq yüklənmədən sonra etiket artıq heç nəyə zəmanət vermir. Cihazı kənara qoyun.\n\nVaxtı keçənləri aydın etiketlə ayrı saxlayın ki, heç kim tələsik götürməsin."
+  },
+  {
+   "id": "root-cause",
+   "layout": "cards",
+   "title": "Niyə baş verdiyini öyrənin",
+   "cards": [
+    [
+     "Avadanlıq",
+     "İş üçün səhv növ, diapazon və ya həlledicilik; aşağı keyfiyyət"
+    ],
+    [
+     "Davranış",
+     "Düşürülüb, artıq yüklənib, pis saxlanılıb və ya qutusuz daşınıb"
+    ],
+    [
+     "Sistem",
+     "İnterval çox uzundur, aralıq yoxlama yoxdur, reyestr natamamdır"
+    ],
+    [
+     "Adamlar",
+     "Təlimsiz istifadəçilər, bitirmək təzyiqi, istifadədən əvvəl yoxlama yoxdur"
+    ]
+   ],
+   "notes": "Niyə uğursuz olduğunu soruşun: səhv növ, davranış, yoxsa sistem.\n\nSəbəbə görə hərəkət edin: daha yaxşı qutu, təlim, başqa cihaz növü və ya qısa interval. Dəyişiklik olmadan kalibrləməni təkrarlamaq eyni uğursuzluğu gətirir."
+  },
+  {
+   "id": "check5",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 5",
+   "q": "Hidrosınaq manometri kalibrləmədə 4 % az göstərir. İstifadə olunduğu sınaqlarla nə edilməlidir?",
+   "a": "Son yaxşı kalibrləmədən sonrakı bütün sınaqları müəyyən edin, real təzyiqin tələbə uyğun olub-olmadığını qiymətləndirin, uyğun deyilsə NCR açıb təkrar sınayın.",
+   "notes": "Son yaxşı kalibrləmədən sonrakı bütün sınaqları tapın və real təzyiqin tələbə uyğun olub-olmadığını qiymətləndirin; lazım olsa təkrar sınayın."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Sahə cihazları və auditə hazırlıq",
+   "num": "06",
+   "notes": "Geniş yayılmış sahə cihazlarının öz xüsusiyyətləri var."
+  },
+  {
+   "id": "torque",
+   "layout": "bullets",
+   "title": "Dinamometrik açarlar",
+   "items": [
+    "ISO 6789-1:2017 əl moment alətləri üçün uyğunluq tələblərini müəyyən edir",
+    "ISO 6789-2:2017 kalibrləmə üsulunu və qeyri-müəyyənliyi müəyyən edir",
+    "İstehsalçı belə deyirsə, \"klik\" açarlarını ən aşağı göstəricidə saxlayın",
+    "Dinamometrik açarla bolt boşaltmayın və çəkic kimi istifadə etməyin",
+    "İstehsalçının göstərdiyi diapazonda istifadə edin"
+   ],
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Click-type torque wrench tightening a flange bolt\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"360\" width=\"200\" height=\"60\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"60\" y=\"430\" width=\"200\" height=\"60\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"120\" y=\"300\" width=\"60\" height=\"70\" rx=\"8\" fill=\"#9AA9B8\"/><g transform=\"rotate(-18 150 330)\"><circle cx=\"150\" cy=\"330\" r=\"38\" fill=\"#081B33\"/><rect x=\"170\" y=\"315\" width=\"380\" height=\"30\" rx=\"14\" fill=\"#9AA9B8\"/><rect x=\"380\" y=\"305\" width=\"170\" height=\"50\" rx=\"20\" fill=\"#F28C28\"/><rect x=\"300\" y=\"322\" width=\"70\" height=\"16\" rx=\"6\" fill=\"#FFFFFF\"/></g></svg>",
+   "notes": "İstehsalçının dediyi kimi saxlayıb istifadə edin, diapazondan kənara çıxmayın və boşaltma alətinə çevirməyin.\n\nKliki eşidənə qədər rəvan çəkib dayanın. Silkələmək və ya iki dəfə çəkmək moment əlavə edir və yaxşı açarla da səhv nəticə verir."
+  },
+  {
+   "id": "pressure",
+   "layout": "bullets",
+   "title": "Sınaq üçün manometr və qeydedicilər",
+   "items": [
+    "Sınaq təzyiqi şkalanın yaxşı içində olsun deyə diapazon seçin",
+    "Kalibrləmə sertifikatı sınaq təzyiqini əhatə etməlidir",
+    "Prosedurun tələb etdiyi sayda manometr və qeydedici istifadə edin",
+    "Manometrləri təzyiq sıçrayışı və vibrasiyadan qoruyun",
+    "İzlənilmə üçün manometr nömrələrini sınaq qeydinə yazın"
+   ],
+   "notes": "Sınaq nöqtəsi diapazonun yaxşı içində olsun və sertifikat onu əhatə etsin.\n\nSahədə geniş yayılmış qayda sınaq təzyiqinin təxminən 1,5–4 qatı olan diapazon seçməkdir, amma öz prosedurunuza əməl edin. Şkalanın ən aşağısındakı göstəricilər etibarsızdır."
+  },
+  {
+   "id": "dimensional",
+   "layout": "cards",
+   "title": "Ölçü və digər geniş yayılmış cihazlar",
+   "cards": [
+    [
+     "Ştangenpərgar və mikrometrlər",
+     "Ağızları təmizləyin, sıfırı yoxlayın, etalon plitələrlə yoxlayın; artıq güc tətbiq etməyin"
+    ],
+    [
+     "Örtük qalınlığı ölçənlər",
+     "İstehsalçının dediyi kimi istifadədən əvvəl etalon plyonka və ya nümunələrlə yoxlayın"
+    ],
+    [
+     "Termometrlər",
+     "Zond növü və diapazonu yoxlayın; vaxtaşırı etalonla müqayisə edin"
+    ],
+    [
+     "Elektrik sınaq cihazları",
+     "Sınaqdan əvvəl və sonra məlum mənbədə yoxlayın"
+    ]
+   ],
+   "notes": "Göstəriciyə etibar etməzdən əvvəl təmizləyin, sıfırlayın və etalonda yoxlayın.\n\nTemperatur da vacibdir: günəşdən və ya qaynaqdan isinmiş hissə otaq temperaturundakından böyük ölçülür. Dözüm sıxdırsa, soyumasını gözləyin."
+  },
+  {
+   "id": "roles",
+   "layout": "table",
+   "title": "Kim nə edir",
+   "head": [
+    "Rol",
+    "Məsuliyyət"
+   ],
+   "rows": [
+    [
+     "QA/QC meneceri",
+     "Prosedur, reyestr, intervallar, laboratoriya seçimi"
+    ],
+    [
+     "Avadanlıq üzrə məsul",
+     "Qrafik, etiketlər, laboratoriyaya göndərmə, qeydlər"
+    ],
+    [
+     "İstifadəçi",
+     "İstifadədən əvvəl yoxlama, qulluq, zədəni bildirmək"
+    ],
+    [
+     "İş rəhbəri",
+     "İşdə yalnız kalibrlənmiş avadanlıq istifadə olunur"
+    ],
+    [
+     "Kalibrləmə laboratoriyası",
+     "Səriştəli, izlənilən kalibrləmə və sertifikatlar"
+    ]
+   ],
+   "notes": "Menecer, məsul, istifadəçi və rəhbərin hər birinin payı var. İstifadəçi sonuncu yoxlamadır.\n\nProblem tapıb kimin olduğuna əmin deyilsinizsə, rəhbərinizə deyin və cihazı etiketləyin. Gözləmək şübhəli cihazların istifadədə qalmasıdır."
+  },
+  {
+   "id": "audit",
+   "layout": "bullets",
+   "title": "Auditorların adətən istədiyi",
+   "items": [
+    "Mənə reyestri və vaxtı keçənlər hesabatını göstərin",
+    "Bir yoxlama qeydi götürün: hansı cihaz və həmin gün etibarlı idimi?",
+    "Sertifikatı göstərin: laboratoriya səriştəlidir və diapazon əhatə olunur?",
+    "Son hədddən kənar nəticə ilə nə etdiniz?",
+    "Bu kalibrləmə intervalını necə müəyyən etdiniz?"
+   ],
+   "notes": "Auditorlar bir qeyd seçib geriyə izləyir. Bunu məşq edin.\n\nÖzünüz üçün yaxşı sınaq: istənilən son hesabatı götürüb beş dəqiqədə etibarlı sertifikata çatmağa çalışın."
+  },
+  {
+   "id": "check6",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 6",
+   "q": "Auditor martda tərtib edilmiş qaynaq yoxlama hesabatını seçir. İstifadə olunan cihazın həmin gün etibarlı olduğunu necə sübut edə bilərsiniz?",
+   "a": "Hesabatda cihazın nömrəsi yazılıb; reyestr və sertifikat onun kalibrləndiyini və həmin tarixdə vaxtının keçmədiyini göstərir.",
+   "notes": "Hesabatda cihazın nömrəsi var, reyestr və sertifikat onun vaxtında və dözüm daxilində olduğunu göstərir."
+  },
+  {
+   "id": "deep-1",
+   "title": "Kalibrləmə qərarlar üçün niyə vacibdir",
+   "notes": "Səhv göstəricilər səhv qərarlara aparır; nəzarət vasitələri sürüşmə, izlənilmə və statusdur.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Səhv göstərici, səhv qərar",
+     "Yaxşı hissələr rədd edilir və ya pislər qəbul edilir."
+    ],
+    [
+     "Sürüşmə",
+     "Cihazlar istifadə, istilik və zərbədən dəyişir."
+    ],
+    [
+     "İzlənmə",
+     "Nəticə tanınmış etalona bağlanmalıdır."
+    ],
+    [
+     "Status",
+     "İstifadəçilər cihazın istifadə oluna biləcəyini bir baxışda görməlidir."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: düşmüş cihaz (şərti)",
+   "notes": "Düşmə dinamometrik açarı görünən zədə olmadan pozə bilər. İstifadəni dayandırıb son yoxlamadan sonra sıxılanı yoxlayın.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Dinamometrik açar platformadan düşür"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "O, alət qutusuna qaytarılır"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Etiketləyin, yoxlayın, sonradan sıxılan birləşmələrə baxın"
+    ],
+    [
+     "Dərs",
+     "Zərbə görünən zədə olmadan dəqiqliyi dəyişə bilər"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: səhv diapazon (şərti)",
+   "notes": "Böyük şkalada kiçik qiyməti dəqiq oxumaq olmur. İş üçün diapazon seçin.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Kiçik təzyiqi oxumaq üçün böyük manometr istifadə olunur"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Həlledicilik dözüm üçün çox kobuddur"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Ölçmə üçün diapazon və dəqiqlik seçin"
+    ],
+    [
+     "Dərs",
+     "Kalibrlənmiş olmaq uyğun demək deyil"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: reyestr qeydi",
+   "notes": "Qeyd kimliyi, diapazonu, sertifikatı, son tarixi və sahibi göstərir.",
+   "layout": "table",
+   "head": [
+    "Sahə",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "ID",
+     "PG-114 manometr"
+    ],
+    [
+     "Diapazon",
+     "0–25 bar"
+    ],
+    [
+     "Sertifikat",
+     "İzlənilən, \"əvvəlki\" nəticə dözüm daxilində"
+    ],
+    [
+     "Son tarix",
+     "Etiket və reyestrdə göstərilib"
+    ],
+    [
+     "Yer",
+     "2-ci sınaq sahəsi, sahib: QC rəhbəri"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "ISO 9001 tələbi, ISO 10012 isə ölçmə idarəetməsi üzrə təlimatı verir. Cari nəşrlərdən istifadə edin.",
+   "layout": "bullets",
+   "items": [
+    "ISO 9001:2026, 7.1.5 bəndi",
+    "ISO 10012:2026, Ölçmənin idarə edilməsi",
+    "ISO/IEC 17025:2017, Kalibrləmə laboratoriyalarının səriştəsi",
+    "ILAC-G24 (2022) / OIML D 10, Kalibrləmə intervalları"
+   ]
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Ölçmə avadanlığının qızıl qaydaları",
+   "items": [
+    "Hər cihazın unikal nömrəsi var",
+    "Hər istifadədən əvvəl etiketi yoxlayın",
+    "Vaxtı keçmiş və ya zədəli avadanlıqdan istifadə etməyin",
+    "Kalibrləmə tənzimləmə deyil",
+    "Akkreditə laboratoriyalardan onların dairəsi daxilində istifadə edin",
+    "Diapazon və dəqiqliyi işə uyğun seçin",
+    "Nəticələrdə cihazın nömrəsini yazın",
+    "Düşmə və artıq yüklənməni dərhal bildirin",
+    "Hədddən kənar? Keçmiş nəticələri qiymətləndirin",
+    "İntervallara məlumatla yenidən baxın"
+   ],
+   "notes": "Hər qaydanı oxuyub yaxınlığınızdakı bir cihazı onunla yoxlayın."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Ölçməyə yalnız sübut edə bildikdə etibar edin",
+   "sub": "İzlənilən kalibrləmə, aydın status, diqqətli davranış və dürüst təsir qiymətləndirməsi rəqəmləri sifarişçinin güvənə biləcəyi sübuta çevirir.",
+   "notes": "Ölçməyə yalnız sübut edə bildikdə etibar edin."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik — inamla ölçün",
+   "sub": "20 suallıq yekun imtahana başlamaq üçün İmtahan bölməsini açın.",
+   "notes": "Hazır olduqda \"İmtahan\" bölməsini açın."
+  }
+ ]
+}
