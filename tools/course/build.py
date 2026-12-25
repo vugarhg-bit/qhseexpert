@@ -182,7 +182,7 @@ def build(c, lang='en', avail=('en',)):
             'slides': slides, 'notes': [s.get('notes', '') for s in c['slides']], 'titles': [s['title'] for s in c['slides']]}
     t = (HERE / 'page-template.html').read_text(encoding='utf-8')
     rep = {'__DECKCSS__': scoped_css(), '__COURSE__': json.dumps(data), '__PLAN__': json.dumps({int(k): v for k, v in c['plan'].items()}),
-           '__TITLE__': e(c['title']), '__CODE__': e(c['code']), '__SLUG__-attempts': c.get('attempts', c['slug']) + '-attempts', '__SLUG__': c['slug'],
+           '__TITLE__': e(c['title']), '__CERT_TITLE__': e(json.loads((HERE.parent.parent / 'training' / 'src' / f"{c['slug']}.json").read_text(encoding='utf-8'))['title']), '__CODE__': e(c['code']), '__SLUG__-attempts': c.get('attempts', c['slug']) + '-attempts', '__SLUG__': c['slug'],
            '__NS__': str(len(slides)), '__NP__': str(len(c['plan'])), '__STATUS__': e({'New': {'ru': 'Новый', 'az': 'Yeni'}.get(lang, 'New')}.get(c['status'], c['status']) if False else ({'ru': 'Новый', 'az': 'Yeni'}.get(lang, c['status']) if c['status'] == 'New' else c['status'])),
            '__LANG__': lang, '__PARTWORD__': T.PART_WORD[lang], '__LANGS__': langlinks(c['slug'], lang, avail)}
     if c.get('certSoon'):  # certificate purchase not open yet: show a disabled button

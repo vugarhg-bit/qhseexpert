@@ -86,7 +86,7 @@ async function check(){
     if (!c && new URLSearchParams(location.search).get("paid")) { out.innerHTML = `<div class="ok"><b>Payment received.</b><br>Your certificate is being registered. This page checks again automatically.</div>`; for (let i = 0; i < 12 && !c && window.QE_CERT_API; i++) { await new Promise(r => setTimeout(r, 4000)); try { const r = await fetch(window.QE_CERT_API + "/cert?id=" + encodeURIComponent(id)); if (r.ok) c = await r.json(); } catch (e) {} } }
     out.innerHTML = c ? `<div class="ok"><b>Valid certificate — registered in the QHSE Expert register.</b><br>Name: ${esc(c.name)}<br>Course: ${esc(c.course)}<br>Date: ${esc(c.date)}${c.score ? "<br>Score: " + esc(c.score) : ""}</div>
 <p><button onclick="window.print()">Print / save official certificate (PDF)</button></p>
-<div id="official">${QECert.html({course:c.course,code:c.code||"",name:c.name,company:c.company||"",pct:c.score||"",date:c.date,id:c.id,registered:true,lang:c.lang || (/[а-яё]/i.test(c.course) ? "ru" : /[əğışİ]/.test(c.course) ? "az" : "")})}</div>`
+<div id="official">${QECert.html({course:c.course,code:c.code||"",name:c.name,company:c.company||"",pct:c.score||"",date:c.date,id:c.id,registered:true})}</div>`
       : `<div class="no"><b>No certificate found with this number.</b><br>Check the number or contact QHSE Expert.</div>`;
   } catch (e) { out.innerHTML = `<div class="no">The register could not be loaded. Please try again.</div>`; }
 }

@@ -126,32 +126,27 @@
     return "";
   }
 
-  var TX = {
-    ru: { cert: "Сертификат", of: "о прохождении курса", certify: "Настоящим подтверждается, что", done: "успешно прошёл(-ла) онлайн-курс", passed: "и сдал(-а) итоговый экзамен", score: "с результатом", course: "Курс", date: "Дата", no: "Сертификат №", status: "Статус", reg: "✓ Зарегистрирован", unreg: "Не зарегистрирован", wm: "НЕ ЗАРЕГИСТРИРОВАН · ПРОБНЫЙ ВАРИАНТ", foot: "Проверьте сертификат на qhseexpert.com/verify · Certificate of Completion, выдан QHSE Expert · не является аккредитованной, регуляторной или государственно признанной квалификацией" },
-    az: { cert: "Sertifikat", of: "kursun başa çatdırılması haqqında", certify: "Bu sənəd təsdiq edir ki,", done: "onlayn təlim kursunu uğurla başa vurub", passed: "və yekun imtahanı keçib", score: "nəticə ilə", course: "Kurs", date: "Tarix", no: "Sertifikat №", status: "Status", reg: "✓ Qeydiyyatdan keçib", unreg: "Qeydiyyatdan keçməyib", wm: "QEYDİYYATSIZ · İLKİN GÖRÜNÜŞ", foot: "Sertifikatı qhseexpert.com/verify ünvanında yoxlayın · Certificate of Completion, QHSE Expert tərəfindən verilib · akkreditasiya olunmuş, tənzimləyici və ya dövlət tərəfindən tanınan ixtisas deyil" }
-  };
   window.QECert = {
     html: function (o) {
-      var X = TX[o.lang];
       var url = "https://qhseexpert.com/verify/?id=" + encodeURIComponent(o.id);
-      var wm = o.registered ? "" : '<div class="wm" aria-hidden="true">' + Array(40).fill("<span>" + (X ? X.wm : "NOT REGISTERED · PREVIEW") + "</span>").join("") + "</div>";
+      var wm = o.registered ? "" : '<div class="wm" aria-hidden="true">' + Array(40).fill("<span>" + "NOT REGISTERED · PREVIEW" + "</span>").join("") + "</div>";
       var logo = '<img class="lg" src="/assets/brand/qhse-expert-logo.svg" alt="QHSE expert compliance and solutions" />';
       var q = qr(url);
       return '<div class="qc' + (o.registered ? "" : " unreg") + '">' + border() + '<img class="bgl" src="/assets/brand/qhse-expert-icon.svg" alt="" />' + '<div class="in">' + logo +
-        '<div class="t1">' + (X ? X.cert : "Certificate") + '</div><div class="t2">' + (X ? X.of : "of Completion") + '</div>' +
+        '<div class="t1">' + "Certificate" + '</div><div class="t2">' + "of Completion" + '</div>' +
         '<div class="rule"><b></b></div>' +
-        '<div class="s">' + (X ? X.certify : "This is to certify that") + '</div>' +
+        '<div class="s">' + "This is to certify that" + '</div>' +
         '<div class="name">' + esc(o.name) + "</div>" +
         (o.company ? '<div class="co">' + esc(o.company) + "</div>" : "") +
-        '<div class="s" style="margin-top:1.2cqw">' + (X ? X.done : "has successfully completed the online training course") + '</div>' +
+        '<div class="s" style="margin-top:1.2cqw">' + "has successfully completed the online training course" + '</div>' +
         '<div class="course">' + esc(o.course) + "</div>" +
-        '<div class="s">' + (X ? X.passed : "and passed the final examination") + (o.pct ? " " + (X ? X.score : "with a score of") + " <b>" + esc(o.pct) + "</b>" : "") + ".</div>" +
+        '<div class="s">' + "and passed the final examination" + (o.pct ? " " + "with a score of" + " <b>" + esc(o.pct) + "</b>" : "") + ".</div>" +
         '<div class="meta"><div class="sig"><div class="hand"><img src="/assets/signature.png" alt="Signature of Vugar Hasanov"></div><div class="ln">Vugar Hasanov<span>CEO and Founder of QHSE Expert<br>HSE, Quality &amp; Compliance Solutions</span></div></div>' +
         seal(o.registered) + (o.registered ? stamp() : "") +
-        '<div class="det detc"><div class="detr"><dl><dt>' + (X ? X.course : "Course") + '</dt><dd>' + esc(o.code || "") + "</dd><dt>" + (X ? X.date : "Date") + "</dt><dd>" + esc(o.date) + "</dd><dt>" + (X ? X.no : "Certificate No.") + "</dt><dd>" + esc(o.id) + "</dd><dt>" + (X ? X.status : "Status") + "</dt><dd>" +
-        (o.registered ? '<span class="qcok">' + (X ? X.reg : "✓ Registered") + '</span>' : '<span style="color:#d64545">' + (X ? X.unreg : "Not registered") + '</span>') + "</dd></dl>" +
+        '<div class="det detc"><div class="detr"><dl><dt>' + "Course" + '</dt><dd>' + esc(o.code || "") + "</dd><dt>" + "Date" + "</dt><dd>" + esc(o.date) + "</dd><dt>" + "Certificate No." + "</dt><dd>" + esc(o.id) + "</dd><dt>" + "Status" + "</dt><dd>" +
+        (o.registered ? '<span class="qcok">' + "✓ Registered" + '</span>' : '<span style="color:#d64545">' + "Not registered" + '</span>') + "</dd></dl>" +
         (q ? '<div class="qr">' + q + "</div>" : "") + '</div><div class="bar">' + barcode(o.id) + "<small>" + esc(o.id) + "</small></div></div></div></div>" +
-        '<div class="foot">' + (X ? X.foot : "Verify this certificate at qhseexpert.com/verify · Certificate of Completion issued by QHSE Expert · not an accredited, regulatory or government-recognised qualification") + '</div>' +
+        '<div class="foot">' + "Verify this certificate at qhseexpert.com/verify · Certificate of Completion issued by QHSE Expert · not an accredited, regulatory or government-recognised qualification" + '</div>' +
         wm + "</div>";
     }
   };

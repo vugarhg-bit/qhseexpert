@@ -30,7 +30,7 @@ export async function start(env, banks, body) {
   if (used >= MAX_ATTEMPTS) return [{ error: "attempts" }, 429];
   const qs = paper(bank);
   const sid = crypto.randomUUID();
-  await env.CERTS.put("exam:" + sid, JSON.stringify({ slug, lang, name, company, email, course: bank.title, code: bank.code, key: qs.map(q => ({ a: q.a, why: q.why })) }), { expirationTtl: SESSION_TTL });
+  await env.CERTS.put("exam:" + sid, JSON.stringify({ slug, lang, name, company, email, course: (banks[slug] || bank).title, code: bank.code, key: qs.map(q => ({ a: q.a, why: q.why })) }), { expirationTtl: SESSION_TTL });
   await env.CERTS.put(key, String(used + 1), { expirationTtl: 365 * 86400 });
   return [{ sid, attempt: used + 1, questions: qs.map(({ q, o }) => ({ q, o })) }, 200];
 }
@@ -48,7 +48,7 @@ export async function submit(env, body) {
   let id = "";
   if (pass) {
     id = certId(s.code);
-    await env.CERTS.put("pass:" + id, JSON.stringify({ id, name: s.name, company: s.company, email: s.email, course: s.course, code: s.code, lang: s.lang, date, score: pct + "%" }), { expirationTtl: PASS_TTL });
+    await env.CERTS.put("pass:" + id, JSON.stringify({ id, name: s.name, company: s.company, email: s.email, course: s.course, code: s.code, date, score: pct + "%" }), { expirationTtl: PASS_TTL });
   }
   // Correct answers are shown only after a pass, so a failed attempt cannot be used to collect them.
   const review = s.key.map((k, i) => pass ? { ok: ok[i], a: k.a, why: k.why } : { ok: ok[i] });

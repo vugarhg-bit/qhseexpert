@@ -35,9 +35,6 @@ assert.equal((await call("/checkout", claim("QE-PTW-20270301-AAAA")))[0], 403, "
 if (Date.now() < Date.parse("2027-01-09T00:00:00Z")) assert.equal((await call("/checkout", claim("QE-PTW-20261220-AAAA")))[0], 200, "earlier pass honoured");
 [s] = await call("/checkout", { cert: { id: r.id, name: "Test Person", email: "t@x.com", course: "Something else", score: "100%" } });
 assert.equal(s, 200); assert.equal(polar.metadata.course, "Permit to Work"); assert.equal(polar.metadata.score, "80%");
-kv.set("pass:" + r.id, JSON.stringify({ ...JSON.parse(kv.get("pass:" + r.id)), lang: "ru" }));
-await call("/checkout", { cert: { id: r.id, name: "Test Person", email: "t@x.com" } });
-assert.equal(polar.metadata.lang, "ru", "certificate keeps the exam language");
 
 if (process.env.BANK_KEY) {
   env.BANKS = await open(SEALED, process.env.BANK_KEY);
