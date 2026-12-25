@@ -76,6 +76,15 @@ def main():
             h = h[:m.start(1)] + json.dumps(data) + h[m.end(1):]
             page.write_text(h, encoding='utf-8')
     counts()
+    cj = ROOT / 'training' / 'courses.json'
+    cat = json.loads(cj.read_text(encoding='utf-8'))
+    extra = (ROOT / 'assets' / 'course-extra' / 'en.txt').read_text(encoding='utf-8')
+    live = {b.split('\n')[0].strip(): sum(bool(re.match(r'[FPCXSL]: ', l)) for l in b.split('\n')) for b in re.split(r'^# ', extra, flags=re.M)[1:]}
+    for x in cat:
+        src, bank = ROOT / 'training' / 'src' / f"{x['slug']}.json", ROOT / 'training' / 'banks' / f"{x['slug']}.json"
+        if src.exists(): x['slides'] = len(json.loads(src.read_text(encoding='utf-8'))['slides']) + live.get(x['slug'], 0)
+        if bank.exists(): x['questions'] = len(json.loads(bank.read_text(encoding='utf-8'))['questions'])
+    cj.write_text(json.dumps(cat, indent=1, ensure_ascii=False), encoding='utf-8')
     print('patches applied')
 
 if __name__ == '__main__':

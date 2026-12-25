@@ -7,6 +7,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Great+Vibes&display=swap');
 .qc{--ink:#0B0C0E;--gold:#B8913E;--gold2:#E2C27A;--acc:#FF5B1F;position:relative;width:100%;max-width:1060px;aspect-ratio:1.414;margin:18px auto;background:#FFFDF8;color:var(--ink);font-family:Manrope,Inter,system-ui,sans-serif;container-type:inline-size;overflow:hidden;box-shadow:0 18px 50px rgba(11,12,14,.18)}
 .qc *{box-sizing:border-box}
+.qc .rule{border:0;background:none;padding:0;border-radius:0}
+.qc .bar{height:auto;background:none}
 .qc .bg{position:absolute;inset:0;width:100%;height:100%}
 .qc .in{position:absolute;inset:6% 8% 10.5%;display:flex;flex-direction:column;align-items:center;text-align:center}
 .qc .lg{display:block;height:11cqw;width:auto;margin-top:.8cqw}

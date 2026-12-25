@@ -73,7 +73,7 @@ export default {
         c = { ...p, name: clip(c?.name, 120) || p.name, company: clip(c?.company, 120), email: clip(c?.email, 160) || p.email };
       }
       const cert = { id: clip(c?.id, 40).toUpperCase(), name: clip(c?.name, 120), company: clip(c?.company, 120), email: clip(c?.email, 160),
-        course: clip(c?.course, 160), code: clip(c?.code, 30), date: clip(c?.date, 10), score: clip(c?.score, 10) };
+        course: clip(c?.course, 160), code: clip(c?.code, 30), date: clip(c?.date, 10), score: clip(c?.score, 10), lang: ["ru", "az"].includes(c?.lang) ? c.lang : "" };
       if (!ID_RE.test(cert.id) || cert.name.length < 3 || !/^\S+@\S+\.\S+$/.test(cert.email) || !/^\d{4}-\d{2}-\d{2}$/.test(cert.date) || !cert.course)
         return json(env, req, { error: "invalid certificate data" }, 400);
       if (await env.CERTS.get("cert:" + cert.id)) return json(env, req, { registered: true, verify: `${env.SITE}/verify/?id=${cert.id}` });
@@ -81,7 +81,7 @@ export default {
         headers: { "Authorization": "Bearer " + String(env.POLAR_TOKEN).trim(), "Content-Type": "application/json", "User-Agent": "qhse-certs-worker/1.0" },
         body: JSON.stringify({ products: [COURSE_PRODUCTS[cert.code] || env.CERT_PRODUCT_ID], customer_email: cert.email, customer_name: cert.name,
           success_url: `${env.SITE}/verify/?id=${cert.id}&paid=1`, allow_discount_codes: false,
-          metadata: Object.fromEntries(Object.entries({ cert_id: cert.id, name: cert.name, company: cert.company, course: cert.course, code: cert.code, date: cert.date, score: cert.score }).filter(([, v]) => v)) }) });
+          metadata: Object.fromEntries(Object.entries({ cert_id: cert.id, name: cert.name, company: cert.company, course: cert.course, code: cert.code, lang: cert.lang, date: cert.date, score: cert.score }).filter(([, v]) => v)) }) });
       if (!r.ok) { console.log("polar checkout", r.status, (await r.text()).slice(0, 300)); return json(env, req, { error: "checkout failed", status: r.status }, 502); }
       const co = await r.json();
       return json(env, req, { url: co.url });
@@ -95,7 +95,7 @@ export default {
         const m = ev.data?.metadata || ev.data?.checkout?.metadata || {};
         const id = String(m.cert_id || "").toUpperCase();
         if (ID_RE.test(id) && !(await env.CERTS.get("cert:" + id))) {
-          await env.CERTS.put("cert:" + id, JSON.stringify({ id, name: m.name, company: m.company || "", course: m.course, code: m.code || "", date: m.date, score: m.score || "", paid_at: new Date().toISOString(), order: ev.data?.id }));
+          await env.CERTS.put("cert:" + id, JSON.stringify({ id, name: m.name, company: m.company || "", course: m.course, code: m.code || "", date: m.date, score: m.score || "", lang: m.lang || "", paid_at: new Date().toISOString(), order: ev.data?.id }));
           // Best-effort e-mail with the certificate link, so the buyer keeps it even if the success page was closed.
           // Needs the RESEND_API_KEY secret; without it nothing is sent. A failure never breaks the webhook.
           try {
@@ -119,8 +119,8 @@ export default {
       if (!ID_RE.test(id)) return json(env, req, { error: "not found" }, 404);
       const v = await env.CERTS.get("cert:" + id);
       if (!v) return json(env, req, { error: "not found" }, 404);
-      const { id: i, name, company, course, code, date, score } = JSON.parse(v);
-      return json(env, req, { id: i, name, company, course, code, date, score });
+      const { id: i, name, company, course, code, date, score, lang } = JSON.parse(v);
+      return json(env, req, { id: i, name, company, course, code, date, score, lang });
     }
     return new Response("QHSE Expert certificates", { status: 200 });
   }
