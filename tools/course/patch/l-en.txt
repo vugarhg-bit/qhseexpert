@@ -1176,68 +1176,68 @@ summary|Plan carefully, agree before work and sign only what was checked.
 end|Open the "Exam" tab to start the 20-question exam.
 
 # ncr-capa-corrective-action
-cover|You study this course on your own. It shows how to record a problem, contain it, fix it and stop it coming back. Read the explanation under each slide.//A 20-question exam comes at the end.
-objectives|After the course you should be able to write a clear nonconformity report, choose a disposition, find a cause and prove that the action worked.
+cover|You study this course on your own. It shows how to record a quality problem, control it, fix it and stop it coming back. Read the explanation under each slide.//A 20-question exam comes at the end.
+objectives|After the course you should be able to use the right terms, write a clear report, contain a problem, choose a disposition and check that action worked.
 agenda|The course follows one problem from discovery to closure and then looks at trends.
-p1|This part gives the words used in the rest of the course.
-why|A defect found in the workshop costs hours; found by the client it costs trust as well.
-terms|Nonconformity means a requirement is not met. Without a requirement there is no nonconformity.
-correction-vs|Correction treats the item, corrective action treats the cause. Usually both are needed.
-sources|Problems appear at inspections, audits, complaints and daily work. All deserve a route into the system.
-types|Categories help to see patterns later.
-iso-clauses|Clause 8.7 deals with the nonconforming item, 10.2 with learning from it.
-preventive|Prevention is part of risk-based planning, not a separate form.
-quiz1|Replacing the flange is correction. Finding why the wrong rating was fitted and changing that is corrective action.
-p2|This part is about raising the report and stopping the spread.
-when|Raise it when a requirement is not met, especially if the work has passed a control point.
-content|A good report states where, what is required, what was found and the evidence.
-statement|Give numbers and references. "Bad" cannot be acted on.
-containment|Before analysing, make sure nobody uses the item.
-extent|Ask where else the same cause could have acted.
-customer|Some contracts require notice and approval before any repair.
-raise-steps|Raise, dispose, correct, analyse, verify and close.
-quiz2|Hold and identify them so that they are not installed, then decide.
+p1|Start with the words. Using them correctly avoids half the arguments.
+why|A problem found at your own bench is cheap; found by the client, it costs money and trust.
+terms|A nonconformity is a requirement not met. A defect is one that affects use. Correction removes the problem you see.
+correction-vs|Correction fixes this weld; corrective action stops the next bad weld. You usually need both.
+sources|Problems appear in inspection, deliveries, audits, complaints and site walks. Anyone who sees one should report it.
+types|Product, process, material and documents can all fail. Name the category to find trends later.
+iso-clauses|The standard asks first to control the wrong output and then to act on causes and check the result.
+preventive|Prevention is not a separate form now; it is planning and risk thinking before problems occur.
+quiz1|No. Replacing the flange is correction. Ask why the wrong flange was fitted.
+p2|Good reports and fast containment stop a small problem spreading.
+when|Raise a report when a requirement is not met, a hold point was passed or evidence is missing.
+content|Say which item, which requirement and what you found, with evidence.
+statement|Compare weak and strong: numbers, location and the requirement make it checkable.
+containment|Stop use, tag, separate and look for more. Containment comes before analysis.
+extent|The same cause may have touched other items. Check batch, supplier, worker and drawing.
+customer|Check the contract: some require notice and approval before you act.
+raise-steps|Raise, decide what to do, correct, find cause, act, verify and close.
+quiz2|Stop use, tag and separate, check the rest of the delivery and raise the report.
 p3|Now decide what happens to the item.
-dispositions|Rework, repair, use as is, scrap or return: each has different consequences.
-rework-repair|Rework restores full conformity. Repair makes it usable but it may still differ from the requirement.
-concession|A concession is a permission from someone with authority, for defined items.
-authority|The person who decides must be named. Technical and safety effects need engineering judgement.
-reinspect|Check again after correction and record it.
-records-87|Keep what was wrong, what was done, any concession and who decided.
-safety|Never accept a safety-related deviation without engineering approval.
-quiz3|It is rework: the item now meets the original requirement.
-p4|This part is about causes.
-clause102|React, evaluate the need to act, find causes, act, review and update.
-need|Effort follows the risk and recurrence. A trivial isolated case needs less.
-rca-tools|Tools help you ask better questions. Facts must support each answer.
-eightd|8D is a team method with containment, cause, action and prevention steps.
-retrain|"Human error" stops the search. Ask what made the error easy.
-example|Read how each step narrows from symptom to a changeable cause.
-quiz4|Warning a person does not remove what made the error possible, so it is likely to return.
-p5|This part is about proving the result.
-plan|State the change, owner, date and how you will check it.
-done-vs-effective|A new procedure shows activity. No repeat over suitable time shows effect.
-effectiveness|Choose the check when planning the action.
-closure|Close when item, action and verification are all complete.
-update|Feed lessons into risks, procedures and training.
-ageing|Old open reports show that the system does not follow through.
-quiz5|The action was closed before its effect could be seen, and apparently did not remove the cause. Reopen it.
-p6|This part uses many reports together.
-register|A register lets you count, sort and follow up.
-pareto|Start with the few categories that cause most of the trouble, weighing severity too.
-kpis|Watch open reports, their age and repeats.
-review|The data feed analysis and management review.
-culture|People report when the reaction is fair.
-quiz6|Analyse bolting as a system: method, tools, training and supervision, not one person.
-deep-1|Fixing only the item leaves the cause to produce the next one.
-deep-2|Replace the bolts, then find how lower-grade bolts reached the joint: ordering, storage or issue.
-deep-3|Three similar defects suggest a condition, such as humidity or recoat time. Check records.
-deep-4|The filled example shows requirement, finding, action and verification.
-deep-5|ISO 9001 gives the requirements and ISO 9000 the definitions.
-rules|Read each rule and check your last report against it.
-summary|Fix the item, fix the cause and prove it worked.
-exam-info|Read the conditions before starting; you have two attempts.
-end|Open the "Exam" tab when ready.
+dispositions|Rework, repair, regrade, concession, reject or return. Each has different consequences.
+rework-repair|Rework restores full conformity; repair gets it usable but still different, so it needs design approval.
+concession|A concession accepts something already made; a deviation permit is agreed before making. Both need authority.
+authority|The person who made the mistake does not approve alone. Follow the quality plan.
+reinspect|Prove the result with the original checks and keep the records attached.
+records-87|Record what was wrong, what was done, any permission and who decided.
+safety|Where safety depends on the part, a concession needs documented engineering justification.
+quiz3|Rework, because it now fully conforms.
+p4|Fixing the cause is where quality really improves.
+clause102|React, evaluate, act and review. The last step is the one most often skipped.
+need|The effort matches the risk. A small one-off may need only correction, but write why.
+rca-tools|Ask why several times, group possible causes or compare where it happens and where not.
+eightd|This method is useful for serious problems with a team: contain, find causes, verify and prevent recurrence.
+retrain|"Human error" is a starting point. Ask what made the error easy.
+example|In this illustration painters checked only wet thickness. The cause is in the method, so the action changes the method.
+quiz4|It stops at the person. Nothing changes for the next welder.
+p5|Action is not finished when it is done; it is finished when it works.
+plan|A good plan names the change, owner, date and the evidence that will prove it.
+done-vs-effective|A new procedure shows action; no repeat shows effect.
+effectiveness|Look for results: follow-up checks, fewer repeats, people using the new method.
+closure|Close only when item, actions and proof are complete.
+update|Feed the lesson back into procedures, plans, training and other sites.
+ageing|Old open reports hide problems. Track age and escalate honestly.
+quiz5|Effectiveness was not checked. The action should stay open until results show it works.
+p6|Many reports together show where the system is weak.
+register|A register with the same fields lets you sort and count.
+pareto|Most problems usually come from a few categories. Work on those first.
+kpis|Watch age, closure time, repeats and cost. Do not reward closing without fixing.
+review|Trends go to management review, supplier evaluation and audit planning.
+culture|Blame stops reporting. Deal with problems, not people, and show that reports lead to changes.
+quiz6|Treat it as a trend: find the common cause, change the system and report it.
+deep-1|Problems return when only the item is fixed, the cause is guessed or the action is weak and unchecked.
+deep-2|This illustrative case shows a storage cause behind wrong bolts.
+deep-3|The data point to timing and moisture, so the action is a required condition check.
+deep-4|The example states requirement, finding, disposition, cause and check.
+deep-5|Use current editions and your contract.
+rules|State requirement and evidence, contain, check extent, get approval, re-inspect and verify effect.
+summary|Correction protects this job; corrective action protects the next ones.
+exam-info|The exam has 20 questions chosen at random, 30 minutes and a pass mark of 80 percent. You have two attempts.
+end|Open the "Exam" tab when you are ready.
 
 # visual-weld-inspection
 cover|You study this course on your own. It shows what to check before, during and after welding, how to recognise imperfections and how to record results. Read the explanation under each slide.//It does not certify you as a visual testing inspector. A 20-question test comes at the end.
