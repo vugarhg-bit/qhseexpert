@@ -22,7 +22,7 @@
    "title": "Coating Inspection Basics",
    "sub": "How to inspect surface preparation, application and finished coatings on steel",
    "meta": "QHSE Expert · Course QE-CPI-01",
-   "notes": "Welcome the group. This course is for QA/QC engineers and inspectors; it does not replace a coating inspector certification scheme."
+   "notes": "You study this course on your own. It shows how to inspect a protective coating from bare steel to the finished film. Read the explanation under each slide.\n\nA 20-question exam comes at the end."
   },
   {
    "id": "objectives",
@@ -35,7 +35,7 @@
     "Recognise common coating defects and control repairs",
     "Keep inspection records and use hold points"
    ],
-   "notes": "Read the objectives aloud and ask what the group already knows."
+   "notes": "After the course you should be able to check surface preparation, weather conditions, application and film thickness, and record hold points."
   },
   {
    "id": "agenda",
@@ -83,21 +83,21 @@
      "30 min"
     ]
    ],
-   "notes": ""
+   "notes": "The course follows the job: why coatings, preparation, conditions, application, defects and records."
   },
   {
    "id": "p1",
    "layout": "divider",
    "title": "Part 1 — Corrosion and coating systems",
    "num": "01",
-   "notes": "Introduce the part."
+   "notes": "Coatings slow corrosion. This part explains how and what documents control the work."
   },
   {
    "id": "m1",
    "layout": "statement",
    "title": "A coating is only as good as the surface it is applied to and the conditions it is applied in",
    "sub": "Most coating failures start with poor surface preparation or wrong conditions, not with the paint itself.",
-   "notes": ""
+   "notes": "Once paint covers a poor surface, the problem is hidden until it fails. Most of the inspector's value lies before and during application."
   },
   {
    "id": "c2",
@@ -121,7 +121,7 @@
      "Iron oxides that weaken and damage the steel"
     ]
    ],
-   "notes": "Coatings protect by barrier, inhibition or sacrificial action."
+   "notes": "Rust needs oxygen, moisture and steel. Salts make it faster. A coating tries to keep them apart."
   },
   {
    "id": "c3",
@@ -145,7 +145,7 @@
      "Primer, intermediate and topcoat work together"
     ]
    ],
-   "notes": "Each layer has a purpose. A missing coat weakens the system."
+   "notes": "A coating can block water, slow the reaction with pigments or, with zinc, corrode in place of the steel."
   },
   {
    "id": "t4",
@@ -177,7 +177,7 @@
      "Specified for the environment and life"
     ]
    ],
-   "notes": "The system, thickness and colours are specified by the project or the coating manufacturer."
+   "notes": "Each layer has a job. Skipping one or changing its thickness weakens the whole system."
   },
   {
    "id": "b5",
@@ -190,7 +190,7 @@
     "ISO 8501, 8502 and 8503 for surface preparation",
     "ISO 2808 and ISO 19840 for film thickness"
    ],
-   "notes": "Always use the editions named in the specification. The coating specification overrides general knowledge."
+   "notes": "ISO 12944 classifies environments and helps select systems. A harsher environment needs more protection."
   },
   {
    "id": "c6",
@@ -214,7 +214,7 @@
      "Areas, exclusions, masking"
     ]
    ],
-   "notes": "Read the data sheet for each product before the job."
+   "notes": "Keep the specification and product data sheets at hand. The specification says what is required; the data sheet how that product must be used."
   },
   {
    "id": "b7",
@@ -227,7 +227,7 @@
     "Client or third party: may witness or audit",
     "Everyone: stops work if conditions or surface are wrong"
    ],
-   "notes": "Inspect during the work, not only at the end."
+   "notes": "The contractor controls its own work, the inspector verifies at agreed points and the supplier advises."
   },
   {
    "id": "check1",
@@ -235,14 +235,14 @@
    "title": "Knowledge check — Part 1",
    "q": "Why do most coating failures start before the paint is applied?",
    "a": "Because poor surface preparation or wrong conditions prevent adhesion and trap contaminants.",
-   "notes": ""
+   "notes": "Paint sticks to what is there. On oil, salt or loose rust it sticks to the dirt, not the steel."
   },
   {
    "id": "p2",
    "layout": "divider",
    "title": "Part 2 — Surface preparation",
    "num": "02",
-   "notes": "Introduce the part."
+   "notes": "Preparation gives the coating its grip. This part shows what to check."
   },
   {
    "id": "c8",
@@ -266,7 +266,7 @@
      "Wash when contamination is suspected"
     ]
    ],
-   "notes": "Surface defects such as sharp edges and spatter cause early coating failure."
+   "notes": "Grease is removed before blasting, otherwise it is spread into the surface. Sharp edges and defects are dealt with too."
   },
   {
    "id": "t9",
@@ -298,7 +298,7 @@
      "Thorough / very thorough hand or power tool cleaning"
     ]
    ],
-   "notes": "The specification states the grade. Compare the surface with the photographic standards in ISO 8501-1."
+   "notes": "ISO 8501-1 grades describe how clean blasted steel looks. Compare with the reference pictures under good light."
   },
   {
    "id": "b10",
@@ -311,7 +311,7 @@
     "D: heavily pitted, rusted surface",
     "Heavier rust grades make good preparation harder"
    ],
-   "notes": "The rust grade of the starting surface is recorded with the preparation grade."
+   "notes": "Rust grades A to D describe the steel before cleaning. Heavily pitted steel needs more care."
   },
   {
    "id": "c11",
@@ -335,7 +335,7 @@
      "Prime before flash rusting"
     ]
    ],
-   "notes": "Contaminated air or abrasive ruins an otherwise good blast."
+   "notes": "Clean abrasive and dry, oil-free air matter. Contaminated air puts back what blasting removed."
   },
   {
    "id": "c12",
@@ -359,7 +359,7 @@
      "Measure at several locations"
     ]
    ],
-   "notes": "The specification or data sheet gives the required range. Check it against the paint data sheet."
+   "notes": "Profile is the roughness that anchors the paint. Too little and it lets go, too much and peaks stick through the film."
   },
   {
    "id": "b13",
@@ -372,7 +372,7 @@
     "Moisture: surface dry and above the dew point",
     "Record the result and the location tested"
    ],
-   "notes": "Salts under the coating can cause blistering and rust under the film."
+   "notes": "A surface can look clean and still carry dust or invisible salt. Test as the specification says."
   },
   {
    "id": "s14",
@@ -396,7 +396,7 @@
      "Allow priming within the time limit"
     ]
    ],
-   "notes": "Surface prepared steel should be coated promptly. Do not release if flash rust or dust is present."
+   "notes": "Inspect, test and record before release. After priming the evidence is covered."
   },
   {
    "id": "check2",
@@ -404,14 +404,14 @@
    "title": "Knowledge check — Part 2",
    "q": "What does Sa 2½ mean in ISO 8501-1?",
    "a": "Very thorough blast cleaning of the steel surface, as shown by the photographic reference standards.",
-   "notes": ""
+   "notes": "Very thorough blast cleaning: only slight traces of staining may remain."
   },
   {
    "id": "p3",
    "layout": "divider",
    "title": "Part 3 — Environmental conditions",
    "num": "03",
-   "notes": "Introduce the part."
+   "notes": "Weather decides whether painting may happen. This part explains how to check it."
   },
   {
    "id": "c15",
@@ -435,7 +435,7 @@
      "Measured on the surface to be coated"
     ]
    ],
-   "notes": "Measure before starting, during application and as conditions change."
+   "notes": "Measure air temperature, humidity and steel temperature where the work is, not in the office."
   },
   {
    "id": "s16",
@@ -459,7 +459,7 @@
      "Proceed only if the margin is sufficient"
     ]
    ],
-   "notes": "Unless otherwise agreed, steel temperature should be at least 3 °C above the dew point, according to ISO 8502-4 guidance."
+   "notes": "The dew point is the temperature at which water condenses. Compare the steel temperature with it."
   },
   {
    "id": "b17",
@@ -472,7 +472,7 @@
     "Steel can be colder than the air in the morning or in shade",
     "Do not rely on feel; use instruments"
    ],
-   "notes": "Some moisture-tolerant paints have different limits stated in their data sheet."
+   "notes": "A film of water may be invisible. Paint over it traps moisture underneath."
   },
   {
    "id": "c18",
@@ -496,7 +496,7 @@
      "Slow cure; check minimum temperature"
     ]
    ],
-   "notes": "Follow the data sheet limits. Do not assume values from memory."
+   "notes": "Wind, sun and rain also affect the result. Conditions change during the day, so measure again."
   },
   {
    "id": "t19",
@@ -540,7 +540,7 @@
      ""
     ]
    ],
-   "notes": "Fill in on the daily inspection report. Calibrated instruments are required."
+   "notes": "The values in the form are filled from real readings with time. An empty or copied column proves nothing."
   },
   {
    "id": "b20",
@@ -553,7 +553,7 @@
     "All instruments calibrated or verified",
     "Record instrument IDs and calibration dates"
    ],
-   "notes": "Instrument accuracy affects the margin."
+   "notes": "Use verified instruments and let them settle before reading."
   },
   {
    "id": "b21",
@@ -566,7 +566,7 @@
     "Safe access and lighting for application and inspection",
     "Permit to work and gas tests where required"
    ],
-   "notes": "Link to confined space and hot work courses."
+   "notes": "Tanks and closed rooms need ventilation for people and for curing. Solvent vapour can explode and suffocate; follow permit rules."
   },
   {
    "id": "check3",
@@ -574,14 +574,14 @@
    "title": "Knowledge check — Part 3",
    "q": "Unless otherwise agreed, how far above the dew point should the steel temperature be before painting?",
    "a": "At least 3 °C above the dew point, as in ISO 8502-4 guidance.",
-   "notes": ""
+   "notes": "The usual rule is at least 3 °C above the dew point, unless the specification says otherwise."
   },
   {
    "id": "p4",
    "layout": "divider",
    "title": "Part 4 — Application and film thickness",
    "num": "04",
-   "notes": "Introduce the part."
+   "notes": "Now the paint goes on. This part covers checking it."
   },
   {
    "id": "s22",
@@ -605,7 +605,7 @@
      "Pass preparation and environment checks"
     ]
    ],
-   "notes": "Follow the paint data sheet for ratios and times. Record batch numbers."
+   "notes": "Verify product, batch and date, mix as instructed and check equipment before the first stroke."
   },
   {
    "id": "c23",
@@ -629,7 +629,7 @@
      "Good finish; more overspray"
     ]
    ],
-   "notes": "The specification or data sheet may limit methods for certain coats."
+   "notes": "Method affects thickness and coverage. Edges and welds often need brush stripe coats."
   },
   {
    "id": "b24",
@@ -642,7 +642,7 @@
     "Do not thin beyond the permitted amount",
     "Keep mixing records: batch, time, thinner"
    ],
-   "notes": "Wrong mixing is a cause of soft, tacky or brittle films."
+   "notes": "Two-part paints start reacting when mixed. After the pot life, thinning does not rescue them."
   },
   {
    "id": "c25",
@@ -666,7 +666,7 @@
      "Only for liquid coatings during application"
     ]
    ],
-   "notes": "WFT helps reach the dry film requirement without extra coats later."
+   "notes": "Wet film thickness is checked while the paint can still be corrected. It relates to dry thickness through the solids content."
   },
   {
    "id": "c26",
@@ -690,7 +690,7 @@
      "Many readings spread over the surface and different areas"
     ]
    ],
-   "notes": "ISO 19840 gives measurement and acceptance criteria for dry films on rough, blasted surfaces."
+   "notes": "Dry film thickness is the accepted result. Use a calibrated gauge as the method describes."
   },
   {
    "id": "b27",
@@ -703,7 +703,7 @@
     "Compare with the specification; apply the acceptance rule given",
     "Record the readings with locations and gauge ID"
    ],
-   "notes": "The acceptance rule, such as the share of readings below minimum, comes from the specification, not from memory."
+   "notes": "Take enough readings in the required places. One good reading does not show the whole area."
   },
   {
    "id": "s28",
@@ -727,7 +727,7 @@
      "Check each coat before applying the next"
     ]
    ],
-   "notes": "Overcoating outside the interval can cause adhesion problems."
+   "notes": "Recoat too early and solvent is trapped; too late and the next coat may not bond."
   },
   {
    "id": "check4",
@@ -735,14 +735,14 @@
    "title": "Knowledge check — Part 4",
    "q": "Why measure wet film thickness during application?",
    "a": "To control thickness while the paint is still wet and can be corrected, so that the required dry film is achieved.",
-   "notes": ""
+   "notes": "A thin wet film can be topped up at once. A dry defect costs another cycle."
   },
   {
    "id": "p5",
    "layout": "divider",
    "title": "Part 5 — Defects, repairs and galvanizing",
    "num": "05",
-   "notes": "Introduce the part."
+   "notes": "This part helps you recognise defects and handle repairs, including galvanized steel."
   },
   {
    "id": "c29",
@@ -766,7 +766,7 @@
      "Moisture, salts or contamination"
     ]
    ],
-   "notes": "Document the defect type, location and size."
+   "notes": "Each defect has a likely cause in spraying, viscosity or conditions. Record it with the location."
   },
   {
    "id": "c30",
@@ -790,7 +790,7 @@
      "Poor adhesion or contamination"
     ]
    ],
-   "notes": "Understand the cause to fix it and prevent repeats."
+   "notes": "Cracks, powdery film and missed spots have different causes. Holidays can be found with suitable detection."
   },
   {
    "id": "b31",
@@ -803,7 +803,7 @@
     "Check these areas first during inspection",
     "Record stripe coat application"
    ],
-   "notes": "Coating failure often begins at edges and welds."
+   "notes": "Paint pulls away from sharp edges. Stripe coats and ground welds give a uniform film."
   },
   {
    "id": "s32",
@@ -827,7 +827,7 @@
      "Inspect, measure DFT and record"
     ]
    ],
-   "notes": "The repair procedure should be approved before work starts."
+   "notes": "A repair follows the same logic as the original: remove damage, prepare, apply and check."
   },
   {
    "id": "c33",
@@ -851,7 +851,7 @@
      "Test spots must be repaired and recorded"
     ]
    ],
-   "notes": "Frequency and acceptance values come from the specification."
+   "notes": "Adhesion tests may damage the film, so agree where and how many, and repair afterwards."
   },
   {
    "id": "c34",
@@ -875,7 +875,7 @@
      "Repair damaged areas as specified"
     ]
    ],
-   "notes": "Check design details such as vent and drain holes before galvanizing to avoid hazards and defects."
+   "notes": "Galvanizing is checked for appearance and thickness of zinc to ISO 1461."
   },
   {
    "id": "b35",
@@ -888,7 +888,7 @@
     "Check compatibility of primer",
     "Record preparation and thickness"
    ],
-   "notes": "Wrong preparation of galvanized steel causes peeling."
+   "notes": "Fresh zinc is smooth; it needs its own preparation before paint will stick."
   },
   {
    "id": "check5",
@@ -896,14 +896,14 @@
    "title": "Knowledge check — Part 5",
    "q": "Why apply a stripe coat to edges and welds?",
    "a": "Because paint tends to pull thin on edges, so an extra coat gives the required film thickness where failure often starts.",
-   "notes": ""
+   "notes": "Edges are where corrosion often starts, because the film is thinnest there."
   },
   {
    "id": "p6",
    "layout": "divider",
    "title": "Part 6 — Records, hold points and acceptance",
    "num": "06",
-   "notes": "Introduce the part."
+   "notes": "Records and hold points turn good work into proof."
   },
   {
    "id": "t36",
@@ -935,7 +935,7 @@
      "Total DFT, appearance, adhesion tests as required"
     ]
    ],
-   "notes": "Hold points are agreed in the ITP. Do not allow the next step without signed release."
+   "notes": "A hold point stops work until inspection is done. Once covered, a stage cannot be checked."
   },
   {
    "id": "b37",
@@ -948,7 +948,7 @@
     "Paint products, batch numbers, mix records",
     "DFT readings, defects, repairs and signatures"
    ],
-   "notes": "A complete report allows someone to reconstruct the day."
+   "notes": "The daily report links conditions, materials and results to a place and time."
   },
   {
    "id": "c38",
@@ -972,7 +972,7 @@
      "Reports and certificates complete"
     ]
    ],
-   "notes": "Acceptance criteria come from the project specification and standards."
+   "notes": "Acceptance criteria come from the specification, not from personal taste."
   },
   {
    "id": "b39",
@@ -985,7 +985,7 @@
     "DFT readings taken only in easy spots",
     "Missing batch numbers and mixing records"
    ],
-   "notes": ""
+   "notes": "These mistakes all remove evidence. Fill records at the time of work."
   },
   {
    "id": "t40",
@@ -1021,7 +1021,7 @@
      "Final acceptance"
     ]
    ],
-   "notes": "Hand over a complete package to the client."
+   "notes": "The final dossier lets the client see that every layer was controlled."
   },
   {
    "id": "c41",
@@ -1045,14 +1045,14 @@
      "Abrasive, paint and rags handled as required"
     ]
    ],
-   "notes": "Apply permit to work and use the safety data sheets for every product."
+   "notes": "Coating work has real hazards: vapour, dust, noise and height. Safety controls are part of the job."
   },
   {
    "id": "m42",
    "layout": "statement",
    "title": "A durable coating is the result of preparation, conditions, application and honest records",
    "sub": "Inspect at every stage, measure instead of guess and release only when the requirement is met.",
-   "notes": "Close the course."
+   "notes": "Measure instead of guessing and release each stage deliberately."
   },
   {
    "id": "check6",
@@ -1060,12 +1060,12 @@
    "title": "Knowledge check — Part 6",
    "q": "Who decides the acceptance criteria for dry film thickness?",
    "a": "The project specification and the standards it references, not the inspector's judgement.",
-   "notes": ""
+   "notes": "The project specification with the product data sheet."
   },
   {
    "id": "deep-1",
    "title": "Why coatings fail early",
-   "notes": "",
+   "notes": "Contamination, moisture, wrong thickness and wrong timing cause most early failures.",
    "layout": "cards",
    "cards": [
     [
@@ -1089,7 +1089,7 @@
   {
    "id": "deep-2",
    "title": "Practice case 1: rust at welds (illustrative)",
-   "notes": "",
+   "notes": "Spatter and sharp welds left under paint become rust points. Grind and stripe coat.",
    "layout": "table",
    "head": [
     "Point",
@@ -1117,7 +1117,7 @@
   {
    "id": "deep-3",
    "title": "Practice case 2: soft film (illustrative)",
-   "notes": "",
+   "notes": "A wrong ratio means the paint never cures properly. Remove and reapply; more time will not help.",
    "layout": "table",
    "head": [
     "Point",
@@ -1145,7 +1145,7 @@
   {
    "id": "deep-4",
    "title": "Filled example: daily coating record",
-   "notes": "",
+   "notes": "The record shows surface, conditions, product and thickness together.",
    "layout": "table",
    "head": [
     "Field",
@@ -1177,7 +1177,7 @@
   {
    "id": "deep-5",
    "title": "References and further reading",
-   "notes": "",
+   "notes": "The ISO standards listed cover preparation, profile and systems. The contract names what applies.",
    "layout": "bullets",
    "items": [
     "ISO 8501 and ISO 8502, Surface preparation",
@@ -1202,21 +1202,21 @@
     "Stop at hold points until released",
     "Record everything with batch numbers and locations"
    ],
-   "notes": "Read the rules together."
+   "notes": "Read each rule and compare it with practice on your site."
   },
   {
    "id": "summary",
    "layout": "statement",
    "title": "Coating quality is built at every step",
    "sub": "Prepare well, apply in the right conditions, measure and record, and the coating will last.",
-   "notes": "Close the course and remind the group about the exam."
+   "notes": "Prepare well, apply in the right conditions, measure and record."
   },
   {
    "id": "end",
    "layout": "end",
    "title": "Thank you",
    "sub": "Open the Exam tab to take the 20-question test. You need 80% to pass.",
-   "notes": ""
+   "notes": "Open the \"Exam\" tab: 20 questions, 80% to pass."
   }
  ]
 }

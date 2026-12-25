@@ -22,7 +22,7 @@
    "title": "Bolted Connections Inspection",
    "sub": "How to check structural bolting: components, storage, assembly, preloading methods and records",
    "meta": "QHSE Expert · Course QE-BOL-01",
-   "notes": "Welcome the group."
+   "notes": "You study this course on your own. It shows how to check structural bolting from delivery to the finished joint. Read the explanation under each slide.\n\nA 20-question exam comes at the end."
   },
   {
    "id": "objectives",
@@ -35,7 +35,7 @@
     "Describe the preloading methods of EN 1090-2",
     "Inspect tightening and keep records"
    ],
-   "notes": "Read the objectives aloud and ask what the group already knows."
+   "notes": "After the course you should be able to tell the two kinds of connection apart, check the components, follow a tightening method and record the result."
   },
   {
    "id": "agenda",
@@ -83,21 +83,21 @@
      "30 min"
     ]
    ],
-   "notes": ""
+   "notes": "The course follows a bolt through its life: design intent, components, storage, assembly, tightening and inspection."
   },
   {
    "id": "p1",
    "layout": "divider",
    "title": "Part 1 — Bolted connections in steel structures",
    "num": "01",
-   "notes": "Introduce the part."
+   "notes": "A bolt looks simple, yet the strength of a joint depends on small details. This part explains the basics."
   },
   {
    "id": "m1",
    "layout": "statement",
    "title": "A bolted connection is only as reliable as its weakest component and its last tightening step",
    "sub": "Bolts, nuts and washers must be the right system, stored well, assembled correctly and tightened by an approved method.",
-   "notes": ""
+   "notes": "A correct bolt can fail to do its job if it was stored wet, mixed with other parts or never finally tightened. Control covers the whole chain."
   },
   {
    "id": "c2",
@@ -121,7 +121,7 @@
      "Can be replaced or dismantled"
     ]
    ],
-   "notes": "Welding and bolting are often combined in one structure."
+   "notes": "Bolting lets steel be joined quickly on site without welding, and the joint can be seen and checked."
   },
   {
    "id": "c3",
@@ -145,7 +145,7 @@
      "Bolts loaded in tension"
     ]
    ],
-   "notes": "The design specifies which type is used for each joint."
+   "notes": "A non-preloaded joint works mainly by the bolt bearing on the hole. A preloaded joint is squeezed by controlled tension, so the plates grip each other.\n\nWhich one is required comes from the design, not from habit."
   },
   {
    "id": "b4",
@@ -158,7 +158,7 @@
     "Needs controlled tightening and checks",
     "Required where the design says so"
    ],
-   "notes": "Preloaded joints need extra inspection effort."
+   "notes": "Preload keeps plates from slipping, reduces the stress cycles in the bolt and helps the nut stay in place."
   },
   {
    "id": "t5",
@@ -190,7 +190,7 @@
      "Design of joints (Eurocode 3)"
     ]
    ],
-   "notes": "Use the editions named in the project specification."
+   "notes": "Each standard covers part of the job: execution, preloadable assemblies and others. The project specification says which apply."
   },
   {
    "id": "b6",
@@ -203,7 +203,7 @@
     "Supplier: correct products with certificates",
     "Site team: follow procedures and protect components"
    ],
-   "notes": "Clear responsibility prevents gaps."
+   "notes": "The designer decides what is needed, the fabricator or erector does it and the inspector verifies. An inspector does not change the design on site."
   },
   {
    "id": "b7",
@@ -216,7 +216,7 @@
     "Component certificates and batch lists",
     "Calibration records of tools"
    ],
-   "notes": "Check them before starting."
+   "notes": "Before looking at a joint, have the drawing, the class, the method and the certificates. Without them you have nothing to compare with."
   },
   {
    "id": "check1",
@@ -224,14 +224,14 @@
    "title": "Knowledge check — Part 1",
    "q": "Why are some joints preloaded?",
    "a": "To prevent slip, improve fatigue resistance and resist loosening, as the design requires.",
-   "notes": ""
+   "notes": "Think of friction: clamped plates resist sliding and the bolt feels less change in load."
   },
   {
    "id": "p2",
    "layout": "divider",
    "title": "Part 2 — Components and marking",
    "num": "02",
-   "notes": "Introduce the part."
+   "notes": "Components must match each other. This part shows how to read them."
   },
   {
    "id": "c8",
@@ -255,7 +255,7 @@
      "Components tested and supplied as a set for preloading"
     ]
    ],
-   "notes": "For preloading, use the components from the same assembly system and batch."
+   "notes": "Bolt, nut and washer are designed to work as a set. Mixing sets changes how they behave."
   },
   {
    "id": "b9",
@@ -268,7 +268,7 @@
     "Nuts have a matching class, for example 8 or 10",
     "Mixing classes is not allowed unless the standard says so"
    ],
-   "notes": "Source: ISO 898-1 for the meaning of property class markings."
+   "notes": "In class 8.8, the first figure relates to tensile strength and the second to the ratio of yield to tensile strength. A higher class is stronger but not automatically better."
   },
   {
    "id": "c10",
@@ -292,7 +292,7 @@
      "Label with batch and system"
     ]
    ],
-   "notes": "Check marks on the actual items, not only on the box."
+   "notes": "Marks show maker and class. An unmarked part cannot be verified and should not be used in structural joints."
   },
   {
    "id": "b11",
@@ -305,7 +305,7 @@
     "HRD: direct tension indicator system (EN 14399-9)",
     "Check the specific part of EN 14399 for each system"
    ],
-   "notes": "Do not mix systems. Follow the supplier and the procedure."
+   "notes": "HR, HV and HRC are different preloading systems with their own geometry and method. Do not combine their parts."
   },
   {
    "id": "c12",
@@ -329,7 +329,7 @@
      "Certificate or declaration of conformity"
     ]
    ],
-   "notes": "Keep documents with the batch used on the job."
+   "notes": "The manufacturer declares conformity and gives lot numbers and test data. Keep the link between lot and joint."
   },
   {
    "id": "b13",
@@ -342,7 +342,7 @@
     "Tightening torque is based on the declared values",
     "Without the class, torque tightening cannot be justified"
    ],
-   "notes": "The k-class matters for the torque and combined methods."
+   "notes": "The k-class tells how reliably torque turns into tension. It decides which tightening methods can be used."
   },
   {
    "id": "check2",
@@ -350,21 +350,21 @@
    "title": "Knowledge check — Part 2",
    "q": "Why must preloading components come from the same assembly system and batch?",
    "a": "Because they are tested and declared as a set, and their friction behaviour is the basis for the tightening method.",
-   "notes": ""
+   "notes": "The assembly is tested as a set. A different nut or batch may give a different tension for the same torque."
   },
   {
    "id": "p3",
    "layout": "divider",
    "title": "Part 3 — Storage and handling",
    "num": "03",
-   "notes": "Introduce the part."
+   "notes": "Bolts can be spoiled before they reach the joint. This part is about storage."
   },
   {
    "id": "m14",
    "layout": "statement",
    "title": "Rust, dirt and lost lubrication change how a bolt tightens",
    "sub": "Preloading assemblies must stay in their packaging until use and be protected from weather and contamination.",
-   "notes": "Link to the receiving inspection course."
+   "notes": "Rust and lost lubricant raise friction, so more of the torque is wasted and less tension results, although the wrench clicks as usual."
   },
   {
    "id": "b15",
@@ -377,7 +377,7 @@
     "Do not mix components from different lots",
     "Keep documents with the batch"
    ],
-   "notes": "Follow the supplier's instructions."
+   "notes": "Keep packages closed, dry and labelled so that lots stay separate."
   },
   {
    "id": "c16",
@@ -401,7 +401,7 @@
      "No dirt, paint or weld spatter"
     ]
    ],
-   "notes": "Components that have been damaged or contaminated should not be used for preloading."
+   "notes": "Look at surface, threads and lubrication. Do not wash or oil preloading assemblies yourself; it changes their behaviour."
   },
   {
    "id": "b17",
@@ -414,7 +414,7 @@
     "Do not reuse preloaded bolts unless the rules allow",
     "Keep records of the batch used"
    ],
-   "notes": "Mix-ups at site are common. Label containers."
+   "notes": "Take out only what will be fitted during the shift and return the rest to shelter."
   },
   {
    "id": "b18",
@@ -427,7 +427,7 @@
     "Damaged or deformed components are replaced",
     "Record any deviation"
    ],
-   "notes": "When in doubt, replace."
+   "notes": "A fully preloaded bolt may have stretched. Replace it unless the applicable rules clearly allow reuse."
   },
   {
    "id": "c19",
@@ -451,7 +451,7 @@
      "Contact surfaces as specified"
     ]
    ],
-   "notes": "Check these before the work begins."
+   "notes": "Check documents, components and tools before the first bolt goes in. A wrong tool setting repeats on every joint."
   },
   {
    "id": "b20",
@@ -464,7 +464,7 @@
     "No batch record at the joint",
     "Using rusted or contaminated bolts"
    ],
-   "notes": "Share an example from experience."
+   "notes": "These are everyday mistakes. Each one breaks either identity or friction."
   },
   {
    "id": "check3",
@@ -472,14 +472,14 @@
    "title": "Knowledge check — Part 3",
    "q": "Should preloading components be washed and re-lubricated before use?",
    "a": "No, not without approval. Their lubrication condition is part of the tested system.",
-   "notes": ""
+   "notes": "Washing removes the supplied lubricant. The declared k-class then no longer applies."
   },
   {
    "id": "p4",
    "layout": "divider",
    "title": "Part 4 — Assembly and fit-up",
    "num": "04",
-   "notes": "Introduce the part."
+   "notes": "Good tightening starts with good fit-up. This part covers assembly."
   },
   {
    "id": "s21",
@@ -503,7 +503,7 @@
      "Final tightening by the specified method"
     ]
    ],
-   "notes": "Follow the method statement. Do not skip the snug-tight stage for preloaded joints."
+   "notes": "First prepare and insert, then snug to bring plates together, and only then apply the final method."
   },
   {
    "id": "c22",
@@ -527,7 +527,7 @@
      "Within allowed limits"
     ]
    ],
-   "notes": "Do not enlarge or drift holes without approval."
+   "notes": "Holes should line up without force. Burrs and gaps keep plates apart and the preload is lost in closing them."
   },
   {
    "id": "b23",
@@ -540,7 +540,7 @@
     "Correct number of threads show beyond the nut",
     "Check against the drawing and procedure"
    ],
-   "notes": "Details differ by system; follow the standard."
+   "notes": "Washer position and orientation are part of the system. A washer placed wrongly can damage the surface and disturb the tightening."
   },
   {
    "id": "b24",
@@ -553,7 +553,7 @@
     "Do not paint over the contact area unless specified",
     "Record the surface treatment"
    ],
-   "notes": "Slip-resistant joints depend on surface condition."
+   "notes": "In a slip-resistant joint the surfaces carry the load. Paint, oil or the wrong treatment reduces the grip the design relies on."
   },
   {
    "id": "b25",
@@ -566,7 +566,7 @@
     "Repeat the sequence to reach the final value",
     "Mark finished bolts to avoid missing or repeating"
    ],
-   "notes": "The method statement states the sequence."
+   "notes": "Tighten from the stiffest part outwards, in stages, because tightening one bolt can relax its neighbour."
   },
   {
    "id": "c26",
@@ -590,7 +590,7 @@
      "Checked at the intervals required"
     ]
    ],
-   "notes": "Use calibrated tools and record the calibration."
+   "notes": "Use the tool meant for the step. An impact wrench is not a measuring tool. Calibrated wrenches need valid records."
   },
   {
    "id": "check4",
@@ -598,14 +598,14 @@
    "title": "Knowledge check — Part 4",
    "q": "Why is a snug-tight stage used before final tightening?",
    "a": "To bring the plies into firm contact so that the final tightening produces the intended preload.",
-   "notes": ""
+   "notes": "If plates are not in contact, final tightening is spent on pulling them together and the preload is uneven."
   },
   {
    "id": "p5",
    "layout": "divider",
    "title": "Part 5 — Preloading and tightening methods",
    "num": "05",
-   "notes": "Introduce the part."
+   "notes": "There are several accepted ways to reach the required preload. This part explains them."
   },
   {
    "id": "t27",
@@ -633,7 +633,7 @@
      "Direct tension indicator washer shows the preload"
     ]
    ],
-   "notes": "Source: EN 1090-2 section on preloaded bolting. Always follow the method in the project specification."
+   "notes": "Each method has its own principle and checks. The project and the assembly decide which may be used."
   },
   {
    "id": "c28",
@@ -657,7 +657,7 @@
      "Calibration and stated tightening procedure"
     ]
    ],
-   "notes": "Use only with assemblies that are declared for the torque method."
+   "notes": "The torque method sets a calculated torque. It is simple but sensitive to friction, so condition of bolts matters greatly."
   },
   {
    "id": "c29",
@@ -681,7 +681,7 @@
      "Mark the position and check the angle"
     ]
    ],
-   "notes": "Values come from the standard and from the method statement for the joint."
+   "notes": "The combined method seats the joint with a torque and then adds a set angle of turn, which depends less on friction."
   },
   {
    "id": "c30",
@@ -705,7 +705,7 @@
      "Batch and tool control"
     ]
    ],
-   "notes": "HRC bolts are part of EN 14399-10 and must be used as a system."
+   "notes": "In the HRC method a spline shears off at the set torque. A sheared spline is visible, but the plates must still be in contact."
   },
   {
    "id": "c31",
@@ -729,7 +729,7 @@
      "Use the gauge and the acceptance rule given by the standard"
     ]
    ],
-   "notes": "Follow the supplier's instructions and the standard."
+   "notes": "A direct tension indicator washer flattens as tension rises. A feeler gauge checks the gap as instructed."
   },
   {
    "id": "b32",
@@ -742,7 +742,7 @@
     "Pilot test or trial joint where required",
     "Trained personnel apply the method"
    ],
-   "notes": "Wrong method for the components is a frequent error."
+   "notes": "Write the chosen method into a method statement with tool settings and checks, and make sure the crew knows it."
   },
   {
    "id": "b33",
@@ -755,7 +755,7 @@
     "Re-tighten bolts already at full preload",
     "Use uncalibrated tools"
    ],
-   "notes": "Many failures start with improvised tightening."
+   "notes": "Feel is not a measurement. Mixing methods or guessing settings gives unknown preload."
   },
   {
    "id": "check5",
@@ -763,14 +763,14 @@
    "title": "Knowledge check — Part 5",
    "q": "Name the four preloading methods in EN 1090-2.",
    "a": "Torque, combined, HRC and DTI methods.",
-   "notes": ""
+   "notes": "Torque, combined, HRC and DTI. Each must be matched to suitable assemblies."
   },
   {
    "id": "p6",
    "layout": "divider",
    "title": "Part 6 — Inspection, defects and records",
    "num": "06",
-   "notes": "Introduce the part."
+   "notes": "Finally, verify and record."
   },
   {
    "id": "s34",
@@ -794,7 +794,7 @@
      "Document results and deviations"
     ]
    ],
-   "notes": "Inspect a sample or all joints as the specification requires."
+   "notes": "Inspection happens before, during and after. Much cannot be judged from a finished joint, so watching the work matters."
   },
   {
    "id": "b35",
@@ -807,7 +807,7 @@
     "Marks show that bolts were tightened",
     "No damaged or deformed components or plies"
    ],
-   "notes": "Visual inspection is the first check on every joint."
+   "notes": "Count, identify and look: all bolts, correct parts, proper thread projection and marks showing tightening."
   },
   {
    "id": "b36",
@@ -820,7 +820,7 @@
     "Combined method: check the turn angle marks",
     "Record readings and acceptance"
    ],
-   "notes": "The standard states how inspection of preloaded joints is done."
+   "notes": "A check torque is done only as the procedure describes. Turning bolts carelessly can change the preload."
   },
   {
    "id": "c37",
@@ -844,7 +844,7 @@
      "Rust, burrs, deformed plies"
     ]
    ],
-   "notes": "Raise a nonconformity report and agree repair."
+   "notes": "Missing or wrong parts and lack of tightening evidence are the typical findings."
   },
   {
    "id": "b38",
@@ -857,7 +857,7 @@
     "Investigate cause: training, tools or procedure",
     "Keep a record of the correction"
    ],
-   "notes": "Do not hide defects. Record and fix them."
+   "notes": "Correct the joint, check it again and ask how it happened so that other joints can be checked too."
   },
   {
    "id": "t39",
@@ -893,7 +893,7 @@
      ""
     ]
    ],
-   "notes": "Fill in for each joint or group as the ITP requires."
+   "notes": "The record links a joint to its parts, method, tool and person. That is what proves it later."
   },
   {
    "id": "c40",
@@ -917,14 +917,14 @@
      "Joint results and NCRs"
     ]
    ],
-   "notes": "Include them in the final dossier for the structure."
+   "notes": "Keep certificates, the method, calibration and joint records for as long as the contract requires."
   },
   {
    "id": "m41",
    "layout": "statement",
    "title": "A reliable bolted joint is proved by documents, marks and measured results, not by trust",
    "sub": "Check the system, control the method, inspect each joint and keep the records.",
-   "notes": "Close the course."
+   "notes": "Trust is not evidence. A mark, a record and a measurement are."
   },
   {
    "id": "check6",
@@ -932,12 +932,12 @@
    "title": "Knowledge check — Part 6",
    "q": "What should you do when bolts are found without any tightening evidence?",
    "a": "Raise a nonconformity, have them tightened or replaced by the specified method, then re-inspect and record.",
-   "notes": ""
+   "notes": "Do not assume they are tight. Raise a nonconformity and have them verified by the approved procedure."
   },
   {
    "id": "deep-1",
    "title": "How a preloaded joint holds",
-   "notes": "",
+   "notes": "The bolt is stretched like a stiff spring and squeezes the plates. If that squeeze is lost, the joint no longer works as designed.",
    "layout": "cards",
    "cards": [
     [
@@ -961,7 +961,7 @@
   {
    "id": "deep-2",
    "title": "Practice case 1: stored outside (illustrative)",
-   "notes": "",
+   "notes": "Rust changes friction, so the same torque gives less tension. Set the bolts aside and get a technical decision.",
    "layout": "table",
    "head": [
     "Point",
@@ -989,7 +989,7 @@
   {
    "id": "deep-3",
    "title": "Practice case 2: mixed washers (illustrative)",
-   "notes": "",
+   "notes": "Parts from two systems were never tested together. Replace with a complete correct assembly and check neighbours.",
    "layout": "table",
    "head": [
     "Point",
@@ -1017,7 +1017,7 @@
   {
    "id": "deep-4",
    "title": "Filled example: bolting record",
-   "notes": "",
+   "notes": "The record names the joint, lot, method and result, so anyone can follow it.",
    "layout": "table",
    "head": [
     "Field",
@@ -1049,7 +1049,7 @@
   {
    "id": "deep-5",
    "title": "References and further reading",
-   "notes": "",
+   "notes": "EN 1090-2 gives execution rules and EN 14399 and EN 15048 the assemblies. Use the editions your contract names.",
    "layout": "bullets",
    "items": [
     "EN 1090-2, Execution of steel structures",
@@ -1074,21 +1074,21 @@
     "Inspect every joint and mark the result",
     "Record batches, tools and results"
    ],
-   "notes": "Read the rules together."
+   "notes": "Read each rule and picture the last bolted joint you saw."
   },
   {
    "id": "summary",
    "layout": "statement",
    "title": "Good bolting is controlled bolting",
    "sub": "Right components, right method, calibrated tools and complete records.",
-   "notes": "Close the course and remind the group about the exam."
+   "notes": "Right components, right method, calibrated tools and complete records."
   },
   {
    "id": "end",
    "layout": "end",
    "title": "Thank you",
    "sub": "Open the Exam tab to take the 20-question test. You need 80% to pass.",
-   "notes": ""
+   "notes": "Open the \"Exam\" tab: 20 questions, 80% to pass."
   }
  ]
 }

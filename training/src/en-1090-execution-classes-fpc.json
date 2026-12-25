@@ -22,7 +22,7 @@
    "title": "EN 1090 Classes and FPC",
    "sub": "What EN 1090 requires from a steel fabricator: CE marking, execution classes and factory production control",
    "meta": "QHSE Expert · Course QE-FPC-01",
-   "notes": "Welcome the group."
+   "notes": "You study this course on your own. It explains what EN 1090 asks of a steel fabricator who sells structural components. Read the explanation under each slide.\n\nA 20-question exam comes at the end."
   },
   {
    "id": "objectives",
@@ -35,7 +35,7 @@
     "List the main elements of factory production control",
     "Prepare for certification and audits"
    ],
-   "notes": "Read the objectives aloud and ask what the group already knows."
+   "notes": "After the course you should be able to say what each part of EN 1090 does, what an execution class changes and what factory production control must show."
   },
   {
    "id": "agenda",
@@ -83,21 +83,21 @@
      "30 min"
     ]
    ],
-   "notes": ""
+   "notes": "The course moves from CE marking to execution classes, factory control, materials and welding, records and certification."
   },
   {
    "id": "p1",
    "layout": "divider",
    "title": "Part 1 — EN 1090 and CE marking",
    "num": "01",
-   "notes": "Introduce the part."
+   "notes": "This part explains why the standard exists and how its parts fit."
   },
   {
    "id": "m1",
    "layout": "statement",
    "title": "EN 1090 turns good workshop practice into a documented, certified system",
    "sub": "A fabricator that places structural steel on the EU market must show control of design inputs, materials, welding, inspection and records.",
-   "notes": "Link to the QMS: EN 1090 FPC sits on top of the normal quality system."
+   "notes": "The customer cannot see inside a weld or prove a plate's grade by eye. EN 1090 asks the maker to control and record what cannot be seen later."
   },
   {
    "id": "c2",
@@ -121,7 +121,7 @@
      "Cold-formed steel elements and aluminium roof structures"
     ]
    ],
-   "notes": "This course focuses on steel: parts 1 and 2."
+   "notes": "Part 1 deals with conformity and marking, part 2 with how steel structures are made. Part 3 covers aluminium."
   },
   {
    "id": "b3",
@@ -134,7 +134,7 @@
     "Role of the notified body",
     "Declaration of performance and CE marking"
    ],
-   "notes": "EN 1090-1 is the harmonised standard under the Construction Products Regulation."
+   "notes": "Part 1 is about the manufacturer's system: initial assessment and continuing control."
   },
   {
    "id": "b4",
@@ -147,7 +147,7 @@
     "Geometrical tolerances, inspection and testing",
     "Requirements linked to execution classes"
    ],
-   "notes": "EN 1090-2 says how the work must be done; EN 1090-1 says how conformity is assessed."
+   "notes": "Part 2 gives the technical rules for materials, preparation, welding, bolting, tolerances and inspection."
   },
   {
    "id": "s5",
@@ -171,7 +171,7 @@
      "Mark and documents accompany the product"
     ]
    ],
-   "notes": "CE marking does not mean the product is approved by the notified body; the manufacturer takes responsibility."
+   "notes": "The class is agreed in the order, work follows controlled processes and then performance is declared and marked."
   },
   {
    "id": "c6",
@@ -195,7 +195,7 @@
      "Documents for the period required by regulation"
     ]
    ],
-   "notes": "Keep DoP copies for the period required by the Construction Products Regulation, commonly stated as 10 years."
+   "notes": "The declaration is the maker's signed statement of performance. The maker is responsible for it being true."
   },
   {
    "id": "b7",
@@ -208,7 +208,7 @@
     "Fatigue strength where relevant",
     "Reaction to fire and durability"
    ],
-   "notes": "The characteristics declared depend on the product and its use."
+   "notes": "These are the properties that matter for safety and fitness, shown as required by the product and design."
   },
   {
    "id": "check1",
@@ -216,14 +216,14 @@
    "title": "Knowledge check — Part 1",
    "q": "Which part of EN 1090 deals with conformity assessment and CE marking?",
    "a": "EN 1090-1. EN 1090-2 gives the technical execution requirements.",
-   "notes": ""
+   "notes": "Part 1 is for conformity, part 2 for execution."
   },
   {
    "id": "p2",
    "layout": "divider",
    "title": "Part 2 — Execution classes",
    "num": "02",
-   "notes": "Introduce the part."
+   "notes": "Not every structure needs the same strictness. This part explains execution classes."
   },
   {
    "id": "c8",
@@ -247,7 +247,7 @@
      "Specified for the structure or its parts"
     ]
    ],
-   "notes": "EN 1090-2 gives the requirements for each class. The class is part of the specification."
+   "notes": "EXC1 is the least demanding and EXC4 the most. The class tells how strict controls must be."
   },
   {
    "id": "t9",
@@ -275,7 +275,7 @@
      "Highest requirements for special structures"
     ]
    ],
-   "notes": "Source: EN 1090-2. The design side selects the class from consequence class, service category and production category."
+   "notes": "The general level helps orientation, but the specification decides the class for a job."
   },
   {
    "id": "b10",
@@ -288,7 +288,7 @@
     "Material and structure type",
     "The class may differ between parts of a structure"
    ],
-   "notes": "The designer or specifier decides, not the fabricator. The fabricator must be certified for the class asked."
+   "notes": "The more serious the consequence of failure and the loading, the higher the class tends to be."
   },
   {
    "id": "c11",
@@ -312,7 +312,7 @@
      "More records and traceability"
     ]
    ],
-   "notes": "Check EN 1090-2 for the exact requirements. Do not assume."
+   "notes": "A higher class brings more demands for coordination, qualification, traceability and testing."
   },
   {
    "id": "b12",
@@ -325,7 +325,7 @@
     "Inspection and testing extent grows with the class",
     "Weld acceptance levels per ISO 5817"
    ],
-   "notes": "Check the part of ISO 3834 required for the class in EN 1090-2."
+   "notes": "Welding quality links to ISO 3834 at a level matching the class."
   },
   {
    "id": "b13",
@@ -338,7 +338,7 @@
     "Records must allow reconstruction of the work",
     "Specification and ITP set the details"
    ],
-   "notes": "Link to the materials traceability course."
+   "notes": "At higher classes each part may need to be traced to its heat."
   },
   {
    "id": "s14",
@@ -362,7 +362,7 @@
      "Records show requirements were met"
     ]
    ],
-   "notes": "A certificate for EXC2 does not cover EXC3 work."
+   "notes": "Before quoting, read the class and check that your certificate covers it."
   },
   {
    "id": "check2",
@@ -370,21 +370,21 @@
    "title": "Knowledge check — Part 2",
    "q": "Who normally decides the execution class of a structure?",
    "a": "The designer or specifier, based on consequence class, service category and production category, not the fabricator.",
-   "notes": ""
+   "notes": "It is a design decision, taken by the designer or specifier and written in the contract documents."
   },
   {
    "id": "p3",
    "layout": "divider",
    "title": "Part 3 — Factory production control",
    "num": "03",
-   "notes": "Introduce the part."
+   "notes": "Factory production control is the heart of certification. This part breaks it down."
   },
   {
    "id": "m15",
    "layout": "statement",
    "title": "FPC is the manufacturer's documented system that keeps products conforming",
    "sub": "It covers people, equipment, materials, processes, inspection and records, and it is audited by a notified body.",
-   "notes": "Compare FPC with an ISO 9001 quality system."
+   "notes": "It is simply the organised way the factory makes sure every product is right, with evidence."
   },
   {
    "id": "c16",
@@ -408,7 +408,7 @@
      "Evidence of conformity kept"
     ]
    ],
-   "notes": "The FPC manual describes how the factory controls these elements."
+   "notes": "The elements cover responsibility, methods and control of everything that affects the product."
   },
   {
    "id": "b17",
@@ -421,7 +421,7 @@
     "Resources: people, equipment and facilities",
     "Management review of the system"
    ],
-   "notes": "Show that responsibilities are clear, in writing and known."
+   "notes": "Management appoints responsible people and provides resources. Without that, procedures stay on paper."
   },
   {
    "id": "b18",
@@ -434,7 +434,7 @@
     "Control of changes after the order",
     "Communicate to those who need it"
    ],
-   "notes": "Contract review is a frequent audit point."
+   "notes": "Review the order before accepting it: class, drawings, materials and capability."
   },
   {
    "id": "c19",
@@ -458,7 +458,7 @@
      "Safe and inspected"
     ]
    ],
-   "notes": "Keep a register of equipment with maintenance and calibration schedules."
+   "notes": "Machines and measuring tools must be maintained and, where needed, verified."
   },
   {
    "id": "b20",
@@ -471,7 +471,7 @@
     "NDT personnel certified as required",
     "Awareness of procedures for all staff"
    ],
-   "notes": "Keep matrices of competence and renewal dates."
+   "notes": "Check that each welder's approval is valid and covers the actual work."
   },
   {
    "id": "b21",
@@ -484,7 +484,7 @@
     "Check subcontractor documents and records",
     "Control of coating, NDT and galvanizing subcontractors"
    ],
-   "notes": "Link to the supplier evaluation course."
+   "notes": "A subcontracted process remains your responsibility for the declared product."
   },
   {
    "id": "check3",
@@ -492,14 +492,14 @@
    "title": "Knowledge check — Part 3",
    "q": "Who keeps responsibility when a process such as galvanizing is subcontracted?",
    "a": "The manufacturer. It must pass on requirements and verify the subcontractor's work.",
-   "notes": ""
+   "notes": "The manufacturer who declares performance."
   },
   {
    "id": "p4",
    "layout": "divider",
    "title": "Part 4 — Materials, welding and inspection",
    "num": "04",
-   "notes": "Introduce the part."
+   "notes": "This part covers the technical controls in production."
   },
   {
    "id": "c22",
@@ -523,7 +523,7 @@
      "Protected and segregated"
     ]
    ],
-   "notes": "See the materials receiving course for details of checks."
+   "notes": "Order the right grade with the right inspection document and keep it identified."
   },
   {
    "id": "b23",
@@ -536,7 +536,7 @@
     "Welding plan or weld map linked to the drawing",
     "Welding coordinator supervises"
    ],
-   "notes": "ISO 15614-1 and ISO 9606-1 are typical references for procedure and welder qualification."
+   "notes": "A welder works to an approved procedure within an approved range, with controlled consumables."
   },
   {
    "id": "c24",
@@ -560,7 +560,7 @@
      "Review, planning, equipment, personnel, inspection"
     ]
    ],
-   "notes": "The welding coordinator must be named in the FPC documents."
+   "notes": "A welding coordinator with suitable competence plans and supervises welding matters."
   },
   {
    "id": "s25",
@@ -584,7 +584,7 @@
      "Documents complete and product marked"
     ]
    ],
-   "notes": "Hold points and acceptance criteria are defined in the ITP."
+   "notes": "Check material, process, finished part and release, each with a record."
   },
   {
    "id": "b26",
@@ -597,7 +597,7 @@
     "Procedures and reports retained",
     "Acceptance levels as specified, for example per ISO 5817 and the NDT standards"
    ],
-   "notes": "See the NDT awareness course."
+   "notes": "The amount of testing depends on class, weld type and specification. Results must be linked to welds."
   },
   {
    "id": "c27",
@@ -621,7 +621,7 @@
      "Tightening and inspection records"
     ]
    ],
-   "notes": "See the bolted connections course."
+   "notes": "Bolting needs the right assemblies and, for preload, a controlled method."
   },
   {
    "id": "b28",
@@ -634,7 +634,7 @@
     "Calibrated measuring tools for checks",
     "Records of results and deviations"
    ],
-   "notes": "Link to the coating inspection course."
+   "notes": "Corrosion protection and dimensions are part of performance and are recorded."
   },
   {
    "id": "check4",
@@ -642,14 +642,14 @@
    "title": "Knowledge check — Part 4",
    "q": "Which standard describes tasks and responsibilities of welding coordination?",
    "a": "ISO 14731.",
-   "notes": ""
+   "notes": "ISO 14731."
   },
   {
    "id": "p5",
    "layout": "divider",
    "title": "Part 5 — Records and traceability",
    "num": "05",
-   "notes": "Introduce the part."
+   "notes": "Records prove what was done. This part shows what to keep."
   },
   {
    "id": "c29",
@@ -673,7 +673,7 @@
      "Dimensional, NDT, coating and final records"
     ]
    ],
-   "notes": "Records prove conformity and support the DoP."
+   "notes": "Records follow the job from order review to delivery."
   },
   {
    "id": "b30",
@@ -686,7 +686,7 @@
     "External documents such as standards managed",
     "Records identifiable, stored and retrievable"
    ],
-   "notes": "Same principles as ISO 9001 document control."
+   "notes": "Only current procedures and drawings should be at the workplace."
   },
   {
    "id": "t31",
@@ -718,7 +718,7 @@
      ""
     ]
    ],
-   "notes": "Fill with real data. Link items to heats, certificates, weld IDs and welders."
+   "notes": "The matrix links each part to material and welds. One row tells the whole story of a beam."
   },
   {
    "id": "b32",
@@ -731,7 +731,7 @@
     "DoP provided with the product or available as allowed",
     "Traceable product identification"
    ],
-   "notes": "Check the marking requirements in EN 1090-1 and the regulation."
+   "notes": "Marking and documents let the customer identify the product and its performance."
   },
   {
    "id": "s33",
@@ -755,7 +755,7 @@
      "Root cause and corrective action"
     ]
    ],
-   "notes": "Record nonconformities and decisions. A repeated issue should lead to corrective action."
+   "notes": "Find, separate, decide, correct and learn. Repairs on structural parts follow approved procedures."
   },
   {
    "id": "c34",
@@ -779,7 +779,7 @@
      "Corrective action verified"
     ]
    ],
-   "notes": "Notified body audits will check internal audits and management review."
+   "notes": "Internal audits check the factory against its own system and the standard."
   },
   {
    "id": "b35",
@@ -792,7 +792,7 @@
     "Recorded minutes",
     "Follow-up on actions"
    ],
-   "notes": "Link to the management review course."
+   "notes": "Management looks at results and decides what to change."
   },
   {
    "id": "check5",
@@ -800,14 +800,14 @@
    "title": "Knowledge check — Part 5",
    "q": "Why keep a traceability matrix?",
    "a": "It links parts to heat numbers, certificates and welds so that conformity can be proved and problems traced.",
-   "notes": ""
+   "notes": "It lets you find the certificate and weld records of any part."
   },
   {
    "id": "p6",
    "layout": "divider",
    "title": "Part 6 — Certification and audits",
    "num": "06",
-   "notes": "Introduce the part."
+   "notes": "This part describes certification and keeping it."
   },
   {
    "id": "c36",
@@ -831,7 +831,7 @@
      "Certificate lists classes and product types"
     ]
    ],
-   "notes": "Use the notified body's guidance for scope and fees."
+   "notes": "The notified body assesses the factory and its control, certifies and keeps watching. It does not inspect every product."
   },
   {
    "id": "s37",
@@ -855,7 +855,7 @@
      "Close nonconformities and receive certificate"
     ]
    ],
-   "notes": "Allow enough time for preparation and for closing audit findings."
+   "notes": "Build the system and use it before the audit, so that there are records to show."
   },
   {
    "id": "b38",
@@ -868,7 +868,7 @@
     "Traceability breaks between material and part",
     "Contract review not recorded"
    ],
-   "notes": "Use these as a self-check list before the audit."
+   "notes": "These findings recur. Check approvals and calibration dates before the auditor does."
   },
   {
    "id": "b39",
@@ -881,7 +881,7 @@
     "Brief staff on their processes and records",
     "Review the scope: classes, materials and processes"
    ],
-   "notes": "A complete sample job file shows the system working."
+   "notes": "Follow one real job from contract to delivery. Gaps show quickly."
   },
   {
    "id": "c40",
@@ -905,7 +905,7 @@
      "Use audits and complaints to improve"
     ]
    ],
-   "notes": "Certificates may be suspended or withdrawn if requirements are not maintained."
+   "notes": "Certification stays only with continuing control and notified changes."
   },
   {
    "id": "b41",
@@ -918,14 +918,14 @@
     "The DoP is needed for each product or batch as the rules require",
     "Documents must reflect what is really done"
    ],
-   "notes": ""
+   "notes": "CE marking declares performance; it is not an award. The certificate has a defined scope."
   },
   {
    "id": "m42",
    "layout": "statement",
    "title": "Certification works when the system matches the real practice of the factory",
    "sub": "Document what you do, do what you document and keep the records that prove it.",
-   "notes": "Close the course."
+   "notes": "The system must describe what the factory really does."
   },
   {
    "id": "check6",
@@ -933,12 +933,12 @@
    "title": "Knowledge check — Part 6",
    "q": "What happens after a fabricator receives the FPC certificate?",
    "a": "The notified body carries out periodic surveillance audits, and the fabricator must keep the system and its approvals up to date.",
-   "notes": ""
+   "notes": "Periodic surveillance follows, and important changes must be reported."
   },
   {
    "id": "deep-1",
    "title": "What the certificate really says",
-   "notes": "",
+   "notes": "The declaration speaks about the product, the certificate about the control behind it.",
    "layout": "cards",
    "cards": [
     [
@@ -962,7 +962,7 @@
   {
    "id": "deep-2",
    "title": "Practice case 1: class raised late (illustrative)",
-   "notes": "",
+   "notes": "Tests needed by the higher class may no longer be possible. That is why the class is checked before welding.",
    "layout": "table",
    "head": [
     "Point",
@@ -990,7 +990,7 @@
   {
    "id": "deep-3",
    "title": "Practice case 2: new steel supplier (illustrative)",
-   "notes": "",
+   "notes": "A new supplier's paperwork must be checked before cutting. Hold the plates until complete.",
    "layout": "table",
    "head": [
     "Point",
@@ -1018,7 +1018,7 @@
   {
    "id": "deep-4",
    "title": "Filled example: job traceability line",
-   "notes": "",
+   "notes": "The line shows part, material, welding and inspection together.",
    "layout": "table",
    "head": [
     "Field",
@@ -1050,7 +1050,7 @@
   {
    "id": "deep-5",
    "title": "References and further reading",
-   "notes": "",
+   "notes": "The listed standards complete the picture. Use the editions required by law and contract.",
    "layout": "bullets",
    "items": [
     "EN 1090-1, Conformity assessment of components",
@@ -1075,21 +1075,21 @@
     "Run internal audits and management review",
     "Prepare a sample job file before the audit"
    ],
-   "notes": "Read the rules together."
+   "notes": "Read each rule and test it against your workshop."
   },
   {
    "id": "summary",
    "layout": "statement",
    "title": "Good FPC makes CE marking credible",
    "sub": "Document, apply, record and improve. That is what auditors want to see.",
-   "notes": "Close the course and remind the group about the exam."
+   "notes": "Document, apply, record and improve."
   },
   {
    "id": "end",
    "layout": "end",
    "title": "Thank you",
    "sub": "Open the Exam tab to take the 20-question test. You need 80% to pass.",
-   "notes": ""
+   "notes": "Open the \"Exam\" tab: 20 questions, 80% to pass."
   }
  ]
 }
