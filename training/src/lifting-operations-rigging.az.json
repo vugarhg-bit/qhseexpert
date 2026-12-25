@@ -1,0 +1,1190 @@
+{
+ "slug": "lifting-operations-rigging",
+ "code": "QE-LFT-01",
+ "title": "Yükqaldırma əməliyyatları və strop bağlama",
+ "subtitle": "Planlaşdırma, avadanlıq, bağlama və qaldırmaya nəzarət — rəhbərlər və işçilər üçün tanışlıq kursu",
+ "summary": "Qaldırma planı, yükün çəkisi və kranın yük rejimi, tam yoxlama və strop baxışı, bağlama üsulları və bucaqlar, təhlükə zonaları, siqnallar, elektrik xətləri və işi dayandırmaq.",
+ "duration": "1 saat 10 dəq",
+ "status": "Approved",
+ "date": "2026-12-04",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 4,
+  "4": 4,
+  "5": 3,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Yükqaldırma əməliyyatları və strop bağlama",
+   "sub": "Planlaşdırma, avadanlıq, bağlama və qaldırmaya nəzarət",
+   "meta": "QHSE Expert · QE-LFT-01 kursu",
+   "notes": "Bu kursu müstəqil öyrənirsiniz. O, yükün heç kimin üstünə düşməməsi üçün qaldırmanın necə planlaşdırıldığını, bağlandığını və idarə edildiyini izah edir. Hər slaydın altındakı izahı oxuyun.\n\nO, sizi kran operatoru, stropçu və ya siqnalçı kimi sertifikatlaşdırmır. Sonda 20 suallıq imtahan var.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"40\" y=\"446\" width=\"260\" height=\"60\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"190\" y=\"386\" width=\"90\" height=\"62\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"205\" y=\"398\" width=\"50\" height=\"30\" rx=\"5\" fill=\"#0E2F56\"/><circle cx=\"80\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><circle cx=\"150\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><circle cx=\"260\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><rect x=\"10\" y=\"476\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"24\" y=\"486\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"0\" y=\"526\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"300\" y=\"476\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"314\" y=\"486\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"290\" y=\"526\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><path d=\"M160 436 L450 90\" stroke=\"#0E2F56\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"160\" cy=\"436\" r=\"14\" fill=\"#9AA9B8\"/><path d=\"M450 100 V300\" stroke=\"#081B33\" stroke-width=\"5\"/><path d=\"M440 300 h20 v18 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M450 322 L400 380 M450 322 L500 380\" stroke=\"#F5A623\" stroke-width=\"6\"/><rect x=\"380\" y=\"380\" width=\"140\" height=\"70\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M520 420 Q560 470 545 520\" stroke=\"#9AA9B8\" stroke-width=\"4\" fill=\"none\" stroke-dasharray=\"8 6\"/><g transform=\"translate(545,540) scale(0.7)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə bacaracaqsınız",
+   "items": [
+    "Yükqaldırma əməliyyatlarının niyə planlaşdırılmalı, nəzarət edilməli olduğunu izah etmək",
+    "Qaldırma planını və başlamazdan əvvəl lazım olan məlumatı təsvir etmək",
+    "Strop, skoba və qarmaqları yoxlamaq və nə vaxt xidmətdən çıxarmağı bilmək",
+    "Bağlama üsulu seçmək, stropu qorumaq və bucağın təsirini nəzərə almaq",
+    "Sahəyə nəzarət etmək, operatorla ünsiyyət qurmaq və düşmə zonasından kənarda qalmaq",
+    "Öz rolunuzu və qaldırmanı nə vaxt dayandırmağı bilmək"
+   ],
+   "notes": "Kursdan sonra qaldırma planını başa düşə, strop və birləşdiriciləri yoxlaya, bucağın qüvvəni necə dəyişdiyini görə və nə vaxt dayanmağı bilə biləcəksiniz.\n\nGördüyünüz bir qaldırmanı yada salıb hər hissə ilə yoxlayın."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Qaldırmalar niyə uğursuz olur və qanun nə tələb edir",
+     "5 dəq"
+    ],
+    [
+     "2",
+     "Qaldırmanın planlaşdırılması",
+     "10 dəq"
+    ],
+    [
+     "3",
+     "Yükqaldırma avadanlığı və ləvazimatı",
+     "10 dəq"
+    ],
+    [
+     "4",
+     "Bağlama təcrübəsi və strop bucaqları",
+     "10 dəq"
+    ],
+    [
+     "5",
+     "Qaldırmaya nəzarət: sahə, siqnallar, elektrik xətləri",
+     "5 dəq"
+    ],
+    [
+     "6",
+     "Rollar, işi dayandırmaq və qeydlər",
+     "5 dəq"
+    ],
+    [
+     "—",
+     "Yekun imtahan: 20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Kurs risk və qanundan planlaşdırmaya, avadanlığa, bağlamaya və qaldırmaya nəzarətə doğru gedir. 2–4-cü hissələr texniki təfərrüatı daşıyır."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Qaldırmalar niyə uğursuz olur və qanun nə tələb edir",
+   "num": "01",
+   "notes": "Asılmış yük adamların üstündə enerji toplayır. Bu hissə qaldırmaların niyə uğursuz olduğunu və qaydaların nə tələb etdiyini göstərir."
+  },
+  {
+   "id": "what",
+   "layout": "statement",
+   "title": "Yükqaldırma əməliyyatı yükü qaldırmaq və ya endirmək üçün istənilən əməliyyatdır",
+   "sub": "O, kranları, qaldırıcıları, teleskopik yükləyiciləri, qaldırmada istifadə olunan yükləyiciləri, zəncirli qaldırıcıları və traversləri, habelə yükü onlara birləşdirən ləvazimatı — strop, skoba, qarmaq və halqa boltları — əhatə edir.",
+   "notes": "Qaldırma yalnız kran deyil: qaldırmada istifadə olunan yükləyicilər, zəncirli qaldırıcı və traverslər də sayılır. Qarmaqla yük arasındakı ləvazimat da əməliyyatın hissəsidir.\n\nƏl zəncirli qaldırıcılar da eyni məntiqə tabedir: hesablanmış avadanlıq, möhkəm dayaq, yük altında heç kim."
+  },
+  {
+   "id": "examples",
+   "layout": "cards",
+   "title": "Obyektlərimizdə tipik qaldırmalar",
+   "cards": [
+    [
+     "Mobil və tırtıllı kranlar",
+     "Boru hissələri, aparatlar, polad konstruksiya, modul və konteynerlərin qoyulması"
+    ],
+    [
+     "Dəniz (ofşor)",
+     "Platforma kranları, təchizat gəmisi yükləri, davitlər və A-çərçivələr"
+    ],
+    [
+     "Emalatxana və zavodlar",
+     "Körpü kranları, zəncirli qaldırıcılar, tir sıxacları"
+    ],
+    [
+     "Sahə texnikası",
+     "Teleskopik yükləyicilər, yük maşınındakı manipulyator kranlar, ləvazimatlı yükləyicilər"
+    ]
+   ],
+   "notes": "Bunlardan hansı ilə rastlaşdığınızı qeyd edin. Emalatxanadakı kiçik qaldırmalar da böyük kran qaldırmaları qədər düşünülməyə layiqdir.\n\nKiçik qaldırmaların çox vaxt heç planı olmur, ona görə də zədəyə səbəb olur.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"40\" rx=\"6\" fill=\"#C9B79C\"/><rect x=\"140\" y=\"440\" width=\"260\" height=\"60\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"290\" y=\"380\" width=\"90\" height=\"62\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"305\" y=\"392\" width=\"50\" height=\"30\" rx=\"5\" fill=\"#0E2F56\"/><circle cx=\"180\" cy=\"506\" r=\"20\" fill=\"#081B33\"/><circle cx=\"250\" cy=\"506\" r=\"20\" fill=\"#081B33\"/><circle cx=\"360\" cy=\"506\" r=\"20\" fill=\"#081B33\"/><rect x=\"110\" y=\"470\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"124\" y=\"480\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"100\" y=\"520\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"400\" y=\"470\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"414\" y=\"480\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"390\" y=\"520\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><path d=\"M260 430 L500 120\" stroke=\"#0E2F56\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"260\" cy=\"430\" r=\"14\" fill=\"#9AA9B8\"/><rect x=\"100\" y=\"532\" width=\"100\" height=\"16\" rx=\"3\" fill=\"#22B38F\"/><rect x=\"390\" y=\"532\" width=\"100\" height=\"16\" rx=\"3\" fill=\"#22B38F\"/><path d=\"M60 470 l24 -42 l24 42 z\" fill=\"#F5A623\"/><rect x=\"80\" y=\"440\" width=\"8\" height=\"18\" fill=\"#081B33\"/><circle cx=\"84\" cy=\"464\" r=\"4\" fill=\"#081B33\"/><path d=\"M30 580 H570\" stroke=\"#081B33\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/></svg>"
+  },
+  {
+   "id": "why",
+   "layout": "cards",
+   "title": "Yükqaldırma əməliyyatları niyə uğursuz olur",
+   "cards": [
+    [
+     "Plan yoxdur",
+     "Çəki, radius, zəmin və ya marşrut naməlumdur; səhv kran və ya ləvazimat"
+    ],
+    [
+     "Avadanlıq",
+     "Zədəli stroplar, sertifikatsız skobalar, kilidsiz qarmaqlar, baxış yoxdur"
+    ],
+    [
+     "Bağlama",
+     "Pis bağlama üsulu, qorunmayan iti kənarlar, tarazlanmamış və ya bərkidilməmiş yük"
+    ],
+    [
+     "Adamlar və sahə",
+     "Yük altında işçilər, təhlükə zonası yoxdur, aydın olmayan siqnallar, elektrik xətləri"
+    ]
+   ],
+   "notes": "Uğursuzluqların çoxu yük yerdən qopmazdan əvvəl başlayır: naməlum çəki, səhv və ya zədəli ləvazimat, pis bağlama və ya səhv yerdəki adamlar.\n\nBunların hər biri yoxlanıla bilər.\n\nHər qaldırmadan əvvəl soruşun: çəki, ağırlıq mərkəzi, ləvazimat, marşrut və adamlar."
+  },
+  {
+   "id": "loler",
+   "layout": "table",
+   "title": "Əsas vəzifələr — UK LOLER 1998 (istinad modeli)",
+   "head": [
+    "Mövzu",
+    "Praktikada vəzifə"
+   ],
+   "rows": [
+    [
+     "Planlaşdırma",
+     "Hər qaldırma səriştəli şəxs tərəfindən düzgün planlaşdırılır"
+    ],
+    [
+     "Nəzarət",
+     "Riskə mütənasib uyğun nəzarət"
+    ],
+    [
+     "İcra",
+     "Qaldırma təhlükəsiz aparılır"
+    ],
+    [
+     "Markalama",
+     "Avadanlıq və ləvazimatda təhlükəsiz iş yükü göstərilib"
+    ],
+    [
+     "Yoxlama",
+     "Səriştəli şəxs tərəfindən tam yoxlama"
+    ],
+    [
+     "Qüsurlar",
+     "Təhlükəli qüsurlar bildirilir; aradan qaldırılana qədər avadanlıq istifadə edilmir"
+    ]
+   ],
+   "notes": "Britaniya qaydaları səriştəli şəxsin planlaşdırmasını, riskə uyğun nəzarəti, işarələnmiş avadanlığı və müntəzəm tam yoxlamanı tələb edir.\n\nSertifikat son tam yoxlamanı göstərir; bugünkü baxışı əvəz etmir."
+  },
+  {
+   "id": "osha",
+   "layout": "table",
+   "title": "Beynəlxalq layihələrdə tez-tez istifadə olunan US OSHA istinad göstəriciləri",
+   "head": [
+    "Mövzu",
+    "OSHA tələbi"
+   ],
+   "rows": [
+    [
+     "Stroplar — baxış",
+     "Hər gün istifadədən əvvəl səriştəli şəxs tərəfindən — 1910.184(d)"
+    ],
+    [
+     "Stroplar — işarələmə",
+     "Oxunaqlı etiket olmadan istifadə edilmir — 1910.184(c)(14)"
+    ],
+    [
+     "Kran polad kanatı",
+     "Hər növbədən əvvəl vizual baxış — 1926.1413(a)(1)"
+    ],
+    [
+     "Düşmə zonası",
+     "Düşmə zonasında yalnız ilmək salmaq, açmaq və ya yönəltmək — 1926.1425"
+    ],
+    [
+     "Elektrik xətləri",
+     "Hər hansı hissə 20 futa yaxınlaşa bilərsə plan — 1926.1408(a)(2)"
+    ]
+   ],
+   "notes": "Beynəlxalq layihələr çox vaxt bu Amerika istinadlarından istifadə edir. Diqqət edin: stroplar gündəlik yoxlanılır və yük altında yalnız məhdud işlərə icazə verilir.\n\nZədəli ləvazimat yoxlama tarixindən asılı olmayaraq dərhal çıxarılır."
+  },
+  {
+   "id": "lsr",
+   "layout": "cards",
+   "title": "IOGP Həyatqoruyan Qayda: Təhlükəsiz Mexaniki Qaldırma",
+   "cards": [
+    [
+     "Yoxlanılıb",
+     "Avadanlıq və yükün yoxlanıldığını və yararlı olduğunu təsdiq edirəm"
+    ],
+    [
+     "İxtisaslı",
+     "Yalnız ixtisasım olan avadanlıqla işləyirəm"
+    ],
+    [
+     "Maneələr",
+     "Maneə və təhlükə zonalarını qurur və onlara əməl edirəm"
+    ],
+    [
+     "Asılmış yüklər",
+     "Heç vaxt asılmış yükün altından keçmirəm"
+    ]
+   ],
+   "notes": "Bu qayda əsas tədbirləri şəxsi öhdəliyə çevirir. Hər birinə \"bəli\" deyə bilmirsinizsə, davam etməyin.\n\nBu öhdəliklər ziyarətçi və rəhbərlərə də qaldırma briqadası qədər aiddir."
+  },
+  {
+   "id": "law-local",
+   "layout": "statement",
+   "title": "Yerli qanun və sifarişçinin qaydaları birinci yerdədir",
+   "sub": "Milli qanunvericiliyi, sifarişçinin qaldırma standartını və layihənin qaldırma planını yoxlayın. Tələblər fərqlənəndə ən sərtini tətbiq edin. [Ölkənizə aid istinadları əlavə edin]",
+   "notes": "Milli qanun və sifarişçinin qaldırma standartı birincidir. Fərqlənirsə, sərtinə əməl edin.\n\nÖlkənizdə operator və stropçulardan hansı səriştə sertifikatlarının tələb olunduğunu soruşun."
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Kran hazırdır, amma yükün dəqiq çəkisini heç kim bilmir. Qaldırma aparılmalıdırmı?",
+   "a": "Xeyr. Çəki qaldırmadan əvvəl bilinməli və ya etibarlı müəyyən edilməlidir. Onsuz kranın rejimi və ləvazimat yoxlanıla bilməz.",
+   "notes": "Xeyr. Çəkisiz heç kim kranın qabiliyyətini və stropları yoxlaya bilməz. Sənədlərdən tapın və ya çəkin."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Qaldırmanın planlaşdırılması",
+   "num": "02",
+   "notes": "Yaxşı qaldırma meydançada baş verməzdən əvvəl kağızda həll olunur."
+  },
+  {
+   "id": "plan-why",
+   "layout": "statement",
+   "title": "Hər qaldırmaya plan lazımdır — planlaşdırmanın dərinliyi riskə uyğundur",
+   "sub": "Adi qaldırma stropçu və operatorun tətbiq etdiyi tipik planla əhatə oluna bilər. İki kranla birgə qaldırma kimi mürəkkəb iş xüsusi səriştəli şəxsin yazılı planını tələb edir.",
+   "notes": "Təkrarlanan sadə qaldırma üçün plan qısa, mürəkkəb üçün ətraflı ola bilər, amma olmalı və briqada onu bilməlidir.\n\nSadə plan üzrə beş dəqiqəlik təlimat çox anlaşılmazlığın qarşısını alır."
+  },
+  {
+   "id": "plan-content",
+   "layout": "bullets",
+   "title": "Qaldırma planı nəyə cavab verməlidir",
+   "items": [
+    "Nə qaldırılır: çəki, ölçülər, ağırlıq mərkəzi, bağlama nöqtələri",
+    "Nə ilə: kran və ya qaldırıcı, konfiqurasiya, radius və nominal qabiliyyət",
+    "Necə bağlanır: ləvazimat, üsul, strop bucağı, qoruma",
+    "Harada: qurulma yeri, zəmin, marşrut, eniş sahəsi, yaxın təhlükələr",
+    "Kim: operator, stropçu, siqnalçı, qaldırma rəhbəri — və necə danışırlar"
+   ],
+   "notes": "Plan beş suala cavab verir: nə, nə ilə, necə, harada və kim. Biri cavabsızdırsa, qaldırma hazır deyil.\n\nKranın yerini, yükün yolunu və təhlükə zonasını göstərən sadə sxem çəkin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"150\" y=\"60\" width=\"300\" height=\"470\" rx=\"20\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"230\" y=\"40\" width=\"140\" height=\"50\" rx=\"12\" fill=\"#0E2F56\"/><path d=\"M190 250 L250 140 L330 140\" stroke=\"#0E2F56\" stroke-width=\"10\" fill=\"none\"/><rect x=\"180\" y=\"250\" width=\"60\" height=\"26\" rx=\"4\" fill=\"#F5A623\"/><rect x=\"310\" y=\"170\" width=\"40\" height=\"30\" fill=\"#22B38F\"/><path d=\"M330 140 V170\" stroke=\"#081B33\" stroke-width=\"4\"/><rect x=\"190\" y=\"310\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M197 325 l8 8 l14 -17\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\"/><rect x=\"235\" y=\"318\" width=\"170\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"360\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M197 375 l8 8 l14 -17\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\"/><rect x=\"235\" y=\"368\" width=\"130\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"410\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M197 425 l8 8 l14 -17\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\"/><rect x=\"235\" y=\"418\" width=\"170\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"190\" y=\"460\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M197 475 l8 8 l14 -17\" stroke=\"#FFFFFF\" stroke-width=\"5\" fill=\"none\"/><rect x=\"235\" y=\"468\" width=\"130\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/></svg>"
+  },
+  {
+   "id": "categories",
+   "layout": "table",
+   "title": "Sifarişçi standartlarında tipik qaldırma kateqoriyaları",
+   "head": [
+    "Kateqoriya",
+    "Xüsusiyyətlər",
+    "Plan"
+   ],
+   "rows": [
+    [
+     "Adi",
+     "Məlum yük, təkrarlanan, qabiliyyətin xeyli daxilində",
+     "Tipik, nəzərdən keçirilən"
+    ],
+    [
+     "Qeyri-adi",
+     "Yeni yük, məhdud sahə, qurğuya yaxın",
+     "Hər dəfə ayrıca plan"
+    ],
+    [
+     "Mürəkkəb / kritik",
+     "Birgə qaldırma, işləyən qurğunun üstündə, qabiliyyətə yaxın, adamlar",
+     "Ətraflı yazılı plan"
+    ]
+   ],
+   "notes": "Kateqoriya nə qədər planlaşdırma və təsdiq lazım olduğunu müəyyən edir. Adi qaldırma dəyişirsə, məsələn yeni eniş yeri, artıq adi deyil.\n\nİki kranla və ya işləyən avadanlıq üzərindən qaldırma adətən ən yüksək planlaşdırma tələb edir."
+  },
+  {
+   "id": "weight",
+   "layout": "cards",
+   "title": "Yükü tanıyın",
+   "cards": [
+    [
+     "Çəki",
+     "Çertyoj, lövhə, tərəzi qəbzi və ya yük hissedicisindən — təxminlə yox"
+    ],
+    [
+     "Ağırlıq mərkəzi",
+     "Qarmaq onun üstündə olmalıdır, əks halda yük əyilib sürüşəcək"
+    ],
+    [
+     "Bağlama nöqtələri",
+     "Layihədəki qulaqlar və halqa boltlardan istifadə edin; hesabını və zədəsizliyini yoxlayın"
+    ],
+    [
+     "İçindəki və əlavələr",
+     "Maye, qum, boş hissələr və dəniz bərkitmələri çəkini dəyişir"
+    ]
+   ],
+   "notes": "Təxminlə yox, sənəd və ya ölçmə ilə. Su, lil, fitinq və bağlama ləvazimatını əlavə edin.\n\nQarmaq ağırlıq mərkəzinin üstündə olmalıdır, yoxsa yük yellənib əyiləcək.\n\nPolad üçün təxmini qayda: bir kubmetr təxminən 7,85 ton çəkir."
+  },
+  {
+   "id": "capacity",
+   "layout": "bullets",
+   "title": "Kran iş rejiminə uyğun olmalıdır",
+   "items": [
+    "Faktiki konfiqurasiya üçün istehsalçının yük cədvəlindən istifadə edin",
+    "Ox endiriləndə və ya yük kənara yellənəndə radius artır",
+    "Ümumi çəkiyə qarmaq bloku, stroplar, travers və skobaları daxil edin",
+    "Götürmə nöqtəsində, marşrutda və eniş yerində rejimi yoxlayın",
+    "Yük momenti və ya nominal qabiliyyət göstəricisini ləğv etməyin və görməzlikdən gəlməyin"
+   ],
+   "notes": "Kranın bir qabiliyyəti yoxdur. Radius artdıqca azalır. Faktiki qurulma üçün cədvəli oxuyun, qarmaq bloku və stropların çəkisini daxil edin.\n\nOxu uzatmaq və ya yana döndərmək icazə verilən yükü xeyli dəyişə bilər."
+  },
+  {
+   "id": "ground",
+   "layout": "cards",
+   "title": "Qurulma və zəmin",
+   "cards": [
+    [
+     "Zəmin",
+     "Daşıma qabiliyyətini, boşluqları, doldurulmuş xəndəkləri, drenaj və yamacları yoxlayın"
+    ],
+    [
+     "Dayaq ayaqları (autriger)",
+     "Cədvəlin tələb etdiyi kimi tam açılmış, uyğun altlıqlarda"
+    ],
+    [
+     "Səviyyə",
+     "İstehsalçı dözümü daxilində səviyyədə qurun"
+    ],
+    [
+     "Sahə",
+     "Sərbəst dönmə radiusu; fırlanan hissənin ətrafında maneələr"
+    ]
+   ],
+   "notes": "Dayaq altındakı ağır nöqtə yükü yumşaq və ya boş zəmini yara bilər. Xəndək və drenajları yoxlayıb altlıqlardan istifadə edin.\n\nQurmazdan əvvəl drenaj, rezervuar və doldurulmuş xəndəklərin yerini soruşun.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"40\" rx=\"6\" fill=\"#C9B79C\"/><rect x=\"140\" y=\"440\" width=\"260\" height=\"60\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"290\" y=\"380\" width=\"90\" height=\"62\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"305\" y=\"392\" width=\"50\" height=\"30\" rx=\"5\" fill=\"#0E2F56\"/><circle cx=\"180\" cy=\"506\" r=\"20\" fill=\"#081B33\"/><circle cx=\"250\" cy=\"506\" r=\"20\" fill=\"#081B33\"/><circle cx=\"360\" cy=\"506\" r=\"20\" fill=\"#081B33\"/><rect x=\"110\" y=\"470\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"124\" y=\"480\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"100\" y=\"520\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"400\" y=\"470\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"414\" y=\"480\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"390\" y=\"520\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><path d=\"M260 430 L500 120\" stroke=\"#0E2F56\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"260\" cy=\"430\" r=\"14\" fill=\"#9AA9B8\"/><rect x=\"100\" y=\"532\" width=\"100\" height=\"16\" rx=\"3\" fill=\"#22B38F\"/><rect x=\"390\" y=\"532\" width=\"100\" height=\"16\" rx=\"3\" fill=\"#22B38F\"/><path d=\"M60 470 l24 -42 l24 42 z\" fill=\"#F5A623\"/><rect x=\"80\" y=\"440\" width=\"8\" height=\"18\" fill=\"#081B33\"/><circle cx=\"84\" cy=\"464\" r=\"4\" fill=\"#081B33\"/><path d=\"M30 580 H570\" stroke=\"#081B33\" stroke-width=\"3\" stroke-dasharray=\"10 8\"/></svg>"
+  },
+  {
+   "id": "environment",
+   "layout": "bullets",
+   "title": "Mühit və ətraf",
+   "items": [
+    "Külək: istehsalçı həddinə əməl edin; böyük yastı yüklər daha çox külək tutur",
+    "Görünüş: qaranlıq, duman, toz və ya kor nöqtələr siqnalçı və ya kamera tələb edir",
+    "Hava elektrik xətləri, yeraltı kommunikasiyalar, konstruksiyalar və işləyən qurğu",
+    "Qaldırma yolunun yaxınlığında ictimai yollar və digər briqadalar",
+    "Dənizdə: gəminin hərəkəti, göyərtə sahəsi və hava pəncərələri"
+   ],
+   "notes": "Külək, qaranlıq, elektrik xətləri, yollar və dalğalar qaldırmanı dəyişə bilər. Böyük yastı yüklər yelkən kimi işləyir.\n\nOrta küləkdən çox şiddətli əsmələr vacibdir. İstehsalçının külək həddinə əməl edin."
+  },
+  {
+   "id": "permit",
+   "layout": "steps",
+   "title": "Plandan qaldırmaya",
+   "steps": [
+    [
+     "Plan",
+     "Qaldırma planı kateqoriyaya uyğun hazırlanıb təsdiq edilib"
+    ],
+    [
+     "İcazə",
+     "Sahə və ya sifarişçi tələb edəndə iş icazəsi"
+    ],
+    [
+     "Növbəqabağı təlimat",
+     "Bütün briqada plan, rollar və siqnallar üzrə təlimatlandırılıb"
+    ],
+    [
+     "Yoxlamalar",
+     "Kran, ləvazimat, sahə və hava yoxlanılıb"
+    ],
+    [
+     "Qaldırma",
+     "Sınaq qaldırması, sonra nəzarət altında qaldırma"
+    ]
+   ],
+   "notes": "Plandan qaldırmaya: təsdiq, lazım olan yerdə icazə, təlimat, yoxlamalar və sonra sınaq qaldırması. Hər addım əvvəlkinin qaçırdığını tutur.\n\nİcazə pis planı təhlükəsiz etmir; məzmununu yoxlayın."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Eyni 2 tonluq platforma bir ay ərzində hər gün qaldırılıb. Ona hələ də plan lazımdırmı?",
+   "a": "Bəli. Adi qaldırma tipik plandan istifadə edə bilər, amma o olmalı, briqada bilməli və nəsə dəyişəndə nəzərdən keçirilməlidir.",
+   "notes": "Bəli. Adi o demək deyil ki, plansız: məlum və nəzərdən keçirilən tipik plan onu əhatə edir. Bu gün hava, ləvazimat və ya adamlar fərqli ola bilər."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Yükqaldırma avadanlığı və ləvazimatı",
+   "num": "03",
+   "notes": "Qarmaqla yük arasındakı ləvazimat zədəli və ya səhvdirsə, ən zəif halqadır."
+  },
+  {
+   "id": "accessories",
+   "layout": "cards",
+   "title": "Geniş yayılmış qaldırma ləvazimatları",
+   "cards": [
+    [
+     "Polad kanat stroplar",
+     "Möhkəm və istiyə davamlıdır, amma bükülmə, əzilmə və qırıq məftillərlə zədələnir"
+    ],
+    [
+     "Zəncir stroplar",
+     "Kobud yüklərdə davamlıdır; halqalarda aşınma, uzanma və çatı yoxlayın"
+    ],
+    [
+     "Sintetik lent və dairəvi stroplar",
+     "Yüngüldür, yük səthini qoruyur; iti kənarlarla asan kəsilir"
+    ],
+    [
+     "Skobalar, qarmaqlar, halqa boltlar",
+     "Hesablanmış, işarələnmiş, stropa və yükə uyğun olmalıdır"
+    ]
+   ],
+   "notes": "Kanat, zəncir və sintetik stropların möhkəmliyi və düşmənləri fərqlidir. Yükə görə seçin: iti kənar, istilik və zərif səth vacibdir.\n\nSahələr arasında rəng kodlarını qarışdırmayın; etiketi oxuyun.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><path d=\"M110 120 C80 260 140 380 110 470\" stroke=\"#9AA9B8\" stroke-width=\"14\" fill=\"none\"/><ellipse cx=\"110\" cy=\"105\" rx=\"22\" ry=\"30\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><ellipse cx=\"110\" cy=\"490\" rx=\"22\" ry=\"30\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"96\" y=\"134\" width=\"28\" height=\"30\" rx=\"5\" fill=\"#081B33\"/><rect x=\"280\" y=\"110\" width=\"40\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"286\" y=\"152\" width=\"28\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"280\" y=\"194\" width=\"40\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"286\" y=\"236\" width=\"28\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"280\" y=\"278\" width=\"40\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"286\" y=\"320\" width=\"28\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"280\" y=\"362\" width=\"40\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"286\" y=\"404\" width=\"28\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"280\" y=\"446\" width=\"40\" height=\"50\" rx=\"16\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"9\"/><path d=\"M300 490 v20 a24 24 0 1 1 -30 0\" stroke=\"#0E2F56\" stroke-width=\"12\" fill=\"none\"/><circle cx=\"300\" cy=\"90\" r=\"22\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"10\"/><rect x=\"460\" y=\"90\" width=\"44\" height=\"420\" rx=\"18\" fill=\"#22B38F\"/><rect x=\"470\" y=\"110\" width=\"24\" height=\"380\" rx=\"10\" fill=\"#1B8F72\"/><rect x=\"460\" y=\"260\" width=\"44\" height=\"40\" fill=\"#F5A623\"/></svg>"
+  },
+  {
+   "id": "marking",
+   "layout": "bullets",
+   "title": "İşarələmə: etiket yoxdur — qaldırma yoxdur",
+   "items": [
+    "Hər ləvazimat nominal qabiliyyət və identifikasiya daşıyır",
+    "Kanat stroplar: üsul üçün nominal yük, əsaslandığı bucaq, qol sayı",
+    "Lent stroplar: hər üsul üçün nominal qabiliyyət və lentin materialı",
+    "Etiket yoxdur və ya oxunmur: stropu istifadədən çıxarın",
+    "Rəng kodu sahədə cari yoxlama dövrünü göstərə bilər"
+   ],
+   "notes": "Etiket nominal qabiliyyəti və kimliyi bildirir. Oxunaqlı etiket olmadan nə daşıya biləcəyini bilmirsiniz, ona görə istifadə edilmir.\n\nİşçi yük həddi göstərilən düzülüş üçündür; bucaq və üsul onu dəyişir."
+  },
+  {
+   "id": "exam",
+   "layout": "table",
+   "title": "Tam yoxlama intervalları — LOLER (sxem başqasını təyin etmirsə)",
+   "head": [
+    "Avadanlıq",
+    "İnterval"
+   ],
+   "rows": [
+    [
+     "Qaldırma ləvazimatı (strop, skoba…)",
+     "Hər 6 ayda"
+    ],
+    [
+     "Adam qaldıran avadanlıq",
+     "Hər 6 ayda"
+    ],
+    [
+     "Digər bütün qaldırma avadanlığı",
+     "Hər 12 ayda"
+    ],
+    [
+     "Əlavə olaraq tələb olunur",
+     "İlk istifadədən əvvəl, quraşdırmadan sonra, zədədən sonra"
+    ]
+   ],
+   "notes": "Tam yoxlama səriştəli şəxsin gündəlik baxışa əlavə olaraq müəyyən intervalda apardığı ətraflı yoxlamadır. Hesabatları saxlayın.\n\nNömrə və növbəti yoxlama tarixi olan reyestr aparın."
+  },
+  {
+   "id": "preuse",
+   "layout": "steps",
+   "title": "Stropların istifadədən əvvəl yoxlanması",
+   "steps": [
+    [
+     "İşarələmək",
+     "Etiket var və oxunur; qabiliyyət qaldırmaya uyğundur"
+    ],
+    [
+     "Yoxlamaq",
+     "Yaxşı işıqda bütün uzunluq, ilgəklər və birləşdiricilər"
+    ],
+    [
+     "Qərar vermək",
+     "Hər qüsur: istifadədən çıxarıb karantinə qoyun"
+    ],
+    [
+     "Məlumat vermək",
+     "Rəhbərə deyin; sahənin sisteminə görə qeyd edin"
+    ]
+   ],
+   "notes": "Tanıyın, baxın, qərar verin, bildirin. Bütün stropa yaxşı işıqda baxın. Şübhəli strop kənara qoyulur, \"bir dəfəlik\" istifadə edilmir.\n\nHər stropa on saniyə baxmaq aşkar zədələrin çoxunu tutur."
+  },
+  {
+   "id": "wire",
+   "layout": "cards",
+   "title": "Kanat stropu bunu görəndə xidmətdən çıxarın",
+   "cards": [
+    [
+     "Qırıq məftillər",
+     "Bir bükülmə addımında təsadüfi yayılmış on, və ya bir addımda bir burumda beş"
+    ],
+    [
+     "Aşınma",
+     "Xarici məftillərin ilkin diametrinin üçdə biri qədər aşınma və ya sürtülmə"
+    ],
+    [
+     "Deformasiya",
+     "Bükülmə, əzilmə, \"quş qəfəsi\" və ya kanat quruluşunun başqa zədəsi"
+    ],
+    [
+     "İstilik və birləşdiricilər",
+     "İstilik zədəsi, korroziya və ya çatlamış, deformasiyalı, aşınmış uc birləşdiriciləri"
+    ]
+   ],
+   "notes": "Bunlar kanat stroplar üçün çıxarma hədləridir. Əlcəkli əllə ehtiyatla hər hissəni, birləşdiricilərin yanı daxil, yoxlayın.\n\nBükülmə, əzilmə, korroziya və istilik zədəsi də kanatı çıxarmaq üçün səbəbdir."
+  },
+  {
+   "id": "web-chain",
+   "layout": "cards",
+   "title": "Zəncir və lent stropları bunu görəndə xidmətdən çıxarın",
+   "cards": [
+    [
+     "Zəncir",
+     "Uzanmış, bükülmüş, əyilmiş, burulmuş və ya çatlamış halqalar; həddən aşağı aşınmış"
+    ],
+    [
+     "Zəncirin qızması",
+     "1000 °F (538 °C)-dən yuxarı qızdırılan zəncir stroplar çıxarılır"
+    ],
+    [
+     "Lent stropun zədəsi",
+     "Kəsik, cırıq, ilişmə, deşik, qırılmış və ya aşınmış tikiş, düyün"
+    ],
+    [
+     "Lent stropun yanığı",
+     "Turşu və ya qələvi yanığı, ərimə və ya kömürləşmə, deformasiyalı fitinqlər"
+    ]
+   ],
+   "notes": "Zəncir uzanır və çatlayır; sintetik stroplar kəsilir və yanır. Siyahıdakı hər zədə xidmətdən çıxarmaq deməkdir.\n\nStropları qısaltmaq üçün düyünləməyin və burmayın."
+  },
+  {
+   "id": "hooks",
+   "layout": "bullets",
+   "title": "Skobalar və qarmaqlar",
+   "items": [
+    "Düzgün pinli, hesablanmış, işarəli skobalar istifadə edin; pini heç vaxt boltla əvəz etməyin",
+    "Plan başqasını əsaslandırmırsa, qarmaqlarda işlək qoruyucu kilid olmalıdır",
+    "Ağzı normal ölçüsündən 15 %-dən çox açılmış qarmağı çıxarın",
+    "Düz qarmağın müstəvisindən 10°-dən çox burulmuş qarmağı çıxarın",
+    "Qarmağı yatağında yükləyin, heç vaxt ucunda yox"
+   ],
+   "notes": "Bolt skoba pini deyil. Açılmış və ya burulmuş qarmaq artıq yüklənib. Yük qarmağın çökəyində oturur.\n\nQarmağın ucunu yükləməyin, stropu kiçik qarmağa zorla salmayın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M120 380 V230 A80 80 0 0 1 280 230 V380\" stroke=\"#0E2F56\" stroke-width=\"30\" fill=\"none\"/><rect x=\"90\" y=\"380\" width=\"220\" height=\"30\" rx=\"15\" fill=\"#9AA9B8\"/><circle cx=\"90\" cy=\"395\" r=\"26\" fill=\"#9AA9B8\"/><circle cx=\"310\" cy=\"395\" r=\"18\" fill=\"#081B33\"/><rect x=\"170\" y=\"440\" width=\"60\" height=\"18\" rx=\"4\" fill=\"#F5A623\"/><rect x=\"430\" y=\"80\" width=\"40\" height=\"60\" rx=\"8\" fill=\"#9AA9B8\"/><path d=\"M450 140 V300 A70 70 0 1 1 380 330\" stroke=\"#0E2F56\" stroke-width=\"32\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M455 210 L392 320\" stroke=\"#22B38F\" stroke-width=\"10\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Lent stropun kənarında kiçik kəsik var, etiket isə qaydasındadır. Qaldırma yüngüldür. İstifadə edə bilərsinizmi?",
+   "a": "Xeyr. Kəsik və cırıq çıxarma meyarıdır. Stropu istifadədən çıxarın, karantinə qoyun və bildirin.",
+   "notes": "Xeyr. Kiçik kəsik lent stropu xeyli zəiflədir və qəfil cırıla bilər. Yük nə qədər yüngül olsa da, çıxarın, etiketləyin və bildirin."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Bağlama təcrübəsi və strop bucaqları",
+   "num": "04",
+   "notes": "Eyni strop istifadədən asılı olaraq təhlükəsiz və ya artıq yüklənmiş ola bilər."
+  },
+  {
+   "id": "hitches",
+   "layout": "cards",
+   "title": "Üç əsas bağlama üsulu",
+   "cards": [
+    [
+     "Şaquli",
+     "Qarmaqdan yükə düz bir qol; həmin stropun tam qabiliyyəti"
+    ],
+    [
+     "Boğma (choker)",
+     "Strop yükü sarıb özünü sıxır; qabiliyyət azalır"
+    ],
+    [
+     "Səbət (basket)",
+     "Strop yükün altından keçir, iki ucu qarmaqda; yük tarazlı olmalıdır"
+    ],
+    [
+     "Qayda",
+     "Real istifadə etdiyiniz üsul üçün etiketdəki qabiliyyəti götürün"
+    ]
+   ],
+   "notes": "Şaquli üsul tam qabiliyyət verir, boğma azaldır, səbət tarazlı yük tələb edir. Real istifadə etdiyiniz üsul üçün etiketi oxuyun.\n\nBoğmanı sıxmaq üçün çəkiclə vurmayın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M100 90 h20 v20 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M290 90 h20 v20 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M480 90 h20 v20 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M110 120 V330\" stroke=\"#0E2F56\" stroke-width=\"9\"/><rect x=\"70\" y=\"330\" width=\"80\" height=\"120\" rx=\"8\" fill=\"#F5A623\"/><path d=\"M300 120 L300 300 L250 330 L250 450 M300 300 L350 330 L350 450\" stroke=\"#0E2F56\" stroke-width=\"9\" fill=\"none\"/><rect x=\"230\" y=\"330\" width=\"140\" height=\"110\" rx=\"55\" fill=\"#F5A623\"/><path d=\"M250 330 Q300 300 350 330\" stroke=\"#0E2F56\" stroke-width=\"9\" fill=\"none\"/><path d=\"M490 120 L430 340 Q490 470 550 340 L490 120\" stroke=\"#0E2F56\" stroke-width=\"9\" fill=\"none\"/><circle cx=\"490\" cy=\"380\" r=\"60\" fill=\"#F5A623\"/><path d=\"M430 340 Q490 470 550 340\" stroke=\"#0E2F56\" stroke-width=\"9\" fill=\"none\"/><rect x=\"30\" y=\"500\" width=\"540\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/></svg>"
+  },
+  {
+   "id": "angle",
+   "layout": "statement",
+   "title": "Strop nə qədər yastıdırsa, hər qolda gərginlik bir o qədər yüksəkdir",
+   "sub": "Üfüqlə 30° altında iki qolda hər qol bütün yükə bərabər qüvvə daşıyır. Strop istehsalçısı və ya ixtisaslı şəxs təsdiq etməsə, 30°-dən kiçik üfüqi bucaqlardan qaçın.",
+   "notes": "Qollar açılıb yastılaşdıqca eyni çəkini saxlamaq üçün hər biri daha güclü dartmalıdır. Üfüqlə 30°-də iki qolun hər biri bütün yükü daşıyır.\n\nBucaq 45°-dən azdırsa, dayanıb daha uzun stroplardan istifadə etməyin mümkünlüyünü soruşun."
+  },
+  {
+   "id": "angle-table",
+   "layout": "table",
+   "title": "Hər qolda gərginlik — ikiqollu strop, 1000 kq yük",
+   "head": [
+    "Üfüqə bucaq",
+    "Hər qolda qüvvə",
+    "Əmsal"
+   ],
+   "rows": [
+    [
+     "90° (şaquli)",
+     "500 kq",
+     "0.50"
+    ],
+    [
+     "60°",
+     "577 kq",
+     "0.58"
+    ],
+    [
+     "45°",
+     "707 kq",
+     "0.71"
+    ],
+    [
+     "30°",
+     "1000 kq",
+     "1.00"
+    ]
+   ],
+   "notes": "Sətirləri müqayisə edin: yük 1000 kq qalır, hər qoldakı qüvvə isə şaqulidən 30°-yə ikiqat artır. Daha yastı bucaqlar daha sürətlə artır.\n\nNümunə: 45°-də iki qolda 2 ton hər qola təxminən 1,4 ton verir."
+  },
+  {
+   "id": "angle-pic",
+   "layout": "bullets",
+   "title": "Bucağı düzgün almaq",
+   "items": [
+    "Bucağı dik etmək üçün daha uzun strop və ya travers istifadə edin",
+    "Etiketi yoxlayın: nominal qiymət müəyyən bucaq və ya aralıq nəzərdə tuta bilər",
+    "Yastı bucağı heç vaxt təxminlə \"kifayətdir\" saymayın",
+    "Unutmayın ki, əyri qollar yükü içəriyə də sıxır"
+   ],
+   "notes": "Uzun strop və ya travers bucağı dik saxlayır. Qolların yükü içəriyə sıxdığını da unutmayın.\n\nBucağı üfüqdən ölçün və ya strop uzunluğunu yayılma ilə müqayisə edin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M140 120 h20 v20 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M150 150 L90 380 M150 150 L210 380\" stroke=\"#22B38F\" stroke-width=\"9\"/><rect x=\"60\" y=\"380\" width=\"180\" height=\"80\" rx=\"8\" fill=\"#0E2F56\"/><path d=\"M150 380 A60 60 0 0 0 196 330\" fill=\"none\" stroke=\"#F5A623\" stroke-width=\"6\"/><path d=\"M440 120 h20 v20 a10 10 0 1 1 -20 0 z\" fill=\"#9AA9B8\"/><path d=\"M450 150 L230 380 M450 150 L670 380\" stroke=\"#D64545\" stroke-width=\"9\"/><rect x=\"210\" y=\"380\" width=\"480\" height=\"80\" rx=\"8\" fill=\"#0E2F56\"/><path d=\"M610 380 A60 60 0 0 0 656 330\" fill=\"none\" stroke=\"#F5A623\" stroke-width=\"6\"/><path d=\"M150 500 l-22 30 h44 z\" fill=\"#22B38F\"/><path d=\"M430 500 l40 40 M470 500 l-40 40\" stroke=\"#D64545\" stroke-width=\"10\"/></svg>"
+  },
+  {
+   "id": "deep-1",
+   "title": "Qaldırmanı nə pozur",
+   "notes": "Qaldırmanı dörd şey pozur: naməlum çəki, mərkəzdən kənar qarmaq, dəyişən radius və çox adamın siqnal verməsi.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Naməlum çəki",
+     "Təxmin yük əlavə edən su, lil və ya birləşdirilmiş hissələri gizlədir."
+    ],
+    [
+     "Mərkəzdən kənar qarmaq",
+     "Yük yerdən qopan kimi yellənir və ya əyilir."
+    ],
+    [
+     "Dəyişən radius",
+     "Yük krandan uzaqlaşdıqca qabiliyyət azalır."
+    ],
+    [
+     "Həddindən çox səs",
+     "Bir siqnalçı olmadan operator kimə qulaq asacağını təxmin etməli olur."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: dolu çən (şərti)",
+   "notes": "Bu şərti çən içində maye qaldığı üçün gözləniləndən ağır oldu. \"Kranın gücü çatar mı baxaq\" demək əvəzinə onu endirib öyrənin.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Kiçik çən qaldırılır; həddindən ağır hiss olunur"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "İçində maye qalıb"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Endirin, boşaldın, qaldırmanı yenidən hesablayın"
+    ],
+    [
+     "Dərs",
+     "İçindəki daxil çəkini təsdiq edin"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: külək əsməsi (şərti)",
+   "notes": "Yastı panel külək tutur. Külək hədləri yalnız kranı yox, yükün səthini də nəzərə almalıdır.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Böyük yastı panel küləkdə yellənməyə başlayır"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Səth sahəsi nəzərə alınmayıb"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Yükü təhlükəsiz endirib şərait yaxşılaşana qədər dayanın"
+    ],
+    [
+     "Dərs",
+     "Külək hədləri krandan əlavə yükdən də asılıdır"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: qaldırma planının xülasəsi",
+   "notes": "Qısa plan xülasəsi yük, kran, bağlama, sahə və adamları bir səhifədə göstərir. Komandanın hər üzvü onu tanımalıdır.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Yük",
+     "Fitinqli nasos platforması, çəki məlumat vərəqindən"
+    ],
+    [
+     "Kran",
+     "Mobil kran, iş radiusunda qabiliyyət yoxlanılıb"
+    ],
+    [
+     "Bağlama",
+     "Dörd qollu strop və skobalar, sertifikatlar yoxlanılıb"
+    ],
+    [
+     "Sahə",
+     "Maneə ilə əhatə olunub, bir giriş nöqtəsi"
+    ],
+    [
+     "Adamlar",
+     "Təyin edilmiş şəxs, siqnalçı, operator, iki stropçu"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "Bu mənbələr təfərrüat verir. Cari nəşrlərdən və sahə standartından istifadə edin.",
+   "layout": "bullets",
+   "items": [
+    "UK LOLER 1998 və HSE ACOP L113",
+    "BS 7121, Kranlardan təhlükəsiz istifadə üzrə məcəllə",
+    "OSHA 29 CFR 1926 Subpart CC və 1910.184",
+    "IOGP Həyatqoruyan Qayda: Təhlükəsiz Mexaniki Qaldırma"
+   ]
+  },
+  {
+   "id": "rigging-rules",
+   "layout": "rules",
+   "title": "OSHA 1910.184(c)-dən strop qaydaları",
+   "items": [
+    "Zədəli və ya qüsurlu stroplardan heç vaxt istifadə etməyin",
+    "Stropları düyün, bolt və ya uydurma vasitələrlə qısaltmayın",
+    "Strop qollarını heç vaxt bükməyin",
+    "Nominal qabiliyyətdən artıq yükləməyin",
+    "Sürüşmənin qarşısını almaq üçün səbət bağlamanı tarazlayın",
+    "Stropları iti kənarlardan yastıqla qoruyun",
+    "Strop sıxılarkən əllərinizi kənarda saxlayın",
+    "Zərbəli yükləmə olmasın",
+    "Stropu yük altında qoyulmuşkən heç vaxt çəkməyin"
+   ],
+   "notes": "Bu qaydaların hər biri keçmiş qəzalardan yaranıb. Stropa toxunmazdan əvvəl oxuyun.\n\nBağlama sxeminə əmin deyilsinizsə, qaldırmadan əvvəl təyin edilmiş şəxsdən soruşun."
+  },
+  {
+   "id": "protect",
+   "layout": "cards",
+   "title": "Stropu və yükü qoruyun",
+   "cards": [
+    [
+     "İti kənarlar",
+     "Kifayət qədər möhkəm kənar qoruyucu və ya yastıq istifadə edin"
+    ],
+    [
+     "Sürtülmə",
+     "Stropları yerdə və ya kobud səthdə sürüməyin"
+    ],
+    [
+     "İsti",
+     "Temperatur hədlərinə əməl edin; neylon və poliester 90 °C-dən yuxarı olmasın"
+    ],
+    [
+     "Kimyəvi maddələr",
+     "Turşu və ya qələvi yaxınlığında istifadədən əvvəl istehsalçıdan soruşun"
+    ]
+   ],
+   "notes": "İti kənar yüklənmiş stropu kəsə bilər. Düzgün qoruyucu istifadə edin, sürüməyin və temperatur, kimyəvi hədlərə əməl edin.\n\nQaldırma zamanı düşən altlıq heç nəyi qorumur; onu bərkidin."
+  },
+  {
+   "id": "tagline",
+   "layout": "bullets",
+   "title": "Yönəldici iplər və yükə nəzarət",
+   "items": [
+    "Yükün fırlanmasını dayandırmaq və yönəltmək üçün iplərdən istifadə edin — dartmaq üçün yox",
+    "Yük yolundan kənarda dayanın və ipi əlinizə dolamayın",
+    "Elektrik xətləri yaxınlığında yönəldici iplər keçirici olmamalıdır",
+    "Hərəkət edən yükə əl uzatmayın; sakitləşsin, sonra yönəldin"
+   ],
+   "notes": "Yönəldici ip uzaqdan istiqamətləndirir və sabitləşdirir. O, yükü yerinə dartmır və əlinizə dolanmamalıdır.\n\nElə dayanın ki, yük sizə dəyə və ya divara sıxa bilməsin."
+  },
+  {
+   "id": "trial",
+   "layout": "steps",
+   "title": "Yükü götürmək",
+   "steps": [
+    [
+     "Boşluğu götürmək",
+     "Qarmaq ağırlıq mərkəzinin üstündə; stroplar oturub"
+    ],
+    [
+     "Sınaq qaldırması",
+     "Bir az qaldırıb dayanın"
+    ],
+    [
+     "Yoxlamaq",
+     "Tarazlıq, stroplar, əyləclər, kranın dayanıqlığı"
+    ],
+    [
+     "Davam edin və ya endirin",
+     "Şübhə varsa: yükü endirib yenidən bağlayın"
+    ]
+   ],
+   "notes": "Bir neçə santimetr qaldırıb dayanın. Tarazlıq, strop və dayanıqlığı yoxlayın. Yenidən bağlamaq üçün endirmək dəqiqələr alır və fəlakətin qarşısını ala bilər.\n\nStropun sürüşməsinə, yükün əyilməsinə və zəminin çökməsinə diqqət edin."
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "İkiqollu strop üfüqlə 30° bucaq yaradır. Hər qol 1 t qabiliyyətlidir. 1,6 t yükü qaldıra bilərmi?",
+   "a": "Xeyr. 30°-də hər qol bütün yükə bərabər qüvvə daşıyır — hər qolda 1,6 t, 1 t qabiliyyətindən yuxarı. Daha uzun strop və ya travers istifadə edin.",
+   "notes": "Xeyr. 30°-də hər qol bütün 1,6 t daşıyır, 1 t qabiliyyətindən çox. Daha uzun strop və ya travers qüvvəni azaldır."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Qaldırmaya nəzarət: sahə, siqnallar, elektrik xətləri",
+   "num": "05",
+   "notes": "Qaldırma ətrafındakı sahə elə idarə olunmalıdır ki, uğursuzluq heç kimə zərər verməsin."
+  },
+  {
+   "id": "zone",
+   "layout": "bullets",
+   "title": "Təhlükə zonası və düşmə zonası",
+   "items": [
+    "Yükün altında və yolunun ətrafındakı sahəni maneə ilə bağlayın",
+    "Maneələr daxilində yalnız qaldırma üçün lazım olan adamlar qalır",
+    "Heç kim asılmış yükün altından keçmir və dayanmır",
+    "Yükləri adamlardan uzaq saxlayan marşrutlar planlaşdırın",
+    "Kranın dönmə radiusundan kənarda qalın"
+   ],
+   "notes": "Yalnız qarmağın altını yox, bütün yük yolunu maneə ilə bağlayın və orada işi olmayanları buraxmayın.\n\nMarşrutu elə planlaşdırın ki, yük adamların və ya məşğul kabinələrin üstündən keçməsin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"20\" y=\"446\" width=\"260\" height=\"60\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"170\" y=\"386\" width=\"90\" height=\"62\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"185\" y=\"398\" width=\"50\" height=\"30\" rx=\"5\" fill=\"#0E2F56\"/><circle cx=\"60\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><circle cx=\"130\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><circle cx=\"240\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><rect x=\"-10\" y=\"476\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"4\" y=\"486\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"-20\" y=\"526\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"280\" y=\"476\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"294\" y=\"486\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"270\" y=\"526\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><path d=\"M140 436 L420 100\" stroke=\"#0E2F56\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"436\" r=\"14\" fill=\"#9AA9B8\"/><path d=\"M420 110 V250\" stroke=\"#081B33\" stroke-width=\"5\"/><path d=\"M420 250 L380 300 M420 250 L460 300\" stroke=\"#F5A623\" stroke-width=\"6\"/><rect x=\"360\" y=\"300\" width=\"120\" height=\"60\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M330 540 L340 360 L500 360 L510 540\" fill=\"#D64545\" opacity=\".15\"/><path d=\"M320 540 l16 -60 l16 60 z\" fill=\"#F28C28\"/><rect x=\"325\" y=\"505\" width=\"22\" height=\"7\" fill=\"#FFFFFF\"/><path d=\"M400 540 l16 -60 l16 60 z\" fill=\"#F28C28\"/><rect x=\"405\" y=\"505\" width=\"22\" height=\"7\" fill=\"#FFFFFF\"/><path d=\"M480 540 l16 -60 l16 60 z\" fill=\"#F28C28\"/><rect x=\"485\" y=\"505\" width=\"22\" height=\"7\" fill=\"#FFFFFF\"/><path d=\"M560 540 l16 -60 l16 60 z\" fill=\"#F28C28\"/><rect x=\"565\" y=\"505\" width=\"22\" height=\"7\" fill=\"#FFFFFF\"/><rect x=\"320\" y=\"488\" width=\"272\" height=\"7\" fill=\"#D64545\"/><path d=\"M480 330 Q560 400 540 470\" stroke=\"#9AA9B8\" stroke-width=\"4\" fill=\"none\" stroke-dasharray=\"8 6\"/></svg>"
+  },
+  {
+   "id": "fallzone-rules",
+   "layout": "cards",
+   "title": "Kimsə yükün yaxınlığında olmalı olduqda",
+   "cards": [
+    [
+     "Yalnız ilmək salmaq və ya yönəltmək",
+     "Yükü bağlamaq, açmaq, yönəltmək və ya ilk birləşdirmək"
+    ],
+    [
+     "Etibarlı bağlanmış",
+     "Materiallar təsadüfən yerindən tərpənməyəcək şəkildə bağlanır"
+    ],
+    [
+     "Kilidli qarmaqlar",
+     "Qarmaqlarda özü bağlanan kilidlər və ya ekvivalenti"
+    ],
+    [
+     "İxtisaslı stropçu",
+     "Bağlama ixtisaslı stropçu tərəfindən aparılır"
+    ]
+   ],
+   "notes": "Bəzən kimsə ilmək salmalı və ya yönəltməlidir. Onda bağlama etibarlı, qarmaqlar kilidli, adam ixtisaslı olmalı və lazımdan çox qalmamalıdır.\n\nYükü tərpətməzdən əvvəl təhlükəsiz qaçış istiqaməti razılaşdırın."
+  },
+  {
+   "id": "signals",
+   "layout": "bullets",
+   "title": "Operatorla ünsiyyət",
+   "items": [
+    "Bir təyin edilmiş siqnalçı siqnal verir; fövqəladə \"dayan\"ı hər kəs verə bilər",
+    "Razılaşdırılmış standart əl işarələri və ya radio protokolundan istifadə edin",
+    "Operator yükü və ya eniş yerini görmədikdə siqnalçı lazımdır",
+    "Radio: ayrılmış kanal, qaldırmadan əvvəl yoxlayın, əlaqə itərsə dayanın",
+    "Siqnalçı görünən yerdə, yük yolundan kənarda və aydın görünüşlə qalır"
+   ],
+   "notes": "Bir siqnalçı qarışıqlığın qarşısını alır. Başlamazdan əvvəl işarə və ya radionu razılaşdırın; operator görünüşü və ya əlaqəni itirərsə dayanın.\n\nOperator siqnala əmin deyilsə, hərəkət etməməlidir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(300,540) scale(1.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"333\" y=\"220\" width=\"22\" height=\"110\" rx=\"11\" fill=\"#F28C28\"/><circle cx=\"344\" cy=\"212\" r=\"16\" fill=\"#E0A878\"/><rect x=\"340\" y=\"180\" width=\"8\" height=\"30\" rx=\"4\" fill=\"#E0A878\"/><path d=\"M344 160 m-34 0 a34 34 0 1 1 68 0\" stroke=\"#F5A623\" stroke-width=\"6\" fill=\"none\"/><rect x=\"200\" y=\"290\" width=\"40\" height=\"70\" rx=\"10\" fill=\"#081B33\"/><rect x=\"208\" y=\"300\" width=\"24\" height=\"20\" rx=\"3\" fill=\"#22B38F\"/></svg>"
+  },
+  {
+   "id": "stop-signal",
+   "layout": "statement",
+   "title": "Hər kəs STOP siqnalı verə bilər — operator dərhal tabe olur",
+   "sub": "Təhlükə zonasında adam, sürüşən strop və ya təhlükəyə yaxınlaşan yük görsəniz, dayan siqnalı verin. Qaldırma yalnız qaldırma rəhbəri razı olduqda davam edir.",
+   "notes": "Təhlükə görən hər kəs dayan siqnalı verir, operator müzakirəsiz tabe olur. Yalnız rəhbər razı olduqdan sonra yenidən başlayın.\n\nMəşq edin: qaldırma başlamazdan əvvəl siqnalı hamı bilməlidir."
+  },
+  {
+   "id": "powerline-table",
+   "layout": "table",
+   "title": "OSHA elektrik xətlərindən minimum məsafə — A cədvəli",
+   "head": [
+    "Gərginlik (nominal, kV)",
+    "Minimum məsafə"
+   ],
+   "rows": [
+    [
+     "50-yə qədər",
+     "10 fut (3,05 m)"
+    ],
+    [
+     "50-dən 200-ə qədər",
+     "15 ft (4,6 m)"
+    ],
+    [
+     "200-dən 350-yə qədər",
+     "20 fut (6,1 m)"
+    ],
+    [
+     "350-dən 500-ə qədər",
+     "25 fut (7,6 m)"
+    ],
+    [
+     "500-dən 750-yə qədər",
+     "35 fut (10,7 m)"
+    ],
+    [
+     "750-dən 1000-ə qədər",
+     "45 fut (13,7 m)"
+    ]
+   ],
+   "notes": "Gərginlik nə qədər yüksəkdirsə, məsafə o qədər böyük olmalıdır, çünki elektrik boşluğu keçə bilər. Bunlar minimumdur; xətt sahibi və ya yerli qaydalar daha çox tələb edə bilər.\n\nGərginlik naməlumdursa, sahibdən soruşun; baxışla təxmin etməyin."
+  },
+  {
+   "id": "powerline-controls",
+   "layout": "cards",
+   "title": "Elektrik xətləri yaxınlığında iş tədbirləri",
+   "cards": [
+    [
+     "Planlaşdırma iclası",
+     "Operator və briqada xətlərin yerini və tədbirləri nəzərdən keçirir"
+    ],
+    [
+     "Xəbərdarlıq xətti",
+     "Yüksəldilmiş xəbərdarlıq xətti, maneə və ya yaxşı görünən bayraqcıqlı nişanlar"
+    ],
+    [
+     "Müşahidəçi və ya cihaz",
+     "Ayrılmış müşahidəçi, yaxınlıq siqnalı və ya radius məhdudlaşdırıcısı"
+    ],
+    [
+     "Keçirici olmayan yönəldici iplər",
+     "Kranın heç bir hissəsini xəttin altına salmayın"
+    ]
+   ],
+   "notes": "Mümkün olduqda xətt sahibi ilə planlaşdırın, hədləri işarələyin, müşahidəçi və ya məhdudlaşdırıcı istifadə edin və xətti gərginlik altında sayın.\n\nKabinədən məsafəni qiymətləndirmək üçün təkcə operatora güvənməyin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"392\" y=\"80\" width=\"16\" height=\"460\" fill=\"#9AA9B8\"/><rect x=\"360\" y=\"90\" width=\"80\" height=\"12\" fill=\"#9AA9B8\"/><rect x=\"552\" y=\"80\" width=\"16\" height=\"460\" fill=\"#9AA9B8\"/><rect x=\"520\" y=\"90\" width=\"80\" height=\"12\" fill=\"#9AA9B8\"/><path d=\"M370 100 Q480 130 590 100\" stroke=\"#081B33\" stroke-width=\"5\" fill=\"none\"/><path d=\"M370 104 Q480 134 590 104\" stroke=\"#D64545\" stroke-width=\"150\" fill=\"none\" opacity=\".10\"/><rect x=\"20\" y=\"446\" width=\"260\" height=\"60\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"170\" y=\"386\" width=\"90\" height=\"62\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"185\" y=\"398\" width=\"50\" height=\"30\" rx=\"5\" fill=\"#0E2F56\"/><circle cx=\"60\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><circle cx=\"130\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><circle cx=\"240\" cy=\"512\" r=\"20\" fill=\"#081B33\"/><rect x=\"-10\" y=\"476\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"4\" y=\"486\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"-20\" y=\"526\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"280\" y=\"476\" width=\"40\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"294\" y=\"486\" width=\"12\" height=\"40\" fill=\"#0E2F56\"/><rect x=\"270\" y=\"526\" width=\"60\" height=\"14\" fill=\"#9AA9B8\"/><path d=\"M140 436 L250 170\" stroke=\"#0E2F56\" stroke-width=\"22\" stroke-linecap=\"round\"/><circle cx=\"140\" cy=\"436\" r=\"14\" fill=\"#9AA9B8\"/><path d=\"M250 180 V330\" stroke=\"#081B33\" stroke-width=\"4\"/><rect x=\"220\" y=\"330\" width=\"60\" height=\"40\" rx=\"4\" fill=\"#22B38F\"/><path d=\"M268 170 H330\" stroke=\"#F5A623\" stroke-width=\"6\"/><path d=\"M284 158 l-16 12 l16 12 M314 158 l16 12 l-16 12\" stroke=\"#F5A623\" stroke-width=\"6\" fill=\"none\"/><path d=\"M345 200 V540\" stroke=\"#D64545\" stroke-width=\"6\" stroke-dasharray=\"16 10\"/><path d=\"M345 260 l30 10 l-30 10 z\" fill=\"#F5A623\"/><path d=\"M345 360 l30 10 l-30 10 z\" fill=\"#F5A623\"/><path d=\"M345 460 l30 10 l-30 10 z\" fill=\"#F5A623\"/></svg>"
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Həmkar maneəni dövrə vurmamaq üçün yükün altından keçir. Nə edirsiniz?",
+   "a": "Operatora dayanmaq siqnalı verin, həmkara zonadan çıxmasını deyin və bildirin. Asılmış yükün altından heç kim keçmir.",
+   "notes": "Dayan siqnalı verin, çıxarın və bildirin. Yük altından qısa yol ölümcül ola bilər və buna dözmək başqalarını da öyrədir."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Rollar, işi dayandırmaq və qeydlər",
+   "num": "06",
+   "notes": "Sonda: kim nə edir, nə vaxt dayanmalı və bunu nə sübut edir."
+  },
+  {
+   "id": "roles",
+   "layout": "cards",
+   "title": "Kim nə edir",
+   "cards": [
+    [
+     "Qaldırma rəhbəri / təyin edilmiş şəxs",
+     "Qaldırmanı planlaşdırır və ya təsdiq edir, briqadaya təlimat verir, əməliyyata nəzarət edir"
+    ],
+    [
+     "Kran operatoru",
+     "İstifadədən əvvəl yoxlama, cədvəl daxilində işləmək, təhlükəli qaldırmadan imtina"
+    ],
+    [
+     "Stropçu",
+     "Ləvazimatı seçib yoxlayır, yükü bağlayır və nəzarət edir"
+    ],
+    [
+     "Siqnalçı",
+     "Razılaşdırılmış siqnallarla operatoru yönəldir və yük yolunu izləyir"
+    ]
+   ],
+   "notes": "Planda hər rolun adı var. Yalnız prosedur icazə verdikdə və diqqət bölünmədikdə bir nəfər iki rol daşıya bilər.\n\nTəyin edilmiş şəxs planlaşdırır, rəhbər nəzarət edir, operator işlədir, stropçular bağlayır, siqnalçı yönəldir."
+  },
+  {
+   "id": "crane-insp",
+   "layout": "bullets",
+   "title": "Kran yoxlamaları",
+   "items": [
+    "Operator və ya səriştəli şəxsin istifadədən əvvəl və ya növbə yoxlaması",
+    "Hər növbədən əvvəl kanatın vizual yoxlaması — OSHA 1926.1413(a)(1)",
+    "Səriştəli və ya ixtisaslı şəxsin dövri və illik yoxlaması",
+    "LOLER intervallarında yazılı hesabatla tam yoxlama",
+    "Qüsurlar dərhal bildirilir; təhlükəsiz edilənə qədər avadanlıq istifadə edilmir"
+   ],
+   "notes": "Gündəlik yoxlama aşkar problemləri, dövri və tam yoxlama gizli problemləri tapır. Qüsur istifadəni dayandırır.\n\nMəhdudlaşdırıcı və siqnalların işlədiyini yoxlayın; heç vaxt ləğv etməyin."
+  },
+  {
+   "id": "stop",
+   "layout": "cards",
+   "title": "Bu hallarda qaldırmanı dayandırın…",
+   "cards": [
+    [
+     "Şərait dəyişir",
+     "Külək güclənir, işıq azalır, zəmin yumşalır və ya zona pozulur"
+    ],
+    [
+     "Nəsə səhvdir",
+     "Yük gözlənilmədən tərpənir, strop sürüşür, siqnal və ya göstərici xəbərdarlıq edir"
+    ],
+    [
+     "Plan uyğun gəlmir",
+     "Çəki, radius və ya marşrut plandan fərqlidir"
+    ],
+    [
+     "Əlaqə pozulur",
+     "Radio əlaqəsi və ya siqnalçını görmək itib"
+    ]
+   ],
+   "notes": "Şərait dəyişəndə, gözlənilməz hərəkət, plana uyğunsuzluq və ya əlaqə itkisi olanda dayanın. Davam etmək yeni qərar tələb edir.\n\nDayanmaq dəqiqələrə başa gəlir; düşən yük isə qat-qat bahadır."
+  },
+  {
+   "id": "after",
+   "layout": "bullets",
+   "title": "Qaldırmadan sonra",
+   "items": [
+    "Yükü uyğun dayaqlara qoyun; açmazdan əvvəl sabitliyini yoxlayın",
+    "Stropları yük altında qoyulmuşkən heç vaxt çəkməyin",
+    "Ləvazimatı yoxlayıb qaytarın; zədəlini karantinə qoyun",
+    "İcazəni bağlayın; hadisə və az qala qəzaları bildirin",
+    "Dərsləri növbəti toolbox talk-da paylaşın"
+   ],
+   "notes": "Qaldırma yük sabit, ləvazimat yoxlanılmış və dərslər paylaşılmış olanda bitir. Stropları yük altından heç vaxt sürüyüb çıxarmayın.\n\nStropları quru, asılı, kimyəvi maddə və günəşdən uzaq saxlayın."
+  },
+  {
+   "id": "records",
+   "layout": "table",
+   "title": "Auditorun tələb edəcəyi qeydlər",
+   "head": [
+    "Qeyd etmək",
+    "Nə üçün"
+   ],
+   "rows": [
+    [
+     "Qaldırma planları və icazələr",
+     "Qaldırmanın planlaşdırılıb təsdiq edildiyini göstərir"
+    ],
+    [
+     "Tam yoxlama hesabatları",
+     "Avadanlığın yararlı olduğunu göstərir"
+    ],
+    [
+     "Ləvazimat reyestri və etiketlər",
+     "Hər strop və skobanın izlənilməsi"
+    ],
+    [
+     "Yoxlama vərəqləri",
+     "İstifadədən əvvəl, növbə və dövri yoxlamalar edilib"
+    ],
+    [
+     "Səriştə qeydləri",
+     "Operatorlar, stropçular, siqnalçılar, rəhbərlər"
+    ]
+   ],
+   "notes": "Qeydlər qaldırmanın planlaşdırıldığını, avadanlığın yoxlanıldığını və adamların səriştəli olduğunu göstərir. Ləvazimat reyestrini yeni saxlayın.\n\nSertifikat yoxdursa, sübut olunana qədər əşya karantindədir."
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Qaldırmanın ortasında külək güclənir və yük fırlanmağa başlayır. Nə baş verməlidir?",
+   "a": "Dayanın. Yükü təhlükəsiz yerdən yönəldici iplərlə idarə edin, təhlükəsizdirsə endirin və davam etməzdən əvvəl yenidən qiymətləndirin.",
+   "notes": "Dayanın, təhlükəsiz yerdən iplərlə idarə edin, mümkünsə yükü endirib yenidən qiymətləndirin. \"Tez bitirək\" deyə davam etmək yüklərin belə düşməsidir."
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Yükqaldırma əməliyyatlarının qızıl qaydaları",
+   "items": [
+    "Plan yoxdur — qaldırma yoxdur",
+    "Çəkini və ağırlıq mərkəzini bilin",
+    "Yalnız işarəli, yoxlanılmış ləvazimat istifadə edin",
+    "Stropları iti kənarlardan qoruyun",
+    "Strop bucağına hörmət edin",
+    "Sahəni maneə ilə bağlayın; yük altında heç kim olmasın",
+    "Bir siqnalçı; dayan deməyi hər kəs bacarır",
+    "Elektrik xətlərini gərginlik altında sayın",
+    "Əvvəlcə sınaq qaldırması",
+    "Zədəli ləvazimatı bildirin və karantinə qoyun"
+   ],
+   "notes": "Kursu yekunlaşdıran on qayda. Növbəti qaldırmadan əvvəl oxuyun."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Havadakı yük buraxılmağı gözləyən enerjidir",
+   "sub": "Planlaşdırın, düzgün bağlayın, sahəyə nəzarət edin və nəsə dəyişəndə dayanın. Yükün düşə biləcəyi yerdə heç kim dayanmır.",
+   "notes": "Planlaşdırın, düzgün bağlayın, sahəyə nəzarət edin və nəsə dəyişəndə dayanın."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Yekun imtahan",
+   "items": [
+    "Kursun sual bankından təsadüfi seçilmiş 20 sual",
+    "Test: hər sualda bir düzgün cavab",
+    "30 dəqiqə; keçid balı 80% (20-dən 16)",
+    "İki cəhd; ikinci cəhddən əvvəl kursu təkrar edin",
+    "Uğur qazanan namizədlər nömrələnmiş bitirmə sertifikatı alır"
+   ],
+   "notes": "İmtahanda təsadüfi seçilmiş 20 sual, 30 dəqiqə və 80 faiz keçid balı var. İki cəhdiniz var."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik — hər qaldırmanı planlaşdırın",
+   "sub": "20 suallıq yekun imtahana başlamaq üçün İmtahan bölməsini açın.",
+   "notes": "Hazır olduqda \"İmtahan\" bölməsini açın."
+  }
+ ]
+}
