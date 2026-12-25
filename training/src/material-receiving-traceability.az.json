@@ -22,7 +22,7 @@
    "title": "Materialların qəbulu və izlənilmə",
    "sub": "Materialları və sertifikatları qəbul zamanı necə yoxlamaq, düzgün saxlamaq və istehsal boyu izlənilməni qorumaq olar",
    "meta": "QHSE Expert · Kurs QE-MRI-01",
-   "notes": "Qrupu salamlayın. Yanlış markalı vərəq kəsmə masasına çatanda meydançada nə baş verdiyini soruşun."
+   "notes": "Bu kursu müstəqil keçirsiniz. O, gələn materialı necə yoxlamağı və hazır məhsula qədər kimliyini saxlamağı göstərir. Hər slaydın altındakı izahı oxuyun.\n\nSonda 20 suallıq imtahan var."
   },
   {
    "id": "objectives",
@@ -35,7 +35,7 @@
     "Kəsmə və istehsal zamanı markalamanı köçürmək və izlənilməni qorumaq",
     "Uyğunsuz materialla işləmək və izlənilən dosye hazırlamaq"
    ],
-   "notes": "Məqsədləri ucadan oxuyun və qrupun nələri artıq bildiyini soruşun."
+   "notes": "Kursdan sonra materialı addım-addım qəbul edə, sertifikatı oxuya, düzgün markalayıb saxlaya və detalı əritmə nömrəsinə qədər izləyə biləcəksiniz."
   },
   {
    "id": "agenda",
@@ -83,21 +83,21 @@
      "30 dəq"
     ]
    ],
-   "notes": "Strukturu izah edin: altı hissə, hər biri biliyin yoxlanması ilə bitir."
+   "notes": "Materialın yolu: gəliş, sənədlər, fiziki yoxlama, identifikasiya və saxlama, istehsalda izlənmə və problemlərin həlli."
   },
   {
    "id": "p1",
    "layout": "divider",
    "title": "Hissə 1 — Giriş nəzarəti niyə vacibdir",
    "num": "01",
-   "notes": "Hissəni təqdim edin."
+   "notes": "Qəbul səhvləri tutmağın ən ucuz yeridir."
   },
   {
    "id": "m1",
    "layout": "statement",
    "title": "Qaynaqdan sonra aşkarlanan yanlış material qəbuldakından dəfələrlə baha başa gəlir",
    "sub": "Giriş nəzarəti ilk nəzarət nöqtəsidir: o, uyğunsuz materialı dəyər əlavə olunmamış dayandırır.",
-   "notes": "İstehsaldan sonra təkrar iş, brak və müştəri iddiaları qapıda yoxlamadan qat-qat bahadır."
+   "notes": "Darvazada rədd edilən səhv vərəq bir zəngə başa gəlir. Qaynaqdan sonra tapılan eyni vərəq kəsmə, yenidən işləmə, sınaq və gecikməyə."
   },
   {
    "id": "c2",
@@ -121,7 +121,7 @@
      "Zədə, korroziya və çirklənmə yoxdur"
     ]
    ],
-   "notes": "ISO 9001-in 8.4.2 (xarici təminatın verifikasiyası) və 8.5.2 (identifikasiya və izlənilmə) bəndlərinə əlaqə."
+   "notes": "Qəbul dörd suala cavab verir: sifariş etdiyimizdirmi, sübut olunubmu, identifikasiya etmək olarmı və zədəsizdirmi."
   },
   {
    "id": "s3",
@@ -145,7 +145,7 @@
      "Qəbul olunmuş materialı markalayıb anbara aparmaq"
     ]
    ],
-   "notes": "Material buraxılmayana qədər istehsala verməyin."
+   "notes": "Addımlar: hazırlaş, yoxla, qərar ver, burax. Hazırlıq maşın gəlməzdən əvvəl sifarişin əldə olmasıdır."
   },
   {
    "id": "b4",
@@ -158,7 +158,7 @@
     "İstehsal: yalnız buraxılmış materialdan istifadə edir",
     "Texniki şöbə: kənarlaşma və güzəştlər barədə qərar verir"
    ],
-   "notes": "Buraxılış səlahiyyəti olanı və güzəşti təsdiq edə bilənləri müəyyən edin."
+   "notes": "Hər kəsin rolu var. Anbardar sayıb qoruya bilər, sertifikatı isə onu oxuya bilən qəbul etməlidir."
   },
   {
    "id": "b5",
@@ -171,7 +171,7 @@
     "Zədələnmiş, korroziyalı və ya nəm material",
     "Markaları fərqləndirmək mümkün olmayan qarışıq anbar"
    ],
-   "notes": "İş yerindən nümunə paylaşın."
+   "notes": "Qəbul yalnız qaiməyə imza atmaqla bitəndə bu uğursuzluqlar gözdən qaçır."
   },
   {
    "id": "c6",
@@ -195,7 +195,7 @@
      "Sənədlər, markalama, sınaq və çatdırılma"
     ]
    ],
-   "notes": "Sifarişdə tələblər yoxdursa, təchizatçı sizə lazım olandan fərqli şey çatdıra bilər."
+   "notes": "Tələblər bir neçə sənəddən gəlir. Fərqlənirsə, rahat olanı seçməyin, qərar istəyin."
   },
   {
    "id": "t7",
@@ -231,7 +231,7 @@
      "Tarix, yer, qablaşdırma"
     ]
    ],
-   "notes": "Sifarişə daxil ediləcək başlıqların illüstrasiyası."
+   "notes": "Sifarişin tam sətri yoxlamanın əsasıdır: marka, ölçü, miqdar, sertifikat növü və markalanma."
   },
   {
    "id": "check1",
@@ -239,14 +239,14 @@
    "title": "Biliyin yoxlanması — Hissə 1",
    "q": "Giriş nəzarəti uyğunsuz materialı dayandırmaq üçün niyə ən ucuz nöqtədir?",
    "a": "Çünki hələ dəyər əlavə olunmayıb. Kəsmə və qaynaqdan sonra brak və təkrar iş qat-qat bahadır.",
-   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+   "notes": "Hələ iş əlavə edilməyib, ona görə materialı qaytarmaq az itkidir."
   },
   {
    "id": "p2",
    "layout": "divider",
    "title": "Hissə 2 — Sənədlər və EN 10204 sertifikatları",
    "num": "02",
-   "notes": "Hissəni təqdim edin."
+   "notes": "Sertifikat materialın pasportudur. Onu oxumağı öyrənin."
   },
   {
    "id": "c8",
@@ -270,7 +270,7 @@
      "Bəyannamələr, təhlükəsizlik pasportları, uyğunluq sənədləri"
     ]
    ],
-   "notes": "Sənədlərin sifarişə və çatdırılan mövqelərə aid olduğunu yoxlayın."
+   "notes": "Hər sənədin öz işi var. Qaimə nəyin göndərildiyini deyir, sınaq nəticələrini isə yalnız yoxlama sənədi verir."
   },
   {
    "id": "t9",
@@ -303,7 +303,7 @@
      "3.1 məzmunu üstəgəl sifarişçinin və ya müstəqil inspektorun təsdiqi"
     ]
    ],
-   "notes": "Mənbə: EN 10204:2004 Metal məmulatlar — Yoxlama sənədlərinin növləri. Sifarişçi lazımi növü sifarişdə göstərməlidir."
+   "notes": "EN 10204 sənəd növlərini təyin edir. 2.1 və 2.2 qeyri-spesifik yoxlamaya əsaslanan istehsalçı bəyanatlarıdır. 3.1 və 3.2 təhvil verilən materialın sınaqlarını bildirir.\n\n3.2 növü müstəqil və ya sifarişçi nümayəndəsi tərəfindən də təsdiqlənir."
   },
   {
    "id": "b10",
@@ -316,7 +316,7 @@
     "3.1 və 3.2 növləri spesifik yoxlamadan gəlir",
     "Növü risk və tələbə görə seçin"
    ],
-   "notes": "Konstruksiya polad üçün çox vaxt 3.1 istifadə olunur, lakin spesifikasiya həll edir."
+   "notes": "«Spesifik» sınaqdan keçənin aldığınız məhsul və ya onun partiyası olması deməkdir. Ona görə kritik materiala adətən 3.1 və ya 3.2 lazımdır."
   },
   {
    "id": "c11",
@@ -340,7 +340,7 @@
      "Sifarişə uyğunluq, səlahiyyətli şəxsin imzası"
     ]
    ],
-   "notes": "Məmulat standartı və sifarişin hansı qiymətləri tələb etdiyini yoxlayın."
+   "notes": "3.1 sertifikatı istehsalçını, əritmə nömrəsini, kimyəvi tərkibi, mexaniki nəticələri və imzalı bəyanatı birləşdirir."
   },
   {
    "id": "b12",
@@ -353,7 +353,7 @@
     "Çatdırılma vəziyyəti və ölçülər uyğundur",
     "İstehsalçının səlahiyyətli şəxsinin imzası və möhürü"
    ],
-   "notes": "Markalamaya uyğun gəlməyən sertifikat həmin material üçün etibarlı deyil."
+   "notes": "Sətir-sətir yoxlayın. Sənəddəki əritmə nömrəsi poladda tapılmalıdır.\n\nDəyərləri yalnız «keçdi» möhürü ilə yox, standartın hədləri ilə müqayisə edin."
   },
   {
    "id": "c13",
@@ -377,7 +377,7 @@
      "Standartın tələb etdiyi qiymətlər yoxdur"
     ]
    ],
-   "notes": "Sertifikata şübhə var? Təchizatçıdan zavoddan təsdiq istəyin və müstəqil sınağı nəzərə alın."
+   "notes": "Dəyişdirilmiş mətn, uyğunsuz nömrələr və ya izlənməyən surət xəbərdarlıqdır. Qəbul etməyin, mənbədən yoxlayın."
   },
   {
    "id": "b14",
@@ -390,7 +390,7 @@
     "Elektron surətləri idarə olunan qeyd kimi saxlayın",
     "Sertifikatın fiziki partiyaya uyğunluğunu yoxlayın"
    ],
-   "notes": "Saxta sertifikatlar mövcuddur. Yoxlama riski azaldır."
+   "notes": "Elektron sertifikatlar adidir. Mənbəyini və dəyişdirilmədiyini göstərə biləcəyinizə əmin olun."
   },
   {
    "id": "check2",
@@ -398,14 +398,14 @@
    "title": "Biliyin yoxlanması — Hissə 2",
    "q": "EN 10204-ün 3.1 və 3.2 növləri arasında fərq nədir?",
    "a": "Hər ikisi spesifik yoxlamaya əsaslanır. 3.2 növü əlavə olaraq sifarişçinin nümayəndəsi və ya müstəqil inspektor tərəfindən təsdiqlənir.",
-   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+   "notes": "Hər ikisi spesifik sınaqları bildirir. Fərq 3.2-dəki ikinci təsdiqdir."
   },
   {
    "id": "p3",
    "layout": "divider",
    "title": "Hissə 3 — Materialın yoxlanması",
    "num": "03",
-   "notes": "Hissəni təqdim edin."
+   "notes": "Təkcə sənəd maşında nə olduğunu sübut etmir. Fiziki yoxlama."
   },
   {
    "id": "s15",
@@ -429,7 +429,7 @@
      "Səth və vəziyyət"
     ]
    ],
-   "notes": "Hər addımı qəbul hesabatında qeyd edin."
+   "notes": "Müqayisə et, tanı, ölç, bax. Material anbara keçməzdən əvvəl."
   },
   {
    "id": "c16",
@@ -453,7 +453,7 @@
      "Parça sayı və ya kütlə"
     ]
    ],
-   "notes": "Kalibrlənmiş ölçü alətlərindən istifadə edin və qiymətləri qeyd edin."
+   "notes": "Düzgün ölçü, sağlam səth, oxunaqlı markalanma və say. Laylanma və ya dərin korroziya vərəqi yararsız edə bilər."
   },
   {
    "id": "b17",
@@ -466,7 +466,7 @@
     "Səth yoxlaması üçün fənər və lupa",
     "Göstərildikdə sərtlik ölçən və ya PMI cihazı"
    ],
-   "notes": "Ölçü alətləri kalibrləmə müddətində olmalıdır."
+   "notes": "Uyğun və yoxlanmış alətlərdən istifadə edin. Zədəli ölçü cihazı yalançı əminlik verir."
   },
   {
    "id": "c18",
@@ -490,7 +490,7 @@
      "Göstərici, cihaz və operator"
     ]
    ],
-   "notes": "PMI bütün karbonlu polad üçün lazım deyil. Spesifikasiya tələb etdikdə tələb olunur."
+   "notes": "PMI ərintinin tərkibini əl cihazı ilə müəyyən edir. Ərintiləri qarışdırmaq təhlükəli olan yerdə istifadə olunur.\n\nSertifikatı əvəz etmir, bəzi elementlər, məsələn karbon, uyğun üsul tələb edir."
   },
   {
    "id": "b19",
@@ -503,7 +503,7 @@
     "Uyğun yığımlar: bolt, qayka və şayba eyni sistemdən",
     "Vəziyyət: pas, zədə və ya yanlış örtük yoxdur"
    ],
-   "notes": "Konstruksiya boltlamaları üçün boltlu birləşmələr kursuna baxın."
+   "notes": "Bolt, qayka və şaybalar tələb olunan dəst kimi uyğun olmalıdır. Möhkəmlik sinfini, istehsalçı nişanını və partiyanı yoxlayın."
   },
   {
    "id": "c20",
@@ -527,7 +527,7 @@
      "Tətbiq olunduqda müddət daxilində"
     ]
    ],
-   "notes": "Qəbuldan sonra sərfiyyat materiallarını istehsalçının təlimatına görə saxlayın."
+   "notes": "Qaynaq materialları qaynaq prosedurundakı növdə, qapalı və müddəti keçməmiş olmalıdır."
   },
   {
    "id": "b21",
@@ -540,7 +540,7 @@
     "İstehsalçının göstərdiyi temperaturda saxlayın",
     "Hər işdə istifadə olunan partiyanı qeyd edin"
    ],
-   "notes": "Boyanın partiya izlənilməsi çox vaxt örtük spesifikasiyaları ilə tələb olunur."
+   "notes": "Örtük və kimyəvi maddələrin yararlılıq müddəti və saxlama şərtləri var. Partiyaları yazın ki, nasazlığı izləmək olsun."
   },
   {
    "id": "check3",
@@ -548,14 +548,14 @@
    "title": "Biliyin yoxlanması — Hissə 3",
    "q": "PMI adətən nə vaxt tələb olunur?",
    "a": "Spesifikasiya tələb etdikdə, məsələn paslanmayan və legirli poladlar və kritik istismar üçün tərkibi təsdiqləmək məqsədilə.",
-   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+   "notes": "PMI spesifikasiya və ya risk tələb edəndə, adətən paslanmayan və legirlənmiş polad üçün aparılır."
   },
   {
    "id": "p4",
    "layout": "divider",
    "title": "Hissə 4 — İdentifikasiya, markalama və saxlanma",
    "num": "04",
-   "notes": "Hissəni təqdim edin."
+   "notes": "Kimliyi itirmək asan, bərpa etmək çətindir. Onu necə saxlamalı."
   },
   {
    "id": "c22",
@@ -579,7 +579,7 @@
      "Marka rəng sistemi ilə müəyyən edilir"
     ]
    ],
-   "notes": "İcazə verilən üsullar üçün spesifikasiyanı yoxlayın. Bəzi materiallara sərt damğa vurmaq olmaz."
+   "notes": "Materiala uyğun markalama üsulu seçin. Bəzi möhür və boyalar müəyyən səth və mühitdə qadağandır."
   },
   {
    "id": "b23",
@@ -592,7 +592,7 @@
     "Qalıqlar identifikasiyasını saxlayır",
     "Səlahiyyətsiz materialı heç vaxt markalamayın"
    ],
-   "notes": "İdentifikasiyası olmayan parça istehsala girməməlidir."
+   "notes": "Hər parça öz əritməsi ilə bağlı qalmalıdır. Yaddaşla və ya təxminlə markalamayın."
   },
   {
    "id": "s24",
@@ -616,7 +616,7 @@
      "İkinci şəxs köçürməni yoxlayır"
     ]
    ],
-   "notes": "Köçürmə xətaları izlənilmənin itməsinin əsas səbəbidir."
+   "notes": "Həlledici an kəsmədən əvvəldir. İlkin nişan görünərkən hər yeni parçaya əritmə nömrəsini yazın."
   },
   {
    "id": "c25",
@@ -640,7 +640,7 @@
      "Tərtibat ehtiyatı tapmağa və təhlükəsiz daşımağa imkan verir"
     ]
    ],
-   "notes": "Pis saxlanma yaxşı materialı uyğunsuz materiala çevirir."
+   "notes": "Yaxşı saxlama həm materialı, həm kimliyi qoruyur. Karbonlu polad çirkləri paslanmayan poladı korlayır."
   },
   {
    "id": "b26",
@@ -653,7 +653,7 @@
     "İstifadə olunmamışı anbara qaytarın və qeyd edin",
     "Boya və kimyəvi maddələri uyğun, etiketli yerlərdə saxlayın"
    ],
-   "notes": "Qurutma və saxlanma rəqəmlərini yaddan verməyin. Texniki pasportdan istifadə edin."
+   "notes": "Nəm elektrodlar çat yarada bilər. İstehsalçının saxlama və qurutma göstərişlərinə əməl edin."
   },
   {
    "id": "c27",
@@ -677,7 +677,7 @@
      "Ayrılıb və etiketlənib"
     ]
    ],
-   "notes": "Aydın yarlıqlar və ya zonalar və anbar reyestrindən istifadə edin."
+   "notes": "Görünən status nəyin istifadə olunacağını hamıya deyir. Nişansız — buraxılmayıb."
   },
   {
    "id": "b28",
@@ -690,7 +690,7 @@
     "Artığı markalama pozulmadan qaytarın",
     "Zədə və itkini dərhal bildirin"
    ],
-   "notes": "Yaxşı ehtiyat uçotu izlənilməni və xərc nəzarətini dəstəkləyir."
+   "notes": "Vermə qeydləri hər əritmənin hara getdiyini göstərir. Qaytarılan kəsiklərdə nişanlar saxlanmalıdır."
   },
   {
    "id": "check4",
@@ -698,14 +698,14 @@
    "title": "Biliyin yoxlanması — Hissə 4",
    "q": "Vərəqi kəsməzdən əvvəl işarələr niyə köçürülməlidir?",
    "a": "Çünki ilkin işarə kəsilib ata bilər. Köçürmə olmadan parçaların ərintisini və markasını artıq sübut etmək olmaz.",
-   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+   "notes": "Kəsmə yeganə nişanı aparıb gedə bilər. Bundan sonra o, sadəcə naməlum poladdır."
   },
   {
    "id": "p5",
    "layout": "divider",
    "title": "Hissə 5 — İstehsalda izlənilmə",
    "num": "05",
-   "notes": "Hissəni təqdim edin."
+   "notes": "İndi kimlik istehsala keçir."
   },
   {
    "id": "c29",
@@ -729,7 +729,7 @@
      "İstənilən vahidin mənşəyini və istifadəsini tapmaq"
     ]
    ],
-   "notes": "ISO 9001-in 8.5.2-ci bəndi izlənilmə tələb olunduqda onu şərt qoyur."
+   "notes": "İzlənmə detaldan sertifikata və əritmədən ondan hazırlanmış bütün detallara getməyə imkan verir."
   },
   {
    "id": "b30",
@@ -742,7 +742,7 @@
     "CE işarəsi və keyfiyyət dosyeləri üçün vacibdir",
     "Müştəri inamını gücləndirir"
    ],
-   "notes": "Konstruksiya polad işlərində EN 1090 icra sinfinə uyğun material izlənilməsi tələb edir."
+   "notes": "Partiya qüsurlu çıxsa, izlənmə problemi bütün layihə yox, yalnız təsirlənən detallarla məhdudlaşdırır."
   },
   {
    "id": "t31",
@@ -770,7 +770,7 @@
      "Komponentlər icra qeydinə bağlıdır"
     ]
    ],
-   "notes": "Tələb olunan səviyyəni spesifikasiya, məsələn icra sinfi göstərir."
+   "notes": "Tələb olunan səviyyə müqavilə və normadan asılıdır. İşdən əvvəl öyrənin: sonradan bərpa olunmur."
   },
   {
    "id": "s32",
@@ -794,7 +794,7 @@
      "İcra qeydləri və dosye"
     ]
    ],
-   "notes": "Zəncir tam olsun deyə hər addımda qeyd əlavə edin."
+   "notes": "Hər addım halqa əlavə edir: qəbul, kəsim siyahısı, qaynaq qeydləri, yekun dosye."
   },
   {
    "id": "c33",
@@ -818,7 +818,7 @@
      "Detal və qaynaq nömrələrinə bağlı hesabatlar"
     ]
    ],
-   "notes": "Sərfiyyat partiya nömrələrini ehtiva edən qaynaq jurnalı tam izlənilməni dəstəkləyir."
+   "notes": "Bu qeydlər birlikdə zəncir yaradır. Çatışmayan halqa onu qırır."
   },
   {
    "id": "b34",
@@ -831,7 +831,7 @@
     "Sertifikatlar çatdırılma ilə bağlı deyil",
     "Qeydlər işdən sonra doldurulub"
    ],
-   "notes": "Aydın qaydalar, təlim və dövri yoxlamalarla qarşısını alın."
+   "notes": "Qırılma ötürmələrdə baş verir: kəsiklər, anbardan vermə, əvəzləmə. Bu yerləri izləyin."
   },
   {
    "id": "b35",
@@ -844,7 +844,7 @@
     "Marka və qiymətlərin rəsmə uyğunluğunu yoxlayın",
     "Həmin detal üçün qaynaq qeydlərini tapın"
    ],
-   "notes": "Bunu daxili auditlərdə və müştəri yoxlamalarından əvvəl edin."
+   "notes": "Seçmə yoxlama bir neçə dəqiqə çəkir. Bir detal götürüb sertifikata çatmağa çalışın. Harada dayandınızsa, zəif yer oradır."
   },
   {
    "id": "check5",
@@ -852,14 +852,14 @@
    "title": "Biliyin yoxlanması — Hissə 5",
    "q": "İstehsal olunmuş detalda ərinti nömrəsi markalaması yoxdur. Bu, izlənilməyə nə edir?",
    "a": "Sertifikatla əlaqə itir, ona görə materialın uyğunluğunu sübut etmək olmaz. Material təsdiq olunmuş üsulla yenidən identifikasiya edilənə qədər saxlanılmalıdır.",
-   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+   "notes": "Nişan yoxdur — sübut yoxdur. Detalı saxlayın və araşdırın; nömrə uydurmayın."
   },
   {
    "id": "p6",
    "layout": "divider",
    "title": "Hissə 6 — Uyğunsuz material və qeydlər",
    "num": "06",
-   "notes": "Hissəni təqdim edin."
+   "notes": "Nəsə səhv olanda nəzarət və qeydlər hər şeydən vacibdir."
   },
   {
    "id": "s36",
@@ -883,7 +883,7 @@
      "Tədbiri yoxlayın və qeyd edin"
     ]
    ],
-   "notes": "ISO 9001-in 8.7-ci bəndi uyğunsuz çıxışlara nəzarət tələb edir."
+   "notes": "Ayır, yaz, qərar ver, yoxla. Bu ardıcıllıq təsadüfi istifadədən qoruyur."
   },
   {
    "id": "c37",
@@ -907,7 +907,7 @@
      "İstifadə oluna bilməyən material"
     ]
    ],
-   "notes": "Güzəşt müvafiq şəxslərin və tələb olunduqda müştərinin icazəsini tələb edir."
+   "notes": "Qaytarmaq, sınamaq və ya güzəştlə istifadə etmək olar. Güzəşt texniki səlahiyyət, çox vaxt sifarişçi razılığı tələb edir."
   },
   {
    "id": "b38",
@@ -920,7 +920,7 @@
     "Qərarları və səbəbləri qeyd edir",
     "Müqavilə tələb etdikdə müştərini məlumatlandırır"
    ],
-   "notes": "Bəzi şirkətlər ona MRB deyir. Qərar qeydini layihə qovluğunda saxlayın."
+   "notes": "Kiçik komissiya təhlükəsizlik, norma və sifarişçi tələblərini birlikdə nəzərdən keçirib səbəbini yazır."
   },
   {
    "id": "c39",
@@ -944,7 +944,7 @@
      "Nə harada istifadə olunub"
     ]
    ],
-   "notes": "Müqavilə və qanuna uyğun saxlayın."
+   "notes": "Qəbul aktlarını, sertifikatları, uyğunsuzluqları və vermə qeydlərini müqavilə və qanunun tələb etdiyi müddət qədər saxlayın."
   },
   {
    "id": "t40",
@@ -980,7 +980,7 @@
      "Tələb olunduqda uyğunluq bəyanatı"
     ]
    ],
-   "notes": "Dosyeni sonda yox, iş zamanı hazırlayın."
+   "notes": "Dosye sifarişçiyə istənilən detalı izləməyə imkan verir. Onu sonda yox, iş gedişində yığın."
   },
   {
    "id": "b41",
@@ -993,14 +993,14 @@
     "Rədd olunmuş materialın ayrılmaması",
     "Materialları zədələyən və ya qarışdıran saxlanma"
    ],
-   "notes": "Bunlardan özünüyoxlama siyahısı kimi istifadə edin."
+   "notes": "Bu tapıntıların hər birinin qarşısını darvazada və kəsmədə sadə qayda alır."
   },
   {
    "id": "m42",
    "layout": "statement",
    "title": "Yaxşı material nəzarəti işləyəndə görünməzdir, uğursuz olanda çox bahadır",
    "sub": "Qəbulda yoxlayın, identifikasiya edin, saxlayın, markalamanı köçürün və qeydlər aparın ki, hər detal öz hekayəsini danışsın.",
-   "notes": "Kursu yekunlaşdırın."
+   "notes": "Gələndə yoxla, identifikasiya et, saxla, nişanı köçür və yaz. Onda hər detal öz tarixini danışır."
   },
   {
    "id": "check6",
@@ -1008,12 +1008,12 @@
    "title": "Biliyin yoxlanması — Hissə 6",
    "q": "Uyğunsuz materialın olduğu kimi istifadəsini kim təsdiq edə bilər?",
    "a": "Yalnız müəyyən edilmiş səlahiyyəti olan şəxslər, müqavilə tələb etdikdə müştərinin təsdiqi ilə və qərar qeyd edilməlidir.",
-   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+   "notes": "Kənarlaşmanı yalnız səlahiyyətli şəxslər, tələb olunanda sifarişçi razılığı ilə qəbul edir."
   },
   {
    "id": "deep-1",
    "title": "İzlənilmə nə üçün lazımdır",
-   "notes": "",
+   "notes": "İzlənmə pis gündə özünü doğruldur: təsirlənən detalları tapır və qalanının sağlam olduğunu sübut edir.",
    "layout": "cards",
    "cards": [
     [
@@ -1037,7 +1037,7 @@
   {
    "id": "deep-2",
    "title": "Praktiki hal 1: qırıq parça (tədris)",
-   "notes": "",
+   "notes": "Nişansız kəsik faydalı görünür, amma markasını sübut etmək olmur. Sınaqla müəyyən edin və ya istifadə etməyin.",
    "layout": "table",
    "head": [
     "Bənd",
@@ -1065,7 +1065,7 @@
   {
    "id": "deep-3",
    "title": "Praktiki hal 2: qarışıq partiya (tədris)",
-   "notes": "",
+   "notes": "Vərəqlərdə üç əritmə, sertifikat isə iki: biri sübutsuzdur. Həmin vərəqləri ayırın və tədarükçüdən istəyin.",
    "layout": "table",
    "head": [
     "Bənd",
@@ -1093,7 +1093,7 @@
   {
    "id": "deep-4",
    "title": "Qəbul qeydi nümunəsi",
-   "notes": "",
+   "notes": "Qeyd sifarişi, əritmə uyğunluğunu, fiziki yoxlamanı və statusu göstərir. Vərəqin niyə qəbul edildiyi görünür.",
    "layout": "table",
    "head": [
     "Sahə",
@@ -1125,7 +1125,7 @@
   {
    "id": "deep-5",
    "title": "Mənbələr",
-   "notes": "",
+   "notes": "EN 10204 sertifikat növlərini, ISO 9001 nəzarət tələblərini, EN 10025 polad markalarını müəyyən edir. Layihə spesifikasiyası birincidir.",
    "layout": "bullets",
    "items": [
     "EN 10204, Yoxlama sənədlərinin növləri",
@@ -1150,21 +1150,21 @@
     "Uyğunsuz materialı ayırın və qeyd edin",
     "Dosyeni işlədikcə hazırlayın"
    ],
-   "notes": "Qaydaları birlikdə oxuyun."
+   "notes": "Hər qaydanı oxuyub öz anbarınızı və sexinizi təsəvvür edin."
   },
   {
    "id": "summary",
    "layout": "statement",
    "title": "Material nəzarəti təhlükəsizliyi və nüfuzu qoruyur",
    "sub": "Düzgün material, düzgün sertifikat, düzgün identifikasiya — həmişə.",
-   "notes": "Kursu yekunlaşdırın və qrupa imtahanı xatırladın."
+   "notes": "Düzgün material, düzgün sertifikat, düzgün identifikasiya — hər dəfə."
   },
   {
    "id": "end",
    "layout": "end",
    "title": "Təşəkkür edirik",
    "sub": "«İmtahan» bölməsini açın və 20 suallıq testi verin. Keçmək üçün 80% lazımdır.",
-   "notes": ""
+   "notes": "«İmtahan» bölməsini açın: 20 sual, keçid üçün 80 % lazımdır."
   }
  ]
 }

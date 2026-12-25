@@ -22,7 +22,7 @@
    "title": "Örtük nəzarətinin əsasları",
    "sub": "Poladda səthin hazırlanmasını, çəkilməsini və hazır örtükləri necə yoxlamaq olar",
    "meta": "QHSE Expert · Kurs QE-CPI-01",
-   "notes": "Qrupu salamlayın. Bu kurs QA/QC mühəndisləri və inspektorlar üçündür; örtük inspektorlarının sertifikatlaşdırma sxemini əvəz etmir."
+   "notes": "Bu kursu müstəqil keçirsiniz. O, qoruyucu örtüyü çılpaq poladdan hazır təbəqəyə qədər necə yoxlamağı göstərir. Hər slaydın altındakı izahı oxuyun.\n\nSonda 20 suallıq imtahan var."
   },
   {
    "id": "objectives",
@@ -35,7 +35,7 @@
     "Tipik örtük qüsurlarını tanımaq və təmirə nəzarət etmək",
     "Yoxlama qeydləri aparmaq və dayanma nöqtələrindən istifadə etmək"
    ],
-   "notes": "Məqsədləri ucadan oxuyun və qrupun nələri artıq bildiyini soruşun."
+   "notes": "Kursdan sonra səth hazırlığını, hava şəraitini, çəkilməni və təbəqə qalınlığını yoxlaya və dayanma nöqtələrini qeyd edə biləcəksiniz."
   },
   {
    "id": "agenda",
@@ -83,21 +83,21 @@
      "30 dəq"
     ]
    ],
-   "notes": "Strukturu izah edin: altı hissə, hər biri biliyin yoxlanması ilə bitir."
+   "notes": "İşin gedişi: niyə örtük, hazırlıq, şərait, çəkmə, qüsurlar və qeydlər."
   },
   {
    "id": "p1",
    "layout": "divider",
    "title": "Hissə 1 — Korroziya və örtük sistemləri",
    "num": "01",
-   "notes": "Hissəni təqdim edin."
+   "notes": "Örtüklər korroziyanı ləngidir. Onlar necə işləyir və işi hansı sənədlər idarə edir."
   },
   {
    "id": "m1",
    "layout": "statement",
    "title": "Örtük çəkildiyi səth və şərait qədər yaxşıdır",
    "sub": "Örtük nasazlıqlarının çoxu boyanın özündən yox, zəif səth hazırlığından və ya yanlış şəraitdən başlayır.",
-   "notes": "Bunu kurs boyu əsas mövzu kimi istifadə edin."
+   "notes": "Boya pis səthi örtəndə problem dağılana qədər gizli qalır. Inspektorun əsas dəyəri çəkmədən əvvəl və çəkmə zamanıdır."
   },
   {
    "id": "c2",
@@ -121,7 +121,7 @@
      "Poladı zəiflədən və zədələyən dəmir oksidləri"
     ]
    ],
-   "notes": "Örtüklər baryer, inhibitor və ya qurban təsiri ilə qoruyur."
+   "notes": "Pas oksigen, rütubət və polad tələb edir. Duzlar onu sürətləndirir. Örtük onları ayrı saxlamağa çalışır."
   },
   {
    "id": "c3",
@@ -145,7 +145,7 @@
      "Qrunt, aralıq və üst qat birlikdə işləyir"
     ]
    ],
-   "notes": "Hər qatın məqsədi var. Çatışmayan qat sistemi zəiflədir."
+   "notes": "Örtük suyun qarşısını ala, pigmentlərlə reaksiyanı ləngidə və ya sinklə polad əvəzinə aşına bilər."
   },
   {
    "id": "t4",
@@ -177,7 +177,7 @@
      "Mühit və xidmət müddəti üçün müəyyən edilir"
     ]
    ],
-   "notes": "Sistemi, qalınlığı və rəngləri layihə və ya örtük istehsalçısı müəyyən edir."
+   "notes": "Hər qatın öz işi var. Birini buraxmaq və ya qalınlığını dəyişmək bütün sistemi zəiflədir."
   },
   {
    "id": "b5",
@@ -190,7 +190,7 @@
     "Səthin hazırlanması üçün ISO 8501, 8502 və 8503",
     "Təbəqə qalınlığı üçün ISO 2808 və ISO 19840"
    ],
-   "notes": "Həmişə spesifikasiyada göstərilən nəşrlərdən istifadə edin. Örtük spesifikasiyası ümumi biliklərdən üstündür."
+   "notes": "ISO 12944 mühitləri təsnif edir və sistem seçməyə kömək edir. Sərt mühit daha çox qoruma tələb edir."
   },
   {
    "id": "c6",
@@ -214,7 +214,7 @@
      "Sahələr, istisnalar, maskalama"
     ]
    ],
-   "notes": "İşdən əvvəl hər məhsulun pasportunu oxuyun."
+   "notes": "Spesifikasiyanı və texniki vərəqləri əldə saxlayın. Spesifikasiya nəyin tələb olunduğunu, vərəq isə konkret materialın necə istifadəsini deyir."
   },
   {
    "id": "b7",
@@ -227,7 +227,7 @@
     "Müştəri və ya üçüncü tərəf: müşahidə edə və ya audit apara bilər",
     "Hamı: şərait və ya səth yanlışdırsa, işi dayandırır"
    ],
-   "notes": "İşin gedişində yoxlayın, yalnız sonda yox."
+   "notes": "Podratçı öz işini yoxlayır, inspektor razılaşdırılmış nöqtələrdə təsdiqləyir, tədarükçü məsləhət verir."
   },
   {
    "id": "check1",
@@ -235,14 +235,14 @@
    "title": "Biliyin yoxlanması — Hissə 1",
    "q": "Örtük nasazlıqlarının çoxu niyə boya çəkilməmişdən əvvəl başlayır?",
    "a": "Çünki zəif səth hazırlığı və ya yanlış şərait yapışmaya mane olur və çirkləri tutub saxlayır.",
-   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+   "notes": "Boya altında olana yapışır. Yağ, duz və ya boş pas üzərində o, polada yox, çirkə yapışır."
   },
   {
    "id": "p2",
    "layout": "divider",
    "title": "Hissə 2 — Səthin hazırlanması",
    "num": "02",
-   "notes": "Hissəni təqdim edin."
+   "notes": "Hazırlıq örtüyə tutum verir. Nəyi yoxlamaq lazımdır."
   },
   {
    "id": "c8",
@@ -266,7 +266,7 @@
      "Çirklənmə şübhəsi olduqda yuyun"
     ]
    ],
-   "notes": "Kəskin kənarlar və sıçrayışlar kimi səth qüsurları örtüyün vaxtından əvvəl pozulmasına səbəb olur."
+   "notes": "Yağ abraziv təmizləmədən əvvəl çıxarılır, yoxsa səthə yayılır. İti kənarlar və qüsurlar da düzəldilir."
   },
   {
    "id": "t9",
@@ -298,7 +298,7 @@
      "Hərtərəfli / çox hərtərəfli əl və ya mexaniki alətlə təmizləmə"
     ]
    ],
-   "notes": "Dərəcəni spesifikasiya göstərir. Səthi ISO 8501-1 foto etalonları ilə müqayisə edin."
+   "notes": "ISO 8501-1 dərəcələri təmizlənmiş poladın təmizliyini təsvir edir. Yaxşı işıqda etalon şəkillərlə müqayisə edin."
   },
   {
    "id": "b10",
@@ -311,7 +311,7 @@
     "D: güclü çuxurlu, paslı səth",
     "Ağır pas dərəcələri yaxşı hazırlığı çətinləşdirir"
    ],
-   "notes": "İlkin səthin pas dərəcəsi hazırlıq dərəcəsi ilə birlikdə qeyd olunur."
+   "notes": "A–D pas dərəcələri poladın təmizləmədən əvvəlki halını göstərir. Dərin çuxurlu polad daha çox diqqət istəyir."
   },
   {
    "id": "c11",
@@ -335,7 +335,7 @@
      "Yüngül paslanmadan əvvəl qrunt çəkin"
     ]
    ],
-   "notes": "Çirkli hava və ya aşındırıcı əks halda yaxşı qumlamanı korlayır."
+   "notes": "Təmiz abraziv və quru, yağsız hava vacibdir. Çirkli hava təmizləmənin çıxardığını geri qaytarır."
   },
   {
    "id": "c12",
@@ -359,7 +359,7 @@
      "Bir neçə yerdə ölçün"
     ]
    ],
-   "notes": "Tələb olunan diapazonu spesifikasiya və ya pasport verir. Boya pasportu ilə yoxlayın."
+   "notes": "Profil boyanın tutunduğu kələ-kötürlükdür. Az olsa qopar, çox olsa zirvələr təbəqəni deşər."
   },
   {
    "id": "b13",
@@ -372,7 +372,7 @@
     "Nəmlik: səth quru və şeh nöqtəsindən yuxarıdır",
     "Nəticəni və sınaq yerini qeyd edin"
    ],
-   "notes": "Örtük altındakı duzlar qabarmaya və təbəqə altında paslanmaya səbəb ola bilər."
+   "notes": "Təmiz görünən səthdə toz və ya görünməyən duz ola bilər. Spesifikasiyaya uyğun yoxlayın."
   },
   {
    "id": "s14",
@@ -396,7 +396,7 @@
      "Müddət daxilində qrunt çəkməyə icazə verin"
     ]
    ],
-   "notes": "Hazırlanmış poladı tez örtmək lazımdır. Yüngül pas və ya toz varsa, buraxmayın."
+   "notes": "Buraxmazdan əvvəl bax, sına və yaz. Astarlamadan sonra sübut örtülür."
   },
   {
    "id": "check2",
@@ -404,14 +404,14 @@
    "title": "Biliyin yoxlanması — Hissə 2",
    "q": "ISO 8501-1-də Sa 2½ nə deməkdir?",
    "a": "Foto etalonlarda göstərildiyi kimi polad səthin çox hərtərəfli qumlama ilə təmizlənməsi.",
-   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+   "notes": "Çox hərtərəfli abraziv təmizləmə: yalnız zəif ləkə izləri qala bilər."
   },
   {
    "id": "p3",
    "layout": "divider",
    "title": "Hissə 3 — Ətraf mühit şəraiti",
    "num": "03",
-   "notes": "Hissəni təqdim edin."
+   "notes": "Hava boyamaq olub-olmayacağını həll edir."
   },
   {
    "id": "c15",
@@ -435,7 +435,7 @@
      "Örtüləcək səthdə ölçülür"
     ]
    ],
-   "notes": "Başlamazdan əvvəl, çəkilmə zamanı və şərait dəyişdikcə ölçün."
+   "notes": "Hava temperaturunu, rütubəti və polad temperaturunu ofisdə yox, iş yerində ölçün."
   },
   {
    "id": "s16",
@@ -459,7 +459,7 @@
      "Ehtiyat kifayətdirsə davam edin"
     ]
    ],
-   "notes": "Başqa cür razılaşdırılmayıbsa, polad temperaturu ISO 8502-4 tövsiyəsinə görə şeh nöqtəsindən ən azı 3 °C yüksək olmalıdır."
+   "notes": "Şeh nöqtəsi suyun kondensasiya temperaturudur. Polad temperaturunu onunla müqayisə edin."
   },
   {
    "id": "b17",
@@ -472,7 +472,7 @@
     "Səhər və ya kölgədə polad havadan soyuq ola bilər",
     "Hisslərə etibar etməyin; cihazlardan istifadə edin"
    ],
-   "notes": "Bəzi nəmə davamlı boyaların pasportunda fərqli hədlər göstərilir."
+   "notes": "Su təbəqəsi görünməyə bilər. Üstündən boya rütubəti içəridə saxlayır."
   },
   {
    "id": "c18",
@@ -496,7 +496,7 @@
      "Yavaş bərkimə; minimum temperaturu yoxlayın"
     ]
    ],
-   "notes": "Pasportun hədlərinə əməl edin. Qiymətləri yaddan verməyin."
+   "notes": "Külək, günəş və yağış da təsir edir. Şərait gün ərzində dəyişir — yenidən ölçün."
   },
   {
    "id": "t19",
@@ -540,7 +540,7 @@
      ""
     ]
    ],
-   "notes": "Gündəlik yoxlama hesabatında doldurun. Kalibrlənmiş cihazlar tələb olunur."
+   "notes": "Formadakı dəyərlər vaxtla real ölçmələrdən yazılır. Boş və ya köçürülmüş sütun heç nəyi sübut etmir."
   },
   {
    "id": "b20",
@@ -553,7 +553,7 @@
     "Bütün cihazlar kalibrlənib və ya verifikasiya olunub",
     "Cihaz identifikatorlarını və kalibrləmə tarixlərini qeyd edin"
    ],
-   "notes": "Cihazın dəqiqliyi ehtiyata təsir edir."
+   "notes": "Yoxlanmış cihazlardan istifadə edin və oxumazdan əvvəl sabitləşməsini gözləyin."
   },
   {
    "id": "b21",
@@ -566,7 +566,7 @@
     "Çəkilmə və yoxlama üçün təhlükəsiz giriş və işıqlandırma",
     "Tələb olunduqda iş icazəsi və qaz sınaqları"
    ],
-   "notes": "Qapalı məkan və odlu iş kurslarına əlaqə."
+   "notes": "Çənlər və qapalı otaqlar insanlar və bərkimə üçün ventilyasiya tələb edir. Həlledici buxarı partlaya və boğa bilər; icazə qaydalarına əməl edin."
   },
   {
    "id": "check3",
@@ -574,14 +574,14 @@
    "title": "Biliyin yoxlanması — Hissə 3",
    "q": "Başqa cür razılaşdırılmayıbsa, boyamadan əvvəl polad temperaturu şeh nöqtəsindən nə qədər yuxarı olmalıdır?",
    "a": "ISO 8502-4 tövsiyəsində olduğu kimi şeh nöqtəsindən ən azı 3 °C yuxarı.",
-   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+   "notes": "Adi qayda: spesifikasiya başqa cür demirsə, şeh nöqtəsindən ən azı 3 °C yuxarı."
   },
   {
    "id": "p4",
    "layout": "divider",
    "title": "Hissə 4 — Çəkilmə və təbəqə qalınlığı",
    "num": "04",
-   "notes": "Hissəni təqdim edin."
+   "notes": "İndi boya çəkilir."
   },
   {
    "id": "s22",
@@ -605,7 +605,7 @@
      "Hazırlıq və mühit yoxlamalarından keçmək"
     ]
    ],
-   "notes": "Nisbət və vaxtlar üçün boya pasportuna əməl edin. Partiya nömrələrini qeyd edin."
+   "notes": "Materialı, partiyanı və tarixi yoxlayın, təlimata görə qarışdırın və ilk zolaqdan əvvəl avadanlığı yoxlayın."
   },
   {
    "id": "c23",
@@ -629,7 +629,7 @@
      "Yaxşı görünüş; daha çox artıq səpilmə"
     ]
    ],
-   "notes": "Spesifikasiya və ya pasport bəzi qatlar üçün üsulları məhdudlaşdıra bilər."
+   "notes": "Üsul qalınlıq və örtməyə təsir edir. Kənar və tikişlər çox vaxt fırça ilə əlavə zolaq tələb edir."
   },
   {
    "id": "b24",
@@ -642,7 +642,7 @@
     "İcazə verilən miqdardan çox durulaşdırmayın",
     "Qarışdırma qeydləri aparın: partiya, vaxt, durulaşdırıcı"
    ],
-   "notes": "Yanlış qarışdırma yumşaq, yapışqan və ya kövrək təbəqələrin səbəbidir."
+   "notes": "İkikomponentli boyalar qarışanda reaksiyaya başlayır. Yaşama müddətindən sonra durulaşdırmaq kömək etmir."
   },
   {
    "id": "c25",
@@ -666,7 +666,7 @@
      "Yalnız çəkilmə zamanı maye örtüklər üçün"
     ]
    ],
-   "notes": "WFT sonradan əlavə qat çəkmədən quru təbəqə tələbinə çatmağa kömək edir."
+   "notes": "Yaş təbəqənin qalınlığı hələ düzəltmək mümkün olanda ölçülür. Quru qalınlıqla quru qalıq vasitəsilə bağlıdır."
   },
   {
    "id": "c26",
@@ -690,7 +690,7 @@
      "Səth boyu və müxtəlif sahələrdə çoxlu ölçmə"
     ]
    ],
-   "notes": "ISO 19840 qumlanmış kələ-kötür səthlərdə quru təbəqələrin ölçülməsini və qəbul meyarlarını verir."
+   "notes": "Qəbul nəticəsi quru təbəqənin qalınlığıdır. Kalibrlənmiş cihazla metodikaya uyğun ölçün."
   },
   {
    "id": "b27",
@@ -703,7 +703,7 @@
     "Spesifikasiya ilə müqayisə edin; verilmiş qəbul qaydasını tətbiq edin",
     "Göstəriciləri yerləri və cihaz ID ilə qeyd edin"
    ],
-   "notes": "Qəbul qaydası, məsələn minimumdan aşağı göstəricilərin payı, yaddan yox, spesifikasiyadan götürülür."
+   "notes": "Tələb olunan yerlərdə kifayət qədər ölçün. Bir yaxşı ölçü bütün sahəni göstərmir."
   },
   {
    "id": "s28",
@@ -727,7 +727,7 @@
      "Növbəti qatdan əvvəl hər qatı yoxlayın"
     ]
    ],
-   "notes": "İntervaldan kənar üstündən çəkmə yapışma problemlərinə səbəb ola bilər."
+   "notes": "Çox tez üstdən çəksəniz həlledici içəridə qalır, çox gec çəksəniz növbəti qat yapışmaya bilər."
   },
   {
    "id": "check4",
@@ -735,14 +735,14 @@
    "title": "Biliyin yoxlanması — Hissə 4",
    "q": "Çəkilmə zamanı yaş təbəqə qalınlığı niyə ölçülür?",
    "a": "Boya hələ yaş və düzəldilə biləndə qalınlığı idarə etmək, tələb olunan quru təbəqəyə nail olmaq üçün.",
-   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+   "notes": "Nazik yaş təbəqəni dərhal tamamlamaq olar. Qurumuş qüsur isə əlavə dövr deməkdir."
   },
   {
    "id": "p5",
    "layout": "divider",
    "title": "Hissə 5 — Qüsurlar, təmir və sinklənmə",
    "num": "05",
-   "notes": "Hissəni təqdim edin."
+   "notes": "Qüsurları tanımaq və isti sinkləmə daxil olmaqla təmir."
   },
   {
    "id": "c29",
@@ -766,7 +766,7 @@
      "Nəmlik, duz və ya çirklənmə"
     ]
    ],
-   "notes": "Qüsur növünü, yerini və ölçüsünü sənədləşdirin."
+   "notes": "Hər qüsurun çiləmə, özlülük və ya şəraitlə bağlı ehtimal səbəbi var. Yeri ilə yazın."
   },
   {
    "id": "c30",
@@ -790,7 +790,7 @@
      "Zəif yapışma və ya çirklənmə"
     ]
    ],
-   "notes": "Düzəltmək və təkrarın qarşısını almaq üçün səbəbi anlayın."
+   "notes": "Çatlar, tozlanan təbəqə və boş qalmış yerlərin səbəbləri fərqlidir. Fasiləsizlik pozuntuları uyğun detektorla tapılır."
   },
   {
    "id": "b31",
@@ -803,7 +803,7 @@
     "Yoxlama zamanı bu sahələri əvvəlcə yoxlayın",
     "Zolaq qatının çəkilməsini qeyd edin"
    ],
-   "notes": "Örtük nasazlığı çox vaxt kənar və qaynaqlardan başlayır."
+   "notes": "Boya iti kənarlardan çəkilir. Zolaqlama və hamarlanmış tikiş bərabər təbəqə verir."
   },
   {
    "id": "s32",
@@ -827,7 +827,7 @@
      "Baxın, DFT ölçün və qeyd edin"
     ]
    ],
-   "notes": "Təmir prosedurunu iş başlamazdan əvvəl təsdiq edin."
+   "notes": "Təmir ilkin işin məntiqini izləyir: zədəni çıxar, hazırla, çək və yoxla."
   },
   {
    "id": "c33",
@@ -851,7 +851,7 @@
      "Sınaq yerləri təmir edilib qeyd olunmalıdır"
     ]
    ],
-   "notes": "Tezlik və qəbul qiymətləri spesifikasiyadan götürülür."
+   "notes": "Yapışma sınağı təbəqəni zədələyə bilər: harada və nə qədər olacağını razılaşdırıb sonra təmir edin."
   },
   {
    "id": "c34",
@@ -875,7 +875,7 @@
      "Zədələnmiş yerləri göstərildiyi kimi təmir edin"
     ]
    ],
-   "notes": "Təhlükə və qüsurlardan qaçmaq üçün sinklənmədən əvvəl hava və drenaj dəlikləri kimi konstruktiv detalları yoxlayın."
+   "notes": "Sinkləmə ISO 1461 üzrə görünüş və sink qalınlığına görə yoxlanılır."
   },
   {
    "id": "b35",
@@ -888,7 +888,7 @@
     "Qruntun uyğunluğunu yoxlayın",
     "Hazırlıq və qalınlığı qeyd edin"
    ],
-   "notes": "Sinklənmiş poladın yanlış hazırlığı soyulmaya səbəb olur."
+   "notes": "Təzə sink hamardır; boya yapışmaq üçün ayrıca hazırlıq lazımdır."
   },
   {
    "id": "check5",
@@ -896,14 +896,14 @@
    "title": "Biliyin yoxlanması — Hissə 5",
    "q": "Kənar və qaynaqlara niyə zolaq qatı çəkilir?",
    "a": "Çünki boya kənarlarda nazik çəkilir, əlavə qat nasazlığın tez-tez başladığı yerdə tələb olunan qalınlığı verir.",
-   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+   "notes": "Kənarlarda korroziya tez başlayır, çünki təbəqə orada ən nazikdir."
   },
   {
    "id": "p6",
    "layout": "divider",
    "title": "Hissə 6 — Qeydlər, dayanma nöqtələri və qəbul",
    "num": "06",
-   "notes": "Hissəni təqdim edin."
+   "notes": "Qeydlər və dayanma nöqtələri yaxşı işi sübuta çevirir."
   },
   {
    "id": "t36",
@@ -935,7 +935,7 @@
      "Ümumi DFT, görünüş, tələb olunduqda yapışma sınaqları"
     ]
    ],
-   "notes": "Dayanma nöqtələri ITP-də razılaşdırılır. İmzalı buraxılışsız növbəti addıma icazə verməyin."
+   "notes": "Dayanma nöqtəsi yoxlanılana qədər işi saxlayır. Örtülən mərhələni yoxlamaq olmur."
   },
   {
    "id": "b37",
@@ -948,7 +948,7 @@
     "Boya məhsulları, partiya nömrələri, qarışdırma qeydləri",
     "DFT göstəriciləri, qüsurlar, təmir və imzalar"
    ],
-   "notes": "Tam hesabat günü bərpa etməyə imkan verir."
+   "notes": "Gündəlik hesabat şəraiti, materialları və nəticələri yer və vaxtla bağlayır."
   },
   {
    "id": "c38",
@@ -972,7 +972,7 @@
      "Hesabat və sertifikatlar tamdır"
     ]
    ],
-   "notes": "Qəbul meyarları layihə spesifikasiyası və standartlardan götürülür."
+   "notes": "Qəbul meyarları şəxsi zövqdən yox, spesifikasiyadan gəlir."
   },
   {
    "id": "b39",
@@ -985,7 +985,7 @@
     "DFT göstəricilərini yalnız asan yerlərdə götürmək",
     "Partiya nömrələri və qarışdırma qeydlərinin olmaması"
    ],
-   "notes": ""
+   "notes": "Bu səhvlərin hamısı sübutu məhv edir. Qeydləri iş zamanı doldurun."
   },
   {
    "id": "t40",
@@ -1021,7 +1021,7 @@
      "Yekun qəbul"
     ]
    ],
-   "notes": "Müştəriyə tam paket təhvil verin."
+   "notes": "Yekun dosye sifarişçiyə hər qatın yoxlandığını göstərir."
   },
   {
    "id": "c41",
@@ -1045,14 +1045,14 @@
      "Aşındırıcı, boya və cındırlar tələb olunduğu kimi idarə olunur"
     ]
    ],
-   "notes": "İş icazəsini tətbiq edin və hər məhsul üçün təhlükəsizlik pasportlarından istifadə edin."
+   "notes": "Boyama işlərində real təhlükə var: buxar, toz, səs, hündürlük. Təhlükəsizlik işin hissəsidir."
   },
   {
    "id": "m42",
    "layout": "statement",
    "title": "Davamlı örtük hazırlıq, şərait, çəkilmə və dürüst qeydlərin nəticəsidir",
    "sub": "Hər mərhələdə yoxlayın, təxmin yox, ölçün və yalnız tələb yerinə yetirildikdə buraxın.",
-   "notes": "Kursu yekunlaşdırın."
+   "notes": "Təxmin etməyin, ölçün və hər mərhələni şüurlu buraxın."
   },
   {
    "id": "check6",
@@ -1060,12 +1060,12 @@
    "title": "Biliyin yoxlanması — Hissə 6",
    "q": "Quru təbəqə qalınlığı üzrə qəbul meyarlarını kim müəyyən edir?",
    "a": "Layihə spesifikasiyası və onun istinad etdiyi standartlar, inspektorun mühakiməsi yox.",
-   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+   "notes": "Layihə spesifikasiyası materialın texniki vərəqi ilə birlikdə."
   },
   {
    "id": "deep-1",
    "title": "Örtüklər niyə tez sıradan çıxır",
-   "notes": "",
+   "notes": "Çirklənmə, rütubət, səhv qalınlıq və səhv vaxt erkən nasazlıqların çoxunun səbəbidir.",
    "layout": "cards",
    "cards": [
     [
@@ -1089,7 +1089,7 @@
   {
    "id": "deep-2",
    "title": "Praktiki hal 1: qaynaqlarda pas (tədris)",
-   "notes": "",
+   "notes": "Boyanın altında qalan sıçrantı və iti tikişlər pas ocağına çevrilir. Təmizləyin və zolaqlayın.",
    "layout": "table",
    "head": [
     "Bənd",
@@ -1117,7 +1117,7 @@
   {
    "id": "deep-3",
    "title": "Praktiki hal 2: yumşaq təbəqə (tədris)",
-   "notes": "",
+   "notes": "Səhv nisbətdə boya tam bərkimir. Çıxarıb yenidən çəkin; vaxt kömək etməz.",
    "layout": "table",
    "head": [
     "Bənd",
@@ -1145,7 +1145,7 @@
   {
    "id": "deep-4",
    "title": "Gündəlik boya qeydi nümunəsi",
-   "notes": "",
+   "notes": "Qeyddə səth, şərait, material və qalınlıq birlikdədir.",
    "layout": "table",
    "head": [
     "Sahə",
@@ -1177,7 +1177,7 @@
   {
    "id": "deep-5",
    "title": "Mənbələr",
-   "notes": "",
+   "notes": "Sadalanan ISO standartları hazırlıq, profil və sistemləri əhatə edir. Hansının tətbiq olunacağını müqavilə deyir.",
    "layout": "bullets",
    "items": [
     "ISO 8501 və ISO 8502, Səthin hazırlanması",
@@ -1202,21 +1202,21 @@
     "Buraxılana qədər dayanma nöqtələrində dayanın",
     "Hər şeyi partiya nömrələri və yerlərlə qeyd edin"
    ],
-   "notes": "Qaydaları birlikdə oxuyun."
+   "notes": "Hər qaydanı oxuyub sahənizdəki təcrübə ilə müqayisə edin."
   },
   {
    "id": "summary",
    "layout": "statement",
    "title": "Örtük keyfiyyəti hər addımda yaradılır",
    "sub": "Yaxşı hazırlayın, düzgün şəraitdə çəkin, ölçün və qeyd edin, örtük uzun müddət xidmət edəcək.",
-   "notes": "Kursu yekunlaşdırın və qrupa imtahanı xatırladın."
+   "notes": "Yaxşı hazırlayın, düzgün şəraitdə çəkin, ölçün və yazın."
   },
   {
    "id": "end",
    "layout": "end",
    "title": "Təşəkkür edirik",
    "sub": "«İmtahan» bölməsini açın və 20 suallıq testi verin. Keçmək üçün 80% lazımdır.",
-   "notes": ""
+   "notes": "«İmtahan» bölməsini açın: 20 sual, keçid üçün 80 % lazımdır."
   }
  ]
 }

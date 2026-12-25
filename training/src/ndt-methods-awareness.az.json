@@ -22,7 +22,7 @@
    "title": "QA/QC üçün DOS üsulları",
    "sub": "Vizual, kapilyar, maqnit-toz, ultrasəs və radioqrafik nəzarət necə işləyir və onları necə idarə etmək olar",
    "meta": "QHSE Expert · Kurs QE-NDT-01",
-   "notes": "Qrupu salamlayın. Bu kurs DOS-u sifariş edən, müşahidə edən və təhlil edən QA/QC mühəndisləri və inspektorlar üçündür, DOS operatorlarının sertifikatlaşdırılması deyil."
+   "notes": "Bu kursu müstəqil keçirsiniz. O, əsas dağıdıcı olmayan yoxlama üsullarını izah edir ki, onları düzgün sifariş edəsiniz və hesabatları tənqidi oxuyasınız. Hər slaydın altındakı izahı oxuyun.\n\nKurs DOY aparmaq hüququ vermir. Sonda 20 suallıq imtahan var."
   },
   {
    "id": "objectives",
@@ -35,7 +35,7 @@
     "DOS-u ITP-də göstərmək və DOS hesabatlarını təhlil etmək",
     "Hər üsul üçün əsas təhlükəsizlik məqamlarını tanımaq"
    ],
-   "notes": "Məqsədləri ucadan oxuyun və qrupun nələri artıq bildiyini soruşun."
+   "notes": "Kursdan sonra uyğun üsul seçə, heyət və proseduru yoxlaya və hesabatı nəzərdən keçirə biləcəksiniz."
   },
   {
    "id": "agenda",
@@ -83,21 +83,21 @@
      "30 dəq"
     ]
    ],
-   "notes": "Strukturu izah edin: altı hissə, hər biri biliyin yoxlanması ilə bitir."
+   "notes": "Əsaslar, sonra vizual və kapilyar, maqnit hissəcikləri, ultrasəs və rentgen yoxlaması və onların idarəsi."
   },
   {
    "id": "p1",
    "layout": "divider",
    "title": "Hissə 1 — Təyinat, heyət və standartlar",
    "num": "01",
-   "notes": "Hissəni təqdim edin."
+   "notes": "DOY nə edə bilər və kim apara bilər."
   },
   {
    "id": "m1",
    "layout": "statement",
    "title": "Dağıdıcı olmayan sınaq detalı zədələmədən qüsurları tapır",
    "sub": "DOS üsulları qaynaq tikişlərini, tökmələri və materialları elə yoxlayır ki, detallardan sonradan da istifadə etmək olsun.",
-   "notes": "Nümunənin sındığı dartılma və ya əyilmə kimi dağıdıcı sınaqlarla müqayisə edin."
+   "notes": "Detal yoxlanılır və yararlı qalır. Nəticə üsul, insan və şərait qədər etibarlıdır."
   },
   {
    "id": "c2",
@@ -121,7 +121,7 @@
      "Qaynaqçıları və prosedurları sübutla yoxlamaq"
     ]
    ],
-   "notes": "DOS verifikasiya alətidir. O, yaxşı proses nəzarətini əvəz etmir."
+   "notes": "Sexdə tapılan qüsur ucuz təmir olunur; istismarda eynisi nasazlığa apara bilər."
   },
   {
    "id": "t3",
@@ -157,7 +157,7 @@
      "Səth qüsurlarını, qalınlığı, keçiriciliyi"
     ]
    ],
-   "notes": "Başqa üsullar da var, məsələn faza şəbəkəsi və TOFD. Bu kurs əsas beş üsula yönəlib."
+   "notes": "Hər üsul öz şeyini tapır. Heç biri hər şeyi tapmır."
   },
   {
    "id": "b4",
@@ -170,7 +170,7 @@
     "Həcmli üsullar daxili ərimə çatışmazlığını, şlakı və məsamələri tapır",
     "Bir çox işdə birləşmədən istifadə olunur"
    ],
-   "notes": "Seçim qüsur növündən, materialdan, həndəsədən və spesifikasiyadan asılıdır."
+   "notes": "Səth üsulları səthə çıxan və ya yaxın qüsurları, həcm üsulları isə içini axtarır."
   },
   {
    "id": "c5",
@@ -194,7 +194,7 @@
      "Prosedurlar işləyir və rəhbərlik edir"
     ]
    ],
-   "notes": "İşəgötürənlərin və müştərilərin yazılı təcrübələri də ola bilər. Müqavilənin hansı sxemi tələb etdiyini yoxlayın."
+   "notes": "ISO 9712 sertifikatlaşdırma səviyyələrini təsvir edir. 1-ci səviyyə təlimatla işləyir, 2-ci yerinə yetirir və şərh edir, 3-cü texniki məsuliyyət daşıyır."
   },
   {
    "id": "t6",
@@ -230,7 +230,7 @@
      "Qüsurlar üçün keyfiyyət səviyyələri"
     ]
    ],
-   "notes": "Həmişə spesifikasiyada göstərilən nəşrlərdən istifadə edin. Qəbul meyarları standart, norma və ya müqavilədən götürülür."
+   "notes": "Standartlar üsulun ümumi qaydalarını və qəbul səviyyələrini verir. Hansının tətbiq olunacağını spesifikasiya deyir."
   },
   {
    "id": "b7",
@@ -243,7 +243,7 @@
     "Hesabatı qəbul meyarları ilə tutuşdurmaq",
     "NCR vermək, təmir və təkrar nəzarətə nəzarət etmək"
    ],
-   "notes": "Sınağı başqası aparsa da, QC mühəndisi qəbul qərarına cavabdehdir."
+   "notes": "QA/QC lazım olan yoxlamanı sifariş edir, kvalifikasiya və nəticəni yoxlayır. Defektoskopçunun nəticəsini yenidən yazmır."
   },
   {
    "id": "check1",
@@ -251,14 +251,14 @@
    "title": "Biliyin yoxlanması — Hissə 1",
    "q": "Hansı DOS üsulları həcmlidir?",
    "a": "Daxili qüsurları tapan ultrasəs (UT) və radioqrafik (RT) nəzarət.",
-   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+   "notes": "Ultrasəs və rentgen yoxlaması."
   },
   {
    "id": "p2",
    "layout": "divider",
    "title": "Hissə 2 — Vizual və kapilyar nəzarət",
    "num": "02",
-   "notes": "Hissəni təqdim edin."
+   "notes": "Ən sadə üsullardan başlayırıq."
   },
   {
    "id": "c8",
@@ -282,7 +282,7 @@
      "Ərimə qaynağı üçün ISO 17637"
     ]
    ],
-   "notes": "VT ən ucuz və ən vacib üsuldur. Hər hansı digər DOS-dan əvvəl aparın."
+   "notes": "Vizual yoxlama qaynaqdan əvvəl, qaynaq zamanı və sonra aparılır. Qaynaqdan əvvəl birləşməyə baxmaq çox qüsurun qarşısını alır."
   },
   {
    "id": "b9",
@@ -295,7 +295,7 @@
     "Giriş məhdud olduqda güzgü və ya kameradan istifadə edin",
     "Qüsurları gizlədən örtüksüz təmiz səth"
    ],
-   "notes": "Mənbə: ISO 17637:2016 sınaq şərtləri. Təfərrüat üçün qaynağın vizual yoxlanması kursuna baxın."
+   "notes": "Gözün nə tapacağını yaxşı işıq, qısa məsafə və uyğun bucaq həll edir."
   },
   {
    "id": "c10",
@@ -319,7 +319,7 @@
      "Daxili qüsurları tapa bilmir; səth təmiz və açıq olmalıdır"
     ]
    ],
-   "notes": "PT MT-nin tətbiq oluna bilmədiyi paslanmayan polad və alüminiumda geniş istifadə olunur."
+   "notes": "Maye açıq qüsurlara nüfuz edir və developer onu çıxarır. Çox məsaməsiz materiallarda işləyir."
   },
   {
    "id": "s11",
@@ -343,7 +343,7 @@
      "Aşkarlayıcı çəkin, gözləyin və yoxlayın"
     ]
    ],
-   "notes": "Gözləmə və aşkarlanma vaxtları üçün prosedura və məhsulun texniki pasportuna əməl edin."
+   "notes": "Hər addım nəticəyə təsir edir: təmizləmə, saxlama, artığın silinməsi, aşkarlama və baxış."
   },
   {
    "id": "b12",
@@ -356,7 +356,7 @@
     "Rəngli kontrast penetrant ağ işıqda görünür",
     "Göstəriciləri itməmiş işarələyin və qeyd edin"
    ],
-   "notes": "Foto və eskizlərlə qeyd edin, yerini və ölçüsünü bildirin."
+   "notes": "Xətt çata bənzər qüsuru, dairəvi ləkə məsaməni göstərir."
   },
   {
    "id": "c13",
@@ -380,7 +380,7 @@
      "Zəif göstəricilər qaçırılır"
     ]
    ],
-   "notes": "Məlum qüsurlu nümunədə sınaq prosesi yoxlaya bilər."
+   "notes": "Güclü silmə penetrantı qüsurdan çıxarır; çirk isə daxil olmağa mane olur."
   },
   {
    "id": "b14",
@@ -393,7 +393,7 @@
     "Gözləri və dərini UV-A şüalanmasından qoruyun",
     "Hər məhsulun təhlükəsizlik pasportunu oxuyun"
    ],
-   "notes": "Təhlükəli maddələr kursuna əlaqə."
+   "notes": "Kimyəvi maddələrlə əlcək, ventilyasiya və təhlükəsiz utilizasiya."
   },
   {
    "id": "check2",
@@ -401,14 +401,14 @@
    "title": "Biliyin yoxlanması — Hissə 2",
    "q": "PT hansı qüsurları aşkarlaya bilər?",
    "a": "Çat və açıq məsamələr kimi səthə çıxan qüsurları. Daxili qüsurları tapa bilmir.",
-   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+   "notes": "Yalnız səthə açıq qüsurlar."
   },
   {
    "id": "p3",
    "layout": "divider",
    "title": "Hissə 3 — Maqnit-toz nəzarəti",
    "num": "03",
-   "notes": "Hissəni təqdim edin."
+   "notes": "Maqnit hissəcikləri üsulu ferromaqnit polad üçün sürətlidir."
   },
   {
    "id": "c15",
@@ -432,7 +432,7 @@
      "Görünən xətt qüsuru göstərir"
     ]
    ],
-   "notes": "MT yalnız karbonlu və aşağı legirli poladlar kimi ferromaqnit materiallarda işləyir."
+   "notes": "Qüsur maqnit sahəsini kəsir; dəmir hissəcikləri orada toplanıb onu göstərir."
   },
   {
    "id": "b16",
@@ -445,7 +445,7 @@
     "Konstruksiyaların istismar zamanı yoxlanması",
     "Austenit paslanmayan polad və alüminium üçün deyil"
    ],
-   "notes": "ISO 17638 qaynaqların MT-ni əhatə edir. Qəbul səviyyələri ayrıca standartda verilir."
+   "notes": "Karbonlu poladın tikişlərində və təmizlənmiş sahələrdə adidir."
   },
   {
    "id": "c17",
@@ -469,7 +469,7 @@
      "Boş detalın içindəki çubuqdan cərəyan"
     ]
    ],
-   "notes": "Boyunduruqlar konstruksiya işlərində ən geniş yayılmışdır və qövs yanıqlarının qarşısını alır."
+   "notes": "Sahədə adətən boyunduruq istifadə olunur. Elektrod kontaktları yanıq izi qoya bilər."
   },
   {
    "id": "b18",
@@ -482,7 +482,7 @@
     "Sahə gücünü uyğun üsulla yoxlayın",
     "Səth və işıq şərtlərinə uyğun hissəciklərdən istifadə edin"
    ],
-   "notes": "Prosedurda göstərildiyi kimi etalon nümunə və ya sahə göstəricisini tətbiq edin."
+   "notes": "Sahə boyunca olan çat qaçırıla bilər, ona görə iki istiqamətdə maqnitləşdirin."
   },
   {
    "id": "s19",
@@ -506,7 +506,7 @@
      "Sahə qoşulu ikən baxın, sonra digər istiqamətdə təkrarlayın"
     ]
    ],
-   "notes": "Spesifikasiya və ya sonrakı proseslər tələb edirsə, sonra demaqnitləyin."
+   "notes": "Təmizlə, maqnitləşdir, hissəcik tət, metodikaya görə bax və lazım olsa maqnitsizləşdir."
   },
   {
    "id": "c20",
@@ -530,7 +530,7 @@
      "Kənarlar, həndəsə, maqnit yazısı"
     ]
    ],
-   "notes": "Aidiyyatsız göstəricilər yoxlanmalı və izah edilməlidir. Əmin deyilsinizsə, təkrar yoxlayın."
+   "notes": "Hər indikasiya qüsur deyil: kəsik dəyişikliyində də hissəcik toplanır."
   },
   {
    "id": "b21",
@@ -543,7 +543,7 @@
     "Suspenziyalarda kimyəvi maddələr",
     "Kardiostimulyatorlu insanlar güclü sahələrdən uzaq durmalıdır"
    ],
-   "notes": "Avadanlıq təlimatına və meydança təhlükəsizlik qaydalarına əməl edin."
+   "notes": "Elektrik, isti kontakt nöqtələri və ultrabənövşəyi işıqla ehtiyatlı olun."
   },
   {
    "id": "check3",
@@ -551,14 +551,14 @@
    "title": "Biliyin yoxlanması — Hissə 3",
    "q": "MT austenit paslanmayan poladda niyə istifadə oluna bilməz?",
    "a": "Çünki o ferromaqnit deyil və səpilmə sahəsi yaratmaq üçün maqnitlənə bilmir.",
-   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+   "notes": "Austenitli paslanmayan polad maqnit deyil."
   },
   {
    "id": "p4",
    "layout": "divider",
    "title": "Hissə 4 — Ultrasəs nəzarəti",
    "num": "04",
-   "notes": "Hissəni təqdim edin."
+   "notes": "Ultrasəs səslə içəriyə baxır."
   },
   {
    "id": "c22",
@@ -582,7 +582,7 @@
      "Operator yerini və ölçüsünü qiymətləndirir"
     ]
    ],
-   "notes": "UT həcmli üsuldur. Ərimə çatışmazlığı və çat kimi müstəvi qüsurlar üçün çox yaxşıdır."
+   "notes": "Zond impuls göndərir; sərhəd və qüsurlardan qayıdan əks-səda onların yerini göstərir."
   },
   {
    "id": "b23",
@@ -595,7 +595,7 @@
     "Qaynaqlar üçün bucaqlı, vərəqlər üçün düz zondlar",
     "Bütün qaynaq həcmini əhatə edən skan planı"
    ],
-   "notes": "Kalibrləmə qeydləri sübutun bir hissəsidir."
+   "notes": "Kalibrləmə nümunələrində sazlama məsafə və ölçünü mənalı edir."
   },
   {
    "id": "c24",
@@ -619,7 +619,7 @@
      "Hamar, təmiz, boş kirsiz və boyasız"
     ]
    ],
-   "notes": "Səthin vəziyyəti nəticəyə təsir edir. Skan sahəsini tələb olunduğu kimi hazırlayın."
+   "notes": "Düz zond vərəqin dərinliyinə baxır, maili zond tikişə yandan çatır."
   },
   {
    "id": "b25",
@@ -632,7 +632,7 @@
     "Çox nazik və ya iridənəli materiallar üçün az uyğundur",
     "Sistemlə qeydə alınmasa, daimi şəkil vermir"
    ],
-   "notes": "Avtomatlaşdırılmış və ya faza şəbəkəli UT qeydə alınmış məlumat verə bilər."
+   "notes": "Qarışmama kimi müstəvi qüsurlar üçün yaxşıdır, amma operatordan və səthdən çox asılıdır."
   },
   {
    "id": "s26",
@@ -656,7 +656,7 @@
      "Göstəriciləri yerləşdirin, ölçün və təsnif edin; hesabat verin"
     ]
    ],
-   "notes": "ISO 17640 texnikanı verir. Qəbul səviyyələri ayrıca göstərilir."
+   "notes": "Nişanla, sazla, bütün zonanı skan et, qiymətləndir və hesabat yaz."
   },
   {
    "id": "c27",
@@ -680,7 +680,7 @@
      "Qaynağın bəzi hissələri skan edilməyib"
     ]
    ],
-   "notes": "QC təhlilçisi skan planını və kalibrləmə qeydlərini yoxlamalıdır."
+   "notes": "Tikişin forması qüsura oxşar əks-səda verir. Təcrübəli operator onları ayırır."
   },
   {
    "id": "b28",
@@ -693,7 +693,7 @@
     "Göstəricilər: yer, uzunluq, amplitud, qiymətləndirmə",
     "Operatorun adı, səviyyəsi, tarix və nəticə"
    ],
-   "notes": "Göstəricilərin aydın xəritəsi təmir və təkrar sınağa imkan verir."
+   "notes": "Hesabat nəyin, necə yoxlandığını, nəyin əlçatmaz olduğunu və nəyin tapıldığını deməlidir."
   },
   {
    "id": "check4",
@@ -701,14 +701,14 @@
    "title": "Biliyin yoxlanması — Hissə 4",
    "q": "UT ərimə çatışmazlığını tapmaq üçün niyə yaxşıdır?",
    "a": "Səs qaynağın içindəki müstəvi qüsurlardan əks olunur, ona görə də detalı zədələmədən onları yerləşdirmək və ölçmək olar.",
-   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+   "notes": "Müstəvi qarışmamış səth uyğun bucaqda səsi güclü əks etdirir."
   },
   {
    "id": "p5",
    "layout": "divider",
    "title": "Hissə 5 — Radioqrafik nəzarət və təhlükəsizlik",
    "num": "05",
-   "notes": "Hissəni təqdim edin."
+   "notes": "Radioqrafiya şəkil verir, amma ciddi təhlükəsizlik tələb edir."
   },
   {
    "id": "c29",
@@ -732,7 +732,7 @@
      "Daha tünd və ya açıq sahələr qüsurları göstərir"
     ]
    ],
-   "notes": "RT qaynağın daxili hissəsinin daimi təsvirini verir."
+   "notes": "Şüa detaldan keçir; qalınlıq fərqləri açıq və tünd sahə kimi görünür."
   },
   {
    "id": "b30",
@@ -745,7 +745,7 @@
     "Dəyirmi qüsurlara yaxşı həcmli həssaslıq",
     "Şüa ilə üst-üstə düşməyən müstəvi qüsurlara az həssasdır"
    ],
-   "notes": "UT və RT bir-birini tamamlayır: qüsur növünə və birləşməyə görə seçin."
+   "notes": "Məsamə və şlak kimi həcmi qüsurları yaxşı göstərir. Şüaya eninə yastı çat qaçırıla bilər."
   },
   {
    "id": "c31",
@@ -769,7 +769,7 @@
      "Markerlər qaynağı, mövqeyi və tarixi göstərir"
     ]
    ],
-   "notes": "Şərhdən əvvəl IQI-nin görünməsini və plyonka keyfiyyətini yoxlayın."
+   "notes": "Keyfiyyət indikatoru kiçik detalların göründüyünü göstərir. Lazım keyfiyyət yoxdursa, tikişi qiymətləndirməyin."
   },
   {
    "id": "b32",
@@ -782,7 +782,7 @@
     "Nəzarət olunan zona yaradın və işarələyin; insanları buraxmayın",
     "Tənzimləyicinin qaydalarına və şirkətin radiasiya prosedurına əməl edin"
    ],
-   "notes": "Doza rəqəmlərini yaddan verməyin. Doza hədləri və prosedurlar milli tənzimləyici tərəfindən müəyyən edilir."
+   "notes": "Şüalanma görünmür və hiss olunmur. Yalnız səlahiyyətli şəxslər qanuni nəzarət altında işləyir."
   },
   {
    "id": "c33",
@@ -806,7 +806,7 @@
      "İstifadə olunmayanda mənbələri qoruyun"
     ]
    ],
-   "notes": "QA/QC işçiləri avadanlıqla işləməsələr də qaydaları bilməlidirlər."
+   "notes": "Çəpərlər, xəbərdarlıqlar, dozimetriya və vaxtın seçimi başqalarını qoruyur."
   },
   {
    "id": "s34",
@@ -830,7 +830,7 @@
      "Qəbul, rədd, təkrar çəkiliş və ya təmir tələb edin"
     ]
    ],
-   "notes": "Zəif keyfiyyətli şəkilləri qəbul etməyin. Təkrar çəkiliş tələb edin."
+   "notes": "Əvvəl identifikasiya və şəklin keyfiyyətini yoxlayın, sonra şərh edin."
   },
   {
    "id": "b35",
@@ -843,7 +843,7 @@
     "Proqram alətləri validasiya olunmalıdır",
     "Məlumatların saxlanması və ehtiyat nüsxələri idarə olunmalıdır"
    ],
-   "notes": "Rəqəmsal üsullar kimyəvi maddələri azaldır və hesabatı sürətləndirə bilər."
+   "notes": "Rəqəmsal şəkillər öz standartına tabedir və dəyişdirilmədən saxlanmalıdır."
   },
   {
    "id": "check5",
@@ -851,14 +851,14 @@
    "title": "Biliyin yoxlanması — Hissə 5",
    "q": "Radiasiya dozasını azaltmağın üç əsas prinsipini adlandırın.",
    "a": "Vaxt, məsafə və ekranlaşdırma.",
-   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+   "notes": "Vaxt, məsafə və ekranlama."
   },
   {
    "id": "p6",
    "layout": "divider",
    "title": "Hissə 6 — Üsulların seçimi, ITP və hesabatlar",
    "num": "06",
-   "notes": "Hissəni təqdim edin."
+   "notes": "Bilik yaxşı idarəetməyə çevrilir."
   },
   {
    "id": "t36",
@@ -894,7 +894,7 @@
      "Düz zondla UT"
     ]
    ],
-   "notes": "Seçim həm də qalınlıqdan, girişdən, vaxtdan, xərcdən və spesifikasiyadan asılıdır."
+   "notes": "Cədvəldə adi seçimlər var. Qərarı spesifikasiya verir."
   },
   {
    "id": "c37",
@@ -918,7 +918,7 @@
      "Müqavilə, norma və icra sinfi"
     ]
    ],
-   "notes": "Spesifikasiya üsulu müəyyən edə bilər; əks halda təklif edin və razılaşdırın."
+   "notes": "Material, giriş, gözlənilən qüsur və qalınlıq seçimi müəyyən edir."
   },
   {
    "id": "b38",
@@ -931,7 +931,7 @@
     "Hesabat və saxlanılacaq qeydi göstərin",
     "Təmirdən sonra təkrar sınaq qaydalarını daxil edin"
    ],
-   "notes": "DOS-un həcmini spesifikasiya, məsələn EN 1090-2-də icra sinfi müəyyən edir, inspektorun istəyi yox."
+   "notes": "Hər tikiş qrupu üçün üsul, həcm, qəbul və vaxtı planlaşdırın. Bəzi poladlar yoxlamadan əvvəl gözləmə tələb edir."
   },
   {
    "id": "s39",
@@ -955,7 +955,7 @@
      "Qəbul olunmuş qaynaqlar buraxılır; rədd olunanlar NCR və təmirə gedir"
     ]
    ],
-   "notes": "Sorğu və nəticələrin jurnalını qaynaq nömrələri üzrə aparın."
+   "notes": "Identifikasiyalı sorğu, yoxlama, hesabat və tədbir."
   },
   {
    "id": "t40",
@@ -991,7 +991,7 @@
      ""
     ]
    ],
-   "notes": "Sürətli baxış çatışmayan məlumatlı hesabatların qəbulunun qarşısını alır."
+   "notes": "Bu bəndləri yoxlamadan hesabatı arxivə qoymayın."
   },
   {
    "id": "c41",
@@ -1015,7 +1015,7 @@
      "Bütün nəticələr və tədbirlər NCR ilə əlaqələndirilir"
     ]
    ],
-   "notes": "Qüsur tapıldıqda spesifikasiya problemin miqyasını müəyyən etmək üçün əlavə sınaq tələb edə bilər."
+   "notes": "Təmirdən sonra yoxlama təkrarlanır, qaydalar daha çox tikişin yoxlanmasını tələb edə bilər."
   },
   {
    "id": "b42",
@@ -1028,7 +1028,7 @@
     "Rədd olunanların bağlanmasına qədər izlənməməsi",
     "DOS bitməmiş örtüyə icazə vermək"
    ],
-   "notes": ""
+   "notes": "Bu səhvlər hesabatı yararsız və ya yanıltıcı edir."
   },
   {
    "id": "check6",
@@ -1036,19 +1036,19 @@
    "title": "Biliyin yoxlanması — Hissə 6",
    "q": "Layihə üçün DOS-un həcmini kim müəyyən edir?",
    "a": "Spesifikasiya və ya müqavilə, məsələn icra sinfi və ITP, ayrıca inspektor yox.",
-   "notes": "Əvvəlcə qrupdan soruşun, sonra cavabı göstərin."
+   "notes": "Layihə spesifikasiyası və tətbiq olunan norma, çox vaxt icra sinfinə görə."
   },
   {
    "id": "m43",
    "layout": "statement",
    "title": "DOS yalnız üsul, insan və təhlil qədər etibarlıdır",
    "sub": "Düzgün üsul seçin, ixtisaslı insanlar və prosedurlardan istifadə edin və hesabatı həmişə meyarlarla tutuşdurun.",
-   "notes": "Kursu yekunlaşdırın."
+   "notes": "Düzgün üsul, kvalifikasiyalı insanlar, təsdiq edilmiş prosedur və tənqidi yoxlama."
   },
   {
    "id": "deep-1",
    "title": "Üsulu seçmək və ona etibar etmək",
-   "notes": "",
+   "notes": "Qüsur, material, giriş və lazım olan sübut barədə soruşun.",
    "layout": "cards",
    "cards": [
     [
@@ -1072,7 +1072,7 @@
   {
    "id": "deep-2",
    "title": "Praktiki hal 1: paslanmayan boru (tədris)",
-   "notes": "",
+   "notes": "Maqnit yoxlaması bu poladda işləmir. Kapilyar üsuldan istifadə edin.",
    "layout": "table",
    "head": [
     "Bənd",
@@ -1100,7 +1100,7 @@
   {
    "id": "deep-3",
    "title": "Praktiki hal 2: nömrəsiz hesabat (tədris)",
-   "notes": "",
+   "notes": "«Tikişlər qəbul edildi» hansıların olduğunu demir. Hər biri üzrə nəticə istəyin.",
    "layout": "table",
    "head": [
     "Bənd",
@@ -1128,7 +1128,7 @@
   {
    "id": "deep-4",
    "title": "DOS sifarişi nümunəsi",
-   "notes": "",
+   "notes": "Sorğu şübhə qoymur: elementlər, üsul, həcm və meyarlar.",
    "layout": "table",
    "head": [
     "Sahə",
@@ -1160,7 +1160,7 @@
   {
    "id": "deep-5",
    "title": "Mənbələr",
-   "notes": "",
+   "notes": "Sadalanan standartlar kvalifikasiya və üsul qaydalarını verir.",
    "layout": "bullets",
    "items": [
     "ISO 9712, DOS heyətinin ixtisaslandırılması",
@@ -1185,21 +1185,21 @@
     "Hər rədd üçün NCR verin və sonadək izləyin",
     "Bütün hesabat və qeydləri qaynaq nömrələri üzrə saxlayın"
    ],
-   "notes": "Qaydaları birlikdə oxuyun."
+   "notes": "Hər qaydanı oxuyub son DOY hesabatınızla tutuşdurun."
   },
   {
    "id": "summary",
    "layout": "statement",
    "title": "Etibarlı DOS məhsula inam verir",
    "sub": "Üsul, insanlar, prosedur və təhlil birlikdə nəticəni etibarlı edir.",
-   "notes": "Kursu yekunlaşdırın və qrupa imtahanı xatırladın."
+   "notes": "Üsul, insanlar, prosedur və yoxlama birlikdə nəticəni etibarlı edir."
   },
   {
    "id": "end",
    "layout": "end",
    "title": "Təşəkkür edirik",
    "sub": "«İmtahan» bölməsini açın və 20 suallıq testi verin. Keçmək üçün 80% lazımdır.",
-   "notes": ""
+   "notes": "«İmtahan» bölməsini açın: 20 sual, keçid üçün 80 % lazımdır."
   }
  ]
 }
