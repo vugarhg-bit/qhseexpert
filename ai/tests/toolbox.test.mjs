@@ -14,12 +14,12 @@ test("own topic and other languages are Pro only", async () => { for (const inta
 test("an incident talk needs the facts", async () => assert.match((await buildToolbox({ env: {}, intake: { tb_reason: "incident", library_id: "hot_work" }, planInfo: free })).fail.error, /what happened/));
 test("Pro: a cut answer is never saved in place of an own topic", async () => {
   const f = globalThis.fetch; globalThis.fetch = async () => new Response(JSON.stringify({ stop_reason: "max_tokens", content: [{ type: "tool_use", input: {} }] }));
-  try { const r = await buildToolbox({ env: { ANTHROPIC_API_KEY: "x" }, intake: { tb_own_topic: "New conveyor" }, planInfo: pro }); assert.equal(r.code, 502); } finally { globalThis.fetch = f; }
+  try { const r = await buildToolbox({ env: { ANTHROPIC_API_KEY: "x" }, intake: { tb_own_topic: "New conveyor", tb_language: "ru" }, planInfo: pro }); assert.equal(r.code, 502); } finally { globalThis.fetch = f; }
 });
 test("Pro: language, values to check and no invented event", async () => {
   const f = globalThis.fetch, input = { title: "Talk", opening: "Keep 7.5 m away.", what_happened: "Invented", key_hazards: [1, 2].map(n => ({ hazard: "h" + n, what_can_happen: "x", what_we_do: ["a", "b"] })), today_points: [], before_start: ["b"], ppe_schedule: [], stop_work_triggers: ["s"], crew_questions: [{ question: "q", answer: "a" }], emergency: ["e"], points_to_confirm: ["p"] };
   globalThis.fetch = async () => new Response(JSON.stringify({ stop_reason: "tool_use", content: [{ type: "tool_use", input }] }));
-  try { const r = await buildToolbox({ env: { ANTHROPIC_API_KEY: "x" }, intake: { tb_own_topic: "New conveyor" }, planInfo: pro }); assert.equal(r.doc.what_happened, ""); assert.ok(r.doc.missing_information.some(x => /7\.5 m/.test(x)));
+  try { const r = await buildToolbox({ env: { ANTHROPIC_API_KEY: "x" }, intake: { tb_own_topic: "New conveyor", tb_notes: "night shift" }, planInfo: pro }); assert.equal(r.doc.what_happened, ""); assert.ok(r.doc.missing_information.some(x => /7\.5 m/.test(x)));
     const ru = await buildToolbox({ env: { ANTHROPIC_API_KEY: "x" }, intake: { tb_own_topic: "New conveyor", tb_language: "ru" }, planInfo: pro }); assert.deepEqual(talkParts(ru.doc, {}).w, TB_WORDS.ru); } finally { globalThis.fetch = f; }
 });
 test("every language has all fixed words", () => { const k = Object.keys(TB_WORDS.en).sort(); for (const l of Object.values(TB_WORDS)) assert.deepEqual(Object.keys(l).sort(), k); });

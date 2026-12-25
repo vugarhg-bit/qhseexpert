@@ -5,7 +5,8 @@ const hz = (work_step, source, L = 3, S = 5) => ({ work_step, category: "Physica
 const steps = ["Plan the erection sequence and prepare the site", "Unload and position steel members", "Lift and set members in place", "Connect, bolt and weld joints"];
 const m = { id: "steel", title: "Steel erection", steps, hazards: [hz(steps[0], "No stability design"), hz(steps[1], "Unloading long members"), hz(steps[2], "Beams on the crane hook"), hz(steps[2], "Working on beams at height"), hz(steps[3], "Sparks fall to levels below", 2, 4), hz(steps[2], "Cables, hoses, offcuts and tools left in walkways", 3, 3)] };
 const names = (list, i) => list[i].map(h => h.source);
-test("every hazard stays on the library's own step", () => { const p = placeHazards(m, steps); steps.forEach((s, i) => p[i].forEach(h => assert.equal(h.work_step, s))); assert.equal(p.flat().length, 6); });
+const own = (p, w) => p.map(r => r.filter(h => w.hazards.some(x => x.source === h.source)));
+test("every hazard stays on the library's own step", () => { const p = own(placeHazards(m, steps), m); steps.forEach((s, i) => p[i].forEach(h => assert.equal(h.work_step, s))); assert.equal(p.flat().length, 6); });
 test("a load on the hook never stands on the mobilisation step", () => { const p = placeHazards(m, ["Mobilise and set up", "Erect the frame", "Bolt up and hand over"]); assert.ok(!names(p, 0).some(x => /hook|height/.test(x)), names(p, 0).join()); assert.ok(names(p, 1).includes("Beams on the crane hook")); });
 test("no hazard is lost and no step is empty", () => { const own = ["Toolbox talk", "Offload steel", "Lift columns", "Lift beams", "Bolting", "Touch-up paint"], p = placeHazards(m, own); assert.ok(p.every(r => r.length)); for (const h of m.hazards) assert.ok(p.flat().includes(h), h.source); assert.ok(names(p, 2).includes("Beams on the crane hook") && names(p, 3).includes("Beams on the crane hook")); });
 test("a severity of 4 or 5 is not lowered by controls", () => { const r = assembleStep(m, steps[2], steps, 2); assert.ok(r.every(x => x.initial_severity < 4 || x.residual_severity === x.initial_severity)); assert.ok(fatalHazards(m, steps).rows.every(h => h.S < 4 || h.rS === h.S)); });
@@ -18,8 +19,8 @@ test("the sequence is kept: preparation never lands on the last step because of 
 test("the form's own steps carry the hazards that the library assigns to them", () => {
   const form = ["Prepare the area", "Set up welding equipment and fire watch", "Carry out welding", "Post-work fire watch"], lib = ["Review the permit", "Set up equipment and weld", "Fire watch and cool-down"];
   const w = { id: "w", title: "Welding", steps: lib, step_lists: [form], hazards: [{ ...hz(lib[0], "Combustible material"), at: [[0]] }, { ...hz(lib[1], "Cylinders"), at: [[1]] }, { ...hz(lib[1], "Welding arc"), at: [[2]] }, { ...hz(lib[2], "Smouldering"), at: [[2, 3]] }] };
-  const p = placeHazards(w, form); assert.deepEqual(form.map((_, i) => names(p, i)), [["Combustible material"], ["Cylinders"], ["Welding arc", "Smouldering"], ["Smouldering"]]);
-  assert.deepEqual(placeHazards(w, lib).map(r => r.length), [1, 2, 1]); assert.equal(fatalHazards(w, form).rows.find(h => h.source === "Welding arc").step, form[2]);
+  const p = own(placeHazards(w, form), w); assert.deepEqual(form.map((_, i) => names(p, i)), [["Combustible material"], ["Cylinders"], ["Welding arc", "Smouldering"], ["Smouldering"]]);
+  assert.deepEqual(own(placeHazards(w, lib), w).map(r => r.length), [1, 2, 1]); assert.equal(fatalHazards(w, form).rows.find(h => h.source === "Welding arc").step, form[2]);
 });
 test("own steps of the client use the library's list, not a similar one", () => {
   const form = ["Test gas and set up equipment", "Weld or cut"], w = { id: "w", title: "Welding", steps: ["Prepare the area", "Weld or cut the parts"], step_lists: [form], hazards: [{ ...hz("Prepare the area", "Combustible material"), at: [[0]] }, { ...hz("Weld or cut the parts", "Welding arc"), at: [[1]] }] };

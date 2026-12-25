@@ -13,7 +13,7 @@ function list(root) {
   root.querySelector("[data-ga-list]").textContent = files.length ? files.length + " file(s): " + files.map(f => f.name).join(", ") : "No files yet.";
 }
 export function initGapForm(root) {
-  root.innerHTML = `<p><strong>Paid plans only (Standard and Pro).</strong> Upload your own documents: you get what your company needs, what you have, what is missing and what to improve.</p>`
+  root.innerHTML = `<p><strong>Paid plans only (Pro, Premium and Gold).</strong> Upload your own documents: you get what your company needs, what you have, what is missing and what to improve.</p>`
     + field("Company", `<input data-ga="ga_company">`)
     + field("Industry", `<input data-ga="ga_industry" placeholder="Construction, oil and gas, manufacturing">`)
     + field("Country", `<input data-ga="ga_country">`)

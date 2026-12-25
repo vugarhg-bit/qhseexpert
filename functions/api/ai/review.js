@@ -1,9 +1,9 @@
-// Document Review (Pro plans only): Claude checks the quality of a document uploaded by the client. There is no fallback to the free engine.
+// Document Review (Gold plan only): Claude checks the quality of a document uploaded by the client. There is no fallback to the free engine.
 import { CRITERIA, PRIORITY, refreshReview, checkQuotes } from "../../../ai/app/review-core.js";
 export const REVIEW_MAX_BODY = 420_000;
 export const REVIEW_MAX_TEXT = 100_000;
 const str = (v, n = 400) => typeof v === "string" ? v.trim().slice(0, n) : "";
-export const PRO_ONLY = "Document Review is available only on the Pro plans (Pro 15, Pro 30, Pro 50, Pro 100). It is not part of Free or Standard.";
+export const PRO_ONLY = "Document Review is available only on the Gold plan (advanced AI). It is not part of Free, Pro or Premium.";
 const S = { type: "string" }, L = { type: "array", items: S }, O = p => ({ type: "object", additionalProperties: false, required: Object.keys(p), properties: p });
 const SCHEMA = O({
   document_title: S, what_it_is: S, summary: S, strengths: L,

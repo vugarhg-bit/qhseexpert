@@ -16,11 +16,11 @@ async function run({ product, change = {}, claude, key = "k" }) {
     const r = await onRequestPost({ env, request: new Request("https://qhseexpert.com/api/ai/generate", { method: "POST", headers: { authorization: "Bearer t" }, body: JSON.stringify({ document_type: "document_review", organization_id: "o", intake: { ...intake, ...change } }) }) }); return { s: r.status, b: await r.json(), calls }; } finally { globalThis.fetch = old; }
 }
 const ai = r => r.calls.filter(c => /anthropic|workers-ai/.test(c.u)), saved = r => r.calls.filter(c => c.u.includes("ai_document") && c.body);
-test("Free and Standard are refused by the server; no model is called, nothing is saved", async () => {
-  for (const product of [null, "standard"]) { const r = await run({ product }); assert.equal(r.s, 403); assert.equal(r.b.pro_only, true); assert.match(r.b.error, /only on the Pro plans/); assert.equal(ai(r).length, 0); assert.equal(saved(r).length, 0); }
+test("Free, Pro and Premium are refused by the server; no model is called, nothing is saved", async () => {
+  for (const product of [null, "standard", "premium"]) { const r = await run({ product }); assert.equal(r.s, 403); assert.equal(r.b.pro_only, true); assert.match(r.b.error, /only on the Gold plan/); assert.equal(ai(r).length, 0); assert.equal(saved(r).length, 0); }
 });
 test("Pro: the whole text reaches Claude, but is not stored", async () => {
-  for (const product of ["pro15", "pro", "pro50", "pro100"]) { const r = await run({ product }); assert.equal(r.s, 200, JSON.stringify(r.b)); assert.equal(ai(r).length, 1); assert.ok(ai(r)[0].body.includes("LASTWORDS")); assert.equal(saved(r).length, 3); assert.ok(!saved(r).some(c => /SECRETMARK|LASTWORDS/.test(c.body))); assert.equal(r.b.document.findings[0].priority, "Critical"); }
+  for (const product of ["gold", "pro15", "pro", "pro50", "pro100"]) { const r = await run({ product }); assert.equal(r.s, 200, JSON.stringify(r.b)); assert.equal(ai(r).length, 1); assert.ok(ai(r)[0].body.includes("LASTWORDS")); assert.equal(saved(r).length, 3); assert.ok(!saved(r).some(c => /SECRETMARK|LASTWORDS/.test(c.body))); assert.equal(r.b.document.findings[0].priority, "Critical"); }
 });
 test("no consent, empty file, Claude failure or missing key: clear error, no fallback engine, nothing counted", async () => {
   const bad = () => new Response("{}", { status: 529 }), short = () => new Response(JSON.stringify({ stop_reason: "max_tokens", content: [{ type: "tool_use", input: answer() }] }));

@@ -123,8 +123,10 @@ function missingFields(type, intake) {
 }
 function safeText(v, max = 6000) { return str(v).slice(0, max); }
 export const AI_PLANS = {
-  free: { limit: 1, period: "lifetime", premium: false, label: "Free", engine: "QHSE Expert AI Agent" },
-  standard: { limit: 20, period: "month", premium: false, label: "Standard", engine: "QHSE Expert AI Agent" },
+  free: { limit: 1, period: "lifetime", premium: false, label: "Free", engine: "QHSE Expert AI Agent" }, // one document of each kind per user
+  standard: { limit: 20, period: "month", premium: false, label: "Pro", engine: "QHSE Expert AI Agent" }, // sold as "Pro"; the stored name stays
+  premium: { limit: 50, period: "month", premium: false, label: "Premium", engine: "QHSE Expert AI Agent" },
+  gold: { limit: 30, period: "month", premium: true, label: "Gold", engine: "QHSE Expert AI Gold \u00b7 advanced AI (Claude)" },
   pro15: { limit: 15, period: "month", premium: true, label: "Pro 15", engine: "QHSE Expert AI Pro \u00b7 Claude" },
   pro: { limit: 30, period: "month", premium: true, label: "Pro 30", engine: "QHSE Expert AI Pro \u00b7 Claude" },
   pro50: { limit: 50, period: "month", premium: true, label: "Pro 50", engine: "QHSE Expert AI Pro \u00b7 Claude" },
@@ -133,7 +135,7 @@ export const AI_PLANS = {
 // The site owner's own organisation: no monthly, daily or hourly limit on the template plans. Paid-engine plans keep their limits.
 // Membership of the organisation is checked before this is used.
 const UNLIMITED_ORGS = new Set(["a0565ca8-eba2-4589-a8eb-06567e6babb4"]);
-export async function planUsage(base, token, anon, orgId) {
+export async function planUsage(base, token, anon, orgId, { type, userId } = {}) {
   const rows = await supabase(base + "/rest/v1/ai_org_plans?select=plan,extra_documents&organization_id=eq." + encodeURIComponent(orgId), token, anon);
   const plan = AI_PLANS[rows?.[0]?.plan] ? rows[0].plan : "free";
   const cfg = AI_PLANS[plan];
@@ -141,7 +143,11 @@ export async function planUsage(base, token, anon, orgId) {
   const limit = unlimited ? 100000 : cfg.limit + (rows?.[0]?.extra_documents || 0);
   const now = new Date();
   const since = cfg.period === "month" ? "&created_at=gte." + encodeURIComponent(new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), 1)).toISOString()) : "";
-  const used = await supabase(base + "/rest/v1/ai_document_audit_events?select=id&event_type=eq.ai_draft_generated&organization_id=eq." + encodeURIComponent(orgId) + since + "&limit=" + (limit + 1), token, anon);
+  // Free: one document of each kind for each user, whichever company it was made in.
+  const scope = plan === "free" && !unlimited && type && userId
+    ? "&actor_id=eq." + encodeURIComponent(userId) + "&details->>document_type=eq." + encodeURIComponent(type)
+    : "&organization_id=eq." + encodeURIComponent(orgId) + since;
+  const used = await supabase(base + "/rest/v1/ai_document_audit_events?select=id&event_type=eq.ai_draft_generated" + scope + "&limit=" + (limit + 1), token, anon);
   return { plan, limit, used: Array.isArray(used) ? used.length : 0, period: cfg.period, label: cfg.label, engine: cfg.engine, premium: cfg.premium, unlimited };
 }
 async function supabase(path, token, anon, method = "GET", body) {
@@ -179,13 +185,13 @@ export async function onRequestPost({ request, env }) {
     if (!memberships?.length) return json({ error: "You do not have access to this organisation." }, 403);
     if (!["admin", "specialist"].includes(memberships[0].role))
       return json({ error: "Only organisation administrators and QHSE specialists can generate documents." }, 403);
-    const planInfo = await planUsage(base, token, env.SUPABASE_ANON_KEY, orgId);
+    const planInfo = await planUsage(base, token, env.SUPABASE_ANON_KEY, orgId, { type, userId: profile.id });
     // Paid service: refused here for Free and Standard, whatever the page sends.
-    if (type === "gap_analysis" && planInfo.plan === "free") return json({ status: "error", plan: planInfo, error: "Gap analysis is available on the paid plans (Standard and Pro). It is not part of the Free plan." }, 403);
-    if (type === "legal_register" && planInfo.plan === "free" && !planInfo.unlimited) return json({ status: "error", plan: planInfo, error: "The Legal Register is available on the paid plans (Standard and Pro). It is not part of the Free plan." }, 403);
+    if (type === "gap_analysis" && planInfo.plan === "free") return json({ status: "error", plan: planInfo, error: "Gap analysis is available on the paid plans (Pro, Premium and Gold). It is not part of the Free plan." }, 403);
+    if (type === "legal_register" && planInfo.plan === "free" && !planInfo.unlimited) return json({ status: "error", plan: planInfo, error: "The Legal Register is available on the paid plans (Pro, Premium and Gold). It is not part of the Free plan." }, 403);
     if (type === "document_review" && !planInfo.premium) return json({ status: "error", pro_only: true, plan: planInfo, error: PRO_ONLY }, 403);
     if (planInfo.used >= planInfo.limit)
-      return json({ status: "error", plan: planInfo, error: planInfo.plan === "free" ? "The free plan includes 1 document. Choose Standard (20 documents/month) or Pro (30 documents/month, advanced engine) to continue." : "The " + planInfo.label + " plan allows " + planInfo.limit + " documents " + (planInfo.period === "month" ? "per month" : "in total") + " and the limit has been reached. Upgrade your plan or contact QHSE Expert for an extra document pack." }, 402);
+      return json({ status: "error", plan: planInfo, error: planInfo.plan === "free" ? "The free plan includes one document of each kind, and you have already made this one. Choose Pro ($10, 20 documents a month), Premium ($20, 50 a month) or Gold ($80, 30 a month, advanced AI)." : "The " + planInfo.label + " plan allows " + planInfo.limit + " documents " + (planInfo.period === "month" ? "per month" : "in total") + " and the limit has been reached. Upgrade your plan or contact QHSE Expert for an extra document pack." }, 402);
     const writable = await supabase(base + "/rest/v1/rpc/ai_org_is_writable", token, env.SUPABASE_ANON_KEY, "POST", { org: orgId });
     if (writable !== true) return json({ error: "This organisation's workspace is read-only or its subscription is inactive. Update the subscription before generating documents." }, 402);
     let useClaude = planInfo.premium && !!env.ANTHROPIC_API_KEY; // switched off below when our library already covers the request

@@ -133,7 +133,7 @@ async function claude(env, ref, facts, lang, minutes) {
 export async function buildToolbox({ env, intake, planInfo }) {
   const fail = (error, status = 422, extra = {}) => ({ fail: { status: "error", error, ...extra }, code: status });
   const reason = Object.hasOwn(TB_REASON, str(intake.tb_reason)) ? str(intake.tb_reason) : "start", minutes = TB_SIZE[str(intake.tb_minutes)] ? Number(intake.tb_minutes) : 10, focus = picks(intake.tb_focus, TB_FOCUS), today = picks(intake.tb_today, TB_TODAY), langKey = TB_LANG[str(intake.tb_language)] ? str(intake.tb_language) : "en", own = str(intake.tb_own_topic, 300), topicId = str(intake.tb_topic), workId = str(intake.library_id), pro = planInfo.premium && !!env.ANTHROPIC_API_KEY;
-  if (!planInfo.premium && (langKey !== "en" || own)) return fail("Your own topic and other languages are written by Claude and are part of the Pro plans. On Free and Standard choose a type of work or a topic from the list, in English.", 403, { pro_only: true });
+  if (!planInfo.premium && (langKey !== "en" || own)) return fail("Your own topic and other languages are written by Claude and are part of the Gold plan. On Free, Pro and Premium choose a type of work or a topic from the list, in English.", 403, { pro_only: true });
   if (reason === "incident" && str(intake.tb_event).length < 20) return fail("Write in one or two sentences what happened, without names.");
   const ctx = { intake, reason, minutes, focus, today };
   let doc = null;
@@ -149,12 +149,12 @@ export async function buildToolbox({ env, intake, planInfo }) {
   if (pro && lacking) {
     const res = await claude(env, doc || { note: "No reference in the library. Use general good practice and be careful." }, facts, TB_LANG[langKey], minutes);
     if (res) {
-      const o = res.out, d = doc || base({ ...ctx, title: own });
+      const o = res.out, d = doc || base({ ...ctx, title: own }), known = JSON.stringify([doc, facts]);
       for (const k of KEEP) if (Array.isArray(d[k]) ? Array.isArray(o[k]) : typeof o[k] === "string") d[k] = o[k];
       if (reason !== "incident") d.what_happened = "";
       d.title = str(o.title, 200) || d.title; d.topic = own || d.topic; d.talk_language = langKey;
-      const known = JSON.stringify([doc, facts]), odd = langKey === "en" ? newValues(JSON.stringify(KEEP.map(k => o[k])), known) : [];
-      d.missing_information = uniq([...(o.points_to_confirm || []), ...odd.map(v => "Value written by the AI, check it: " + v)]).slice(0, 12);
+      const odd = langKey === "en" ? newValues(JSON.stringify(KEEP.map(k => o[k])), known) : [];
+      d.missing_information = uniq([...(o.points_to_confirm || []), ...odd.map(v => "Check this value: " + v)]).slice(0, 12);
       doc = d; model = res.model; usage = res.usage;
     } else if (own || langKey !== "en") return fail("The talk could not be written at the moment. Nothing was counted from your plan. Please try again in a few minutes.", 502);
     else note = "Claude did not answer, so this talk was built from our library.";
