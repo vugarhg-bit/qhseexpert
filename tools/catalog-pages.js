@@ -36,7 +36,7 @@ const ROLES = [
 
 const L = {
   en: {
-    title: n => `Free HSE Courses Online | Optional Certificate $20 | QHSE Expert`,
+    title: n => `Free HSE Courses Online | Optional Certificate $20`,
     desc: n => `${n} free HSE and QA/QC courses with free exams. Optional QR-verifiable QHSE Expert Certificate of Completion: $20. Not an accredited qualification.`,
     kick: "Online training · free courses and exams", h1: "Free HSE courses; optional Certificate of Completion",
     lead: n => `${n} self-study courses on high-risk work, health hazards, risk assessment and quality control. Every course and its exam are free and need no registration. If you pass, you can register a numbered certificate ($20) that an employer can check online.`,
@@ -96,7 +96,7 @@ const L = {
     home: "Ana səhifə", contact: "Əlaqə",
   },
   ru: {
-    title: n => `Бесплатные онлайн-курсы HSE | Сертификат по желанию $20 | QHSE Expert`,
+    title: n => `Бесплатные онлайн-курсы HSE с сертификатом | QHSE Expert`,
     desc: n => `${n} бесплатных курсов HSE и QA/QC с бесплатными экзаменами. QR-сертификат об окончании от QHSE Expert по желанию — $20; не аккредитован.`,
     kick: "Онлайн-обучение · бесплатные курсы и экзамены", h1: "Бесплатные курсы HSE; сертификат об окончании по желанию",
     lead: n => `${n} курсов для самостоятельного изучения: работы повышенной опасности, вредные факторы, оценка рисков и контроль качества. Каждый курс и экзамен бесплатны и не требуют регистрации. Если вы сдали экзамен, можно зарегистрировать номерной сертификат (20 $), который работодатель проверит онлайн.`,

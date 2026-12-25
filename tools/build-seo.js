@@ -4,9 +4,9 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), SITE = "https://qhseexpert.com";
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const HOME_META = {
-  en: { t: "QHSE Expert: AI Documents, QHSE Platform, Online Training", d: "Digital HSE and quality solutions: AI Document Builder, QHSE Platform and online training with certificates." },
-  az: { t: "QHSE Expert: AI sənədlər, QHSE Platforma, onlayn təlim", d: "SƏTƏM və keyfiyyət üçün rəqəmsal həllər: AI sənəd generatoru, QHSE Platforma və sertifikatlı onlayn təlimlər." },
-  ru: { t: "QHSE Expert: AI-документы, QHSE-платформа, онлайн-обучение", d: "Цифровые решения для HSE и качества: AI-генератор документов, QHSE-платформа и онлайн-обучение с сертификатами." },
+  en: { t: "ISO 9001/45001 Consulting & HSE Training, Baku | QHSE Expert", d: "ISO 9001, 14001 and 45001 consulting and document templates, online HSE courses with certificate and tender support. Baku, Azerbaijan and worldwide." },
+  az: { t: "ISO 9001/45001 konsaltinqi, SƏTƏM təlimi, Bakı | QHSE Expert", d: "ISO 9001, 14001 və 45001 üzrə konsaltinq və sənəd şablonları, sertifikatlı onlayn SƏTƏM kursları və tender dəstəyi. Bakı və bütün dünya." },
+  ru: { t: "Консалтинг ISO 9001/45001, обучение HSE, Баку | QHSE Expert", d: "Консалтинг и шаблоны документов ISO 9001, 14001 и 45001, онлайн-курсы HSE с сертификатом и поддержка тендеров. Баку и весь мир." },
 };
 const LP = { en: "/", az: "/az/", ru: "/ru/" };
 const hre = rel => ["en", "az", "ru"].map(l => `<link rel="alternate" hreflang="${l}" href="${SITE}${l === "en" ? "" : "/" + l}${rel}">`).join("") + `<link rel="alternate" hreflang="x-default" href="${SITE}${rel}">`;

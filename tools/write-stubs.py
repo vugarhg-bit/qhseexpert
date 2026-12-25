@@ -12,6 +12,8 @@ for pre in ("", "az", "ru"):
     for g in ["tenders", "experience", "hse-consultancy-baku", "iso-consultant-azerbaijan", "hse-inspection-baku", "qaqc-inspection-baku", "inspection", "hse-staffing-azerbaijan"]:
         stub(base / g, P + "/services/", "QHSE Expert services")
     stub(base / "documents", P + "/#kits", "QHSE Expert template kits")
+    if not pre:
+        stub(base / "training", "/free-hse-courses/", "QHSE Expert online courses")
     # removed single-document pages: send visitors and search engines to the kit that contains the document
     for code in (root / "tools" / "removed-documents.txt").read_text().split():
         kit = "iso-9001-2015" if code.startswith("qms") else "iso-45001-2018" if code.startswith("hse") else "qaqc-kit-en-1090-iec-61439"
