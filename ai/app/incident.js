@@ -1,5 +1,5 @@
 // Incident investigation report: form, Word and PDF export.
-const TYPES = [["near_miss", "Near miss"], ["injury", "Injury or ill health"], ["property", "Damage to plant or property"], ["environment", "Environmental release or spill"], ["vehicle", "Vehicle or mobile plant"], ["fire", "Fire or explosion"]];
+const TYPES = [["", "Choose the type"], ["near_miss", "Near miss"], ["injury", "Injury or ill health"], ["property", "Damage to plant or property"], ["environment", "Environmental release or spill"], ["vehicle", "Vehicle or mobile plant"], ["fire", "Fire or explosion"]];
 const SEV = [["", "Not yet known"], ["none", "No harm or damage"], ["minor", "Minor (first aid)"], ["moderate", "Moderate (medical treatment)"], ["major", "Major (lost time, serious)"], ["fatal", "Fatal or disabling"]];
 const CAUSES = [["planning", "No adequate risk assessment or permit"], ["procedure", "Procedure missing or not followed"], ["training", "Not trained"], ["supervision", "Supervision"], ["communication", "Communication / handover"], ["equipment", "Defective or wrong equipment"], ["guard", "Guard or barrier missing"], ["isolation", "Isolation"], ["layout", "Access, lighting, weather, housekeeping"], ["ppe", "Protective equipment"], ["fatigue", "Fatigue or time pressure"]];
 const opts = list => list.map(([v, t]) => `<option value="${v}">${t}</option>`).join("");
