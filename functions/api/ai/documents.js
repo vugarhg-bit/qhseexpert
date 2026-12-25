@@ -1,5 +1,5 @@
 // Needs qhse-platform migration 0030 (column deleted_at and the new document types). Set to true only after it is applied.
-export const MIGRATION_0030=false;
+export const MIGRATION_0030=true;
 const H={"content-type":"application/json; charset=utf-8","cache-control":"no-store"};
 const reply=(v,s=200)=>new Response(JSON.stringify(v),{status:s,headers:H});
 async function db(base,path,token,key,method="GET",body){
