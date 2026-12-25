@@ -5,6 +5,7 @@ import { hazardFor } from "./equipment.js";
 import { activityHazards } from "./activities.js";
 import { stopLine, readyLines, emergencyLines, checkPoint, harmLine, GENERAL } from "./toolbox-words.js";
 import { newValues } from "./work-state.js";
+import { english } from "./step-words.js";
 import { TB_FOCUS, TB_REASON, TB_TODAY, TB_SIZE, TB_LANG } from "../../../ai/app/toolbox-core.js";
 let cache = null;
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
@@ -82,6 +83,20 @@ export function fromKnowledge(own, ctx) {
   d.missing_information = ["This talk is built from general hazard knowledge for your topic: add what is special to your site", "Alarm, muster point, first aider and emergency number for this site"];
   return d;
 }
+// The client's own words are matched with the titles of the reviewed topics, so that Claude gets our text as the base.
+const SKIP = new Set("and the for with our your work safety safe toolbox talk about before after when use using near site job check new old of on in at to a an or".split(" "));
+const words = s => new Set((str(s, 600).toLowerCase().match(/[a-z0-9]+/g) || []).filter(w => w.length > 1 && !SKIP.has(w)).map(w => w.length > 3 ? w.replace(/(ings|ing|es|s)$/, "").slice(0, 6) : w));
+export function findTopic(topics, own) {
+  const asked = words(english(str(own, 300))); let best = null;
+  for (const t of Object.values(topics || {})) {
+    const title = words(t.title), shared = [...title].filter(w => asked.has(w)).length;
+    // Two shared words, or one word when it is all that the client wrote and the main word of the title.
+    if (!(shared >= 2 || (shared === 1 && asked.size === 1 && asked.has([...title][0])))) continue;
+    const score = shared / title.size + shared / asked.size;
+    if (score >= 0.8 && (!best || score > best.score)) best = { t, score };
+  }
+  return best?.t || null;
+}
 export function fromTopic(t, ctx) {
   const d = base({ ...ctx, title: t.title });
   d.opening = (ctx.reason === "incident" ? "We talk today because something happened. We look at the cause, not for a guilty person. " : "") + t.why;
@@ -124,6 +139,7 @@ export async function buildToolbox({ env, intake, planInfo }) {
   if (!doc && !own) return fail("Choose a type of work or a topic.");
   const built = pro && own && langKey === "en" && !doc ? fromKnowledge(own, ctx) : null;
   if (built) doc = built;
+  if (pro && own && !doc) { const t = findTopic(await getTopics(env), own); if (t) doc = fromTopic(t, ctx); }
   const facts = { work_or_topic: own || doc.topic, topic_only: !!topicId || undefined, site: str(intake.location), project: str(intake.project), reason: TB_REASON[reason], what_happened: reason === "incident" ? str(intake.tb_event, 1500) : "", focus: focus.map(k => TB_FOCUS[k][0]), different_today: today.map(k => TB_TODAY[k][0]), notes: str(intake.tb_notes, 1000) };
   let model = "library", usage = { calls: 0 }, note = "";
   // Pro: our library first. Claude is called only for what the library does not have.

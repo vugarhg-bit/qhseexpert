@@ -34,3 +34,11 @@ test("a focus that the work does not have is said openly", () => assert.match(fr
 
 import { inner } from "../../functions/api/ai/toolbox.js";
 test("abbreviations keep their capitals inside a sentence", () => { assert.equal(inner("Fall of a tool"), "fall of a tool"); assert.equal(inner("H2S gas"), "H2S gas"); assert.equal(inner("HVAC maintenance"), "HVAC maintenance"); assert.equal(inner("A trench falls in"), "a trench falls in"); });
+import { findTopic } from "../../functions/api/ai/toolbox.js";
+test("an own topic finds the reviewed topic, and unrelated words do not", () => {
+  const t = Object.fromEntries(["Ladders: short work only", "Grinding discs: choose, mount and check", "Charging vehicle and forklift batteries", "Covers over holes and floor openings"].map((title, i) => [i, { title }]));
+  assert.equal(findTopic(t, "Ladders").title, "Ladders: short work only");
+  assert.equal(findTopic(t, "changing grinding discs").title, "Grinding discs: choose, mount and check");
+  assert.equal(findTopic(t, "forklift battery charging in the warehouse").title, "Charging vehicle and forklift batteries");
+  for (const own of ["New conveyor", "vehicle reversing", "safety at work", ""]) assert.equal(findTopic(t, own), null, own);
+});
