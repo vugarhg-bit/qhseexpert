@@ -22,7 +22,7 @@
    "title": "Work at Height Safety",
    "sub": "Planning, controls, equipment and rescue",
    "meta": "QHSE Expert · Course QE-WAH-01 · Prepared by the QHSE Expert team",
-   "notes": "You study this course on your own. It explains how falls happen and how to prevent them. Read the explanation under each slide.\n\nIt does not replace practical harness, scaffold or MEWP training. A 20-question exam comes at the end.",
+   "notes": "You study this course on your own. It explains why people fall, how to plan work at height so that they do not, and how to rescue someone who is hanging. Read the explanation under each slide.\n\nIt does not replace practical harness, ladder, scaffold or MEWP training. A 20-question exam comes at the end.",
    "img": "hero"
   },
   {
@@ -37,7 +37,7 @@
     "Use a fall arrest system correctly, including clearance",
     "Know what to do when someone falls and is left suspended"
    ],
-   "notes": "After the course you should be able to apply the hierarchy, choose access equipment, check fall protection and plan rescue."
+   "notes": "After the course you should be able to recognise work at height, choose the safest way to do it, check access and fall equipment and understand rescue.\n\nThink of the highest job you have done or seen and test each idea on it."
   },
   {
    "id": "agenda",
@@ -85,21 +85,21 @@
      "30 min"
     ]
    ],
-   "notes": "The course covers law, planning, access equipment, personal protection, edges and rescue."
+   "notes": "The course moves from law and causes to planning, access equipment, personal fall protection, edges and openings, and rescue. Parts 2 to 4 carry the most detail."
   },
   {
    "id": "p1",
    "layout": "divider",
    "title": "Part 1 — Why falls happen and what the law expects",
    "num": "01",
-   "notes": "Falls are among the leading causes of death at work."
+   "notes": "Falls are among the most common causes of fatal injury at work. This part explains what counts as work at height and what is expected."
   },
   {
    "id": "definition",
    "layout": "statement",
    "title": "Work at height is any work where a person could fall a distance liable to cause injury",
    "sub": "It includes work below ground level, at ground level next to an opening or edge, and access to and from the place of work. There is no minimum height in this definition.",
-   "notes": "Any place where you could fall and be hurt, even below ground level or from a low height."
+   "notes": "The question is not how high but whether a fall could hurt. A person beside an open pit, on a vehicle or on a low platform over sharp steel is working at height.\n\nGetting up and down is included too."
   },
   {
    "id": "examples",
@@ -123,7 +123,7 @@
      "Excavations, pits, floor openings, manholes, edges of slabs and loading bays"
     ]
    ],
-   "notes": "Think of your own tasks."
+   "notes": "Look for your own tasks in the list. Openings and excavations are easy to forget because the worker stands on the ground."
   },
   {
    "id": "why",
@@ -147,7 +147,7 @@
      "Rushing, overreaching, shortcuts, fatigue, no supervision"
     ]
    ],
-   "notes": "Missing planning and the wrong equipment are typical."
+   "notes": "Falls usually follow a chain: no real plan, equipment chosen because it was nearby, a missing guard and a person in a hurry.\n\nBreaking any link helps; planning breaks most of them."
   },
   {
    "id": "consequences",
@@ -160,7 +160,7 @@
     "Work stoppage, investigation, prosecution and loss of contracts",
     "Damage to the team's trust and to the company's reputation"
    ],
-   "notes": "The harm is often permanent."
+   "notes": "A fall changes a life in a second. It also harms people below and stops the job.\n\nA person held by a harness is not safe yet: hanging still can become dangerous quickly."
   },
   {
    "id": "law-uk",
@@ -200,7 +200,7 @@
      "Inspect work equipment where safety depends on its installation"
     ]
    ],
-   "notes": "The British rules require avoid, prevent, then reduce the fall."
+   "notes": "The British rules give a useful order: plan, use competent people, avoid height if possible, then prevent falls, then limit their effect."
   },
   {
    "id": "law-osha",
@@ -232,7 +232,7 @@
      "Side rails extend 3 ft (0.9 m) above the landing — 1926.1053(b)(1)"
     ]
    ],
-   "notes": "These give widely used figures for international sites."
+   "notes": "International projects often quote American figures. Use them as references; note that trigger heights differ between construction and general industry."
   },
   {
    "id": "law-iso",
@@ -256,14 +256,14 @@
      "Emergency preparedness: a rescue plan for every fall arrest situation"
     ]
    ],
-   "notes": "Falls are handled as any other hazard."
+   "notes": "Under ISO 45001, working at height is handled like any hazard: identify, assess, control, train and be ready for emergencies."
   },
   {
    "id": "law-local",
    "layout": "statement",
    "title": "Local law and the client's rules come first",
    "sub": "Check the national labour and safety legislation, the client's HSE standards and the project HSE plan. Where requirements differ, apply the most stringent one. [Add your country-specific references here]",
-   "notes": "National and client rules come first."
+   "notes": "Your national law and client may set stricter heights or rules. Where requirements differ, apply the stricter one and ask if unsure."
   },
   {
    "id": "check1",
@@ -271,14 +271,14 @@
    "title": "Knowledge check — Part 1",
    "q": "A worker repairs a light fitting standing on a chair 1.5 m high. Is this work at height?",
    "a": "Yes. Work at height has no minimum height — the chair is also unsuitable access equipment.",
-   "notes": "Yes, a person could fall and be injured, so it is work at height."
+   "notes": "Yes. A fall from a chair can injure. A chair is also not access equipment: use a stepladder or platform suited to the job."
   },
   {
    "id": "p2",
    "layout": "divider",
    "title": "Part 2 — Hierarchy of control and planning the job",
    "num": "02",
-   "notes": "Plan before climbing."
+   "notes": "The safest fall is one that cannot happen. This part shows how to choose and plan."
   },
   {
    "id": "hierarchy",
@@ -298,7 +298,7 @@
      "Where a fall cannot be prevented, reduce distance and consequences: nets, airbags, fall arrest"
     ]
    ],
-   "notes": "First avoid, then prevent falls, then reduce the consequences.",
+   "notes": "Ask three questions in order. Can the job be done without going up? If not, can a fall be prevented? If not, how can its distance and harm be reduced?\n\nA harness belongs near the bottom of this list.",
    "img": "pyramid"
   },
   {
@@ -323,7 +323,7 @@
      "Use personal protection in addition when collective measures cannot cover the whole task"
     ]
    ],
-   "notes": "Guardrails protect everyone without action by each person."
+   "notes": "A guardrail protects everyone the moment they are there. A harness protects one person, and only if worn, adjusted and clipped correctly every time."
   },
   {
    "id": "avoid-examples",
@@ -336,7 +336,7 @@
     "Use drones or cameras for inspections",
     "Design out: specify permanent platforms, ladders with cages and anchor points"
    ],
-   "notes": "Do the work on the ground where possible."
+   "notes": "Many tasks can move to the ground: assemble before lifting, use long tools, read gauges remotely, inspect by drone.\n\nThe cheapest time to decide this is during design and planning."
   },
   {
    "id": "planning",
@@ -350,7 +350,7 @@
     "Write the rescue plan before work starts",
     "Confirm competence, permits and equipment inspection records"
    ],
-   "notes": "Decide access, duration, people and rescue."
+   "notes": "Decide the access equipment from the task, not from what is lying around. Check the ground, overhead lines and weather, protect people below and plan rescue before anyone goes up."
   },
   {
    "id": "risk-assessment",
@@ -378,7 +378,7 @@
      "Review when the task, team, weather or equipment changes"
     ]
    ],
-   "notes": "Consider edges, openings, fragile surfaces and falling objects."
+   "notes": "Go through hazards, people, likelihood and severity, controls and review. Include those below. Review when the weather, team or equipment changes."
   },
   {
    "id": "weather",
@@ -402,7 +402,7 @@
      "Poor visibility at dawn, dusk and night; provide adequate lighting"
     ]
    ],
-   "notes": "Wind, rain and ice change the risk."
+   "notes": "Wind, rain, ice, heat and poor light change a safe job into an unsafe one. Know the limits of your equipment and be ready to stop."
   },
   {
    "id": "permit",
@@ -415,7 +415,7 @@
     "Displayed at the work location and closed out when work is complete",
     "Suspended when conditions change: weather, simultaneous operations, emergencies"
    ],
-   "notes": "High-risk work often needs a permit.",
+   "notes": "Many clients require a permit for high-risk work at height. It confirms on site that controls and rescue are in place. A change in conditions suspends it.",
    "img": "permit"
   },
   {
@@ -440,7 +440,7 @@
      "Training certificates, cards and assessments kept and checked"
     ]
    ],
-   "notes": "Each type of equipment needs its own training."
+   "notes": "A certificate for one type of equipment does not cover another. Supervisors must be able to recognise unsafe work and stop it."
   },
   {
    "id": "check2",
@@ -448,14 +448,14 @@
    "title": "Knowledge check — Part 2",
    "q": "You can either use a mobile tower with guardrails or a ladder with a harness for a 2-day task. Which does the hierarchy prefer?",
    "a": "The mobile tower: it prevents falls with collective protection. A ladder is for short, low-risk work only.",
-   "notes": "The tower with guardrails, because it protects collectively."
+   "notes": "The tower. It protects the worker without relying on clipping on, and suits a two-day job. A ladder is for short, light, low-risk tasks."
   },
   {
    "id": "p3",
    "layout": "divider",
    "title": "Part 3 — Ladders, scaffolds, towers and MEWPs",
    "num": "03",
-   "notes": "Choose the right access."
+   "notes": "Now the common access equipment: ladders, scaffolds, towers and powered platforms. Each has its own checks."
   },
   {
    "id": "ladders-when",
@@ -468,7 +468,7 @@
     "On firm, level ground where the ladder can be secured",
     "When the risk assessment shows that other equipment is not justified"
    ],
-   "notes": "Ladders are for short, low-risk tasks when better equipment is not justified."
+   "notes": "A ladder is acceptable only for short, light work where you can keep three points of contact. If the task needs both hands, force or a long time, choose something else."
   },
   {
    "id": "ladders-setup",
@@ -492,7 +492,7 @@
      "Firm, level, clean surface; never on boxes or loose materials"
     ]
    ],
-   "notes": "Angle, footing and extension above the landing.",
+   "notes": "A ladder at about 75 degrees is stable: one unit out for four up. It must stand on a firm base, be secured and reach above the landing so you have something to hold.",
    "img": "ladder"
   },
   {
@@ -507,7 +507,7 @@
     "Stepladders: open fully with locks engaged; do not stand on the top three steps unless there is a handhold",
     "Remove damaged ladders from use and tag them"
    ],
-   "notes": "Inspect, keep three points of contact and do not overreach."
+   "notes": "Check before climbing. Keep your body between the stiles; if you have to lean out, move the ladder. A damaged ladder is tagged and removed, not repaired with tape."
   },
   {
    "id": "scaffold-basics",
@@ -531,7 +531,7 @@
      "Safe internal ladder or stair access; no climbing on the frame"
     ]
    ],
-   "notes": "Look for complete platforms, guardrails, toe boards and ties.",
+   "notes": "Look for the whole system: firm base, ties, full decking, two rails, toe board and safe access. A missing part is a reason not to go on.",
    "img": "scaffold"
   },
   {
@@ -564,7 +564,7 @@
      "Use with special precautions stated on the tag (if the client's system uses it)"
     ]
    ],
-   "notes": "A tag shows the scaffold was inspected."
+   "notes": "The tag tells you the last inspection result. No tag means not inspected. Scaffolds are checked before use, at intervals and after anything that could weaken them."
   },
   {
    "id": "scaffold-donts",
@@ -577,7 +577,7 @@
     "Use a scaffold with a red tag or no tag",
     "Work on a scaffold in high wind or during a storm"
    ],
-   "notes": "Only scaffolders alter a scaffold."
+   "notes": "Removing a brace or board to \"get past\" can make the whole scaffold unsafe. Ask a scaffolder to alter it and to reinspect."
   },
   {
    "id": "towers",
@@ -591,7 +591,7 @@
     "Check for overhead power lines, holes and slopes before moving",
     "Respect the manufacturer's maximum height and wind limits"
    ],
-   "notes": "Follow the instructions, lock wheels and never move it with people on it.",
+   "notes": "A mobile tower is safe only when built to the instructions, with stabilisers fitted and wheels locked. Come down before moving it.",
    "img": "tower"
   },
   {
@@ -616,7 +616,7 @@
      "Trained and familiarised on the model; holds a recognised card"
     ]
    ],
-   "notes": "Different machines for different reaches."
+   "notes": "Choose the machine for the reach and the ground. Operators need training on that type and familiarisation with the model."
   },
   {
    "id": "mewp-safe",
@@ -630,7 +630,7 @@
     "A trained ground person who knows the emergency lowering controls",
     "Watch for crush hazards against overhead structures"
    ],
-   "notes": "Check, keep inside the rails and watch overhead and ground.",
+   "notes": "Check the machine every shift, look above for crushing and power lines and below for soft ground. Someone on the ground must know how to lower it in an emergency.",
    "img": "mewp"
   },
   {
@@ -639,14 +639,14 @@
    "title": "Knowledge check — Part 3",
    "q": "A ladder is 4 m high to the landing. How far from the wall should its base be?",
    "a": "About 1 m — the 1-in-4 rule gives an angle of about 75°.",
-   "notes": "At the 1 out for 4 up rule, about 1 m out for 4 m height."
+   "notes": "About 1 metre out for a 4 metre landing, which gives the angle of roughly 75 degrees. Remember the ladder also has to extend above the landing."
   },
   {
    "id": "p4",
    "layout": "divider",
    "title": "Part 4 — Personal fall protection systems",
    "num": "04",
-   "notes": "Personal fall protection is the next level."
+   "notes": "When collective protection cannot cover the job, personal systems are used. They work only if every part is right."
   },
   {
    "id": "restraint-arrest",
@@ -670,7 +670,7 @@
      "Restraint whenever the layout allows it"
     ]
    ],
-   "notes": "Restraint stops you reaching the edge; arrest catches you after a fall."
+   "notes": "Restraint keeps you from reaching the edge, so no fall happens. Arrest lets you fall and then catches you, which needs space below and a rescue.\n\nPrefer restraint where the layout allows."
   },
   {
    "id": "abc",
@@ -694,7 +694,7 @@
      "A plan and equipment to recover the person quickly"
     ]
    ],
-   "notes": "Anchor, body harness and connector must all be right.",
+   "notes": "Anchor, body harness and connector work as one chain, and rescue completes it. A good harness on a weak anchor protects nobody.",
    "img": "abc"
   },
   {
@@ -708,7 +708,7 @@
     "Check the anchor's certification and inspection date",
     "Temporary anchors installed and tested according to the manufacturer's instructions"
    ],
-   "notes": "An anchor must be able to hold the fall load."
+   "notes": "Use only designed or approved points. Handrails, pipes and cable trays look solid but may not hold a fall. Anchor high to shorten the fall."
   },
   {
    "id": "harness",
@@ -732,7 +732,7 @@
      "A colleague checks the fit and connections before work"
     ]
    ],
-   "notes": "Check, fit snugly and get someone to look."
+   "notes": "Inspect, put on, adjust, then let a colleague check. A loose leg strap can injure in a fall. Attach to the back ring unless the maker allows otherwise."
   },
   {
    "id": "lanyards",
@@ -760,7 +760,7 @@
      "Fixed short length that stops you reaching the edge"
     ]
    ],
-   "notes": "Energy absorbers need space to work."
+   "notes": "Different devices need different space below and behave differently over edges. Read the label and manual. Stay connected at all times when moving between anchors."
   },
   {
    "id": "clearance",
@@ -788,7 +788,7 @@
      "about 6.25 m below the anchor in this example"
     ]
    ],
-   "notes": "Add lanyard, absorber, harness stretch, height and margin to see whether you would hit the ground.",
+   "notes": "Add up everything that stretches and hangs: lanyard, absorber, your body below the ring and a margin. The example needs over six metres.\n\nLess space than that means you would hit the ground.",
    "img": "clearance"
   },
   {
@@ -801,7 +801,7 @@
     "Lanyards over sharp edges can be cut: use equipment rated for edge use or protect the edge",
     "Plan the anchor line so the arrest happens clear of obstructions"
    ],
-   "notes": "Anchor far to one side means a pendulum.",
+   "notes": "If you work far to one side of the anchor, a fall swings you into structures. Sharp edges can cut a lanyard.",
    "img": "swing"
   },
   {
@@ -830,7 +830,7 @@
      "Unique ID, inspection dates, result, next due date"
     ]
    ],
-   "notes": "Check before use and periodically; retire after a fall."
+   "notes": "Look before every use and have a competent person examine at set intervals. Equipment that has stopped a fall is taken out of service."
   },
   {
    "id": "check4",
@@ -838,14 +838,14 @@
    "title": "Knowledge check — Part 4",
    "q": "You have 3 m clearance below the anchor. Is a 2 m energy-absorbing lanyard acceptable?",
    "a": "No. It typically needs about 6 m. Use an SRL suited to the clearance, a restraint system or collective protection.",
-   "notes": "Not necessarily. Calculate the full clearance; often a lanyard with absorber needs more than 3 m. Use a short retractable device if suitable."
+   "notes": "No. The absorber and your body need much more than 3 metres. Choose a short self-retracting device checked for this clearance, restraint or a platform."
   },
   {
    "id": "p5",
    "layout": "divider",
    "title": "Part 5 — Edges, openings, fragile surfaces and falling objects",
    "num": "05",
-   "notes": "Edges and objects."
+   "notes": "Edges, holes, weak roofs and dropped objects cause many of the worst accidents."
   },
   {
    "id": "edges",
@@ -858,7 +858,7 @@
     "Barricade excavation edges and keep spoil and plant back from the edge",
     "Inspect protection daily and after changes"
    ],
-   "notes": "Protect or cover before work.",
+   "notes": "Protection goes in before work starts. A cover must be fixed, strong and marked. Whoever removes a guard must provide protection and restore it.",
    "img": "opening"
   },
   {
@@ -883,7 +883,7 @@
      "Nets or covers under fragile areas where work must go on"
     ]
    ],
-   "notes": "Never step on a surface you cannot prove is safe."
+   "notes": "Skylights and old sheets may look solid and break underfoot. Keep people off unless a safe system is in place."
   },
   {
    "id": "falling-objects",
@@ -897,7 +897,7 @@
     "Hard hats with chin straps for workers at height",
     "Lower materials with lifting equipment — never throw them down"
    ],
-   "notes": "Protect people below.",
+   "notes": "Protect those below: toe boards, tethered tools, barriers. Lower items; never throw.",
    "img": "falling"
   },
   {
@@ -906,21 +906,21 @@
    "title": "Knowledge check — Part 5",
    "q": "A skylight on a roof you must cross has no cover. What do you do?",
    "a": "Stop. Do not cross until the skylight is covered or protected and the route is barricaded.",
-   "notes": "Do not cross. Treat it as fragile and protect or use another route."
+   "notes": "Do not cross. Get it covered or protected and the route marked. \"I will step carefully around it\" is not a control."
   },
   {
    "id": "p6",
    "layout": "divider",
    "title": "Part 6 — Rescue, supervision and records",
    "num": "06",
-   "notes": "Rescue and records."
+   "notes": "The last part covers rescue, supervision and proof."
   },
   {
    "id": "suspension",
    "layout": "statement",
    "title": "A worker hanging in a harness needs rescue within minutes",
    "sub": "Suspension intolerance can cause loss of consciousness. Rescue must be planned, practised and possible without relying on the emergency services.",
-   "notes": "A person hanging can become seriously ill quickly."
+   "notes": "A person hanging motionless in a harness can lose consciousness. Rescue must be quick, so it cannot depend only on calling emergency services."
   },
   {
    "id": "rescue-plan",
@@ -944,7 +944,7 @@
      "First aid and medical check; equipment quarantined; incident reported"
     ]
    ],
-   "notes": "Plan the method, people and equipment before work.",
+   "notes": "Write who does what, with which equipment, and practise it. Rescuers must not put themselves in the same danger.",
    "img": "rescue"
   },
   {
@@ -958,7 +958,7 @@
     "Stop work when conditions change or controls fail",
     "Recognise good behaviour and report near misses"
    ],
-   "notes": "Brief and watch."
+   "notes": "Supervision means being there: briefing the crew, checking tags and watching how work is actually done. Stop when controls fail, and praise those who stop themselves."
   },
   {
    "id": "records",
@@ -990,12 +990,12 @@
      "Proves emergency preparedness"
     ]
    ],
-   "notes": "Records show planning and inspection."
+   "notes": "Records show planning, competence, inspection and rescue readiness. They should match what happens on site."
   },
   {
    "id": "deep-1",
    "title": "Why falls keep happening",
-   "notes": "Short jobs tempt shortcuts.",
+   "notes": "Four patterns repeat: short jobs, wrong equipment, a harness without a plan and altered access not restored.",
    "layout": "cards",
    "cards": [
     [
@@ -1019,7 +1019,7 @@
   {
    "id": "deep-2",
    "title": "Practice case 1: the cable tray (illustrative)",
-   "notes": "The easy place to step was not a platform.",
+   "notes": "This illustrative case shows that a cable tray is not an anchor. Change the access method rather than look for something to clip to.",
    "layout": "table",
    "head": [
     "Point",
@@ -1047,7 +1047,7 @@
   {
    "id": "deep-3",
    "title": "Practice case 2: the open hatch (illustrative)",
-   "notes": "An open hatch needs a fixed cover or barrier.",
+   "notes": "The hatch was open for only a few minutes. Guard it before opening and never leave it unattended.",
    "layout": "table",
    "head": [
     "Point",
@@ -1075,7 +1075,7 @@
   {
    "id": "deep-4",
    "title": "Filled example: rescue plan on one page",
-   "notes": "A simple plan names task, method and people.",
+   "notes": "A one-page plan can answer the main questions: task, alarm, method, equipment and person. Make sure the crew knows it.",
    "layout": "table",
    "head": [
     "Item",
@@ -1107,7 +1107,7 @@
   {
    "id": "deep-5",
    "title": "References and further reading",
-   "notes": "Use current editions.",
+   "notes": "These sources give more detail. Use current editions; local law and site rules come first.",
    "layout": "bullets",
    "items": [
     "UK Work at Height Regulations 2005",
@@ -1130,7 +1130,7 @@
     "Protect people below",
     "Stop work when anything changes"
    ],
-   "notes": "Read each rule before you go up."
+   "notes": "Read the eight rules before you go up. If one is missing, do not start."
   },
   {
    "id": "exam-info",
@@ -1143,14 +1143,14 @@
     "Two attempts; review the course before the second attempt",
     "Successful candidates receive a numbered certificate that employers can verify online"
    ],
-   "notes": "You have 30 minutes and two attempts."
+   "notes": "The exam has 20 questions chosen at random, 30 minutes and a pass mark of 80 percent. You have two attempts."
   },
   {
    "id": "end",
    "layout": "end",
    "title": "Thank you — stay safe at height",
    "sub": "QHSE Expert · qhseexpert.com",
-   "notes": "Open the \"Exam\" tab when ready."
+   "notes": "Open the \"Exam\" tab when you are ready."
   }
  ]
 }
