@@ -1,0 +1,1107 @@
+{
+ "slug": "permit-to-work",
+ "code": "QE-PTW-01",
+ "title": "İş icazəsi sistemi",
+ "subtitle": "İcazələr yüksək riskli işi necə idarə edir — rəhbərlər, icazə istifadəçiləri və işçilər üçün tanışlıq kursu",
+ "summary": "İcazənin məqsədi, icazə tələb edən işlər, rollar və imzalar, icazənin ömür dövrü, ayırmalar, qaz testləri və qarşılıqlı təsirli işlər, monitorinq və audit.",
+ "duration": "1 saat 10 dəq",
+ "status": "Approved",
+ "date": "2026-12-04",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 4,
+  "4": 4,
+  "5": 4,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "İş icazəsi sistemi",
+   "sub": "Sahədə yüksək riskli işi icazələr necə idarə edir",
+   "meta": "QHSE Expert · QE-PTW-01 kursu",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(380,280) scale(0.95)\"><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"300\" rx=\"18\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"-50\" y=\"-168\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"-80\" y=\"-100\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -85 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-92\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"-44\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -29 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-36\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"12\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 27 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"20\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"68\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 83 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"76\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"124\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 139 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"132\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/></g><g transform=\"translate(170,530) scale(1.05)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(500,470) scale(0.7)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g></svg>",
+   "notes": "Bu kursu müstəqil öyrənirsiniz. O, iş icazəsi sisteminin təhlükəli işləri necə idarə etdiyini izah edir: kim qərar verir, nə yoxlanılır və qurğu necə təhlükəsiz təhvil verilir. Slaydları keçib hər birinin altındakı izahı oxuyun.\n\nKurs sizə icazə vermək və ya qəbul etmək səlahiyyəti vermir. Bunu obyekt öz təlimindən sonra edir. Sonda 20 suallıq imtahan var."
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə bacaracaqsınız",
+   "items": [
+    "İş icazəsi sisteminin nə olduğunu və nə olmadığını izah etmək",
+    "İcazə tələb edən işləri və əsas icazə növlərini tanımaq",
+    "İcazə verənin, icazə sahibinin və ayırma səlahiyyətlisinin vəzifələrini təsvir etmək",
+    "İcazənin sorğudan ləğvinə qədər ömür dövrünü izləmək",
+    "Ayırma, qaz testi və icazələrin çarpaz istinadını tətbiq etmək",
+    "Geniş yayılmış icazə çatışmazlıqlarını görmək və sistemi izləmək"
+   ],
+   "notes": "Sonda icazənin nə olduğunu və nə olmadığını deyə, icazə tələb edən işi tanıya, kimin nə etdiyini təsvir edə və icazəni sorğudan ləğvə qədər izləyə bilməlisiniz.\n\nÖyrənərkən iş yerinizdən bir real işi yadda saxlayıb hər addımda orada necə ediləcəyini soruşun."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "İcazələr niyə vacibdir",
+     "5 dəq"
+    ],
+    [
+     "2",
+     "İcazə tələb edən işlər və icazə növləri",
+     "5 dəq"
+    ],
+    [
+     "3",
+     "Rollar və məsuliyyətlər",
+     "5 dəq"
+    ],
+    [
+     "4",
+     "İcazənin ömür dövrü",
+     "10 dəq"
+    ],
+    [
+     "5",
+     "Ayırmalar, qaz testləri və qarşılıqlı təsirli işlər",
+     "5 dəq"
+    ],
+    [
+     "6",
+     "Monitorinq, audit və geniş yayılmış çatışmazlıqlar",
+     "5 dəq"
+    ],
+    [
+     "—",
+     "Yekun imtahan: 20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Kurs icazələrin niyə mövcud olduğu ilə başlayır, sonra hansı işlərə lazım olduğunu, kimin iştirak etdiyini və icazənin planlaşdırmadan təhvilə necə yaşadığını göstərir. Ayırma, qaz testi və auditlərin tapdığı çatışmazlıqlarla bitir.\n\n4-cü və 5-ci hissələr ən praktik detalı daşıyır, onlara daha çox vaxt verin."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — İcazələr niyə vacibdir",
+   "num": "01",
+   "notes": "İcazələr ona görə var ki, bəzi işlərdə biri o birinin nə etdiyini bilməsə, adam ölə bilər. Bu hissə ideyanı izah edir və uğursuz olanda nə baş verdiyini göstərir."
+  },
+  {
+   "id": "definition",
+   "layout": "statement",
+   "title": "İş icazəsi təhlükəli işə nəzarət üçün rəsmi sistemdir",
+   "sub": "O, müəyyən potensial təhlükəli işlərdə istifadə olunur. Hansı iş, harada və nə vaxt görüləcəyini, qurğunun hansı hissələrinin təhlükəsiz olduğunu və işdən əvvəl, iş zamanı və sonra hansı tədbirlərin lazım olduğunu dəqiq göstərir.",
+   "notes": "İcazə bir konkret iş üçün yazılı razılaşmadır. Nə ediləcəyini, harada, nə vaxt, hansı təhlükə və tədbirlərin olduğunu müəyyən edir.\n\nOnu qurğunu idarə edənlərlə üzərində işləmək istəyənlər arasında idarə olunan söhbət kimi düşünün. Nümunə: montajçı boru açmazdan əvvəl hər iki tərəf onun ayrıldığını, boşaldıldığını və açmağın təhlükəsiz olduğunu təsdiq edir."
+  },
+  {
+   "id": "purposes",
+   "layout": "cards",
+   "title": "İş icazəsi sistemi nə üçündür",
+   "cards": [
+    [
+     "Tədbir",
+     "Qeyri-adi işin təhlükələri qiymətləndirilib tədbirlər işdən əvvəl yerində olmasını təmin edir"
+    ],
+    [
+     "Ünsiyyət",
+     "Obyekt rəhbərliyi, qurğu nəzarətçiləri, operatorlar və işi görənləri birləşdirir"
+    ],
+    [
+     "Koordinasiya",
+     "Eyni sahə və ya avadanlıqda fərqli işlərin toqquşmasının qarşısını alır"
+    ],
+    [
+     "Təhvil",
+     "İş bitəndə qurğunun əməliyyata təhlükəsiz vəziyyətdə qaytarılmasını təmin edir"
+    ]
+   ],
+   "notes": "İcazə dörd iş görür. İşdən əvvəl təhlükələri yoxlatdırır, əməliyyat və komandaya eyni məlumatı verir, iki işin bir-birini təhlükəyə atmasının qarşısını alır və qurğunu təhlükəsiz qaytarır.\n\nTəhvil çox vaxt unudulur: kimsə işin bitdiyini, alətlərin çıxdığını və qoruyucuların qayıtdığını təsdiq etməyincə avadanlıq işə salınmamalıdır.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"70\" y=\"70\" width=\"460\" height=\"400\" rx=\"24\" fill=\"#0E2F56\"/><rect x=\"110\" y=\"110\" width=\"100\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"110\" y=\"110\" width=\"100\" height=\"18\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"124\" y=\"144\" width=\"72\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"124\" y=\"166\" width=\"52\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"250\" y=\"110\" width=\"100\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"250\" y=\"110\" width=\"100\" height=\"18\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"264\" y=\"144\" width=\"72\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"264\" y=\"166\" width=\"52\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"390\" y=\"110\" width=\"100\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"390\" y=\"110\" width=\"100\" height=\"18\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"404\" y=\"144\" width=\"72\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"404\" y=\"166\" width=\"52\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"110\" y=\"230\" width=\"100\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"110\" y=\"230\" width=\"100\" height=\"18\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"124\" y=\"264\" width=\"72\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"124\" y=\"286\" width=\"52\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"250\" y=\"230\" width=\"100\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"250\" y=\"230\" width=\"100\" height=\"18\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"264\" y=\"264\" width=\"72\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"264\" y=\"286\" width=\"52\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"390\" y=\"230\" width=\"100\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"390\" y=\"230\" width=\"100\" height=\"18\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"404\" y=\"264\" width=\"72\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"404\" y=\"286\" width=\"52\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"110\" y=\"350\" width=\"100\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"110\" y=\"350\" width=\"100\" height=\"18\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"124\" y=\"384\" width=\"72\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"124\" y=\"406\" width=\"52\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"250\" y=\"350\" width=\"100\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"250\" y=\"350\" width=\"100\" height=\"18\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"264\" y=\"384\" width=\"72\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"264\" y=\"406\" width=\"52\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"390\" y=\"350\" width=\"100\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"390\" y=\"350\" width=\"100\" height=\"18\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"404\" y=\"384\" width=\"72\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"404\" y=\"406\" width=\"52\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><g transform=\"translate(470,560) scale(0.62)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"60\" y=\"540\" width=\"480\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/></svg>"
+  },
+  {
+   "id": "not-safe",
+   "layout": "statement",
+   "title": "İcazənin verilməsi özü-özlüyündə işi təhlükəsiz etmir",
+   "sub": "Təhlükəsizliyi işi planlaşdıran, tədbirləri qoyan, yerində yoxlayan və əməl edən insanlar yaradır. İcazə qeyd və ünsiyyət alətidir.",
+   "notes": "İmzalanmış icazə qurğuda heç nəyi dəyişmir. Klapan yalnız kimsə bağlayanda bağlıdır; qaz səviyyəsi yalnız kimsə ölçəndə təhlükəsizdir.\n\nOna görə yalnız \"icazə var?\" soruşmayın. \"Orada yazılanlar həqiqətən edilibmi?\" soruşun. Nümunə: icazədə maneələr var deyilir, amma işin altındakı sahə açıqdır. İş başlamamalıdır."
+  },
+  {
+   "id": "piper",
+   "layout": "bullets",
+   "title": "Piper Alpha, Şimal dənizi, 6 iyul 1988",
+   "items": [
+    "Kondensat nasosunun qoruyucu klapanı texniki xidmət üçün çıxarıldı; boş tıxac qoyuldu",
+    "Klapan işi icazəsi növbə sonunda əməliyyata xəbər verilmədən dayandırıldı",
+    "Növbə təhvilində klapan işi qeyd edilmədi; iki icazə bir-birinə istinad etmirdi",
+    "Gecə növbəsi nasosu işə saldı; qaz sızdı, alışdı və platforma məhv oldu",
+    "167 nəfər öldü: 165-i platformada və 2-si xilasetmə gəmisinin heyəti"
+   ],
+   "notes": "1988-ci ildə Şimal dənizində neft-qaz platforması məhv oldu. Nasosun qoruyucu klapanı texniki xidmət üçün çıxarılıb müvəqqəti tıxac qoyulmuşdu. Məlumat ötürülmədi, gecə nasos işə salındı və qaz sızdı.\n\nSlayddakı zənciri izləyin. Hər addım adi zəiflik idi: dayandırılmış icazə, qısa təhvil, bir-birinə istinad etməyən iki icazə. Birlikdə 167 can aldı."
+  },
+  {
+   "id": "lessons",
+   "layout": "cards",
+   "title": "Piper Alpha-dan icazə dərsləri",
+   "cards": [
+    [
+     "Növbə təhvili",
+     "Hər aktiv və dayandırılmış icazənin statusu yazılı və şifahi ötürülməlidir"
+    ],
+    [
+     "Çarpaz istinad",
+     "Eyni avadanlıqdakı icazələr bir-birinə istinad etməlidir ki, üzərində iş gedən qurğunu kimsə işə salmasın"
+    ],
+    [
+     "Yerində yoxlama",
+     "İcazəni verən işi və ayırmanı yalnız idarəetmə otağında yox, sahədə yoxlamalıdır"
+    ],
+    [
+     "Təlim və audit",
+     "Sistemdən istifadə edən hər kəs təlim keçməli, sistem müntəzəm izlənməlidir"
+    ]
+   ],
+   "notes": "O gecənin dörd dərsi müasir icazə sistemlərini formalaşdırır. Hər aktiv və dayandırılmış icazə növbə dəyişəndə ötürülür. Eyni avadanlığa toxunan icazələr bir-birinə istinad edir. Verənlər yerində yoxlayır. Hamı təlim keçir.\n\nİş yerinizdə soruşun: gecə növbəsi avadanlığın işə salınmamalı olduğunu necə biləcək?"
+  },
+  {
+   "id": "frameworks",
+   "layout": "cards",
+   "title": "İcazələr standart və sənaye qaydalarında harada yer alır",
+   "cards": [
+    [
+     "ISO 45001:2018 8.1",
+     "Əməliyyat planlaşdırması və nəzarəti: təhlükəsiz iş üçün lazım olan prosesləri planlaşdırın, tətbiq edin və nəzarətdə saxlayın"
+    ],
+    [
+     "IOGP Həyatqoruyan Qaydaları",
+     "\"İşə icazə\" qaydası: tələb olunanda etibarlı icazə ilə işləyin (IOGP Report 459)"
+    ],
+    [
+     "UK HSE HSG250",
+     "Neft, kimya və əlaqəli sənayelər üçün iş icazəsi sistemlərinə dair təlimat (2005)"
+    ],
+    [
+     "Sifarişçi və yerli qanun",
+     "Milli qaydalar və sifarişçinin SƏTƏM standartı layihənizdə icazə sistemini müəyyən edir"
+    ]
+   ],
+   "notes": "İcazələrlə bir neçə yerdə qarşılaşacaqsınız. ISO 45001 idarə olunan əməliyyat tələb edir, IOGP Life-Saving Rule tələb olunanda etibarlı icazə, UK HSG250 isə sistemin necə işlədiləcəyini izah edir.\n\nBunlar çərçivəni verir. Dəqiq forma, hədd və imzalar sifarişçinizdən, obyekt prosedurundan və milli qanundan gəlir."
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Verən şəxs işə getmədən idarəetmə otağında icazə imzalayır. İş indi təhlükəsizdirmi?",
+   "a": "Xeyr. İcazə özü-özlüyündə işi təhlükəsiz etmir. Tədbirlər yerində yoxlanmalı və işi görənlər əməl etməlidir.",
+   "notes": "Verən işi görməyib, deməli heç kim tədbirlərin mövcudluğunu təsdiq etməyib. Stol arxasında imzalamaq ən geniş yayılmış çatışmazlıqlardandır. Verən işə gedib yoxlamalı, yalnız sonra imzalamalıdır."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — İcazə tələb edən işlər və icazə növləri",
+   "num": "02",
+   "notes": "Hər işə icazə lazım deyil. Bu hissə hansı işlərə lazım olduğunu, hansı növlərin olduğunu və onlarla hansı sənədlərin gəldiyini göstərir."
+  },
+  {
+   "id": "when",
+   "layout": "bullets",
+   "title": "Adətən icazə tələb edən işlər",
+   "items": [
+    "Proses sahələrində qaynaq, kəsmə və cilalama kimi odlu işlər",
+    "Tank, qab və digər məhdud məkanlara giriş",
+    "Təhlükəli maddə olan boru və ya avadanlığın açılması",
+    "Elektrik və ya mexaniki ayırma tələb edən işlər",
+    "Qazıntı, avadanlığın çıxarılması və digər qeyri-adi texniki xidmət"
+   ],
+   "notes": "İcazə səhvin ciddi zərər verə biləcəyi yerdə istifadə olunur: yanğın, məhdud məkan, təhlükəli maddənin sızması, canlı enerji və ya xətlər yaxınlığında qazıntı.\n\nSlayddakı siyahı tipikdir, tam deyil. Obyektiniz qərar verir. İş qeyri-adidirsə və əmin deyilsinizsə, başlamazdan əvvəl sahə səlahiyyətlisindən soruşun."
+  },
+  {
+   "id": "types",
+   "layout": "table",
+   "title": "Neft, qaz və tikinti obyektlərində geniş yayılmış icazə növləri",
+   "head": [
+    "İcazə",
+    "Tipik əhatə"
+   ],
+   "rows": [
+    [
+     "Odlu iş",
+     "Qaynaq, kəsmə, cilalama, açıq alov, qığılcım mənbələri"
+    ],
+    [
+     "Soyuq iş",
+     "Alışma mənbəyi olmayan qeyri-adi işlər"
+    ],
+    [
+     "Məhdud məkana giriş",
+     "Tank, qab, çala və kanalizasiyaya giriş"
+    ],
+    [
+     "Elektrik işləri",
+     "Ayrılmadan sonra elektrik sistemləri üzərində və ya yaxınlığında iş"
+    ],
+    [
+     "Qazıntı",
+     "Basdırılmış xətt və konstruksiyalar yaxınlığında qazma"
+    ],
+    [
+     "Hündürlükdə iş",
+     "Yıxılmanın zədə verə biləcəyi qeyri-adi iş"
+    ]
+   ],
+   "notes": "Fərqli təhlükələr fərqli yoxlama tələb edir, buna görə müxtəlif icazə növləri var. Odlu iş icazəsi yanacaq və alışmaya, məhdud məkan icazəsi hava, giriş və xilasetməyə baxır.\n\nBir işə bir neçə lazım ola bilər. Tank içində qaynağa həm odlu iş, həm məhdud məkan nəzarəti lazımdır və onlar bir-birinə uyğun olmalıdır."
+  },
+  {
+   "id": "certs",
+   "layout": "cards",
+   "title": "İcazəyə əlavə olunan sertifikatlar",
+   "cards": [
+    [
+     "Ayırma sertifikatı",
+     "Hər ayırma nöqtəsi, metod, qıfıl və etiket nömrəsi, kimin qoyub yoxladığı"
+    ],
+    [
+     "Qaz testi qeydi",
+     "Atmosfer test nəticələri, cihaz, vaxt və testçi"
+    ],
+    [
+     "Məhdud məkan sertifikatı",
+     "Giriş şərtləri, gözətçi, xilasetmə tədbirləri və girənlərin jurnalı"
+    ],
+    [
+     "Qazıntı sertifikatı",
+     "Basdırılmış xətlərin tapıldığını və qazma metodunun razılaşdırıldığını təsdiq edir"
+    ]
+   ],
+   "notes": "İcazə qısadır, ona görə ətraflı yoxlamalar ona əlavə olunan sertifikatlarda qeyd olunur: hansı nöqtələr ayrılıb, qaz göstəriciləri nə idi, basdırılmış xətlər tapılıbmı.\n\nİcazə bu sertifikatlara nömrə ilə istinad edir. Sertifikat çatışmır və ya vaxtı keçibsə, imzalansa da icazə natamamdır.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"358\" width=\"560\" height=\"44\" fill=\"#9AA9B8\"/><path d=\"M250 340 L350 420 V340 L250 420 Z\" fill=\"#0E2F56\"/><rect x=\"294\" y=\"270\" width=\"12\" height=\"70\" fill=\"#081B33\"/><rect x=\"240\" y=\"258\" width=\"120\" height=\"18\" rx=\"9\" fill=\"#081B33\"/><path d=\"M300 270 V230\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><g transform=\"translate(300,210) scale(1.1)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g><path d=\"M360 240 l0 30\" stroke=\"#081B33\" stroke-width=\"4\"/><rect x=\"330\" y=\"270\" width=\"60\" height=\"90\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"340\" y=\"310\" width=\"40\" height=\"8\" rx=\"4\" fill=\"#FFFFFF\"/><rect x=\"340\" y=\"328\" width=\"30\" height=\"8\" rx=\"4\" fill=\"#FFFFFF\"/><circle cx=\"360\" cy=\"284\" r=\"6\" fill=\"#FFFFFF\"/><g transform=\"translate(200,150) scale(0.8)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#22B38F\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g><g transform=\"translate(400,140) scale(0.8)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#0E2F56\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g><path d=\"M210 175 L290 215 M392 165 L312 215\" stroke=\"#9AA9B8\" stroke-width=\"6\"/></svg>"
+  },
+  {
+   "id": "ra-link",
+   "layout": "cards",
+   "title": "İcazə, risk qiymətləndirməsi və iş metodu",
+   "cards": [
+    [
+     "Risk qiymətləndirməsi",
+     "İşin təhlükələrini və lazım olan tədbirləri müəyyən edir; icazə istənməzdən əvvəl aparılır"
+    ],
+    [
+     "İş metodu / JSA",
+     "İşi hər addımdakı tədbirlərlə addım-addım təsvir edir"
+    ],
+    [
+     "İcazə",
+     "Tədbirlərin yerində olduğunu təsdiq edir və müəyyən müddətə işə icazə verir"
+    ],
+    [
+     "Növbəqabağı təlimat",
+     "İş komandasına işi, təhlükələri, tədbirləri və fövqəladə hazırlığı çatdırır"
+    ]
+   ],
+   "notes": "Bu sənədlər fərqli suallara cavab verir. Risk qiymətləndirməsi nəyin səhv gedə biləcəyini soruşur. İş metodu necə görüləcəyini deyir. İcazə bu gün, bu yerdə tədbirlərin mövcud olduğunu təsdiq edir.\n\nToolbox talk bunu komandanın başına yerləşdirir. Düşünülmüş metodu olmayan icazə yalnız pis plana kağız üzərində təsdiq verir."
+  },
+  {
+   "id": "routine",
+   "layout": "bullets",
+   "title": "İcazə nə vaxt düzgün alət deyil",
+   "items": [
+    "Gündəlik aşağı riskli iş yazılı prosedurla daha yaxşı əhatə olunur",
+    "Xırda işlər üçün çox icazə kritik olanlara diqqəti zəiflədir",
+    "İcazə təhlükəli metodu məqbul edə bilməz: metodu dəyişin",
+    "Təcili iş yenə nəzarət tələb edir: obyektin fövqəladə prosedurundan istifadə edin"
+   ],
+   "notes": "Hər kiçik işə icazə lazım olsa, adamlar onları oxumağı dayandırır və vaciblər düşünmədən imzalanır.\n\nGündəlik aşağı riskli iş yazılı prosedur və təlimlə daha yaxşı əhatə olunur. İcazə heç vaxt təhlükəli metodu məqbul etmir: metod səhvdirsə, metodu dəyişin. Fövqəladə halda obyektin fövqəladə prosedurunu izləyin."
+  },
+  {
+   "id": "valid",
+   "layout": "statement",
+   "title": "Etibarlı icazə yoxdursa, iş yoxdur",
+   "sub": "Əhatə, yer, avadanlıq, vaxt və ya şərait dəyişibsə, icazə artıq işə etibarlı deyil. Dayanın, icazəni nəzərdən keçirtdirin və ya yenidən verdirin.",
+   "notes": "İcazə yalnız təsvir etdiyi iş üçün etibarlıdır. Yeni yer, əlavə tapşırıq, fərqli avadanlıq, uzun müddət, qaz siqnalı və ya hava dəyişikliyi onu etibarsız edə bilər.\n\nDüzgün reaksiya sadədir: dayanın, təhlükəsiz edin və icazə verənə qayıdın. \"İcazə imzalanıb\" deyə davam etmək sistemin qarşısını almaq istədiyi məhz budur."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Komanda soyuq işi bitirib eyni icazə ilə \"bircə kronşteyni cilalamaq\" istəyir. Nə etməlidirlər?",
+   "a": "Dayanmalıdırlar. Cilalama odlu işdir və icazə əhatəsindən kənardır. Cilalamadan əvvəl öz tədbirləri olan odlu iş icazəsi lazımdır.",
+   "notes": "Soyuq iş icazəsi qığılcıma icazə vermirdi. Cilalama yeni təhlükə, alışma gətirir və öz qiymətləndirməsi, qaz testi və yanğın tədbirləri lazımdır. \"Bircə kronşteyn\" bir neçə saniyə çəkir və yanğın başlamağa kifayət ola bilər."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Rollar və məsuliyyətlər",
+   "num": "03",
+   "notes": "İcazə sistemi yalnız hər adam öz vəzifəsini biləndə işləyir. Bu hissə rolları təsvir edir."
+  },
+  {
+   "id": "roles",
+   "layout": "cards",
+   "title": "İcazə sistemində əsas rollar",
+   "cards": [
+    [
+     "Sahə səlahiyyətlisi",
+     "Qurğu sahəsinə nəzarət edir; işi təsdiq edir və əməliyyatla toqquşmayacağını təmin edir"
+    ],
+    [
+     "İcazə verən",
+     "Tədbirləri yerində yoxladıqdan sonra icazəni hazırlayıb verir"
+    ],
+    [
+     "İcazə sahibi",
+     "İcazəni alır, komandanı təlimatlandırır və işin ona uyğun olmasını təmin edir"
+    ],
+    [
+     "Ayırma səlahiyyətlisi",
+     "Ayırma sertifikatında sadalanan ayırmaları qoyur, yoxlayır və çıxarır"
+    ]
+   ],
+   "notes": "Sahə səlahiyyətlisi sahədə nə baş verdiyini bilir. Verən yoxlayıb icazə verir. Sahib komandaya rəhbərlik edir. Ayırma səlahiyyətlisi qurğunu təhlükəsiz edir.\n\nAdlar şirkətdən şirkətə fərqlənir və prosedur imkan verəndə bir adam iki rol tuta bilər. Vacib olan hər vəzifənin onun özünə aid olduğunu bilən adlı adamı olmasıdır.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(150,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(450,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(300,300) scale(0.55)\"><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"300\" rx=\"18\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"-50\" y=\"-168\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"-80\" y=\"-100\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -85 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-92\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"-44\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -29 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-36\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"12\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 27 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"20\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"68\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 83 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"76\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/></g><path d=\"M200 380 Q300 440 400 380\" stroke=\"#22B38F\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"16 10\"/><rect x=\"420\" y=\"320\" width=\"60\" height=\"16\" rx=\"8\" fill=\"#0E2F56\"/></svg>"
+  },
+  {
+   "id": "more-roles",
+   "layout": "cards",
+   "title": "İcazə vəzifəsi olan digər adamlar",
+   "cards": [
+    [
+     "Səlahiyyətli qaz testçisi",
+     "Kalibrlənmiş cihazla atmosferi test edib nəticəni yazır"
+    ],
+    [
+     "İş komandası",
+     "İcazəni oxuyur və ya təlimat alır, tədbirlərə əməl edir və şərait dəyişəndə dayanır"
+    ],
+    [
+     "Yanğın növbətçisi / gözətçi",
+     "Yanğın və ya girənlərin təhlükəsizliyini izləyir; həyəcan vermək vasitəsi var"
+    ],
+    [
+     "Obyekt rəhbərliyi",
+     "Sistemin sahibidir: prosedur, təlim, səriştə qeydləri və auditlər"
+    ]
+   ],
+   "notes": "Digərləri müəyyən nəzarətləri qoruyur. Qaz testçisi havanı ölçür. Yanğın növbətçisi və ya gözətçi sayıq qalıb həyəcan verə bilir. Komanda icazəyə əməl edib dəyişikliyi bildirir.\n\nBütün sistemin sahibi obyekt rəhbərliyidir: prosedur, təlim, səlahiyyətli adamların siyahısı və auditlər."
+  },
+  {
+   "id": "signatures",
+   "layout": "table",
+   "title": "İcazədəki imza nə deməkdir",
+   "head": [
+    "İmza",
+    "Mənası"
+   ],
+   "rows": [
+    [
+     "Verən",
+     "Tədbirlərin yerində olduğunu sahədə yoxladım"
+    ],
+    [
+     "İcazə sahibi (qəbul)",
+     "Bunu anlayıram, komandanı təlimatlandırıb nəzarət edəcəyəm"
+    ],
+    [
+     "İş komandası",
+     "Mənə təlimat verilib, təhlükə və tədbirləri anlayıram"
+    ],
+    [
+     "Sahib (təhvil)",
+     "İş tamamlanıb və ya dayandırılıb, sahə təhlükəsiz qoyulub"
+    ],
+    [
+     "Verən (ləğv)",
+     "Sahəni yoxladım və qurğunu geri qəbul edirəm"
+    ]
+   ],
+   "notes": "İmza şəxsi bəyanatdır. Verən \"yerində yoxladım\" deyir. Sahib \"anlayıram və komandama nəzarət edəcəyəm\" deyir. İşçilər \"təlimat aldım\" deyir.\n\nİşi sürətləndirmək üçün heç vaxt imzalamayın. Nümunə: təlimat vərəqini imzalamağı istəyirlər, amma təlimat eşitməmisinizsə, deyin və istəyin."
+  },
+  {
+   "id": "competence",
+   "layout": "bullets",
+   "title": "İcazə istifadəçilərinin səriştəsi",
+   "items": [
+    "Verənlər və sahiblər rəsmi təlim keçib adla səlahiyyətləndirilir",
+    "Səlahiyyət müəyyən sahə, icazə növü və qurğu üçündür",
+    "Təlim obyekt prosedurunu, təhlükələri və praktik məşqləri əhatə edir",
+    "Səriştə dövri və hadisələrdən sonra yenidən qiymətləndirilir",
+    "Səlahiyyətli adamların reyestri saxlanılır və əlçatandır"
+   ],
+   "notes": "Yalnız təlimli və adlandırılmış adamlar icazə verə və ya qəbul edə bilər, çox vaxt yalnız müəyyən sahə və ya növ üçün.\n\nTəlim obyekt proseduru, təhlükə və praktik məşqləri əhatə edir və təzələnir. Kimdənsə icazə qəbul etməzdən əvvəl obyekt onun səlahiyyətli reyestrdə olduğunu göstərə bilməlidir."
+  },
+  {
+   "id": "contractors",
+   "layout": "cards",
+   "title": "Podratçılar və icazə sistemi",
+   "cards": [
+    [
+     "Təlimat",
+     "Podratçılar sahənin icazə sistemini işdə yox, başlamazdan əvvəl öyrənir"
+    ],
+    [
+     "Sahiblər",
+     "Obyekt təlim verib səlahiyyətləndiribsə, podratçı rəhbərləri icazə sahibi ola bilər"
+    ],
+    [
+     "Dil",
+     "Təlimat bütün komandanın anladığı dildə verilir"
+    ],
+    [
+     "Qarşılıqlı əlaqə",
+     "Obyekt sahibi sahə, ayırma və icazə verilməsinə nəzarəti saxlayır"
+    ]
+   ],
+   "notes": "Podratçılar çox vaxt fərqli sistemli bir neçə obyektdə işləyir. Bu sistemi iş gözləyərkən yox, başlamazdan əvvəl öyrənməlidirlər.\n\nObyekt təlim verib səlahiyyətləndiribsə, podratçı rəhbəri icazə sahibi ola bilər. Sahə və ayırmalar obyekt sahibinin nəzarətindədir. Təlimat komandanın anladığı dildə olmalıdır."
+  },
+  {
+   "id": "stop-authority",
+   "layout": "bullets",
+   "title": "İşi dayandırmaq səlahiyyəti hər kəsdədir",
+   "items": [
+    "İcazə yoxdursa, vaxtı bitibsə və ya işə uyğun deyilsə dayanın",
+    "Şərait dəyişirsə dayanın: qaz siqnalı, hava, yeni təhlükə, zədə",
+    "İcazədəki tədbir yerində deyilsə dayanın",
+    "Bildirin, sahəni təhlükəsiz edin və icazəni yenidən baxdırın"
+   ],
+   "notes": "Vəzifəsindən asılı olmayaraq hər kəs işi dayandıra bilər. Səbəblər: icazənin olmaması və ya vaxtının bitməsi, yerində olmayan tədbir və ya şəraitin dəyişməsi.\n\nDayandırmaq ittiham deyil. Sahəni təhlükəsiz edin, gördüyünüzü verənə deyin və icazəyə baxılmasını gözləyin. Yaxşı rəhbərlər buna görə təşəkkür edir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><path d=\"M300 70 L430 130 L490 260 L430 390 L300 450 L170 390 L110 260 L170 130 Z\" fill=\"#D64545\"/><rect x=\"230\" y=\"236\" width=\"140\" height=\"48\" rx=\"12\" fill=\"#FFFFFF\"/><g transform=\"translate(470,540) scale(0.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"20\" y=\"-176\" width=\"14\" height=\"60\" rx=\"7\" fill=\"#F28C28\" transform=\"rotate(20 27 -120)\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "İşdən əvvəl icazədə sadalanan tədbirlərin yerində olduğunu kim sahədə təsdiq etməlidir?",
+   "a": "İcazə verən, verməzdən əvvəl sahədə yoxlayır, icazə sahibi isə qəbul edib komandanı təlimatlandırmazdan əvvəl yenidən yoxlayır.",
+   "notes": "İki nəfər yoxlayır. Verən verməzdən əvvəl sahədə, sahib qəbul və təlimatdan əvvəl yenidən. İkinci yoxlama dəyişən və ya buraxılanı tutur."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — İcazənin ömür dövrü",
+   "num": "04",
+   "notes": "İcazənin ömrü var: sorğu olunur, hazırlanır, verilir, istifadə olunur, bəzən dayandırılır və nəhayət bağlanır. Bu hissə hər mərhələni izləyir."
+  },
+  {
+   "id": "cycle-1",
+   "layout": "steps",
+   "title": "Ömür dövrü, 1-ci mərhələ: planlaşdırın və hazırlayın",
+   "steps": [
+    [
+     "Sorğu",
+     "Əhatə, yer, avadanlıq, vaxt və komandanı təsvir edin"
+    ],
+    [
+     "Qiymətləndirmək",
+     "Risk qiymətləndirməsi və iş metodunu nəzərdən keçirin"
+    ],
+    [
+     "Hazırlaşmaq",
+     "Ayırma, boşaltma, üfürmə və qaz testlərini planlaşdırın"
+    ],
+    [
+     "Koordinasiya",
+     "Sahədəki digər işlərlə toqquşmanı yoxlayın"
+    ]
+   ],
+   "notes": "Planlaşdırma iş günündən əvvəl başlayır. Sorğu edən işi təsvir edir, risk qiymətləndirməsi yoxlanılır, ayırma və testlər planlaşdırılır və sahə səlahiyyətlisi toqquşmaları yoxlayır.\n\n\"Nasosu təmir et\" çox qeyri-müəyyəndir. Yaxşı sorğu avadanlığın nömrəsini, tapşırığı, yeri, vaxtı və adamları göstərir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"300\" cy=\"110\" r=\"54\" fill=\"#0E2F56\"/><circle cx=\"395\" cy=\"135\" r=\"10\" fill=\"#9AA9B8\"/><circle cx=\"465\" cy=\"205\" r=\"54\" fill=\"#22B38F\"/><circle cx=\"490\" cy=\"300\" r=\"10\" fill=\"#9AA9B8\"/><circle cx=\"465\" cy=\"395\" r=\"54\" fill=\"#F5A623\"/><circle cx=\"395\" cy=\"465\" r=\"10\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"490\" r=\"54\" fill=\"#0E2F56\"/><circle cx=\"205\" cy=\"465\" r=\"10\" fill=\"#9AA9B8\"/><circle cx=\"135\" cy=\"395\" r=\"54\" fill=\"#22B38F\"/><circle cx=\"110\" cy=\"300\" r=\"10\" fill=\"#9AA9B8\"/><circle cx=\"135\" cy=\"205\" r=\"54\" fill=\"#F5A623\"/><circle cx=\"205\" cy=\"135\" r=\"10\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"300\" r=\"90\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"262\" y=\"252\" width=\"76\" height=\"96\" rx=\"8\" fill=\"#F3F6F9\" stroke=\"#0E2F56\" stroke-width=\"6\"/><rect x=\"276\" y=\"276\" width=\"48\" height=\"8\" rx=\"4\" fill=\"#0E2F56\"/><rect x=\"276\" y=\"298\" width=\"36\" height=\"8\" rx=\"4\" fill=\"#0E2F56\"/><rect x=\"276\" y=\"320\" width=\"44\" height=\"8\" rx=\"4\" fill=\"#0E2F56\"/></svg>"
+  },
+  {
+   "id": "cycle-2",
+   "layout": "steps",
+   "title": "Ömür dövrü, 2-ci mərhələ: vermə və qəbul",
+   "steps": [
+    [
+     "Təcrid etmək",
+     "Ayırmaları qoyub yoxlayın; qeyd edin"
+    ],
+    [
+     "Sınaq",
+     "Lazım olan yerdə qaz testi aparın; nəticəni yazın"
+    ],
+    [
+     "Sahəyə baxış",
+     "Verən və sahib işə birlikdə baxır"
+    ],
+    [
+     "Vermək və qəbul etmək",
+     "Hər ikisi imzalayır; sahib komandanı təlimatlandırır"
+    ],
+    [
+     "Asmaq",
+     "Nüsxə iş yerində və idarəetmə otağında saxlanılır"
+    ]
+   ],
+   "notes": "Ardıcıllıq vacibdir: ayırın, test edin, baxın, sonra imzalayın. Əvvəlcə imzalasalar, hələ mövcud olmayan şeyi təsdiq edirlər.\n\nSahə baxışında verən və sahib real ayırma nöqtələri və maneələri göstərir. İmzadan sonra sahib komandanı təlimatlandırır, icazə iş yerində və idarəetmə otağında asılır."
+  },
+  {
+   "id": "during",
+   "layout": "bullets",
+   "title": "İş zamanı",
+   "items": [
+    "İcazəni iş yerində görünən yerdə saxlayın",
+    "Yalnız icazədəki əhatə, yer və vaxt daxilində işləyin",
+    "İcazədə göstərilən intervallarla qaz testini təkrarlayın",
+    "Şərait dəyişəndə dayanıb verənlə əlaqə saxlayın",
+    "Sahəni səliqəli, maneələri yerində saxlayın"
+   ],
+   "notes": "İcazə işdə qalır. Komanda yalnız onun hədləri daxilində işləyir: o yer, o tapşırıq, o vaxt.\n\nHava dəyişə bildiyi üçün qaz testləri göstərilən intervalda təkrarlanır. Sahib komanda ilə əlaqədə qalır, maneələri saxlayır və icazədən fərqlənən bir şey olan kimi verəni çağırır."
+  },
+  {
+   "id": "suspension",
+   "layout": "cards",
+   "title": "İcazənin dayandırılması",
+   "cards": [
+    [
+     "Nə vaxt",
+     "Fasilə, növbə sonu, qurğu pozuntusu, siqnal və ya digər işlə toqquşma"
+    ],
+    [
+     "Təhlükəsiz edin",
+     "İşi təhlükəsiz vəziyyətdə qoyun; nəyin edildiyini və açıq olduğunu yazın"
+    ],
+    [
+     "Qeyd etmək",
+     "Dayandırmanı imzalayıb icazəni qaytarın; ayırmalar adətən yerində qalır"
+    ],
+    [
+     "Yenidən başlama",
+     "Yenidən təsdiq: sahə yoxlaması, lazım olarsa qaz testi və yeni təlimat"
+    ]
+   ],
+   "notes": "İş fasilə verəndə icazə dayandırılır: fasilə, növbə sonu, siqnal və ya digər işlə toqquşma.\n\nİş təhlükəsiz qoyulur və vəziyyət yazılır: nə edilib, nə açıqdır, nə ayrılıb. Ayırmalar adətən qalır. Yenidən başlamazdan əvvəl sahə yenə yoxlanılır, lazımsa test edilir, komanda təlimatlandırılır."
+  },
+  {
+   "id": "handover",
+   "layout": "cards",
+   "title": "Növbə təhvilində icazələr",
+   "cards": [
+    [
+     "Yazılı",
+     "Aktiv və dayandırılmış icazələr statusları ilə təhvil jurnalında sadalanır"
+    ],
+    [
+     "Şifahi",
+     "Gedən və gələn verənlər arasında üzbəüz təhvil"
+    ],
+    [
+     "Sahədə",
+     "İş bitməyibsə, növbəti növbə üçün aydın göstərişlərlə təhlükəsiz qoyulur"
+    ],
+    [
+     "Yenidən təsdiq",
+     "Gələn növbə iş yenidən başlamazdan əvvəl icazəni təsdiq edir"
+    ]
+   ],
+   "notes": "Gələn növbə işi görməyib, ona görə tamamilə təhvildən asılıdır.\n\nHəm yazı, həm söhbətdən istifadə edin: hər aktiv və dayandırılmış icazəni sadalayan jurnal və üzbəüz izah. Qurğunun vəziyyətini sadə sözlərlə deyin, məs. \"klapan çıxarılıb, xətt açıqdır, nasosu işə salmayın\".",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><circle cx=\"300\" cy=\"130\" r=\"70\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"12\"/><path d=\"M300 130 V88.0 M300 130 L331.5 144.0\" stroke=\"#081B33\" stroke-width=\"10\" stroke-linecap=\"round\"/><g transform=\"translate(170,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(430,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"250\" y=\"330\" width=\"100\" height=\"130\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"6\"/><rect x=\"268\" y=\"356\" width=\"64\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"268\" y=\"380\" width=\"48\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"268\" y=\"404\" width=\"58\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><path d=\"M210 400 H245 M355 400 H390\" stroke=\"#22B38F\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "closeout",
+   "layout": "steps",
+   "title": "Təhvil və ləğv",
+   "steps": [
+    [
+     "Tamamlama",
+     "Sahib işin tamamlandığını və ya dayandırıldığını təsdiq edir"
+    ],
+    [
+     "Təmizlik",
+     "Alət, material, tullantı və maneələr götürülür"
+    ],
+    [
+     "Yoxlamaq",
+     "Verən sahə və avadanlığın vəziyyətini yoxlayır"
+    ],
+    [
+     "Ayırmanı götürmək",
+     "Ayırmalar nəzarətli şəkildə çıxarılır"
+    ],
+    [
+     "Ləğv etmək",
+     "İcazə imzalanıb arxivləşdirilir; qurğu qaytarılır"
+    ]
+   ],
+   "notes": "Bağlamaq vermək qədər vacibdir. Sahib işin bitdiyini və ya dayandırıldığını bildirir, sahə təmizlənir, verən yoxlayır və yalnız sonra ayırmalar götürülür, icazə ləğv edilir.\n\nArdıcıllıq adamları qoruyur: enerji yalnız kimsənin yolda heç kim və heç nə olmadığını təsdiq etdikdən sonra qayıdır."
+  },
+  {
+   "id": "validity",
+   "layout": "table",
+   "title": "İcazə etibarlılığı: prosedurda yoxlanacaq tipik qaydalar",
+   "head": [
+    "Bənd",
+    "Nəyi yoxlamalı"
+   ],
+   "rows": [
+    [
+     "Vaxt",
+     "Başlama və bitmə vaxtı; bir icazənin maksimum müddəti"
+    ],
+    [
+     "Əhatə dairəsi",
+     "Bir iş, bir yer, bir avadanlıq"
+    ],
+    [
+     "Uzatma",
+     "Kimin uzada biləcəyi və nəyin yenidən yoxlanılmalı olduğu"
+    ],
+    [
+     "Qaz testləri",
+     "Qaz testinin etibarlılığı və təkrar test intervalları"
+    ],
+    [
+     "Qeydlər",
+     "Ləğv edilmiş icazələrin nə qədər saxlanıldığı"
+    ]
+   ],
+   "notes": "Hər şirkət hədləri özü qoyur, öz prosedurunuzu yoxlayın: bir icazə nə qədər davam edə bilər, kim uzada bilər, qaz nə qədər tez-tez test edilir və bağlanmış icazələr nə qədər saxlanılır.\n\nBaşlamazdan əvvəl icazənizin bitmə vaxtını bilin. Vaxtı keçmiş icazə icazə deyil."
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Növbə dəyişəndə qaynaq işi yarımçıqdır. Gecə növbəsi davam etməzdən əvvəl nə olmalıdır?",
+   "a": "İcazə dayandırılır, sahə təhlükəsiz qoyulur, status yazılı və şifahi ötürülür və iş başlamazdan əvvəl icazə sahədə yenidən təsdiq edilir.",
+   "notes": "İş dayandırılıb təhlükəsiz qoyulur, status yazılı və şəxsən ötürülür, gələn növbə başlamazdan əvvəl sahəni yoxlayır. Yalnız gündüz növbəsinin imzası ilə davam etmək fəlakətlərin məlum səbəbini təkrarlayardı."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Ayırmalar, qaz testləri və qarşılıqlı təsirli işlər",
+   "num": "05",
+   "notes": "Üç şey xüsusi diqqət tələb edir: enerjinin ayrılması, atmosferin test edilməsi və bir-birinə təsir edən işlərin idarəsi."
+  },
+  {
+   "id": "isolation",
+   "layout": "steps",
+   "title": "İcazə sistemində enerji ayırması",
+   "steps": [
+    [
+     "İşarələmək",
+     "Bütün enerji mənbələri: elektrik, proses, yığılmış"
+    ],
+    [
+     "Təcrid etmək",
+     "Sertifikatdakı ayırma nöqtələrindən istifadə edin"
+    ],
+    [
+     "Kilidləyib etiketləyin",
+     "Hər nöqtə qıfıllanıb etiketlənir; açarlar nəzarətdədir"
+    ],
+    [
+     "Yoxlamaq",
+     "İşdən əvvəl sıfır enerjini sübut edin"
+    ]
+   ],
+   "notes": "Enerji elektrik, təzyiq, xətdə kimyəvi maddə, qaldırılmış yük və ya yay ola bilər. Hər mənbəni tapın, ayırın, qıfıllayıb etiketləyin, sonra heç nə qalmadığını sübut edin.\n\nSübut vacibdir. Nasosun ikinci qidalanması və ya xəttin təzyiqi ola bilər. İşə salmağa cəhd edin, manometrlərə baxın, uyğun cihazla test edin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"358\" width=\"560\" height=\"44\" fill=\"#9AA9B8\"/><path d=\"M250 340 L350 420 V340 L250 420 Z\" fill=\"#0E2F56\"/><rect x=\"294\" y=\"270\" width=\"12\" height=\"70\" fill=\"#081B33\"/><rect x=\"240\" y=\"258\" width=\"120\" height=\"18\" rx=\"9\" fill=\"#081B33\"/><path d=\"M300 270 V230\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><g transform=\"translate(300,210) scale(1.1)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g><path d=\"M360 240 l0 30\" stroke=\"#081B33\" stroke-width=\"4\"/><rect x=\"330\" y=\"270\" width=\"60\" height=\"90\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"340\" y=\"310\" width=\"40\" height=\"8\" rx=\"4\" fill=\"#FFFFFF\"/><rect x=\"340\" y=\"328\" width=\"30\" height=\"8\" rx=\"4\" fill=\"#FFFFFF\"/><circle cx=\"360\" cy=\"284\" r=\"6\" fill=\"#FFFFFF\"/><g transform=\"translate(200,150) scale(0.8)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#22B38F\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g><g transform=\"translate(400,140) scale(0.8)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#0E2F56\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g><path d=\"M210 175 L290 215 M392 165 L312 215\" stroke=\"#9AA9B8\" stroke-width=\"6\"/></svg>"
+  },
+  {
+   "id": "isolation-rules",
+   "layout": "cards",
+   "title": "Həyat qoruyan ayırma qaydaları",
+   "cards": [
+    [
+     "Müsbət ayırma",
+     "Proses sistemlərində tək bağlı klapandan lövhə, kor flans və ya çıxarılmış boru hissəsini üstün tutun"
+    ],
+    [
+     "Yığılmış enerji",
+     "İşdən əvvəl təzyiqi buraxın, boşaldın, havalandırın və hərəkətli hissələri bloklayın"
+    ],
+    [
+     "Şəxsi qıfıllar",
+     "Risk altında olan hər kəs öz qıfılını, çox vaxt qrup qıfıl qutusu vasitəsilə, vura bilər"
+    ],
+    [
+     "Çıxarma",
+     "Ayırmalar yalnız icazə təhvil verildikdən sonra səlahiyyətli şəxs tərəfindən götürülür"
+    ]
+   ],
+   "notes": "Tək bağlı klapan sıza və ya səhvən açıla bilər. Kor flans, lövhə və ya çıxarılmış boru fiziki kəsik verir.\n\nYığılanı buraxın: boşaldın, havalandırın, bloklayın. Risk altında olan hər kəs, çox vaxt qıfıl qutusu vasitəsilə, öz qıfılını vurur ki, işləyərkən heç kim enerjini bərpa edə bilməsin."
+  },
+  {
+   "id": "gas-test",
+   "layout": "cards",
+   "title": "İcazələr üçün qaz testi",
+   "cards": [
+    [
+     "Kim",
+     "Yalnız kalibrlənmiş, bump testli cihazla səlahiyyətli qaz testçiləri"
+    ],
+    [
+     "Nə",
+     "Oksigen, alışan qaz və qurğuya aid zəhərli qazlar, məs. H2S və ya CO"
+    ],
+    [
+     "Harada",
+     "İş nöqtəsində və qaz yığıla biləcək yerlərdə: alçaq yerlər, drenajlar, avadanlığın içi"
+    ],
+    [
+     "Nə vaxt",
+     "Vermədən əvvəl, fasilədən sonra başlamazdan əvvəl və icazədəki təkrar intervalda"
+    ]
+   ],
+   "notes": "Qaz testini yoxlanılmış və kalibrlənmiş cihazla səlahiyyətli testçi aparır.\n\nAdamların nəfəs alacağı və qazın yığıla biləcəyi yerləri, alçaq yerləri və avadanlıq içini test edin. Nəticə yalnız testin vaxtı və yeri üçün doğrudur, icazənin dediyi kimi və fasilədən sonra təkrarlayın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"320\" y=\"220\" width=\"240\" height=\"320\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"340\" y=\"240\" width=\"200\" height=\"280\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><ellipse cx=\"440.0\" cy=\"220\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><rect x=\"370.0\" y=\"206\" width=\"140\" height=\"14\" rx=\"6\" fill=\"#0E2F56\"/><g transform=\"translate(170,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(240,360) scale(0.45)\"><rect x=\"-80\" y=\"-130\" width=\"160\" height=\"260\" rx=\"28\" fill=\"#F5A623\"/><rect x=\"-60\" y=\"-104\" width=\"120\" height=\"120\" rx=\"12\" fill=\"#081B33\"/><rect x=\"-46\" y=\"-92\" width=\"70\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-66\" width=\"62\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-40\" width=\"54\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-14\" width=\"46\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><circle cx=\"-30\" cy=\"70\" r=\"16\" fill=\"#0E2F56\"/><circle cx=\"30\" cy=\"70\" r=\"16\" fill=\"#0E2F56\"/><rect x=\"-20\" y=\"-160\" width=\"40\" height=\"34\" rx=\"8\" fill=\"#9AA9B8\"/></g><path d=\"M260 330 Q330 260 430 214\" stroke=\"#081B33\" stroke-width=\"6\" fill=\"none\"/></svg>"
+  },
+  {
+   "id": "hot-work",
+   "layout": "cards",
+   "title": "İcazədə odlu iş ehtiyat tədbirləri",
+   "cards": [
+    [
+     "Yanar materiallar",
+     "Yanar materialları uzaqlaşdırın; OSHA 1910.252 mümkün olan yerdə 35 fut (10,7 m) göstərir"
+    ],
+    [
+     "Yanğın növbətçisi",
+     "35 fut daxilində yanar material olanda tələb olunur; işdən sonra ən azı 30 dəq qalır"
+    ],
+    [
+     "Yanğınsöndürənlər",
+     "Dərhal istifadəyə hazır uyğun yanğınsöndürmə avadanlığı"
+    ],
+    [
+     "Qaz testi",
+     "İcazənin tələb etdiyi kimi işdən əvvəl və iş zamanı alışan qaz testi"
+    ]
+   ],
+   "notes": "Yanğına yanacaq, oksigen və alışma lazımdır, odlu iş isə alışma gətirir. Yanacağı götürün və ya örtün, yanğın növbətçisi və yanğınsöndürən qoyun, alışan qazı test edin.\n\nSlayd OSHA-nın istinad məsafəsi və növbətçilik vaxtını verir. Obyektiniz daha çox tələb edə bilər. Qığılcım barmaqlıq və açıqlıqlardan aşağı səviyyələrə düşür.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"200\" y=\"430\" width=\"260\" height=\"20\" fill=\"#9AA9B8\"/><g transform=\"translate(250,530) scale(0.95)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(370,420) scale(0.7)\"><path d=\"M0 -90 C40 -40 60 -10 40 30 C30 55 -30 55 -40 30 C-55 -5 -30 -30 -10 -50 C-10 -20 10 -20 0 -90 Z\" fill=\"#F5A623\"/><path d=\"M0 -20 C20 0 25 20 12 36 C5 44 -12 44 -18 34 C-26 18 -10 2 0 -20 Z\" fill=\"#D64545\"/></g><circle cx=\"410\" cy=\"370\" r=\"6\" fill=\"#F5A623\"/><circle cx=\"440\" cy=\"400\" r=\"6\" fill=\"#F5A623\"/><circle cx=\"390\" cy=\"340\" r=\"6\" fill=\"#F5A623\"/><circle cx=\"460\" cy=\"360\" r=\"6\" fill=\"#F5A623\"/><g transform=\"translate(520,540) scale(0.9)\"><rect x=\"-34\" y=\"-150\" width=\"68\" height=\"150\" rx=\"24\" fill=\"#D64545\"/><rect x=\"-14\" y=\"-176\" width=\"28\" height=\"30\" fill=\"#081B33\"/><path d=\"M14 -168 h40 v40\" stroke=\"#081B33\" stroke-width=\"8\" fill=\"none\"/><rect x=\"-26\" y=\"-100\" width=\"52\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\"/></g><circle cx=\"320\" cy=\"420\" r=\"250\" fill=\"none\" stroke=\"#22B38F\" stroke-width=\"6\" stroke-dasharray=\"18 14\"/></svg>"
+  },
+  {
+   "id": "simops",
+   "layout": "cards",
+   "title": "Qarşılıqlı təsirli və eyni vaxtda işlər",
+   "cards": [
+    [
+     "Koordinasiya iclası",
+     "Toqquşmaları görmək üçün hər sahədəki planlaşdırılmış icazələrin gündəlik baxışı"
+    ],
+    [
+     "Çarpaz istinad",
+     "Ortaq ayırma və ya avadanlığı olan icazələr bir-birinə nömrə ilə istinad edir"
+    ],
+    [
+     "İcazə lövhəsi",
+     "İdarəetmə otağında sahə üzrə aktiv və dayandırılmış icazələrin göstərilməsi"
+    ],
+    [
+     "Toqquşma qaydaları",
+     "Məsələn, açılan xətt və ya havalandırılan tank yaxınlığında odlu iş olmaz"
+    ]
+   ],
+   "notes": "İki təhlükəsiz iş birlikdə təhlükəli ola bilər, məsələn havalandırılan tank yaxınlığında qaynaq.\n\nGündəlik koordinasiya, bütün aktiv icazələri göstərən lövhə və icazələr arası istinad toqquşmanı baş verməzdən əvvəl görünən edir. İki icazə ayırma paylaşırsa, hər ikisi bağlanana qədər qalır.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"60\" y=\"60\" width=\"480\" height=\"480\" rx=\"30\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"100\" y=\"110\" width=\"160\" height=\"140\" rx=\"12\" fill=\"#0E2F56\" opacity=\".85\"/><rect x=\"330\" y=\"110\" width=\"170\" height=\"140\" rx=\"12\" fill=\"#9AA9B8\"/><rect x=\"100\" y=\"330\" width=\"400\" height=\"160\" rx=\"12\" fill=\"#0E2F56\" opacity=\".25\"/><g transform=\"translate(180,200) scale(0.45)\"><path d=\"M0 -90 C40 -40 60 -10 40 30 C30 55 -30 55 -40 30 C-55 -5 -30 -30 -10 -50 C-10 -20 10 -20 0 -90 Z\" fill=\"#F5A623\"/><path d=\"M0 -20 C20 0 25 20 12 36 C5 44 -12 44 -18 34 C-26 18 -10 2 0 -20 Z\" fill=\"#D64545\"/></g><path d=\"M400 180 l30 -40 l30 40 z\" fill=\"#F5A623\"/><circle cx=\"300\" cy=\"290\" r=\"44\" fill=\"#D64545\"/><rect x=\"278\" y=\"284\" width=\"44\" height=\"12\" fill=\"#FFFFFF\"/><path d=\"M170 410 H430\" stroke=\"#081B33\" stroke-width=\"14\" stroke-dasharray=\"30 16\"/></svg>"
+  },
+  {
+   "id": "electronic",
+   "layout": "bullets",
+   "title": "Kağız və elektron icazə sistemləri",
+   "items": [
+    "Elektron sistemlər toqquşmaları və aktiv ayırmaları avtomatik göstərə bilər",
+    "Onlar sahə baxışını, təlimatı və təhvil yoxlamasını əvəz etmir",
+    "Kağız sistemləri nizamlı arxiv, asma və təhvil jurnalı tələb edir",
+    "Hər iki halda onun nə qədər yaxşı işlədiyini prosedur, təlim və auditlər müəyyən edir"
+   ],
+   "notes": "Proqram təminatı toqquşan işlər barədə xəbərdar edə və aktiv ayırmaları göstərə bilər. Nizamlı arxiv, asma və jurnallar olsa, kağız da yaxşı işləyə bilər.\n\nHeç biri sahəyə getmir. Baxış, təlimat və təhvil yoxlaması insan işi olaraq qalır."
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "İki işə eyni nasosun ayrılması lazımdır: kipləşdirici dəyişmə və boru təmiri. İcazələr necə əlaqələndirilməlidir?",
+   "a": "Hər iki icazə bir-birinə və bir ayırma sertifikatına istinad edir. Ayırmalar hər iki icazə təhvil verilib ləğv edilənə qədər qalır.",
+   "notes": "Hər iki icazə bir-birinə və eyni ayırma sertifikatına istinad edir. Kipləşdirici əvvəl bitsə, nasos ayrılmış qalır, çünki boru təmiri hələ ondan asılıdır."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Monitorinq, audit və geniş yayılmış çatışmazlıqlar",
+   "num": "06",
+   "notes": "Son hissə icazə sistemlərinin harada sıradan çıxdığına və qəzadan əvvəl bunu necə görməyə baxır."
+  },
+  {
+   "id": "failures",
+   "layout": "table",
+   "title": "Audit və hadisələrdə rast gəlinən geniş yayılmış icazə çatışmazlıqları",
+   "head": [
+    "Uğursuzluq",
+    "Nəticə"
+   ],
+   "rows": [
+    [
+     "İcazə sahəyə baxılmadan verilib",
+     "Tədbirlər yazılıb, amma yerində deyil"
+    ],
+    [
+     "Qeyri-müəyyən əhatə və ya yer",
+     "İş qiymətləndiriləndən kənara çıxır"
+    ],
+    [
+     "Ayırma yoxdur və ya səhvdir",
+     "Enerjinin və ya təhlükəli materialın buraxılması"
+    ],
+    [
+     "İcazələr arasında çarpaz istinad yoxdur",
+     "Üzərində iş gedərkən qurğu işə salınıb"
+    ],
+    [
+     "Zəif növbə təhvili",
+     "Növbəti növbə açıq işdən xəbərsizdir"
+    ],
+    [
+     "İcazə iş yerində deyil",
+     "Komanda tədbirlərdən xəbərsizdir"
+    ]
+   ],
+   "notes": "Hər çatışmazlığı və nəticəsini oxuyun. Bunlar adi qısa yollardır: sahə baxışı yoxdur, qeyri-müəyyən əhatə, çatışmayan ayırma, zəif təhvil, heç kimin bağlamadığı icazə.\n\nHeç biri pis niyyət tələb etmir, yalnız tələsmə və vərdiş. Buna görə kimsə gedən işləri müntəzəm yoxlamalıdır."
+  },
+  {
+   "id": "monitoring",
+   "layout": "cards",
+   "title": "Aktiv icazələrin fəal monitorinqi",
+   "cards": [
+    [
+     "Sahə yoxlamaları",
+     "Rəhbərlər və SƏTƏM gedən işlərə baxıb sahəni icazə ilə müqayisə edir"
+    ],
+    [
+     "Suallar",
+     "Komandadan təhlükələr və fövqəladə halda nə etməli olduqlarını soruşun"
+    ],
+    [
+     "Düzəlişlər",
+     "Boşluqları yerində dayandırıb düzəldin; qeyd edin"
+    ],
+    [
+     "Meyllər",
+     "Tapıntıları toplayın, təkrarlanan problemlərə tədbir görün"
+    ]
+   ],
+   "notes": "Monitorinq gedən işlərə baxmaq deməkdir. İcazədə yazılanı gördüyünüzlə müqayisə edin, komandadan təhlükələri soruşun.\n\nCavab verə bilmirlərsə, təlimat uğursuz olub. Dərhal düzəldin, tapıntını yazın və çoxlu baxışda qanunauyğunluq axtarın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(380,300) scale(0.85)\"><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"300\" rx=\"18\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"-50\" y=\"-168\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"-80\" y=\"-100\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -85 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-92\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"-44\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -29 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-36\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"12\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 27 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"20\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"68\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 83 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"76\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/></g><g transform=\"translate(150,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><circle cx=\"250\" cy=\"260\" r=\"50\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"12\"/><path d=\"M286 296 L330 340\" stroke=\"#0E2F56\" stroke-width=\"16\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "audit",
+   "layout": "bullets",
+   "title": "İcazə sisteminin auditi",
+   "items": [
+    "Ləğv edilmiş icazələrdən seçmə: tamdır, imzalanıb, qaz testləri qeyd olunub",
+    "İmza atanları səlahiyyət reyestri ilə yoxlayın",
+    "Ayırma sertifikatlarının icazə və çertyojlarla uyğunluğunu yoxlayın",
+    "Verənlər, sahiblər və işçilərlə sistemin praktikada necə işlədiyi barədə müsahibə edin",
+    "Tapıntıları bildirin və düzəldici tədbirləri bağlanana qədər izləyin"
+   ],
+   "notes": "Audit geriyə və geniş baxır: bağlanmış icazələr tam idimi, imzalayanlar səlahiyyətli idimi, ayırma sertifikatları çertyoja uyğundurmu, istifadəçilər sistem barədə nə düşünür?\n\nTapıntılara sahib və tarix lazımdır. Hər il eyni problemi tapan audit tədbirlərin işləmədiyini göstərir."
+  },
+  {
+   "id": "culture",
+   "layout": "cards",
+   "title": "Sistemi güclü saxlayan davranışlar",
+   "cards": [
+    [
+     "Vaxt ayırın",
+     "Növbə başlayanda tələsik icazə verməyin; əvvəlki gün planlaşdırın"
+    ],
+    [
+     "Etiraz edin",
+     "Sahiblər işə uyğun olmayan icazəni qəbul etmir"
+    ],
+    [
+     "Məlumat vermək",
+     "İcazə ilə bağlı az qala qəzalar bildirilir və araşdırılır"
+    ],
+    [
+     "Rəhbərlik edin",
+     "Menecerlər icazələri sahədə yoxlayır, yaxşı təcrübəni tərifləyir"
+    ]
+   ],
+   "notes": "Sistem gündəlik davranış qədər güclüdür. İcazələri əvvəlki gün planlaşdırın, işə uyğun olmayanı qəbul etməyin, az qala qəzaları bildirin, menecerlərin şəxsən yoxlamasını gözləyin.\n\nSağlam sahənin əlaməti icazəni düzəltmək üçün işi dayandırmağın normal olması və buna görə heç kimin günahlandırılmamasıdır."
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Sahə yoxlamasında icazənin iş yerində yox, sahə ofisində olduğunu görürsünüz. Nə edirsiniz?",
+   "a": "İşi dayandırın, komandanı icazə üzrə təlimatlandırın, iş yerində asın və tapıntını sonrakı tədbir üçün yazın.",
+   "notes": "İşdəki komanda hədləri və tədbirləri görmür. Dayandırın, icazəni iş yerinə gətirin, komandanı təlimatlandırın, tapıntını yazın. Sonra onun niyə ofisdə qaldığını soruşun."
+  },
+  {
+   "id": "deep-1",
+   "title": "İcazə əslində nə edir",
+   "notes": "Bir sətirdə: icazə adamları görüşdürür, toqquşmaları göstərir, hədləri qoyur və qeyd saxlayır. Sisteminiz bu dörd işi görmürsə, o, nəzarət yox, sənəd işidir.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Adamları danışdırır",
+     "Verən və sahib işdə görüşüb nəyin təhlükəsiz, nəyin olmadığını razılaşmalıdır."
+    ],
+    [
+     "Toqquşmaları göstərir",
+     "Aktiv icazələr lövhəsi birlikdə görülməməli olan işi üzə çıxarır."
+    ],
+    [
+     "Hədləri qoyur",
+     "İcazə bir işi, bir yeri və bir vaxtı əhatə edir, artıq heç nəyi."
+    ],
+    [
+     "İz qoyur",
+     "İmzalar kimin yoxladığını, qəbul etdiyini, dayandırdığını və təhvil verdiyini göstərir."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: növbə dəyişikliyi (şərti)",
+   "notes": "Bu şərti haldır. \"İş davam edir\" növbəti növbəyə hərəkət edə biləcəyi heç nə demir. Onlara avadanlığın vəziyyəti lazımdır: nə çıxarılıb, nə açıqdır, nə işə salınmamalıdır.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Qoruyucu klapan çıxarılıb; iş bitməyib"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Təhvildə yalnız \"iş davam edir\" qeyd olunub"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Klapanın çıxarıldığını deyin, avadanlığı etiketləyin, icazəni dayandırın"
+    ],
+    [
+     "Dərs",
+     "Təhvil qurğunun hansı vəziyyətdə olduğunu deməlidir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: əlavə tapşırıq (şərti)",
+   "notes": "Komanda yeni yerə keçməyib, amma metodu, onunla da təhlükəni dəyişib. İcazə yalnız harada olduğunuzu yox, nə etdiyinizi də məhdudlaşdırır.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Soyuq iş icazəsi olan komanda cilalamağa başlayır"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Cilalama qığılcım yaradır: bu odlu işdir"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Dayanın, odlu iş icazəsi istəyin, qazı test edin"
+    ],
+    [
+     "Dərs",
+     "İcazə yalnız yeri yox, metodu da məhdudlaşdırır"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: icazə xülasəsi",
+   "notes": "Doldurulmuş nümunəni sətir-sətir oxuyun. Orada olmayan adam işi, hədlərini, necə təhlükəsiz edildiyini və necə təhvil verilməli olduğunu başa düşə bilərmi? Yaxşı icazənin sınağı budur.",
+   "layout": "table",
+   "head": [
+    "Sahə",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "İş",
+     "4-cü xəttin flansında kipləşdirici dəyişmək"
+    ],
+    [
+     "Yer və vaxt",
+     "B boru rəfi, 08:00–17:00"
+    ],
+    [
+     "Ayırmalar",
+     "Klapanlar qıfıllanıb, xətt boşaldılıb və kor flans qoyulub"
+    ],
+    [
+     "Tədbirlər",
+     "Qaz testi, üz qoruyucu, aşağıda maneə"
+    ],
+    [
+     "Təhvil",
+     "Xətt yenidən yığılıb, sahə təmizdir, qıfıllar sadalanıb"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "Bu mənbələr daha dərin məlumat verir. Gündəlik işdə obyekt proseduru birincidir; başqa yerdə oxuduğunuzla ziddiyyət varsa, prosedurun sahibindən soruşun.",
+   "layout": "bullets",
+   "items": [
+    "UK HSE HSG250 (2005), Guidance on permit-to-work systems",
+    "The Public Inquiry into the Piper Alpha Disaster, 1990",
+    "ISO 45001:2018, 8.1 bəndi",
+    "Obyektin icazə proseduru üstünlüyə malikdir"
+   ]
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "İş icazəsi üçün qızıl qaydalar",
+   "items": [
+    "Etibarlı icazə yoxdursa, iş yoxdur",
+    "İcazədən əvvəl planlaşdırın və qiymətləndirin",
+    "İmzalamazdan əvvəl sahəyə baxın",
+    "Ayırın, qıfıllayın, etiketləyin, yoxlayın",
+    "İcazə tələb edəndə qaz testi",
+    "Komandanın hər üzvünə təlimat verin",
+    "Əhatə, yer və vaxt daxilində qalın",
+    "Yazılı dayandırın və təhvil verin",
+    "Əlaqəli icazələri çarpaz istinad edin",
+    "Yalnız təhlükəsiz sahəni təhvil verin"
+   ],
+   "notes": "On qayda kursu ümumiləşdirir. Özünüzü yoxlayın: slaydı bağlayıb planlaşdırmadan təhvilə qədər sıra ilə deməyə çalışın."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "İcazə yalnız adamlar yoxlayanda, ünsiyyət quranda və ona əməl edəndə işləyir",
+   "sub": "İşi planlaşdırın, tədbirləri sahədə yoxlayın, komandanı təlimatlandırın, dəyişiklikləri idarə edin və qurğunu təhlükəsiz qaytarın.",
+   "notes": "İşi planlaşdırın, yerində yoxlayın, komandanı təlimatlandırın, hər dəyişikliyi idarə edin və qurğunu təhlükəsiz qaytarın. İcazə bunları edən adamlar qədər yaxşıdır."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Yekun imtahan",
+   "items": [
+    "Kursun sual bankından təsadüfi seçilmiş 20 sual",
+    "Test: hər sualda bir düzgün cavab",
+    "30 dəqiqə; keçid balı 80% (20-dən 16)",
+    "İki cəhd; ikinci cəhddən əvvəl kursu təkrar edin",
+    "Uğur qazanan namizədlər nömrələnmiş bitirmə sertifikatı alır"
+   ],
+   "notes": "İmtahanda təsadüfi seçilmiş 20 sual, 30 dəqiqə və 80 faiz keçid balı var. İki cəhdiniz var, başlamazdan əvvəl əmin olmadığınız hissələri təkrarlayın."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik — icazə ilə təhlükəsiz işləyin",
+   "sub": "20 suallıq yekun imtahana başlamaq üçün İmtahan bölməsini açın.",
+   "notes": "Hazır olanda \"Exam\" bölməsini açın. Tələsməyin və hər sualı tam oxuyun."
+  }
+ ]
+}
