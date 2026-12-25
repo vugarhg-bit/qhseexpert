@@ -29,6 +29,20 @@ def mk(line, n):
     else: s |= {'layout': 'bullets', 'items': p[1:]}
     return s
 
+def counts():
+    """Slide count quoted on each course page: source slides plus the player's own animated ones."""
+    for lang in ('en', 'ru', 'az'):
+        extra = (ROOT / 'assets' / 'course-extra' / f'{lang}.txt').read_text(encoding='utf-8')
+        live = {b.split('\n')[0].strip(): sum(bool(re.match(r'[FPCXSL]: ', l)) for l in b.split('\n')) for b in re.split(r'^# ', extra, flags=re.M)[1:]}
+        for page in (ROOT / 'training').glob('*/index.html' if lang == 'en' else f'*/{lang}/index.html'):
+            slug = page.parts[-2 if lang == 'en' else -3]
+            h = page.read_text(encoding='utf-8')
+            m = re.search(r'const DATA = (\{.*\});\n', h)
+            if not m: continue
+            n = len(json.loads(m.group(1))['slides']) + live.get(slug, 0)
+            pat = r'(<p>[^<]{0,40}QE-[A-Z]+-\d\d · \d+ hissədə )\d+( )' if lang == 'az' else r'(<p>[^<]{0,40}QE-[A-Z]+-\d\d · )\d+( )'
+            page.write_text(re.sub(pat, lambda x: x[1] + str(n) + x[2], h), encoding='utf-8')
+
 def main():
     for lang in ('en', 'ru', 'az'):
         S = blocks(f's-{lang}.txt')
@@ -57,6 +71,7 @@ def main():
             data['notes'] = [s.get('notes', '') for s in c['slides']]; data['titles'] = [s['title'] for s in c['slides']]
             h = h[:m.start(1)] + json.dumps(data) + h[m.end(1):]
             page.write_text(h, encoding='utf-8')
+    counts()
     print('patches applied')
 
 if __name__ == '__main__':

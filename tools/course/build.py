@@ -195,7 +195,7 @@ def build(c, lang='en', avail=('en',)):
         t = t.replace('pay the registration fee by card (Visa, Mastercard).', 'pay USD 88 by card (Visa, Mastercard). The price includes the course manual and presentation, which you can download after payment.')
         t = t.replace('a QHSE Expert awareness course. It is not an accredited qualification.', 'the QHSE Expert Internal Auditor professional course. It is not a Lead Auditor qualification.')
         t = t.replace('customer_email=${encodeURIComponent(mail)}"', 'customer_email=${encodeURIComponent(mail)}&customer_name=${encodeURIComponent(name)}"')
-    if lang != 'en': t = T.apply_ui(t, lang, soon=bool(c.get('certSoon')))
+    if lang != 'en': t = T.apply_ui(t, lang, soon=bool(c.get('certSoon')), pro=bool(c.get('pro')))
     for k, v in rep.items(): t = t.replace(k, v)
     if c['status'] == 'Approved': t = t.replace('<meta name="robots" content="noindex,nofollow">', '')
     out = ROOT / 'training' / c['slug'] / ('index.html' if lang == 'en' else lang + '/index.html')

@@ -109,9 +109,25 @@ SOON_ROWS = [
   '<li>Bu kurs üzrə rəsmi sertifikatın qeydiyyatı tezliklə açılacaq.</li>'),
 ]
 
-def apply_ui(t, lang, soon=False):
+# paid Internal Auditor courses: these replace the free-course rows about the $20 certificate
+PRO_ROWS = [
+ ('Course __CODE__ · __NS__ slides in __NP__ parts · final exam of 20 questions, pass mark 80% · course and exam free · numbered, verifiable certificate after registration (USD 88, includes the manual and presentation).',
+  'Курс __CODE__ · __NS__ слайдов в __NP__ частях · итоговый экзамен из 20 вопросов, проходной балл 80% · курс и экзамен бесплатны · проверяемый сертификат с номером после регистрации (88 USD, включая руководство и презентацию).',
+  'Kurs __CODE__ · __NP__ hissədə __NS__ slayd · 20 suallıq yekun imtahan, keçid balı 80% · kurs və imtahan pulsuzdur · qeydiyyatdan sonra nömrəli, yoxlanıla bilən sertifikat (88 USD, vəsait və təqdimat daxildir).'),
+ ('<li>Press <b>Pay $88: certificate, manual and presentation</b> and pay USD 88 by card (Visa, Mastercard). The price includes the course manual and presentation, which you can download after payment.</li>',
+  '<li>Нажмите <b>Оплатить $88: сертификат, руководство и презентация</b> и оплатите 88 USD картой (Visa, Mastercard). В цену входят руководство курса и презентация (на английском языке), которые можно скачать после оплаты.</li>',
+  '<li><b>$88 ödə: sertifikat, vəsait və təqdimat</b> düyməsini basın və kartla (Visa, Mastercard) 88 USD ödəyin. Qiymətə ödənişdən sonra yükləyə biləcəyiniz kurs vəsaiti və təqdimat (ingilis dilində) daxildir.</li>'),
+ ('>Pay $88: certificate, manual and presentation</a>', '>Оплатить $88: сертификат, руководство и презентация</a>', '>$88 ödə: sertifikat, vəsait və təqdimat</a>'),
+ ('This certificate confirms completion of the QHSE Expert Internal Auditor professional course. It is not a Lead Auditor qualification. It is valid only after paid registration; registered numbers can be checked at qhseexpert.com/verify. It does not replace training, licences or permits required by law. The fee is paid under the <a href="/terms/training/">Training Terms</a> you accepted before the exam.',
+  'Этот сертификат подтверждает прохождение профессионального курса QHSE Expert «Внутренний аудитор». Он не является квалификацией Lead Auditor. Он действителен только после оплаченной регистрации; зарегистрированные номера можно проверить на qhseexpert.com/verify. Он не заменяет обучение, лицензии и допуски, которые требует закон. Взнос оплачивается на условиях <a href="/terms/training/#ru">Условий обучения</a>, с которыми вы согласились перед экзаменом.',
+  'Bu sertifikat QHSE Expert "Daxili auditor" peşəkar kursunun başa çatdırıldığını təsdiq edir. O, Lead Auditor ixtisası deyil. Yalnız ödənişli qeydiyyatdan sonra qüvvədədir; qeydiyyatdan keçmiş nömrələri qhseexpert.com/verify ünvanında yoxlamaq olar. O, qanunun tələb etdiyi təlimi, lisenziyaları və icazələri əvəz etmir. Haqq imtahandan əvvəl qəbul etdiyiniz <a href="/terms/training/#az">Təlim şərtləri</a> əsasında ödənilir.'),
+]
+
+def apply_ui(t, lang, soon=False, pro=False):
     i = {'ru': 1, 'az': 2}[lang]
     rows = ROWS + (SOON_ROWS if soon else [])
+    if pro:
+        rows = PRO_ROWS + [r for r in rows if not any(k in r[0] for k in ('($20)', 'Pay $20', 'awareness course'))]
     for r in rows:
         if r[0] not in t:
             if soon and 'Pay $20' in r[0]: continue   # replaced by the disabled certificate button

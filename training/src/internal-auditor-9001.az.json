@@ -1,0 +1,1911 @@
+{
+ "slug": "internal-auditor-9001",
+ "code": "QE-IAP-01",
+ "title": "Daxili auditor: peşəkar səviyyə (ISO 9001:2026)",
+ "subtitle": "ISO 9001:2026 və ISO 19011:2026 ilə daxili auditi planlaşdırın, aparın və hesabat verin",
+ "summary": "Audit prinsipləri, ISO 9001:2026-nın 4–10-cu bəndləri, audit proqramı, hazırlıq, sübutlar, tapıntılar, hesabatlar və düzəldici tədbirlər.",
+ "duration": "1 saat 15 dəq",
+ "status": "Approved",
+ "date": "2026-12-17",
+ "plan": {
+  "1": 3,
+  "2": 3,
+  "3": 4,
+  "4": 4,
+  "5": 4,
+  "6": 2
+ },
+ "pro": true,
+ "slides": [
+  {
+   "layout": "cover",
+   "title": "Daxili auditor: peşəkar səviyyə",
+   "sub": "ISO 9001:2026 və ISO 19011:2026",
+   "meta": "QHSE Expert · QE-IAP-01 kursu",
+   "id": "cover",
+   "notes": "Bu peşəkar kurs öz təşkilatınızın prosesləri üzərində keyfiyyət idarəetmə sistemini audit etməyi öyrədir. Hər slaydın altındakı izahı oxuyun: hər tələbin və audit metodunun əsaslandırması oradadır.\n\nO, auditlər barədə yalnız bilmək yox, onları aparmaq istədiyinizi güman edir."
+  },
+  {
+   "layout": "bullets",
+   "title": "Nəyi bacaracaqsınız",
+   "items": [
+    "Riskə əsaslanan daxili audit proqramı planlaşdırmaq",
+    "Audit planı və işçi yoxlama siyahıları hazırlamaq",
+    "Sübut toplamaq: müsahibə, müşahidə, qeydlər",
+    "Meyar, fakt və miqyasla uyğunsuzluq yazmaq",
+    "Hesabat hazırlayıb düzəldici tədbirlərə qədər izləmək",
+    "Uzaqdan və hibrid auditlər aparmaq (ISO 19011:2026-da yeni)"
+   ],
+   "notes": "Sonda auditləri riskə görə planlaşdıra, plan və qeydlər hazırlaya, sübut toplaya, onu tələblə müqayisə edə, aydın yaza və tədbirin işlədiyini yoxlaya bilməlisiniz.\n\nBu bacarıqlar bir-birinin üzərində qurulur, hissələri sıra ilə keçin.",
+   "id": "objectives"
+  },
+  {
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Müstəqil öyrənmə"
+   ],
+   "rows": [
+    [
+     "1",
+     "Audit və daxili auditorun rolu",
+     "10 dəq"
+    ],
+    [
+     "2",
+     "Auditor gözü ilə ISO 9001:2026: 4–7-ci bəndlər",
+     "10 dəq"
+    ],
+    [
+     "3",
+     "8–10-cu bəndlər: əməliyyat, qiymətləndirmə, təkmilləşdirmə",
+     "10 dəq"
+    ],
+    [
+     "4",
+     "Audit proqramı və hazırlıq",
+     "10 dəq"
+    ],
+    [
+     "5",
+     "Auditin aparılması, tapıntılar və hesabat",
+     "10 dəq"
+    ],
+    [
+     "6",
+     "Düzəldici tədbirlər, etika və xüsusi hallar",
+     "10 dəq"
+    ],
+    [
+     "İmtahan",
+     "20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Kurs auditorun rolundan tələblərə, sonra planlaşdırmaya, sahə işinə, hesabata və izləməyə keçir.\n\nStandarta aid hissələr auditor nöqteyi-nəzərindən yazılıb: yalnız nə tələb olunduğunu yox, onun yerinə yetirildiyini necə biləcəyinizi də göstərir.",
+   "id": "course-map"
+  },
+  {
+   "layout": "bullets",
+   "title": "Bu kursda istifadə olunan standartlar",
+   "items": [
+    "ISO 9001:2026: meyarlar, nəyi audit etmək (16 sentyabr 2026-da dərc edilib)",
+    "ISO 19011:2026: metod, necə audit etmək (2026-nın mayında dərc edilib)",
+    "ISO 9000: əsaslar və lüğət",
+    "ISO 9001:2015-dən keçid 30 sentyabr 2029-da bitir",
+    "Vəsaitdəki ▲ işarəsi 2026 nəşrlərindəki yeniliyi göstərir"
+   ],
+   "notes": "İki növ sənədi ayrı tutun. ISO 9001 meyar verir: təşkilat nəyi yerinə yetirməlidir. ISO 19011 metod üzrə təlimat verir: necə audit etmək. ISO 9000 sözləri izah edir.\n\nŞirkətinizin prosedurları, müştəri müqavilələri və hüquqi qaydalar da meyardır. Keçid dövründə təşkilatın hansı nəşr üzrə sertifikatlaşdığını yoxlayın.",
+   "id": "standards"
+  },
+  {
+   "layout": "divider",
+   "num": "01",
+   "title": "Audit və daxili auditorun rolu",
+   "id": "part-01",
+   "notes": "Bu hissə məqsəd və mövqe barədədir. Auditin niyə mövcud olduğunu anlayan və müstəqil qalan auditor daha çox tapır və daha az müqavimət yaradır."
+  },
+  {
+   "layout": "bullets",
+   "title": "Təşkilata daxili audit niyə lazımdır",
+   "items": [
+    "Rəhbərliyin faktlara əsaslanan əminliyi",
+    "Xarici auditə hazırlıq",
+    "Proseslərin təkmilləşdirilməsi mənbəyi",
+    "ISO 9001 tələb edir (bənd 9.2)",
+    "Məqsəd sistemin zəif nöqtələrini tapmaqdır, günahkar axtarmaq yox"
+   ],
+   "notes": "Menecerlər hər şeyi özləri görə bilmir. Daxili audit onlara müştəri və ya sertifikatlaşdırma orqanı deməzdən əvvəl sistemin işləyib-işləmədiyi barədə fakt verir.\n\nStandart bunu tələb edir, amma dəyəri praktikdir: zəif nöqtəni düzəltmək hələ ucuz ikən tapmaq.",
+   "id": "p01-s5"
+  },
+  {
+   "layout": "table",
+   "title": "Əsas terminlər",
+   "head": [
+    "Termin",
+    "Mənası"
+   ],
+   "rows": [
+    [
+     "Audit meyarları",
+     "Nə ilə müqayisə edirsiniz: standart, prosedur, müqavilə"
+    ],
+    [
+     "Audit sübutu",
+     "Yoxlanıla bilən qeydlər, faktlar, müşahidələr"
+    ],
+    [
+     "Audit tapıntıları",
+     "Sübutun meyarla müqayisəsinin nəticəsi"
+    ],
+    [
+     "Audit yekun rəyi",
+     "Audit məqsədlərinə qarşı yekun nəticə"
+    ],
+    [
+     "Audit proqramı",
+     "Müəyyən dövrdə nə, nə vaxt və kim"
+    ],
+    [
+     "Audit planı",
+     "Bir konkret auditin təşkili"
+    ]
+   ],
+   "notes": "Bu dörd termin hər auditin məntiqidir: meyar, sübut, tapıntı, yekun.\n\nDeyək, prosedur yükləmədən əvvəl təsdiq tələb edir (meyar). Altı qeydin ikisində təsdiq yoxdur (sübut). Bu uyğunsuzluqdur (tapıntı). Buraxılışa nəzarət etibarlı deyil (yekun). Meyarı adlandırmadan sübutdan yekuna heç vaxt tullanmayın.",
+   "id": "p01-s6"
+  },
+  {
+   "layout": "bullets",
+   "title": "Audit növləri",
+   "items": [
+    "Birinci tərəf: daxili",
+    "İkinci tərəf: müştəri təchizatçını audit edir",
+    "Üçüncü tərəf: sertifikatlaşdırma və ya tənzimləyici",
+    "Obyektə görə: sistem, proses, məhsul, mövzu",
+    "Birləşmiş: bir auditdə bir neçə sistem"
+   ],
+   "notes": "Kimin audit etməsi məqsədi dəyişir. Öz təşkilatınız yaxşılaşdırmaq üçün, müştəri sizə güvənib-güvənməməyi qərar vermək üçün, müstəqil orqan isə sertifikatlaşdırmaq üçün audit edir.\n\nAudit fərqli obyektlərə də baxa bilər: bütün sistem, bir proses, bir məhsul və ya bir mövzu. Birləşmiş audit bir neçə sistemi birdən əhatə edib insanların vaxtına qənaət edir.",
+   "id": "p01-s7"
+  },
+  {
+   "layout": "table",
+   "title": "ISO 19011-in yeddi prinsipi",
+   "head": [
+    "Prinsip",
+    "Mahiyyəti"
+   ],
+   "rows": [
+    [
+     "Dürüstlük",
+     "Peşəkarlığın əsası"
+    ],
+    [
+     "Ədalətli təqdimat",
+     "Doğru və dəqiq hesabat"
+    ],
+    [
+     "Lazımi peşəkar diqqət",
+     "Səylə və ölçülü mühakimə"
+    ],
+    [
+     "Məxfilik",
+     "Məlumatın qorunması"
+    ],
+    [
+     "Müstəqillik",
+     "Qərəzsizliyin əsası"
+    ],
+    [
+     "Sübuta əsaslanan yanaşma",
+     "Nəticə yalnız yoxlanıla bilən faktlardan"
+    ],
+    [
+     "Riskə əsaslanan yanaşma",
+     "Ən vacibə diqqət"
+    ]
+   ],
+   "notes": "Prinsiplər hesabatınızın dəyərini qoruyur. Dürüstlük və ədalətli təqdimat yaxşı olanı da daxil etməklə doğrunu bildirmək deməkdir. Lazımi diqqət mühakimədən əvvəl sübutu çəkmək deməkdir. Məxfilik insanların sizə göstərdiyini qoruyur.\n\nMüstəqillik, sübuta və riskə əsaslanan yanaşma nəticəni obyektiv və faydalı saxlayır.",
+   "id": "p01-s8"
+  },
+  {
+   "layout": "bullets",
+   "title": "Praktikada müstəqillik",
+   "items": [
+    "Auditorun nəticədə marağı varmı?",
+    "O, öz qərarını audit edirmi?",
+    "Rəhbərliyə \"yox\" deyə bilərmi?",
+    "Kiçik təşkilatlar: auditorları şöbələr arasında dəyişin",
+    "Auditlərin bir hissəsi üçün xarici mütəxəssisdən istifadə edin"
+   ],
+   "notes": "Müstəqillik titul yox, praktik məsələdir. Nəticənin sizə, əvvəlki qərarınıza və ya yaxın həmkarınıza təsir edib-etmədiyini soruşun.\n\nKiçik firmada tam müstəqillik mümkün olmaya bilər; onda şöbələr arasında auditor dəyişin, kənar adamdan istifadə edin və ya heç olmasa tapıntıları başqasına baxdırın.",
+   "id": "p01-s9"
+  },
+  {
+   "layout": "bullets",
+   "title": "Auditdə rollar",
+   "items": [
+    "Audit proqramının meneceri",
+    "Audit qrupunun rəhbəri və auditor",
+    "Texniki ekspert: məsləhət verir, sistemi mühakimə etmir",
+    "Auditoriya bələdçisi",
+    "Müşahidəçi: iştirak edir, qarışmır"
+   ],
+   "notes": "Proqram meneceri bütün auditlərə baxır, qrup rəhbəri bir auditi aparır, auditorlar sübut toplayır.\n\nTexniki ekspert texnologiyanı izah edir, amma tapıntıya qərar vermir. Bələdçi adamları və yerləri tapmağa kömək edir. Müşahidəçi iştirak etmədən izləyir. Rolları əvvəlcədən razılaşdırın ki, heç kim audit olunanın əvəzinə cavab verməsin.",
+   "id": "p01-s10"
+  },
+  {
+   "layout": "quiz",
+   "title": "Bilik yoxlaması",
+   "q": "Kiçik təşkilatda müstəqilliyin pozulmasına nümunə və aradan qaldırma yolu göstərin.",
+   "a": "Məsələn, prosedurun müəllifi onu audit edir. Həll: başqa şöbənin işçisi və ya xarici mütəxəssis audit edir.",
+   "id": "p01-quiz",
+   "notes": "Prosedurun müəllifi nə nəzərdə tutduğunu bilir və onu asanlıqla qeydlərə \"oxuyur\".\n\nAuditorları dəyişmək az xərclə təzə baxış verir. Başqa səriştəli adam yoxdursa, müəllifi yalnız texniki məsləhətçi kimi bir həmkarla cütləşdirin."
+  },
+  {
+   "layout": "divider",
+   "num": "02",
+   "title": "Auditor gözü ilə ISO 9001:2026: 4–7-ci bəndlər",
+   "id": "part-02",
+   "notes": "İndi tələbləri auditor kimi oxuyursunuz. Hər biri üçün soruşun: bu işləsəydi, nə görərdim?"
+  },
+  {
+   "layout": "bullets",
+   "title": "Auditor standartı necə oxuyur",
+   "items": [
+    "Dəqiq nə tələb olunur? Felləri izləyin",
+    "Onun yerinə yetirildiyini hansı sübut göstərər?",
+    "Yalnız kağız üzərində olmayıb işlədiyini necə yoxlamalı?",
+    "\"Sənədləşdirilmiş məlumat kimi\" və ya \"sübut kimi\" əlçatan olmalı — sənəd və ya qeyd lazımdır",
+    "\"Müəyyən etmək\", \"təmin etmək\": hərəkətin izlərini axtarın"
+   ],
+   "notes": "Fel nəyi axtarmalı olduğunuzu deyir. \"Müəyyən etmək\" hərəkəti tələb edir; \"saxlamaq\" və ya \"əlçatan olmaq\" sənədləşdirilmiş məlumata işarədir; \"təmin etmək\" yoxlaya biləcəyiniz nəticə istəyir.\n\nTələb uydurmayın. Standart prosedur istəmirsə, onun olmaması tapıntı deyil; işin idarə olunub-olunmadığına baxın.",
+   "id": "p02-s14"
+  },
+  {
+   "layout": "bullets",
+   "title": "Bənd 4. Təşkilatın konteksti",
+   "items": [
+    "4.1 Xarici və daxili məsələlər, baxış",
+    "4.2 Maraqlı tərəflər və tələbləri",
+    "4.3 Əhatə dairəsi, istisnaların əsaslandırılması",
+    "4.4 Proseslər: giriş, çıxış, sahiblər, göstəricilər",
+    "Kontekstdən risk və məqsədlərə əlaqəni yoxlayın"
+   ],
+   "notes": "Kontekst istifadəsi ilə yoxlanılır. Bir dəfə yazılmış məsələ siyahısı az şey sübut edir. Risk, məqsəd və dəyişikliklərlə əlaqəni axtarın: bazar və ya qanun dəyişəndə təşkilat nə etdi?\n\nƏhatəni reallıqla yoxlayın: məhsula təsir edən bütün fəaliyyət daxildirmi, istisna edilən tələb əsaslandırılıbmı?",
+   "id": "p02-s15"
+  },
+  {
+   "layout": "bullets",
+   "title": "Bənd 5. Liderlik ▲",
+   "items": [
+    "5.1.1 Öhdəlik: rəhbər praktikada nə edir",
+    "2026: keyfiyyət mədəniyyəti və etik davranış",
+    "5.1.2 Müştəri yönümlülük",
+    "5.2 Siyasət: çatdırılıb və başa düşülüb",
+    "5.3 Rollar və səlahiyyətlər təyin edilib və anlaşılır"
+   ],
+   "notes": "Liderlik divardakı siyasətdən audit edilmir. Menecerlərdən nə qərar verdiklərini, nəyi nəzərdən keçirdiklərini və keyfiyyət son tarixlə toqquşanda necə davrandıqlarını soruşun.\n\nMədəniyyət və etika davranışda görünür: problemlər qorxmadan bildirilirmi, qeydlər dürüstdürmü. Rəhbərlərin dediyi ilə işçilərin yaşadığını müqayisə edin.",
+   "id": "p02-s16"
+  },
+  {
+   "layout": "bullets",
+   "title": "Bənd 6. Planlaşdırma ▲",
+   "items": [
+    "6.1.1 Risk və imkanların müəyyən edilməsi",
+    "6.1.2 Risk üzrə tədbirlər: yalnız siyahı yox, təhlil və qiymətləndirmə",
+    "6.1.3 İmkanlar üzrə tədbirlər (yeni ayrıca tələb)",
+    "6.2 Məqsədlər: ölçülə bilən, planla",
+    "6.3 Dəyişikliklər: ünsiyyət və effektivliyin baxışı əlavə edilib"
+   ],
+   "notes": "Risk siyahısı planlaşdırma deyil. Bir riski tədbirə, sahibə və nəticənin yoxlanışına qədər izləyin, sonra indi ayrıca təsvir olunan imkanda da eynisini edin.\n\nMəqsədlər üçün ölçü, plan və izləmə axtarın. Son dəyişiklik üçün baş verməzdən əvvəl nəyin nəzərə alındığına və kimə deyildiyinə baxın.",
+   "id": "p02-s17"
+  },
+  {
+   "layout": "bullets",
+   "title": "Bənd 7. Dəstək",
+   "items": [
+    "7.1.5 Ölçmə: kalibrləmə, cihazların statusu",
+    "7.1.6 Təşkilati biliklər ▲: saxla, tətbiq et, paylaş",
+    "7.2 Səriştə: yalnız təlimlə yox, nəticələrlə təsdiq edilir",
+    "7.3 Məlumatlılıq ▲: mədəniyyət və etika daxil",
+    "7.5 Sənədlər və qeydlər: iş yerində aktuallıq"
+   ],
+   "notes": "Dəstək düzgün işi mümkün edən şeydir. Qəbul qərarı verən cihazları, adamlar gedəndə biliyin necə saxlanıldığını və səriştənin nəticələrlə təsdiqləndiyini yoxlayın.\n\nMəlumatlılıq adamlarla danışmaqla yoxlanılır: işlərinin nəyə təsir etdiyini və tələb buraxılsa nə olacağını izah edə bilirlərmi?",
+   "id": "p02-s18"
+  },
+  {
+   "layout": "table",
+   "title": "Metod: açıq sual, \"göstərin\", seçmə",
+   "head": [
+    "Mərhələ",
+    "Nümunə"
+   ],
+   "rows": [
+    [
+     "Açıq sual",
+     "Operatora hansı təlimin lazım olduğunu necə müəyyən edirsiniz?"
+    ],
+    [
+     "Göstərməyi xahiş",
+     "Səriştə matrisini göstərin"
+    ],
+    [
+     "Seçmə yoxlaması",
+     "Altı ayın üç qeydinə baxaq"
+    ]
+   ],
+   "notes": "Bu üç addımlı metod mövzunu sübuta çevirir. Açıq sual adama prosesi təsvir etdirir. \"Göstərin\" matris və ya qeydi üzə çıxarır. Seçmə bunun bir haldan artıqda doğru olduğunu yoxlayır.\n\nÜç qeydi özünüz seçin.",
+   "id": "p02-s19"
+  },
+  {
+   "layout": "quiz",
+   "title": "Bilik yoxlaması",
+   "q": "\"Sənədləşdirilmiş məlumat kimi əlçatan\" \"müəyyən etmək\"dən nə ilə fərqlənir?",
+   "a": "Birincisi sənəd və ya qeyd tələb edir; ikincisi hərəkəti tələb edir və auditor praktikada onun izlərini axtarır.",
+   "id": "p02-quiz",
+   "notes": "Bu fərq nə tələb edə biləcəyinizi müəyyən edir. Sənədləşdirilmiş məlumat tələb olunan yerdə onun olmaması boşluqdur. Standart yalnız \"müəyyən edin\" deyirsə, müsahibə və nəticə kimi başqa sübut bunu göstərə bilər."
+  },
+  {
+   "layout": "divider",
+   "num": "03",
+   "title": "8–10-cu bəndlər: əməliyyat, qiymətləndirmə, təkmilləşdirmə",
+   "id": "part-03",
+   "notes": "Bu hissə sistemin ürəyini əhatə edir: məhsul necə hazırlanır və buraxılır, fəaliyyət necə qiymətləndirilir və problemlər necə həll edilir."
+  },
+  {
+   "layout": "bullets",
+   "title": "8-ci bəndi audit prinsipi: məhsulu izləyin",
+   "items": [
+    "Bir sifariş və ya bir partiya seçin",
+    "Yolu izləyin: sorğu, baxış, satınalma, istehsal, yoxlama, yükləmə",
+    "Onlarla tələbi birdən yoxlayın",
+    "Şöbələr arasındakı boşluqlara baxın"
+   ],
+   "notes": "Bir sifarişi izləmək sistemi müştərinin gördüyü kimi göstərir. Ötürmələri, dəyişiklikləri və qeydləri real ardıcıllıqla görürsünüz.\n\nDəyişiklik və ya problem olmuş sifariş seçin: zəifliklər orada görünür. Məlumatın bir adamdan digərinə keçdiyi hər nöqtəni qeyd edin.",
+   "id": "p03-s22"
+  },
+  {
+   "layout": "bullets",
+   "title": "8.2 Məhsul və xidmət tələbləri",
+   "items": [
+    "Müştəri ilə ünsiyyət, şikayətlər, fövqəladə hallar ▲",
+    "Tələblərin müəyyən edilməsi: müqavilə, qanun, nəzərdə tutulan",
+    "Öhdəlikdən ƏVVƏL baxış",
+    "Dəyişikliklər təsirlənən bütün şöbələrə çatır"
+   ],
+   "notes": "Açar söz \"əvvəl\"dir. Təşkilat öhdəlik götürməzdən əvvəl tələbləri yerinə yetirə biləcəyini yoxlamalıdır.\n\nBir təklif və ya müqavilə götürün: güc, material və hüquqi tələblər nəzərə alınıbmı? Sonra müştərinin istədiyi dəyişikliyi tapıb emalatxanaya çatıb-çatmadığına baxın.",
+   "id": "p03-s23"
+  },
+  {
+   "layout": "bullets",
+   "title": "8.4 Xarici təchizatçılar",
+   "items": [
+    "Seçim, qiymətləndirmə, təkrar qiymətləndirmə meyarları",
+    "Təsirə mütənasib nəzarət",
+    "Sifarişlərdə tam tələblər var",
+    "Nəticələrlə yoxlayın: son üç çatdırılma",
+    "Xəbərdarlıq: yaxşı reytinq, çox şikayət"
+   ],
+   "notes": "Nəzarət nəyin səhv gedə biləcəyinə uyğun olmalıdır. Konstruksiya polad təchizatçısı ofis kağızı təchizatçısından daha çox diqqət tələb edir.\n\nSon sifarişləri oxuyun: marka, standart və sertifikat göstərilibmi? Sonra qəbul və qiymətləndirmə ilə müqayisə edin. Gecikmələrə baxmayaraq heç dəyişməyən təsdiqlənmiş siyahı xəbərdarlıqdır.",
+   "id": "p03-s24"
+  },
+  {
+   "layout": "bullets",
+   "title": "8.5 İstehsal və xidmət",
+   "items": [
+    "İstehsala nəzarət, prosesin validasiyası",
+    "Eyniləşdirmə və izlənə bilmə: irəli və geri",
+    "Müştəri və xarici təchizatçı mülkiyyəti",
+    "Qoruma, çatdırılmadan sonrakı fəaliyyətlər",
+    "8.5.6 Dəyişikliklərə nəzarət"
+   ],
+   "notes": "İdarə olunan istehsalda operatorda cari təlimat, uyğun avadanlıq və qəbul meyarları olur.\n\nİzlənə bilməni hər iki tərəfə yoxlayın: hazır məhsuldan materiala və material partiyasından məhsullara. Müştəri mülkiyyətinin və qorumanın necə aparıldığını soruşun.",
+   "id": "p03-s25"
+  },
+  {
+   "layout": "bullets",
+   "title": "8.6 və 8.7 Buraxılış və uyğunsuzluq",
+   "items": [
+    "Yalnız yoxlama tədbirlərindən sonra buraxılış",
+    "Buraxılışı kim imzalaya bilər?",
+    "Uyğun olmayan məhsul eyniləşdirilib ayrılır",
+    "\"Olduğu kimi istifadə\"yə səlahiyyətli şəxs qərar verir",
+    "Düzəlişdən sonra təkrar yoxlama və qeyd"
+   ],
+   "notes": "Buraxılış sahibi olan qərardır. Planlaşdırılmış yoxlamaların ondan əvvəl edildiyini və imzalayanın səlahiyyətli olduğunu yoxlayın.\n\nUyğun olmayanlar üçün emalatxanaya baxın: işarələnib ayrılıbmı? Yenidən işlənəndən sonra yoxlanılıbmı? \"Olduğu kimi\"ni kim qəbul edib, lazım olanda müştəriyə bildirilibmi?",
+   "id": "p03-s26"
+  },
+  {
+   "layout": "bullets",
+   "title": "9.1 Monitorinq, təhlil və qiymətləndirmə",
+   "items": [
+    "Məqsədlərlə əlaqəli proses göstəriciləri",
+    "Etibarlı məlumat və bir hesablama metodu",
+    "Müştəri məmnunluğu: metod, təhlil, tədbir",
+    "Təhlil rəqəm cədvəli yox, \"niyə\" və \"nə etməli\" deməkdir"
+   ],
+   "notes": "Rəqəmlər yalnız etibarlı və istifadə olunarsa önəmlidir. Göstəricinin necə hesablandığını və iki adamın eyni dəyər alıb-almayacağını soruşun.\n\nSonra o dəyişəndə nə qərar verildiyini soruşun. Aylarla tədbirsiz qrafik göstəriş üçün ölçməni düşündürür. Müştəri məmnunluğu şikayət saymaqdan artıq şey tələb edir.",
+   "id": "p03-s29"
+  },
+  {
+   "layout": "bullets",
+   "title": "9.2 Audit olunan proses kimi daxili audit ▲",
+   "items": [
+    "Proqram risk və əvvəlki nəticələri nəzərə alır",
+    "Hər auditin məqsədləri aydın müəyyən edilib (2026)",
+    "Auditorlar səriştəli və müstəqildir",
+    "Nəticələr rəhbərliyə bildirilir",
+    "Qeydlər sübut kimi saxlanılır"
+   ],
+   "notes": "Audit proqramının özü onu aparmayan biri tərəfindən audit edilir. Əhəmiyyət, dəyişiklik və əvvəlki nəticələrin nəzərə alındığını, auditorların səriştəli və qərəzsiz olduğunu, rəhbərliyin nəticələri aldığını yoxlayın.\n\nGecikmədən görülən və yoxlanan tədbirlər proqramı işlədir.",
+   "id": "p03-s30"
+  },
+  {
+   "layout": "bullets",
+   "title": "9.3 Rəhbərlik tərəfindən baxış",
+   "items": [
+    "Girişlər: göstəricilər, auditlər, risklər, resurslar",
+    "Çıxışlar: bəyanat yox, qərar və tədbir",
+    "Direktordan soruşun: hansı üç qərarı verdiniz?",
+    "Həqiqi baxış büdcə və planlarda iz qoyur"
+   ],
+   "notes": "Həqiqi baxış nəyisə dəyişir. Girişlərə baxın: tamdırmı? Çıxışlara baxın: qərar, resurs, sahiblər.\n\nDirektordan son qərarları adlandırmağı xahiş etmək ədalətli sınaqdır. Dəyişən biznesdə bir il heç nə qərarlaşdırılmayıbsa, səbəbini araşdırın.",
+   "id": "p03-s31"
+  },
+  {
+   "layout": "bullets",
+   "title": "10.2 Uyğunsuzluq və düzəldici tədbir",
+   "items": [
+    "Reaksiya verin, düzəldin, nəticələri aradan qaldırın",
+    "Səbəbləri təhlil edin, oxşar halları axtarın",
+    "Effektivliyi yoxlayın",
+    "Tipik: səbəb tapılmayıb, ildən-ilə təkrarlanır",
+    "Təsirlərə mütənasib tədbir"
+   ],
+   "notes": "Bir uyğunsuzluğu bildirişdən bağlanışa qədər izləyin. Nəzarətə alınıb düzəldilibmi? Səbəb sübutla tapılıbmı? Oxşar hallara baxılıbmı? Qayıtmadığını kimsə yoxlayıbmı?\n\nHər il təkrarlanan eyni problem prosesin işləmədiyinə güclü sübutdur.",
+   "id": "p03-s32"
+  },
+  {
+   "layout": "quiz",
+   "title": "Bilik yoxlaması",
+   "q": "Hansı əlamət rəhbərlik baxışının yalnız formal olduğunu göstərir?",
+   "a": "Qərar və tapşırıq yoxdur, protokollar keçən ili təkrarlayır, girişlər natamamdır.",
+   "id": "p03-quiz",
+   "notes": "Formal baxış qərarsız mətn yaradır. Köçürülmüş protokollar və çatışmayan girişlər iclasın qovluq üçün keçirildiyini göstərir.\n\nSübutu dəqiq yazın, məsələn son iki baxışda tədbir və ya sahib yoxdur, hansı tələb olunan girişin olmadığını yoxlayın."
+  },
+  {
+   "layout": "divider",
+   "num": "04",
+   "title": "Audit proqramı və hazırlıq",
+   "id": "part-04",
+   "notes": "Yaxşı audit hazırlanmış auditdir. Bu hissə proqramla planın fərqini, tezliyin necə qoyulduğunu və alətlərin necə hazırlandığını göstərir."
+  },
+  {
+   "layout": "bullets",
+   "title": "Proqram və plan: fərq",
+   "items": [
+    "Proqram: müəyyən dövrdə nə, nə vaxt, kim, niyə",
+    "Plan: bir konkret audit necə aparılacaq",
+    "PDCA: məqsəd, icra, monitorinq, təkmilləşdirmə"
+   ],
+   "notes": "Proqram təqvim və onun əsaslandırmasıdır; plan bir səfərin cədvəlidir.\n\nHər ikisi PDCA ilə gedir: məqsəd qoyun, auditləri aparın, proqramın kömək edib-etmədiyinə baxıb təkmilləşdirin.",
+   "id": "p04-s35"
+  },
+  {
+   "layout": "table",
+   "title": "Audit proqramının riskləri ▲",
+   "head": [
+    "Risk",
+    "Tədbir"
+   ],
+   "rows": [
+    [
+     "Səhv metod seçimi",
+     "Proqramı tərtib edərkən qərar verin"
+    ],
+    [
+     "Əsas auditorların itirilməsi",
+     "Ehtiyat və təlim"
+    ],
+    [
+     "Səriştə çatışmazlığı",
+     "Texniki ekspert"
+    ],
+    [
+     "Maraqların toqquşması",
+     "Təyinat qaydaları"
+    ],
+    [
+     "Audit olunanın İKT məhdudiyyətləri",
+     "Texnologiyanın əvvəlcədən yoxlanışı"
+    ]
+   ],
+   "notes": "Proqram istənilən proses kimi sıradan çıxa bilər. Yeganə səriştəli auditor gedir, auditor dostunun sahəsini yoxlayır və ya vacib obyekt unudulur.\n\nProqramı tərtib edəndə belə riskləri adlandırın və hər birinə sadə nəzarət verin.",
+   "id": "p04-s36"
+  },
+  {
+   "layout": "bullets",
+   "title": "Əhatə və tezlik",
+   "items": [
+    "Kritik proseslər və son dəyişikliklər: daha tez-tez",
+    "Zəif nəticələr və əvvəlki tapıntılar: daha dərin",
+    "Sabit proseslər: daha seyrək, amma dövr daxilində",
+    "Proqram məqsədləri ölçülə biləndir"
+   ],
+   "notes": "Tezlik riskə və tarixə görədir. Yeni istehsal xətti və ya təkrar şikayətlər erkən və dərin auditi əsaslandırır; sabit proses gözləyə bilər.\n\nProqrama öz məqsədlərini verin, məsələn bütün proseslər dövr ərzində əhatə olunsun və tədbirlər vaxtında bağlansın.",
+   "id": "p04-s37"
+  },
+  {
+   "layout": "bullets",
+   "title": "Hazırlıq mərhələləri",
+   "items": [
+    "Başlanğıc: məqsəd, əhatə, meyar, metod, qrup",
+    "Audit olunanla əlaqə",
+    "Sənədlərin baxışı",
+    "Audit planı (çevik ▲)",
+    "İşçi sənədlər və seçmə"
+   ],
+   "notes": "Hazırlığın məntiqi ardıcıllığı var: niyə və nə olduğunu razılaşdırın, audit olunanla danışın, sənədləri oxuyun, sonra planlayıb işçi qeydlər hazırlayın.\n\nAudit olunanla əlaqəni ötürmək boş otaqlar və olmayan adamlar deməkdir. Plan çevik qalır ki, vacib sübutu izləyə biləsiniz.",
+   "id": "p04-s40"
+  },
+  {
+   "layout": "table",
+   "title": "Audit planı",
+   "head": [
+    "Element",
+    "Nümunə"
+   ],
+   "rows": [
+    [
+     "Məqsədlər",
+     "Satınalmanın effektivliyini qiymətləndirmək"
+    ],
+    [
+     "Meyarlar",
+     "ISO 9001 bənd 8.4; P-08 proseduru"
+    ],
+    [
+     "Əhatə dairəsi",
+     "Satınalma və anbar, son 6 ay"
+    ],
+    [
+     "Üsul",
+     "Sahədə / uzaqdan / hibrid ▲"
+    ],
+    [
+     "Qrup və rollar",
+     "Rəhbər, auditor, ekspert"
+    ],
+    [
+     "Məlumat vermək",
+     "Yekunda şifahi; 5 gün ərzində yazılı"
+    ]
+   ],
+   "notes": "Məqsəd, meyar, əhatə, metod, vaxt və adamları göstərən bir səhifəlik plan kifayətdir.\n\nErkən göndərib razılaşdırın. \"Bənd 8.4 və P-08 proseduru\" kimi aydın meyar audit olunana nə hazırlayacağını deyir və auditi yolda saxlayır.",
+   "id": "p04-s41"
+  },
+  {
+   "layout": "bullets",
+   "title": "Yaxşı yoxlama siyahısı",
+   "items": [
+    "Meyar və məqsədlərə əsaslanır",
+    "Açıq suallar, köçürülmüş bəndlər yox",
+    "Sübut əldə etmə metodu göstərilib",
+    "Qeyd nömrəsi və tarix üçün yer",
+    "Prioritetlər qoyulub"
+   ],
+   "notes": "Yoxlama siyahısı meyarları görüləcək və soruşulacaq şeylərə çevirir. Bəndləri sual kimi təkrarlamaq yalnız \"bəli\" verir.\n\nHər sətir üçün sübutu necə alacağınızı qeyd edin: qeyd, müşahidə, söhbət. Vaxt çatmaya bilər deyə vacib sətirləri əvvələ qoyun.",
+   "id": "p04-s42"
+  },
+  {
+   "layout": "bullets",
+   "title": "Seçmə",
+   "items": [
+    "Mühakiməyə əsaslanan: risk, yeni təchizatçılar, şikayətlər",
+    "Təmsiledici: fərqli dövrlər və adamlar",
+    "Nəticə seçmə ilə məhduddur: \"5-dən 3-ü\", \"hamısı\" yox",
+    "Nəsə tapsanız, seçməni genişləndirin"
+   ],
+   "notes": "Seçmə səbəblə seçilir: yeni təchizatçılar, şikayət halları, gecə növbəsi. İşi təmsil etsin deyə yayın.\n\nDəqiq bildirin: \"5-dən 3-ü yoxlanılıb\". Bir uğursuzluq təsadüf ola bilər; qanunauyğunluq olub-olmadığını öyrənmək üçün seçməni genişləndirin.",
+   "id": "p04-s43"
+  },
+  {
+   "layout": "quiz",
+   "title": "Bilik yoxlaması",
+   "q": "\"Təşkilat 7.1.5 bəndinə uyğundurmu?\" sualı niyə zəifdir?",
+   "a": "O, qapalıdır və sübut vermir.",
+   "id": "p04-quiz",
+   "notes": "Bənd barədə qapalı sual \"bəli\" deməyə çağırır və insanların işlətmədiyi dildə danışır.\n\nƏvəzində soruşun: \"Bu cihazın bu gün istifadəyə yararlı olduğunu necə bilirsiniz? Göstərin\". Cavab etiket, qeyd və praktikaya aparır."
+  },
+  {
+   "layout": "divider",
+   "num": "05",
+   "title": "Auditin aparılması, tapıntılar və hesabat",
+   "id": "part-05",
+   "notes": "Burada auditi aparır və sübutu hesabata çevirirsiniz. Sakit davranış və dəqiq faktlar iki əsas məşqdir."
+  },
+  {
+   "layout": "bullets",
+   "title": "Açılış görüşü",
+   "items": [
+    "İştirakçıları və rolları təqdim edin",
+    "Məqsəd, əhatə, meyar və planı təsdiq edin",
+    "Metodları və seçmənin hədlərini izah edin",
+    "Təhlükəsizlik və məxfilik qaydaları",
+    "Uzaqdan: platforma, yazma, giriş ▲"
+   ],
+   "notes": "Açılış iclası sürprizləri aradan qaldırır. Planı təsdiq edin, seçmə ilə işlədiyinizi və adamları yox, sistemi yoxladığınızı izah edin.\n\nTəhlükəsizlik qaydaları, məxfilik və uzaqdan hissələr üçün ekran və faylların necə paylaşılacağını, yazılıb-yazılmayacağını razılaşdırın.",
+   "id": "p05-s46"
+  },
+  {
+   "layout": "table",
+   "title": "Üç sübut mənbəyi",
+   "head": [
+    "Üsul",
+    "Məhdudiyyət"
+   ],
+   "rows": [
+    [
+     "Müsahibə",
+     "Adamlar səhv edə və ya susa bilər"
+    ],
+    [
+     "Müşahidəyə",
+     "Müşahidə olunanda davranış dəyişir"
+    ],
+    [
+     "Qeydlər",
+     "Reallıq yox, formanı əks etdirə bilər"
+    ]
+   ],
+   "notes": "Tək metod kifayət deyil. Adam səhv xatırlaya, izləyəndə davranış dəyişə və qeyd yaddaşdan doldurula bilər.\n\nBirləşdirin: necə edildiyini soruşun, görülməsinə baxın, keçən ayın qeydlərini yoxlayın.",
+   "id": "p05-s47"
+  },
+  {
+   "layout": "bullets",
+   "title": "Müsahibə texnikası",
+   "items": [
+    "Açıq suallar: \"Mənə necə... olduğunu deyin\"",
+    "Göstərməyi xahiş: \"Sonuncu qeydi göstərin\"",
+    "İstiqamətləndirici suallardan qaçın",
+    "Danışdığınızdan çox dinləyin",
+    "İşçinin dilindən istifadə edin"
+   ],
+   "notes": "Adamın öz sözləri ilə izah etməsinə imkan verin. Qısa açıq suallar və səbirli dinləmə uzun texniki suallardan daha çox verir.\n\nÜmumi cavab alsanız, son real halı soruşun. Eşitmək istədiyiniz cavabı deməyin və mübahisə etməyin.",
+   "id": "p05-s48"
+  },
+  {
+   "layout": "bullets",
+   "title": "Nə sübut sayılır",
+   "items": [
+    "Nömrəli, tarixli, imzalı qeyd",
+    "Görülən: tarix, yer, dəqiq nə",
+    "Müstəqil mənbələrdən təsdiq (trianqulyasiya)",
+    "Qəbul edilmir: eşitdik, rəy, \"məncə\""
+   ],
+   "notes": "Sübut yoxlanıla bilən olmalıdır. Başqa adam eyni qeydi və yeri tapa bilməlidir.\n\nDəhlizdə eşidilən söz yalnız ipucudur, onu yoxlayın. İki müstəqil mənbə üst-üstə düşəndə əmin ola bilərsiniz.",
+   "id": "p05-s49"
+  },
+  {
+   "layout": "bullets",
+   "title": "Uyğunsuzluq ifadəsi: 4 element",
+   "items": [
+    "Meyar: bənd və tələb",
+    "Tapılan: fakt",
+    "Sübut: harada, nə vaxt, qeyd nömrəsi",
+    "Miqyas: x yoxlanılıb, y uyğun deyil"
+   ],
+   "notes": "Dörd hissə tapıntını tam edir. Meyar niyə önəmli olduğunu, fakt nə tapıldığını, sübut harada, miqyas isə nə qədər yayıldığını deyir.\n\nMiqyası yazmaq şişirtmənin qarşısını alır və sahibə tədbirin nə qədər böyük olmalı olduğunu qiymətləndirməyə kömək edir.",
+   "id": "p05-s53"
+  },
+  {
+   "layout": "table",
+   "title": "Zəif və yaxşı",
+   "head": [
+    "Zəif",
+    "Yaxşı"
+   ],
+   "rows": [
+    [
+     "Təchizatçılar zəif qiymətləndirilir",
+     "\"Alfa\" üzrə qiymətləndirmə qeydi yoxdur; 12-dən 1-i"
+    ],
+    [
+     "Sənədlər aktual deyil",
+     "4 və 5-ci postlarda 2-ci reviziya var; cari 3-cüdür"
+    ]
+   ],
+   "notes": "Zəif ifadələr mübahisəyə çağıran rəylərdir. Yaxşıları predmeti, yoxlanan sayı və reviziyanı adlandırır.\n\nİşdə eşitdiyiniz bir şikayəti yaxşı formaya çevirməyi məşq edin.",
+   "id": "p05-s54"
+  },
+  {
+   "layout": "bullets",
+   "title": "Yekun görüş",
+   "items": [
+    "Güclü tərəflər",
+    "Tapıntılar ifadələri ilə",
+    "Məqsədlərə qarşı yekun",
+    "Sonra nə və nə vaxt",
+    "Fikir ayrılıqları hesabatda qeyd olunur"
+   ],
+   "notes": "İşləyən şeylərdən başlayın, sonra hər tapıntını sübutu ilə təqdim edib audit məqsədləri üzrə yekun verin.\n\nNövbəti addımları və tarixləri izah edin. Tapıntıda razılaşa bilməsəniz, birini təslim olana qədər sıxmaq əvəzinə hər iki mövqeyi yazın.",
+   "id": "p05-s55"
+  },
+  {
+   "layout": "bullets",
+   "title": "Audit hesabatı",
+   "items": [
+    "Məqsəd, əhatə, meyar, metod ▲",
+    "Qrup, tarix və yerlər",
+    "Tapıntılar və yekun",
+    "Audit məhdudiyyətləri",
+    "İzləmə planı və paylanma"
+   ],
+   "notes": "Hesabat özü-özlüyündə anlaşılmalıdır. Auditdə olmayan adam nəyin, necə, hansı nəticə və hədlərlə yoxlanıldığını görməlidir.\n\nAudit edilməyən sahələri göstərin. Tədbir görməli olanlara göndərin və ifadəni yekun iclasda razılaşdırılan kimi saxlayın.",
+   "id": "p05-s56"
+  },
+  {
+   "layout": "quiz",
+   "title": "Bilik yoxlaması",
+   "q": "Təkmilləşdirmə imkanı uyğunsuzluqdan nə ilə fərqlənir?",
+   "a": "Tələb yerinə yetirilib, amma daha yaxşı edilə bilər; tələbin yerinə yetirilməməsi isə uyğunsuzluqdur.",
+   "id": "p05-quiz",
+   "notes": "Meyar tələbdir. Yerinə yetirilməyibsə, nə qədər nəzakətli yazsanız da, uyğunsuzluqdur.\n\nYerinə yetirilib, amma daha sadə və ya təhlükəsiz ola bilərsə, imkandır; tədbirə sahib qərar verir."
+  },
+  {
+   "layout": "divider",
+   "num": "06",
+   "title": "Düzəldici tədbirlər, etika və xüsusi hallar",
+   "id": "part-06",
+   "notes": "Son hissə hesabatdan sonra nə baş verdiyini, auditorun keyfiyyətlərini və uzaqdan audit, iqlim və mədəniyyət kimi yeni mövzuları əhatə edir."
+  },
+  {
+   "layout": "table",
+   "title": "Üç reaksiya səviyyəsi",
+   "head": [
+    "Səviyyə",
+    "Sual"
+   ],
+   "rows": [
+    [
+     "Düzəliş",
+     "İndi tapılanı necə düzəldirik?"
+    ],
+    [
+     "Düzəldici tədbir",
+     "Səbəbi necə aradan qaldırırıq?"
+    ],
+    [
+     "Qarşısının alınması",
+     "Bu başqa harada baş verə bilər?"
+    ]
+   ],
+   "notes": "Hər səviyyə fərqli suala cavab verir. Cihazı kalibrləmək korreksiyadır. Vaxt xəbərdarlığı yaratmaq düzəldici tədbirdir. Digər emalatxanalarda eyni boşluğu yoxlamaq qorumanı genişləndirir.\n\nAuditor lazım olanda reaksiyanın birinci səviyyədən kənara çıxdığını yoxlayır.",
+   "id": "p06-s59"
+  },
+  {
+   "layout": "bullets",
+   "title": "Kök səbəb: 5 \"niyə\"",
+   "items": [
+    "İşçi səbəb yox, halqadır",
+    "Sistemə çatana qədər \"niyə\" soruşun",
+    "İşi görən adamları cəlb edin",
+    "Digər proseslərdə təkrarları yoxlayın"
+   ],
+   "notes": "İş qaydasında dəyişdirilə bilən bir şeyə çatana qədər \"niyə\" soruşun. Beş rəqəmi vərdişdir, qayda yox.\n\n\"Operator unudub\" son deyil: niyə unutmaq mümkün idi? Hər cavab faktla dəstəklənməlidir.",
+   "id": "p06-s60"
+  },
+  {
+   "layout": "bullets",
+   "title": "Düzəldici tədbir planı",
+   "items": [
+    "Səbəb faktlarla təsdiq edilib",
+    "Sahib və son tarix",
+    "Effektivlik meyarı",
+    "Effektivliyin yoxlanış tarixi"
+   ],
+   "notes": "Sahibi və tarixi olmayan plan sürüşüb gedir. Effektivliyin necə qiymətləndiriləcəyini tədbirdən əvvəl razılaşdırın.\n\nNümunə: üç aylıq yoxlamada vaxtı keçmiş cihaz yoxdur.",
+   "id": "p06-s61"
+  },
+  {
+   "layout": "bullets",
+   "title": "Uyğunsuzluğun bağlanması",
+   "items": [
+    "Korreksiya tamamlanıb",
+    "Tədbir tamamlanıb",
+    "Effektivlik təsdiq edilib",
+    "Qeydlər saxlanılıb",
+    "Heç vaxt \"son tarixə görə\" və ya \"vəd ilə\" bağlamayın"
+   ],
+   "notes": "Bağlanış sübut tələb edir. Vəd və ya gələn son tarix sübut deyil.\n\nİşlədiyini görmək hələ mümkün olmayıbsa, mümkün olana qədər tapıntını açıq saxlayın.",
+   "id": "p06-s62"
+  },
+  {
+   "layout": "bullets",
+   "title": "Auditorun şəxsi keyfiyyətləri",
+   "items": [
+    "Etik, açıqfikirli, diplomatik",
+    "Müşahidəçi, çevik, inadkar",
+    "Qətiyyətli və özünə güvənən",
+    "Təzyiq altında dözümlü",
+    "Mədəniyyətə həssas"
+   ],
+   "notes": "Bu keyfiyyətlər məşq edilə bilər. Diplomatik olmaq faktları yumşaltmaq yox, hörmətlə deməkdir.\n\nİnadkarlıq izi sona qədər getməkdir; açıqfikirlilik ilk rəyinizi dəyişən sübutu qəbul etməkdir.",
+   "id": "p06-s64"
+  },
+  {
+   "layout": "bullets",
+   "title": "Uzaqdan və hibrid audit ▲",
+   "items": [
+    "Metod proqram tərtib ediləndə seçilir",
+    "Sahəyə baxış tələb edən: avadanlıq, nişanlama, şərait",
+    "Hazırlıq: platforma, giriş, yazma, məxfilik",
+    "Uzaqdan sübutun etibarlılığı barədə mühakimə",
+    "Metod hesabatda göstərilir"
+   ],
+   "notes": "Nəyin uzaqdan qiymətləndirilə biləcəyini əvvəlcədən qərarlaşdırın. Sənəd və müsahibə çox vaxt olur; nişanlama, vəziyyət və səliqə çox vaxt sahədə göz tələb edir.\n\nƏlaqə və ya kamera yoxlaya biləcəyinizi məhdudlaşdırırsa, bunu audit məhdudiyyəti kimi yazın.",
+   "id": "p06-s68"
+  },
+  {
+   "layout": "bullets",
+   "title": "2026-da yeni: iqlim və mədəniyyət ▲",
+   "items": [
+    "İqlim məsələlərinin kontekstdə nəzərə alındığını yoxlayın",
+    "Auditor nəticənin özünü mühakimə etmir",
+    "Keyfiyyət mədəniyyəti göstəricilər toplusu ilə qiymətləndirilir",
+    "Nəticə yalnız sübutdan"
+   ],
+   "notes": "Auditor təşkilatın iqlim dəyişikliyinin sistemi üçün əhəmiyyətini nəzərdən keçirdiyini yoxlayır; əsaslandırılıbsa, cavab \"ciddi deyil\" ola bilər.\n\nMədəniyyət bir sözlə qiymətləndirilmir. Nəticə çıxarmazdan əvvəl problemlərin necə bildirilib həll edildiyi kimi bir neçə göstərici axtarın.",
+   "id": "p06-s70"
+  },
+  {
+   "layout": "quiz",
+   "title": "Bilik yoxlaması",
+   "q": "Düzəldici tədbir bağlandıqdan sonra uyğunsuzluq təkrarlanır. Auditor əvvəlcə hansı iki sualı verir?",
+   "a": "Kök səbəb həqiqətən tapılıbmı və tədbirin effektivliyi yoxlanılıbmı? Sonra eyni səbəbin digər proseslərə təsir edib-etmədiyini yoxlayın.",
+   "id": "p06-quiz",
+   "notes": "Təkrar o deməkdir ki, ilk cavab harasa səhv olub. Ya səbəb əsl səbəb deyildi, ya tədbir tətbiq edilməyib və ya yoxlanılmayıb.\n\nHər iki addımda istifadə olunan sübutu istəyin."
+  },
+  {
+   "id": "deep-1",
+   "title": "Proses auditoru kimi düşünmək",
+   "notes": "Proses auditoru prosesin nə verməli olduğundan başlayıb bunu necə etdiyini izləyir.\n\nBu, gec və ya səhv çıxış kimi sənəd yoxlamasının heç vaxt göstərmədiyi nəticə problemlərini tapır.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Çıxışdan başlayın",
+     "Prosesin nə verməli olduğunu və uğurun necə ölçüldüyünü soruşun."
+    ],
+    [
+     "Bir elementi izləyin",
+     "Real sifariş müsahibələrin gizlətdiyi ötürmələri göstərir."
+    ],
+    [
+     "Təsiri axtarın",
+     "Problemin yalnız yazılıb-yazılmadığını yox, sonra nə olduğunu soruşun."
+    ],
+    [
+     "Bəndləri əlaqələndirin",
+     "Bir iz planlaşdırma, əməliyyat və təkmilləşdirməni birlikdə yoxlaya bilər."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: sifarişin baxışı (şərti)",
+   "notes": "Sübut zənciri dəyişikliyin harada itdiyini göstərir. Sifariş yeniləndi, amma iş kartı yenidən verilmədi və ya emalatxana görmədi.\n\nTapıntı rəngsaza yox, dəyişikliyin çatdırılmasına aiddir.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Müştəri örtüyü dəyişdi; emalatxana köhnəsini rənglədi"
+    ],
+    [
+     "İz",
+     "Sifariş, baxış qeydi, iş kartı, yoxlama"
+    ],
+    [
+     "Tapıntı",
+     "Dəyişiklik istehsala çatmadı (8.2.4)"
+    ],
+    [
+     "Araşdırılacaq səbəb",
+     "Açıq iş kartlarının yenilənməsi qaydası yoxdur"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: təchizatçı reytinqi (şərti)",
+   "notes": "Reytinq fəaliyyəti əks etdirməlidir. Üç uğursuzluq onu dəyişməyibsə, qiymətləndirmə lazım olan məlumatdan istifadə etmir.\n\nReytinqin nəyə lazım olduğunu və hansı məlumatla qidalandığını soruşun. Sonra digər təchizatçılardan seçmə edin.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Təchizatçı \"A\" reytinqli, amma üç gecikmiş və ya səhv çatdırılma"
+    ],
+    [
+     "İz",
+     "Sifarişlər, qəbul qeydləri, qiymətləndirmə"
+    ],
+    [
+     "Tapıntı",
+     "Qiymətləndirmə fəaliyyət məlumatından istifadə etmir (8.4)"
+    ],
+    [
+     "Sual",
+     "Reytinqə kim, hansı faktlarla baxır?"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: audit işçi vərəqi",
+   "notes": "İşçi vərəq sual, sübut və nəticəni bir sətirdə qeyd edir. Sizi yaddaşa güvənməkdən saxlayır.\n\nHesabat yoxlana bilsin deyə iş nömrəsi və fayl sayı kimi identifikatorları yazın.",
+   "layout": "table",
+   "head": [
+    "Sual",
+    "Görülən sübut",
+    "Nəticə"
+   ],
+   "rows": [
+    [
+     "Səriştə necə təsdiq edilir?",
+     "Matris, 5 qovluq, 1 müşahidə",
+     "Uyğundur"
+    ],
+    [
+     "Dəyişikliklər necə ötürülür?",
+     "1182 işinin kartı və çertyoj reviziyası",
+     "Boşluq: köhnə reviziya"
+    ],
+    [
+     "Cihazların vaxtı keçməyib?",
+     "1-ci bölmədə 6 cihaz yoxlanılıb",
+     "Uyğundur"
+    ],
+    [
+     "Tədbirlər effektivdirmi?",
+     "Son 4 NCR və təkrarlar",
+     "1 təkrar tapılıb"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "Tələblər, audit təlimatı və lüğət əl altında saxlanılacaq üç istinaddır.\n\nOnlar müəllif hüququ ilə qorunur, lisenziyalı nüsxədən istifadə edin. Öz prosedur və müqavilələriniz meyarları tamamlayır.",
+   "layout": "bullets",
+   "items": [
+    "ISO 9001:2026, Quality management systems: requirements",
+    "ISO 19011:2026, Guidelines for auditing management systems",
+    "ISO 9000:2026, Əsaslar və lüğət",
+    "Kurs vəsaiti sertifikatla birlikdə verilir"
+   ]
+  },
+  {
+   "id": "deep-6",
+   "title": "Nəsə tapan auditin planlaşdırılması",
+   "notes": "Vaxt məhduddur, onu uğursuzluğun önəmli olduğu yerə sərf edin. Əvvəlki tapıntıları və şikayətləri oxuyun, sonra izləmək üçün bir neçə real element seçin.\n\nYalnız səliqəli qovluqları təsdiq edən audit riskə görə planlaşdırılmayıb.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Riskdən başlayın",
+     "Uğursuzluğun ən çox zərər verdiyi proseslərə ən çox vaxt ayırın."
+    ],
+    [
+     "Tarixdən istifadə edin",
+     "Əvvəlki tapıntılar, şikayətlər və dəyişikliklər haraya baxmağı göstərir."
+    ],
+    [
+     "İzləri planlaşdırın",
+     "Bir neçə real iş seçib funksiyalar üzrə izləyin."
+    ],
+    [
+     "Ehtiyat saxlayın",
+     "Gözləmədiyiniz sübutu izləməyə vaxt saxlayın."
+    ]
+   ]
+  },
+  {
+   "id": "deep-7",
+   "title": "İşlənmiş nümunə: bir günlük audit planı",
+   "notes": "Nümunədə proses gəzintisi təzə olduğunuz erkən saatlara qoyulub və yekun iclasdan əvvəl sübutu nəzərdən keçirməyə vaxt saxlanılıb.\n\nVaxtları növbə və istehsala uyğunlaşdırın və planı əvvəlcədən paylaşın.",
+   "layout": "table",
+   "head": [
+    "Vaxt",
+    "Fəaliyyət",
+    "Kim"
+   ],
+   "rows": [
+    [
+     "08:30",
+     "Açılış iclası və sahə ilə tanışlıq",
+     "Hamı"
+    ],
+    [
+     "09:00",
+     "Birinci izlə proses gəzintisi",
+     "Audit qrupu"
+    ],
+    [
+     "11:00",
+     "Müsahibələr və qeyd seçməsi",
+     "Auditor, işçilər"
+    ],
+    [
+     "14:00",
+     "Şöbələr üzrə ikinci iz",
+     "Audit qrupu"
+    ],
+    [
+     "16:00",
+     "Qrup baxışı, sonra yekun iclas",
+     "Hamı"
+    ]
+   ]
+  },
+  {
+   "id": "deep-8",
+   "title": "Sübut açan suallar",
+   "notes": "Yaxşı suallar nümayiş və ya real hal istəyir. \"Uğursuz olanda nə baş verir?\" çox vaxt qaydanın təzyiq altında işlədiyini göstərir.\n\nCavaba görə növbəti hansı qeydə baxacağınızı qərar verin.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Açıq",
+     "\"Bunu necə etdiyinizi göstərin\" nümayişə dəvət edir."
+    ],
+    [
+     "Konkretlik",
+     "\"Ən son hansı işi bitirdiniz?\" real qeydə aparır."
+    ],
+    [
+     "Bəs əgər",
+     "\"Uğursuz olanda nə baş verir?\" hazırlığı yoxlayır."
+    ],
+    [
+     "Sükut",
+     "Cavabdan sonra gözləyin; adamlar çox vaxt faydalı hissəni əlavə edir."
+    ]
+   ]
+  },
+  {
+   "id": "deep-9",
+   "title": "Zəif və güclü audit sualları",
+   "notes": "Zəif suala bir sözlə cavab vermək olar və heç nə sübut etmir. Güclüsü konkret iş və ya adamı üzə çıxarır.\n\nAuditdən əvvəl yoxlama siyahınızdakı sətirləri bu şəkildə yenidən yazın.",
+   "layout": "table",
+   "head": [
+    "Zəif",
+    "Niyə alınmır",
+    "Daha güclü"
+   ],
+   "rows": [
+    [
+     "Prosedura əməl edirsiniz?",
+     "\"Bəli\" deməyə çağırır",
+     "Son işinizi göstərin"
+    ],
+    [
+     "Hamı təlim keçib?",
+     "Çox geniş",
+     "Bu adam necə yoxlanılıb?"
+    ],
+    [
+     "Problem varmı?",
+     "İnkar etmək asandır",
+     "Keçən ay nəyi düzəltdiniz?"
+    ],
+    [
+     "Bunu yazırsınız, elə deyilmi?",
+     "İstiqamətləndiricidir",
+     "Nəticəni harada görərəm?"
+    ]
+   ]
+  },
+  {
+   "id": "deep-10",
+   "title": "Özünüzü aldatmadan seçmə",
+   "notes": "Audit olunan faylları seçsə, ən yaxşılarını görərsiniz. Tam siyahıdan seçin və çətin dövrləri daxil edin.\n\nSeçmənin ölçüsünü və uğursuzların sayını göstərin.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Siz seçin",
+     "Təklif olunanı yox, seçməni özünüz götürün."
+    ],
+    [
+     "Yayın",
+     "Növbə, obyekt, adam və gərgin dövrləri əhatə edin."
+    ],
+    [
+     "Ölçünü deyin",
+     "Neçəsinin yoxlanıldığını və neçəsinin keçmədiyini bildirin."
+    ],
+    [
+     "Hamısına sübut deyil",
+     "Təmiz seçmə problem olmadığını heç vaxt sübut etmir."
+    ]
+   ]
+  },
+  {
+   "id": "deep-11",
+   "title": "Sübutdan tapıntıya",
+   "notes": "Təsiri qiymətləndirin. İşləyən nəzarətdə bir unudulmuş imza məhduddur. Heç kimin icra etmədiyi nəzarət nəticələri riskə atır.\n\nTəşkilatınızın dərəcələndirmə qaydalarından istifadə edin və auditlər arasında ardıcıl olun.",
+   "layout": "table",
+   "head": [
+    "Sübut",
+    "Mühakimə",
+    "Belə qeyd edin"
+   ],
+   "rows": [
+    [
+     "Tələb yerinə yetirilib, qeyd tamdır",
+     "Uyğunluq",
+     "Uyğundur"
+    ],
+    [
+     "Tək bir boşluq, sistem işləyir",
+     "Məhdud uğursuzluq",
+     "Kiçik"
+    ],
+    [
+     "Nəzarət yoxdur və ya heç işləmir",
+     "Sistem uğursuzluğu",
+     "Böyük"
+    ],
+    [
+     "İşləyir, amma sonradan sıradan çıxa bilər",
+     "Pozuntu deyil",
+     "Müşahidəyə"
+    ]
+   ]
+  },
+  {
+   "id": "deep-12",
+   "title": "İnsanların hərəkət edə biləcəyi tapıntı yazmaq",
+   "notes": "Tələb, fakt və boşluğu adlandıran tapıntı üzrə sahib hərəkət edə bilər.\n\nGünah və çarələri kənarda saxlayın: hesabat təsvir edir, sahib təhlil edib qərar verir.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Tələb",
+     "Tətbiq olunan sənəd və ya bəndi adlandırın."
+    ],
+    [
+     "Sübut",
+     "Nə, harada, nə vaxt və neçə olduğunu deyin."
+    ],
+    [
+     "Boşluq",
+     "Sübutun tələbdən nə ilə fərqləndiyini sadə deyin."
+    ],
+    [
+     "Günahlandırma yoxdur",
+     "Adamı yox, prosesi təsvir edin."
+    ]
+   ]
+  },
+  {
+   "id": "deep-13",
+   "title": "Zəif və güclü tapıntı ifadələri",
+   "notes": "\"Zəif\", \"qarışıqlıq\", \"heç kimi maraqlandırmır\" kimi sözləri yoxlamaq olmur və insanları müdafiəyə keçirir.\n\nRəqəm və identifikatorlar eyni narahatlığı mübahisəsiz edir.",
+   "layout": "table",
+   "head": [
+    "Zəif",
+    "Daha güclü"
+   ],
+   "rows": [
+    [
+     "Təlim zəifdir",
+     "6 qovluqdan 2-də tələb olunan yoxlama yoxdur"
+    ],
+    [
+     "Sənədlər qarışıqlıqdır",
+     "2-ci xətt ləğv edilmiş təlimatdan istifadə edir"
+    ],
+    [
+     "Qeydlər heç kimi maraqlandırmır",
+     "10 formadan 3-də imza yoxdur"
+    ],
+    [
+     "Prosesinizi yaxşılaşdırın",
+     "Tələb olunan addım 8 haldan 4-də edilməyib"
+    ]
+   ]
+  },
+  {
+   "id": "deep-14",
+   "title": "Auditdə çətin anlar",
+   "notes": "Faktlara sadiq qalın. Audit zamanı düzəldilibsə, həm tapıntını, həm düzəlişi yazın, çünki səbəb qala bilər.\n\nLazımi adam yoxdursa, uğursuzluq güman etməyin: başqa mənbə istəyin və ya sonra qayıdın.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Fikir ayrılığı",
+     "Sakitcə sübut və tələbə qayıdın."
+    ],
+    [
+     "\"Artıq düzəldildi\"",
+     "Tapılanı yazın; düzəlişi qeyd edin."
+    ],
+    [
+     "Adam yoxdur",
+     "Bunu kimin daha göstərə biləcəyini soruşun və ya qayıtmağı planlaşdırın."
+    ],
+    [
+     "Təzyiq",
+     "Tapıntını heç vaxt xoş münasibətə dəyişməyin."
+    ]
+   ]
+  },
+  {
+   "id": "deep-15",
+   "title": "Yekun iclas və izləmə",
+   "notes": "Narahatlıqları yarananda deyin ki, adamlar əlavə sübut göstərə bilsin. Sonda faktları təsdiq edib sahib və tarixləri razılaşdırın.\n\nSonra yoxlama tarixini öz təqviminizə qoyun.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Sürpriz yoxdur",
+     "Narahatlığı yalnız sonda yox, gördüyünüz anda bildirin."
+    ],
+    [
+     "Aydın faktlar",
+     "Hər tapıntını sübutu ilə oxuyun."
+    ],
+    [
+     "Razılaşdırılmış tarixlər",
+     "Sahiblər plan və tarix öhdəliyi götürür."
+    ],
+    [
+     "Yoxlamaq",
+     "Bağlamazdan əvvəl tədbirin işlədiyini yoxlayın."
+    ]
+   ]
+  },
+  {
+   "id": "deep-16",
+   "title": "İzi addım-addım: müştəri sifarişi",
+   "notes": "Bir sifarişlə bu iz bir neçə bəndi əhatə edir: baxış, dəyişikliyə nəzarət, istehsal, izlənə bilmə və buraxılış.\n\nMəlumatın yenidən yazıldığı və ya ağızdan ötürüldüyü yerdə dayanın; adətən qırılma oradadır.",
+   "layout": "table",
+   "head": [
+    "Mərhələ",
+    "Görmək istəyin",
+    "Nəyi axtarmalı"
+   ],
+   "rows": [
+    [
+     "Sorğu və sifariş",
+     "Baxılmış sifariş və dəyişikliklər",
+     "Aydın olmayan və ya təsdiqlənməmiş məqamlar"
+    ],
+    [
+     "Planlaşdırma",
+     "İş kartı və cari çertyoj",
+     "Köhnə reviziya istifadədə"
+    ],
+    [
+     "İstehsal",
+     "Təlimatlar, səriştə, ölçü cihazları",
+     "Qeyri-rəsmi yan keçmələr"
+    ],
+    [
+     "Buraxılış",
+     "Yoxlama nəticəsi və buraxılış",
+     "Yoxlamalar bitmədən göndərilib"
+    ]
+   ]
+  },
+  {
+   "id": "deep-17",
+   "title": "Praktik hal 3: əlverişli yan keçmə (şərti)",
+   "notes": "Heç vaxt problem yaratmayan ötürülmüş addım da planlaşdırılmış qaydadan kənaraçıxmadır. Bəlkə addım lazım deyil; bunu proses sahibi qərar verib rəsmi dəyişməlidir.\n\nO vaxta qədər təlimat qüvvədədir.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Operator addımı \"heç vaxt səhv olmur\" deyə ötürür"
+    ],
+    [
+     "Sübut",
+     "Təlimat, müşahidə, iş qeydləri"
+    ],
+    [
+     "Mühakimə",
+     "Planlaşdırılmış qaydaya əməl edilmir"
+    ],
+    [
+     "Daha dərin sual",
+     "Addım səhvdir, yoxsa nəzarət zəifdir?"
+    ]
+   ]
+  },
+  {
+   "id": "deep-18",
+   "title": "4-cü bəndin auditi: kontekst",
+   "notes": "Cədvəli üç qat kimi oxuyun: nəyi bilmək istəyirsiniz, cavab harada yaşayır və nə şübhə yaradar.\n\nKontekst biznesdən dəyişəndə dəyişib risk və məqsədləri qidalandıranda sağlamdır.",
+   "layout": "table",
+   "head": [
+    "Soruşmaq",
+    "Haraya baxmalı",
+    "Xəbərdarlıq"
+   ],
+   "rows": [
+    [
+     "Bu sistem üçün kim vacibdir?",
+     "Maraqlı tərəflər siyahısı",
+     "Müştərilər yoxdur"
+    ],
+    [
+     "Bu il nə dəyişib?",
+     "Məsələlərin baxışı",
+     "İllərlə eyni mətn"
+    ],
+    [
+     "Əhatəyə nə daxildir?",
+     "Əhatə bəyanatı",
+     "Real iş kənarda qalıb"
+    ],
+    [
+     "Proseslər necə bağlanır?",
+     "Proses xəritəsi və sahiblər",
+     "Sahib göstərilməyib"
+    ]
+   ]
+  },
+  {
+   "id": "deep-19",
+   "title": "5-ci bəndin auditi: liderlik",
+   "notes": "Liderlik qərarlarda və işçilərin yaşadığında görünür. İşçilərin işi ilə əlaqələndirə bilmədiyi siyasət çatdırılmayıb, yalnız asılıb.\n\nRəhbərliyin sözlərinin ardınca gələn resurs və tədbirləri axtarın.",
+   "layout": "table",
+   "head": [
+    "Soruşmaq",
+    "Haraya baxmalı",
+    "Xəbərdarlıq"
+   ],
+   "rows": [
+    [
+     "Keyfiyyəti necə idarə edirsiniz?",
+     "İclas nəticələri",
+     "Tapşırılıb və unudulub"
+    ],
+    [
+     "Siyasət nə tələb edir?",
+     "Siyasət və işçi nümunələri",
+     "İşçi onu əlaqələndirə bilmir"
+    ],
+    [
+     "Kim hansı rolu daşıyır?",
+     "Məsuliyyətlər",
+     "Ötürmələrdə boşluqlar"
+    ],
+    [
+     "Müştəri yönümlülüyü necə görünür?",
+     "Şikayətlərin izlənməsi",
+     "Rəhbər iştirak etmir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-20",
+   "title": "6-cı bəndin auditi: planlaşdırma",
+   "notes": "Planlaşdırma sona qədər izləməklə yoxlanılır. Riskə tədbir, məqsədə ölçü və tarix, dəyişikliyə əvvəlcədən düşünmək lazımdır.\n\nHərəsindən birini seçib iş yerinə qədər izləyin.",
+   "layout": "table",
+   "head": [
+    "Soruşmaq",
+    "Haraya baxmalı",
+    "Xəbərdarlıq"
+   ],
+   "rows": [
+    [
+     "Çatdırılmanı nə dayandıra bilər?",
+     "Risklər və tədbirlər",
+     "Tədbirsiz siyahı"
+    ],
+    [
+     "Hansı məqsədlər tətbiq olunur?",
+     "Hədəflər və sahiblər",
+     "Ölçü və ya tarix yoxdur"
+    ],
+    [
+     "Dəyişikliklər necə planlaşdırılır?",
+     "Son dəyişiklik",
+     "Edilib, sonra yazılıb"
+    ],
+    [
+     "Tədbirlər işləyibmi?",
+     "Nəticələr və meyl",
+     "Heç yoxlanılmayıb"
+    ]
+   ]
+  },
+  {
+   "id": "deep-21",
+   "title": "7-ci bəndin auditi: dəstək",
+   "notes": "Sertifikatlar iştirak və ya ixtisası göstərir, həmişə bacarığı yox. Avadanlığın statusu görünən və cari olmalıdır.\n\nİşçidən son dəyişiklikdən necə xəbər tutduğunu soruşun; cavab ünsiyyəti memodan yaxşı yoxlayır.",
+   "layout": "table",
+   "head": [
+    "Soruşmaq",
+    "Haraya baxmalı",
+    "Xəbərdarlıq"
+   ],
+   "rows": [
+    [
+     "Kritik işi kim görür?",
+     "Səriştə sübutu",
+     "Yalnız sertifikatlar"
+    ],
+    [
+     "Avadanlıq yararlıdır?",
+     "Status və yoxlamalar",
+     "Vaxtı keçib və ya nişansız"
+    ],
+    [
+     "Adamlar dəyişikliyi necə öyrənir?",
+     "Ünsiyyət izi",
+     "Yalnız ağızdan"
+    ],
+    [
+     "Hansı versiya istifadə olunur?",
+     "İstifadə nöqtəsindəki sənəd",
+     "Şəxsi nüsxələr"
+    ]
+   ]
+  },
+  {
+   "id": "deep-22",
+   "title": "8-ci bəndin auditi: əməliyyat",
+   "notes": "Bu cədvəl bir sifarişin dörd tərəfdən görünüşüdür: tələb, təchizatçı, eyniləşdirmə və uyğun olmayanlar.\n\nYalnız qiymətə görə təchizatçı seçimi keyfiyyət riskini gözardı edir; izləyə bilmədiyiniz əşyanı geri çağırmaq və izah etmək olmur.",
+   "layout": "table",
+   "head": [
+    "Soruşmaq",
+    "Haraya baxmalı",
+    "Xəbərdarlıq"
+   ],
+   "rows": [
+    [
+     "Müştəriyə nə lazım idi?",
+     "Sifarişin baxışı",
+     "Dəyişikliklər izlənməyib"
+    ],
+    [
+     "Təchizatçılar necə seçilir?",
+     "Qiymətləndirmə və məlumat",
+     "Yalnız qiymət"
+    ],
+    [
+     "Bu əşyanı izləyə bilərsiniz?",
+     "Eyniləşdirmə və qeydlər",
+     "Qırılmış zəncir"
+    ],
+    [
+     "Səhv olsa nə olur?",
+     "Uyğun olmayan məhsul",
+     "Buraxılışsız təkrar istifadə"
+    ]
+   ]
+  },
+  {
+   "id": "deep-23",
+   "title": "9-cu bəndin auditi: fəaliyyətin qiymətləndirilməsi",
+   "notes": "Məlumat nəticəyə aparanda qiymətləndirmə real olur. Rəy şikayətdən artığını əhatə edir.\n\nAudit proqramının riskə uyğun olduğunu və rəhbərlərin nəticələri gördüyünü yoxlayın.",
+   "layout": "table",
+   "head": [
+    "Soruşmaq",
+    "Haraya baxmalı",
+    "Xəbərdarlıq"
+   ],
+   "rows": [
+    [
+     "Nəyi ölçürsünüz?",
+     "Göstəricilər və istifadəsi",
+     "Toplanır, istifadə olunmur"
+    ],
+    [
+     "Müştərilər nə deyir?",
+     "Rəylərin təhlili",
+     "Yalnız şikayətlər sayılır"
+    ],
+    [
+     "Audit proqramı riskə əsaslanırmı?",
+     "Plan və hesabatlar",
+     "Hər il eyni siyahı"
+    ],
+    [
+     "Baxış nə qərar verdi?",
+     "Tədbirlər və sahiblər",
+     "Hər yerdə \"qeyd edildi\""
+    ]
+   ]
+  },
+  {
+   "id": "deep-24",
+   "title": "10-cu bəndin auditi: təkmilləşdirmə",
+   "notes": "Təkmilləşdirmə formaların sayında yox, aradan qaldırılmış səbəblərdə görünür. Yenidən açılan məsələ əvvəlki tədbirin işləmədiyini göstərir.\n\nİşçilərin öz sahəsində göstərə biləcəyi bir təkmilləşdirmə istəyin.",
+   "layout": "table",
+   "head": [
+    "Soruşmaq",
+    "Haraya baxmalı",
+    "Xəbərdarlıq"
+   ],
+   "rows": [
+    [
+     "Son vaxt nə səhv getdi?",
+     "Uyğunsuzluq qeydləri",
+     "Yalnız düzəlişlər, səbəb yox"
+    ],
+    [
+     "Yenə baş veribmi?",
+     "Təkrar məlumatı",
+     "Eyni məsələ yenidən açılıb"
+    ],
+    [
+     "Nə yaxşılaşıb?",
+     "Əvvəl və sonra",
+     "Qazancın sübutu yoxdur"
+    ],
+    [
+     "Bağlanışı kim yoxlayır?",
+     "Yoxlama qeydi",
+     "Vəd ilə bağlanıb"
+    ]
+   ]
+  },
+  {
+   "id": "deep-25",
+   "title": "Qovluğu yox, prosesi audit edin",
+   "notes": "Proses gec və ya səhv nəticə verərkən qovluq tam ola bilər.\n\nİzi həmişə iş yerində və çıxışla bitirin: müştəri əslində nə aldı?",
+   "layout": "statement",
+   "sub": "Səliqəli qovluq işləməyən prosesi gizlədə bilər. İşi izləyin."
+  },
+  {
+   "id": "deep-26",
+   "title": "Qabaqcıl praktika",
+   "notes": "Növbəti slaydlar auditorların çox vaxt tez dayandığı vəziyyətlərə baxır. Hər biri üçün nəyi seçmək lazım olduğunu və xəbərdarlığın necə göründüyünü göstərir.",
+   "layout": "statement",
+   "sub": "Səkkiz audit vəziyyəti dərinliyi ilə: nə soruşmalı, nəyi seçməli, tapılanı necə mühakimə etməli."
+  },
+  {
+   "id": "deep-27",
+   "title": "Layihələndirmə və işləmənin auditi",
+   "notes": "Layihə səhvləri hər məhsulda təkrarlanır, ona görə iş ardıcıllığını yoxlayın: tələblər əvvəlcə yazılıb, baxış və testlər nəticəli, çıxışlar hazırlanıb yoxlana biləndir.\n\nDəyişikliklər artıq hazırlanmışlara təsiri ilə qiymətləndirilməlidir.",
+   "layout": "cards",
+   "cards": [
+    [
+     "İlkin məlumatlar",
+     "Müştəri, hüquqi və fəaliyyət tələbləri layihə başlamazdan əvvəl yazılıbmı?"
+    ],
+    [
+     "Tədbirlər",
+     "Kim baxıb, verifikasiya və validasiya edib, nəticə harada?"
+    ],
+    [
+     "Çıxışlar",
+     "İstehsal onlardan istifadə edə bilərmi, qəbul meyarları göstərilibmi?"
+    ],
+    [
+     "Dəyişikliklər",
+     "Bir dəyişiklik seçib təsdiqi, təsiri və çatdırılmasını izləyin."
+    ]
+   ]
+  },
+  {
+   "id": "deep-28",
+   "title": "Layihələndirmə audit izi",
+   "notes": "Üç kiçik seçmə bütün nəzarəti yoxlayır. Layihədən sonra yazılan girişlər onu istiqamətləndirə bilməzdi. Buraxılışda açıq tədbir baxışın məhsulu qorumadığını göstərir.",
+   "layout": "table",
+   "head": [
+    "Seçmə",
+    "Sübut",
+    "Xəbərdarlıq"
+   ],
+   "rows": [
+    [
+     "Bir son layihə",
+     "Giriş siyahısı və baxış qeydləri",
+     "Girişlər layihədən sonra yazılıb"
+    ],
+    [
+     "Bir baxış tədbiri",
+     "Bağlanış qeydi",
+     "Tədbir buraxılışda hələ açıqdır"
+    ],
+    [
+     "Bir dəyişiklik",
+     "Təsdiq və təsir yoxlaması",
+     "Çertyoj dəyişib, ehtiyat yoxlanılmayıb"
+    ],
+    [
+     "Bir ötürmə",
+     "Qəbul meyarları",
+     "Dəyər əvəzinə \"həmişəki kimi\""
+    ]
+   ]
+  },
+  {
+   "id": "deep-29",
+   "title": "Satınalma və təchizatçıların auditi",
+   "notes": "Sifarişdən başlayın: təchizatçı ona göndərilməyən tələbi yerinə yetirə bilməz.\n\nSonra qəbulu yoxlayın. \"Qəbul edildi\" yalnız sayılıb yox, sifariş və sertifikatlarla müqayisə edilib deməkdir.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Meyarlar",
+     "Təchizatçılar necə və nəyə görə seçilir?"
+    ],
+    [
+     "Məlumat",
+     "Sifarişdə təchizatçının yerinə yetirməli olduğu tələb göstərilibmi?"
+    ],
+    [
+     "Verifikasiya",
+     "Qəbulda nəyi kim yoxlayır?"
+    ],
+    [
+     "Nəticə",
+     "Təchizatçının nəticələri pisləşəndə nə olur?"
+    ]
+   ]
+  },
+  {
+   "id": "deep-30",
+   "title": "Kalibrləmə və ölçmə resurslarının auditi",
+   "notes": "Keçdi-keçmədi qərarını verən ölçmələrdən başlayın, sonra o cihazları yoxlayın.\n\nBiri dözümdən kənar çıxıbsa, əvvəlki nəticələrin qiymətləndirilib-qiymətləndirilmədiyini soruşun. Bu addım çox vaxt unudulur.",
+   "layout": "table",
+   "head": [
+    "Soruşmaq",
+    "Haraya baxmalı",
+    "Xəbərdarlıq"
+   ],
+   "rows": [
+    [
+     "Qəbulu hansı ölçmələr müəyyən edir?",
+     "Cihazların siyahısı",
+     "İstifadədəki cihaz siyahıda yoxdur"
+    ],
+    [
+     "Status görünürmü?",
+     "Etiket və ya reyestr",
+     "Son tarix keçib"
+    ],
+    [
+     "İzlənə bilmə lazımdır və göstərilirmi?",
+     "Kalibrləmə sertifikatı",
+     "Nəticəsiz sertifikat"
+    ],
+    [
+     "Dözümdən kənar tapılsa nə olur?",
+     "Təsirin qiymətləndirilməsi",
+     "Cihaz dəyişdirilib, məhsul gözardı edilib"
+    ]
+   ]
+  },
+  {
+   "id": "deep-31",
+   "title": "Müştəri şikayətlərinin auditi",
+   "notes": "Telefon və ya mesajla gələn şikayətlər asanlıqla itir. Onları yalnız şikayət jurnalında yox, e-poçt və sahə qeydlərində axtarın.\n\nMəhsulu dəyişmək anı qane edir; səbəbi tapmaq növbəti müştərini qoruyur.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Qəbul",
+     "Telefon və ya mesajla gələn şikayətlər yazılır, yoxsa yalnız rəsmi məktublar?"
+    ],
+    [
+     "Reaksiya",
+     "Cavaba kim və nə vaxta sahibdir?"
+    ],
+    [
+     "Səbəb",
+     "Səbəb təhlil edilir, yoxsa yalnız məhsul dəyişdirilir?"
+    ],
+    [
+     "Öyrənmə",
+     "Təkrarlanan mövzular rəhbərlik baxışına çatırmı?"
+    ]
+   ]
+  },
+  {
+   "id": "deep-32",
+   "title": "Səriştə və biliyin auditi",
+   "notes": "Səriştə rolun nəyə nail olmalı olduğundan başlayır. Vəzifə adı və davamiyyət vərəqi adamın bunu edə bildiyini göstərmir.\n\nMüşahidə və ya test nəticəsi daha güclü sübutdur.",
+   "layout": "table",
+   "head": [
+    "Soruşmaq",
+    "Haraya baxmalı",
+    "Xəbərdarlıq"
+   ],
+   "rows": [
+    [
+     "Bu adam nəyi bacarmalıdır?",
+     "Rol tələbləri",
+     "Yalnız vəzifə adı"
+    ],
+    [
+     "Necə təsdiq edilib?",
+     "Müşahidə və ya test qeydi",
+     "Yalnız davamiyyət vərəqi"
+    ],
+    [
+     "Yalnız bir adam bilirsə nə olur?",
+     "Əvəzetmə planı",
+     "O olmayanda iş dayanır"
+    ],
+    [
+     "Dərslər necə saxlanılır?",
+     "Qeydlər və yeniləmələr",
+     "Yeni işçi eyni səhvi edir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-33",
+   "title": "Dəyişikliklərin auditi",
+   "notes": "Dəyişikliklər uğursuzluğun tez-tez mənbəyidir. Son bir dəyişikliyi əvvəl, zamanı və sonra izləyin.\n\nNəyin səhv gedə biləcəyini və təşkilatın bunun baş vermədiyini necə yoxladığını soruşun.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Tətikləyici",
+     "Yeni avadanlıq, adamlar, proqram, təchizatçı və ya obyekt."
+    ],
+    [
+     "Əvvəl",
+     "Keyfiyyətə təsir dəyişiklikdən əvvəl nəzərə alınıbmı?"
+    ],
+    [
+     "Zamanı",
+     "Kimə deyilib, təlim verilib və yeni sənəd verilib?"
+    ],
+    [
+     "Sonra",
+     "Dəyişikliyin işlədiyini kimsə yoxlayıbmı?"
+    ]
+   ]
+  },
+  {
+   "id": "deep-34",
+   "title": "Tapşırıq: uyğundur, yoxsa yox? (şərti)",
+   "notes": "İlk fakta görə qərar verməyin. Çatışmayan imza başqa sübut tələb edir; istifadə olunmuş vaxtı keçmiş cihazlar nəticəyə təsir edir və qiymətləndirilməlidir.\n\nDərəcələndirməzdən əvvəl daha nəyi yoxlayacağınızı deyin.",
+   "layout": "table",
+   "head": [
+    "Sübut",
+    "Ən yaxşı qiymət",
+    "Səbəb"
+   ],
+   "rows": [
+    [
+     "Prosedur həftəlik deyir, həftəlik edilir, imzalanmır",
+     "Daha ətraflı baxın",
+     "Başqa sübut edildiyini göstərə bilər"
+    ],
+    [
+     "8 cihazdan 2-nin vaxtı keçib, ikisi də buraxılışda istifadə edilib",
+     "Uyğunsuzluq",
+     "Tələb olunan nəzarət saxlanılmır"
+    ],
+    [
+     "Operator addımları oxumadan izah edir",
+     "Hələlik uyğundur",
+     "Qeydlərlə yoxlayın"
+    ],
+    [
+     "Məqsəd tutulmayıb, tədbirlər gedir",
+     "Adətən pozuntu deyil",
+     "Baxış və izləməni yoxlayın"
+    ]
+   ]
+  },
+  {
+   "id": "deep-35",
+   "title": "Tapşırıq: ifadəni təkmilləşdirin (şərti)",
+   "notes": "Hər yenidən yazılış çatışmayan faktı əlavə edib iddianı görüləcək qədər məhdudlaşdırır.\n\n\"Təchizatçı nəzarəti yoxdur\" bütün sistemin uğursuzluğunu iddia edir; sübut edə biləcəyiniz beşdən iki qovluqdur.",
+   "layout": "table",
+   "head": [
+    "Qaralama",
+    "Problem",
+    "Daha yaxşı"
+   ],
+   "rows": [
+    [
+     "Kalibrləmə pisdir",
+     "Fakt yoxdur",
+     "G-12 cihazı son tarixdən 3 gün sonra istifadə edilib"
+    ],
+    [
+     "Təchizatçı nəzarəti yoxdur",
+     "Çox geniş",
+     "5 təchizatçıdan 2-də qiymətləndirmə tapılmadı"
+    ],
+    [
+     "İşçilər diqqətsizdir",
+     "Adamları günahlandırır",
+     "10 iş kartından 4-də imza çatışmır"
+    ],
+    [
+     "Sistemi düzəldin",
+     "Tələb yoxdur",
+     "Bəndi, sübutu və boşluğu göstərin"
+    ]
+   ]
+  },
+  {
+   "id": "deep-36",
+   "title": "Hesabatı yazmazdan əvvəl",
+   "notes": "Qeydlərinizi audit olunan kimi oxuyun. Əşyanı tapa, tələbi görə və dərəcəni qəbul edə bilərmi?\n\nZəif nöqtələri indi düzəldin; mübahisəli bir fakt bütün hesabata inamı zədələyir.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Faktları yoxlayın",
+     "Audit olunan hər sübutu tanıyacaqmı?"
+    ],
+    [
+     "Tələbi yoxlayın",
+     "Hər tapıntı həqiqətən tələb olunan bir şeyə bağlıdırmı?"
+    ],
+    [
+     "Dərəcəni yoxlayın",
+     "Dərəcə əsəbiliyə yox, risk və miqyasa əsaslanır?"
+    ],
+    [
+     "Güclü tərəfləri yoxlayın",
+     "Yaxşı işləyəni də eyni diqqətlə yazın."
+    ]
+   ]
+  },
+  {
+   "id": "deep-37",
+   "title": "Tədbirin effektivliyinin qiymətləndirilməsi",
+   "notes": "Zəif sübut kimsəyə deyildiyini göstərir. Güclü sübut iş qaydasının dəyişdiyini, istifadə olunduğunu və problemin qayıtmadığını göstərir.\n\nBağlamazdan əvvəl güclü növü istəyin.",
+   "layout": "table",
+   "head": [
+    "Sual",
+    "Zəif sübut",
+    "Güclü sübut"
+   ],
+   "rows": [
+    [
+     "Səbəb aradan qaldırılıbmı?",
+     "\"İşçilərə xatırladıldı\"",
+     "Proses və ya alət dəyişdirilib"
+    ],
+    [
+     "Tətbiq olunurmu?",
+     "Memo göndərilib",
+     "Sahədə istifadədə görülüb"
+    ],
+    [
+     "İşləyibmi?",
+     "Hələ şikayət yoxdur",
+     "Razılaşdırılmış dövrün məlumatı"
+    ],
+    [
+     "Başqa yerdə təkrarlana bilərmi?",
+     "Nəzərə alınmayıb",
+     "Oxşar proseslər yoxlanılıb"
+    ]
+   ]
+  },
+  {
+   "layout": "statement",
+   "title": "Rəy yox, sübut",
+   "sub": "Yaxşı daxili audit yoxlanmış sübutu aydın meyarlarla müqayisə edib problemlər müştəriyə çatmazdan əvvəl təşkilata təkmilləşməyə kömək edir.",
+   "id": "evidence-not-opinion",
+   "notes": "Kursun özəyi budur. Meyarı deyin, faktı göstərin, ədalətlə mühakimə edin və nəticəni yoxlayın.\n\nBelə etsəniz, adamlar auditi yoxlama yox, kömək kimi qəbul edəcək."
+  },
+  {
+   "layout": "end",
+   "title": "Kurs tamamlandı",
+   "sub": "Yekun imtahan üçün \"Exam\" bölməsini açın. Keçid balı 80%.",
+   "notes": "Hazır olanda \"Exam\" bölməsini açın. Metodun səbəbini izah edə bilmədiyiniz hissələri təkrarlayın.",
+   "id": "end"
+  }
+ ]
+}
