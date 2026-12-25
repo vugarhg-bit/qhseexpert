@@ -23,7 +23,7 @@
    "sub": "From the first report to actions that stop it happening again",
    "meta": "QHSE Expert · Course QE-IIRCA-01",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"250\" y=\"90\" width=\"260\" height=\"340\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"270\" y=\"112\" width=\"130.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"270\" y=\"154\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"190\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"226\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"262\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"298\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"334\" width=\"180\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"380\" width=\"80\" height=\"30\" rx=\"8\" fill=\"#D64545\"/><g transform=\"translate(250,330) scale(0.95)\"><circle r=\"70\" fill=\"#F3F6F9\" fill-opacity=\".35\" stroke=\"#0E2F56\" stroke-width=\"18\"/><rect x=\"48\" y=\"40\" width=\"30\" height=\"110\" rx=\"14\" fill=\"#0E2F56\" transform=\"rotate(-45 63 95)\"/></g><g transform=\"translate(110,540) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>",
-   "notes": "Welcome. This course explains how to investigate accidents, near misses and dangerous occurrences and how to find root causes. A 20-question exam follows the course."
+   "notes": "You study this course on your own. It shows how to learn from incidents and near misses so that they do not happen again. Read the explanation under each slide.\n\nA 20-question exam comes at the end."
   },
   {
    "id": "objectives",
@@ -37,7 +37,7 @@
     "Use 5 Whys, a fishbone diagram and barrier analysis correctly",
     "Write SMART actions, close them out and share the lessons"
    ],
-   "notes": "Learning objectives. Each one is tested in the final exam."
+   "notes": "After the course you should be able to report, preserve evidence, interview fairly, analyse causes and write useful actions."
   },
   {
    "id": "agenda",
@@ -85,21 +85,21 @@
      "30 min"
     ]
    ],
-   "notes": "Times are for online self-study (about 1 h 40 min). In a classroom, add time for a practical case study."
+   "notes": "The course follows an investigation from report to lessons learned."
   },
   {
    "id": "p1",
    "layout": "divider",
    "title": "Part 1 — Why investigate, definitions and reporting",
    "num": "01",
-   "notes": "Part 1."
+   "notes": "Investigation is for learning."
   },
   {
    "id": "purpose",
    "layout": "statement",
    "title": "We investigate to prevent the next event, not to find someone to blame",
    "sub": "A good investigation shows how work is really done, finds the weaknesses in the system and fixes them before someone is hurt.",
-   "notes": "HSG245 states that investigations should be carried out with accident prevention in mind, not to place blame. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+   "notes": "If people fear blame, they hide events and nothing improves."
   },
   {
    "id": "benefits",
@@ -123,7 +123,7 @@
      "Workers see that reports lead to action, so they keep reporting"
     ]
    ],
-   "notes": "HSG245 lists benefits such as preventing further similar events, a true snapshot of how work is done and improved morale. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+   "notes": "Fewer repeats, better controls and trust."
   },
   {
    "id": "definitions",
@@ -159,7 +159,7 @@
      "Something with the potential to cause harm"
     ]
    ],
-   "notes": "Definitions paraphrased from HSG245. Many companies use \"incident\" for every unplanned event including accidents; follow your company definitions. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+   "notes": "These terms are used consistently in the course."
   },
   {
    "id": "near-miss",
@@ -173,7 +173,7 @@
     "A high near-miss reporting rate is a sign of an open reporting culture",
     "Every near miss report deserves feedback to the person who raised it"
    ],
-   "notes": "HSG245 says investigating near misses is as useful as, and much easier than, investigating accidents. Do not quote ratio \"pyramids\" as fixed numbers. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+   "notes": "A near miss is a warning without the cost."
   },
   {
    "id": "reporting",
@@ -197,7 +197,7 @@
      "Enter the event in the incident register with a unique number"
     ]
    ],
-   "notes": "Follow the project HSE plan and the client bridging document for exact reporting times."
+   "notes": "Report at once, then in writing."
   },
   {
    "id": "law",
@@ -229,7 +229,7 @@
      "Check national labour code and client rules"
     ]
    ],
-   "notes": "Sources: hse.gov.uk/riddor/when-do-i-report.htm and osha.gov/report (29 CFR 1904.39). OSHA applies if a death occurs within 30 days, or hospitalisation, amputation or eye loss within 24 hours, of the work-related incident. Add local law (for example the national labour code) before delivery."
+   "notes": "Some events must be reported to authorities within set times. Check your own law."
   },
   {
    "id": "iso45001",
@@ -253,7 +253,7 @@
      "Check effectiveness, update risk assessments and retain documented information"
     ]
    ],
-   "notes": "Paraphrase of ISO 45001:2018 clause 10.2 Incident, nonconformity and corrective action. Auditors will ask for investigation records and evidence of worker participation."
+   "notes": "The standard asks you to react, investigate with workers and act."
   },
   {
    "id": "quiz1",
@@ -261,14 +261,14 @@
    "title": "Check your understanding",
    "q": "A scaffold board falls from height and lands in an empty walkway. Nobody is hurt. Should it be investigated?",
    "a": "Yes. It is a near miss with the potential for a serious injury. Investigate it while evidence is fresh and people talk openly.",
-   "notes": ""
+   "notes": "It is a near miss or dangerous occurrence. Report it."
   },
   {
    "id": "p2",
    "layout": "divider",
    "title": "Part 2 — First response and planning the investigation",
    "num": "02",
-   "notes": "Part 2."
+   "notes": "The first minutes matter."
   },
   {
    "id": "first",
@@ -293,7 +293,7 @@
      "Inform the supervisor and HSE; start the initial report"
     ]
    ],
-   "notes": "People first: rescue and first aid always come before evidence. Rescuers must not become casualties."
+   "notes": "Help people and make safe first."
   },
   {
    "id": "preserve",
@@ -307,7 +307,7 @@
     "Record names of everyone present, including visitors and drivers",
     "Keep the scene secured until the investigation lead releases it"
    ],
-   "notes": "Electronic data can be overwritten within hours. Where the law requires, the authority may need to see the scene before it is disturbed."
+   "notes": "Keep things as they were where safety allows."
   },
   {
    "id": "levels",
@@ -335,7 +335,7 @@
      "Team-based, under senior management supervision"
     ]
    ],
-   "notes": "HSG245 chooses the level from the worst potential consequence and the likelihood of recurrence, not only from the actual outcome. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+   "notes": "Effort matches the potential, not only the actual harm."
   },
   {
    "id": "team",
@@ -359,7 +359,7 @@
      "Has authority to act on the recommendations and provide resources"
     ]
    ],
-   "notes": "HSG245 recommends involving managers, supervisors, safety advisers and employee or union representatives, led by or reporting to someone with authority to act. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+   "notes": "Include someone who knows the work and someone independent."
   },
   {
    "id": "terms-ref",
@@ -372,7 +372,7 @@
     "Access to people, records and the site",
     "Rules for confidentiality and use of the findings"
    ],
-   "notes": "A short written brief avoids arguments later about what the investigation should cover."
+   "notes": "Agree scope and time before starting."
   },
   {
    "id": "independence",
@@ -396,7 +396,7 @@
      "Look at the system: planning, design, procedures, supervision, culture"
     ]
    ],
-   "notes": "HSG245 asks for an analysis that is objective and unbiased. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+   "notes": "Separate facts from opinions."
   },
   {
    "id": "quiz2",
@@ -404,14 +404,14 @@
    "title": "Check your understanding",
    "q": "A minor injury happened, but the potential outcome was a fatality. Which level of investigation is appropriate?",
    "a": "Base the level on the worst potential consequence and the likelihood of recurrence. This event deserves a medium or high level, team-based investigation.",
-   "notes": ""
+   "notes": "Investigate at the level of the potential outcome."
   },
   {
    "id": "p3",
    "layout": "divider",
    "title": "Part 3 — Gathering information and interviewing",
    "num": "03",
-   "notes": "Part 3."
+   "notes": "Now gather evidence."
   },
   {
    "id": "sources",
@@ -436,7 +436,7 @@
      "Permits, risk assessments, procedures, training and maintenance records"
     ]
    ],
-   "notes": "The 4P memory aid (people, position, parts, paper) is a common checklist, not a standard. HSG245 step one: gather all available and relevant information as soon as possible. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+   "notes": "People, position, parts and paper."
   },
   {
    "id": "photos",
@@ -449,7 +449,7 @@
     "Sketch the scene with distances, positions and north arrow",
     "Note weather, light, noise and housekeeping at the time"
    ],
-   "notes": "Photos lose meaning without context. A simple sketch with measurements is often more useful than many photos."
+   "notes": "Take overview pictures first, then details with a scale."
   },
   {
    "id": "documents",
@@ -485,7 +485,7 @@
      "Status and changes before the event"
     ]
    ],
-   "notes": "Collect copies of documents as they were at the time of the event. Do not accept documents completed after the event without noting it."
+   "notes": "Documents show what was planned."
   },
   {
    "id": "interview-prep",
@@ -510,12 +510,12 @@
      "Allow a representative or colleague if requested"
     ]
    ],
-   "notes": "Memory fades and is influenced by talking to others, so interview early and separately."
+   "notes": "Interview soon, one person at a time, in a calm place."
   },
   {
    "id": "deep-1",
    "title": "What separates a useful investigation",
-   "notes": "",
+   "notes": "Early evidence and open questions make the difference.",
    "layout": "cards",
    "cards": [
     [
@@ -539,7 +539,7 @@
   {
    "id": "deep-2",
    "title": "Practice case 1: the slip (illustrative)",
-   "notes": "",
+   "notes": "The slip had causes: leak, lighting or access.",
    "layout": "table",
    "head": [
     "Point",
@@ -567,7 +567,7 @@
   {
    "id": "deep-3",
    "title": "Practice case 2: the near miss (illustrative)",
-   "notes": "",
+   "notes": "The near miss deserves the same curiosity.",
    "layout": "table",
    "head": [
     "Point",
@@ -595,7 +595,7 @@
   {
    "id": "deep-4",
    "title": "Filled example: 5 Whys chain",
-   "notes": "",
+   "notes": "Read the chain and test each link.",
    "layout": "table",
    "head": [
     "Why?",
@@ -623,7 +623,7 @@
   {
    "id": "deep-5",
    "title": "References and further reading",
-   "notes": "",
+   "notes": "HSG245 and other sources give more detail.",
    "layout": "bullets",
    "items": [
     "UK HSE HSG245 (2004), Investigating accidents and incidents",
@@ -646,7 +646,7 @@
     "Read back your notes and agree them",
     "Thank them and say how you will share results"
    ],
-   "notes": "Open, non-judgemental questioning gets better information. \"Why did you not...\" puts people on the defensive."
+   "notes": "Explain the purpose, let them tell the story, ask open questions."
   },
   {
    "id": "work-done",
@@ -670,7 +670,7 @@
      "Fix the system so the safe way is also the easy way"
     ]
    ],
-   "notes": "HSG245 describes investigation as giving a true snapshot of how work is really done. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+   "notes": "Ask how the job is really done. The gap with the procedure is important."
   },
   {
    "id": "facts",
@@ -683,7 +683,7 @@
     "Keep a list of open questions and who will answer them",
     "Store evidence and records securely with an evidence log"
    ],
-   "notes": "The quality of the analysis depends on the quality of the facts."
+   "notes": "Cross-check statements with physical evidence."
   },
   {
    "id": "quiz3",
@@ -691,14 +691,14 @@
    "title": "Check your understanding",
    "q": "Three witnesses had lunch together before you interview them. What risk does this create, and what should you do?",
    "a": "Their memories may have merged into one shared story. Interview them separately, as soon as possible, and cross-check with physical evidence.",
-   "notes": ""
+   "notes": "They may have shared memories. Compare with other evidence."
   },
   {
    "id": "p4",
    "layout": "divider",
    "title": "Part 4 — Analysing causes and human failure",
    "num": "04",
-   "notes": "Part 4."
+   "notes": "Analyse causes."
   },
   {
    "id": "sequence",
@@ -723,7 +723,7 @@
      "Confirm each step with evidence; mark gaps"
     ]
    ],
-   "notes": "A timeline is the backbone of the analysis. Every cause you identify should fit on it."
+   "notes": "Build a timeline before judging."
   },
   {
    "id": "cause-levels",
@@ -751,7 +751,7 @@
      "No inspection system"
     ]
    ],
-   "notes": "Definitions paraphrased from HSG245, which says root causes are generally management, planning or organisational failings. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+   "notes": "Immediate, underlying and root causes."
   },
   {
    "id": "acts-conditions",
@@ -775,7 +775,7 @@
      "If the analysis ends at the act or condition, the root cause stays in place"
     ]
    ],
-   "notes": "Immediate causes are where the analysis starts, not where it ends."
+   "notes": "Acts and conditions are the visible layer."
   },
   {
    "id": "human-failure",
@@ -808,14 +808,14 @@
      "Find why: workload, rules"
     ]
    ],
-   "notes": "Source: UK HSE Managing human failures (hse.gov.uk/humanfactors/topics/humanfail.htm). Errors are unintentional; violations are deliberate but usually not malicious."
+   "notes": "Slips, lapses, mistakes and violations need different responses."
   },
   {
    "id": "blame",
    "layout": "statement",
    "title": "\"Human error\" is a starting point, not a conclusion",
    "sub": "Ask what made the error likely: task design, fatigue, time pressure, unclear procedures, poor tools or weak supervision.",
-   "notes": "HSG245 warns that investigations concluding operator error was the sole cause are rarely acceptable. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+   "notes": "Ask why the error made sense at the time."
   },
   {
    "id": "pif",
@@ -839,7 +839,7 @@
      "Heat, noise, lighting, weather, congestion, night work"
     ]
    ],
-   "notes": "These groupings follow the job, individual and organisation factors used in UK HSE human factors guidance."
+   "notes": "Task design, equipment and pressure shape behaviour."
   },
   {
    "id": "just",
@@ -852,7 +852,7 @@
     "Workers who report their own mistakes should be supported",
     "Blame stops reporting, and lost reports mean lost lessons"
    ],
-   "notes": "Keep disciplinary processes separate so that witnesses can speak openly."
+   "notes": "Fair treatment keeps people reporting."
   },
   {
    "id": "quiz4",
@@ -860,14 +860,14 @@
    "title": "Check your understanding",
    "q": "An investigation concludes: \"Cause: operator did not follow procedure. Action: retrain operator.\" What is wrong?",
    "a": "It stops at the immediate cause. It does not ask why the procedure was not followed, so the underlying and root causes remain.",
-   "notes": ""
+   "notes": "It stops at the person. Ask why they did it and what allowed it."
   },
   {
    "id": "p5",
    "layout": "divider",
    "title": "Part 5 — Root cause analysis tools",
    "num": "05",
-   "notes": "Part 5."
+   "notes": "Tools help to think."
   },
   {
    "id": "tools",
@@ -903,7 +903,7 @@
      "High-level investigations; use trained people"
     ]
    ],
-   "notes": "Use the tool that fits the event. Several tools can be combined; the timeline and evidence come first."
+   "notes": "Choose by the complexity of the event."
   },
   {
    "id": "five-whys",
@@ -928,7 +928,7 @@
      "Stop at a cause the organisation can fix"
     ]
    ],
-   "notes": "Five is a guide, not a rule. Several branches are often needed because events rarely have one cause."
+   "notes": "Each answer must be supported by evidence."
   },
   {
    "id": "five-example",
@@ -960,7 +960,7 @@
      "Hand tools not covered by the equipment procedure"
     ]
    ],
-   "notes": "Illustrative example written for training, not a real incident. The last answer points to a system gap the organisation can close."
+   "notes": "Follow how the chain reaches a system cause."
   },
   {
    "id": "fishbone",
@@ -985,7 +985,7 @@
      "Test each possible cause against the evidence"
     ]
    ],
-   "notes": "A fishbone gives breadth; follow up the verified causes with 5 Whys for depth."
+   "notes": "Group possible causes and test each with facts."
   },
   {
    "id": "barriers",
@@ -999,7 +999,7 @@
     "Look for holes that lined up at the same time",
     "Ask why each barrier failed; that leads to root causes"
    ],
-   "notes": "HSG245 step three asks which risk control measures were missing, inadequate or unused. The \"Swiss cheese\" picture comes from James Reason's model of organisational accidents. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+   "notes": "Ask which defence was missing or failed."
   },
   {
    "id": "bowtie",
@@ -1024,7 +1024,7 @@
      "Compare the event with the bowtie to see which barriers failed"
     ]
    ],
-   "notes": "Many oil and gas operators keep bowties for major accident hazards. Use them to check which barriers failed in an incident."
+   "notes": "The diagram shows threats on one side and consequences on the other."
   },
   {
    "id": "texas-city",
@@ -1048,7 +1048,7 @@
      "CSB found organisational and safety deficiencies at all levels of the corporation"
     ]
    ],
-   "notes": "Source: US Chemical Safety Board news release of 20 March 2007 on its final report into the BP Texas City refinery explosion (csb.gov)."
+   "notes": "The investigation found deep organisational weaknesses behind the event."
   },
   {
    "id": "quiz5",
@@ -1056,14 +1056,14 @@
    "title": "Check your understanding",
    "q": "A lifting incident has many possible causes and the team cannot agree. Which tool helps to list them by category before testing them?",
    "a": "A fishbone (Ishikawa) diagram. It organises possible causes by category; each is then checked against the evidence.",
-   "notes": ""
+   "notes": "A fishbone diagram helps to organise many possible causes."
   },
   {
    "id": "p6",
    "layout": "divider",
    "title": "Part 6 — Actions, report and lessons learned",
    "num": "06",
-   "notes": "Part 6."
+   "notes": "Turn findings into change."
   },
   {
    "id": "controls",
@@ -1077,7 +1077,7 @@
     "Administrative controls: procedures, permits, training, signs",
     "Personal protective equipment as the last line"
    ],
-   "notes": "ISO 45001:2018 clause 8.1.2 sets out this hierarchy, and clause 10.2 asks for corrective actions in line with it."
+   "notes": "Prefer stronger actions."
   },
   {
    "id": "smart",
@@ -1115,7 +1115,7 @@
      "Complete by a set date"
     ]
    ],
-   "notes": "HSG245 step four: an action plan with SMART objectives (Specific, Measurable, Agreed, Realistic, Timescaled). Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+   "notes": "Make each action specific and checkable."
   },
   {
    "id": "weak-actions",
@@ -1139,7 +1139,7 @@
      "Assess changes through management of change before applying them"
     ]
    ],
-   "notes": "ISO 45001 clause 10.2 requires assessing risks of new or changed hazards before taking action."
+   "notes": "\"Be careful\" changes nothing."
   },
   {
    "id": "tracking",
@@ -1164,7 +1164,7 @@
      "Later, check the action actually worked"
     ]
    ],
-   "notes": "HSG245 notes that implementation, monitoring and feedback are often overlooked. Source: UK HSE, HSG245 Investigating accidents and incidents (2004)."
+   "notes": "Follow actions until they work."
   },
   {
    "id": "report",
@@ -1177,7 +1177,7 @@
     "Actions with owners and dates, linked to each cause",
     "Lessons learned written for people who were not there"
    ],
-   "notes": "Write plainly. Avoid names in widely shared versions; the aim is learning."
+   "notes": "Facts, causes, actions and who does them."
   },
   {
    "id": "lessons",
@@ -1201,7 +1201,7 @@
      "Tell the reporter and the people involved what changed"
     ]
    ],
-   "notes": "Learning is only complete when other teams change what they do."
+   "notes": "Share so that others benefit."
   },
   {
    "id": "trends",
@@ -1213,7 +1213,7 @@
     "Use findings in risk assessments and management review",
     "Audit a sample of closed investigations for quality"
    ],
-   "notes": "The CSB found at Texas City that relying on injury rates hid deteriorating process safety. ISO 45001 clause 9.3 asks management review to consider incidents and corrective actions."
+   "notes": "Look across events for repeating causes."
   },
   {
    "id": "quiz6",
@@ -1221,7 +1221,7 @@
    "title": "Check your understanding",
    "q": "An action reads: \"Workers to be more careful when lifting.\" Why is it weak, and how could it be improved?",
    "a": "It is not specific, measurable or aimed at a root cause. Replace it with a SMART action that changes the job, for example providing a lifting aid with an owner and due date.",
-   "notes": ""
+   "notes": "It cannot be checked and does not change conditions. Replace it with a concrete change."
   },
   {
    "id": "rules",
@@ -1238,14 +1238,14 @@
     "Write SMART actions and verify they work",
     "Share the lessons and feed back to the reporter"
    ],
-   "notes": "Summarise the course with these rules."
+   "notes": "Read each rule before your next investigation."
   },
   {
    "id": "summary",
    "layout": "statement",
    "title": "Find the system cause, fix it and share the lesson",
    "sub": "Every incident and near miss is a free lesson. Investigate fairly, act on root causes and check that the fix works.",
-   "notes": "Close the content part of the course."
+   "notes": "Find the system cause, fix it and share."
   },
   {
    "id": "exam-info",
@@ -1258,14 +1258,14 @@
     "Two attempts; review the course before the second attempt",
     "Successful candidates receive a numbered certificate of completion"
    ],
-   "notes": ""
+   "notes": "You have 30 minutes and two attempts."
   },
   {
    "id": "end",
    "layout": "end",
    "title": "Thank you — report, investigate and learn",
    "sub": "Open the Exam tab to start your 20-question final exam.",
-   "notes": "Close the session and open the exam."
+   "notes": "Open the \"Exam\" tab when ready."
   }
  ]
 }
