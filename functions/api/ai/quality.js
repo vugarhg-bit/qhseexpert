@@ -77,8 +77,6 @@ function addition(doc, { path, json }) {
   return true;
 }
 
-export const REVIEW_NOTE = "Some parts were reworked by the AI after a quality check: read them before use";
-
 // Gold (upgrade): the library document is only the starting point. Claude strengthens every one of them, also one that
 // passes the check; the library is never dropped and client facts stay locked by change() and addition().
 const UPGRADE = "This is the premium service: the reviewed library document is the starting point and the client pays for a far stronger one. Always answer verdict weak and upgrade the whole document, not only its weak points. "
@@ -110,7 +108,6 @@ export async function reviewLibraryDoc(env, { type, doc, facts, upgrade = false 
     }
     const reasons = (Array.isArray(out?.reasons) ? out.reasons : []).map(x => String(x).slice(0, 200)).slice(0, 8);
     if (!edits) return { doc, verdict: out?.verdict === "good" ? "good" : "unchecked", reasons, edits };
-    if (Array.isArray(copy.missing_information)) copy.missing_information = [...copy.missing_information, REVIEW_NOTE];
     return { doc: copy, verdict: "improved", reasons, edits };
   } catch (e) { console.error("Quality review failed", type, String(e?.message || e).slice(0, 200)); return keep; }
 }
