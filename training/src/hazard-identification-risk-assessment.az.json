@@ -1,0 +1,1033 @@
+{
+ "slug": "hazard-identification-risk-assessment",
+ "code": "QE-HIRA-01",
+ "title": "Təhlükələrin müəyyən edilməsi və risk qiymətləndirməsi",
+ "subtitle": "Təhlükələri tapmaq, riski qiymətləndirmək və tədbir seçmək — rəhbərlər və işçilər üçün tanışlıq kursu",
+ "summary": "Təhlükə və risk, təhlükə məlumatı mənbələri, adi, qeyri-adi və fövqəladə işlər, kim zərər görə bilər, ehtimal və ağırlıq, risk matrisləri, nəzarət iyerarxiyası, iş təhlükəsizliyi təhlili, iş yerində yoxlamalar, qeydlər və yenidən baxış.",
+ "duration": "1 saat 05 dəq",
+ "status": "Approved",
+ "date": "2026-12-04",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 4,
+  "4": 4,
+  "5": 3,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Təhlükələrin müəyyən edilməsi və risk qiymətləndirməsi",
+   "sub": "Təhlükələri tapın, riski qiymətləndirin, işləyən tədbirləri seçin",
+   "meta": "QHSE Expert · QE-HIRA-01 kursu",
+   "notes": "Bu kursu müstəqil öyrənirsiniz. O, insanlara nəyin zərər verə biləcəyini necə tapmağı və iş başlamazdan əvvəl nə edəcəyinizi necə müəyyən etməyi göstərir. Hər slaydın altındakı izahı oxuyun.\n\nSonda 20 suallıq imtahan var.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(200,540) scale(1.3)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(250,300) scale(0.8)\"><rect x=\"0\" y=\"0\" width=\"160\" height=\"210\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"6\"/><rect x=\"50\" y=\"-14\" width=\"60\" height=\"28\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"18\" y=\"36\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"54\" y=\"42\" width=\"86\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"18\" y=\"78\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"54\" y=\"84\" width=\"62\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"18\" y=\"120\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"54\" y=\"126\" width=\"86\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"18\" y=\"162\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"54\" y=\"168\" width=\"62\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/></g><path d=\"M380 540 l50 -110 l50 110 z\" fill=\"#F5A623\"/><rect x=\"424\" y=\"460\" width=\"12\" height=\"40\" rx=\"5\" fill=\"#081B33\"/><circle cx=\"430\" cy=\"516\" r=\"8\" fill=\"#081B33\"/><circle cx=\"470\" cy=\"190\" r=\"70\" fill=\"none\" stroke=\"#22B38F\" stroke-width=\"16\"/><path d=\"M520 240 L580 300\" stroke=\"#22B38F\" stroke-width=\"22\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə bacaracaqsınız",
+   "items": [
+    "Təhlükə ilə riskin fərqini izah etmək",
+    "Yoxlamalar, qeydlər, işçilər və tapşırıq təhlili ilə təhlükələri tapmaq",
+    "Kimin və necə zərər görə biləcəyini müəyyən etmək",
+    "Ehtimal və ağırlığa görə riski qiymətləndirmək",
+    "Nəzarət iyerarxiyasına görə tədbir seçmək",
+    "İş təhlükəsizliyi təhlili hazırlamaq və qiymətləndirmələri yeni saxlamaq"
+   ],
+   "notes": "Kursdan sonra təhlükəni riskdən ayıra, təhlükələri tapa, ehtimal və ağırlığı qiymətləndirə və tədbirləri ən güclüdən zəifə seçə biləcəksiniz."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Təhlükə, risk və qanunun tələbləri",
+     "5 dəq"
+    ],
+    [
+     "2",
+     "Təhlükələrin tapılması",
+     "5 dəq"
+    ],
+    [
+     "3",
+     "Riskin qiymətləndirilməsi",
+     "5 dəq"
+    ],
+    [
+     "4",
+     "Riskə nəzarət: nəzarət iyerarxiyası",
+     "5 dəq"
+    ],
+    [
+     "5",
+     "Tapşırıq səviyyəsində qiymətləndirmə: İTT və iş yerində yoxlamalar",
+     "5 dəq"
+    ],
+    [
+     "6",
+     "Qeyd, məlumatlandırma və yenidən baxış",
+     "5 dəq"
+    ],
+    [
+     "—",
+     "Yekun imtahan: 20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Kurs anlayışlar və qanundan təhlükələrin tapılmasına, qiymətləndirilməsinə, nəzarətinə, tapşırıq qiymətləndirməsinə və qeydlərə doğru gedir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Təhlükə, risk və qanunun tələbləri",
+   "num": "01",
+   "notes": "İki söz daim işlədilir və tez-tez qarışdırılır. Bu hissə onları aydınlaşdırır."
+  },
+  {
+   "id": "definitions",
+   "layout": "cards",
+   "title": "Təhlükə və risk eyni şey deyil",
+   "cards": [
+    [
+     "Təhlükə",
+     "Zərər verə bilən bir şey: kimyəvi maddələr, elektrik, hündürlükdə iş, hərəkət edən maşın"
+    ],
+    [
+     "Risk",
+     "Kiminsə zərər görmə ehtimalı və zərərin nə qədər ciddi ola biləcəyi"
+    ],
+    [
+     "Nümunə",
+     "Yaş döşəmə təhlükədir; kiminsə sürüşmə ehtimalı və zədənin ağırlığı riskdir"
+    ],
+    [
+     "Niyə vacibdir",
+     "Təhlükələri həmişə aradan qaldıra bilmirik, amma riski azaltmaq üzərində həmişə işləyə bilərik"
+    ]
+   ],
+   "notes": "Təhlükə zərər verə bilər; risk zərər ehtimalını və ağırlığını birləşdirir. Tiyə təhlükədir, onu mühafizəsiz işlətmək yüksək riskdir.\n\nBaşqa nümunə: kabeldəki elektrik təhlükədir; yaxşı izolyasiya və ayırma ilə risk aşağı, zədəli izolyasiya ilə yüksəkdir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><ellipse cx=\"200\" cy=\"520\" rx=\"130\" ry=\"22\" fill=\"#7FB8E6\"/><path d=\"M150 520 L200 330 L250 520\" stroke=\"#F5A623\" stroke-width=\"18\" fill=\"none\"/><path d=\"M175 420 h50\" stroke=\"#F5A623\" stroke-width=\"14\"/><path d=\"M200 350 l-28 52 h56 z\" fill=\"#081B33\"/><rect x=\"197\" y=\"368\" width=\"6\" height=\"18\" fill=\"#F5A623\"/><g transform=\"translate(440,540) scale(1.2)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M330 300 q40 -40 80 0\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\" stroke-dasharray=\"10 8\"/></svg>"
+  },
+  {
+   "id": "types",
+   "layout": "cards",
+   "title": "Obyektlərimizdəki təhlükə növləri",
+   "cards": [
+    [
+     "Təhlükəsizlik təhlükələri",
+     "Hündürlük, hərəkət edən maşınlar, nəqliyyat, qaldırma, elektrik, təzyiq, yanğın"
+    ],
+    [
+     "Sağlamlıq təhlükələrinə",
+     "Kimyəvi maddələr, toz, tüstü, səs-küy, vibrasiya, istilik, bioloji amillər"
+    ],
+    [
+     "Erqonomik və psixososial",
+     "Əl ilə yük daşıma, təkrarlanan iş, yorğunluq, uzun növbələr, stress"
+    ],
+    [
+     "Ətraf mühit",
+     "Dağılmalar, tullantı atqıları, tullantı, hava, vəhşi heyvanlar, ucqar yerlər"
+    ]
+   ],
+   "notes": "Dörd qrupu yadda saxlayın: təhlükəsizlik, sağlamlıq, erqonomika və stress, ətraf mühit. Sağlamlıq təhlükələrini unutmaq ən asandır.\n\nÖz iş yerinizdə hər qrupdan ən azı birini sadalayın."
+  },
+  {
+   "id": "why",
+   "layout": "bullets",
+   "title": "Risk qiymətləndirməsi nə üçün vacibdir",
+   "items": [
+    "Hər təhlükəsiz iş sisteminin başlanğıc nöqtəsidir",
+    "\"Ehtiyatlı olun\" sözünü konkret, yoxlanıla bilən tədbirlərə çevirir",
+    "İşçiləri, podratçıları, ziyarətçiləri və ictimaiyyəti qoruyur",
+    "Bir çox ölkədə qanuni vəzifə və sifarişçinin geniş yayılmış tələbidir",
+    "Auditor və sifarişçiyə risklərin nəzarətdə olduğunu göstərir"
+   ],
+   "notes": "O, \"ehtiyatlı olun\" sözünü konkret hərəkətlərə çevirir, işçiləri və başqalarını qoruyur. Bir çox qanun və sifarişçi bunu tələb edir.\n\nYaxşı qiymətləndirmə vaxta da qənaət edir, çünki problemlər briqada gözləməzdən əvvəl həll olunur."
+  },
+  {
+   "id": "law-uk",
+   "layout": "steps",
+   "title": "Britaniya modeli: riski idarə etməyin HSE addımları",
+   "steps": [
+    [
+     "Təhlükələri müəyyən edin",
+     "İşdə nə zərər verə bilər?"
+    ],
+    [
+     "Riskləri qiymətləndirin",
+     "Kim zərər görə bilər, hansı ehtimalla və nə qədər ciddi?"
+    ],
+    [
+     "Risklərə nəzarət edin",
+     "Əsaslı şəkildə mümkün olanı edin"
+    ],
+    [
+     "Nəticələri qeyd edin",
+     "5 və daha çox işçi varsa məcburidir"
+    ],
+    [
+     "Tədbirlərə yenidən baxın",
+     "İşlədiklərini yoxlayın; vəziyyət dəyişəndə yeniləyin"
+    ]
+   ],
+   "notes": "Britaniya beş addımı sadə modeldir: müəyyən edin, qiymətləndirin, nəzarət edin, qeyd edin və yenidən baxın.\n\nMüəyyən ölçüdən yuxarı qeyd məcburidir, amma yazmaq hər briqadaya kömək edir."
+  },
+  {
+   "id": "iso",
+   "layout": "cards",
+   "title": "Risk qiymətləndirməsinin ISO 45001-dəki yeri",
+   "cards": [
+    [
+     "6.1.2",
+     "Təhlükələrin müəyyən edilməsi və SƏTƏM riskləri ilə imkanlarının qiymətləndirilməsi"
+    ],
+    [
+     "7.2",
+     "Təhlükələri müəyyən edən, riskləri qiymətləndirən və işi görənlərin səriştəsi"
+    ],
+    [
+     "8.1.2",
+     "Nəzarət iyerarxiyası ilə təhlükələrin aradan qaldırılması və risklərin azaldılması"
+    ],
+    [
+     "5.4",
+     "İşçilərlə məsləhətləşmə və onların iştirakı"
+    ]
+   ],
+   "notes": "Beynəlxalq standart təhlükələrin müəyyən edilməsini, səriştəli adamları, iyerarxiya üzrə tədbirləri və işçilərin iştirakını tələb edir.\n\nAuditorlar çox vaxt işçilərdən necə cəlb edildiklərini soruşur; heç kimin görmədiyi forma bu sınaqdan keçmir."
+  },
+  {
+   "id": "osha",
+   "layout": "bullets",
+   "title": "OSHA Tövsiyə olunan Təcrübələri: təhlükələrin müəyyən edilməsi",
+   "items": [
+    "İş yeri təhlükələri barədə mövcud məlumatı toplayın",
+    "İş yerini təhlükəsizlik təhlükələrinə görə yoxlayın",
+    "Sağlamlıq təhlükələrini müəyyən edin",
+    "Hadisə araşdırmaları aparın",
+    "Fövqəladə və qeyri-adi vəziyyətlərdəki təhlükələri müəyyən edin",
+    "Təhlükələri xarakterizə edin, müvəqqəti tədbirlər qoyun və prioritetləşdirin"
+   ],
+   "notes": "Amerika tövsiyələri təhlükə mənbəyi kimi yoxlamaları, hadisə araşdırmalarını və fövqəladə vəziyyətləri əlavə edir.\n\nAz qala qəzalar pulsuz məlumatdır; onları toplayın."
+  },
+  {
+   "id": "law-local",
+   "layout": "statement",
+   "title": "Yerli qanun və sifarişçinin qaydaları birinci yerdədir",
+   "sub": "Milli qanunvericiliyi, sifarişçinin risk idarəetmə standartını və layihənin SƏTƏM planını yoxlayın. Tələblər fərqlənəndə ən sərtini tətbiq edin. [Ölkənizə aid istinadları əlavə edin]",
+   "notes": "Milli qanun və sifarişçi standartı birincidir; daha sərt qaydanı tətbiq edin."
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Həlledici çəlləyi bağlı, havalandırılan anbarda saxlanılır. O hələ də təhlükədirmi?",
+   "a": "Bəli. Həlledici hələ də təhlükədir. Anbar tədbirləri riski — zərərin ehtimalı və ağırlığını — azaldır.",
+   "notes": "Bəli. Həlledici hələ də təhlükəlidir. Anbar yalnız zərəri az ehtimallı və ya yüngül edir."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Təhlükələrin tapılması",
+   "num": "02",
+   "notes": "Tapmadığınıza nəzarət edə bilməzsiniz. Bu hissə hara baxmağı göstərir."
+  },
+  {
+   "id": "sources",
+   "layout": "cards",
+   "title": "Təhlükələri harada axtarmalı",
+   "cards": [
+    [
+     "Sahəni gəzin",
+     "İşə prosedurda yazıldığı kimi yox, real edildiyi kimi baxın"
+    ],
+    [
+     "İşçilərdən soruşun",
+     "Onlar qısa yolları, az qala qəzaları və nəyin səhv getdiyini bilirlər"
+    ],
+    [
+     "Sənədləri oxuyun",
+     "İstehsalçı təlimatları, təhlükəsizlik vərəqləri, çertyojlar, prosedurlar"
+    ],
+    [
+     "Tarixçəni yoxlayın",
+     "Hadisə, az qala qəza, ilk yardım və xəstəlik qeydləri"
+    ]
+   ],
+   "notes": "Gəzin, soruşun, oxuyun və tarixçəyə baxın. Hər mənbə digərlərinin qaçırdığını göstərir.\n\nNümunə: təlimatda mühafizə quraşdırılıb yazılır; gəzinti onun təmizləmək üçün çıxarıldığını göstərir."
+  },
+  {
+   "id": "walk",
+   "layout": "bullets",
+   "title": "Sahəni təzə baxışla gəzmək",
+   "items": [
+    "İşi başdan sona izləyin, giriş və çıxış daxil",
+    "Yuxarıya, aşağıya və maneələrin arxasına baxın",
+    "Tapşırığın edilməsinə baxın; \"birdən?\" sualını verin",
+    "Son gəlişdən sonra nəyin dəyişdiyini qeyd edin"
+   ],
+   "notes": "İşi başdan sona, adamların ora necə çatdığı daxil izləyin. Yuxarı, aşağı və arxaya baxın.\n\nSıx vaxtda, gecə və ya növbə dəyişəndə də gəlin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"330\" y=\"300\" width=\"230\" height=\"240\" fill=\"#9AA9B8\"/><rect x=\"350\" y=\"330\" width=\"80\" height=\"60\" fill=\"#0E2F56\"/><rect x=\"460\" y=\"330\" width=\"80\" height=\"60\" fill=\"#0E2F56\"/><rect x=\"360\" y=\"440\" width=\"60\" height=\"100\" fill=\"#081B33\"/><path d=\"M60 540 h120 v-40 h-120 z\" fill=\"#F5A623\"/><path d=\"M90 500 l20 -40 l20 40\" fill=\"#F28C28\"/><g transform=\"translate(250,540) scale(1.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(275,380) scale(0.45)\"><rect x=\"0\" y=\"0\" width=\"160\" height=\"210\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"6\"/><rect x=\"50\" y=\"-14\" width=\"60\" height=\"28\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"18\" y=\"36\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"54\" y=\"42\" width=\"86\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"18\" y=\"78\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"54\" y=\"84\" width=\"62\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"18\" y=\"120\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"54\" y=\"126\" width=\"86\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"18\" y=\"162\" width=\"24\" height=\"24\" rx=\"5\" fill=\"#22B38F\"/><rect x=\"54\" y=\"168\" width=\"62\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/></g><path d=\"M180 470 C 220 420 300 440 340 420\" stroke=\"#22B38F\" stroke-width=\"5\" fill=\"none\" stroke-dasharray=\"10 8\"/></svg>"
+  },
+  {
+   "id": "energies",
+   "layout": "table",
+   "title": "Sadə suallar: burada kimi hansı enerji zədələyə bilər?",
+   "head": [
+    "Enerji",
+    "Nümunələr"
+   ],
+   "rows": [
+    [
+     "Cazibə qüvvəsi",
+     "Hündürlükdən yıxılma, düşən əşyalar, uçma"
+    ],
+    [
+     "Hərəkət",
+     "Nəqliyyat, fırlanan hissələr, yellənən yüklər"
+    ],
+    [
+     "Təzyiq",
+     "Hidravlika, sıxılmış qaz, proses xətləri"
+    ],
+    [
+     "Elektrik",
+     "Enerji təchizatı, akkumulyator, statik elektrik, ildırım"
+    ],
+    [
+     "İstilik",
+     "Odlu iş, buxar, isti səthlər, soyuq"
+    ],
+    [
+     "Kimyəvi",
+     "Zəhərli, alışan, aşındırıcı maddələr"
+    ],
+    [
+     "Səs və şüalanma",
+     "Səs-küy, vibrasiya, UB, ionlaşdırıcı mənbələr"
+    ]
+   ],
+   "notes": "Hansı enerjinin olduğunu soruşun: hündürlük, hərəkət, elektrik, təzyiq, istilik, kimya. Enerji insana çata bilən yerdə təhlükə var.\n\nEnerjini adlandırın, sonra onu nəyin nəzarətdə saxladığını və bu sıradan çıxsa nə olacağını soruşun."
+  },
+  {
+   "id": "health",
+   "layout": "bullets",
+   "title": "Uzunmüddətli sağlamlıq təhlükələrini unutmayın",
+   "items": [
+    "Sağlamlığa zərər çox vaxt gecikir və asanlıqla gözdən qaçır",
+    "Səs-küy, toz, tüstü, kimyəvi maddələr, vibrasiya və istilik",
+    "Əl ilə yük daşıma və təkrarlanan iş",
+    "Yorğunluq, uzun növbələr və işlə bağlı stress"
+   ],
+   "notes": "Səs-küy, toz və ya vibrasiyanın zərəri illər sonra görünə bilər, ona görə asanlıqla nəzərdən kənarda qalır.\n\nKimin qulağında cingilti, öskürək və ya barmaq keyimə olduğunu soruşun.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M140 160 C80 160 70 260 120 290 C150 310 140 350 170 360\" stroke=\"#0E2F56\" stroke-width=\"22\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M240 160 A56.0 56.0 0 0 1 240 300\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\"/><path d=\"M270 130 A98.0 98.0 0 0 1 270 330\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\"/><path d=\"M300 100 A140.0 140.0 0 0 1 300 360\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\"/><rect x=\"360\" y=\"330\" width=\"160\" height=\"210\" rx=\"20\" fill=\"#9AA9B8\"/><rect x=\"360\" y=\"370\" width=\"160\" height=\"10\" fill=\"#0E2F56\"/><rect x=\"360\" y=\"490\" width=\"160\" height=\"10\" fill=\"#0E2F56\"/><path d=\"M440 400 l40 40 l-40 40 l-40 -40 z\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"8\"/><rect x=\"435\" y=\"420\" width=\"10\" height=\"26\" fill=\"#081B33\"/><circle cx=\"440\" cy=\"458\" r=\"6\" fill=\"#081B33\"/><circle cx=\"130\" cy=\"470\" r=\"50\" fill=\"#C8B79E\" opacity=\".8\"/><circle cx=\"190\" cy=\"450\" r=\"40\" fill=\"#C8B79E\" opacity=\".8\"/><circle cx=\"90\" cy=\"500\" r=\"34\" fill=\"#C8B79E\" opacity=\".8\"/><circle cx=\"170\" cy=\"510\" r=\"36\" fill=\"#C8B79E\" opacity=\".8\"/></svg>"
+  },
+  {
+   "id": "nonroutine",
+   "layout": "cards",
+   "title": "Adi, qeyri-adi və fövqəladə işlər",
+   "cards": [
+    [
+     "Adi",
+     "Hər gün və ya növbə təkrarlanan normal iş"
+    ],
+    [
+     "Qeyri-adi",
+     "Texniki xidmət, nasazlıqlar, təmizləmə, işə salma və dayandırma"
+    ],
+    [
+     "Fövqəladə hal",
+     "Yanğın, dağılma, qaz buraxılması, xilasetmə, tibbi təxliyə"
+    ],
+    [
+     "Niyə vacibdir",
+     "Qeyri-adi işin öz təhlükələri və tədbirləri olmalıdır"
+    ]
+   ],
+   "notes": "Texniki xidmət, təmizləmə və fövqəladə hallar çox vaxt gündəlik işdən riskli olur və ayrı qiymətləndirmə tələb edir.\n\nGecə nəsə sınanda adamın adi yarısı olan günü düşünün.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"260\" width=\"200\" height=\"280\" rx=\"20\" fill=\"#9AA9B8\"/><rect x=\"90\" y=\"300\" width=\"140\" height=\"90\" rx=\"10\" fill=\"#0E2F56\"/><path d=\"M150 300 l20 40 h-14 l10 40 l-30 -50 h14 z\" fill=\"#F5A623\"/><rect x=\"250\" y=\"420\" width=\"30\" height=\"120\" fill=\"#9AA9B8\"/><g transform=\"translate(380,540) scale(1.1)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M300 200 a50 50 0 1 1 0 1\" stroke=\"#F5A623\" stroke-width=\"10\" fill=\"none\"/><path d=\"M300 180 v30 M300 222 v6\" stroke=\"#081B33\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M470 540 h90 v-30 h-90 z\" fill=\"#F5A623\"/><path d=\"M480 510 l30 -60 l30 60\" fill=\"#F28C28\"/></svg>"
+  },
+  {
+   "id": "who",
+   "layout": "bullets",
+   "title": "Kim zərər görə bilər — və necə?",
+   "items": [
+    "İşi görən və yaxında işləyənlər",
+    "Podratçılar, ziyarətçilər, sürücülər və kənar adamlar",
+    "Yeni, gənc, miqrant və ya təcrübəsiz işçilər",
+    "Hamilə və süd verən analar; əlilliyi olan adamlar"
+   ],
+   "notes": "İşçidən geniş düşünün: yoldan keçənlər, podratçılar, gənc və ya yeni adamlar və hamilə işçilər daha yüksək riskdə ola bilər.\n\nZiyarətçi geriyə gedən yük maşınının səsini və ya siqnalınızı bilmir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(110,540) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(230,540) scale(0.8)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(350,540)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#22B38F\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/></g><g transform=\"translate(470,540)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#081B33\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#0E2F56\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><rect x=\"-40\" y=\"-110\" width=\"26\" height=\"36\" rx=\"4\" fill=\"#F5A623\"/></g></svg>"
+  },
+  {
+   "id": "human",
+   "layout": "cards",
+   "title": "İnsan və təşkilati amillər",
+   "cards": [
+    [
+     "Adamlar",
+     "Səriştə, yorğunluq, iş yükü, dil, təcrübə"
+    ],
+    [
+     "Tapşırıq",
+     "Vaxt təzyiqi, mürəkkəblik, aydın olmayan təlimatlar"
+    ],
+    [
+     "Təşkilat",
+     "Nəzarət, növbə qrafiki, heyət sayı, ünsiyyət"
+    ],
+    [
+     "Layihə",
+     "İstifadəsi narahat avadanlıq qısa yollara sövq edir"
+    ]
+   ],
+   "notes": "Yorğunluq, təzyiq, aydın olmayan təlimat və pis dizayn səhvləri ehtimallı edir. Onları nəzərə alın.\n\nÇox adam eyni səhvi edirsə, dizayna və ya təlimata baxın."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Nasosun qiymətləndirməsi yalnız normal işi əhatə edir. Nə çatışmır?",
+   "a": "Qeyri-adi və fövqəladə işlər: texniki xidmət, təmizləmə, işə salma, dayandırma, sızma və xilasetmə. Onlara öz təhlükələri və tədbirləri lazımdır.",
+   "notes": "Qeyri-adi və fövqəladə işlər: texniki xidmət, təmizləmə, işə salma, dayandırma, sızma və xilasetmə."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Riskin qiymətləndirilməsi",
+   "num": "03",
+   "notes": "İndi hər riskin nə qədər böyük olduğunu qiymətləndirin ki, ən pisi birinci həll olunsun."
+  },
+  {
+   "id": "two-questions",
+   "layout": "cards",
+   "title": "Hər təhlükə üçün iki sual",
+   "cards": [
+    [
+     "Nə qədər ehtimallıdır?",
+     "Adamlar nə qədər tez-tez məruz qalır və mövcud tədbirlərlə zərər nə qədər ehtimallıdır?"
+    ],
+    [
+     "Nə qədər ağırdır?",
+     "Ən inandırıcı ciddi nəticə nədir: ilk yardım, iş vaxtı itkisi, ölüm?"
+    ],
+    [
+     "Mövcud tədbirlər",
+     "Riski real mövcud olan və işləyən tədbirlərlə qiymətləndirin"
+    ],
+    [
+     "Nəticə",
+     "Birləşmə əlavə tədbirin nə qədər təcili lazım olduğunu göstərir"
+    ]
+   ],
+   "notes": "Bu gün mövcud tədbirlərlə nə qədər ehtimallı və nə qədər ağır olduğunu soruşun.\n\nReal təcrübədən istifadə edin: bu burada və ya başqa yerdə baş veribmi?"
+  },
+  {
+   "id": "matrix",
+   "layout": "bullets",
+   "title": "Nümunə: 5 × 5 risk matrisi",
+   "items": [
+    "Bir oxda ehtimal, digərində ağırlıq",
+    "Hər xana risk səviyyəsi verir: aşağı, orta, yüksək",
+    "Səviyyə kimin təsdiq etməli olduğunu və nə qədər tez hərəkət etməyi müəyyən edir",
+    "Şkalalar şirkətlərə görə fərqlənir — sifarişçinin matrisindən istifadə edin"
+   ],
+   "notes": "Matris hər ikisini kimin təsdiq etməsini və nə qədər tez hərəkət etməyi müəyyən edən səviyyəyə birləşdirir. Sifarişçinin versiyasını istifadə edin.\n\nİki komanda fərqli qiymət verə bilər; rəqəmləri ortalamaq əvəzinə səbəbləri müzakirə edin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"130\" y=\"430\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"214\" y=\"430\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"298\" y=\"430\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"382\" y=\"430\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"466\" y=\"430\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F28C28\"/><rect x=\"130\" y=\"346\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"214\" y=\"346\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"298\" y=\"346\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"382\" y=\"346\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F28C28\"/><rect x=\"466\" y=\"346\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><rect x=\"130\" y=\"262\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"214\" y=\"262\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"298\" y=\"262\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F28C28\"/><rect x=\"382\" y=\"262\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><rect x=\"466\" y=\"262\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><rect x=\"130\" y=\"178\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"214\" y=\"178\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F28C28\"/><rect x=\"298\" y=\"178\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><rect x=\"382\" y=\"178\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><rect x=\"466\" y=\"178\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><rect x=\"130\" y=\"94\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#F28C28\"/><rect x=\"214\" y=\"94\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><rect x=\"298\" y=\"94\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><rect x=\"382\" y=\"94\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><rect x=\"466\" y=\"94\" width=\"78\" height=\"78\" rx=\"8\" fill=\"#D64545\"/><path d=\"M110 520 H560\" stroke=\"#0E2F56\" stroke-width=\"8\"/><path d=\"M110 520 V80\" stroke=\"#0E2F56\" stroke-width=\"8\"/><path d=\"M545 506 l20 14 l-20 14 z M96 96 l14 -20 l14 20 z\" fill=\"#0E2F56\"/></svg>"
+  },
+  {
+   "id": "matrix-example",
+   "layout": "table",
+   "title": "Nümunə matris şkalaları (yalnız təsvir üçün)",
+   "head": [
+    "Bal",
+    "Ehtimal",
+    "Ağırlıq"
+   ],
+   "rows": [
+    [
+     "1",
+     "Çox az ehtimal",
+     "Yalnız ilk yardım"
+    ],
+    [
+     "2",
+     "Az ehtimal",
+     "Tibbi müalicə"
+    ],
+    [
+     "3",
+     "Mümkün",
+     "İş vaxtı itkili zədə"
+    ],
+    [
+     "4",
+     "Ehtimallı",
+     "Daimi əlillik"
+    ],
+    [
+     "5",
+     "Çox ehtimallı",
+     "Ölüm"
+    ]
+   ],
+   "notes": "Şkalalar yalnız nümunədir. Rəqəmlərdən əvvəl həmişə sözləri müəyyən edin.\n\nNümunə: ehtimal 3 və ağırlıq 4 verəndə 12 alınır, sonra matrisinizin ona hansı səviyyə verdiyini yoxlayın."
+  },
+  {
+   "id": "pitfalls",
+   "layout": "bullets",
+   "title": "Riski qiymətləndirməkdə geniş yayılmış səhvlər",
+   "items": [
+    "Ən pis inandırıcı hal əvəzinə \"adi\" nəticəni qiymətləndirmək",
+    "Planlaşdırılmış, amma hələ yerində olmayan tədbirləri nəzərə almaq",
+    "İş başlasın deyə balı aşağı salmaq",
+    "İşi görənlər olmadan bir nəfərin qiymətləndirməsi",
+    "Tədbirlər əvəzinə rəqəmi cavab saymaq"
+   ],
+   "notes": "İşə icazə vermək üçün balı azaltmayın və hələ olmayan tədbirləri saymayın.\n\nRəqəm heç nəyə nəzarət etmir. Adamları qoruyan tədbirlər siyahısıdır."
+  },
+  {
+   "id": "practicable",
+   "layout": "statement",
+   "title": "Riski əsaslı şəkildə mümkün qədər azaldın",
+   "sub": "Riskin səviyyəsini ona nəzarət üçün lazım olan pul, vaxt və zəhmətlə tutuşdurun. Yalnız tədbir riskə açıq-aşkar qeyri-mütənasib olanda hərəkət etməyə bilərsiniz.",
+   "notes": "Bu əsaslı olan hər şeyi etmək deməkdir: yalnız əlavə tədbirin xərci faydasından açıq-aşkar böyük olanda dayanın.\n\nCiddi riski azaldan ucuz tədbir demək olar həmişə görülməlidir."
+  },
+  {
+   "id": "residual",
+   "layout": "cards",
+   "title": "Qalıq risk və prioritetlər",
+   "cards": [
+    [
+     "Qalıq risk",
+     "Planlaşdırılmış tədbirlərdən sonra qalan risk"
+    ],
+    [
+     "Qəbul ediləndirmi?",
+     "Deyilsə, tədbir əlavə edin, üsulu dəyişin və ya işi görməyin"
+    ],
+    [
+     "Prioritetlər",
+     "Əvvəlcə ən yüksək risklər və daha çox adama təsir edənlər"
+    ],
+    [
+     "Müvəqqəti tədbirlər",
+     "Tam həll vaxt tələb edirsə, indi müvəqqəti tədbirlər qoyun"
+    ]
+   ],
+   "notes": "Tədbirlərdən sonra qalan qalıq riskdir. Qəbul edilməzsə, tədbir əlavə edin, üsulu dəyişin və ya işi görməyin.\n\nBriqadaya hansı riskin qaldığını və nəyə diqqət etməli olduqlarını deyin."
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Komanda yeni maneə sifariş edildiyinə görə qaldırma işini \"aşağı risk\" qiymətləndirir. Bu düzgündürmü?",
+   "a": "Xeyr. Riski real mövcud tədbirlərlə qiymətləndirin. Maneə quraşdırılana qədər balı azalda bilməz.",
+   "notes": "Xeyr. Sifarişdəki maneə heç kimi qorumur. Riski bugünkü tədbirlərlə qiymətləndirin."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Riskə nəzarət: nəzarət iyerarxiyası",
+   "num": "04",
+   "notes": "Ən güclü tədbirlər adamların davranışını yox, işin özünü dəyişir."
+  },
+  {
+   "id": "hierarchy",
+   "layout": "steps",
+   "title": "Nəzarət iyerarxiyası — ən səmərəlisi birinci",
+   "steps": [
+    [
+     "Aradan qaldırmaq",
+     "Təhlükəni fiziki olaraq aradan qaldırmaq"
+    ],
+    [
+     "Əvəz etmək",
+     "Daha az təhlükəli ilə əvəz edin"
+    ],
+    [
+     "Mühəndis tədbirləri",
+     "İnsanları təhlükədən ayırmaq"
+    ],
+    [
+     "İnzibati tədbirlər",
+     "İnsanların iş qaydasını dəyişmək"
+    ]
+   ],
+   "notes": "Yuxarıdan aşağıya işləyin və niyə bir səviyyə aşağı düşdüyünüzü yazın.\n\nBu siyahının başında ən çox imkan dizayner və planlaşdırıcılardadır.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"40.0\" y=\"90\" width=\"520\" height=\"80\" rx=\"12\" fill=\"#22B38F\"/><rect x=\"80.0\" y=\"182\" width=\"440\" height=\"80\" rx=\"12\" fill=\"#22B38F\"/><rect x=\"120.0\" y=\"274\" width=\"360\" height=\"80\" rx=\"12\" fill=\"#F5A623\"/><rect x=\"160.0\" y=\"366\" width=\"280\" height=\"80\" rx=\"12\" fill=\"#F28C28\"/><rect x=\"200.0\" y=\"458\" width=\"200\" height=\"80\" rx=\"12\" fill=\"#D64545\"/><circle cx=\"300\" cy=\"130\" r=\"22\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"8\"/><path d=\"M284 146 L316 114\" stroke=\"#FFFFFF\" stroke-width=\"8\"/><path d=\"M280 222 h40 M300 208 l20 14 l-20 14\" stroke=\"#FFFFFF\" stroke-width=\"8\" fill=\"none\"/><rect x=\"282\" y=\"300\" width=\"36\" height=\"28\" rx=\"4\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"7\"/><rect x=\"284\" y=\"388\" width=\"32\" height=\"40\" rx=\"4\" fill=\"#FFFFFF\"/><path d=\"M280 492 A20 16 0 0 1 320 492 Z\" fill=\"#FFFFFF\"/><rect x=\"276\" y=\"490\" width=\"48\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></svg>"
+  },
+  {
+   "id": "ppe-last",
+   "layout": "statement",
+   "title": "FMV son müdafiə xəttidir",
+   "sub": "Fərdi mühafizə vasitələri yalnız taxanı və yalnız düzgün taxılanda qoruyur. Digər səmərəli tədbirlər mövcuddursa, təkcə FMV-yə güvənməyin.",
+   "notes": "Vasitə yalnız taxanı və yalnız uyğun gəlib taxılanda qoruyur. Bu son təbəqədir.\n\nOnun öz problemləri də var: istilik, zəif görünüş, çətin ünsiyyət."
+  },
+  {
+   "id": "examples",
+   "layout": "table",
+   "title": "İyerarxiya praktikada",
+   "head": [
+    "Səviyyə",
+    "Nümunə"
+   ],
+   "rows": [
+    [
+     "Aradan qaldırmaq",
+     "Yerdə yığın, sonra yerinə qaldırın"
+    ],
+    [
+     "Əvəz etmək",
+     "Həlledici əsaslı yerinə su əsaslı boya"
+    ],
+    [
+     "Mühəndis tədbirləri",
+     "Mühafizələr, yerli sorucu, məhəccərlər"
+    ],
+    [
+     "İnzibati tədbirlər",
+     "İş icazələri, prosedurlar, nişanlar, təlim, növbələşmə"
+    ],
+    [
+     "FMV",
+     "Təhlükəsizlik kəməri, respirator, əlcək, eşitmə mühafizəsi"
+    ]
+   ],
+   "notes": "Yuxarı nümunələr təhlükəni götürür və ya ayırır, aşağıdakılar adamlara arxalanır.\n\nÖz tapşırığınız üçün hər səviyyədə bir mümkün tədbir yazıb hansının real olduğuna baxın."
+  },
+  {
+   "id": "engineering",
+   "layout": "bullets",
+   "title": "Yüksək tədbirlər niyə daha yaxşıdır",
+   "items": [
+    "Adamların xatırlamasına güvənmədən işləyir",
+    "Yalnız bir adamı yox, sahədəki hər kəsi qoruyur",
+    "Yoxlamalarda onları yoxlamaq asandır",
+    "Aşağı tədbirlər səmərəli qalmaq üçün daimi nəzarət tələb edir"
+   ],
+   "notes": "Öz-özünə işləyən tədbirlər yaddaşdan və daimi nəzarətdən asılı deyil.\n\nYenə də yoxlama və xidmət tələb edir; tıxanmış sorucu heç kimi qorumur.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"300\" width=\"260\" height=\"240\" rx=\"10\" fill=\"#9AA9B8\"/><circle cx=\"210\" cy=\"410\" r=\"70\" fill=\"#0E2F56\"/><circle cx=\"210\" cy=\"410\" r=\"20\" fill=\"#F5A623\"/><rect x=\"70\" y=\"290\" width=\"280\" height=\"250\" rx=\"10\" fill=\"none\" stroke=\"#22B38F\" stroke-width=\"10\"/><path d=\"M90 300 V530\" stroke=\"#22B38F\" stroke-width=\"4\" opacity=\".6\"/><path d=\"M120 300 V530\" stroke=\"#22B38F\" stroke-width=\"4\" opacity=\".6\"/><path d=\"M150 300 V530\" stroke=\"#22B38F\" stroke-width=\"4\" opacity=\".6\"/><path d=\"M180 300 V530\" stroke=\"#22B38F\" stroke-width=\"4\" opacity=\".6\"/><path d=\"M210 300 V530\" stroke=\"#22B38F\" stroke-width=\"4\" opacity=\".6\"/><path d=\"M240 300 V530\" stroke=\"#22B38F\" stroke-width=\"4\" opacity=\".6\"/><path d=\"M270 300 V530\" stroke=\"#22B38F\" stroke-width=\"4\" opacity=\".6\"/><path d=\"M300 300 V530\" stroke=\"#22B38F\" stroke-width=\"4\" opacity=\".6\"/><path d=\"M330 300 V530\" stroke=\"#22B38F\" stroke-width=\"4\" opacity=\".6\"/><path d=\"M380 200 h120 v60 h-40 v280\" stroke=\"#9AA9B8\" stroke-width=\"26\" fill=\"none\"/><rect x=\"360\" y=\"170\" width=\"70\" height=\"60\" rx=\"8\" fill=\"#0E2F56\"/><g transform=\"translate(510,540) scale(0.9)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "combine",
+   "layout": "cards",
+   "title": "Tədbirləri birləşdirin — və yoxlayın",
+   "cards": [
+    [
+     "Təbəqələr",
+     "Yüksək risklərin çoxu birlikdə işləyən bir neçə tədbir tələb edir"
+    ],
+    [
+     "Konkretlik",
+     "\"Ehtiyatlı olun\" yox, \"3-cü meydançanın açıq kənarında məhəccər\" yazın"
+    ],
+    [
+     "İcraçı və tarix",
+     "Hər tədbirin adı və son tarixi olmalıdır"
+    ],
+    [
+     "Yeni təhlükələr",
+     "Tədbirin yeni təhlükə yaratmadığını yoxlayın"
+    ]
+   ],
+   "notes": "Yüksək risklər bir neçə təbəqə tələb edir. Tədbiri, icraçını və tarixi yazın, yeni təhlükə yaranmadığını yoxlayın.\n\nNümunə: bir açıqlıq üçün birlikdə maneə, icazə və müşahidəçi."
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "İşçilər kəsmə zamanı toza məruz qalır. Planda \"toz maskası taxın\" yazılıb. Bu ən yaxşı tədbirdirmi?",
+   "a": "Təkbaşına yox. Əvvəlcə işi aradan qaldırmaq və ya əvəz etmək, sonra alətdə sorucu və ya su kimi mühəndis tədbirləri; maskalar yalnız qalan təsirdən qoruyur.",
+   "notes": "Təkbaşına yox. Əvvəlcə kəsməməyin və ya yaş kəsib tozu sormağın mümkün olub-olmadığını düşünün; maskalar sonuncu addımdır."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Tapşırıq səviyyəsində qiymətləndirmə: İTT və iş yerində yoxlamalar",
+   "num": "05",
+   "notes": "Tapşırıq qiymətləndirməsi eyni düşüncəni bir işə tətbiq edir."
+  },
+  {
+   "id": "jha-what",
+   "layout": "statement",
+   "title": "İş təhlükəsizliyi təhlili bir tapşırığa addım-addım baxır",
+   "sub": "O, zərər verməzdən əvvəl təhlükələri tapmaq üçün işçi, tapşırıq, alət və iş mühiti arasındakı əlaqəyə fokuslanır.",
+   "notes": "İşçiyə, tapşırığa, alətə və yerə birlikdə, addım-addım baxın.\n\nAddımlar yaddaşda təzə olanda, yəni işdən dərhal əvvəl ən faydalıdır."
+  },
+  {
+   "id": "jha-priority",
+   "layout": "bullets",
+   "title": "Hansı işlərə İTT birinci lazımdır?",
+   "items": [
+    "Ən yüksək zədələnmə və ya xəstəlik göstəricisi olan işlər",
+    "Tarixçəsi olmasa da, ağır zədəyə səbəb ola biləcək işlər",
+    "Bir sadə insan səhvinin ağır zədəyə səbəb ola biləcəyi işlər",
+    "Yeni işlər və yeni proses və ya avadanlıqla dəyişmiş işlər",
+    "Yazılı təlimat tələb edəcək qədər mürəkkəb işlər"
+   ],
+   "notes": "Ən çox və ya ağır zərər verən işlərdən, yeni və mürəkkəblər daxil, başlayın.\n\nYalnız bir neçəsini edə bilirsinizsə, bir səhvin öldürə biləcəyi yerdən başlayın."
+  },
+  {
+   "id": "jha-steps",
+   "layout": "steps",
+   "title": "İTT necə aparılır",
+   "steps": [
+    [
+     "Cəlb edin",
+     "İşi görən adamları əvvəldən"
+    ],
+    [
+     "Hissələrə bölmək",
+     "İş addımlarını ardıcıllıqla sadalayın"
+    ],
+    [
+     "İşarələmək",
+     "Hər addımın təhlükələri"
+    ],
+    [
+     "Tədbir",
+     "Hər təhlükə üçün iyerarxiya ilə tədbirlər"
+    ]
+   ],
+   "notes": "Briqadanı cəlb edin, addımları sadalayın, təhlükələri tapın, tədbirləri müəyyən edin.\n\nÇox vaxt on addıma yaxın kifayətdir; xeyli çoxdursa, işi bölmək lazımdır.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"80\" y=\"80\" width=\"440\" height=\"440\" rx=\"20\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"80\" y=\"80\" width=\"440\" height=\"60\" rx=\"20\" fill=\"#0E2F56\"/><rect x=\"105\" y=\"170\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"165\" y=\"180\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#C9D3DE\"/><rect x=\"285\" y=\"180\" width=\"90\" height=\"18\" rx=\"9\" fill=\"#F28C28\" opacity=\".8\"/><rect x=\"395\" y=\"180\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#22B38F\" opacity=\".8\"/><rect x=\"105\" y=\"236\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"165\" y=\"246\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#C9D3DE\"/><rect x=\"285\" y=\"246\" width=\"90\" height=\"18\" rx=\"9\" fill=\"#F5A623\" opacity=\".8\"/><rect x=\"395\" y=\"246\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#22B38F\" opacity=\".8\"/><rect x=\"105\" y=\"302\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"165\" y=\"312\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#C9D3DE\"/><rect x=\"285\" y=\"312\" width=\"90\" height=\"18\" rx=\"9\" fill=\"#F28C28\" opacity=\".8\"/><rect x=\"395\" y=\"312\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#22B38F\" opacity=\".8\"/><rect x=\"105\" y=\"368\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"165\" y=\"378\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#C9D3DE\"/><rect x=\"285\" y=\"378\" width=\"90\" height=\"18\" rx=\"9\" fill=\"#F5A623\" opacity=\".8\"/><rect x=\"395\" y=\"378\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#22B38F\" opacity=\".8\"/><rect x=\"105\" y=\"434\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#9AA9B8\"/><rect x=\"165\" y=\"444\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#C9D3DE\"/><rect x=\"285\" y=\"444\" width=\"90\" height=\"18\" rx=\"9\" fill=\"#F28C28\" opacity=\".8\"/><rect x=\"395\" y=\"444\" width=\"100\" height=\"18\" rx=\"9\" fill=\"#22B38F\" opacity=\".8\"/></svg>"
+  },
+  {
+   "id": "jha-questions",
+   "layout": "cards",
+   "title": "Hər addımda veriləcək suallar",
+   "cards": [
+    [
+     "Nə səhv gedə bilər?",
+     "Zərbə, ilişmə, yıxılma, enerji və ya maddə ilə təmas"
+    ],
+    [
+     "Nəticələri nədir?",
+     "Kimsə nə qədər ağır zədələnə bilər?"
+    ],
+    [
+     "Bu necə baş verə bilər?",
+     "Təhlükənin zərər verməsi üçün nə baş verməlidir?"
+    ],
+    [
+     "Daha nə təsir edir?",
+     "Hava, vaxt təzyiqi, alətlər, yaxındakı adamlar; nə qədər ehtimallıdır?"
+    ]
+   ],
+   "notes": "Nəyin səhv gedə biləcəyini, nə qədər ağır olacağını və nə baş verməli olduğunu soruşun.\n\nƏn yeni adamdan nədən narahat olduğunu soruşun; o, çox vaxt başqalarının qəbul etdiyini görür."
+  },
+  {
+   "id": "point-of-work",
+   "layout": "bullets",
+   "title": "İşə başlamazdan əvvəl yerində yoxlama",
+   "items": [
+    "İTT və ya icazə hazırlanandan bəri nəsə dəyişibmi?",
+    "Bütün tədbirlər burada və indi yerindədirmi?",
+    "Düzgün alət, FMV və adamlar varmı?",
+    "Nəsə səhv gedərsə nə edəcəyimi bilirəmmi?",
+    "Cavab \"yox\"dursa — dayanın və soruşun"
+   ],
+   "notes": "İşə başlamazdan dərhal əvvəl bir an dayanıb heç nəyin dəyişmədiyini və tədbirlərin yerində olduğunu yoxlayın.\n\nOtuz saniyəlik baxış çatışmayan maneəni və ya dəyişmiş şəraiti tuta bilər.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(170,540) scale(1.3)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"20\" y=\"-176\" width=\"14\" height=\"60\" rx=\"7\" fill=\"#F28C28\" transform=\"rotate(20 27 -120)\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"300\" y=\"200\" width=\"220\" height=\"140\" rx=\"16\" fill=\"#D64545\"/><rect x=\"330\" y=\"240\" width=\"160\" height=\"60\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"350\" y=\"262\" width=\"120\" height=\"16\" rx=\"8\" fill=\"#D64545\"/><path d=\"M260 230 Q280 200 300 230\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\"/><path d=\"M360 540 l40 -80 l40 80 z\" fill=\"#F5A623\"/><path d=\"M450 540 l40 -80 l40 80 z\" fill=\"#F5A623\"/></svg>"
+  },
+  {
+   "id": "toolbox",
+   "layout": "cards",
+   "title": "Kağızdan insanlara",
+   "cards": [
+    [
+     "Növbəqabağı təlimat",
+     "İşdən əvvəl hər işçiyə təhlükələr və tədbirlər barədə təlimat verin"
+    ],
+    [
+     "İcazə ilə əlaqə",
+     "Yüksək riskli iş: qiymətləndirmə icazəyə əlavə edilir"
+    ],
+    [
+     "İmza",
+     "İşçilər tədbirləri başa düşdüklərini təsdiq edir"
+    ],
+    [
+     "İşi dayandırmaq",
+     "Tədbirlər yoxdursa, hər kəs işi dayandıra bilər"
+    ]
+   ],
+   "notes": "Briqadaya təlimat verin, qiymətləndirməni icazəyə əlavə edin, onlardan təsdiq alın və hər kəsin işi dayandırmasına icazə verin.\n\nBir işçidən tədbiri öz sözləri ilə izah etməsini istəyin; bu, başa düşüldüyünü göstərir."
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "İTT quru hava üçün yazılıb. Güclü yağış başlayır. Komanda nə etməlidir?",
+   "a": "Dayanıb yenidən baxmaq. Yeni şərait yeni təhlükələr gətirir — sürüşkən keçid, elektrik riski, zəif görünüş. Davam etməzdən əvvəl İTT-ni yeniləmək.",
+   "notes": "Dayanıb yenidən baxın. Yağış sürüşmə, elektrik və görünüş riskləri əlavə edir. Davam etməzdən əvvəl yeniləyin."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Qeyd, məlumatlandırma və yenidən baxış",
+   "num": "06",
+   "notes": "Yazmaq və yeni saxlamaq işi davamlı edir."
+  },
+  {
+   "id": "record",
+   "layout": "bullets",
+   "title": "Yaxşı qeyd nəyi göstərir",
+   "items": [
+    "Tapşırıq və ya sahəni, təhlükələri və kimin zərər görə biləcəyini",
+    "Mövcud tədbirləri və risk səviyyəsini",
+    "İcraçı və hədəf tarixi ilə əlavə tədbirləri",
+    "Qiymətləndirmədə kimin və nə vaxt iştirak etdiyini",
+    "İşçilərin istifadə edə biləcəyi sadə dildə yazılıb"
+   ],
+   "notes": "Sadə sözlərlə nəyi, kimi, nə qədər ağır olduğunu, nəyin edildiyini və nəyin qaldığını yazın.\n\nİşçilərin oxuya və ya tapa bilmədiyi qeyd onlara kömək etmir."
+  },
+  {
+   "id": "review",
+   "layout": "cards",
+   "title": "Qiymətləndirməyə nə vaxt yenidən baxmalı",
+   "cards": [
+    [
+     "Dəyişiklik",
+     "Yeni avadanlıq, maddə, prosedur, adam və ya yer"
+    ],
+    [
+     "Hadisələr",
+     "Hadisə, az qala qəza və ya xəstəlik halından sonra"
+    ],
+    [
+     "Rəy və şikayətlər",
+     "İşçilər problem və ya işləməyən tədbir barədə bildirəndə"
+    ],
+    [
+     "Müntəzəm",
+     "İdarəetmə sisteminizin təyin etdiyi intervalda"
+    ]
+   ],
+   "notes": "Dəyişiklik, hadisə və rəylərdən sonra və müəyyən intervalda yenidən baxın.\n\nBaxış tarixini adlı şəxslə birlikdə təqvimə yazın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><circle cx=\"300\" cy=\"110\" r=\"62\" fill=\"#0E2F56\"/><circle cx=\"412\" cy=\"146\" r=\"10\" fill=\"#081B33\"/><circle cx=\"481\" cy=\"241\" r=\"62\" fill=\"#F5A623\"/><circle cx=\"481\" cy=\"359\" r=\"10\" fill=\"#081B33\"/><circle cx=\"412\" cy=\"454\" r=\"62\" fill=\"#22B38F\"/><circle cx=\"300\" cy=\"490\" r=\"10\" fill=\"#081B33\"/><circle cx=\"188\" cy=\"454\" r=\"62\" fill=\"#F28C28\"/><circle cx=\"119\" cy=\"359\" r=\"10\" fill=\"#081B33\"/><circle cx=\"119\" cy=\"241\" r=\"62\" fill=\"#9AA9B8\"/><circle cx=\"188\" cy=\"146\" r=\"10\" fill=\"#081B33\"/><circle cx=\"300\" cy=\"300\" r=\"70\" fill=\"none\" stroke=\"#081B33\" stroke-width=\"10\"/><path d=\"M300 250 V300 L335 320\" stroke=\"#081B33\" stroke-width=\"10\" fill=\"none\"/></svg>"
+  },
+  {
+   "id": "moc",
+   "layout": "statement",
+   "title": "Yeni təhlükələr dəyişiklikdə gizlənir",
+   "sub": "Qurğu, material, prosedur və ya təşkilatı dəyişməzdən əvvəl dəyişikliyin gətirdiyi təhlükələri qiymətləndirin və təsirlənən qiymətləndirmələri yeniləyin.",
+   "notes": "Dəyişiklik yeni təhlükələr gətirir, ona görə onu baş verməzdən əvvəl qiymətləndirin.\n\nMüvəqqəti dəyişikliklər də sayılır; onlar çox vaxt planlaşdırılandan uzun qalır."
+  },
+  {
+   "id": "roles",
+   "layout": "cards",
+   "title": "Kim nə edir",
+   "cards": [
+    [
+     "Menecerlər",
+     "Resurs, səriştəli qiymətləndiricilər və işi düzgün görmək üçün vaxt verir"
+    ],
+    [
+     "Rəhbərlər",
+     "Tapşırıq qiymətləndirməsinə rəhbərlik edir, briqadaya təlimat verir, tədbirlərin yerində olduğunu yoxlayır"
+    ],
+    [
+     "İşçilər",
+     "İştirak edir, təhlükələri bildirir, tədbirlərə əməl edir, təhlükəli işi dayandırır"
+    ],
+    [
+     "SƏTƏM mütəxəssisləri",
+     "Dəstək verir, məsləhət edir və sual qaldırır; risk onlara məxsus deyil"
+    ]
+   ],
+   "notes": "Menecerlər resurs verir, rəhbərlər aparıb yoxlayır, işçilər iştirak edir, mütəxəssislər dəstək olur. Riskin sahibi mütəxəssis yox, xətti rəhbərlikdir.\n\nYeni təhlükə görən hər kəs həmin gün kimə deməli olduğunu bilməlidir."
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Emalatxananın risk qiymətləndirməsi üç illikdir. Keçən ay yeni daşlama dəzgahı quraşdırılıb. Qiymətləndirmə hələ etibarlıdırmı?",
+   "a": "Xeyr. Əhəmiyyətli dəyişiklik yenidən baxış tələb edir. Yeni dəzgahın təhlükələrini qiymətləndirib qiymətləndirməni və təlimatları yeniləyin.",
+   "notes": "Xeyr. Yeni dəzgah əhəmiyyətli dəyişiklikdir, ona görə qiymətləndirməni və təlimatı yeniləyin."
+  },
+  {
+   "id": "deep-1",
+   "title": "Qiymətləndirmələr təhlükələri niyə qaçırır",
+   "notes": "Masa arxasında iş, aşkar olana diqqət, adət korluğu və dəyişiklik təhlükələrin qaçırılmasının adi səbəbləridir.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Masa arxasında iş",
+     "Ofisdə doldurulan forma işi təsəvvür edildiyi kimi təsvir edir."
+    ],
+    [
+     "Yalnız aşkar təhlükələr",
+     "Səs-küy, toz və gərginlik yavaş zərər verir və kənarda qalır."
+    ],
+    [
+     "Adət korluğu",
+     "Adamlar hər gün yanından keçdiklərini görməyi dayandırır."
+    ],
+    [
+     "Dəyişiklik",
+     "Qiymətləndirmə imzalandıqdan sonra yeni alət, adam və ya qonşu peyda olur."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: səliqə-sahman (şərti)",
+   "notes": "Şərti kabelləri işin özü yaradıb. İşinizin sahəyə nə əlavə etdiyini qiymətləndirin.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Kabellər müvəqqəti nasosa gedən keçidi kəsir"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Qiymətləndirmə yalnız nasosu əhatə edib"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Kabellərin yerini dəyişin və ya qoruyun, sahəni işarələyin"
+    ],
+    [
+     "Dərs",
+     "Yalnız işi yox, işin yaratdığı sahəni qiymətləndirin"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: cavab kimi FMV (şərti)",
+   "notes": "Hər yerə \"maska taxın\" yazmaq daha yaxşı tədbirləri gizlədir. İyerarxiya ilə aşağı düşün.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Toz riskinin hər sətrində \"maska taxın\" yazılıb"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Yaş kəsmə və sorucu nəzərdən keçirilməyib"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Maska seçməzdən əvvəl iyerarxiya ilə aşağı düşün"
+    ],
+    [
+     "Dərs",
+     "FMV daha yaxşı tədbirlərin yerinə yox, onlardan sonra gəlir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: risk qiymətləndirməsi sətri",
+   "notes": "Sətir təhlükəni, adamları, tədbirləri, əvvəl və sonra riski və icraçını göstərir. Bu tam qeyddir.",
+   "layout": "table",
+   "head": [
+    "Sahə",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Təhlükə",
+     "Montaj zamanı boru hissəsinin düşməsi"
+    ],
+    [
+     "Kim",
+     "Montajçılar və aşağıdan keçənlər"
+    ],
+    [
+     "Tədbirlər",
+     "Hesablanmış dayaqlar, maneə, yük altında heç kim"
+    ],
+    [
+     "Əvvəlki / sonrakı risk",
+     "Yüksək / Orta"
+    ],
+    [
+     "Əlavə tədbir və icraçı",
+     "İkinci dayaq — rəhbər, bu gün"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "Cari nəşrlərdən istifadə edin.",
+   "layout": "bullets",
+   "items": [
+    "ISO 45001:2018, 6.1.2 bəndi",
+    "UK HSE, İşdə risklərin idarə edilməsi və qiymətləndirilməsi",
+    "OSHA Təhlükəsizlik və Sağlamlıq Proqramları üzrə Tövsiyələr",
+    "ISO 31000:2018, Risklərin idarə edilməsi üzrə təlimat"
+   ]
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Təhlükələrin müəyyən edilməsi və risk qiymətləndirməsinin qızıl qaydaları",
+   "items": [
+    "İşə real edildiyi kimi baxın",
+    "İşi görən adamları cəlb edin",
+    "Qeyri-adi və fövqəladə işləri daxil edin",
+    "Təhlükəsizlik qədər sağlamlığı da düşünün",
+    "Riski real, işləyən tədbirlərlə qiymətləndirin",
+    "Əvvəlcə aradan qaldırın, FMV sonda",
+    "Hər tədbir konkret, icraçılı və tarixli olsun",
+    "İşdən əvvəl briqadaya təlimat verin",
+    "Nəsə dəyişəndə dayanıb yenidən baxın",
+    "Sadə saxlayın — və istifadə edin"
+   ],
+   "notes": "Növbəti qiymətləndirmədən əvvəl on qaydanı oxuyun."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Risk qiymətləndirməsi yalnız tətbiq etdiyi tədbirlər qədər yaxşıdır",
+   "sub": "Təhlükələri tapın, riski dürüst qiymətləndirin, iyerarxiyanın zirvəsindən nəzarət edin və iş dəyişdikcə onu canlı saxlayın.",
+   "notes": "Təhlükələri tapın, dürüst qiymətləndirin, yuxarıdan nəzarət edin və canlı saxlayın."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Yekun imtahan",
+   "items": [
+    "Kursun sual bankından təsadüfi seçilmiş 20 sual",
+    "Test: hər sualda bir düzgün cavab",
+    "30 dəqiqə; keçid balı 80% (20-dən 16)",
+    "İki cəhd; ikinci cəhddən əvvəl kursu təkrar edin",
+    "Uğur qazanan namizədlər nömrələnmiş bitirmə sertifikatı alır"
+   ],
+   "notes": "İmtahanda təsadüfi seçilmiş 20 sual, 30 dəqiqə və 80 faiz keçid balı var. İki cəhdiniz var."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik — görün, qiymətləndirin, nəzarət edin",
+   "sub": "20 suallıq yekun imtahana başlamaq üçün İmtahan bölməsini açın.",
+   "notes": "Hazır olduqda \"İmtahan\" bölməsini açın."
+  }
+ ]
+}
