@@ -80,3 +80,12 @@ and the pages hold no questions or answers. The key is the Worker secret `BANK_K
 
 To change questions: `BANK_KEY=... node tools/course/banks.mjs unpack`, edit, `... pack`, commit, push to main.
 Test with `node worker/test/exam.test.mjs`.
+
+## Self-study
+
+Learners study alone: there is no trainer. The `notes` of each slide are shown to the learner as "Explanation", so write
+them to the learner: what the slide means, why it matters and a work example. `tools/course/patch/l-<lang>.txt`
+(`slide-id|text`, `//` = new paragraph) holds rewritten lessons.
+
+Use the ISO standards as the reference for ISO courses when the owner supplies them. Explain in your own words; never
+copy their text into this repository and never commit the files.

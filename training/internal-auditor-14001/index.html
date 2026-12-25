@@ -36,7 +36,7 @@ main.app{max-width:1200px;margin:auto;padding:28px 16px 60px}
 .controls button.g{background:var(--grn)}
 .controls .count{margin-left:auto;color:var(--mute);font-weight:600}
 .bar{height:6px;background:var(--line)}.bar i{display:block;height:100%;background:var(--grn);width:0}
-.notes{padding:14px 18px;color:var(--mute);font-size:15px;border-top:1px solid var(--line);background:#FAFBFC}
+.notes{padding:18px 20px;color:var(--ink,#1c2430);font-size:17px;line-height:1.65;white-space:pre-line;border-top:1px solid var(--line);background:#FAFBFC}
 .toc{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .toc button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 12px;font-size:14px;cursor:pointer}
 .box{background:#fff;border-radius:14px;padding:26px;box-shadow:0 6px 24px rgba(8,27,51,.08)}
@@ -230,7 +230,7 @@ function refresh(){
 function show(i){
   cur = Math.max(0, Math.min(DATA.slides.length - 1, i));
   canvas.innerHTML = DATA.slides[cur].replace(/class="pg"><\/p>/, 'class="pg">' + (cur + 1) + '</p>');
-  document.getElementById("notes").textContent = DATA.notes[cur] ? "Trainer notes: " + DATA.notes[cur] : "";
+  document.getElementById("notes").textContent = DATA.notes[cur] ? "Explanation\n" + DATA.notes[cur] : "";
   refresh();
   fit();
 }

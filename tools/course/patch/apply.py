@@ -34,14 +34,19 @@ def main():
         S = blocks(f's-{lang}.txt')
         for k, v in blocks(f'y-{lang}.txt').items(): S[k] = S.get(k, []) + v      # extra slides
         for k, v in blocks(f'z-{lang}.txt').items(): S[k] = S.get(k, []) + v
-        for slug in sorted(S):
+        lessons = blocks(f'l-{lang}.txt')                          # learner text shown under each slide
+        for slug in sorted(set(S) | set(lessons)):
             src = ROOT / 'training' / 'src' / (slug + ('' if lang == 'en' else '.' + lang) + '.json')
             c = json.loads(src.read_text(encoding='utf-8'))
+            L = dict(l.split('|', 1) for l in lessons.get(slug, []))
             if slug in S:
                 c['slides'] = [s for s in c['slides'] if not s['id'].startswith('deep-')]
                 new = [mk(l, i + 1) for i, l in enumerate(S[slug])]
                 at = next((i for k in ('rules', 'statement', 'end') for i, s in enumerate(c['slides']) if s['layout'] == k), len(c['slides']))
                 c['slides'][at:at] = new
+            missing = set(L) - {s['id'] for s in c['slides']}; assert not missing, (slug, missing)
+            for s in c['slides']:
+                if s['id'] in L: s['notes'] = L[s['id']].replace('//', '\n\n')
             src.write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding='utf-8')
             page = ROOT / 'training' / slug / ('index.html' if lang == 'en' else lang + '/index.html')
             h = page.read_text(encoding='utf-8')

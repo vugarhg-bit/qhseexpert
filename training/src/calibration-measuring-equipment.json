@@ -124,7 +124,7 @@
     ]
    ],
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Vernier caliper measuring a pipe fitting\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"120\" width=\"480\" height=\"50\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"80\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"100\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"120\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"140\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"160\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"180\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"200\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"220\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"240\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"260\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"280\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"300\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"320\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"340\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"360\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"380\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"400\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"420\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"440\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"460\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"480\" y=\"150\" width=\"4\" height=\"20\" fill=\"#0E2F56\"/><rect x=\"500\" y=\"150\" width=\"4\" height=\"12\" fill=\"#0E2F56\"/><rect x=\"60\" y=\"120\" width=\"40\" height=\"230\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"330\" y=\"100\" width=\"90\" height=\"90\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"380\" y=\"190\" width=\"40\" height=\"160\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"100\" y=\"240\" width=\"280\" height=\"110\" rx=\"14\" fill=\"#22B38F\"/><rect x=\"100\" y=\"270\" width=\"280\" height=\"50\" fill=\"#1C9A7A\"/></svg>",
-   "notes": "Ask learners which instruments decide acceptance in their own inspection and test plans."
+   "notes": ""
   },
   {
    "id": "consequences",
@@ -243,7 +243,7 @@
    "title": "Knowledge check — Part 1",
    "q": "A technician turns the zero screw of a pressure gauge so it reads zero. Has he calibrated it?",
    "a": "No. That is an adjustment. Calibration compares the gauge with a reference standard and records the results with their uncertainty.",
-   "notes": "Stress the VIM distinction."
+   "notes": ""
   },
   {
    "id": "p2",
@@ -382,7 +382,7 @@
    "title": "Knowledge check — Part 2",
    "q": "A pressure gauge certificate shows readings only up to 100 bar. You need to test at 150 bar. Can you use the gauge?",
    "a": "No. The gauge is not calibrated over the range you need. Use an instrument calibrated across the test range.",
-   "notes": "Discuss range coverage."
+   "notes": ""
   },
   {
    "id": "p3",
@@ -657,7 +657,7 @@
    "title": "Knowledge check — Part 4",
    "q": "A micrometer has been found in tolerance at its last six calibrations with almost no drift. What may the owner consider?",
    "a": "Extending the interval using a documented method, for example the staircase or control chart method, and recording the reason.",
-   "notes": "Stress that interval changes must be documented."
+   "notes": ""
   },
   {
    "id": "p5",
@@ -787,7 +787,7 @@
    "title": "Knowledge check — Part 5",
    "q": "A hydrotest gauge is found reading 4 % low at calibration. What must be done about the tests it was used on?",
    "a": "Identify every test since the last good calibration, assess if the real pressure met the requirement, and raise NCRs and re-test where it did not.",
-   "notes": "Discuss direction of error: a gauge reading low means the real pressure was higher."
+   "notes": ""
   },
   {
    "id": "p6",
