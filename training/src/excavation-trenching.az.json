@@ -1,0 +1,1007 @@
+{
+ "slug": "excavation-trenching",
+ "code": "QE-EXC-01",
+ "title": "Qazıntı və xəndək işləri",
+ "subtitle": "Uçqun, yeraltı kommunikasiyalar, mühafizə sistemləri və təhlükəsiz giriş — rəhbərlər və işçilər üçün tanışlıq kursu",
+ "summary": "Qazıntı təhlükələri, planlaşdırma və yeraltı kommunikasiyalar, hava xətləri, maillik, pilləli kəsim, dayaq və qutular, giriş-çıxış, torpaq yığını və texnika, atmosfer və su, yoxlama və fövqəladə hallar.",
+ "duration": "1 saat 10 dəq",
+ "status": "Approved",
+ "date": "2026-12-04",
+ "plan": {
+  "1": 3,
+  "2": 4,
+  "3": 5,
+  "4": 3,
+  "5": 3,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Qazıntı və xəndək işləri",
+   "sub": "Uçqun, yeraltı kommunikasiyalar, mühafizə sistemləri və təhlükəsiz giriş",
+   "meta": "QHSE Expert · QE-EXC-01 kursu",
+   "notes": "Bu kursu müstəqil öyrənirsiniz. O, qazıntıların niyə uçduğunu, yeraltı kommunikasiyaları necə tapmağı və xəndəkdə və yanında işləyənləri necə qorumağı izah edir. Hər slaydın altındakı izahı oxuyun.\n\nO, sizi səriştəli şəxs etmir. Sonda 20 suallıq imtahan var.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"250\" width=\"600\" height=\"350\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"200\" y=\"250\" width=\"200\" height=\"320\" fill=\"#8C6A45\"/><rect x=\"200\" y=\"230\" width=\"22\" height=\"340\" fill=\"#F5A623\"/><rect x=\"378\" y=\"230\" width=\"22\" height=\"340\" fill=\"#F5A623\"/><rect x=\"222\" y=\"300\" width=\"156\" height=\"16\" fill=\"#0E2F56\"/><rect x=\"222\" y=\"440\" width=\"156\" height=\"16\" fill=\"#0E2F56\"/><g transform=\"translate(300,570) scale(0.95)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M350 570 L370 190 M378 570 L398 190\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><path d=\"M352 530 h28\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M354 490 h28\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M356 450 h28\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M358 410 h28\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M360 370 h28\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M362 330 h28\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M364 290 h28\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M366 250 h28\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M368 210 h28\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M450 250 Q520 170 600 250 Z\" fill=\"#8C6A45\"/><rect x=\"60\" y=\"190\" width=\"10\" height=\"60\" fill=\"#9AA9B8\"/><rect x=\"140\" y=\"190\" width=\"10\" height=\"60\" fill=\"#9AA9B8\"/><rect x=\"50\" y=\"196\" width=\"110\" height=\"12\" fill=\"#D64545\"/><rect x=\"50\" y=\"222\" width=\"110\" height=\"12\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə bacaracaqsınız",
+   "items": [
+    "Qazıntıların niyə uçduğunu və içində və ətrafında adamların necə zədələndiyini izah etmək",
+    "Yeraltı kommunikasiyaların və hava xətlərinin tapılması daxil qazıntını planlaşdırmaq",
+    "Mühafizə sisteminin nə vaxt lazım olduğunu və əsas növlərini təsvir etmək",
+    "Təhlükəsiz giriş, çıxış, torpaq yığını, texnika və kənar mühafizəsini qurmaq",
+    "Atmosfer və su təhlükələrini və onlara qarşı tədbirləri tanımaq",
+    "Səriştəli şəxsin yoxlamalarını və işin nə vaxt dayandırılmalı olduğunu təsvir etmək"
+   ],
+   "notes": "Kursdan sonra təhlükələri tanıya, mühafizə sistemlərini anlaya, giriş və kənarları yoxlaya və nə vaxt çıxmaq lazım olduğunu bilməlisiniz.\n\nGördüyünüz bir xəndəyi düşünüb öyrəndikcə qiymətləndirin."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Qazıntı niyə öldürür və qanun nə tələb edir",
+     "5 dəq"
+    ],
+    [
+     "2",
+     "Planlaşdırma, yeraltı kommunikasiyalar və hava xətləri",
+     "5 dəq"
+    ],
+    [
+     "3",
+     "Mühafizə sistemləri: maillik, pilləli kəsim, dayaq, qutu",
+     "10 dəq"
+    ],
+    [
+     "4",
+     "Giriş, torpaq yığını, texnika və kənarlar",
+     "5 dəq"
+    ],
+    [
+     "5",
+     "Atmosfer, su və yaxın konstruksiyalar",
+     "5 dəq"
+    ],
+    [
+     "6",
+     "Yoxlama, səriştəli şəxs və fövqəladə hallar",
+     "5 dəq"
+    ],
+    [
+     "—",
+     "Yekun imtahan: 20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Kurs təhlükə və qanunu, planlaşdırma və kommunikasiyaları, mühafizə sistemlərini, giriş və kənarları, atmosfer və suyu, sonra yoxlama və fövqəladə halları əhatə edir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Qazıntı niyə öldürür və qanun nə tələb edir",
+   "num": "01",
+   "notes": "Xəndək tərpənənə qədər zərərsiz görünür. Bu hissə təhlükələri izah edir."
+  },
+  {
+   "id": "weight",
+   "layout": "statement",
+   "title": "Bir kub metr torpaq 1,5 tondan artıq ağır ola bilər",
+   "sub": "Xəndək divarı uçanda torpaq kimsənin çıxa biləcəyindən sürətli gəlir. Sinəyə qədər basdırılan işçi belə əzilə və ya nəfəs ala bilməyə bilər.",
+   "notes": "Torpaq çox ağırdır: bir kub metr kiçik maşından ağır ola bilər. Sinəyə qədər basdırılan adam başı açıq olsa da nəfəs ala bilməyə bilər.\n\nAyaqlara düşən kiçik torpaq belə adamı ilişdirib qan dövranını kəsə bilər."
+  },
+  {
+   "id": "hazards",
+   "layout": "cards",
+   "title": "Qazıntının içində və ətrafında adamlar necə zədələnir",
+   "cards": [
+    [
+     "Uçqun",
+     "Divarlar uçub işçiləri basdırır və ya əzir"
+    ],
+    [
+     "Yıxılma",
+     "İnsan, maşın və ya material qazıntıya düşür"
+    ],
+    [
+     "Yeraltı və hava kommunikasiyaları",
+     "Elektrik kabelləri, qaz və su xətləri, hava xətləri"
+    ],
+    [
+     "Atmosfer və su",
+     "Az oksigen, zəhərli və ya alışan qaz, tüstü, daşqın"
+    ]
+   ],
+   "notes": "Uçqun ən pisidir, amma tək deyil. Yıxılma, zədələnən kabel və borular, maşınlar və pis hava da zədələyir.\n\nHər biri barədə soruşun: kim dibdədir, kim kənardadır, kim keçir?",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"220\" width=\"600\" height=\"380\" rx=\"0\" fill=\"#B8946A\"/><path d=\"M200 220 L200 560 L400 560 L400 220 Z\" fill=\"#8C6A45\"/><path d=\"M400 220 L330 330 L300 560 L400 560 Z\" fill=\"#B8946A\"/><path d=\"M400 220 Q360 260 330 330\" stroke=\"#081B33\" stroke-width=\"5\" fill=\"none\" stroke-dasharray=\"10 8\"/><circle cx=\"320\" cy=\"380\" r=\"18\" fill=\"#B8946A\"/><circle cx=\"290\" cy=\"430\" r=\"14\" fill=\"#B8946A\"/><circle cx=\"340\" cy=\"470\" r=\"20\" fill=\"#B8946A\"/><circle cx=\"300\" cy=\"500\" r=\"12\" fill=\"#B8946A\"/><g transform=\"translate(240,560) scale(0.9)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M520 140 l30 -52 l30 52 z\" fill=\"#F5A623\"/><rect x=\"546\" y=\"104\" width=\"8\" height=\"22\" fill=\"#081B33\"/><circle cx=\"550\" cy=\"134\" r=\"4\" fill=\"#081B33\"/><path d=\"M440 220 l20 -40 M470 220 l10 -30\" stroke=\"#081B33\" stroke-width=\"4\"/></g></svg>"
+  },
+  {
+   "id": "no-ground",
+   "layout": "statement",
+   "title": "Heç bir qrunta bütün hallarda dayaqsız duracağına güvənmək olmaz",
+   "sub": "Quru, bərk və ya \"yaxşı\" qrunt da uça bilər — yağışdan sonra, titrəyişdən, kənardakı yükdən və ya quruyanda. Dayağı qazmazdan əvvəl planlaşdırın.",
+   "notes": "Dünən duran qrunt bu gün uça bilər. Quruma, yağış və titrəyiş onu dəyişir. Təhlükəsizliyi heç vaxt yalnız görünüşünə görə mühakimə etməyin.\n\nTipik tələ kiçik xəndəkdə qısa işdir, heç kim dayaq lazım olduğunu düşünmür."
+  },
+  {
+   "id": "why-collapse",
+   "layout": "cards",
+   "title": "Xəndək divarı nədən uçur",
+   "cards": [
+    [
+     "Qrunt və su",
+     "Qrunt növü, su miqdarı, yağış və qrunt suyu"
+    ],
+    [
+     "Əlavə yüklər",
+     "Kənara yaxın torpaq, material, texnika və maşınlar"
+    ],
+    [
+     "Vibrasiya",
+     "Nəqliyyat, vibrasiya katokları, svay vurma və yaxın əməliyyatlar"
+    ],
+    [
+     "Dərinlik və vaxt",
+     "Daha dərin və uzun müddət açıq qalan qazıntı daha risklidir"
+    ]
+   ],
+   "notes": "Səbəbləri ətrafınızda axtarın: su, kənar yanında yük, nəqliyyat titrəyişi, dərinlik və çuxurun nə qədər açıq qalması.\n\nKöhnə qazıntı və ya dolgu yanındakı xəndəklər xüsusən zəifdir."
+  },
+  {
+   "id": "osha",
+   "layout": "table",
+   "title": "US OSHA 29 CFR 1926 Subpart P — istinad nöqtələri",
+   "head": [
+    "Mövzu",
+    "Tələb"
+   ],
+   "rows": [
+    [
+     "Mühafizə sistemi",
+     "5 fut (1,5 m) dərinlikdən, tamamilə sabit süxur istisna"
+    ],
+    [
+     "Mühəndis layihəsi",
+     "20 fut (6,1 m) dərinlikdən və ya təsdiqlənmiş cədvəl məlumatı"
+    ],
+    [
+     "Çıxış vasitələri",
+     "4 fut (1,22 m) və dərin xəndəklər: yanal yol maksimum 25 fut (7,62 m)"
+    ],
+    [
+     "Torpaq və materiallar",
+     "Kənardan ən azı 2 fut (0,61 m) aralı"
+    ],
+    [
+     "Yoxlama",
+     "Hər gün səriştəli şəxs tərəfindən və güclü yağışdan sonra"
+    ]
+   ],
+   "notes": "Bu Amerika rəqəmləri beynəlxalq layihələrdə geniş istifadə olunur. Hədd dərinliklərinə, çıxış məsafəsinə, torpaq məsafəsinə və gündəlik yoxlamaya diqqət edin.\n\nMetrik qiymətlər çevirmədir; layihənizin qəbul etdiyi tələbi göstərin."
+  },
+  {
+   "id": "hse-law",
+   "layout": "cards",
+   "title": "UK HSE yanaşması (nümunə model)",
+   "cards": [
+    [
+     "Vəzifə",
+     "Qazıntıda və yaxınlığında işçilər üçün təhlükənin qarşısını alın"
+    ],
+    [
+     "Sifarişçi məlumatı",
+     "Qrunt şəraiti, yeraltı qurğular və mövcud kommunikasiyalar"
+    ],
+    [
+     "Yoxlama",
+     "Hər növbənin əvvəlində və hadisələrdən sonra səriştəli şəxs"
+    ],
+    [
+     "Dayandırmaq",
+     "Qazıntı təhlükəsiz olana qədər iş yoxdur"
+    ]
+   ],
+   "notes": "Britaniya yanaşması təhlükənin qarşısını almaq vəzifəsidir: sifarişçi qrunt və kommunikasiyalar barədə məlumat verir, yoxlamalar aparılır, təhlükəli olanda dayandırılır.\n\nİşi dayandırmaq vəzifənin hissəsidir, proqramın uğursuzluğu yox."
+  },
+  {
+   "id": "law-local",
+   "layout": "statement",
+   "title": "Yerli qanun və sifarişçinin qaydaları birinci yerdədir",
+   "sub": "Milli qanunvericiliyi, sifarişçinin qazıntı və torpaq işləri standartını və layihənin SƏTƏM planını yoxlayın. Tələblər fərqlənəndə ən sərtini tətbiq edin. [Ölkənizə aid istinadları əlavə edin]",
+   "notes": "Milli qanun və sifarişçinin standartı birincidir. Fərqlənəndə daha sərt qaydanı tətbiq edin."
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Xəndək bərk, quru gildədir və iki gündür tərpənmədən durur. Yenə dayaq lazımdırmı?",
+   "a": "Bəli, dərinlik və ya səriştəli şəxsin qiymətləndirməsi tələb edirsə. Heç bir qrunta bütün hallarda dayaqsız duracağına güvənmək olmaz.",
+   "notes": "Bəli. İki gün durmaq növbəti saat barədə heç nə sübut etmir. Dərinlik qaydalarına və səriştəli şəxsin qərarına əməl edin."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Planlaşdırma, yeraltı kommunikasiyalar və hava xətləri",
+   "num": "02",
+   "notes": "Uçqun və zədələrin çoxu qazıntı başlamazdan əvvəl qarşısı alınır."
+  },
+  {
+   "id": "plan",
+   "layout": "bullets",
+   "title": "İlk çalov torpaqdan əvvəl",
+   "items": [
+    "Qrunt şəraiti, torpaq növü, su səviyyəsi və sahənin əvvəlki istifadəsi",
+    "Sifarişçi və sahiblərdən yeraltı xətlər, qurğular və su axarları",
+    "Dərinlik, en və qazıntının nə qədər açıq qalacağı",
+    "Mühafizə sistemi, giriş-çıxış, torpaq və texnikanın yeri",
+    "Yaxın binalar, iskelələr, yollar və hava xətləri"
+   ],
+   "notes": "Qrunt, su, kommunikasiya, dərinlik, müddət və ətraf barədə məlumat toplayın. Hər biri mühafizəyə təsir edir.\n\nSahədə əvvəl nə olduğunu soruşun: köhnə xəndək və dolgu fərqli davranır.\n\nKommunikasiya çertyojlarını erkən istəyin; bəzi sahiblərə cavab üçün günlər lazımdır."
+  },
+  {
+   "id": "hsg47",
+   "layout": "steps",
+   "title": "Yeraltı kommunikasiyalar — HSE HSG47 yanaşması",
+   "steps": [
+    [
+     "İşi planlaşdırın",
+     "Çertyoj və qeydləri toplayın; riski qiymətləndirin"
+    ],
+    [
+     "Tapın və müəyyən edin",
+     "Kommunikasiyaların sahədəki faktiki mövqeyini tapın"
+    ],
+    [
+     "Təhlükəsiz qazın",
+     "Xətlərin yaxınlığında təhlükəsiz qazma üsulları istifadə edin"
+    ]
+   ],
+   "notes": "Planlaşdırın, tapın, təhlükəsiz qazın. Çertyojlar axtarışı başladır, detektorlar və ehtiyatlı qazma bitirir.\n\nQazmadan əvvəl və zamanı təlimli adam kabel axtarıcısından istifadə etsin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"200\" width=\"600\" height=\"400\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"0\" y=\"200\" width=\"600\" height=\"14\" fill=\"#6E8B3D\"/><path d=\"M0 330 H600\" stroke=\"#F5A623\" stroke-width=\"18\"/><path d=\"M0 420 H600\" stroke=\"#0E2F56\" stroke-width=\"26\"/><path d=\"M0 500 H600\" stroke=\"#D64545\" stroke-width=\"12\"/><rect x=\"250\" y=\"214\" width=\"120\" height=\"132\" fill=\"#8C6A45\"/><path d=\"M250 330 H370\" stroke=\"#F5A623\" stroke-width=\"18\"/><path d=\"M372 130 L332 280\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><path d=\"M322 272 h24 l-8 24 h-10 z\" fill=\"#9AA9B8\"/><path d=\"M300 214 V300\" stroke=\"#22B38F\" stroke-width=\"5\" stroke-dasharray=\"8 6\"/><g transform=\"translate(200,214) scale(0.75)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M100 214 l-10 -40 h20 z\" fill=\"#F5A623\"/><path d=\"M480 214 l-10 -40 h20 z\" fill=\"#F5A623\"/></g></svg>"
+  },
+  {
+   "id": "osha-utilities",
+   "layout": "cards",
+   "title": "Yeraltı qurğular — OSHA 1926.651(b)",
+   "cards": [
+    [
+     "Təxmin edin",
+     "Qazıntını açmazdan əvvəl kommunikasiyaların təxmini yerini müəyyən edin"
+    ],
+    [
+     "Sahiblərlə əlaqə saxlayın",
+     "Qazmadan əvvəl kommunikasiya sahiblərindən tapıb işarələmələrini istəyin"
+    ],
+    [
+     "Dəqiq tapın",
+     "İş yaxınlaşdıqca təhlükəsiz üsulla dəqiq yeri tapın"
+    ],
+    [
+     "Qorumaq",
+     "Açıq olarkən üzə çıxmış qurğuları qoruyun, dayaqlayın və ya götürün"
+    ]
+   ],
+   "notes": "Xətlərin yerini təxmin edin, sahiblərə işarələdin, yaxınlaşdıqca dəqiq tapın və çuxur açıqkən qoruyun.\n\nSprey işarələri solur; təzələyin və şəkil saxlayın."
+  },
+  {
+   "id": "dig-near",
+   "layout": "bullets",
+   "title": "Kommunikasiyalar yaxınlığında qazma",
+   "items": [
+    "Sahibi başqasını təsdiq etməyənə qədər hər xətti canlı sayın",
+    "Çertyojlar yalnız istiqamət verir — xətlər yerini dəyişir və çox vaxt qeyd olunmayıb",
+    "İcazədə göstərildiyi kimi işarələnmiş yerin yaxınlığında təhlükəsiz üsullar istifadə edin",
+    "İşarələnməmiş xətt tapsanız və ya zədələsəniz, dayanıb bildirin"
+   ],
+   "notes": "Hər xətti canlı sayın. İşarə xətti bir metr kənarda ola bilər. Naməlum bir şey üzə çıxarsanız və ya zədələsəniz, dayanın, uzaqlaşın və bildirin.\n\nİşarə yaxınlığında əl ilə və ya vakuumla qazın; çalov dişi kabel örtüyünü asanlıqla kəsir."
+  },
+  {
+   "id": "overhead",
+   "layout": "cards",
+   "title": "Hava elektrik xətləri",
+   "cards": [
+    [
+     "Gərginlikli sayın",
+     "Yaxınlığında iş planlaşdırarkən hava xətlərini təhlükəli sayın"
+    ],
+    [
+     "Qaçınmaq",
+     "Texnika yerlərini və marşrutları xətlərdən uzaq planlaşdırın"
+    ],
+    [
+     "Məsafə",
+     "Tələb olunan boşluğu saxlayın, məs. OSHA A cədvəli: 50 kV-a qədər 10 fut"
+    ],
+    [
+     "Tədbirlər",
+     "Müşahidəçi, maneə, hündürlük məhdudiyyəti; sahibindən kəsməyi və ya köçürməyi xahiş edin"
+    ]
+   ],
+   "notes": "Ekskavator oxu və ya özüboşaldan kuzov xəttə çata bilər. Tələb olunan məsafəni saxlayın, müşahidəçi qoyun, kəsilməni soruşun.\n\nTexnika xətlərin altından keçməli olan yerdə hündürlük qapıları və nişanlar qoyun.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"42\" y=\"70\" width=\"16\" height=\"470\" fill=\"#9AA9B8\"/><rect x=\"542\" y=\"70\" width=\"16\" height=\"470\" fill=\"#9AA9B8\"/><path d=\"M30 90 Q300 140 570 90\" stroke=\"#081B33\" stroke-width=\"5\" fill=\"none\"/><path d=\"M30 90 Q300 140 570 90\" stroke=\"#D64545\" stroke-width=\"90\" fill=\"none\" opacity=\".12\"/><rect x=\"130\" y=\"470\" width=\"180\" height=\"40\" rx=\"18\" fill=\"#081B33\"/><rect x=\"150\" y=\"400\" width=\"140\" height=\"70\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"160\" y=\"350\" width=\"60\" height=\"55\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"170\" y=\"362\" width=\"40\" height=\"28\" rx=\"4\" fill=\"#0E2F56\"/><path d=\"M270 410 L380 270 L450 380\" stroke=\"#F5A623\" stroke-width=\"22\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M450 380 l-30 40 l50 0 z\" fill=\"#081B33\"/><path d=\"M300 300 l-14 -14 M300 300 l14 -14\" stroke=\"#F5A623\" stroke-width=\"0\"/><path d=\"M380 140 V250\" stroke=\"#22B38F\" stroke-width=\"6\"/><path d=\"M368 158 l12 -20 l12 20 M368 232 l12 20 l12 -20\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\"/><g transform=\"translate(520,540) scale(0.75)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"20\" y=\"-176\" width=\"14\" height=\"60\" rx=\"7\" fill=\"#F28C28\" transform=\"rotate(20 27 -120)\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "surface",
+   "layout": "bullets",
+   "title": "Maneələr və yaxın konstruksiyalar",
+   "items": [
+    "Ağac, dirək, qaya və digər maneələri götürün və ya dayaqlayın",
+    "İskele dayaqlarını, özülləri, divar və örtükləri altdan qazmayın",
+    "Yaxın konstruksiyaları dayaq, bağ və ya özül gücləndirmə ilə saxlayın",
+    "Özüldən aşağı qazmazdan əvvəl mühəndis qiymətləndirməsi alın"
+   ],
+   "notes": "Səthdəki əşyalar düşə və ya dayaqsız qala bilər. Mühəndisin rəyi olmadan özül və divar altından qazmayın.\n\nQazıntıdan sonra çatlayan divar dayanıb məsləhət almaq işarəsidir."
+  },
+  {
+   "id": "permit",
+   "layout": "steps",
+   "title": "Plandan qazmaya",
+   "steps": [
+    [
+     "Plan",
+     "İş metodu, risk qiymətləndirməsi, mühafizə sistemi"
+    ],
+    [
+     "İcazə",
+     "Tələb olunan yerdə torpaq qazıntı icazəsi"
+    ],
+    [
+     "İşarələyin",
+     "Xətlər işarələnib; maneələr və nəqliyyat yolları qurulub"
+    ],
+    [
+     "Təlimat verin",
+     "Təhlükə, giriş və fövqəladə hallar üzrə toolbox talk"
+    ]
+   ],
+   "notes": "Plan icazəyə, yerdəki işarələrə və təlimata çevrilir. Komanda təhlükəni, çıxışı və fövqəladə hərəkəti bilməlidir.\n\nİcazədə dərinlik, yer və mühafizə göstərilməlidir; ondan kənarda qazmaq yeni yoxlama tələb edir."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Çertyojda sahədə kabel göstərilməyib. Ekskavator tam dərinliyə qazmağa başlaya bilərmi?",
+   "a": "Xeyr. Çertyojlar yalnız istiqamətdir. Sahiblərlə əlaqə saxlayın, xətləri sahədə tapın və mümkün xəttin yanında təhlükəsiz qazın.",
+   "notes": "Xeyr. Çertyojda olmamaq torpaqda olmamaq demək deyil. Sahədə tapıb təhlükəsiz üsulla qazın."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Mühafizə sistemləri: maillik, pilləli kəsim, dayaq, qutu",
+   "num": "03",
+   "notes": "Bu hissə xəndək təhlükəsizliyinin əsasıdır: divarların adamların üstünə uçmasını necə dayandırmaq."
+  },
+  {
+   "id": "when",
+   "layout": "statement",
+   "title": "5 fut (1,5 m) dərinlikdən hər işçiyə uçqundan mühafizə lazımdır",
+   "sub": "Yeganə istisnalar: qazıntı tamamilə sabit süxurda olarsa, yaxud 5 futdan az dərindirsə və səriştəli şəxsin yoxlaması uçqun əlaməti göstərmirsə.",
+   "notes": "Bu dərinlikdən mühafizə adətən tələb olunur. Qrunt pisdirsə və ya işçi içəridə əyilirsə, dayaz xəndək də tələb edə bilər.\n\nDayaz xəndəkdə diz çökən adam başına qədər basdırıla bilər."
+  },
+  {
+   "id": "options",
+   "layout": "cards",
+   "title": "Uçqundan qorunmağın dörd yolu",
+   "cards": [
+    [
+     "Maillik",
+     "Divarları təhlükəsiz bucağa qədər geri kəsin"
+    ],
+    [
+     "Pilləli kəsim",
+     "Divarları pillələr şəklində kəsin"
+    ],
+    [
+     "Dayaqlama",
+     "Divarları taxta, hidravlik və ya digər sistemlərlə saxlayın"
+    ],
+    [
+     "Qoruyucu qutular",
+     "Xəndək qutuları divar uçsa içəridəki işçiləri qoruyur"
+    ]
+   ],
+   "notes": "Dörd cavab: divarları geri kəsin, pillələyin, saxlayın və ya işçilərin ətrafına möhkəm qutu qoyun. Seçim qruntdan, dərinlikdən və yerdən asılıdır.\n\nSeçəndə boru və adam girişini düşünün; qutu hər ikisini kəsə bilər."
+  },
+  {
+   "id": "soil",
+   "layout": "bullets",
+   "title": "Əvvəlcə qrunt təsnifatı",
+   "items": [
+    "Səriştəli şəxs maillik seçməzdən əvvəl torpaq və süxuru təsnif edir",
+    "OSHA sabit süxur, A, B və C növlərindən istifadə edir",
+    "C növü ən az, sabit süxur ən çox sabitdir",
+    "Şübhə varsa, qruntu daha az sabit sayın"
+   ],
+   "notes": "Təsnifat hər şeyin əsasıdır. Səriştəli şəxs torpağı yoxlayıb baxır. Şübhə varsa, zəif növü götürün.\n\nQrunt xəndək boyu dəyişə bilər; rəngi və ya rütubəti dəyişəndə yenidən qiymətləndirin."
+  },
+  {
+   "id": "slope-table",
+   "layout": "table",
+   "title": "Maksimum icazəli maillik — OSHA B-1 cədvəli (20 futdan az dərinlik)",
+   "head": [
+    "Torpaq və ya süxur növü",
+    "Maks. maillik (üf.:şaq.)",
+    "Bucaq"
+   ],
+   "rows": [
+    [
+     "Sabit süxur",
+     "Şaquli",
+     "90°"
+    ],
+    [
+     "A növü",
+     "3/4 : 1",
+     "53°"
+    ],
+    [
+     "B növü",
+     "1 : 1",
+     "45°"
+    ],
+    [
+     "C növü",
+     "1 1/2 : 1",
+     "34°"
+    ]
+   ],
+   "notes": "Nisbət üfüqinin şaquliyə nisbətidir: 1:1 nə qədər aşağı, o qədər kənara deməkdir. Zəif qrunta daha yastı maillik və daha çox yer lazımdır.\n\nNümunə: 1:1 ilə 2 m dərin kəsik hər tərəfdən 2 m çölə tələb edir, yer ayırın."
+  },
+  {
+   "id": "slope-pic",
+   "layout": "bullets",
+   "title": "Maillik praktikada",
+   "items": [
+    "Qrunt nə qədər az sabitdirsə, maillik bir o qədər yastı olur",
+    "Təsnifat olmadan OSHA 1-ci variantı 1½ : 1-dir (34°)",
+    "Zəiflik əlamətləri: maksimumdan ən azı ½ : 1 daha yastı kəsin",
+    "Əlavə yüklər: nə qədər yastı olacağına səriştəli şəxs qərar verir"
+   ],
+   "notes": "Təsnifat olmadan bu mailliklərin ən yastısını qəbul edin. Kənar yaxınlığında yük və ya hərəkət əlamətləri daha yastı tələb edir.\n\nYağış və ya uzun açıq qalma yaxşı qruntu zəif növə çevirə bilər.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"30\" y=\"110\" width=\"540\" height=\"120\" fill=\"#B8946A\"/><path d=\"M177.5 110 L260 220 L340 220 L422.5 110 Z\" fill=\"#F3F6F9\"/><path d=\"M177.5 110 L260 220\" stroke=\"#22B38F\" stroke-width=\"8\"/><path d=\"M340 220 L422.5 110\" stroke=\"#22B38F\" stroke-width=\"8\"/><rect x=\"60\" y=\"140\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"30\" y=\"290\" width=\"540\" height=\"120\" fill=\"#B8946A\"/><path d=\"M150.0 290 L260 400 L340 400 L450.0 290 Z\" fill=\"#F3F6F9\"/><path d=\"M150.0 290 L260 400\" stroke=\"#F5A623\" stroke-width=\"8\"/><path d=\"M340 400 L450.0 290\" stroke=\"#F5A623\" stroke-width=\"8\"/><rect x=\"60\" y=\"320\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"30\" y=\"470\" width=\"540\" height=\"120\" fill=\"#B8946A\"/><path d=\"M95.0 470 L260 580 L340 580 L505.0 470 Z\" fill=\"#F3F6F9\"/><path d=\"M95.0 470 L260 580\" stroke=\"#F28C28\" stroke-width=\"8\"/><path d=\"M340 580 L505.0 470\" stroke=\"#F28C28\" stroke-width=\"8\"/><rect x=\"60\" y=\"500\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#F28C28\"/></g></svg>"
+  },
+  {
+   "id": "bench",
+   "layout": "bullets",
+   "title": "Pilləli kəsim",
+   "items": [
+    "Qazıntı divarlarında kəsilmiş pillələr",
+    "Yalnız qrunt növünün maillik hədləri daxilində icazəlidir",
+    "C növü qruntda pilləli kəsim edilə bilməz",
+    "Pillə ölçüləri Appendix B və ya mühəndis layihəsinə uyğundur"
+   ],
+   "notes": "Pillələr hər divarın hündürlüyünü azaldır. Ən zəif qruntda icazə verilmir.\n\nPillələri torpaq və alətlərdən təmiz saxlayın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"150\" width=\"600\" height=\"450\" rx=\"0\" fill=\"#B8946A\"/><path d=\"M120 150 L120 230 L180 230 L180 310 L240 310 L240 390 L360 390 L360 310 L420 310 L420 230 L480 230 L480 150 Z\" fill=\"#F3F6F9\"/><path d=\"M120 150 L120 230 L180 230 L180 310 L240 310 L240 390 L360 390 L360 310 L420 310 L420 230 L480 230 L480 150\" stroke=\"#F5A623\" stroke-width=\"6\" fill=\"none\"/><g transform=\"translate(300,390) scale(0.8)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></g></svg>"
+  },
+  {
+   "id": "shoring",
+   "layout": "cards",
+   "title": "Dayaq sistemləri",
+   "cards": [
+    [
+     "Layihə",
+     "Appendix C üzrə taxta, istehsalçı məlumatı üzrə hidravlika və ya mühəndis layihəsi"
+    ],
+    [
+     "Yuxarıdan aşağı quraşdırılır",
+     "Elementlər etibarlı birləşdirilir; plana uyğun quraşdırılır"
+    ],
+    [
+     "Aşağıdan yuxarı çıxarılır",
+     "Sökmə aşağıdan başlayır; doldurma sökmə ilə irəliləyir"
+    ],
+    [
+     "Heç vaxt başqalarının üstündə",
+     "Qorunmayan işçilərin üstündəki divarlarda iş görülmür"
+    ]
+   ],
+   "notes": "Dayaqlar heç kim qorunmayan qruntda qalmadan yuxarıdan aşağı qoyulur, aşağıdan yuxarı çıxarılır.\n\nİşçilər dayaqları kənardan və ya qorunan yerdən quraşdırır.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"200\" width=\"600\" height=\"400\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"200\" y=\"200\" width=\"200\" height=\"360\" fill=\"#8C6A45\"/><rect x=\"200\" y=\"190\" width=\"24\" height=\"370\" fill=\"#F5A623\"/><rect x=\"376\" y=\"190\" width=\"24\" height=\"370\" fill=\"#F5A623\"/><rect x=\"224\" y=\"250\" width=\"152\" height=\"14\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"286\" y=\"244\" width=\"28\" height=\"26\" rx=\"5\" fill=\"#0E2F56\"/><rect x=\"224\" y=\"360\" width=\"152\" height=\"14\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"286\" y=\"354\" width=\"28\" height=\"26\" rx=\"5\" fill=\"#0E2F56\"/><rect x=\"224\" y=\"470\" width=\"152\" height=\"14\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"286\" y=\"464\" width=\"28\" height=\"26\" rx=\"5\" fill=\"#0E2F56\"/></g></svg>"
+  },
+  {
+   "id": "shields",
+   "layout": "bullets",
+   "title": "Xəndək qutuları",
+   "items": [
+    "İstehsalçının nominal dərinlik və qrunt şəraiti daxilində istifadə edin",
+    "Qutu quraşdırılarkən, çıxarılarkən və ya şaquli hərəkət edəndə içəridə heç kim olmasın",
+    "Qutudan aşağı 2 futdan (0,61 m) artıq qazmayın, yalnız tam dərinliyə hesablanıbsa",
+    "Qutu tərəfləri xəndək divarının şaquli hissəsindən yuxarı uzanır"
+   ],
+   "notes": "Qutu yalnız içindəkiləri qoruyur. O hərəkət etdiriləndə heç kim içəridə qalmır və qutu dərinlik üçün nominal olmalıdır.\n\nEkskavator qutunu tərpətməzdən əvvəl adamları çıxarın; zəncir qırıla bilər.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"200\" width=\"600\" height=\"400\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"170\" y=\"200\" width=\"260\" height=\"360\" fill=\"#8C6A45\"/><rect x=\"170\" y=\"170\" width=\"26\" height=\"370\" fill=\"#9AA9B8\"/><rect x=\"404\" y=\"170\" width=\"26\" height=\"370\" fill=\"#9AA9B8\"/><rect x=\"196\" y=\"240\" width=\"208\" height=\"18\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"196\" y=\"380\" width=\"208\" height=\"18\" rx=\"6\" fill=\"#0E2F56\"/><g transform=\"translate(300,560) scale(0.9)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M450 170 V200\" stroke=\"#22B38F\" stroke-width=\"6\"/><path d=\"M440 170 h20 M440 200 h20\" stroke=\"#22B38F\" stroke-width=\"6\"/></g></svg>"
+  },
+  {
+   "id": "engineer",
+   "layout": "cards",
+   "title": "Mühafizə sistemini kim layihələndirir",
+   "cards": [
+    [
+     "20 futdan (6,1 m) az",
+     "A–D əlavələri və ya cədvəl məlumatı üzrə variantlar, səriştəli şəxs seçir"
+    ],
+    [
+     "20 fut və ya daha dərin",
+     "Qeydiyyatlı peşəkar mühəndis və ya təsdiqlənmiş cədvəl məlumatı"
+    ],
+    [
+     "Cədvəl məlumatı",
+     "Sistem istifadə olunarkən yazılı nüsxə sahədə saxlanılır"
+    ],
+    [
+     "Dəyişikliklər",
+     "Fərqli qrunt, su və ya yük: dayanıb layihəni yenidən qiymətləndirin"
+    ]
+   ],
+   "notes": "Daha dərin və ya qeyri-adi qazıntılar mühəndis tələb edir. Layihəni sahədə saxlayın, şərait fərqlənəndə yenidən qiymətləndirin.\n\nLayihələndirilmiş sistemi layihəçinin razılığı olmadan sahədə dəyişməyin."
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "2 m dərin xəndək B növü qruntdadır və divarlar şaquli kəsilib. Bu məqbuldurmu?",
+   "a": "Xeyr. 2 m-də (5 futdan artıq) mühafizə sistemi lazımdır. Ən azı 1:1 (45°) maillik edin və ya dayaq, yaxud qutu istifadə edin.",
+   "notes": "Xeyr. Xəndək hədd dərinliyindən dərindir, maillik tələb edən qruntda divarlar şaqulidir. Kimsə girməzdən əvvəl maillik, dayaq və ya qutu lazımdır."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Giriş, torpaq yığını, texnika və kənarlar",
+   "num": "04",
+   "notes": "Təhlükəsiz giriş, təmiz kənar və nəzarətli texnika adamları problemdən uzaq saxlayır."
+  },
+  {
+   "id": "egress",
+   "layout": "bullets",
+   "title": "Təhlükəsiz giriş və çıxış",
+   "items": [
+    "4 fut (1,22 m) və ya dərin xəndəklərdə nərdivan, pillə və ya rampa",
+    "Çıxışa yanal yol 25 futdan (7,62 m) çox olmasın",
+    "Nərdivanlar möhkəm, düz əsasda, meydançadan ən azı 1 m yuxarı uzansın",
+    "Dayaq və ya xəndək qutusu karkasına heç vaxt dırmaşmayın"
+   ],
+   "notes": "Nərdivan yaxın olmalı və kənardan yuxarı çatmalıdır. Heç kim çıxmaq üçün icazəli məsafədən artıq getməməli, dayaqlara dırmaşmamalıdır.\n\nFövqəladə halda uzaq ucdakı nərdivan faydasız ola bilər; xəndək uzundursa iki planlaşdırın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"220\" width=\"600\" height=\"380\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"40\" y=\"220\" width=\"520\" height=\"300\" fill=\"#8C6A45\"/><path d=\"M160 520 L180 160 M190 520 L210 160\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><path d=\"M162 478 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M164 436 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M166 394 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M168 352 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M170 310 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M172 268 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M174 226 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M176 184 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M440 520 L460 160 M470 520 L490 160\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><path d=\"M442 478 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M444 436 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M446 394 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M448 352 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M450 310 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M452 268 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M454 226 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M456 184 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><g transform=\"translate(300,520) scale(0.8)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M200 560 H440\" stroke=\"#22B38F\" stroke-width=\"6\"/><path d=\"M200 545 V575 M440 545 V575\" stroke=\"#22B38F\" stroke-width=\"6\"/></g></svg>"
+  },
+  {
+   "id": "spoil",
+   "layout": "bullets",
+   "title": "Torpaq yığını, materiallar və boş daşlar",
+   "items": [
+    "Torpaq və materialları kənardan ən azı 2 fut (0,61 m) aralı saxlayın",
+    "Və ya içəri yuvarlanmasın deyə saxlayıcılarla tutun",
+    "Divarlardan boş daş və torpağı qoparın və ya maneələyin",
+    "Kənardakı torpaq yük əlavə edib uçqun yarada bilər"
+   ],
+   "notes": "Kənar yaxınlığındakı ağır yığınlar divarı itələyir və geri yuvarlanır. Uzaq saxlayın, divarlardan boş daşları götürün.\n\nMümkünsə torpağı bir tərəfə yığıb o biri tərəfi giriş üçün saxlayın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"300\" width=\"600\" height=\"300\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"80\" y=\"300\" width=\"160\" height=\"280\" fill=\"#8C6A45\"/><path d=\"M320 300 Q420 170 540 300 Z\" fill=\"#8C6A45\"/><path d=\"M240 270 H320\" stroke=\"#22B38F\" stroke-width=\"6\"/><path d=\"M240 255 V285 M320 255 V285\" stroke=\"#22B38F\" stroke-width=\"6\"/><rect x=\"250\" y=\"292\" width=\"62\" height=\"8\" fill=\"#0E2F56\"/><g transform=\"translate(160,580) scale(0.85)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></g></svg>"
+  },
+  {
+   "id": "plant",
+   "layout": "cards",
+   "title": "Kənar yaxınlığında texnika və maşınlar",
+   "cards": [
+    [
+     "Geridə saxlayın",
+     "Texnika və maşınları divarlara yaxın saxlamayın"
+    ],
+    [
+     "Xəbərdarlıq sistemi",
+     "Operator kənarı görmədikdə maneə, siqnal və ya dayandırıcı tir"
+    ],
+    [
+     "Yüksək görünürlük",
+     "Nəqliyyata məruz qalan işçilər işıqəksetdirici jilet geyir"
+    ],
+    [
+     "Mühərriklər",
+     "Tüstü nəzarəti olmadan qazıntıda benzin və dizel mühərriki olmaz"
+    ]
+   ],
+   "notes": "Maşınlar yük əlavə edir və içəri sürüşə bilər. Maneə və ya dayandırıcı blok qoyun, mühərrik tüstüsünü xəndəkdən kənarda saxlayın.\n\nOperator kənarı görmürsə, siqnalçıdan istifadə edin."
+  },
+  {
+   "id": "loads",
+   "layout": "statement",
+   "title": "Qaldırılan və ya qazılan yükün altında heç kim durmur",
+   "sub": "İşçiləri ekskavator və ya kranın çalov, boru və materiallarından uzaq saxlayın. Yük aşağı salınarkən xəndəkdəkilər kənara çəkilir.",
+   "notes": "Boru və materiallar aşağı salınarkən xəndəkdəki adamlar uzaqlaşır. Çalov heç vaxt başların üstündən keçirilmir.\n\nÇıxmaq üçün çalova heç vaxt minməyin."
+  },
+  {
+   "id": "edges",
+   "layout": "bullets",
+   "title": "Qazıntıya yıxılma",
+   "items": [
+    "Adamların düşə biləcəyi qazıntıların ətrafında maneə və ya məhəccər",
+    "Adam və ya avadanlığın qazıntını keçdiyi yerdə keçidlər",
+    "Aşağıdan 6 fut (1,8 m) və ya yuxarı keçidlərdə məhəccər",
+    "İş dayandıqda çuxur və quyuları örtün və ya doldurun"
+   ],
+   "notes": "Maneələr adam və maşınların düşməsinə mane olur. Keçid üçün boş taxta yox, düzgün keçid lazımdır.\n\nManeələr yalnız lent yox, ətrafdakı nəqliyyata davamlı olmalıdır.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"300\" width=\"600\" height=\"300\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"200\" y=\"300\" width=\"200\" height=\"280\" fill=\"#8C6A45\"/><rect x=\"150\" y=\"286\" width=\"300\" height=\"16\" fill=\"#F5A623\"/><rect x=\"155\" y=\"200\" width=\"10\" height=\"90\" fill=\"#9AA9B8\"/><rect x=\"295\" y=\"200\" width=\"10\" height=\"90\" fill=\"#9AA9B8\"/><rect x=\"435\" y=\"200\" width=\"10\" height=\"90\" fill=\"#9AA9B8\"/><rect x=\"150\" y=\"200\" width=\"300\" height=\"9\" fill=\"#22B38F\"/><rect x=\"150\" y=\"244\" width=\"300\" height=\"9\" fill=\"#22B38F\"/><g transform=\"translate(300,286) scale(0.75)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"40\" y=\"240\" width=\"10\" height=\"60\" fill=\"#9AA9B8\"/><rect x=\"540\" y=\"240\" width=\"10\" height=\"60\" fill=\"#9AA9B8\"/><rect x=\"30\" y=\"246\" width=\"110\" height=\"12\" fill=\"#D64545\"/><rect x=\"460\" y=\"246\" width=\"110\" height=\"12\" fill=\"#D64545\"/></g></svg>"
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "1,5 m dərin xəndək boyu tək nərdivan 15 m aralıdadır. Çıxış kifayətdirmi?",
+   "a": "Xeyr. 4 fut (1,22 m) və dərin xəndəklərdə çıxış 25 futluq (7,62 m) yanal yol daxilində olmalıdır. Nərdivan əlavə edin.",
+   "notes": "Məsafə OSHA-nın 25 futluq (təxminən 7,6 m) yanal yol həddindən böyükdür. Nərdivanı köçürün və ya əlavə edin."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Atmosfer, su və yaxın konstruksiyalar",
+   "num": "05",
+   "notes": "Bəzi təhlükələr görünmür: qaz, oksigen çatışmazlığı, su və zəifləmiş konstruksiyalar."
+  },
+  {
+   "id": "atmos",
+   "layout": "bullets",
+   "title": "Qazıntılarda təhlükəli atmosfer",
+   "items": [
+    "Qaz zibilxana, kanalizasiya, yanacaq sızması və çirklənmiş torpaqdan sıza bilər",
+    "Mühərrik tüstüsü alçaq yerlərdə toplanır",
+    "4 futdan (1,22 m) dərin, təhlükə ola biləcək qazıntılarda girişdən əvvəl test edin",
+    "Tədbirlər işlədikcə lazım olan qədər tez-tez yenidən test edin"
+   ],
+   "notes": "Dərin xəndək qazı çən kimi saxlaya bilər. Təhlükə ola biləcək yerdə test edin və iş davam etdikcə təkrarlayın.\n\nKənar yanında işləyən generator və ya maşın xəndəyi tüstü ilə doldura bilər.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"220\" width=\"600\" height=\"380\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"200\" y=\"220\" width=\"200\" height=\"350\" fill=\"#8C6A45\"/><path d=\"M300 300 C330 360 260 420 300 520\" stroke=\"#F5A623\" stroke-width=\"5\" fill=\"none\" stroke-dasharray=\"10 8\"/><rect x=\"270\" y=\"500\" width=\"60\" height=\"50\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"282\" y=\"510\" width=\"36\" height=\"18\" rx=\"4\" fill=\"#081B33\"/><g transform=\"translate(470,220) scale(0.85)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M496 110 C540 120 400 200 330 260 L300 300\" stroke=\"#081B33\" stroke-width=\"4\" fill=\"none\"/><path d=\"M210 520 c20 -20 40 -20 60 0\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\" opacity=\".6\"/><path d=\"M330 470 c20 -20 40 -20 60 0\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\" opacity=\".6\"/></g></svg>"
+  },
+  {
+   "id": "atmos-limits",
+   "layout": "table",
+   "title": "Atmosfer hədləri — OSHA 1926.651(g)",
+   "head": [
+    "Təhlükə",
+    "Tələb"
+   ],
+   "rows": [
+    [
+     "Oksigen çatışmazlığı",
+     "19,5%-dən az oksigen"
+    ],
+    [
+     "Alışan qaz",
+     "Aşağı alışma həddinin 20%-dən aşağı saxlayın"
+    ],
+    [
+     "Tədbirlər",
+     "Lazım olduqda ventilyasiya və ya tənəffüs mühafizəsi"
+    ],
+    [
+     "Xilasetmə avadanlığı",
+     "Təhlükə yarana biləcək yerdə asan əlçatan"
+    ]
+   ],
+   "notes": "Bu hədlər havanın nə vaxt qəbuledilməz olduğunu göstərir. Dayanın, ventilyasiya edin, xilasetmə avadanlığı yaxında olsun.\n\nGöstəricilər həddə yaxınlaşırsa, əvvəlcə çıxın, sonra araşdırın."
+  },
+  {
+   "id": "water",
+   "layout": "bullets",
+   "title": "Qazıntıda su",
+   "items": [
+    "Ehtiyat tədbiri olmadan su yığılan yerdə işləməyin",
+    "Nasos və su kənarlaşdırmasına səriştəli şəxs nəzarət edir",
+    "Səth sularını qazıntıdan uzaqlaşdırın",
+    "Dayaqlar qrunt suyunun girişini də nəzarətdə saxlamalıdır"
+   ],
+   "notes": "Su divar və dibi yumşaldır. Nəzarət altında çıxarın və səth suyunu uzaqda saxlayın.\n\nNasos divarlardan torpaq çəkə bilər; buna göz qoyun.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"220\" width=\"600\" height=\"380\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"180\" y=\"220\" width=\"240\" height=\"350\" fill=\"#8C6A45\"/><rect x=\"180\" y=\"470\" width=\"240\" height=\"100\" fill=\"#4A90C2\" opacity=\".85\"/><path d=\"M200 490 q15 -10 30 0\" stroke=\"#FFFFFF\" stroke-width=\"4\" fill=\"none\"/><path d=\"M260 490 q15 -10 30 0\" stroke=\"#FFFFFF\" stroke-width=\"4\" fill=\"none\"/><path d=\"M320 490 q15 -10 30 0\" stroke=\"#FFFFFF\" stroke-width=\"4\" fill=\"none\"/><path d=\"M380 490 q15 -10 30 0\" stroke=\"#FFFFFF\" stroke-width=\"4\" fill=\"none\"/><rect x=\"460\" y=\"160\" width=\"90\" height=\"60\" rx=\"10\" fill=\"#0E2F56\"/><path d=\"M470 220 V200 M540 220 V200\" stroke=\"#081B33\" stroke-width=\"6\"/><path d=\"M460 190 C380 200 300 300 300 480\" stroke=\"#081B33\" stroke-width=\"10\" fill=\"none\"/><path d=\"M90 80 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M130 120 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M60 140 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M160 70 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M520 70 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/></g></svg>"
+  },
+  {
+   "id": "rain",
+   "layout": "statement",
+   "title": "Yağışdan sonra qazıntı yeni qazıntıdır",
+   "sub": "Yağış qruntu yumşaldır, ağırlıq əlavə edir və divarları yuyur. Kimsə geri girməzdən əvvəl səriştəli şəxs yenidən yoxlayır.",
+   "notes": "Dünənki yoxlama yağışdan sonra bu günü əhatə etmir. Səriştəli şəxsi gözləyin.\n\nDonma və ərimədən sonra da yoxlayın; onlar divarları boşaldır."
+  },
+  {
+   "id": "structures",
+   "layout": "cards",
+   "title": "Yaxın konstruksiyalar və yollar",
+   "cards": [
+    [
+     "Özüllər",
+     "İstisna olmadıqca özül və ya istinad divarından aşağı qazmayın"
+    ],
+    [
+     "Dayaq",
+     "Sabitlik təhlükədə olan yerdə dayaq, bağ və ya özül gücləndirmə"
+    ],
+    [
+     "Örtüklər",
+     "Mühafizəsiz səki və örtükləri altdan qazmayın"
+    ],
+    [
+     "Vibrasiya",
+     "Kənar yanında nəqliyyat və texnika yük və titrəyiş əlavə edir"
+    ]
+   ],
+   "notes": "Bina və ya yol yanında torpağı götürmək onun dayağını apara bilər. Yaxında qazmazdan əvvəl məsləhət alın.\n\nQazmadan əvvəl yaxın binaların şəklini çəkin ki, dəyişikliklər görünsün."
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Köhnə zibilxana yaxınlığındakı xəndək 2 m dərindir. Komanda dərhal girmək istəyir. Əvvəlcə nə lazımdır?",
+   "a": "Girişdən əvvəl atmosferi test edin: oksigen ən azı 19,5%, alışan qaz LFL-in 20%-dən az olmalıdır. Xilasetmə avadanlığı hazır olsun.",
+   "notes": "Əvvəlcə test: oksigen və alışan qaz hədlərdə olmalı, xilasetmə avadanlığı hazır olmalıdır. Girib sonra test etmək artıq gecdir."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Yoxlama, səriştəli şəxs və fövqəladə hallar",
+   "num": "06",
+   "notes": "Yoxlama, dayandırma səlahiyyəti və sakit fövqəladə hərəkət sistemi tamamlayır."
+  },
+  {
+   "id": "competent",
+   "layout": "statement",
+   "title": "Səriştəli şəxs təhlükələri görür — və işi dayandıra bilər",
+   "sub": "OSHA səriştəli şəxsi mövcud və gözlənilən təhlükələri müəyyən edə bilən və onları aradan qaldırmaq üçün təcili tədbir görməyə səlahiyyətli şəxs kimi təsvir edir.",
+   "notes": "Səriştəli şəxs nəyə baxacağını bilir və hərəkət səlahiyyəti var. Formada ad kifayət deyil.\n\nBu gün səriştəli şəxsin kim olduğundan əmin deyilsinizsə, girməzdən əvvəl soruşun."
+  },
+  {
+   "id": "inspect",
+   "layout": "cards",
+   "title": "Qazıntı nə vaxt yoxlanılır",
+   "cards": [
+    [
+     "Hər gün",
+     "İşdən əvvəl və növbə ərzində lazım olduqca"
+    ],
+    [
+     "Yağışdan sonra",
+     "Hər güclü yağışdan və ya təhlükəni artıran digər hadisədən sonra"
+    ],
+    [
+     "Uçqundan sonra",
+     "Qaya və ya torpaq tökülməsindən və ya dayağın zədələnməsindən sonra"
+    ],
+    [
+     "Qeydlər",
+     "HSE: əksər yoxlamalar üçün yazılı hesabat lazımdır"
+    ]
+   ],
+   "notes": "Hər gün, şərait dəyişəndə növbə ərzində, yağışdan və hər tökülmə və ya zədədən sonra yoxlayın. Yazın.\n\nTarix, vaxt, hava və tapıntıları qeyd edib imzalayın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"260\" width=\"600\" height=\"340\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"250\" y=\"260\" width=\"200\" height=\"320\" fill=\"#8C6A45\"/><rect x=\"250\" y=\"250\" width=\"20\" height=\"330\" fill=\"#F5A623\"/><rect x=\"430\" y=\"250\" width=\"20\" height=\"330\" fill=\"#F5A623\"/><rect x=\"270\" y=\"330\" width=\"160\" height=\"14\" fill=\"#0E2F56\"/><g transform=\"translate(150,260) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"170\" y=\"140\" width=\"60\" height=\"78\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"4\"/><rect x=\"178\" y=\"152\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#22B38F\"/><rect x=\"196\" y=\"155\" width=\"26\" height=\"6\" fill=\"#C9D3DE\"/><rect x=\"178\" y=\"172\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#22B38F\"/><rect x=\"196\" y=\"175\" width=\"26\" height=\"6\" fill=\"#C9D3DE\"/><rect x=\"178\" y=\"192\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#22B38F\"/><rect x=\"196\" y=\"195\" width=\"26\" height=\"6\" fill=\"#C9D3DE\"/><path d=\"M470 80 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M510 110 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M440 120 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M430 70 a30 22 0 0 1 60 -10 a26 20 0 0 1 50 10 a20 16 0 0 1 -10 30 h-90 a20 16 0 0 1 -10 -30 z\" fill=\"#9AA9B8\"/></g></svg>"
+  },
+  {
+   "id": "look-for",
+   "layout": "bullets",
+   "title": "Xəbərdaredici əlamətlər",
+   "items": [
+    "Kənara paralel torpaqda çatlar",
+    "Divarlardan qabarma, sürüşmə və ya torpaq tökülməsi",
+    "Dibdə su sızması və ya yığılması",
+    "Zədələnmiş, yerindən oynamış və ya çatışmayan dayaq elementləri"
+   ],
+   "notes": "Kənar arxasında çat, qabaran və ya ovulan divar, su və yerini dəyişmiş dayaq uçqun xəbərdarlığıdır.\n\nKiçik torpaq tökülmələri təmizlik yox, xəbərdarlıqdır."
+  },
+  {
+   "id": "stop",
+   "layout": "steps",
+   "title": "Xəbərdaredici əlamət görsəniz",
+   "steps": [
+    [
+     "Çıxın",
+     "Ən yaxın təhlükəsiz yolla qazıntını tərk edin"
+    ],
+    [
+     "Xəbərdar edin",
+     "Başqalarını xəbərdar edib hamını kənardan uzaq saxlayın"
+    ],
+    [
+     "Məlumat vermək",
+     "Səriştəli şəxsə və rəhbərə bildirin"
+    ],
+    [
+     "Əvvəlcə düzəldin",
+     "Yalnız yoxlama və təmirdən sonra yenidən girin"
+    ]
+   ],
+   "notes": "Əvvəlcə çıxın, başqalarını xəbərdar edin, bildirin və yalnız təmirdən sonra qayıdın. \"Bu birləşməni bitirim\" deyə qalmayın.\n\nAlət üçün geri qayıtmayın."
+  },
+  {
+   "id": "emergency",
+   "layout": "bullets",
+   "title": "Xəndək uçarsa",
+   "items": [
+    "Həyəcan siqnalı verin və dərhal təcili xidmətləri çağırın",
+    "Qazıntı yaxınlığında bütün texnika və maşınları dayandırın",
+    "Qorunmayan xəndəyə tullanmayın — ikinci uçqun ehtimalı var",
+    "Sahənin fövqəladə planına əməl edin; xilasedicilərə də mühafizə lazımdır"
+   ],
+   "notes": "Kömək çağırıb texnikanı dayandırın. İçəri tullanmaq tez-tez ikinci qurban yaradır. Təlimli xilasedicilər mühafizədən istifadə edir.\n\nBaşqalarını kənardan uzaq saxlayın; ağırlıqları ikinci tökülməyə səbəb ola bilər."
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Gecə güclü yağış yağıb. Komanda saat 7:00-da hazırdır. Kimsə girməzdən əvvəl kim hərəkət etməlidir?",
+   "a": "Əvvəlcə səriştəli şəxs qazıntını və mühafizə sistemini yoxlamalı, təhlükəsiz olana qədər adamları çıxarmalı və ya buraxmamalıdır.",
+   "notes": "Kimsə girməzdən əvvəl səriştəli şəxs qazıntını və mühafizəni yoxlayır."
+  },
+  {
+   "id": "deep-1",
+   "title": "Qrunt niyə adamları təəccübləndirir",
+   "notes": "Qrunt bərk görünür, su ilə dəyişir, köhnə qazıntını yadda saxlayır və yük və titrəyişə reaksiya verir.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Bərk görünür",
+     "Divar saatlarla durub sonra xəbərdarlıqsız uça bilər."
+    ],
+    [
+     "Su zəiflədir",
+     "Yağış, sızma və nasos çəkmə qruntun möhkəmliyini dəyişir."
+    ],
+    [
+     "Köhnə pozulma",
+     "Doldurulmuş torpaq toxunulmamışdan pis davranır."
+    ],
+    [
+     "Yük və titrəyiş",
+     "Kənar yaxınlığında torpaq, maşın və sıxlaşdırma divarı içəri itələyir."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: tez birləşmə (şərti)",
+   "notes": "Bu şərti hal göstərir ki, qısa iş təhlükəsiz iş deyil. Əvvəlcə qutunu və nərdivanı qurun.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Montajçı \"iki dəqiqəlik\" dayaqsız xəndəyə girir"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Mühafizə yoxdur, nərdivan yoxdur"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Əvvəlcə xəndək qutusu və nərdivan quraşdırın"
+    ],
+    [
+     "Dərs",
+     "Uçquna dəqiqə yox, saniyə lazımdır"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: işarələnməmiş kabel (şərti)",
+   "notes": "Kabel plitəsi aşağıda xətt olduğunu xəbər verir. Maşını dayandırıb əl və cihazla tapın.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Çalov çertyojda olmayan kabel plitəsini üzə çıxarır"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Bu hissədə axtarıcı ilə yoxlama aparılmayıb"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Maşını dayandırın, canlı sayın, tapıb əl ilə qazın"
+    ],
+    [
+     "Dərs",
+     "Çertyojlar istiqamət verir; aşkarlama və ehtiyat təsdiq edir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: gündəlik yoxlama qeydi",
+   "notes": "Qeyd nəyin yoxlandığını, nəyin səhv olduğunu və nə edildiyini göstərir. Bu, işarələr siyahısından yaxşıdır.",
+   "layout": "table",
+   "head": [
+    "Yoxlamaq",
+    "Tapıntı",
+    "Tədbir"
+   ],
+   "rows": [
+    [
+     "Divarlar və dayaq",
+     "Qutu yerində, boşluq yoxdur",
+     "Heç birinə"
+    ],
+    [
+     "Torpaq yığını",
+     "Şərq ucunda çox yaxındır",
+     "Girişdən əvvəl geri çəkildi"
+    ],
+    [
+     "Su",
+     "Alçaq yerdə az miqdarda",
+     "Nasos işə salındı, yenidən yoxlandı"
+    ],
+    [
+     "Giriş",
+     "Nərdivan komandanın əlçatanlığındadır",
+     "Heç birinə"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "Bu mənbələr ətraflı məlumat verir. Cari nəşrlərdən istifadə edin; sahə icazəsi və qanun birincidir.",
+   "layout": "bullets",
+   "items": [
+    "OSHA 29 CFR 1926 Subpart P, Excavations",
+    "UK HSE HSG47, Avoiding danger from underground services",
+    "UK Construction (Design and Management) Regulations 2015",
+    "Obyektin qazma icazəsi proseduru"
+   ]
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Qazıntı üçün qızıl qaydalar",
+   "items": [
+    "Qazmazdan əvvəl kommunikasiyaları tapın",
+    "Xətt və kabelləri canlı sayın",
+    "5 fut (1,5 m) dərinlikdən mühafizə sistemi",
+    "Torpaq ən azı 2 fut (0,61 m) geridə",
+    "Nərdivan 25 fut (7,62 m) yol daxilində",
+    "Heç vaxt qaldırılmış və ya asılı yükün altında",
+    "Lazım olanda girişdən əvvəl havanı test edin",
+    "Hər gün və yağışdan sonra yoxlayın",
+    "İlk xəbərdarlıq əlamətində çıxın",
+    "Xilas etmək üçün uçmuş xəndəyə heç vaxt girməyin"
+   ],
+   "notes": "Növbəti qazmadan əvvəl on qaydanı oxuyun."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Heç vaxt qorunmayan xəndəyə girməyin",
+   "sub": "Qazıntını planlaşdırın, xətləri tapın, divarları qoruyun, kənarları təmiz saxlayın və hər gün yoxlayın. Qrunt az, ya heç xəbərdarlıq etmir.",
+   "notes": "Planlaşdırın, kommunikasiyaları tapın, divarları qoruyun, kənarları təmiz saxlayın, hər gün yoxlayın və qorunmayan xəndəyə heç vaxt girməyin."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Yekun imtahan",
+   "items": [
+    "Kursun sual bankından təsadüfi seçilmiş 20 sual",
+    "Test: hər sualda bir düzgün cavab",
+    "30 dəqiqə; keçid balı 80% (20-dən 16)",
+    "İki cəhd; ikinci cəhddən əvvəl kursu təkrar edin",
+    "Uğur qazanan namizədlər nömrələnmiş bitirmə sertifikatı alır"
+   ],
+   "notes": "İmtahanda təsadüfi seçilmiş 20 sual, 30 dəqiqə və 80 faiz keçid balı var. İki cəhdiniz var."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik — xəndəyi qoruyun",
+   "sub": "20 suallıq yekun imtahana başlamaq üçün İmtahan bölməsini açın.",
+   "notes": "Hazır olduqda \"İmtahan\" bölməsini açın."
+  }
+ ]
+}
