@@ -23,7 +23,7 @@
    "sub": "How permits control high-risk work on site",
    "meta": "QHSE Expert · Course QE-PTW-01",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(380,280) scale(0.95)\"><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"300\" rx=\"18\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"-50\" y=\"-168\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"-80\" y=\"-100\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -85 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-92\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"-44\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -29 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-36\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"12\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 27 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"20\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"68\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 83 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"76\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"124\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 139 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"132\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/></g><g transform=\"translate(170,530) scale(1.05)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(500,470) scale(0.7)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g></svg>",
-   "notes": "Welcome. This course explains how a permit-to-work system controls non-routine and high-risk work. A 20-question exam follows the course."
+   "notes": "You study this course on your own. It explains how a permit system controls dangerous work. Read the explanation under each slide.\n\nIt does not authorise you to issue permits. A 20-question exam comes at the end."
   },
   {
    "id": "objectives",
@@ -37,7 +37,7 @@
     "Apply isolation, gas testing and cross-referencing of permits",
     "Spot common permit failures and monitor the system"
    ],
-   "notes": "Learning objectives. Each one is tested in the final exam."
+   "notes": "After the course you should be able to explain the system, name the roles and follow the permit life cycle."
   },
   {
    "id": "agenda",
@@ -85,20 +85,21 @@
      "30 min"
     ]
    ],
-   "notes": "Times are for online self-study (about 1 h 35 min). In a classroom with exercises on real permit forms, allow about half a day."
+   "notes": "The course covers purpose, permit types, roles, life cycle, isolations and monitoring."
   },
   {
    "id": "p1",
    "layout": "divider",
    "title": "Part 1 — Why permits matter",
-   "num": "01"
+   "num": "01",
+   "notes": "Permits are about communication."
   },
   {
    "id": "definition",
    "layout": "statement",
    "title": "A permit to work is a formal system to control hazardous work",
    "sub": "It is used for certain types of potentially hazardous work. It states exactly what work is to be done, where and when, which parts of the plant are safe, and what precautions must be in place before, during and after the job.",
-   "notes": "Based on UK HSE guidance (hse.gov.uk/humanfactors/topics/ptw.htm and HSG250, Guidance on permit-to-work systems, 2005)."
+   "notes": "A formal written system to agree what is done, where, how and under what precautions."
   },
   {
    "id": "purposes",
@@ -122,7 +123,7 @@
      "Makes sure the plant is returned to operations in a safe condition when the work is complete"
     ]
    ],
-   "notes": "HSE describes permits as a means of communication between site management, plant supervisors, operators and those doing the work, and a means of coordinating activities (hse.gov.uk/humanfactors/topics/ptw.htm).",
+   "notes": "Control, communication and record.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"70\" y=\"70\" width=\"460\" height=\"400\" rx=\"24\" fill=\"#0E2F56\"/><rect x=\"110\" y=\"110\" width=\"100\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"110\" y=\"110\" width=\"100\" height=\"18\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"124\" y=\"144\" width=\"72\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"124\" y=\"166\" width=\"52\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"250\" y=\"110\" width=\"100\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"250\" y=\"110\" width=\"100\" height=\"18\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"264\" y=\"144\" width=\"72\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"264\" y=\"166\" width=\"52\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"390\" y=\"110\" width=\"100\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"390\" y=\"110\" width=\"100\" height=\"18\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"404\" y=\"144\" width=\"72\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"404\" y=\"166\" width=\"52\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"110\" y=\"230\" width=\"100\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"110\" y=\"230\" width=\"100\" height=\"18\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"124\" y=\"264\" width=\"72\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"124\" y=\"286\" width=\"52\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"250\" y=\"230\" width=\"100\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"250\" y=\"230\" width=\"100\" height=\"18\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"264\" y=\"264\" width=\"72\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"264\" y=\"286\" width=\"52\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"390\" y=\"230\" width=\"100\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"390\" y=\"230\" width=\"100\" height=\"18\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"404\" y=\"264\" width=\"72\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"404\" y=\"286\" width=\"52\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"110\" y=\"350\" width=\"100\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"110\" y=\"350\" width=\"100\" height=\"18\" rx=\"6\" fill=\"#9AA9B8\"/><rect x=\"124\" y=\"384\" width=\"72\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"124\" y=\"406\" width=\"52\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"250\" y=\"350\" width=\"100\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"250\" y=\"350\" width=\"100\" height=\"18\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"264\" y=\"384\" width=\"72\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"264\" y=\"406\" width=\"52\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"390\" y=\"350\" width=\"100\" height=\"94\" rx=\"10\" fill=\"#FFFFFF\"/><rect x=\"390\" y=\"350\" width=\"100\" height=\"18\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"404\" y=\"384\" width=\"72\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"404\" y=\"406\" width=\"52\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><g transform=\"translate(470,560) scale(0.62)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"60\" y=\"540\" width=\"480\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/></svg>"
   },
   {
@@ -130,7 +131,7 @@
    "layout": "statement",
    "title": "The issue of a permit does not, by itself, make a job safe",
    "sub": "Safety comes from the people who plan the job, put the precautions in place, check them on site and follow them. The permit is the record and the communication tool.",
-   "notes": "This is one of the key principles on the HSE permit-to-work page (hse.gov.uk/humanfactors/topics/ptw.htm)."
+   "notes": "A signed paper does nothing if nobody checks on site."
   },
   {
    "id": "piper",
@@ -143,7 +144,7 @@
     "The night shift started the pump; gas leaked, ignited and the platform was destroyed",
     "167 people died: 165 on board and 2 crew of a rescue vessel"
    ],
-   "notes": "Source: CCPS/AIChE Piper Alpha case history summarising the Cullen Inquiry report (1990)."
+   "notes": "A disaster in which 167 people died; failures in the permit system and shift handover were among the causes identified."
   },
   {
    "id": "lessons",
@@ -167,7 +168,7 @@
      "Everyone using the system needs training, and the system needs regular monitoring"
     ]
    ],
-   "notes": "These lessons are reflected in the HSE principles: handover arrangements, training of all users and effective management and review (hse.gov.uk/humanfactors/topics/ptw.htm)."
+   "notes": "The status of equipment must be passed on clearly."
   },
   {
    "id": "frameworks",
@@ -191,7 +192,7 @@
      "National regulations and the client HSE standard define the permit system on your project"
     ]
    ],
-   "notes": "ISO 45001 clause 8.1 covers operational planning and control. IOGP Life-Saving Rules list Work Authorisation: “Work with a valid permit when required”. Apply the most stringent requirement."
+   "notes": "Permits fit into operational control in management systems."
   },
   {
    "id": "quiz1",
@@ -199,13 +200,14 @@
    "title": "Check your understanding",
    "q": "An issuer signs a permit in the control room without visiting the job. Is the job now safe?",
    "a": "No. A permit does not make a job safe by itself. The precautions must be checked on site and followed by the people doing the work.",
-   "notes": ""
+   "notes": "No. The issuer must verify precautions at the site."
   },
   {
    "id": "p2",
    "layout": "divider",
    "title": "Part 2 — Work that needs a permit and permit types",
-   "num": "02"
+   "num": "02",
+   "notes": "When a permit is needed."
   },
   {
    "id": "when",
@@ -218,7 +220,7 @@
     "Work that needs electrical or mechanical isolation",
     "Excavation, equipment removal and other non-routine maintenance"
    ],
-   "notes": "HSE lists hot work, vessel entry, cutting into pipework carrying hazardous substances and work requiring isolation. The COMAH technical measures page adds equipment removal, excavation and waste disposal. Your site procedure gives the full list."
+   "notes": "High-risk and non-routine work."
   },
   {
    "id": "types",
@@ -254,7 +256,7 @@
      "Non-routine work where a fall could cause injury"
     ]
    ],
-   "notes": "Names and categories vary by company. Some sites use one permit form with sections for each hazard; others use separate colour-coded forms."
+   "notes": "Each type has its own checks."
   },
   {
    "id": "certs",
@@ -278,7 +280,7 @@
      "Confirms buried services were located and the excavation method agreed"
     ]
    ],
-   "notes": "Certificates support the permit; they do not replace it. The permit should list the certificates that apply to the job.",
+   "notes": "Certificates add detail, such as isolation or gas test.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"358\" width=\"560\" height=\"44\" fill=\"#9AA9B8\"/><path d=\"M250 340 L350 420 V340 L250 420 Z\" fill=\"#0E2F56\"/><rect x=\"294\" y=\"270\" width=\"12\" height=\"70\" fill=\"#081B33\"/><rect x=\"240\" y=\"258\" width=\"120\" height=\"18\" rx=\"9\" fill=\"#081B33\"/><path d=\"M300 270 V230\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><g transform=\"translate(300,210) scale(1.1)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g><path d=\"M360 240 l0 30\" stroke=\"#081B33\" stroke-width=\"4\"/><rect x=\"330\" y=\"270\" width=\"60\" height=\"90\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"340\" y=\"310\" width=\"40\" height=\"8\" rx=\"4\" fill=\"#FFFFFF\"/><rect x=\"340\" y=\"328\" width=\"30\" height=\"8\" rx=\"4\" fill=\"#FFFFFF\"/><circle cx=\"360\" cy=\"284\" r=\"6\" fill=\"#FFFFFF\"/><g transform=\"translate(200,150) scale(0.8)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#22B38F\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g><g transform=\"translate(400,140) scale(0.8)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#0E2F56\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g><path d=\"M210 175 L290 215 M392 165 L312 215\" stroke=\"#9AA9B8\" stroke-width=\"6\"/></svg>"
   },
   {
@@ -303,7 +305,7 @@
      "Briefs the work party on the job, the hazards, the controls and the emergency arrangements"
     ]
    ],
-   "notes": "The permit does not replace a risk assessment. HSE expects the hazards to be identified and assessed and the precautions defined before the permit is issued (HSG250)."
+   "notes": "The assessment finds hazards, the permit authorises the work."
   },
   {
    "id": "routine",
@@ -315,14 +317,14 @@
     "A permit cannot make an unsafe method acceptable: change the method",
     "Emergency work still needs control: use the site emergency procedure"
    ],
-   "notes": "Over-use of permits is a known weakness in audits."
+   "notes": "Too many permits make people stop reading them."
   },
   {
    "id": "valid",
    "layout": "statement",
    "title": "No valid permit, no work",
    "sub": "If the scope, location, equipment, time or conditions change, the permit is no longer valid for the work. Stop and get the permit reviewed or re-issued.",
-   "notes": "Mirrors the IOGP Life-Saving Rule on work authorisation."
+   "notes": "If anything differs, stop."
   },
   {
    "id": "quiz2",
@@ -330,13 +332,14 @@
    "title": "Check your understanding",
    "q": "A crew finishes a cold-work job and wants to “just grind one bracket” under the same permit. What should they do?",
    "a": "Stop. Grinding is hot work and outside the permit scope. A hot-work permit with its own precautions is needed before grinding starts.",
-   "notes": ""
+   "notes": "No. New scope needs a new or revised permit."
   },
   {
    "id": "p3",
    "layout": "divider",
    "title": "Part 3 — Roles and responsibilities",
-   "num": "03"
+   "num": "03",
+   "notes": "Who does what."
   },
   {
    "id": "roles",
@@ -360,7 +363,7 @@
      "Applies, checks and removes isolations as listed on the isolation certificate"
     ]
    ],
-   "notes": "Role names differ between companies (performing authority, permit receiver, site controller). Make sure learners know the names used on their site.",
+   "notes": "Each role checks something different.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(150,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(450,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(300,300) scale(0.55)\"><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"300\" rx=\"18\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"-50\" y=\"-168\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"-80\" y=\"-100\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -85 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-92\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"-44\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -29 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-36\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"12\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 27 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"20\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"68\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 83 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"76\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/></g><path d=\"M200 380 Q300 440 400 380\" stroke=\"#22B38F\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"16 10\"/><rect x=\"420\" y=\"320\" width=\"60\" height=\"16\" rx=\"8\" fill=\"#0E2F56\"/></svg>"
   },
   {
@@ -385,7 +388,7 @@
      "Owns the system: procedure, training, competence records and audits"
     ]
    ],
-   "notes": "Everyone named on a permit should know what their signature means."
+   "notes": "Testers and isolators confirm specific controls."
   },
   {
    "id": "signatures",
@@ -417,7 +420,7 @@
      "I have checked the site and accept the plant back"
     ]
    ],
-   "notes": "A signature without the check is a false record."
+   "notes": "A signature says \"I checked and accept\", not \"I saw paper\"."
   },
   {
    "id": "competence",
@@ -430,7 +433,7 @@
     "Competence is reassessed periodically and after incidents",
     "A register of authorised people is kept and available"
    ],
-   "notes": "HSE: train all users of the PTW system. ISO 45001 clause 7.2 requires competence to be determined and documented."
+   "notes": "Users are trained and appointed."
   },
   {
    "id": "contractors",
@@ -454,7 +457,7 @@
      "The host site keeps control of the area, the isolations and the issue of permits"
     ]
    ],
-   "notes": "Contractor interfaces are a frequent cause of permit failures. Check how your client authorises contractor permit holders."
+   "notes": "Contractors need induction in your system."
   },
   {
    "id": "stop-authority",
@@ -466,7 +469,7 @@
     "Stop if a control on the permit is not in place",
     "Report, make the area safe and get the permit reviewed"
    ],
-   "notes": "Stop-work authority is part of most client HSE standards and of the IOGP Life-Saving Rules approach.",
+   "notes": "Anyone may stop work.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><path d=\"M300 70 L430 130 L490 260 L430 390 L300 450 L170 390 L110 260 L170 130 Z\" fill=\"#D64545\"/><rect x=\"230\" y=\"236\" width=\"140\" height=\"48\" rx=\"12\" fill=\"#FFFFFF\"/><g transform=\"translate(470,540) scale(0.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"20\" y=\"-176\" width=\"14\" height=\"60\" rx=\"7\" fill=\"#F28C28\" transform=\"rotate(20 27 -120)\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
   },
   {
@@ -475,13 +478,14 @@
    "title": "Check your understanding",
    "q": "Who must confirm on site that the precautions listed on the permit are in place before work starts?",
    "a": "The issuing authority, who checks on site before issuing, and the permit holder, who checks again before accepting and briefing the crew.",
-   "notes": ""
+   "notes": "The people named in your procedure, typically the issuer and the holder, at the worksite."
   },
   {
    "id": "p4",
    "layout": "divider",
    "title": "Part 4 — The permit life cycle",
-   "num": "04"
+   "num": "04",
+   "notes": "The permit's life."
   },
   {
    "id": "cycle-1",
@@ -505,7 +509,7 @@
      "Check for conflicts with other work in the area"
     ]
    ],
-   "notes": "Requests are usually made the day before at the permit coordination meeting so that conflicts can be seen and isolations planned.",
+   "notes": "Describe and assess before asking.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><circle cx=\"300\" cy=\"110\" r=\"54\" fill=\"#0E2F56\"/><circle cx=\"395\" cy=\"135\" r=\"10\" fill=\"#9AA9B8\"/><circle cx=\"465\" cy=\"205\" r=\"54\" fill=\"#22B38F\"/><circle cx=\"490\" cy=\"300\" r=\"10\" fill=\"#9AA9B8\"/><circle cx=\"465\" cy=\"395\" r=\"54\" fill=\"#F5A623\"/><circle cx=\"395\" cy=\"465\" r=\"10\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"490\" r=\"54\" fill=\"#0E2F56\"/><circle cx=\"205\" cy=\"465\" r=\"10\" fill=\"#9AA9B8\"/><circle cx=\"135\" cy=\"395\" r=\"54\" fill=\"#22B38F\"/><circle cx=\"110\" cy=\"300\" r=\"10\" fill=\"#9AA9B8\"/><circle cx=\"135\" cy=\"205\" r=\"54\" fill=\"#F5A623\"/><circle cx=\"205\" cy=\"135\" r=\"10\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"300\" r=\"90\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"262\" y=\"252\" width=\"76\" height=\"96\" rx=\"8\" fill=\"#F3F6F9\" stroke=\"#0E2F56\" stroke-width=\"6\"/><rect x=\"276\" y=\"276\" width=\"48\" height=\"8\" rx=\"4\" fill=\"#0E2F56\"/><rect x=\"276\" y=\"298\" width=\"36\" height=\"8\" rx=\"4\" fill=\"#0E2F56\"/><rect x=\"276\" y=\"320\" width=\"44\" height=\"8\" rx=\"4\" fill=\"#0E2F56\"/></svg>"
   },
   {
@@ -534,7 +538,7 @@
      "Keep a copy at the worksite and in the control room"
     ]
    ],
-   "notes": "The joint site visit is the critical control: it confirms the precautions are real, not just written."
+   "notes": "Isolate, verify, issue and accept."
   },
   {
    "id": "during",
@@ -547,7 +551,7 @@
     "Stop and contact the issuer if conditions change",
     "Keep the site tidy and barriers in place"
    ],
-   "notes": "Many sites require gas re-testing after breaks and at set intervals. Use the interval stated in your site procedure."
+   "notes": "Keep it at the job and watch for change."
   },
   {
    "id": "suspension",
@@ -571,7 +575,7 @@
      "Revalidate: site check, gas test if needed, and a new briefing"
     ]
    ],
-   "notes": "At Piper Alpha the suspended permit was returned without informing operations. A suspension must be recorded and communicated."
+   "notes": "Suspension makes the site safe and needs checks before restart."
   },
   {
    "id": "handover",
@@ -595,7 +599,7 @@
      "The incoming shift confirms the permit before work resumes"
     ]
    ],
-   "notes": "HSE: if the job cannot be finished in one shift, ensure it is left in a safe state and clear instructions are available for the next shift.",
+   "notes": "Both shifts must know live and suspended permits.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><circle cx=\"300\" cy=\"130\" r=\"70\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"12\"/><path d=\"M300 130 V88.0 M300 130 L331.5 144.0\" stroke=\"#081B33\" stroke-width=\"10\" stroke-linecap=\"round\"/><g transform=\"translate(170,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(430,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"250\" y=\"330\" width=\"100\" height=\"130\" rx=\"10\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"6\"/><rect x=\"268\" y=\"356\" width=\"64\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"268\" y=\"380\" width=\"48\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><rect x=\"268\" y=\"404\" width=\"58\" height=\"10\" rx=\"5\" fill=\"#C9D3DE\"/><path d=\"M210 400 H245 M355 400 H390\" stroke=\"#22B38F\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
   },
   {
@@ -624,7 +628,7 @@
      "Permit signed off and filed; plant returned"
     ]
    ],
-   "notes": "HSE COMAH guidance identifies failure to hand over plant in a safe condition on completion, or to cancel the permit, as a major hazard."
+   "notes": "Confirm work done, area safe and equipment returned."
   },
   {
    "id": "validity",
@@ -656,7 +660,7 @@
      "How long cancelled permits are kept"
     ]
    ],
-   "notes": "Figures differ between companies, so this slide lists what to check rather than numbers. For confined spaces OSHA 1910.146(e)(4) limits a permit to the time needed for the task and (e)(6) requires cancelled entry permits to be kept at least 1 year."
+   "notes": "Permits have limited time; check your rules."
   },
   {
    "id": "quiz4",
@@ -664,13 +668,14 @@
    "title": "Check your understanding",
    "q": "At shift change a welding job is half finished. What must happen before the night shift continues?",
    "a": "The permit is suspended, the site left safe, the status handed over in writing and verbally, and the permit revalidated on site before work resumes.",
-   "notes": ""
+   "notes": "Suspend or hand over formally and re-verify before the next shift works."
   },
   {
    "id": "p5",
    "layout": "divider",
    "title": "Part 5 — Isolations, gas tests and interacting work",
-   "num": "05"
+   "num": "05",
+   "notes": "Isolation, gas and overlapping work."
   },
   {
    "id": "isolation",
@@ -694,7 +699,7 @@
      "Prove zero energy before work starts"
     ]
    ],
-   "notes": "IOGP Life-Saving Rule Energy Isolation: verify isolation and zero energy before work begins. Details of isolation methods are covered in the LOTO course.",
+   "notes": "Identify, isolate, secure and verify every energy.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"358\" width=\"560\" height=\"44\" fill=\"#9AA9B8\"/><path d=\"M250 340 L350 420 V340 L250 420 Z\" fill=\"#0E2F56\"/><rect x=\"294\" y=\"270\" width=\"12\" height=\"70\" fill=\"#081B33\"/><rect x=\"240\" y=\"258\" width=\"120\" height=\"18\" rx=\"9\" fill=\"#081B33\"/><path d=\"M300 270 V230\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><g transform=\"translate(300,210) scale(1.1)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g><path d=\"M360 240 l0 30\" stroke=\"#081B33\" stroke-width=\"4\"/><rect x=\"330\" y=\"270\" width=\"60\" height=\"90\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"340\" y=\"310\" width=\"40\" height=\"8\" rx=\"4\" fill=\"#FFFFFF\"/><rect x=\"340\" y=\"328\" width=\"30\" height=\"8\" rx=\"4\" fill=\"#FFFFFF\"/><circle cx=\"360\" cy=\"284\" r=\"6\" fill=\"#FFFFFF\"/><g transform=\"translate(200,150) scale(0.8)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#22B38F\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g><g transform=\"translate(400,140) scale(0.8)\"><path d=\"M-22 0 V-22 A22 22 0 0 1 22 -22 V0\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"-34\" y=\"-4\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#0E2F56\"/><circle cx=\"0\" cy=\"20\" r=\"7\" fill=\"#081B33\"/></g><path d=\"M210 175 L290 215 M392 165 L312 215\" stroke=\"#9AA9B8\" stroke-width=\"6\"/></svg>"
   },
   {
@@ -719,7 +724,7 @@
      "Isolations are removed only after the permit hand-back, by an authorised person"
     ]
    ],
-   "notes": "Positive isolation methods and group lock boxes are common good practice; follow your site isolation standard for the required method."
+   "notes": "Positive physical separation is strongest."
   },
   {
    "id": "gas-test",
@@ -743,7 +748,7 @@
      "Before issue, before restart after breaks, and at the re-test interval on the permit"
     ]
    ],
-   "notes": "For confined spaces OSHA 1910.146(c)(5)(ii)(C) requires testing for oxygen, then flammable gases, then toxic contaminants, in that order. Acceptable limits are set in your site procedure.",
+   "notes": "Only authorised testers with calibrated instruments.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"320\" y=\"220\" width=\"240\" height=\"320\" rx=\"40\" fill=\"#9AA9B8\"/><rect x=\"340\" y=\"240\" width=\"200\" height=\"280\" rx=\"30\" fill=\"#0E2F56\" opacity=\".18\"/><ellipse cx=\"440.0\" cy=\"220\" rx=\"60\" ry=\"16\" fill=\"#081B33\"/><rect x=\"370.0\" y=\"206\" width=\"140\" height=\"14\" rx=\"6\" fill=\"#0E2F56\"/><g transform=\"translate(170,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(240,360) scale(0.45)\"><rect x=\"-80\" y=\"-130\" width=\"160\" height=\"260\" rx=\"28\" fill=\"#F5A623\"/><rect x=\"-60\" y=\"-104\" width=\"120\" height=\"120\" rx=\"12\" fill=\"#081B33\"/><rect x=\"-46\" y=\"-92\" width=\"70\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-66\" width=\"62\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-40\" width=\"54\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"-46\" y=\"-14\" width=\"46\" height=\"16\" rx=\"6\" fill=\"#22B38F\"/><circle cx=\"-30\" cy=\"70\" r=\"16\" fill=\"#0E2F56\"/><circle cx=\"30\" cy=\"70\" r=\"16\" fill=\"#0E2F56\"/><rect x=\"-20\" y=\"-160\" width=\"40\" height=\"34\" rx=\"8\" fill=\"#9AA9B8\"/></g><path d=\"M260 330 Q330 260 430 214\" stroke=\"#081B33\" stroke-width=\"6\" fill=\"none\"/></svg>"
   },
   {
@@ -768,7 +773,7 @@
      "Flammable gas test before and during work, as the permit requires"
     ]
    ],
-   "notes": "Source: OSHA 29 CFR 1910.252(a)(2)(ii), (iii)(A), (iii)(B) and (vii). Client standards may be stricter.",
+   "notes": "Fire precautions are written and checked.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"200\" y=\"430\" width=\"260\" height=\"20\" fill=\"#9AA9B8\"/><g transform=\"translate(250,530) scale(0.95)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(370,420) scale(0.7)\"><path d=\"M0 -90 C40 -40 60 -10 40 30 C30 55 -30 55 -40 30 C-55 -5 -30 -30 -10 -50 C-10 -20 10 -20 0 -90 Z\" fill=\"#F5A623\"/><path d=\"M0 -20 C20 0 25 20 12 36 C5 44 -12 44 -18 34 C-26 18 -10 2 0 -20 Z\" fill=\"#D64545\"/></g><circle cx=\"410\" cy=\"370\" r=\"6\" fill=\"#F5A623\"/><circle cx=\"440\" cy=\"400\" r=\"6\" fill=\"#F5A623\"/><circle cx=\"390\" cy=\"340\" r=\"6\" fill=\"#F5A623\"/><circle cx=\"460\" cy=\"360\" r=\"6\" fill=\"#F5A623\"/><g transform=\"translate(520,540) scale(0.9)\"><rect x=\"-34\" y=\"-150\" width=\"68\" height=\"150\" rx=\"24\" fill=\"#D64545\"/><rect x=\"-14\" y=\"-176\" width=\"28\" height=\"30\" fill=\"#081B33\"/><path d=\"M14 -168 h40 v40\" stroke=\"#081B33\" stroke-width=\"8\" fill=\"none\"/><rect x=\"-26\" y=\"-100\" width=\"52\" height=\"40\" rx=\"6\" fill=\"#FFFFFF\"/></g><circle cx=\"320\" cy=\"420\" r=\"250\" fill=\"none\" stroke=\"#22B38F\" stroke-width=\"6\" stroke-dasharray=\"18 14\"/></svg>"
   },
   {
@@ -793,7 +798,7 @@
      "For example no hot work near a line being opened or a tank being vented"
     ]
    ],
-   "notes": "HSE: the permit is a means of coordinating different work activities to avoid conflicts. The lack of cross-referencing was a Piper Alpha failure.",
+   "notes": "Two safe jobs can be dangerous together.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"60\" y=\"60\" width=\"480\" height=\"480\" rx=\"30\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"100\" y=\"110\" width=\"160\" height=\"140\" rx=\"12\" fill=\"#0E2F56\" opacity=\".85\"/><rect x=\"330\" y=\"110\" width=\"170\" height=\"140\" rx=\"12\" fill=\"#9AA9B8\"/><rect x=\"100\" y=\"330\" width=\"400\" height=\"160\" rx=\"12\" fill=\"#0E2F56\" opacity=\".25\"/><g transform=\"translate(180,200) scale(0.45)\"><path d=\"M0 -90 C40 -40 60 -10 40 30 C30 55 -30 55 -40 30 C-55 -5 -30 -30 -10 -50 C-10 -20 10 -20 0 -90 Z\" fill=\"#F5A623\"/><path d=\"M0 -20 C20 0 25 20 12 36 C5 44 -12 44 -18 34 C-26 18 -10 2 0 -20 Z\" fill=\"#D64545\"/></g><path d=\"M400 180 l30 -40 l30 40 z\" fill=\"#F5A623\"/><circle cx=\"300\" cy=\"290\" r=\"44\" fill=\"#D64545\"/><rect x=\"278\" y=\"284\" width=\"44\" height=\"12\" fill=\"#FFFFFF\"/><path d=\"M170 410 H430\" stroke=\"#081B33\" stroke-width=\"14\" stroke-dasharray=\"30 16\"/></svg>"
   },
   {
@@ -806,7 +811,7 @@
     "Paper systems need disciplined filing, display and handover logs",
     "Either way, the procedure, training and audits decide how well it works"
    ],
-   "notes": ""
+   "notes": "Electronic systems help but do not replace site checks."
   },
   {
    "id": "quiz5",
@@ -814,13 +819,14 @@
    "title": "Check your understanding",
    "q": "Two jobs need the same pump isolated: a seal change and a pipe repair. How should the permits be linked?",
    "a": "Both permits cross-refer to each other and to one isolation certificate. Isolations stay until both permits are handed back and cancelled.",
-   "notes": ""
+   "notes": "Each job needs its own lock and record so that removing one does not energise the other."
   },
   {
    "id": "p6",
    "layout": "divider",
    "title": "Part 6 — Monitoring, audit and common failures",
-   "num": "06"
+   "num": "06",
+   "notes": "Keep it honest."
   },
   {
    "id": "failures",
@@ -856,7 +862,7 @@
      "Crew unaware of the controls"
     ]
    ],
-   "notes": "These failures match the major hazards listed in the HSE COMAH technical measures page for permit-to-work systems."
+   "notes": "Weak descriptions and unchecked precautions recur."
   },
   {
    "id": "monitoring",
@@ -880,7 +886,7 @@
      "Collect findings and act on repeat problems"
     ]
    ],
-   "notes": "HSE lists insufficient monitoring of the work permit system as a major hazard. Live checks find problems before they cause harm.",
+   "notes": "Visit live jobs and compare with the permit.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(380,300) scale(0.85)\"><rect x=\"-110\" y=\"-150\" width=\"220\" height=\"300\" rx=\"18\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"-50\" y=\"-168\" width=\"100\" height=\"40\" rx=\"10\" fill=\"#0E2F56\"/><rect x=\"-80\" y=\"-100\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -85 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-92\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"-44\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 -29 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"-36\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"12\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 27 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"20\" width=\"110\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"-80\" y=\"68\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><path d=\"M-74.8 83 l7.0 7.0 l14.0 -15.399999999999999\" stroke=\"#FFFFFF\" stroke-width=\"4.8999999999999995\" fill=\"none\" stroke-linecap=\"round\"/><rect x=\"-36\" y=\"76\" width=\"80\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/></g><g transform=\"translate(150,530) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><circle cx=\"250\" cy=\"260\" r=\"50\" fill=\"none\" stroke=\"#0E2F56\" stroke-width=\"12\"/><path d=\"M286 296 L330 340\" stroke=\"#0E2F56\" stroke-width=\"16\" stroke-linecap=\"round\"/></svg>"
   },
   {
@@ -894,7 +900,7 @@
     "Interview issuers, holders and workers about how it works in practice",
     "Report findings and track corrective actions to closure"
    ],
-   "notes": "Audits support ISO 45001 clauses 9.1 (monitoring) and 9.2 (internal audit). HSE: ensure effective management and review of the work permit system."
+   "notes": "Sample closed permits and follow findings."
   },
   {
    "id": "culture",
@@ -918,7 +924,7 @@
      "Managers check permits on site and praise good practice"
     ]
    ],
-   "notes": ""
+   "notes": "Take time; refusing a permit is acceptable."
   },
   {
    "id": "quiz6",
@@ -926,12 +932,12 @@
    "title": "Check your understanding",
    "q": "During a field check you find the permit in the site office, not at the job. What do you do?",
    "a": "Stop the work, brief the crew on the permit, display it at the worksite, and record the finding for follow-up.",
-   "notes": ""
+   "notes": "Stop the work and find out why; it must be at the worksite as required."
   },
   {
    "id": "deep-1",
    "title": "What a permit really does",
-   "notes": "",
+   "notes": "It forces two sides to talk before work.",
    "layout": "cards",
    "cards": [
     [
@@ -955,7 +961,7 @@
   {
    "id": "deep-2",
    "title": "Practice case 1: shift change (illustrative)",
-   "notes": "",
+   "notes": "Information was lost at handover.",
    "layout": "table",
    "head": [
     "Point",
@@ -983,7 +989,7 @@
   {
    "id": "deep-3",
    "title": "Practice case 2: the extra task (illustrative)",
-   "notes": "",
+   "notes": "The added task was outside the permit.",
    "layout": "table",
    "head": [
     "Point",
@@ -1011,7 +1017,7 @@
   {
    "id": "deep-4",
    "title": "Filled example: permit summary",
-   "notes": "",
+   "notes": "The summary shows work, hazards and controls.",
    "layout": "table",
    "head": [
     "Field",
@@ -1043,7 +1049,7 @@
   {
    "id": "deep-5",
    "title": "References and further reading",
-   "notes": "",
+   "notes": "Use current editions.",
    "layout": "bullets",
    "items": [
     "UK HSE HSG250 (2005), Guidance on permit-to-work systems",
@@ -1068,14 +1074,14 @@
     "Cross-reference linked permits",
     "Hand back only a safe site"
    ],
-   "notes": "Summarise the course with the golden rules."
+   "notes": "Read each rule before signing anything."
   },
   {
    "id": "summary",
    "layout": "statement",
    "title": "A permit only works when people check, communicate and follow it",
    "sub": "Plan the job, check the precautions on site, brief the crew, control changes and hand the plant back safe.",
-   "notes": "Close the content part of the course."
+   "notes": "Check, communicate and follow."
   },
   {
    "id": "exam-info",
@@ -1088,14 +1094,14 @@
     "Two attempts; review the course before the second attempt",
     "Successful candidates receive a numbered certificate of completion"
    ],
-   "notes": ""
+   "notes": "You have 30 minutes and two attempts."
   },
   {
    "id": "end",
    "layout": "end",
    "title": "Thank you — work safely under permit",
    "sub": "Open the Exam tab to start your 20-question final exam.",
-   "notes": "Close the session and open the exam."
+   "notes": "Open the \"Exam\" tab when ready."
   }
  ]
 }
