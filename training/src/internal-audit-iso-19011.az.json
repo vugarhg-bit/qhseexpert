@@ -1,0 +1,1412 @@
+{
+ "slug": "internal-audit-iso-19011",
+ "code": "QE-INA-01",
+ "title": "Daxili auditin əsasları (ISO 19011)",
+ "subtitle": "Daxili auditlərin planlaşdırılması, aparılması, hesabatı və izlənməsi — SƏTƏM mütəxəssisləri, mühəndislər və rəhbərlər üçün kurs",
+ "summary": "Audit terminləri və yeddi prinsip, riskə əsaslanan audit proqramı, planlar və sorğu vərəqləri, müsahibə və sübut, uyğunsuzluqların yazılması, hesabat və izləmə.",
+ "duration": "1 saat 10 dəq",
+ "status": "Approved",
+ "date": "2026-12-05",
+ "plan": {
+  "1": 4,
+  "2": 3,
+  "3": 3,
+  "4": 4,
+  "5": 4,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Daxili auditin əsasları (ISO 19011)",
+   "sub": "İdarəetmə sisteminin daxili auditlərinin planlaşdırılması, aparılması və hesabatı",
+   "meta": "QHSE Expert · QE-INA-01 kursu",
+   "notes": "Bu kursu müstəqil öyrənirsiniz. Hər slaydın altında daxili auditin necə planlaşdırıldığı, aparıldığı və hesabatlandığı real iş nümunələri ilə izah olunur.\n\nAudit təcrübəsi lazım deyil. Sonda 20 suallıq imtahan var.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Auditor with checklist and magnifier\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"250\" y=\"70\" width=\"260\" height=\"380\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"270\" y=\"92\" width=\"143.0\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"270\" y=\"132\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"162\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"192\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"222\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"252\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"282\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"312\" width=\"220\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"342\" width=\"190\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"270\" y=\"372\" width=\"160\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><g transform=\"translate(150,540) scale(1.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"275\" y=\"142\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"275\" y=\"202\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"275\" y=\"262\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><rect x=\"275\" y=\"322\" width=\"30\" height=\"30\" rx=\"6\" fill=\"#F5A623\"/><circle cx=\"400\" cy=\"380\" r=\"62\" fill=\"#F3F6F9\" fill-opacity=\".6\" stroke=\"#0E2F56\" stroke-width=\"16\"/><line x1=\"444.64\" y1=\"424.64\" x2=\"499.2\" y2=\"479.2\" stroke=\"#0E2F56\" stroke-width=\"24\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə bacaracaqsınız",
+   "items": [
+    "Daxili auditin nə olduğunu və əsas audit terminlərini izah etmək",
+    "ISO 19011-in yeddi audit prinsipini tətbiq etmək",
+    "Riskə əsaslanan daxili audit proqramına töhfə vermək",
+    "Audit planı və faydalı işçi sənədlər hazırlamaq",
+    "Müsahibə, müşahidə və qeydlər vasitəsilə sübut toplayıb yoxlamaq",
+    "Aydın tapıntılar yazmaq, bildirmək və düzəldici tədbiri izləmək"
+   ],
+   "notes": "Kursdan sonra auditdə inamla iştirak edə bilməlisiniz: terminləri bilmək, prinsiplərə uyğun davranmaq, plan və suallar hazırlamaq, sübut toplamaq, aydın tapıntı yazmaq və bağlanana qədər izləmək.\n\nBunlar praktik bacarıqlardır. Oxuyarkən yaxşı bildiyiniz bir prosesi audit etdiyinizi təsəvvür edin."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Audit nədir: terminlər və prinsiplər",
+     "5 dəq"
+    ],
+    [
+     "2",
+     "Daxili audit proqramı",
+     "5 dəq"
+    ],
+    [
+     "3",
+     "Auditə hazırlıq",
+     "5 dəq"
+    ],
+    [
+     "4",
+     "Auditin aparılması və sübut toplanması",
+     "5 dəq"
+    ],
+    [
+     "5",
+     "Tapıntılar, uyğunsuzluqlar və hesabat",
+     "5 dəq"
+    ],
+    [
+     "6",
+     "İzləmə, yaxşılaşdırma və auditorun səriştəsi",
+     "5 dəq"
+    ],
+    [
+     "—",
+     "Yekun imtahan: 20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Kurs auditi əvvəldən sona izləyir: əsas anlayışlar, illik proqram, hazırlıq, audit günü, tapıntılar və hesabat, sonda izləmə.\n\nİşi də bu ardıcıllıqla görərdiniz."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Audit nədir: terminlər və prinsiplər",
+   "num": "01",
+   "notes": "Bu hissə audit dilini və arxasındakı prinsipləri verir. Onlar vacibdir, çünki auditə yalnız ədalətli və faktlara əsaslananda etibar edilir."
+  },
+  {
+   "id": "def",
+   "layout": "statement",
+   "title": "Audit sistematik, müstəqil və sənədləşdirilmiş prosesdir",
+   "sub": "O, audit meyarlarının nə dərəcədə yerinə yetirildiyini müəyyən etmək üçün obyektiv sübut əldə edib obyektiv qiymətləndirir (ISO 19011).",
+   "notes": "Tərifdəki hər sözün məqsədi var. Sistematik — təsadüfi gəzinti yox, planlaşdırılmış. Müstəqil — auditor öz işini qiymətləndirmir. Sənədləşdirilmiş — başqaları nəyin yoxlandığını və tapıldığını görür.\n\nObyektiv sübut meyarla müqayisə olunur. \"Sahə səliqəsiz görünür\" kimi rəy hansı tələbin pozulduğunu və nə gördüyünüzü deyənə qədər kifayət deyil."
+  },
+  {
+   "id": "types",
+   "layout": "cards",
+   "title": "Birinci, ikinci və üçüncü tərəf auditləri",
+   "cards": [
+    [
+     "Birinci tərəf",
+     "Təşkilatın özü və ya onun adından aparılan daxili auditlər"
+    ],
+    [
+     "İkinci tərəf",
+     "Təşkilatda marağı olan tərəflərin auditi, məs. sifarişçinin podratçını audit etməsi"
+    ],
+    [
+     "Üçüncü tərəf",
+     "Müstəqil orqanların auditi, məs. sertifikatlaşdırma və ya tənzimləyici auditlər"
+    ],
+    [
+     "Bu kurs",
+     "QHSE idarəetmə sistemlərinin daxili (birinci tərəf) auditlərinə yönəlib"
+    ]
+   ],
+   "notes": "Metod oxşardır, maraq fərqlidir. Birinci tərəf auditində şirkət yaxşılaşmaq üçün özünü yoxlayır. İkinci tərəfdə sifarişçi iş etibar etməzdən əvvəl təchizatçını yoxlayır. Üçüncü tərəfdə müstəqil orqan sertifikatlaşdırma barədə qərar verir.\n\nBu kurs birinci növdəndir, amma bacarıqlar digərlərinə keçir."
+  },
+  {
+   "id": "terms",
+   "layout": "table",
+   "title": "Əsas audit terminləri (ISO 19011)",
+   "head": [
+    "Termin",
+    "Mənası"
+   ],
+   "rows": [
+    [
+     "Audit meyarları",
+     "İstinad kimi istifadə olunan tələblər toplusu"
+    ],
+    [
+     "Obyektiv sübut",
+     "Bir şeyin mövcudluğunu və ya doğruluğunu təsdiq edən məlumat"
+    ],
+    [
+     "Audit sübutu",
+     "Qeydlər, fakt bəyanatları və ya digər yoxlana bilən məlumat"
+    ],
+    [
+     "Audit tapıntıları",
+     "Sübutun meyarlara qarşı qiymətləndirilməsinin nəticələri"
+    ],
+    [
+     "Audit yekun rəyi",
+     "Bütün tapıntılar nəzərdən keçirildikdən sonra auditin nəticəsi"
+    ],
+    [
+     "Uyğunsuzluq",
+     "Tələbin yerinə yetirilməməsi"
+    ],
+    [
+     "Audit proqramı",
+     "Müəyyən dövrdə auditlər toplusu üçün tədbirlər"
+    ]
+   ],
+   "notes": "Bu terminləri zəncir kimi öyrənin. Meyar nə olmalı olduğunu deyir. Sübut nə olduğunu göstərir. İkisinin müqayisəsi tapıntı verir. Bütün tapıntılar yekun rəyə aparır.\n\nNümunə: meyar etibarlı kalibrləmə etiketi tələb edir; sübut vaxtı keçmiş etiketli cihazdır; tapıntı uyğunsuzluqdur."
+  },
+  {
+   "id": "clause92",
+   "layout": "cards",
+   "title": "ISO idarəetmə sistemi standartlarında daxili audit",
+   "cards": [
+    [
+     "ISO 9001",
+     "9.2 bəndi Daxili audit — 2026 nəşrində saxlanılıb, 9.2.2 Daxili audit proqramı ilə"
+    ],
+    [
+     "ISO 14001",
+     "Ətraf mühit idarəetmə sisteminin 9.2 Daxili audit bəndi"
+    ],
+    [
+     "ISO 45001",
+     "SƏTƏM idarəetmə sisteminin 9.2 Daxili audit bəndi"
+    ],
+    [
+     "Ümumi məqsəd",
+     "Sistemin uyğun olduğunu, effektiv tətbiq edilib saxlandığını göstərmək"
+    ]
+   ],
+   "notes": "Bütün geniş yayılmış idarəetmə standartları 9.2 bəndində daxili audit tələb edir, buna görə bir bacarıq keyfiyyət, ətraf mühit və təhlükəsizliyə xidmət edir. Dəyişən mövzudur: məhsul uyğunluğu, ekoloji nəticə və ya insanlar üçün risk.\n\nISO 19011 auditi necə aparmaq barədə təlimatdır. Audit öhdəliyi idarəetmə standartının özündən gəlir."
+  },
+  {
+   "id": "principles",
+   "layout": "table",
+   "title": "Auditin yeddi prinsipi (ISO 19011 bənd 4)",
+   "head": [
+    "Prinsip",
+    "Praktikada"
+   ],
+   "rows": [
+    [
+     "Dürüstlük",
+     "Dürüst, səylə, məsuliyyətli, qərəzsiz iş"
+    ],
+    [
+     "Ədalətli təqdimat",
+     "Doğru və dəqiq hesabat vermək"
+    ],
+    [
+     "Lazımi peşəkar diqqət",
+     "Səy və mühakimə tətbiq etmək"
+    ],
+    [
+     "Məxfilik",
+     "Auditdə əldə olunan məlumatı qorumaq"
+    ],
+    [
+     "Müstəqillik",
+     "Qərəz və maraqların toqquşmasından azad olmaq"
+    ],
+    [
+     "Sübuta əsaslanan yanaşma",
+     "Yoxlana bilən sübutdan etibarlı, təkrarlana bilən nəticələr"
+    ],
+    [
+     "Riskə əsaslanan yanaşma",
+     "Planlaşdırma və aparmada risk və imkanları nəzərə almaq"
+    ]
+   ],
+   "notes": "Prinsiplər nəticələrinizi inandırıcı edən vədlərdir. Dürüstlük: düz iş görürsünüz. Ədalətli təqdimat: fikir ayrılığı daxil tapdığınızı bildirirsiniz. Lazımi diqqət: nəticə çıxarmazdan əvvəl düşünürsünüz. Məxfilik: öyrəndiyinizi qoruyursunuz. Müstəqillik: cavabda marağınız yoxdur.\n\nDigərləri sübuta və riskə əsaslanan yanaşmadır."
+  },
+  {
+   "id": "why",
+   "layout": "cards",
+   "title": "Daxili auditlər niyə lazımdır",
+   "cards": [
+    [
+     "Boşluqları erkən tapmaq",
+     "Sifarişçi, sertifikatlaşdırma orqanı və ya hadisə tapmazdan əvvəl"
+    ],
+    [
+     "Reallığı yoxlamaq",
+     "Prosedurların dediyini sahədə həqiqətən baş verənlə müqayisə etmək"
+    ],
+    [
+     "Yaxşılaşdırmaya təkan vermək",
+     "Tapıntılar düzəldici tədbir və rəhbərlik təhlilini qidalandırır"
+    ],
+    [
+     "Yaxşı təcrübəni paylaşmaq",
+     "Yaxşı təcrübəni qeyd etmək işləyəni sahələr arasında yayır"
+    ]
+   ],
+   "notes": "Həmkarın çərşənbə axşamı tapdığı boşluğu düzəltmək ucuzdur. Eyni boşluğu təhvil zamanı sifarişçi və ya qəza tapsa, xeyli baha başa gəlir.\n\nAuditlər yaxşı işləyəni də göstərir ki, başqa sahələr götürsün. Audit yalnız günahlandırma yaradırsa, adamlar gizlətməyə başlayır və audit dəyərini itirir."
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 1",
+   "q": "Audit tapıntıları yaratmaq üçün sübutu nə ilə müqayisə edirik?",
+   "a": "Audit meyarları ilə — istinad kimi istifadə olunan tələblər toplusu ilə.",
+   "notes": "Meyar ölçü çubuğudur. Onsuz auditor yalnız nəyi bəyənib-bəyənmədiyini deyə bilər.\n\nHər auditdən əvvəl yoxladığınız sənəd və tələbi adlandıra bildiyinizdən əmin olun."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Daxili audit proqramı",
+   "num": "02",
+   "notes": "Ayrı auditlər proqram daxilində planlaşdırılır — müəyyən dövrdəki auditlər toplusu. Bu hissə nəyi, nə qədər tez-tez və kimin audit edəcəyinə necə qərar verməyi göstərir."
+  },
+  {
+   "id": "prog-req",
+   "layout": "cards",
+   "title": "ISO 9001 9.2.2 bəndi nə gözləyir",
+   "cards": [
+    [
+     "Proqram",
+     "Auditləri tezlik, metod, məsuliyyət, planlaşdırma və hesabatla planlaşdırmaq"
+    ],
+    [
+     "Prioritetlər",
+     "Proseslərin əhəmiyyətini, dəyişiklikləri və əvvəlki auditlərin nəticələrini nəzərə almaq"
+    ],
+    [
+     "Hər audit",
+     "Məqsəd, meyar və əhatəni müəyyən etmək; obyektivlik və qərəzsizliyi təmin edən auditorlar seçmək"
+    ],
+    [
+     "Nəticələr",
+     "Müvafiq rəhbərliyə hesabat vermək, gecikmədən hərəkət etmək, sənədləşdirilmiş məlumatı saxlamaq"
+    ]
+   ],
+   "notes": "Proqram auditlərin nə vaxt və necə olacağını, kimin cavabdeh olduğunu və nəticələrin necə bildiriləcəyini göstərir. Vacib proseslərə, dəyişikliklərə və əvvəl problemli sahələrə daha çox diqqət verilir.\n\nHər audit üçün məqsəd, meyar və əhatə müəyyən edilir və nəticələr hərəkət edə biləcək rəhbərlərə gedir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Annual audit programme calendar by process and month\"><rect x=\"70\" y=\"90\" width=\"460\" height=\"420\" rx=\"20\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"70\" y=\"90\" width=\"460\" height=\"70\" rx=\"20\" fill=\"#0E2F56\"/><rect x=\"100\" y=\"190\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"170\" y=\"190\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"190\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"310\" y=\"190\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"380\" y=\"190\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"450\" y=\"190\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"100\" y=\"252\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"252\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"252\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"310\" y=\"252\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"380\" y=\"252\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"450\" y=\"252\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"100\" y=\"314\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"314\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"240\" y=\"314\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"310\" y=\"314\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"380\" y=\"314\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"450\" y=\"314\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"100\" y=\"376\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"376\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"240\" y=\"376\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"310\" y=\"376\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"380\" y=\"376\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"450\" y=\"376\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"100\" y=\"438\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"170\" y=\"438\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"438\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"310\" y=\"438\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"380\" y=\"438\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/><rect x=\"450\" y=\"438\" width=\"50\" height=\"42\" rx=\"8\" fill=\"#C9D3DE\"/></svg>"
+  },
+  {
+   "id": "iso19011-5",
+   "layout": "steps",
+   "title": "Proqramın idarə edilməsi (ISO 19011 bənd 5)",
+   "steps": [
+    [
+     "Məqsədlər",
+     "Proqramın nəyə nail olmalı olduğunu təşkilatın ehtiyacları ilə bağlı qoymaq"
+    ],
+    [
+     "Risk və imkanlar",
+     "Proqramın uğursuzluq və ya uğuruna nəyin səbəb ola biləcəyini müəyyən etmək"
+    ],
+    [
+     "Qurmaq və tətbiq etmək",
+     "Əhatə, resurslar, auditorlar, cədvəl, metodlar"
+    ],
+    [
+     "İzləmək, təhlil etmək, yaxşılaşdırmaq",
+     "Proqramın nəticə verdiyini yoxlayıb onu yaxşılaşdırmaq"
+    ]
+   ],
+   "notes": "Proqrama digər proseslər kimi yanaşın: məqsəd qoyun, nəyin mane ola biləcəyini düşünün, adam və vaxt ayırın, icra edin, sonra kömək edib-etmədiyini təhlil edin.\n\nGeniş yayılmış risk auditorların təcili işə çəkilməsidir. Tarixləri rəhbərlərlə əvvəlcədən planlaşdırın."
+  },
+  {
+   "id": "risk-based",
+   "layout": "cards",
+   "title": "Auditin tezliyinə qərar vermək",
+   "cards": [
+    [
+     "Yüksək risk",
+     "Böyük təhlükəli və ya müştəriyə təsir edən proseslər daha tez-tez audit edilir"
+    ],
+    [
+     "Dəyişiklik",
+     "Yeni proses, sahə, müqavilə və ya təşkilati dəyişiklik audit tələb edir"
+    ],
+    [
+     "Keçmiş nəticələr",
+     "Təkrarlanan tapıntı və ya hadisə audit tezliyini artırır"
+    ],
+    [
+     "Sabit və yaxşı",
+     "Yaxşı nəticəli yetkin proseslər daha az audit edilə bilər"
+    ]
+   ],
+   "notes": "Hər şeyə eyni tezlik vaxt israfıdır. Ciddi təhlükəli və ya müştəriyə birbaşa təsir edən proses sabit köməkçi tapşırıqdan çox baxış tələb edir.\n\nNümunə: yeni emalatxanaya köçdükdən sonra təsirlənən prosesləri adi tarixi gözləmədən erkən audit edin."
+  },
+  {
+   "id": "coverage",
+   "layout": "cards",
+   "title": "Bütün sistemi əhatə etmək",
+   "cards": [
+    [
+     "Bütün bəndlər",
+     "Audit dövründə standartın hər tələbini əhatə etmək"
+    ],
+    [
+     "Bütün proseslər",
+     "Əməliyyat, satınalma, layihələndirmə, texniki xidmət, kadr, rəhbərlik"
+    ],
+    [
+     "Bütün sahələr",
+     "Baş ofis, anbar meydanları, obyektlər, dəniz qurğuları, əsas podratçılar"
+    ],
+    [
+     "Bütün növbələr",
+     "Olduğu yerdə gecə növbəsi və həftə sonu işi daxil"
+    ]
+   ],
+   "notes": "Bütün dövr ərzində tələb olunan heç nə buraxılmamalıdır: hər bənd, proses və sahə. Bir audit hər şeyi əhatə etməli deyil.\n\nSətirlərdə proses, sütunlarda ay olan sadə cədvəl gecə növbəsi və ya uzaq sahə kimi baxılmayanı dərhal göstərir."
+  },
+  {
+   "id": "independence",
+   "layout": "cards",
+   "title": "Obyektivlik və qərəzsizlik",
+   "cards": [
+    [
+     "Qayda",
+     "Auditorlar öz işlərini audit etmir"
+    ],
+    [
+     "Kiçik komandalar",
+     "Auditorları şöbələr arasında dəyişmək və ya kənar auditor cəlb etmək"
+    ],
+    [
+     "Toqquşmalar",
+     "Auditi təhrif edə biləcək münasibət və maraqları bəyan etmək"
+    ],
+    [
+     "Davranış",
+     "Tapıntıları rəy və ya dostluğa yox, sübuta əsaslandırmaq"
+    ]
+   ],
+   "notes": "Özünüzün qurduğunuz işdəki boşluğu görmək çətindir. Buna görə auditor audit olunan fəaliyyətdən kənardan seçilir.\n\nKiçik şirkətdə iki şöbə bir-birini audit edə bilər. Şəxsi əlaqə və ya son mübahisə varsa, deyin və başqası etsin."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 2",
+   "q": "QA mühəndisi qaynaq prosedurunu yazıb. O, qaynaq prosesini audit etməlidirmi?",
+   "a": "Xeyr. Auditor öz işini audit etməməlidir; obyektivlik və qərəzsizlik üçün başqa səriştəli auditor seçin.",
+   "notes": "Prosedurun müəllifi baş verəni yox, nəzərdə tutulanı görməyə meyllidir. Başqa səriştəli adam təzə baxış verir.\n\nMüəllif proseduru izah etməklə kömək edə bilər, amma onu qiymətləndirməməlidir."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Auditə hazırlıq",
+   "num": "03",
+   "notes": "Yaxşı audit hazırlıqda qazanılır. Bir saat oxu və planlaşdırma audit günü bir neçə saat boş gəzməyə qənaət edir."
+  },
+  {
+   "id": "initiate",
+   "layout": "cards",
+   "title": "Auditin başlanması (ISO 19011 6.2)",
+   "cards": [
+    [
+     "Məqsədlər",
+     "Bu audit niyə — məs. iş icazəsi prosedurunun tətbiqini yoxlamaq"
+    ],
+    [
+     "Əhatə dairəsi",
+     "Hansı proses, sahə, növbə və dövr əhatə olunur"
+    ],
+    [
+     "Meyarlar",
+     "Standartın hansı bəndləri, prosedur, hüquqi və sifarişçi tələbləri tətbiq olunur"
+    ],
+    [
+     "Əlaqə",
+     "Audit olunanla tarix, giriş, müşayiətçi və sahə təlimatını razılaşdırmaq"
+    ]
+   ],
+   "notes": "Əvvəlcə üç şeyi razılaşdırın. Məqsəd: niyə audit edirik? Əhatə: harada, hansı fəaliyyət, hansı dövr və növbə? Meyar: nəyə qarşı?\n\nNümunə: məqsəd iş icazələrinə əməl olunmasını yoxlamaq; əhatə son üç ayda hər iki növbənin texniki xidməti; meyar icazə proseduru və əlaqəli hüquqi qaydalar."
+  },
+  {
+   "id": "docreview",
+   "layout": "cards",
+   "title": "Getməzdən əvvəl sənədləri nəzərdən keçirin",
+   "cards": [
+    [
+     "Prosedurlar",
+     "Prosesin kağız üzərində necə olmalı olduğu"
+    ],
+    [
+     "Əvvəlki nəticələr",
+     "Əvvəlki audit tapıntıları, NCR-lər və düzəldici tədbirləri"
+    ],
+    [
+     "Nəticə göstəriciləri",
+     "KPI, hadisələr, müştəri şikayətləri, yoxlama nəticələri"
+    ],
+    [
+     "Risk qiymətləndirmələri",
+     "Prosesin asılı olduğu əsas təhlükələr və tədbirlər"
+    ]
+   ],
+   "notes": "Əvvəlcə oxumaq nə gözləməli və hara baxmalı olduğunuzu göstərir. Aydın olmayan və ya ziddiyyətli qaydaları qeyd edin; onlar çox vaxt gördüklərinizi izah edir.\n\nƏvvəlki tapıntılar hazır siyahıdır: tədbirlərin görülüb-görülmədiyini və hələ işlədiyini yoxlayın."
+  },
+  {
+   "id": "plan",
+   "layout": "steps",
+   "title": "Audit planı",
+   "steps": [
+    [
+     "Cədvəl",
+     "Ziyarət ediləcək tarix, vaxt, sahə və adamlar"
+    ],
+    [
+     "Rollar",
+     "Audit komandası üzvləri, bələdçilər və müşahidəçilər"
+    ],
+    [
+     "Metodlar",
+     "Sahədə, uzaqdan və ya hər ikisi; seçmə yanaşması"
+    ],
+    [
+     "Razılaşma",
+     "Planı əvvəlcədən audit olunanla paylaşmaq"
+    ]
+   ],
+   "notes": "Plan ortaq cədvəldir. Adamlara nə vaxt lazım olacaqlarını deyir, audit az mane olur və heç kim təəccüblənmir.\n\nQeyd yazmaq üçün ziyarətlər arasında vaxt saxlayın. Vacib bir şey tapsanız plan dəyişə bilər; audit olunana deyin.",
+   "img": "permit"
+  },
+  {
+   "id": "checklists",
+   "layout": "cards",
+   "title": "İşçi sənədlər və sorğu vərəqləri",
+   "cards": [
+    [
+     "Məqsəd",
+     "Nəyi yoxlamağı xatırladır və tapdığınızı qeyd edir"
+    ],
+    [
+     "Yaxşı suallar",
+     "Yalnız \"Prosedur varmı?\" yox, tələb və risklərə əsaslanan"
+    ],
+    [
+     "Sübut üçün yer",
+     "Ad, sənəd nömrəsi, tarix və yerləri qeyd etmək"
+    ],
+    [
+     "Çevik qalmaq",
+     "Sorğu vərəqinin nəzərdə tutmadığı audit izlərini izləmək"
+    ]
+   ],
+   "notes": "Sorğu vərəqi yaddaş köməyidir, ucadan oxunan ssenari deyil. Nəyi yoxlayacağınızı yazın və həqiqətən gördüyünüz üçün yer saxlayın.\n\n\"Son üç icazəni və kim təsdiq edib göstərin\" sübut verir. \"İcazə proseduru varmı?\" yalnız bəli verir."
+  },
+  {
+   "id": "sampling",
+   "layout": "cards",
+   "title": "Seçmə",
+   "cards": [
+    [
+     "Nə üçün",
+     "Hər qeydi yoxlaya bilməzsiniz, buna görə seçmə yoxlayırsınız"
+    ],
+    [
+     "Yaxşı seçin",
+     "Vaxt, növbə, adam və iş növləri üzrə yayın"
+    ],
+    [
+     "Dürüst olun",
+     "Seçmə əminlik yox, etimad verir — elə də bildirin"
+    ],
+    [
+     "Qeyd edin",
+     "Başqaları yoxlaya bilsin deyə nəyin seçildiyini yazın"
+    ]
+   ],
+   "notes": "Çox halı az nümunə ilə qiymətləndirirsiniz, buna görə ədalətli seçin. Sizin üçün hazırlanmış üçünü qəbul etmək əvəzinə qeydləri özünüz seçin.\n\nSeçmə həcmini və necə seçildiyini yazın. \"İcazələrdə qaz testi yoxdur\" yox, \"seçilmiş 10 icazənin 3-də qaz testi yox idi\" deyin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Selecting a sample of records to verify\"><rect x=\"90\" y=\"90\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"165\" y=\"90\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"90\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"315\" y=\"90\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"390\" y=\"90\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"465\" y=\"90\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"90\" y=\"165\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"165\" y=\"165\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"240\" y=\"165\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"315\" y=\"165\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"390\" y=\"165\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"465\" y=\"165\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"240\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"165\" y=\"240\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"240\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"315\" y=\"240\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"390\" y=\"240\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"465\" y=\"240\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"315\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"165\" y=\"315\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"315\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"315\" y=\"315\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"390\" y=\"315\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"465\" y=\"315\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"390\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"165\" y=\"390\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"390\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"315\" y=\"390\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"390\" y=\"390\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"465\" y=\"390\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"90\" y=\"465\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#22B38F\"/><rect x=\"165\" y=\"465\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"240\" y=\"465\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"315\" y=\"465\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"390\" y=\"465\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#C9D3DE\"/><rect x=\"465\" y=\"465\" width=\"58\" height=\"58\" rx=\"10\" fill=\"#22B38F\"/><circle cx=\"440\" cy=\"420\" r=\"70\" fill=\"#F3F6F9\" fill-opacity=\".6\" stroke=\"#0E2F56\" stroke-width=\"16\"/><line x1=\"490.4\" y1=\"470.4\" x2=\"552.0\" y2=\"532.0\" stroke=\"#0E2F56\" stroke-width=\"24\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "safety-prep",
+   "layout": "bullets",
+   "title": "Sahə təhlükəsizliyinə hazırlaşın",
+   "items": [
+    "Sahə təlimatını və tələb olunan təlimi keçin",
+    "Audit planındakı hər sahə üçün tələb olunan FMV geyin",
+    "Proses sahələri və məhdud zonalar üçün müşayiətçi razılaşdırın",
+    "Əməliyyata mane olmayın və avadanlığa toxunmayın",
+    "Qaçılmaz təhlükə görsəniz, auditi dayandırıb bildirin"
+   ],
+   "notes": "Auditor iş sahəsində qonaqdır və təhlükəyə çevrilməməlidir. Fövqəladə siqnalları və qaçış yollarını öyrənin, şərait təhlükəlidirsə dayanın.\n\nAvadanlığı işlətməyin və ona toxunmayın. Operatordan göstərməsini xahiş edin."
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 3",
+   "q": "Audit əhatəsinin müəyyən etməli olduğu üç şeyi adlandırın.",
+   "a": "Auditin əhatə etdiyi proses, sahə və ya fəaliyyətlər və vaxt dövrü (və növbələr).",
+   "notes": "Əhatə sərhədləri müəyyən edir: proses və ya fəaliyyət, yerlər və növbələri ilə dövr.\n\nAydın əhatə iki problemin qarşısını alır: vacib bir şeyin buraxılması və heç kimin hazırlaşmadığı sahələrə girmək."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — Auditin aparılması və sübut toplanması",
+   "num": "04",
+   "notes": "İndi auditin özü: adamlarla görüş, sübut toplama və yaxşı qeydlər. İlk dəqiqələrdə verdiyiniz ton adamların nə qədər açıq danışmasına təsir edir."
+  },
+  {
+   "id": "flow",
+   "layout": "steps",
+   "title": "Audit günü fəaliyyətləri",
+   "steps": [
+    [
+     "Açılış görüşü",
+     "Əhatə, plan, metod, təhlükəsizlik və ünsiyyəti təsdiq etmək"
+    ],
+    [
+     "Sübut toplamaq",
+     "Müsahibə, müşahidə və qeydlərin nəzərdən keçirilməsi"
+    ],
+    [
+     "Qiymətləndirmək",
+     "Tapıntı yaratmaq üçün sübutu meyarla müqayisə etmək"
+    ],
+    [
+     "Yekun görüş",
+     "Tapıntı və yekun rəyi audit olunana təqdim etmək"
+    ]
+   ],
+   "notes": "Açılış görüşü on dəqiqə çəkə bilər: tanışlıq, əhatə, plan, təhlükəsizlik. Sonra sübut toplanıb meyarla müqayisə edilir. Yekun görüşdən əvvəl auditorlar tapıntıları razılaşdırır.\n\nYekun görüş sürpriz gətirməməlidir: vacib boşluqlar tapıldıqca qeyd olunur.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Opening or closing meeting with the auditee\"><rect x=\"120\" y=\"360\" width=\"360\" height=\"40\" rx=\"14\" fill=\"#0E2F56\"/><rect x=\"150\" y=\"400\" width=\"20\" height=\"140\" fill=\"#0E2F56\"/><rect x=\"430\" y=\"400\" width=\"20\" height=\"140\" fill=\"#0E2F56\"/><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(110,540) scale(1.3)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(490,540) scale(1.3)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"200\" y=\"250\" width=\"90\" height=\"110\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"220\" y=\"272\" width=\"49.50000000000001\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"220\" y=\"312\" width=\"50\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"220\" y=\"342\" width=\"20\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"320\" y=\"250\" width=\"90\" height=\"110\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"340\" y=\"272\" width=\"49.50000000000001\" height=\"18\" rx=\"9\" fill=\"#22B38F\"/><rect x=\"340\" y=\"312\" width=\"50\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"340\" y=\"342\" width=\"20\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"210\" y=\"70\" width=\"180\" height=\"120\" rx=\"12\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><path d=\"M240 160 V130 M280 160 V110 M320 160 V140 M360 160 V100\" stroke=\"#22B38F\" stroke-width=\"16\"/></svg>"
+  },
+  {
+   "id": "evidence",
+   "layout": "cards",
+   "title": "Üç sübut mənbəyi",
+   "cards": [
+    [
+     "Müsahibə",
+     "İşi görən adamlardan necə etdiklərini soruşmaq"
+    ],
+    [
+     "Müşahidəyə",
+     "Fəaliyyəti izləmək, iş yeri və avadanlığı yoxlamaq"
+    ],
+    [
+     "Qeydlər",
+     "İcazələr, yoxlama hesabatları, təlim qeydləri, kalibrləmə sertifikatları"
+    ],
+    [
+     "Çarpaz yoxlama",
+     "Adamların dediklərini qeyd və ya müşahidə ilə təsdiq etmək"
+    ]
+   ],
+   "notes": "Hər mənbənin zəif tərəfi var. Adamlar necə olmalı olduğunu təsvir edə bilər. Müşahidə bir anı göstərir. Qeydlər sonradan doldurula bilər.\n\nİki-üç mənbə üst-üstə düşəndə sübut güclüdür. Fərqlənəndə izləməyə dəyər bir şey tapmısınız.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Three sources of audit evidence: interviews, observation and records\"><path d=\"M300 140 L150 420 L450 420 Z\" fill=\"none\" stroke=\"#C9D3DE\" stroke-width=\"10\"/><circle cx=\"300\" cy=\"140\" r=\"92\" fill=\"#0E2F56\"/><circle cx=\"150\" cy=\"420\" r=\"92\" fill=\"#22B38F\"/><circle cx=\"450\" cy=\"420\" r=\"92\" fill=\"#F5A623\"/><circle cx=\"300\" cy=\"125\" r=\"22\" fill=\"#FFFFFF\"/><path d=\"M262 185 q38 -40 76 0\" fill=\"#FFFFFF\"/><ellipse cx=\"150\" cy=\"420\" rx=\"50\" ry=\"30\" fill=\"#FFFFFF\"/><circle cx=\"150\" cy=\"420\" r=\"18\" fill=\"#081B33\"/><rect x=\"420\" y=\"380\" width=\"60\" height=\"80\" rx=\"6\" fill=\"#FFFFFF\"/><path d=\"M432 400 h36 M432 418 h36 M432 436 h24\" stroke=\"#C9D3DE\" stroke-width=\"6\"/></svg>"
+  },
+  {
+   "id": "questions",
+   "layout": "cards",
+   "title": "Yaxşı suallar vermək",
+   "cards": [
+    [
+     "Açıq suallar",
+     "\"Necə edirsiniz…?\", \"Göstərin…\", \"… olanda nə baş verir?\""
+    ],
+    [
+     "Qapalı suallar",
+     "Faktı təsdiq etmək üçün: \"Bu cari reviziyadırmı?\""
+    ],
+    [
+     "Qaçınmaq",
+     "İstiqamətləndirici suallar, jarqon və audit olunanla mübahisə"
+    ],
+    [
+     "Dinləmək",
+     "Adamları danışdırmaq; qeyd etmək; anladığınızı yoxlamaq üçün ümumiləşdirmək"
+    ]
+   ],
+   "notes": "Açıq suallar adamlara izah etməyə imkan verir və çox vaxt nəzərdə tutduğunuzdan artığını açır. Qapalı suallar detalı təsdiq edir.\n\n\"Sertifikatı yoxlayırsınız, elə deyilmi?\" bəli tərəfə itələyir. \"Bu vərəqin düzgün markada olduğunu necə bilirsiniz?\" real təcrübəni göstərir. Sonra gözləyin; sükut dinləmənin hissəsidir."
+  },
+  {
+   "id": "trail",
+   "layout": "bullets",
+   "title": "Audit izini izləmək",
+   "items": [
+    "Real nəticədən başlayın, məs. bağlanmış icazə və ya təhvil verilmiş boru düyünü",
+    "Geriyə izləyin: kim edib, hansı prosedurla, hansı girişlər və qeydlərlə",
+    "Əlaqələri yoxlayın: təlim, kalibrləmə, təsdiqlər, yoxlamalar",
+    "Sübut aparırsa, izi şöbələr arasında izləyin",
+    "Əhatə daxilində qalın; kənar məsələləri proqram rəhbəri üçün qeyd edin"
+   ],
+   "notes": "Bir real əşya götürüb iş boyu geriyə və ya irəli izləyin. Təhvil verilmiş boru düyünü çertyoja, material sertifikatına, qaynaqçının icazəsinə, yoxlama və buraxılışa aparır.\n\nBir iz eyni anda çox tələbi yoxlayır və ötürmələrin harada qırıldığını göstərir."
+  },
+  {
+   "id": "process",
+   "layout": "cards",
+   "title": "Yalnız sənəd yox, proses audit etmək",
+   "cards": [
+    [
+     "Girişlər və çıxışlar",
+     "Nə daxil olur, nə çıxır, kim qəbul edir"
+    ],
+    [
+     "Resurslar",
+     "Adam, səriştə, avadanlıq, mühit"
+    ],
+    [
+     "Tədbirlər",
+     "Prosedurlar, meyarlar, yoxlamalar, təsdiqlər"
+    ],
+    [
+     "Nəticə",
+     "KPI, nəticələr, meyllər və necə istifadə olunduğu"
+    ]
+   ],
+   "notes": "Yalnız sənəd axtarmaq mahiyyəti qaçırır. Prosesin lazım olanı alıb-almadığını, bunu edə bilən adam və avadanlığın olub-olmadığını, nəzarətdə olub nəticə verib-vermədiyini soruşun.\n\nProsedur kağızda mükəmməl ola bilər, proses isə hər həftə gecikir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Auditor interviewing a worker at the place of work\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><g transform=\"translate(190,540) scale(1.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(420,540) scale(1.6)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"20\" y=\"-176\" width=\"14\" height=\"60\" rx=\"7\" fill=\"#F28C28\" transform=\"rotate(20 27 -120)\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"230\" y=\"70\" width=\"150\" height=\"80\" rx=\"20\" fill=\"#0E2F56\"/><path d=\"M260 150 L250 182 L290 150 Z\" fill=\"#0E2F56\"/><circle cx=\"275\" cy=\"110\" r=\"9\" fill=\"#FFFFFF\"/><circle cx=\"305\" cy=\"110\" r=\"9\" fill=\"#FFFFFF\"/><circle cx=\"335\" cy=\"110\" r=\"9\" fill=\"#FFFFFF\"/><rect x=\"120\" y=\"300\" width=\"70\" height=\"90\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"5\"/></svg>"
+  },
+  {
+   "id": "remote",
+   "layout": "cards",
+   "title": "Uzaqdan və hibrid auditlər",
+   "cards": [
+    [
+     "Nə vaxt",
+     "Uzaq sahələr, səyahət məhdudiyyəti və ya sənədi çox proseslər"
+    ],
+    [
+     "Hazırlaşmaq",
+     "Texnologiyanı yoxlayın, fayl paylaşımı və məxfiliyi razılaşdırın"
+    ],
+    [
+     "Yoxlamaq",
+     "Yalnız paylaşılan sənəd yox, iş yerinin canlı videosunu istifadə edin"
+    ],
+    [
+     "Hədlər",
+     "Bəzi fəaliyyətlər yenə sahədə müşahidə tələb edir"
+    ]
+   ],
+   "notes": "Uzaqdan audit səyahətə qənaət edir, qeyd və müsahibələr üçün yaxşı işləyir. Səs-küy, qoxu, səliqə və kameradan kənarda olanlar üçün zəifdir.\n\nFaylların necə paylaşılıb qorunacağını razılaşdırın. Uzaqdan yoxlanıla bilməyəni deyib sahə ziyarəti planlaşdırın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Remote audit by video link\"><rect x=\"80\" y=\"110\" width=\"440\" height=\"290\" rx=\"20\" fill=\"#081B33\"/><rect x=\"100\" y=\"130\" width=\"400\" height=\"250\" rx=\"10\" fill=\"#9AA9B8\"/><rect x=\"230\" y=\"400\" width=\"140\" height=\"30\" fill=\"#0E2F56\"/><rect x=\"170\" y=\"430\" width=\"260\" height=\"20\" rx=\"10\" fill=\"#0E2F56\"/><g transform=\"translate(300,380) scale(1.05)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><circle cx=\"470\" cy=\"160\" r=\"12\" fill=\"#D64545\"/></svg>"
+  },
+  {
+   "id": "notes",
+   "layout": "bullets",
+   "title": "Tapdığınızı qeyd edin",
+   "items": [
+    "Fakt yazın: kim, nə, harada, nə vaxt, sənəd nömrələri",
+    "Problemlərlə yanaşı yaxşı təcrübəni də qeyd edin",
+    "Sübutu rəyinizdən ayırın",
+    "Tapıntıları yalnız sonda yox, audit zamanı audit olunanla təsdiq edin",
+    "Qeydləri məxfi və təhlükəsiz saxlayın"
+   ],
+   "notes": "Qeydlər yaddaşınız və sübutunuzdur. Əşya nömrəsi, sənəd reviziyası, yer, vaxt və rolları yazın.\n\nGördüyünüzü nə demək olduğunu düşündüyünüzdən ayrı saxlayın. \"3-cü bölmədə balon zəncirsizdir, 10:15\" sübutdur; \"səhlənkar saxlama\" rəydir."
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 4",
+   "q": "Operator deyir ki, girişdən əvvəl qaz testi həmişə aparılır. Bunu audit sübutuna necə çevirirsiniz?",
+   "a": "Yoxlayın — tamamlanmış icazələri və qaz testi qeydlərini yoxlayın və ya testi müşahidə edin.",
+   "notes": "Bəyanat başlanğıc nöqtəsidir. Müəyyən həftənin icazələrini istəyin, qeyd olunan nəticə, vaxt və cihazı yoxlayın və ya testə baxın.\n\nQeydlər deyilənlə üst-üstə düşürsə uyğunluqdur, düşmürsə tapıntınız var."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Tapıntılar, uyğunsuzluqlar və hesabat",
+   "num": "05",
+   "notes": "Sübut indi tapıntıya, tapıntı isə adamların hərəkət edə biləcəyi hesabata çevrilir. Aydın yazı yaxşı yoxlama qədər vacibdir."
+  },
+  {
+   "id": "finding-types",
+   "layout": "cards",
+   "title": "Audit tapıntılarının növləri",
+   "cards": [
+    [
+     "Uyğunluq",
+     "Sübut tələbin yerinə yetirildiyini göstərir"
+    ],
+    [
+     "Uyğunsuzluq",
+     "Sübut tələbin yerinə yetirilmədiyini göstərir"
+    ],
+    [
+     "Yaxşılaşdırma imkanı",
+     "Tələb yerinə yetirilib, amma daha yaxşı edilə bilər"
+    ],
+    [
+     "Yaxşı təcrübə",
+     "Başqa sahələrlə paylaşmağa dəyən bir şey"
+    ]
+   ],
+   "notes": "Hər tapıntı pis deyil. Uyğunluq və yaxşı təcrübəni qeyd etməyə dəyər: nəyi saxlamağı göstərir.\n\n\"Uyğunsuzluq\"u yalnız tələb yerinə yetirilməyəndə işlədin. Tələb yerinə yetirilib amma yaxşılaşdırıla bilərsə, yaxşılaşdırma imkanı deyin və zorla qəbul etdirməyin."
+  },
+  {
+   "id": "write-nc",
+   "layout": "steps",
+   "title": "Uyğunsuzluq ifadəsinin yazılması",
+   "steps": [
+    [
+     "Tələb",
+     "Yerinə yetirilməyən bənd, prosedur və ya hüquqi tələbi göstərin"
+    ],
+    [
+     "Sübut",
+     "Obyektiv sübutu göstərin: nə, harada, sənəd nömrələri, tarixlər"
+    ],
+    [
+     "İfadə",
+     "Nəyin yerinə yetirilmədiyini aydın deyin — günahlandırma və həll yox"
+    ],
+    [
+     "Razılaşmaq",
+     "Faktları audit olunanla təsdiq edin"
+    ]
+   ],
+   "notes": "Yaxşı ifadə orada olmayan oxucuya anlayıb hərəkət etməyə imkan verir. Tələbi adlandırın, faktları verin, boşluğu göstərin.\n\nAd və günahdan çəkinin, həll diktə etməyin: səbəbi və tədbiri tapmaq proses sahibinin işidir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Audit report with requirement, evidence and finding\"><rect x=\"130\" y=\"70\" width=\"340\" height=\"440\" rx=\"14\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"150\" y=\"92\" width=\"187.00000000000003\" height=\"18\" rx=\"9\" fill=\"#0E2F56\"/><rect x=\"150\" y=\"132\" width=\"300\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"162\" width=\"270\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"192\" width=\"240\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"222\" width=\"300\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"252\" width=\"270\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"282\" width=\"240\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"312\" width=\"300\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"342\" width=\"270\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"372\" width=\"240\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"402\" width=\"300\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/><rect x=\"150\" y=\"160\" width=\"300\" height=\"70\" rx=\"10\" fill=\"#D64545\" opacity=\".18\"/><rect x=\"160\" y=\"182\" width=\"10\" height=\"26\" fill=\"#D64545\"/><rect x=\"150\" y=\"250\" width=\"300\" height=\"70\" rx=\"10\" fill=\"#F5A623\" opacity=\".22\"/><rect x=\"160\" y=\"272\" width=\"10\" height=\"26\" fill=\"#F5A623\"/><rect x=\"150\" y=\"340\" width=\"300\" height=\"70\" rx=\"10\" fill=\"#22B38F\" opacity=\".22\"/><rect x=\"160\" y=\"362\" width=\"10\" height=\"26\" fill=\"#22B38F\"/></svg>"
+  },
+  {
+   "id": "nc-example",
+   "layout": "table",
+   "title": "Uyğunsuzluq nümunəsi",
+   "head": [
+    "Element",
+    "Nümunə"
+   ],
+   "rows": [
+    [
+     "Tələb",
+     "QP-07 §5.2 proseduru: cihazlar istifadədən əvvəl kalibrlənir"
+    ],
+    [
+     "Sübut",
+     "2-ci sınaq bölməsində istifadədə PG-114 manometri"
+    ],
+    [
+     "",
+     "Kalibrləmə etiketinin vaxtı keçib; cari sertifikat tapılmadı"
+    ],
+    [
+     "İfadə",
+     "Ölçmə cihazı etibarlı kalibrləmə olmadan istifadə edilir"
+    ],
+    [
+     "Bənd",
+     "ISO 9001 7.1.5 Monitorinq və ölçmə resursları"
+    ]
+   ],
+   "notes": "Üç hissəni izləyin. Prosedur qaydanı qoyur. Sübut hansı cihazın, harada və nəyin səhv olduğunu dəqiq göstərir. İfadə nəyin yerinə yetirilmədiyini deyir.\n\nHər kəs 2-ci bölməyə gedib yoxlaya bilər. Yaxşı sübutun sınağı budur."
+  },
+  {
+   "id": "grading",
+   "layout": "cards",
+   "title": "Böyük və kiçik uyğunsuzluqlar",
+   "cards": [
+    [
+     "Böyük",
+     "İdarəetmə sisteminin nəzərdə tutulan nəticəyə nail olmaq qabiliyyətinə təsir edir"
+    ],
+    [
+     "Kiçik",
+     "Bu qabiliyyətə təsir etmir"
+    ],
+    [
+     "Sistemli",
+     "Eyni tələb üzrə bir neçə kiçik uyğunsuzluq sistem çatışmazlığı göstərə bilər — böyük sayılır"
+    ],
+    [
+     "Daxili istifadə",
+     "Öz prosedurunuzun dərəcələndirməsindən istifadə edin; çox təşkilat bu terminlərdən istifadə edir"
+    ]
+   ],
+   "notes": "Dərəcəni qıcıqlanmaya görə yox, təsirə görə verin. Bir buraxılmış imza adətən kiçikdir. Ümumiyyətlə olmayan nəzarət və ya məhsul və ya adamlara ciddi təsir riski böyükdür.\n\nBir neçə oxşar kiçik boşluq nəzarətin ümumiyyətlə işləmədiyini göstərə bilər. Təşkilatınızın tərifindən istifadə edin."
+  },
+  {
+   "id": "closing",
+   "layout": "cards",
+   "title": "Yekun görüş",
+   "cards": [
+    [
+     "Təqdim edin",
+     "Tapıntı və nəticələri audit olunanın başa düşəcəyi şəkildə"
+    ],
+    [
+     "İzah edin",
+     "Seçmə hədləri: audit seçməyə əsaslanır"
+    ],
+    [
+     "Müzakirə edin",
+     "Fikir ayrılığını həll edin; qalanları qeyd edin"
+    ],
+    [
+     "Növbəti addımları razılaşdırın",
+     "Düzəliş və düzəldici tədbirin müddətləri"
+    ]
+   ],
+   "notes": "Tapıntıları sakit, sübutu ilə təqdim edin. Məqsəd adamların nəyin diqqət tələb etdiyini anlayıb qəbul etməsidir.\n\nKimsə yeni sübut göstərsə, baxın. Yenə razı deyilsinizsə, hər iki fikri qeyd edin. Kimin nə vaxta cavab verəcəyini razılaşdırın."
+  },
+  {
+   "id": "report",
+   "layout": "cards",
+   "title": "Audit hesabatı",
+   "cards": [
+    [
+     "Əsaslar",
+     "Məqsəd, əhatə, meyar, tarix, audit olunan və komanda"
+    ],
+    [
+     "Tapıntılar",
+     "Uyğunsuzluq, imkan və yaxşı təcrübələr sübutla"
+    ],
+    [
+     "Yekun rəy",
+     "Meyarların nə dərəcədə yerinə yetirildiyi və sistemin effektivliyi"
+    ],
+    [
+     "Paylanma",
+     "Müvafiq rəhbərliyə vaxtında göndərilir, sənədləşdirilmiş məlumat kimi saxlanılır"
+    ]
+   ],
+   "notes": "Hesabat hamı söhbəti unudandan sonra qalandır. Nəyin, nəyə qarşı, kim tərəfindən audit edildiyini, nə tapıldığını və mənasını deyir.\n\nYekun rəyi sadə sözlərlə verin, məs. proses effektivdirmi, və hesabatı hərəkət etməli olanlara göndərin."
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 5",
+   "q": "Uyğunsuzluq ifadəsi hansı üç elementi ehtiva etməlidir?",
+   "a": "Tələb, obyektiv sübut və nəyin yerinə yetirilmədiyinin aydın ifadəsi.",
+   "notes": "Tələb, sübut, boşluq. Biri çatışmazsa, tapıntı mübahisəli və ya səhv başa düşülə bilər.\n\nBu gün gördüyünüz bir şeylə məşq edin."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — İzləmə, yaxşılaşdırma və auditorun səriştəsi",
+   "num": "06",
+   "notes": "Audit yalnız bir şey dəyişəndə faydalıdır. Bu hissə izləməni, nəticələrin istifadəsini və yaxşı auditor və audit olunanı əhatə edir."
+  },
+  {
+   "id": "followup",
+   "layout": "steps",
+   "title": "Tapıntıdan bağlanmaya",
+   "steps": [
+    [
+     "Düzəliş",
+     "Tapılan problemi düzəldin: cihazı kalibrləyin, təsirlənən əşyaları karantinə alın"
+    ],
+    [
+     "Kök səbəb",
+     "Strukturlaşdırılmış metodla niyə baş verdiyini tapın"
+    ],
+    [
+     "Düzəldici tədbir",
+     "Təkrarlanmasın deyə səbəbi aradan qaldırın (ISO 9001 10.2)"
+    ],
+    [
+     "Yoxlamaq",
+     "Bağlamazdan əvvəl tədbirlərin görüldüyünü və effektiv olduğunu yoxlayın"
+    ]
+   ],
+   "notes": "Düzəliş qarşınızdakı halla məşğul olur. Səbəb təhlili niyə mümkün olduğunu soruşur. Düzəldici tədbir onu dəyişir. Sonra kimsə işlədiyini yoxlayır.\n\n\"Cihaz kalibrləndi\" deyə bağlamaq növbəti cihazın vaxtının xəbərsiz keçməsinə yol açır. Müddətlərin necə izləndiyini soruşun.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Audit, correct, verify and improve cycle\"><path d=\"M326 112 A190 190 0 0 1 488 274\" stroke=\"#0E2F56\" stroke-width=\"44\" fill=\"none\"/><circle cx=\"490\" cy=\"287\" r=\"26\" fill=\"#0E2F56\"/><path d=\"M488 326 A190 190 0 0 1 326 488\" stroke=\"#22B38F\" stroke-width=\"44\" fill=\"none\"/><circle cx=\"313\" cy=\"490\" r=\"26\" fill=\"#22B38F\"/><path d=\"M274 488 A190 190 0 0 1 112 326\" stroke=\"#F5A623\" stroke-width=\"44\" fill=\"none\"/><circle cx=\"110\" cy=\"313\" r=\"26\" fill=\"#F5A623\"/><path d=\"M112 274 A190 190 0 0 1 274 112\" stroke=\"#9AA9B8\" stroke-width=\"44\" fill=\"none\"/><circle cx=\"287\" cy=\"110\" r=\"26\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"300\" r=\"90\" fill=\"#F3F6F9\"/><path d=\"M262 300 l26 26 l52 -60\" stroke=\"#22B38F\" stroke-width=\"16\" fill=\"none\" stroke-linecap=\"round\"/></svg>"
+  },
+  {
+   "id": "mgmt-review",
+   "layout": "cards",
+   "title": "Audit nəticələrinin istifadəsi",
+   "cards": [
+    [
+     "Rəhbərlik tərəfindən təhlildə",
+     "Audit nəticələri rəhbərlik təhlilinin girişidir (bənd 9.3)"
+    ],
+    [
+     "Meyllər",
+     "Sahələr və auditlər üzrə təkrarlanan tapıntıları axtarın"
+    ],
+    [
+     "Proqram",
+     "Nəticələrə görə audit tezliyi və fokusunu tənzimləyin"
+    ],
+    [
+     "Tanınma",
+     "Yaxşı təcrübəni paylaşın, yaxşı işləyən komandaları qeyd edin"
+    ]
+   ],
+   "notes": "Bir audit bir anı, bir neçəsi nümunəni göstərir. Üç sahədə eyni boşluq üç səhlənkar komandaya yox, sistemə işarədir.\n\nRəhbərlik bundan resurs və prioritet qərarı üçün istifadə edir. Sonra proqram tənzimlənir."
+  },
+  {
+   "id": "competence",
+   "layout": "cards",
+   "title": "Auditorun səriştəsi (ISO 19011 bənd 7)",
+   "cards": [
+    [
+     "Biliklər",
+     "Audit prinsipləri və metodları, standart, təşkilatın prosesləri"
+    ],
+    [
+     "Texniki",
+     "Audit olunan iş barədə kifayət qədər bilik, məs. qaynaq, qaldırma, icazələr"
+    ],
+    [
+     "Davranış",
+     "Etik, açıq fikirli, diplomatik, müşahidəçi, qətiyyətli, mədəniyyətə həssas"
+    ],
+    [
+     "Qiymətləndirmə",
+     "Səriştə auditlər və təlim vasitəsilə qiymətləndirilir və saxlanılır"
+    ]
+   ],
+   "notes": "Auditora audit metodu, işin anlayışı və düzgün davranış lazımdır. Dinləyə bilmirsinizsə, standartı əzbər bilmək kömək etməz.\n\nSəriştə praktika ilə artır: təlim, təcrübəli həmkarla birgə auditlər və rəy."
+  },
+  {
+   "id": "auditee",
+   "layout": "bullets",
+   "title": "Yaxşı audit olunan olmaq",
+   "items": [
+    "Açıq olun — audit sistemin işləməsinə kömək üçündür",
+    "Verilən suala cavab verin; qeydləri yalnız təsvir etməyin, göstərin",
+    "Təxmin etmək əvəzinə \"bilmirəm, amma öyrənərəm\" deyin",
+    "Tapıntı aydın deyilsə izahat istəyin",
+    "Tapıntıları günahlandırma yox, yaxşılaşdırma üçün məlumat sayın"
+   ],
+   "notes": "Gec-tez siz də stolun o biri tərəfində olacaqsınız. Dürüst və qısa cavab verib sübutu göstərin.\n\nProblemi gizlətmək onu aradan qaldırmır. İndi tapılan boşluq düzəltmək üçün kömək almaq fürsətidir."
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Biliyin yoxlanması — Hissə 6",
+   "q": "Daxili auditdən irəli gələn düzəldici tədbir nə vaxt bağlana bilər?",
+   "a": "Tədbir görüldükdə və səbəbi aradan qaldırmaqda effektivliyi yoxlandıqda.",
+   "notes": "\"Edildi\" \"effektiv\" demək deyil. Bağlamaq üçün səbəbin aradan qaldırıldığına sübut lazımdır, məs. müvafiq dövrdə təkrar olmaması və ya yeni seçmənin uyğun olması."
+  },
+  {
+   "id": "deep-1",
+   "title": "Auditi dəyərli edən nədir",
+   "notes": "Bu slayd dəyəri ümumiləşdirir. Yaxşı audit real təcrübəni yoxlayır, adamlara ədalətli davranır və sistemdə zəiflik axtarır.\n\nAuditiniz yalnız çatışmayan imzaları toplayırsa, niyə çatışmadığını və addımın məqsədi olub-olmadığını soruşun.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Təcrübəni yoxlayır",
+     "Prosedurlar niyyəti, müşahidə və qeydlər isə baş verəni göstərir."
+    ],
+    [
+     "Ədalətlidir",
+     "Meyarlar əvvəlcədən bəllidir, tapıntılar sübuta əsaslanır."
+    ],
+    [
+     "Sistemləri tapır",
+     "Bir çatışmayan qeyd zəif prosesi göstərəndə vacibdir."
+    ],
+    [
+     "Hərəkətə aparır",
+     "Heç nəyi dəyişməyən hesabat nəzarət yox, xərcdir."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: təlim qeydləri (şərti)",
+   "notes": "Faktlar dəqiqdir: seçilmiş səkkizdən üçü. Onları bütün qaynaqçılara yaymayın.\n\nLazımsa daha çox istəyin və iş bölünəndə icazələrin necə yoxlandığını öyrənin. Bu sual adətən səbəbə aparır.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Seçilmiş 8 qaynaqçıdan 3-nün faylında cari icazə yoxdur"
+    ],
+    [
+     "Tələb",
+     "Prosedur istehsalat qaynağından əvvəl icazə tələb edir"
+    ],
+    [
+     "Tapıntı",
+     "Faktları, tələbi və seçməni göstərin"
+    ],
+    [
+     "İzləyin",
+     "Bu qaynaqçıların nə istehsal etdiyini yoxlayın"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: mehriban audit olunan (şərti)",
+   "notes": "Danışqan audit olunan çox vaxt sadəcə işi ilə fəxr edir. Nəzakətli olun, amma vaxtı unutmayın.\n\n\"Bu faydalıdır. Keçən həftədən bir nümunə göstərə bilərsiniz?\" söhbəti sübuta yönəldir.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Menecer qeyd göstərmədən 30 dəqiqə izah edir"
+    ],
+    [
+     "Risk",
+     "Sübutsuz vaxt bitir"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Nəzakətlə nümunə görmək istəyib seçmə aparın"
+    ],
+    [
+     "Dərs",
+     "Dinləyin, sonra yoxlayın"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: uyğunsuzluq hesabatı",
+   "notes": "Doldurulmuş forma aydın tapıntıya nə qədər az mətn lazım olduğunu göstərir. Tədbir başlasın deyə dərəcə və sahib daxildir.\n\nSəbəb və tədbiri sonra proses sahibi əlavə edir.",
+   "layout": "table",
+   "head": [
+    "Sahə",
+    "Qeyd"
+   ],
+   "rows": [
+    [
+     "Tələb",
+     "QP-07 bənd 5.2, istifadədən əvvəl kalibrləmə"
+    ],
+    [
+     "Sübut",
+     "2-ci bölmədə PG-114 cihazı, etiketin vaxtı keçib"
+    ],
+    [
+     "İfadə",
+     "Avadanlıq kalibrləmə tarixindən sonra istifadə olunur"
+    ],
+    [
+     "Dərəcə və sahib",
+     "Kiçik; emalatxana rəhbəri"
+    ],
+    [
+     "Tədbir müddəti",
+     "Razılaşdırılmış müddətdə səbəb və plan"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "ISO 19011 auditin təlimatıdır; idarəetmə standartı meyarı verir; ISO 9000 sözləri izah edir; ISO/IEC 17021-1 sertifikatlaşdırma orqanlarına aiddir.\n\nBu nəşrlər müəlliflik hüququ ilə qorunur, ISO və ya milli orqanınızdan alınır.",
+   "layout": "bullets",
+   "items": [
+    "ISO 19011, Guidelines for auditing management systems",
+    "ISO 9001:2026, bənd 9.2 Daxili audit",
+    "ISO 9000:2026, Əsaslar və lüğət",
+    "ISO/IEC 17021-1:2015, sertifikatlaşdırma orqanı terminləri üçün"
+   ]
+  },
+  {
+   "id": "deep-6",
+   "title": "Qabaqcıl praktika",
+   "notes": "Növbəti slaydlar sizi düzgün auditdən faydalı auditə aparır. Bunlar növbəti auditinizdə istifadə edə biləcəyiniz alətlərdir.",
+   "layout": "statement",
+   "sub": "Düzgün auditdən faydalı auditə: hazırlıq, müsahibə, sübut və izləmə dərindən."
+  },
+  {
+   "id": "deep-7",
+   "title": "Prosesin şəkli ilə hazırlaşın",
+   "notes": "Ziyarətdən əvvəl prosesi bir səhifədə cızın: onu nə başladır, nə çıxır, onu nə idarə etməli və uğursuzluq harada zərər verər.\n\nEskiz sorğu vərəqiniz olur və əvvəlcə hara getməyi göstərir.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Giriş",
+     "Prosesi nə başladır və kim göndərir?"
+    ],
+    [
+     "Nəticə",
+     "Ondan nə çıxır və kim ondan asılıdır?"
+    ],
+    [
+     "Tədbirlər",
+     "Hansı meyar, yoxlama və qeydlər olmalıdır?"
+    ],
+    [
+     "Risk",
+     "Uğursuzluq müştəriyə və ya adamlara harada ən çox zərər verər?"
+    ]
+   ]
+  },
+  {
+   "id": "deep-8",
+   "title": "İşlənmiş nümunə: satınalma üçün audit izi",
+   "notes": "Satınalma aydın izdir: ehtiyac, sifariş, qəbul, istifadə. Hər addımda görməyə və müqayisə etməyə bir şey var.\n\nGeniş yayılmış boşluq sifarişlə qəbul arasındadır: mal sifarişə yox, çatdırılma qaiməsinə görə qəbul edilir.",
+   "layout": "table",
+   "head": [
+    "Mərhələ",
+    "Görmək istəyin",
+    "Nə ilə müqayisə edin"
+   ],
+   "rows": [
+    [
+     "Ehtiyac",
+     "Tələbli sorğu",
+     "Təchizatçıya sifariş"
+    ],
+    [
+     "Sifariş",
+     "Təsdiqlənmiş təchizatçı statusu",
+     "Qiymətləndirmə qeydi"
+    ],
+    [
+     "Qəbul",
+     "Yoxlama nəticəsi",
+     "Sifariş tələbi"
+    ],
+    [
+     "İstifadəsi",
+     "İşdə identifikasiya",
+     "Qəbul qeydi"
+    ]
+   ]
+  },
+  {
+   "id": "deep-9",
+   "title": "Müsahibə zamanı dinləmək",
+   "notes": "Adamlar çox vaxt həyəcanlanır. Prosesə baxdığınızı izah edin. Bir şeyi soruşun və anladığınızı yoxlamaq üçün cavabı təkrarlayın.\n\nTəşəkkür edin. Növbəti auditor eyni adamla görüşəcək.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Əvvəlcə izah edin",
+     "Niyə gəldiyinizi və adamın yox, prosesin audit olunduğunu deyin."
+    ],
+    [
+     "Bir sual",
+     "Bir-bir soruşun və gözləyin."
+    ],
+    [
+     "Təkrarlayın",
+     "\"Deməli, yoxlama buraxılışdan əvvəl edilir, elədirmi?\""
+    ],
+    [
+     "Təşəkkür edin",
+     "Boşluq tapsanız belə nəzakətlə bitirin."
+    ]
+   ]
+  },
+  {
+   "id": "deep-10",
+   "title": "Seçmənin seçilməsi",
+   "notes": "Seçmə üsulunuz nə tapa biləcəyinizi müəyyən edir. Yalnız keçən həftənin gündüz növbəsinə baxsanız, gecə və ya dəyişiklikdən əvvəlki problemlər gizli qalır.",
+   "layout": "table",
+   "head": [
+    "Vəziyyət",
+    "Seçmə ideyası",
+    "Nə üçün"
+   ],
+   "rows": [
+    [
+     "Çoxlu oxşar qeyd",
+     "Dövr üzrə təsadüfi seçim",
+     "Əl ilə seçilmiş nümunələrdən qaçır"
+    ],
+    [
+     "Bir neçə növbə",
+     "Gecə və həftə sonu daxil",
+     "Təcrübə fərqlənir"
+    ],
+    [
+     "Son dəyişiklik",
+     "Əvvəl və sonra",
+     "Dəyişikliyin idarə olunduğunu göstərir"
+    ],
+    [
+     "Keçmiş problem",
+     "Eyni sahəni hədəfləyin",
+     "Düzəldici tədbiri sınayır"
+    ]
+   ]
+  },
+  {
+   "id": "deep-11",
+   "title": "Sübutun sınanması",
+   "notes": "Tapıntı yazmazdan əvvəl onu sınayın. Təsdiq olunubmu, düzgün dövrdənmi, konkret əşyaya izlənirmi və qiymət sözlərindən azaddırmı?\n\nBəli deyə bilmirsinizsə, geri dönüb bir daha baxın.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Yoxlamaq",
+     "Cavabı qeyd və ya müşahidə ilə yoxlayın."
+    ],
+    [
+     "Tarixləyin",
+     "Sübut audit olunan dövrə aid olmalıdır."
+    ],
+    [
+     "İşarələmək",
+     "İş, əşya, avadanlıq və ya sənəd nömrəsini qeyd edin."
+    ],
+    [
+     "Neytral qalın",
+     "Düşündüyünüzdən əvvəl gördüyünüzü yazın."
+    ]
+   ]
+  },
+  {
+   "id": "deep-12",
+   "title": "Tapşırıq: tapıntı yoxsa müşahidə? (şərti)",
+   "notes": "Qərar üçün soruşun: hansı tələb və yerinə yetirilibmi? Buraxılmış baxış tələbi pozur. Yöndəmsiz forma heç nəyi pozmur. İstifadədəki köhnəlmiş çertyoj sənəd nəzarətini pozur.\n\nƏmin deyilsinizsə, adətən tələb hələ sizə aydın deyil. Yenidən oxuyun.",
+   "layout": "table",
+   "head": [
+    "Sübut",
+    "Ən yaxşı qiymət",
+    "Səbəb"
+   ],
+   "rows": [
+    [
+     "Tələb olunan baxış 6 ay aparılmayıb",
+     "Uyğunsuzluq",
+     "Tələb yerinə yetirilməyib"
+    ],
+    [
+     "Forma yöndəmsizdir, amma düzgün istifadə olunur",
+     "İmkan",
+     "Heç nə pozulmur"
+    ],
+    [
+     "Bir iş yerində köhnə versiya",
+     "Uyğunsuzluq",
+     "Səhv məlumat istifadədədir"
+    ],
+    [
+     "Bir adam əmin deyil, qeydlər düzgündür",
+     "Müşahidəyə",
+     "İzləyin, sübut məhduddur"
+    ]
+   ]
+  },
+  {
+   "id": "deep-13",
+   "title": "Hesabatın qurulması",
+   "notes": "Hesabatı rəhbərə lazım olan cavabla başlayın: proses lazım olanı edirmi? Sonra detalları verin.\n\nZiyarət edilməyən sahə kimi hədləri açıq göstərin.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Xülasə",
+     "Prosesin etməli olduğunu edib-etmədiyini deyin."
+    ],
+    [
+     "Tapıntılar",
+     "Hər biri üçün tələb, sübut və boşluq."
+    ],
+    [
+     "Güclü tərəflər",
+     "Kopyalanmağa dəyən yaxşı təcrübəni adlandırın."
+    ],
+    [
+     "Hədlər",
+     "Nəyin əhatə olunmadığını və niyə deyin."
+    ]
+   ]
+  },
+  {
+   "id": "deep-14",
+   "title": "Tapıntıdan bağlanmaya",
+   "notes": "Hər mərhələnin sahibi var. Auditor tədbiri özü görmür, amma səbəbə uyğunluğunu və işlədiyini yoxlayır.\n\nProblem qayıdırsa, təhlili yenidən açın; səbəb yəqin real səbəb deyildi.",
+   "layout": "table",
+   "head": [
+    "Mərhələ",
+    "Sahib",
+    "Auditor yoxlayır"
+   ],
+   "rows": [
+    [
+     "Düzəliş",
+     "Proses sahibi",
+     "Təcili problem aradan qaldırılıb"
+    ],
+    [
+     "Səbəb təhlili",
+     "Proses sahibi",
+     "Səbəb sübutu izah edir"
+    ],
+    [
+     "Düzəldici tədbir",
+     "Təyin edilmiş şəxs",
+     "Tədbir səbəbə uyğundur"
+    ],
+    [
+     "Effektivlik",
+     "Auditor və ya menecer",
+     "Razılaşdırılmış dövrdə təkrar yoxdur"
+    ]
+   ]
+  },
+  {
+   "id": "deep-15",
+   "title": "Auditor kimi inkişaf",
+   "notes": "Audit sənətdir. Hər auditdən sonra kiçik düşüncələr suallarınızı tez yaxşılaşdırır.\n\nQiymətləndirməzdən əvvəl prosesi izləyin; işə hörmət adamları izah etməyə həvəsləndirir.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Düşünün",
+     "Hər auditdən sonra işləyən bir sual və işləməyən birini qeyd edin."
+    ],
+    [
+     "Cütləşin",
+     "Daha təcrübəli həmkarla audit aparın."
+    ],
+    [
+     "Prosesi öyrənin",
+     "Qiymətləndirməzdən əvvəl proseduru oxuyun və işi izləyin."
+    ],
+    [
+     "Rəy istəyin",
+     "Audit olunanlar auditin ədalətli və faydalı olub-olmadığını deyə bilər."
+    ]
+   ]
+  },
+  {
+   "id": "rules",
+   "layout": "rules",
+   "title": "Daxili auditorlar üçün əsas qaydalar",
+   "items": [
+    "Auditdən əvvəl meyarları bilin",
+    "Heç vaxt öz işinizi audit etməyin",
+    "Sahə təhlükəsizlik qaydalarına əməl edib düzgün FMV geyin",
+    "Hər tapıntını yoxlana bilən sübuta əsaslandırın",
+    "Açıq suallar verin və dinləyin",
+    "Rəy yox, fakt yazın",
+    "Hər kəsin anlayacağı tapıntı yazın",
+    "Yaxşı təcrübə daxil doğru bildirin",
+    "Tədbirlər effektivliyi yoxlanana qədər izləyin"
+   ],
+   "notes": "Bu qaydalar bir karta sığır. Növbəti auditdən əvvəl oxuyun.\n\nİlk ikisi bütün işin mənasını qoruyur: meyarı bilin və öz işinizi audit etməyin."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Rəy yox, sübut",
+   "sub": "Yaxşı daxili audit təsdiqlənmiş sübutu aydın meyarlarla müqayisə edir və problemlər müştəriyə, işçilərə və ya ətraf mühitə çatmazdan əvvəl təşkilatın yaxşılaşmasına kömək edir.",
+   "notes": "Auditin mahiyyəti təsdiqlənmiş faktları aydın meyarlarla ədalətli və nəzakətli müqayisə etməkdir.\n\nBelə aparılan audit problemləri hələ düzəltmək ucuz ikən tapmağa kömək edir."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Yekun imtahan",
+   "items": [
+    "Kursun sual bankından təsadüfi seçilmiş 20 sual",
+    "Test: hər sualda bir düzgün cavab",
+    "30 dəqiqə; keçid balı 80% (20-dən 16)",
+    "İki cəhd; ikinci cəhddən əvvəl kursu təkrar edin",
+    "Uğur qazanan namizədlər nömrələnmiş bitirmə sertifikatı alır"
+   ],
+   "notes": "Başlamazdan əvvəl şərtləri oxuyun. 30 dəqiqəniz və iki cəhdiniz var, sakit vaxt seçin.\n\nMövzudan əmin deyilsinizsə, ilk cəhddən əvvəl ona qayıdın."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik — yaxşılaşdırmaq üçün audit edin",
+   "sub": "20 suallıq yekun imtahana başlamaq üçün İmtahan bölməsini açın.",
+   "notes": "Hazır olduqda \"İmtahan\" bölməsini açın."
+  }
+ ]
+}
