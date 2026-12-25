@@ -7,9 +7,9 @@ export const neutral = text => text.replace(/\bbefore he opened\b/g, "before the
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 export async function getAuditLibrary(env) {
   if (cache) return cache;
-  if (!env.AI_DC_LIBRARY_KEY) return null;
+  if (!env.AI_DC_KEY_V2) return null;
   try {
-    const raw = b64(AUDIT_LIBRARY_ENC), key = await crypto.subtle.importKey("raw", b64(env.AI_DC_LIBRARY_KEY), "AES-GCM", false, ["decrypt"]);
+    const raw = b64(AUDIT_LIBRARY_ENC), key = await crypto.subtle.importKey("raw", b64(env.AI_DC_KEY_V2), "AES-GCM", false, ["decrypt"]);
     return cache = JSON.parse(neutral(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: raw.slice(0, 12) }, key, raw.slice(12)))));
   } catch (e) { console.error("audit library decrypt failed", String(e).slice(0, 200)); return null; }
 }

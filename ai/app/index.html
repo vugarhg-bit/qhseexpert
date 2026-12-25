@@ -182,7 +182,7 @@ import { initReviewForm, collectReview, refreshReview, renderReview, buildReview
 import { buildDocx, buildPdf, methodClientRows, rebalanceEqualColumns } from "./export-layout.js?v=8";
 import { initReport } from "./report.js?v=1";
 import { initLibrary, initWorkSearch, restoreWork, restoreRegister, restoreAudit, restoreTalk } from "./form-tools.js?v=5";
-import { initToolboxForm, collectToolbox, renderToolbox, buildToolboxDocx, buildToolboxPdf } from "./toolbox.js?v=8";
+import { initToolboxForm, collectToolbox, renderToolbox, buildToolboxDocx, buildToolboxPdf } from "./toolbox.js?v=9";
 import { initIncidentForm, collectIncident, restoreIncident, buildIncidentDocx, buildIncidentPdf } from "./incident.js?v=1";
 import { initLegalForm, collectLegal, restoreLegal, buildLegalDocx, buildLegalPdf } from "./legal.js?v=3";
 import { initGapForm, collectGap, restoreGap, buildGapDocx, buildGapPdf } from "./gap.js?v=1";
@@ -191,7 +191,7 @@ import { buildTrainingXlsx } from "./training-xlsx.js?v=3";
 import { buildRiskXlsx } from "./risk-xlsx.js?v=2";
 import { buildSmartXlsx } from "./smart-xlsx.js?v=1";
 import { buildLegalXlsx } from "./legal-xlsx.js?v=2";
-import { MS_STAGES, MS_ONLY, MS_DATA } from "./ms-stages.js?v=4";
+import { MS_STAGES, MS_ONLY, MS_DATA } from "./ms-stages.js?v=5";
 const API_BASE="https://qhseexpert-ai-api.vugarhg.workers.dev";
 const $=id=>document.getElementById(id);let supabase=null,authMode="signin",docType="risk_assessment",orgId=null,currentDoc=null,currentContent=null,customTemplate=null,customTemplateBuffer=null,customPdfTemplateBuffer=null,customTemplateId=null,customTemplateAnalysis=null,currentIntake={};
 const fieldNames=["project","task","location","work_steps","people","equipment","conditions","permits","emergency","risk_matrix"];

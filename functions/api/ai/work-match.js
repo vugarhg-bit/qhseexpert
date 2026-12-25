@@ -147,7 +147,9 @@ vessel_installation: "vessel install|install+vessel|column install|equipment ins
 nitrogen_purging: "nitrogen|purging|inerting|purge|азот|продувк|инертизац|azot",
 chemical_cleaning: "chemical clean|pickling|passivat|descal|acid clean|травлен|пассивац|химическ+очистк|химическ+промыв|химпромыв|промывк+кислот|kimyəvi təmizləmə",
 equipment_grouting: "grouting|grout|anchor bolt|анкер|подливк|цементац|ankraj|anker",
-pipeline_repair: "leak repair|pipe repair|repair clamp|composite wrap|pipe leak|pipeline repair|ремонт+труб|хомут|устранен+утечк|утечк|boru+təmir|sızma"
+pipeline_repair: "leak repair|pipe repair|repair clamp|composite wrap|pipe leak|pipeline repair|ремонт+труб|хомут|устранен+утечк|утечк|boru+təmir|sızma",
+air_cooler_maintenance: "fin fan|air cooler|air cooled|aircooler|аво|аппарат воздушн|воздушн+охлажден|hava soyuducu",
+cooling_tower_maintenance: "cooling tower|градирн|soyutma qülləsi|qradirnya"
 };
 const lower = s => String(s || "").toLowerCase().replace(/ё/g, "е").replace(/i̇/g, "i");
 const RULES = Object.fromEntries(Object.entries(K).map(([id, v]) => [id, v.split("|").map(x => x.split("+").map(p => new RegExp((/^[a-z0-9]/.test(p) ? "(?<![a-z])" : "") + lower(p).replace(/\[её\]/g, "е"))))]));

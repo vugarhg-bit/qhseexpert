@@ -1,6 +1,6 @@
 // Toolbox Talk: form, on-screen talk card and Word / PDF export (A4, 1 to 2 pages and the attendance list).
 import { TB_FOCUS, TB_REASON, TB_TODAY, TB_LANG, TB_WORDS } from "./toolbox-core.js?v=2";
-import { TB_TOPICS } from "./toolbox-topics.js?v=6";
+import { TB_TOPICS } from "./toolbox-topics.js?v=7";
 const S = v => v === null || v === undefined ? "" : Array.isArray(v) ? v.map(S).join("\n") : typeof v === "object" ? Object.values(v).map(S).join(" ") : String(v), arr = v => Array.isArray(v) ? v.filter(x => S(x).trim()) : S(v).trim() ? [S(v)] : [];
 const esc = t => S(t).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const words = o => TB_WORDS[o?.talk_language] || TB_WORDS.en;

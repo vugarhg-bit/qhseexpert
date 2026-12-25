@@ -9,19 +9,19 @@ const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 async function load(env) {
   if (cache) return cache;
   // Since December 2026 the file uses the key of the method statement library; the older key is still tried.
-  for (const secret of [env.AI_MS_LIBRARY_KEY, env.AI_LIBRARY_KEY].filter(Boolean)) try {
+  for (const secret of [env.AI_MS_KEY_V2].filter(Boolean)) try {
     const raw = b64(LIBRARY_ENC), key = await crypto.subtle.importKey("raw", b64(secret), "AES-GCM", false, ["decrypt"]);
     cache = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: raw.slice(0, 12) }, key, raw.slice(12))));
     return cache;
-  } catch (e) { if (secret === env.AI_LIBRARY_KEY || !env.AI_LIBRARY_KEY) console.error("library decrypt failed", String(e).slice(0, 200)); }
+  } catch (e) { if (true) console.error("library decrypt failed", String(e).slice(0, 200)); }
   return null;
 }
 // Part 2 (tank erection, pipeline construction, well services) has its own file and uses the key of the method statement library.
 async function loadExtra(env) {
   if (extra) return extra;
-  if (!env.AI_MS_LIBRARY_KEY) return null;
+  if (!env.AI_MS_KEY_V2) return null;
   try {
-    const raw = b64(RA_EXTRA_ENC), key = await crypto.subtle.importKey("raw", b64(env.AI_MS_LIBRARY_KEY), "AES-GCM", false, ["decrypt"]);
+    const raw = b64(RA_EXTRA_ENC), key = await crypto.subtle.importKey("raw", b64(env.AI_MS_KEY_V2), "AES-GCM", false, ["decrypt"]);
     extra = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: raw.slice(0, 12) }, key, raw.slice(12))));
     return extra;
   } catch (e) { console.error("library part 2 decrypt failed", String(e).slice(0, 200)); return null; }
