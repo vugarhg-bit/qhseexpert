@@ -1545,6 +1545,32 @@
    ],
    "a": 2,
    "why": "The value lies in the crew thinking through the job."
+  },
+  {
+   "part": 3,
+   "q": "The crane in last month's JSA is busy, so a pump cover will be lifted by hand. What do you do?",
+   "o": [
+    "Carry on, because the JSA was signed and the job itself has not changed",
+    "Lift it quickly with two people and update the JSA at the end of the week",
+    "Ask the crane operator to sign the existing JSA before you start lifting",
+    "Stop, add the manual lift step and controls, and brief the crew"
+   ],
+   "a": 3,
+   "why": "A changed method needs a changed analysis.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "Painters are about to start on a platform above a welding crew. Neither JSA mentions the other. What is needed?",
+   "o": [
+    "Separate the jobs in time or place and update both analyses",
+    "Give the welders a second copy of their own JSA to read again",
+    "Let both crews continue because each JSA has already been approved",
+    "Ask the painters to work more carefully and keep their voices down"
+   ],
+   "a": 0,
+   "why": "Interaction between jobs must be assessed.",
+   "sit": true
   }
  ]
 }

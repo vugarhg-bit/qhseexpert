@@ -1654,6 +1654,32 @@
    ],
    "a": 3,
    "why": "The repair must meet the same acceptance criteria."
+  },
+  {
+   "part": 3,
+   "q": "Porosity appears in site welds made just after rain. What should be done?",
+   "o": [
+    "Weld over the pores with a second pass to seal them",
+    "Paint the welds so the porosity is not visible",
+    "Remove defects, dry and protect the area, and control consumables",
+    "Accept them because porosity is only a surface mark"
+   ],
+   "a": 2,
+   "why": "Conditions are part of the procedure.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "A very high weld cap is accepted because it \"looks stronger\". What is correct?",
+   "o": [
+    "Accept it, as more weld metal always adds strength",
+    "Reject the whole structure without measuring the cap",
+    "Add one more pass so that the cap looks more even",
+    "Compare it with the acceptance level and dress it if required"
+   ],
+   "a": 3,
+   "why": "Excess reinforcement can raise stress.",
+   "sit": true
   }
  ]
 }

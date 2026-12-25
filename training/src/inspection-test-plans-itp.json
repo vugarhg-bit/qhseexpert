@@ -1752,6 +1752,32 @@
    ],
    "a": 3,
    "why": "Rejection data shows where procedures, training or ITPs need improvement."
+  },
+  {
+   "part": 3,
+   "q": "Pipe is about to be insulated before its pressure test hold point is released. What do you do?",
+   "o": [
+    "Let insulation continue and test the pipe through the covering",
+    "Stop, release the hold point first and add holds to the schedule",
+    "Sign the hold point now and carry out the test when convenient",
+    "Cancel the test because the welds already passed visual checks"
+   ],
+   "a": 1,
+   "why": "Hold points stop work until released.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "An ITP copied from another project cites different codes. What is required?",
+   "o": [
+    "Use it as it is, since the activities look much the same",
+    "Cross out the codes by hand on the printed copy at site",
+    "Revise it against this contract, approve and reissue before work",
+    "Use it for the first week and correct it at completion"
+   ],
+   "a": 2,
+   "why": "An ITP serves one scope.",
+   "sit": true
   }
  ]
 }

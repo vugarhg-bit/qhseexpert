@@ -2,6 +2,7 @@
 """Apply content patches to training/src/*.json and inject slides and exam into the built pages in place.
 q-<lang>.txt:      '# slug' then 'N j new text'  (question N, wrong option j replaced)
 x-<lang>.txt:      '# slug' then 'N j + suffix'  (wrong option j lengthened, after q-<lang>.txt)
+n-<lang>.txt:      '# slug' then 'part | question | right | wrong | wrong | wrong | why'
 s-<lang>.txt:      '# slug' then slide lines (inserted before the key-rules slide)
   K: title | heading::text | ...            cards
   T: title | col;col;col | a;b;c | ...      table
@@ -33,7 +34,8 @@ def main():
     for lang in ('en', 'ru', 'az'):
         Q, S = blocks(f'q-{lang}.txt'), blocks(f's-{lang}.txt')
         for k, v in blocks(f'x-{lang}.txt').items(): Q[k] = Q.get(k, []) + v
-        for slug in sorted(set(Q) | set(S)):
+        N = blocks(f'n-{lang}.txt')
+        for slug in sorted(set(Q) | set(S) | set(N)):
             src = ROOT / 'training' / 'src' / (slug + ('' if lang == 'en' else '.' + lang) + '.json')
             c = json.loads(src.read_text(encoding='utf-8'))
             for line in Q.get(slug, []):
@@ -50,6 +52,13 @@ def main():
                 new = [mk(l, i + 1) for i, l in enumerate(S[slug])]
                 at = next((i for k in ('rules', 'statement', 'end') for i, s in enumerate(c['slides']) if s['layout'] == k), len(c['slides']))
                 c['slides'][at:at] = new
+            if slug in N:          # situational questions: part | question | right | wrong | wrong | wrong | why
+                c['questions'] = [q for q in c['questions'] if not q.get('sit')]
+                for k, line in enumerate(N[slug]):
+                    part, text, right, *wrong, why = [x.strip() for x in line.split(' | ')]
+                    assert len(wrong) == 3, line
+                    a = (len(slug) + k) % 4; o = wrong[:a] + [right] + wrong[a:]
+                    c['questions'].append({'part': int(part), 'q': text, 'o': o, 'a': a, 'why': why, 'sit': True})
             src.write_text(json.dumps(c, ensure_ascii=False, indent=1), encoding='utf-8')
             page = ROOT / 'training' / slug / ('index.html' if lang == 'en' else lang + '/index.html')
             h = page.read_text(encoding='utf-8')

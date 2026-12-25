@@ -1776,6 +1776,32 @@
    ],
    "a": 3,
    "why": "The auditor checks that the issue was considered."
+  },
+  {
+   "part": 3,
+   "q": "A customer changed the coating, but the workshop painted the old one. Which trail explains it best?",
+   "o": [
+    "Visitor log, training budget and the quality policy poster",
+    "Order, change review record, job card and inspection record",
+    "Salary records, job adverts and the company brochure",
+    "Fire drill log, waste records and the car park rules"
+   ],
+   "a": 1,
+   "why": "Follow the change to the point of use.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "A supplier is rated \"A\" despite three late or wrong deliveries. What is the issue?",
+   "o": [
+    "The supplier has too high a rating name and it should be renamed",
+    "The receiving clerk should stop recording late deliveries",
+    "The evaluation does not use actual performance information",
+    "The purchasing team should meet the supplier for lunch"
+   ],
+   "a": 2,
+   "why": "Ratings must rest on evidence.",
+   "sit": true
   }
  ]
 }

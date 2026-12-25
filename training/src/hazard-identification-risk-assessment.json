@@ -1666,6 +1666,32 @@
    ],
    "a": 0,
    "why": "An assessment is useful only if its controls are implemented and understood."
+  },
+  {
+   "part": 3,
+   "q": "A temporary pump is assessed, but its cables now cross a walkway. What should happen?",
+   "o": [
+    "Nothing, because the assessment was written for the pump only",
+    "Include the new trip and electrical hazards and control them",
+    "Put a note in the file to include cables in next year's review",
+    "Ask people to step carefully over the cables until the job ends"
+   ],
+   "a": 1,
+   "why": "Assess what the job creates.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "Every dust line in an assessment says only \"wear mask\". What is the best challenge?",
+   "o": [
+    "Ask for a more expensive mask for every person on the site",
+    "Ask for a signature from each worker confirming mask use",
+    "Ask whether wet methods or extraction can reduce dust at source",
+    "Ask for the word \"mandatory\" to be added after \"wear mask\""
+   ],
+   "a": 2,
+   "why": "PPE is the last layer of control.",
+   "sit": true
   }
  ]
 }

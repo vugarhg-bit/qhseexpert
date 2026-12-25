@@ -1744,6 +1744,32 @@
    ],
    "a": 3,
    "why": "Control supports effective, reliable work."
+  },
+  {
+   "part": 3,
+   "q": "A crew is using a printed checklist from last year. What should be done?",
+   "o": [
+    "Let them finish the month, then hand out the new one",
+    "Add today's date to the old copy so it looks current",
+    "Tell them both versions are acceptable if signed",
+    "Replace the copies and check work done with the old version"
+   ],
+   "a": 3,
+   "why": "Superseded copies must be removed.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "Test results exist only on one person's laptop. What is the best action?",
+   "o": [
+    "Move them to controlled storage with backup and access rights",
+    "Ask that person never to take the laptop out of the office",
+    "Print one page as a sample and delete the rest",
+    "Email them to everyone so there are many copies"
+   ],
+   "a": 0,
+   "why": "Records must be protected and retrievable.",
+   "sit": true
   }
  ]
 }

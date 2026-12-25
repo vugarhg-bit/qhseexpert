@@ -1654,6 +1654,32 @@
    ],
    "a": 3,
    "why": "Positive identification of equipment before opening was a key CSB lesson."
+  },
+  {
+   "part": 3,
+   "q": "A personal monitor alarms while a worker kneels to clear a drain. What should they do?",
+   "o": [
+    "Stand up, wait for the alarm to stop and then carry on kneeling",
+    "Leave at once, move upwind and raise the alarm",
+    "Sniff carefully to confirm whether the gas is really there",
+    "Hold their breath and finish clearing the drain quickly"
+   ],
+   "a": 1,
+   "why": "Treat every alarm as real.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "A colleague collapses near a sample point. You have no breathing apparatus. What do you do?",
+   "o": [
+    "Run in holding your breath and drag the casualty a few metres",
+    "Cover your mouth with a wet cloth and go to the casualty",
+    "Raise the alarm and stay out; leave rescue to equipped, trained people",
+    "Go in quickly to close the sample valve before calling for help"
+   ],
+   "a": 2,
+   "why": "One casualty must not become two.",
+   "sit": true
   }
  ]
 }

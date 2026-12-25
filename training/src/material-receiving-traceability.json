@@ -1707,6 +1707,32 @@
    ],
    "a": 0,
    "why": "Return is a common decision."
+  },
+  {
+   "part": 3,
+   "q": "An unmarked offcut is about to be used for a bracket. What should happen?",
+   "o": [
+    "Use it, since it looks like the plate cut yesterday",
+    "Stamp it with the grade most often bought",
+    "Use it and note \"offcut\" on the drawing",
+    "Do not use it until identified, or use marked stock"
+   ],
+   "a": 3,
+   "why": "Unidentified material is not released.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "Certificates cover two heats but the delivered plates show three. What is correct?",
+   "o": [
+    "Quarantine the unmatched plates and contact the supplier",
+    "Accept all, because most plates are covered",
+    "Write one of the listed heat numbers on the third group",
+    "Issue them to jobs where grade matters less today"
+   ],
+   "a": 0,
+   "why": "Every heat needs its certificate.",
+   "sit": true
   }
  ]
 }

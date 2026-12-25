@@ -1669,6 +1669,32 @@
    ],
    "a": 0,
    "why": "Verification on reference foils or standards before use follows manufacturer guidance."
+  },
+  {
+   "part": 3,
+   "q": "A torque wrench falls from a platform. What should happen before it is used again?",
+   "o": [
+    "Wipe it clean and put it back, if no damage can be seen",
+    "Test it on one bolt by hand and continue if it clicks",
+    "Use it only for less important joints until the due date",
+    "Tag it, have it checked and review joints tightened with it"
+   ],
+   "a": 3,
+   "why": "Shocks can change accuracy unseen.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "A calibrated gauge is too coarse to read the required tolerance. What is the problem?",
+   "o": [
+    "It is not suitable for this measurement",
+    "Its calibration label is in the wrong place",
+    "It should be calibrated twice as often",
+    "Nothing, because it has a valid certificate"
+   ],
+   "a": 0,
+   "why": "Calibrated does not mean suitable.",
+   "sit": true
   }
  ]
 }

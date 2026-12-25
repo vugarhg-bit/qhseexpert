@@ -1855,6 +1855,32 @@
    ],
    "a": 2,
    "why": "The transition ends on 30 September 2029. From 31 March 2028 first certificates are issued only to the 2026 edition."
+  },
+  {
+   "part": 3,
+   "q": "A client representative asks you verbally for a different finish. What do you do?",
+   "o": [
+    "Change the finish at once to keep the representative happy",
+    "Change half of the items and wait to see if anyone objects",
+    "Pass it to the order owner for written review before changing",
+    "Ignore the request because it was not given in writing"
+   ],
+   "a": 2,
+   "why": "Changes go through the process.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "You catch a wrong label just before shipping. What is the best action?",
+   "o": [
+    "Correct it quietly so that the figures stay clean",
+    "Ship it, since the product inside is right",
+    "Leave it for the customer to notice and report",
+    "Correct it and report it so the cause can be removed"
+   ],
+   "a": 3,
+   "why": "Reporting enables improvement.",
+   "sit": true
   }
  ],
  "attempts": "iso-9001-2026"

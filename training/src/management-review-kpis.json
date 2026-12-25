@@ -1715,6 +1715,32 @@
    ],
    "a": 3,
    "why": "This is the stated purpose in clause 9.3.1."
+  },
+  {
+   "part": 3,
+   "q": "The delivery KPI is green, yet customers complain about late orders. What should you check?",
+   "o": [
+    "Whether the chart uses a brighter shade of green",
+    "Whether complaints can be left out of the review",
+    "Whether the KPI measures the date the customer actually needs",
+    "Whether the target can be lowered to stay green"
+   ],
+   "a": 2,
+   "why": "A measure must reflect reality.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "Review minutes say \"noted\" under every input. What is missing?",
+   "o": [
+    "A longer list of people who attended",
+    "A copy of every slide shown at the meeting",
+    "A signature from the certification body",
+    "Decisions, actions, owners and resources"
+   ],
+   "a": 3,
+   "why": "A review must produce outputs.",
+   "sit": true
   }
  ]
 }

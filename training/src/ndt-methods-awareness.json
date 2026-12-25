@@ -1730,6 +1730,32 @@
    ],
    "a": 3,
    "why": "The reviewer checks and decides."
+  },
+  {
+   "part": 3,
+   "q": "Magnetic particle testing is requested for austenitic stainless pipe. What do you advise?",
+   "o": [
+    "Use a stronger magnet so that the indications appear",
+    "The material is not magnetisable; use a suitable method such as penetrant",
+    "Paint the pipe black so that the particles can be seen",
+    "Test it as requested and report that no defects were found"
+   ],
+   "a": 1,
+   "why": "The material decides the method.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "A report says \"welds accepted\" but lists no weld numbers. What is the right response?",
+   "o": [
+    "Accept it, since the operator signed at the bottom of the page",
+    "Write likely weld numbers on it yourself from the drawing",
+    "Reject the report and ask for traceable weld identification",
+    "File it and ask for numbers only if a failure happens"
+   ],
+   "a": 2,
+   "why": "Untraceable results prove nothing.",
+   "sit": true
   }
  ]
 }

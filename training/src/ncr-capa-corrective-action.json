@@ -1827,6 +1827,32 @@
    ],
    "a": 0,
    "why": "ISO 9001 clause 8.4.1 requires evaluation and monitoring of external providers."
+  },
+  {
+   "part": 3,
+   "q": "Lower grade bolts are found on a frame. What is the first step?",
+   "o": [
+    "Retrain all staff before looking at any other frames",
+    "Close the NCR, since the defect has been seen and noted",
+    "Contain: stop use and identify every frame from that batch",
+    "Change the drawing to accept the lower grade bolts"
+   ],
+   "a": 2,
+   "why": "Containment protects the customer first.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "Paint blisters on three deliveries all coated in early morning shifts. What is the best next step?",
+   "o": [
+    "Repaint the items and close each report without further study",
+    "Warn the morning painters to take more care in future",
+    "Change paint supplier before checking any conditions",
+    "Use the data to test a cause such as condensation, then act on it"
+   ],
+   "a": 3,
+   "why": "Act on verified causes.",
+   "sit": true
   }
  ]
 }

@@ -1649,6 +1649,32 @@
    ],
    "a": 3,
    "why": "Victims of oxygen deficiency have only minutes; rescue must be available on site."
+  },
+  {
+   "part": 3,
+   "q": "The crew returns from lunch and wants to re-enter a tank. The ventilation blower stopped during the break. What must happen?",
+   "o": [
+    "Restart ventilation, re-test the atmosphere and revalidate the permit",
+    "Enter at once, because the morning test results are still on the permit",
+    "Send one person in first to check whether the air smells normal",
+    "Wait five minutes with the manway open and then continue as before"
+   ],
+   "a": 0,
+   "why": "Conditions can change during any break.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "A closed valve is the only isolation on a drain line into a sump that people will enter. What should you say?",
+   "o": [
+    "It is acceptable if someone writes \"do not open\" on the valve wheel",
+    "A closed valve is not positive isolation; blank or disconnect the line",
+    "It is acceptable because the sump will be tested once before entry",
+    "It is acceptable if the entrant keeps watching the drain while working"
+   ],
+   "a": 1,
+   "why": "Valves can leak or be opened.",
+   "sit": true
   }
  ]
 }

@@ -1723,6 +1723,32 @@
    ],
    "a": 3,
    "why": "Clause 8.4 aims at conformity of externally provided items."
+  },
+  {
+   "part": 3,
+   "q": "Fasteners arrive without coating or certificates; the order stated only size and quantity. What is the root fix?",
+   "o": [
+    "Blame the supplier for not guessing the project needs",
+    "Accept them and record the coating as \"to be confirmed\"",
+    "Change supplier but keep the same order wording",
+    "Hold the goods and correct the order to state all requirements"
+   ],
+   "a": 3,
+   "why": "Suppliers need clear requirements.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "A subcontracted technician arrives without a valid approval for the method. What do you do?",
+   "o": [
+    "Stop the work, require a qualified person and review past reports",
+    "Allow the test and ask for the approval afterwards",
+    "Let a company welder sign the report with the technician",
+    "Accept the results if the equipment is calibrated"
+   ],
+   "a": 0,
+   "why": "People must be approved too.",
+   "sit": true
   }
  ]
 }

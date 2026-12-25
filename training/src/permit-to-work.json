@@ -1698,6 +1698,32 @@
    ],
    "a": 3,
    "why": "The crew must have the permit and its controls at the worksite."
+  },
+  {
+   "part": 3,
+   "q": "A relief valve is off at shift change and the job is unfinished. What must the handover state?",
+   "o": [
+    "Only that work is ongoing, since the details are in the job folder",
+    "The names of the day shift crew and the time they are due back",
+    "That the valve is removed, the equipment tagged and the permit status",
+    "That the job will be finished tomorrow, so no action is needed tonight"
+   ],
+   "a": 2,
+   "why": "The next shift must know the plant state.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "A crew holding a cold work permit decides to grind a bracket. What should happen?",
+   "o": [
+    "Continue, because the permit already names this place and this crew",
+    "Grind for a short time only and add a note to the permit afterwards",
+    "Ask the permit holder to write \"grinding\" on the existing permit",
+    "Stop and obtain a hot work permit with the required gas testing"
+   ],
+   "a": 3,
+   "why": "The permit limits the method too.",
+   "sit": true
   }
  ]
 }

@@ -1811,6 +1811,32 @@
    ],
    "a": 3,
    "why": "Damaged accessories are quarantined and removed from service so they cannot be reused."
+  },
+  {
+   "part": 3,
+   "q": "A small tank feels far heavier than planned as it starts to lift. What is the right action?",
+   "o": [
+    "Lift it higher so that the slings settle and share the load better",
+    "Add a second person on the tag line and keep the lift moving",
+    "Lower it, find the cause such as liquid inside, and recalculate",
+    "Extend the boom slightly to make the load easier to control"
+   ],
+   "a": 2,
+   "why": "Confirm weight including contents.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "A large flat panel starts swinging in rising wind. What should the lift team do?",
+   "o": [
+    "Lift faster so that the panel spends less time in the air",
+    "Ask two people to stand under the panel and hold it steady by hand",
+    "Raise the panel above the structures where the wind cannot hit them",
+    "Land the load safely and stop until conditions are acceptable"
+   ],
+   "a": 3,
+   "why": "Wind limits depend on the load too.",
+   "sit": true
   }
  ]
 }

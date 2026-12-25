@@ -1674,6 +1674,32 @@
    ],
    "a": 2,
    "why": "Report every shock and get medical assessment; effects may not be immediate."
+  },
+  {
+   "part": 3,
+   "q": "A panel is isolated, but an indicator lamp remains lit. What do you do?",
+   "o": [
+    "Remove the lamp, since it is the only part that still shows any power",
+    "Continue with insulated tools and avoid touching the lamp terminals",
+    "Stop, find and isolate the second supply, then test all conductors again",
+    "Record the lamp as faulty and start work on the main supply side only"
+   ],
+   "a": 2,
+   "why": "Another source may feed the panel.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "A grinder lead has a cut covered with tape. What is the right action?",
+   "o": [
+    "Use it for this job only if the tape looks tight and clean",
+    "Add a second layer of tape and keep the cut away from the floor",
+    "Plug it into an extension lead so the damaged part carries less",
+    "Tag the tool out of service and send it for proper repair"
+   ],
+   "a": 3,
+   "why": "Tape does not restore insulation.",
+   "sit": true
   }
  ]
 }

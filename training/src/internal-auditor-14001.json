@@ -1779,6 +1779,32 @@
    ],
    "a": 3,
    "why": "The auditor checks that the issue was considered, not whether the conclusion is right."
+  },
+  {
+   "part": 3,
+   "q": "Oily rags are in the general waste skip. What should the auditor examine?",
+   "o": [
+    "Only the price charged by the general waste contractor",
+    "Only whether the skip is painted the standard colour",
+    "The segregation control, what people were told and the bins provided",
+    "Only the name of the person who last walked past the skip"
+   ],
+   "a": 2,
+   "why": "Find why the control failed.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "One discharge result is above the permit limit. What best shows the system works?",
+   "o": [
+    "A promise that the next sample will be taken on a better day",
+    "Removing the high value from the trend chart as an outlier",
+    "Keeping the laboratory report unopened until the review",
+    "Prompt action, required notification and evaluation of compliance"
+   ],
+   "a": 3,
+   "why": "Response matters as much as the number.",
+   "sit": true
   }
  ]
 }

@@ -1792,6 +1792,32 @@
    ],
    "a": 2,
    "why": "Keeping the minimum reduces the consequences of fire and spills."
+  },
+  {
+   "part": 3,
+   "q": "Solvent is used in an open tray in a small room. What is the best first change?",
+   "o": [
+    "Use a safer cleaner or closed bath with extraction",
+    "Give the worker a paper dust mask and thin gloves",
+    "Open the door for a few minutes at the end of the shift",
+    "Ask the worker to hold their breath while dipping parts"
+   ],
+   "a": 0,
+   "why": "Control exposure at source.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "Two unlabelled liquids are about to be poured into one waste drum. What do you do?",
+   "o": [
+    "Pour them slowly so any reaction stays small",
+    "Stop, identify them and check compatibility before any mixing",
+    "Smell each one to decide whether they are similar",
+    "Mix a full bucket first as a larger test"
+   ],
+   "a": 1,
+   "why": "Unknown mixtures can react.",
+   "sit": true
   }
  ]
 }

@@ -1928,6 +1928,32 @@
    ],
    "a": 3,
    "why": "Root causes stay in place unless actions address them."
+  },
+  {
+   "part": 3,
+   "q": "A worker slipped on oil from a seal that had been reported twice. Where should the investigation look?",
+   "o": [
+    "Why the worker was not looking down at the floor",
+    "Which colleague should have warned the worker",
+    "Why reported defects did not lead to a repair",
+    "Whether the worker's boots were the newest type"
+   ],
+   "a": 2,
+   "why": "Fix the system that let the defect stay.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "A load brushed a scaffold after the route was changed without updating the plan. What action is strongest?",
+   "o": [
+    "Remind the operator to be more careful near scaffolds",
+    "Put a warning sign on the scaffold that was touched",
+    "Ask the operator to sign a statement about the event",
+    "Require change control for lift routes and assign a signaller"
+   ],
+   "a": 3,
+   "why": "Actions should change the system.",
+   "sit": true
   }
  ]
 }

@@ -1855,6 +1855,32 @@
    ],
    "a": 2,
    "why": "Keçid 30 sentyabr 2029-da başa çatır. 31 mart 2028-dən ilk sertifikatlar yalnız 2026-cı il nəşri üzrə verilir."
+  },
+  {
+   "part": 3,
+   "q": "Müştəri nümayəndəsi şifahi olaraq başqa örtük istəyir. Nə edərsiniz?",
+   "o": [
+    "Nümayəndə razı qalsın deyə örtüyü dərhal dəyişmək",
+    "Məmulatların yarısını dəyişib etiraz olub-olmadığını gözləmək",
+    "Dəyişiklikdən əvvəl yazılı baxış üçün sifarişin sahibinə ötürmək",
+    "Yazılı verilmədiyi üçün xahişə heç bir reaksiya verməmək"
+   ],
+   "a": 2,
+   "why": "Dəyişiklik prosesdən keçir.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "Göndərişdən əvvəl səhv etiket görürsünüz. Ən yaxşı addım hansıdır?",
+   "o": [
+    "Keyfiyyət rəqəmləri təmiz qalsın deyə səssizcə düzəltmək",
+    "İçindəki məmulat düzgün olduğu üçün elə göndərmək",
+    "Müştəri özü görüb bildirsin deyə olduğu kimi saxlamaq",
+    "Düzəltmək və səbəb aradan qalxsın deyə məlumat vermək"
+   ],
+   "a": 3,
+   "why": "Bildiriş yaxşılaşdırmaya imkan verir.",
+   "sit": true
   }
  ],
  "attempts": "iso-9001-2026"

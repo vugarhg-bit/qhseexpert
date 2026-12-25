@@ -1619,6 +1619,32 @@
    ],
    "a": 3,
    "why": "Calibration is controlled by the fabricator."
+  },
+  {
+   "part": 3,
+   "q": "Preload bolt sets left in an open box are rusty. What do you do?",
+   "o": [
+    "Oil them heavily and tighten them a little more than usual",
+    "Quarantine them and use sets stored as supplied",
+    "Mix them with new nuts so the joint averages out",
+    "Use them on the joints that will be painted over"
+   ],
+   "a": 1,
+   "why": "Condition changes friction and preload.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "Washers from two different bolting systems are found on one preloaded joint. What is right?",
+   "o": [
+    "Accept it if every washer is the same diameter",
+    "Turn each bolt a little further to make up the difference",
+    "Raise an NCR and replace with complete matched assemblies",
+    "Record it and repair at the next major shutdown"
+   ],
+   "a": 2,
+   "why": "Assemblies are tested as sets.",
+   "sit": true
   }
  ]
 }

@@ -1620,6 +1620,32 @@
    ],
    "a": 3,
    "why": "Changes can affect the certificate."
+  },
+  {
+   "part": 3,
+   "q": "A client asks for a higher execution class after welding is complete. What is the right response?",
+   "o": [
+    "Change the class on the declaration, as the welds look good",
+    "Agree with the designer what can still be verified before any claim",
+    "Repaint the parts and relabel them with the higher class",
+    "Accept the change and add the missing records from memory"
+   ],
+   "a": 1,
+   "why": "A class cannot be claimed without evidence.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "Plates from a new supplier arrive with incomplete certificates. What do you do?",
+   "o": [
+    "Use it for hidden parts where the client will not look",
+    "Copy the data from the last delivery of the same thickness",
+    "Hold the material until identity and properties are documented",
+    "Fabricate now and ask for the certificates at delivery"
+   ],
+   "a": 2,
+   "why": "Traceability starts at receiving.",
+   "sit": true
   }
  ]
 }

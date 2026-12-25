@@ -1747,6 +1747,32 @@
    ],
    "a": 3,
    "why": "Good coatings need control at each step."
+  },
+  {
+   "part": 3,
+   "q": "Rust appears only along welds a few months after painting. What is the likely weakness?",
+   "o": [
+    "The colour chosen for the top coat",
+    "Poor weld dressing and missing stripe coat",
+    "The size of the daily record sheet",
+    "The brand of the thickness gauge used"
+   ],
+   "a": 1,
+   "why": "Edges and welds need extra care.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "A two-pack second coat is still soft the next day. What should you check first?",
+   "o": [
+    "The colour code on the drawing",
+    "The number of painters on shift",
+    "Mixing ratio and batch records",
+    "The distance to the paint store"
+   ],
+   "a": 2,
+   "why": "Wrong ratio prevents curing.",
+   "sit": true
   }
  ]
 }

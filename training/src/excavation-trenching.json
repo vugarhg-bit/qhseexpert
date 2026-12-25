@@ -1628,6 +1628,32 @@
    ],
    "a": 1,
    "why": "OSHA requires inspection after every rainstorm or hazard-increasing occurrence."
+  },
+  {
+   "part": 3,
+   "q": "A fitter wants to step into an unsupported deep trench for two minutes. What do you do?",
+   "o": [
+    "Stop them until the protective system and safe access are in place",
+    "Allow it if a colleague stands at the edge and watches the walls",
+    "Allow it if the fitter wears a hard hat and works quickly",
+    "Allow it because the soil has stood without movement all morning"
+   ],
+   "a": 0,
+   "why": "A collapse takes seconds.",
+   "sit": true
+  },
+  {
+   "part": 4,
+   "q": "The excavator exposes a cable tile that is not shown on the drawings. What now?",
+   "o": [
+    "Lift the tile with the bucket to see whether a cable is under it",
+    "Stop, treat it as live, locate the service and dig carefully by hand",
+    "Carry on, because the approved drawing shows no cable at this point",
+    "Cut through at one end and check whether any equipment loses power"
+   ],
+   "a": 1,
+   "why": "Drawings can be incomplete.",
+   "sit": true
   }
  ]
 }
