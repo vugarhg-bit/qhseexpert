@@ -7,9 +7,9 @@ let cache = null;
 const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
 async function getPlans(env) {
   if (cache) return cache;
-  if (!env.AI_MS_KEY_V2) return null;
+  if (!env.AI_PLANS_KEY) return null;
   try {
-    const raw = b64(PLANS_LIBRARY_ENC), key = await crypto.subtle.importKey("raw", b64(env.AI_MS_KEY_V2), "AES-GCM", false, ["decrypt"]);
+    const raw = b64(PLANS_LIBRARY_ENC), key = await crypto.subtle.importKey("raw", b64(env.AI_PLANS_KEY), "AES-GCM", false, ["decrypt"]);
     cache = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: raw.slice(0, 12) }, key, raw.slice(12))));
     return cache;
   } catch (e) { console.error("plans library decrypt failed", String(e).slice(0, 200)); return null; }
