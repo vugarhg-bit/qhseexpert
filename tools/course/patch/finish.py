@@ -62,3 +62,18 @@ for x in cat:
         x['slides'] = len(json.loads((SRC / (x['slug'] + '.json')).read_text(encoding='utf-8'))['slides'])
 cj.write_text(json.dumps(cat, indent=1, ensure_ascii=False), encoding='utf-8')
 for k, v in done.items(): print(k, v[0], '->', v[1])
+
+# the slide count quoted on each course page (source slides plus the player's own)
+for lang in ('en', 'ru', 'az'):
+    extra = (ROOT / 'assets' / 'course-extra' / f'{lang}.txt').read_text(encoding='utf-8')
+    live = {b.split('\n')[0].strip(): sum(bool(re.match(r'[FPCXSL]: ', l)) for l in b.split('\n')) for b in re.split(r'^# ', extra, flags=re.M)[1:]}
+    for f in SRC.glob('*.json'):
+        slug = f.name.split('.')[0]
+        sf = SRC / (slug + ('' if lang == 'en' else '.' + lang) + '.json')
+        page = ROOT / 'training' / slug / ('index.html' if lang == 'en' else lang + '/index.html')
+        if f != sf or not page.exists(): continue
+        n = len(json.loads(sf.read_text(encoding='utf-8'))['slides']) + live.get(slug, 0)
+        h = page.read_text(encoding='utf-8')
+        pat = r'(<p>[^<]{0,40}QE-[A-Z]+-\d\d · \d+ hissədə )\d+( )' if lang == 'az' else r'(<p>[^<]{0,40}QE-[A-Z]+-\d\d · )\d+( )'
+        h = re.sub(pat, lambda m: m[1] + str(n) + m[2], h)
+        page.write_text(h, encoding='utf-8')
