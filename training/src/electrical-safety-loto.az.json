@@ -1,0 +1,1077 @@
+{
+ "slug": "electrical-safety-loto",
+ "code": "QE-LOTO-01",
+ "title": "Elektrik təhlükəsizliyi və kilidləmə/etiketləmə (LOTO)",
+ "subtitle": "Elektrik təhlükələri, təhlükəsiz ayırma və təhlükəli enerjiyə nəzarət — rəhbərlər və işçilər üçün tanışlıq kursu",
+ "summary": "Elektrik vurması, yanıq və qövs, gərginlik altında iş qaydaları, portativ avadanlıq və qoruyucu açma cihazları, təhlükəli enerji mənbələri, kilidləmə/etiketləmə ardıcıllığı, gərginliksizliyin sübutu, qrup kilidləməsi, növbə dəyişməsi, kilidin çıxarılması və enerjinin bərpası.",
+ "duration": "1 saat 10 dəq",
+ "status": "Approved",
+ "date": "2026-12-04",
+ "plan": {
+  "1": 4,
+  "2": 3,
+  "3": 4,
+  "4": 4,
+  "5": 3,
+  "6": 2
+ },
+ "slides": [
+  {
+   "id": "cover",
+   "layout": "cover",
+   "title": "Elektrik təhlükəsizliyi və kilidləmə/etiketləmə (LOTO)",
+   "sub": "Elektrik təhlükələri, təhlükəsiz ayırma və təhlükəli enerjiyə nəzarət",
+   "meta": "QHSE Expert · QE-LOTO-01 kursu",
+   "notes": "Bu kursu müstəqil öyrənirsiniz. O, elektrik təhlükəsini və kilidləmə/etiketləməni — avadanlığın üzərində adam işləyərkən işə düşə və ya gərginlik altında qala bilməməsini təmin edən üsulu izah edir. Hər slaydın altındakı izahı oxuyun.\n\nO, elektrik işinə səlahiyyət vermir; onu yalnız səriştəli, icazəli adamlar görə bilər. Sonda 20 suallıq imtahan var.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"70\" y=\"120\" width=\"240\" height=\"400\" rx=\"12\" fill=\"#9AA9B8\"/><rect x=\"84\" y=\"134\" width=\"212\" height=\"372\" rx=\"8\" fill=\"#0E2F56\"/><path d=\"M172.0 170 l24 0 l-14 34 l22 0 l-36 50 l10 -36 l-20 0 z\" fill=\"#F5A623\"/><rect x=\"320\" y=\"300\" width=\"40\" height=\"110\" rx=\"8\" fill=\"#081B33\"/><rect x=\"324\" y=\"300\" width=\"32\" height=\"40\" rx=\"5\" fill=\"#D64545\"/><g transform=\"translate(340,440) scale(0.9)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><g transform=\"translate(400,430) scale(0.9)\"><rect x=\"-30\" y=\"0\" width=\"60\" height=\"100\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"5\"/><rect x=\"-30\" y=\"0\" width=\"60\" height=\"28\" rx=\"6\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"14\" r=\"6\" fill=\"#FFFFFF\"/><rect x=\"-20\" y=\"42\" width=\"40\" height=\"7\" fill=\"#C9D3DE\"/><rect x=\"-20\" y=\"58\" width=\"30\" height=\"7\" fill=\"#C9D3DE\"/><rect x=\"-20\" y=\"74\" width=\"36\" height=\"7\" fill=\"#C9D3DE\"/></g><g transform=\"translate(500,540) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "objectives",
+   "layout": "bullets",
+   "title": "Bu kursdan sonra nə bacaracaqsınız",
+   "items": [
+    "Elektrik təhlükələrini tanımaq: vurma, yanıq, qövs, yanğın və ikincili zədə",
+    "Portativ elektrik avadanlığından təhlükəsiz istifadə edib əvvəlcədən yoxlamaq",
+    "Maşın və ya sistemdəki bütün təhlükəli enerji mənbələrini müəyyən etmək",
+    "Kilidləmə/etiketləmə ardıcıllığını tətbiq edib işdən əvvəl ayırmanı sübut etmək",
+    "Qrup kilidləməsini, növbə dəyişməsini, podratçıları və kilid çıxarmanı idarə etmək",
+    "Avadanlığı təhlükəsiz buraxmaq və elektrik qəzasına reaksiya vermək"
+   ],
+   "notes": "Kursdan sonra elektrik təhlükələrini tanıya, portativ avadanlığı yoxlaya, ayırma ardıcıllığına əməl edə və enerjinin getdiyini sübut edə bilməlisiniz.\n\nİşinizdəki bir maşını düşünüb onu ayırdığınızı təsəvvür edin."
+  },
+  {
+   "id": "agenda",
+   "layout": "table",
+   "title": "Kursun proqramı",
+   "head": [
+    "Hissə",
+    "Mövzu",
+    "Vaxt"
+   ],
+   "rows": [
+    [
+     "1",
+     "Elektrik təhlükələri və qanunun tələbləri",
+     "10 dəq"
+    ],
+    [
+     "2",
+     "Gündəlik elektrik təhlükəsizliyi",
+     "5 dəq"
+    ],
+    [
+     "3",
+     "Təhlükəli enerji və LOTO prinsipləri",
+     "5 dəq"
+    ],
+    [
+     "4",
+     "LOTO ardıcıllığı və gərginliksizliyin sübutu",
+     "10 dəq"
+    ],
+    [
+     "5",
+     "Qrup kilidləməsi, növbə dəyişməsi, podratçılar, kilid çıxarma",
+     "5 dəq"
+    ],
+    [
+     "6",
+     "Enerjinin bərpası, yoxlama və fövqəladə hallar",
+     "5 dəq"
+    ],
+    [
+     "—",
+     "Yekun imtahan: 20 sual, keçid balı 80%",
+     "30 dəq"
+    ]
+   ],
+   "notes": "Kurs təhlükələr və qanundan gündəlik təhlükəsizliyə, kilidləmə prinsiplərinə, ardıcıllığa, qrup işinə və enerjinin bərpasına keçir."
+  },
+  {
+   "id": "p1",
+   "layout": "divider",
+   "title": "Hissə 1 — Elektrik təhlükələri və qanunun tələbləri",
+   "num": "01",
+   "notes": "Elektrik zərər verməzdən əvvəl nə görünür, nə eşidilir. Bu hissə onun necə zərər verdiyini və qanunun nə gözlədiyini göstərir."
+  },
+  {
+   "id": "hazards",
+   "layout": "cards",
+   "title": "Elektrik insanlara necə zərər verir",
+   "cards": [
+    [
+     "Elektrik vurması",
+     "Bədəndən keçən cərəyan nəfəsi və ya ürəyi dayandıra bilər"
+    ],
+    [
+     "Yanıqlar",
+     "Toxuma daxilində elektrik yanığı, qövs yanığı və təmas yanığı"
+    ],
+    [
+     "Qövs parlaması və partlayışı",
+     "Nasazlıqdan güclü istilik, işıq, təzyiq və ərimiş metal"
+    ],
+    [
+     "Yanğın və ikincili zədə",
+     "Nasazlıqdan yanğın; vurmadan sonra yıxılma və ya maşına toxunma"
+    ]
+   ],
+   "notes": "Təkcə vurma təhlükə deyil: yanıq, qövs, yanğın və vurmadan sonrakı yıxılma da zədələyir və öldürür.\n\nNərdivanda kiçik vurma belə ardınca gələn yıxılma ilə öldürə bilər. Yalnız cərəyanı yox, sonra nə olacağını düşünün."
+  },
+  {
+   "id": "shock",
+   "layout": "bullets",
+   "title": "Elektrik vurması niyə təhlükəlidir",
+   "items": [
+    "Bədən gərginlik altındakı hissə ilə torpaq arasında dövrənin parçası olur",
+    "Yaş dəri, yaş yer və metal konstruksiyalar vəziyyəti pisləşdirir",
+    "Əzələlər kilidlənə bilər və zərərçəkən buraxa bilmir",
+    "Sinədən keçən cərəyan ürək dayanmasına səbəb ola bilər"
+   ],
+   "notes": "Bədəniniz gərginlik altındakı hissəni torpağa və ya başqa gərginliyə birləşdirəndə vurulursunuz. Su və metal bunu asanlaşdırır, kilidlənmiş əzələlər isə buraxmağa mane ola bilər.\n\nİki təmas nöqtəsi kifayətdir, məsələn, bir əl gərginlik altındakı hissədə, o biri torpaqlanmış çərçivədə.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"80\" y=\"100\" width=\"20\" height=\"440\" fill=\"#9AA9B8\"/><path d=\"M90 120 Q250 80 580 140\" stroke=\"#081B33\" stroke-width=\"5\" fill=\"none\"/><rect x=\"150\" y=\"200\" width=\"160\" height=\"200\" rx=\"12\" fill=\"#9AA9B8\"/><rect x=\"164\" y=\"214\" width=\"132\" height=\"172\" rx=\"8\" fill=\"#0E2F56\"/><g transform=\"translate(380,540) scale(1.3)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M300 300 L350 360 L395 330 L380 420 L400 470 L380 540\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\" stroke-dasharray=\"14 8\"/><path d=\"M280 280 l20 -20 l10 30 l20 -16\" stroke=\"#F5A623\" stroke-width=\"8\" fill=\"none\"/></svg>"
+  },
+  {
+   "id": "current",
+   "layout": "table",
+   "title": "Cərəyanın bədənə təxmini təsirləri",
+   "head": [
+    "Cərəyan",
+    "Adi təsir"
+   ],
+   "rows": [
+    [
+     "0,5 – 3 mA",
+     "Qıdıqlanma hissi"
+    ],
+    [
+     "3 – 10 mA",
+     "Ağrılı əzələ yığılmaları"
+    ],
+    [
+     "10 – 40 mA",
+     "\"Buraxa bilməmək\""
+    ],
+    [
+     "30 – 75 mA",
+     "Tənəffüs iflici — ölümə səbəb ola bilər"
+    ],
+    [
+     "100 – 200 mA",
+     "Mədəcik fibrillyasiyası — çox güman ölüm"
+    ]
+   ],
+   "notes": "Rəqəmlər təxminidir və vaxtdan, cərəyanın yolundan asılıdır. Əsas fikir: məişət cihazının işlətdiyindən xeyli kiçik cərəyan öldürə bilər.\n\nAdi məişət dövrələri bu cədvəldəki rəqəmlərdən çox cərəyan verə bilir."
+  },
+  {
+   "id": "arc",
+   "layout": "bullets",
+   "title": "Elektrik qövsü: qaça bilməyəcəyiniz təhlükə",
+   "items": [
+    "Nasazlıq, düşən alət, səhv test naqili və ya açarların yerindən çıxarılması səbəb olur",
+    "Qövsün temperaturu on minlərlə dərəcəyə çatır",
+    "Adi geyim alışıb yanmağa davam edə bilər",
+    "Ən yaxşı tədbir: gərginliksiz işləyin; əks halda qiymətləndirilmiş qövsə davamlı FMV"
+   ],
+   "notes": "Elektrik qövsü alətin sürüşməsindən və ya nasazlıqdan bir anda istilik və təzyiq buraxır. Heç bir reaksiya kifayət qədər sürətli deyil, ona görə gərginliksiz işləyin.\n\nYanıq heç nəyə toxunmadan, bir qol məsafəsindən və daha uzaqdan baş verə bilər.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"140\" width=\"220\" height=\"380\" rx=\"12\" fill=\"#9AA9B8\"/><rect x=\"74\" y=\"154\" width=\"192\" height=\"352\" rx=\"8\" fill=\"#0E2F56\"/><path d=\"M152.0 190 l24 0 l-14 34 l22 0 l-36 50 l10 -36 l-20 0 z\" fill=\"#F5A623\"/><circle cx=\"290\" cy=\"290\" r=\"90\" fill=\"#F5A623\" opacity=\".35\"/><circle cx=\"290\" cy=\"290\" r=\"50\" fill=\"#F5A623\" opacity=\".7\"/><circle cx=\"290\" cy=\"290\" r=\"22\" fill=\"#FFFFFF\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(0 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(45 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(90 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(135 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(180 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(225 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(270 290 290)\" opacity=\".6\"/><path d=\"M290 290 L420  290\" stroke=\"#F5A623\" stroke-width=\"6\" transform=\"rotate(315 290 290)\" opacity=\".6\"/><g transform=\"translate(470,540) scale(1.2)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-30\" y=\"-134\" width=\"60\" height=\"82\" rx=\"16\" fill=\"#0E2F56\"/><rect x=\"-40\" y=\"-130\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"26\" y=\"-130\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-186\" width=\"52\" height=\"58\" rx=\"18\" fill=\"#0E2F56\"/><rect x=\"-18\" y=\"-174\" width=\"36\" height=\"20\" rx=\"6\" fill=\"#22B38F\"/></g></svg>"
+  },
+  {
+   "id": "eawr",
+   "layout": "table",
+   "title": "Böyük Britaniya EAWR 1989 (nümunə model)",
+   "head": [
+    "Qayda",
+    "Praktikada vəzifə"
+   ],
+   "rows": [
+    [
+     "Reg. 4",
+     "Sistemlər, iş və FMV təhlükənin qarşısını almalıdır"
+    ],
+    [
+     "Reg. 12",
+     "Təchizatı kəsmək və ayırmaq vasitələri, qorunmuş"
+    ],
+    [
+     "13-cü qayda",
+     "Gərginliksiz edilən avadanlığa yenidən gərginlik verilə bilməz"
+    ],
+    [
+     "14-cü qayda",
+     "Üç şərtin hamısı olmadan gərginlik altında iş yoxdur"
+    ],
+    [
+     "16-cı qayda",
+     "Səriştəli və ya uyğun nəzarət altında"
+    ]
+   ],
+   "notes": "Britaniya qaydaları aydın modeldir: təhlükəsiz sistemlər, ayırma vasitələri, gərginliksiz edilənin belə saxlanması, gərginlik altında iş yalnız istisna, səriştəli adamlar.\n\nDiqqət edin: vəzifə sistemi, işi və mühafizə vasitəsini birlikdə əhatə edir."
+  },
+  {
+   "id": "reg14",
+   "layout": "cards",
+   "title": "Gərginlik altında iş istisnadır — EAWR 14-cü qayda",
+   "cards": [
+    [
+     "1-ci şərt",
+     "Bütün hallar nəzərə alınsa, avadanlığın gərginliksiz olması məqsədəuyğun deyil"
+    ],
+    [
+     "2-ci şərt",
+     "Bütün hallar nəzərə alınsa, onun üzərində və ya yanında gərginlik altında işləmək məqbuldur"
+    ],
+    [
+     "3-cü şərt",
+     "Mühafizə vasitələri daxil uyğun tədbirlər zədənin qarşısını alır"
+    ],
+    [
+     "Üçü də",
+     "Biri ödənmirsə, iş gərginliksiz aparılmalıdır"
+    ]
+   ],
+   "notes": "Gərginlik altında iş üç şərtin hamısını birlikdə tələb edir. Rahatlıq və ya vaxta qənaət onları ödəmir.\n\nİşdən əvvəl səbəbləri yazın. İnandırıcı səbəb yaza bilmirsinizsə, gərginliksiz olmalıdır."
+  },
+  {
+   "id": "osha-lsr",
+   "layout": "cards",
+   "title": "Beynəlxalq layihələrdə istifadə olunan digər istinadlar",
+   "cards": [
+    [
+     "OSHA 29 CFR 1910.147",
+     "Texniki xidmət zamanı təhlükəli enerjiyə nəzarət (LOTO)"
+    ],
+    [
+     "OSHA 1910.333",
+     "Elektriklə bağlı təhlükəsiz iş üsulları, dövrələrin kilidlənməsi daxil"
+    ],
+    [
+     "IOGP Həyatqoruyan Qaydası",
+     "Enerjinin ayrılması: işə başlamazdan əvvəl ayırma və sıfır enerjini yoxlayın"
+    ],
+    [
+     "ISO 45001 8.1.2",
+     "İyerarxiya ilə təhlükələri aradan qaldırın və riskləri azaldın"
+    ]
+   ],
+   "notes": "Beynəlxalq obyektlər tez-tez bu istinadlardan istifadə edir. Əsas fikir eynidir: işdən əvvəl ayırın və yoxlayın."
+  },
+  {
+   "id": "law-local",
+   "layout": "statement",
+   "title": "Yerli qanun və sifarişçinin ayırma standartı birincidir",
+   "sub": "Milli elektrik təhlükəsizliyi qanunvericiliyini, sifarişçinin iş icazəsi və ayırma prosedurlarını və layihənin SƏTƏM planını yoxlayın. Fərqlənəndə ən sərtini tətbiq edin. [Ölkənizə aid istinadları əlavə edin]",
+   "notes": "Milli qanun və sifarişçinin ayırma standartı birincidir. Fərqlənəndə daha sərt qaydaya əməl edin."
+  },
+  {
+   "id": "quiz1",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Elektrik deyir ki, panel gərginlik altında olanda nasazlığı tapmaq daha sürətlidir. Bu, gərginlik altında işləmək üçün kifayət səbəbdirmi?",
+   "a": "Xeyr. Gərginliksiz işləmək məqsədəuyğun olmadıqda, gərginlik altında işləmək məqbul olduqda və tədbirlər görüldükdə — üçü birlikdə olmalıdır.",
+   "notes": "Xeyr. Sürət kifayət deyil. Gərginliksiz etmək məqsədəuyğun olmamalı, gərginlik altında işləmək məqbul olmalı və ehtiyat tədbirləri olmalıdır."
+  },
+  {
+   "id": "p2",
+   "layout": "divider",
+   "title": "Hissə 2 — Gündəlik elektrik təhlükəsizliyi",
+   "num": "02",
+   "notes": "Elektrik zədələrinin çoxu adi alət və uzatma kabelləri ilə bağlıdır."
+  },
+  {
+   "id": "portable",
+   "layout": "bullets",
+   "title": "Portativ elektrik avadanlığı",
+   "items": [
+    "Mühitə uyğun avadanlıq istifadə edin: yaş, tozlu və ya alışan",
+    "Tikinti sahələrində mümkün olduqda aşağı gərginlikli və ya akkumulyatorlu alət istifadə edin",
+    "Şəbəkə təchizatını 30 mA və ya az cərəyanlı qoruyucu açma cihazı ilə qoruyun",
+    "İstifadədən əvvəl qoruyucunun test düyməsini basın — onu heç vaxt şuntlamayın",
+    "Elektrik avadanlığını yalnız səriştəli adamlar təmir edir və ya dəyişir"
+   ],
+   "notes": "Şəraitə uyğun avadanlıq seçin, mümkün olduqda akkumulyator və ya aşağı gərginlik istifadə edin, qoruyucu açma cihazı ilə qoruyun, təmiri səriştəlilərə buraxın.\n\nSarılı uzatma yük altında qıza bilər; tam açın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"60\" y=\"150\" width=\"170\" height=\"230\" rx=\"16\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"6\"/><rect x=\"95\" y=\"190\" width=\"100\" height=\"60\" rx=\"8\" fill=\"#0E2F56\"/><rect x=\"120\" y=\"205\" width=\"50\" height=\"30\" rx=\"6\" fill=\"#22B38F\"/><circle cx=\"145\" cy=\"300\" r=\"20\" fill=\"#F5A623\"/><path d=\"M145 380 C145 460 260 460 300 430\" stroke=\"#081B33\" stroke-width=\"10\" fill=\"none\"/><rect x=\"290\" y=\"380\" width=\"180\" height=\"70\" rx=\"20\" fill=\"#F5A623\"/><rect x=\"430\" y=\"395\" width=\"110\" height=\"40\" rx=\"10\" fill=\"#9AA9B8\"/><rect x=\"320\" y=\"440\" width=\"50\" height=\"90\" rx=\"14\" fill=\"#F5A623\"/><rect x=\"330\" y=\"455\" width=\"30\" height=\"10\" fill=\"#081B33\"/></svg>"
+  },
+  {
+   "id": "rcd",
+   "layout": "statement",
+   "title": "Qoruyucu açma cihazı riski azaldır — onu aradan qaldırmır",
+   "sub": "30 mA-lıq cihaz bəzi vurmaların enerjisini məhdudlaşdırır, amma vurma yenə ağır və ya ölümcül zədə verə bilər. 30 mA-dan yuxarı olanlar insanları çox az qoruyur.",
+   "notes": "Qoruyucu açma cihazı cərəyan torpağa sızanda gücü tez kəsir. Zərəri azaldır, amma hər vurmanın qarşısını ala bilmir, ona görə təkcə ona güvənməyin.\n\nTest düyməsi cihazı açmırsa, dövrəni istifadə etməyin və bildirin."
+  },
+  {
+   "id": "user-check",
+   "layout": "cards",
+   "title": "Hər istifadədən əvvəl istifadəçi yoxlamaları",
+   "cards": [
+    [
+     "Ştepsel",
+     "Zədəsiz; kabel möhkəm bərkidilib; daxili naqillər görünmür"
+    ],
+    [
+     "Kabel",
+     "Kəsik, əzilmə, lentlə təmir və ya uyğunsuz birləşdirici yoxdur"
+    ],
+    [
+     "Gövdə",
+     "Çat və sınıq yoxdur; yanma və ya qızma izi yoxdur"
+    ],
+    [
+     "Qurulma",
+     "Uzanan kabellər büdrəmə və əzilmə yaratmayacaq şəkildə çəkilib"
+    ]
+   ],
+   "notes": "Qoşmazdan əvvəl ştepsel, kabel və gövdəyə baxın. Bir dəqiqəlik baxış nasazlıqların çoxunu tapır.\n\nİstifadədən sonra ştepselin qoxusu və toxunuşu da nəsə deyir: istilik və ya yanıq qoxusu dayanmaq deməkdir.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M40 300 C150 200 220 380 280 300\" stroke=\"#081B33\" stroke-width=\"30\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M320 300 C380 230 450 360 560 300\" stroke=\"#081B33\" stroke-width=\"30\" fill=\"none\" stroke-linecap=\"round\"/><path d=\"M280 300 C295 280 305 320 320 300\" stroke=\"#F5A623\" stroke-width=\"6\" fill=\"none\"/><path d=\"M280 300 C295 310 305 270 320 300\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\"/><path d=\"M280 300 L320 300\" stroke=\"#8B5A2B\" stroke-width=\"6\"/><circle cx=\"300\" cy=\"300\" r=\"80\" fill=\"none\" stroke=\"#D64545\" stroke-width=\"10\"/><path d=\"M243 357 L357 243\" stroke=\"#D64545\" stroke-width=\"10\"/><rect x=\"420\" y=\"420\" width=\"120\" height=\"90\" rx=\"14\" fill=\"#0E2F56\"/><rect x=\"445\" y=\"400\" width=\"12\" height=\"30\" fill=\"#9AA9B8\"/><rect x=\"500\" y=\"400\" width=\"12\" height=\"30\" fill=\"#9AA9B8\"/><path d=\"M450 470 l20 -20 M470 470 l20 -20\" stroke=\"#5A3A1A\" stroke-width=\"8\"/></svg>"
+  },
+  {
+   "id": "intervals",
+   "layout": "table",
+   "title": "HSE-nin tikinti sahələri üçün tövsiyə etdiyi yoxlamalar",
+   "head": [
+    "Təchizat",
+    "İstifadəçi yoxlaması",
+    "Rəsmi vizual",
+    "Yoxlama və test"
+   ],
+   "rows": [
+    [
+     "110 V",
+     "Həftəlik",
+     "Aylıq",
+     "İlk istifadə, sonra 3 ayda bir"
+    ],
+    [
+     "230 V şəbəkə",
+     "Hər gün / hər növbə",
+     "Həftəlik",
+     "İlk istifadə, sonra aylıq"
+    ]
+   ],
+   "notes": "Yüksək gərginlikli avadanlıq daha tez-tez yoxlanılır. Obyektinizin hansı yoxlamanı tələb etdiyini soruşun və etiketi axtarın.\n\nTarixli etiket kömək edir, amma istifadədən əvvəl öz baxışınız yenə tələb olunur."
+  },
+  {
+   "id": "overhead",
+   "layout": "bullets",
+   "title": "Hava xətləri və yeraltı kabellər",
+   "items": [
+    "İşi planlaşdırarkən hava xətlərini gərginlik altında və təhlükəli sayın",
+    "Şəbəkə sahibindən köçürmə, ayırma və ya təhlükəsiz məsafə barədə soruşun",
+    "Kran, özüboşaldan, ekskavator və nərdivan üçün marşrut və maneələr planlaşdırın",
+    "Qazmazdan əvvəl çertyoj və kabel axtarıcısı ilə yeraltı kabelləri tapın"
+   ],
+   "notes": "Hər xətti gərginlik altında, hər sahəni isə kabel gizlədə bilən sayın. Marşrut planlaşdırın, məsafə saxlayın və qazmazdan əvvəl tapın.\n\nTəmas olmasa da olar: yüksək gərginlikdə həddən artıq yaxınlaşmaq kifayət edə bilər.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"42\" y=\"70\" width=\"16\" height=\"470\" fill=\"#9AA9B8\"/><rect x=\"542\" y=\"70\" width=\"16\" height=\"470\" fill=\"#9AA9B8\"/><path d=\"M30 90 Q300 140 570 90\" stroke=\"#081B33\" stroke-width=\"5\" fill=\"none\"/><path d=\"M30 90 Q300 140 570 90\" stroke=\"#D64545\" stroke-width=\"90\" fill=\"none\" opacity=\".12\"/><rect x=\"130\" y=\"470\" width=\"180\" height=\"40\" rx=\"18\" fill=\"#081B33\"/><rect x=\"150\" y=\"400\" width=\"140\" height=\"70\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"160\" y=\"350\" width=\"60\" height=\"55\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"170\" y=\"362\" width=\"40\" height=\"28\" rx=\"4\" fill=\"#0E2F56\"/><path d=\"M270 410 L380 270 L450 380\" stroke=\"#F5A623\" stroke-width=\"22\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M450 380 l-30 40 l50 0 z\" fill=\"#081B33\"/><path d=\"M300 300 l-14 -14 M300 300 l14 -14\" stroke=\"#F5A623\" stroke-width=\"0\"/><path d=\"M380 140 V250\" stroke=\"#22B38F\" stroke-width=\"6\"/><path d=\"M368 158 l12 -20 l12 20 M368 232 l12 20 l12 -20\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\"/><g transform=\"translate(520,540) scale(0.75)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"20\" y=\"-176\" width=\"14\" height=\"60\" rx=\"7\" fill=\"#F28C28\" transform=\"rotate(20 27 -120)\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "wet",
+   "layout": "cards",
+   "title": "Yüksək riskli şərait",
+   "cards": [
+    [
+     "Yaş və rütubətli sahələr",
+     "Akkumulyatorlu, pnevmatik alət və ya aşağı gərginlik daha təhlükəsizdir"
+    ],
+    [
+     "Qapalı və metal məkanlar",
+     "Aşağı gərginlikli işıq və alət; qapalı məkan icazəsinə əməl edin"
+    ],
+    [
+     "Partlayış təhlükəli sahələr",
+     "Yalnız zona üçün sertifikatlı avadanlıq; isti iş və qaz testi qaydaları"
+    ],
+    [
+     "Müvəqqəti təchizat",
+     "Səriştəlilər tərəfindən quraşdırılıb yoxlanılır; panellər bağlı və etiketli"
+    ]
+   ],
+   "notes": "Yaş, dar və alışan yerlər xüsusi alət və qayda tələb edir. Aşağı gərginlik və ya akkumulyator riski azaldır.\n\nMetal çənin içində bütün bədəniniz torpaqla təmasda ola bilər, ona görə orada qaydalar daha sərtdir."
+  },
+  {
+   "id": "quiz2",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Uzatma kabeli izolyasiya lenti ilə təmir edilib. Bir qısa iş üçün istifadə edə bilərsinizmi?",
+   "a": "Xeyr. Lentlə təmir qüsurdur. İstifadədən çıxarın, etiketləyin və səriştəli adam tərəfindən təmir və ya dəyişmə üçün bildirin.",
+   "notes": "Xeyr. Lent zədəni gizlədir və çıxa bilər. İstifadədən çıxarıb bildirin."
+  },
+  {
+   "id": "p3",
+   "layout": "divider",
+   "title": "Hissə 3 — Təhlükəli enerji və LOTO prinsipləri",
+   "num": "03",
+   "notes": "Kilidləmə enerjinin avadanlıqda işləyən adama çatmasına mane olur."
+  },
+  {
+   "id": "loto-what",
+   "layout": "statement",
+   "title": "Kilidləmə/etiketləmə adamlar işləyərkən təhlükəli enerjini ayrılmış saxlayır",
+   "sub": "O, maşın və avadanlığa xidmət edənləri gözlənilməz qoşulma, işə düşmə və yığılmış enerjinin buraxılmasından qoruyur.",
+   "notes": "Hər il maşın içində adam olarkən işə düşdüyü üçün insanlar zədələnir. Kilidləmə yalnız işçinin götürə biləcəyi fiziki maneə qoyur.\n\nTipik təhlükəli anlar tıxac aradan qaldırmaq, təmizləmək və \"sadəcə tez bir tənzimləmə\"dir."
+  },
+  {
+   "id": "energies",
+   "layout": "cards",
+   "title": "Təhlükəli enerji təkcə elektrik deyil",
+   "cards": [
+    [
+     "Elektrik",
+     "Qidalanma, əks qidalanma, generatorlar, akkumulyatorlar, kondensatorlar"
+    ],
+    [
+     "Mexaniki və cazibə",
+     "Hərəkətli hissələr, volanlar, yaylar, qaldırılmış və ya asılı hissələr"
+    ],
+    [
+     "Təzyiq",
+     "Hidravlik, pnevmatik, buxar və təzyiq altında proses mayeləri"
+    ],
+    [
+     "İstilik və kimyəvi",
+     "İsti və ya soyuq səth və mayelər; zəhərli və alışan proses materialları"
+    ]
+   ],
+   "notes": "Başlamazdan əvvəl bütün mənbələri sadalayın: elektrik, hərəkət, cazibə, təzyiq, istilik və kimyəvi maddələr. Bir unudulan mənbə kifayətdir.\n\nNümunə: pres elektrikdən ayrılsa da, qaldırılmış plunjeri düşməyi gözləyə bilər.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M80 120 l40 20 l-40 20 l40 20 l-40 20 l40 20 l-40 20 l40 20\" stroke=\"#0E2F56\" stroke-width=\"10\" fill=\"none\"/><rect x=\"60\" y=\"100\" width=\"80\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"60\" y=\"282\" width=\"80\" height=\"14\" fill=\"#9AA9B8\"/><rect x=\"230\" y=\"100\" width=\"140\" height=\"200\" rx=\"60\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"80\" r=\"30\" fill=\"#FFFFFF\" stroke=\"#0E2F56\" stroke-width=\"6\"/><path d=\"M300 80 L318 66\" stroke=\"#D64545\" stroke-width=\"5\"/><rect x=\"440\" y=\"120\" width=\"90\" height=\"170\" rx=\"16\" fill=\"#0E2F56\"/><path d=\"M465 120 V90 M505 120 V90\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><path d=\"M485 180 l-16 30 h18 l-12 34 l26 -40 h-18 l12 -24 z\" fill=\"#F5A623\"/><rect x=\"120\" y=\"380\" width=\"360\" height=\"40\" rx=\"6\" fill=\"#F5A623\"/><rect x=\"150\" y=\"420\" width=\"24\" height=\"120\" fill=\"#9AA9B8\"/><rect x=\"426\" y=\"420\" width=\"24\" height=\"120\" fill=\"#9AA9B8\"/><rect x=\"290\" y=\"420\" width=\"20\" height=\"120\" fill=\"#22B38F\"/><rect x=\"80\" y=\"540\" width=\"440\" height=\"12\" rx=\"6\" fill=\"#C9D3DE\"/></svg>"
+  },
+  {
+   "id": "people",
+   "layout": "table",
+   "title": "LOTO-da kim kimdir — OSHA 1910.147(b)",
+   "head": [
+    "Rol",
+    "Mənası"
+   ],
+   "rows": [
+    [
+     "Səlahiyyətli işçi",
+     "Xidmət üçün avadanlığı kilidləyir və ya etiketləyir"
+    ],
+    [
+     "Təsirlənən işçi",
+     "Avadanlığı işlədir və ya sahədə işləyir"
+    ],
+    [
+     "Digər işçilər",
+     "Prosedurun tətbiq oluna biləcəyi yerdə işləyir"
+    ]
+   ],
+   "notes": "Kilidi səlahiyyətli adam vurur. Maşından istifadə edənlər bilməli, başqaları qarışmamalıdır.\n\nKilidləməzdən əvvəl səlahiyyətli adam təsirlənənlərə nəyin nə üçün dayandırılacağını deyir."
+  },
+  {
+   "id": "devices",
+   "layout": "cards",
+   "title": "Enerji ayırıcı cihaz və idarəetmə cihazı",
+   "cards": [
+    [
+     "Ayırıcı cihaz",
+     "Enerjini fiziki olaraq kəsir: avtomat, ayırıcı, klapan, kor flans"
+    ],
+    [
+     "Ayırıcı cihaz deyil",
+     "Düymələr, seçici açarlar və digər idarəetmə dövrəsi cihazları"
+    ],
+    [
+     "Kilidləmə cihazı",
+     "Cihazı təhlükəsiz vəziyyətdə saxlayan kilid və ya digər etibarlı vasitə"
+    ],
+    [
+     "Etiketləmə cihazı",
+     "Bağlama vasitəli nəzərə çarpan xəbərdarlıq etiketi — fiziki maneə deyil"
+    ]
+   ],
+   "notes": "Dayan düyməsi maşına dayanmağı əmr edir. Ayırıcı, klapan və ya avtomat isə onu enerjidən ayırır. Yalnız ikincisi ayırmadır.\n\nFövqəladə dayandırma tez dayandırmaq üçündür, ayırma üçün yox.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"170\" y=\"80\" width=\"260\" height=\"300\" rx=\"20\" fill=\"#9AA9B8\"/><rect x=\"190\" y=\"100\" width=\"220\" height=\"260\" rx=\"14\" fill=\"#0E2F56\"/><circle cx=\"300\" cy=\"230\" r=\"70\" fill=\"#F5A623\"/><rect x=\"285\" y=\"150\" width=\"30\" height=\"160\" rx=\"12\" fill=\"#081B33\" transform=\"rotate(90 300 230)\"/><rect x=\"360\" y=\"330\" width=\"40\" height=\"22\" rx=\"5\" fill=\"#081B33\"/><path d=\"M380 352 V400\" stroke=\"#9AA9B8\" stroke-width=\"10\"/><rect x=\"340\" y=\"396\" width=\"80\" height=\"40\" rx=\"10\" fill=\"#9AA9B8\"/><g transform=\"translate(350,470) scale(0.8)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><g transform=\"translate(410,470) scale(0.8)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#22B38F\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><g transform=\"translate(250,420) scale(0.9)\"><rect x=\"-30\" y=\"0\" width=\"60\" height=\"100\" rx=\"8\" fill=\"#FFFFFF\" stroke=\"#D64545\" stroke-width=\"5\"/><rect x=\"-30\" y=\"0\" width=\"60\" height=\"28\" rx=\"6\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"14\" r=\"6\" fill=\"#FFFFFF\"/><rect x=\"-20\" y=\"42\" width=\"40\" height=\"7\" fill=\"#C9D3DE\"/><rect x=\"-20\" y=\"58\" width=\"30\" height=\"7\" fill=\"#C9D3DE\"/><rect x=\"-20\" y=\"74\" width=\"36\" height=\"7\" fill=\"#C9D3DE\"/></g></svg>"
+  },
+  {
+   "id": "lock-vs-tag",
+   "layout": "bullets",
+   "title": "Əvvəlcə kilid; yalnız etiket istisnadır",
+   "items": [
+    "Cihaz kilidlənə bilirsə, kilid istifadə olunur",
+    "Yalnız etiket: cihaz kilidlənə bilmirsə və ya tam mühafizə sübut olunubsa",
+    "Etiket xəbərdarlıqdır — fiziki olaraq heç kimi dayandırmır",
+    "Etiketlər kilidin vurulacağı eyni nöqtəyə bərkidilir",
+    "Bir çox sifarişçi standartı yalnız etiketlə ayırmanı tamamilə qadağan edir"
+   ],
+   "notes": "Kilid işə salmağın qarşısını fiziki olaraq alır. Etiket yalnız xahiş edir. Mümkün olanda kilid istifadə edin; bir çox obyekt başqa heç nəyə icazə vermir.\n\nEtiketi kilidlə birlikdə asın: kilid saxlayır, etiket kimin və niyəni deyir."
+  },
+  {
+   "id": "lock-req",
+   "layout": "cards",
+   "title": "Kilid və etiketlərə tələblər",
+   "cards": [
+    [
+     "Davamlı",
+     "Lazım olan müddət mühitə dözür"
+    ],
+    [
+     "Standartlaşdırılmış",
+     "Obyekt üzrə bir rəng, forma və ölçü; etiketlər bir formatda"
+    ],
+    [
+     "Möhkəm",
+     "Həddən artıq güc və xüsusi alət olmadan çıxarılmır"
+    ],
+    [
+     "Tanınan",
+     "Kimin vurduğunu göstərir; yalnız enerjiyə nəzarət üçün"
+    ]
+   ],
+   "notes": "Kilid və etiketlər möhkəm, tanınan və şəxsi olmalı, alət qutusu kimi başqa şeylər üçün istifadə edilməməlidir.\n\nHər kilidin açarı bir dənədir, sahibində qalır. Universal açar məqsədi pozur."
+  },
+  {
+   "id": "quiz3",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Nasos düymə ilə dayandırılıb və düymənin üstünə lent yapışdırılıb. Nasos ayrılıbmı?",
+   "a": "Xeyr. Düymə idarəetmə cihazıdır. Ayırıcı cihazda — avtomat və ya ayırıcıda — ayırıb kilidləyin.",
+   "notes": "Xeyr. Düymədəki lent heç nəyi dayandırmır. Avtomat və ya ayırıcıda ayırıb kilidləyin."
+  },
+  {
+   "id": "p4",
+   "layout": "divider",
+   "title": "Hissə 4 — LOTO ardıcıllığı və gərginliksizliyin sübutu",
+   "num": "04",
+   "notes": "Addımların ardıcıllığı sizi qoruyur. Birini buraxmaq enerjini yerində qoya bilər."
+  },
+  {
+   "id": "sequence",
+   "layout": "steps",
+   "title": "Enerji nəzarətinin tətbiqi — OSHA 1910.147(d)",
+   "steps": [
+    [
+     "Hazırlaşmaq",
+     "Hər enerji növünü, miqdarını, təhlükəsini və tədbirlərini bilin"
+    ],
+    [
+     "Dayandırın",
+     "Avadanlığı adi qaydada dayandırın; təsirlənən işçilərə bildirin"
+    ],
+    [
+     "Təcrid etmək",
+     "Bütün enerji ayırıcı cihazları işə salın (ayırın)"
+    ],
+    [
+     "Kilidləyib etiketləyin",
+     "Hər səlahiyyətli adam təhlükəsiz vəziyyətdə kilid və etiket vurur"
+    ],
+    [
+     "Yığılmış enerjini buraxıb yoxlayın",
+     "Yığılmış enerjini təhlükəsiz edin; sıfır enerjini sübut edin"
+    ]
+   ],
+   "notes": "Hazırlaşın, dayandırın, ayırın, kilidləyin, yığılmış enerjini buraxın və yoxlayın. Buraxmamaq üçün hər addımı ucadan deyin.\n\nƏvvəlcə dayandırmanı elan edin ki, heç kim maşının özü söndüyünü düşünüb yenidən işə salmasın."
+  },
+  {
+   "id": "steps-pic",
+   "layout": "bullets",
+   "title": "Ardıcıllıq praktikada",
+   "items": [
+    "Avadanlığa xas yazılı ayırma prosedurunu və ya sertifikatını istifadə edin",
+    "Nöqtələri çertyojda və avadanlığın özündə müəyyən edin",
+    "Praktik olduğu qədər işə yaxın ayırın",
+    "Hər ayırma nöqtəsini icazəyə və ya ayırma sertifikatına yazın",
+    "İş nə qədər sadə olsa da, yoxlamanı heç vaxt buraxmayın"
+   ],
+   "notes": "Həmin avadanlıq üçün yazılı proseduru istifadə edin. Çertyojları real etiketlərlə yoxlayın, işin yaxınlığında ayırın və hər nöqtəni qeyd edin.\n\nSahədəki etiket çertyojdan fərqlənirsə, dayanıb işə başlamazdan əvvəl aydınlaşdırın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><circle cx=\"100\" cy=\"170\" r=\"62\" fill=\"#0E2F56\"/><circle cx=\"100\" cy=\"170\" r=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><path d=\"M170 170 h40\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><path d=\"M202 158 l14 12 l-14 12\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><circle cx=\"270\" cy=\"170\" r=\"62\" fill=\"#0E2F56\"/><circle cx=\"270\" cy=\"170\" r=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><path d=\"M340 170 h40\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><path d=\"M372 158 l14 12 l-14 12\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><circle cx=\"440\" cy=\"170\" r=\"62\" fill=\"#0E2F56\"/><circle cx=\"440\" cy=\"170\" r=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><circle cx=\"100\" cy=\"370\" r=\"62\" fill=\"#F5A623\"/><circle cx=\"100\" cy=\"370\" r=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><path d=\"M170 370 h40\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><path d=\"M202 358 l14 12 l-14 12\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><circle cx=\"270\" cy=\"370\" r=\"62\" fill=\"#F5A623\"/><circle cx=\"270\" cy=\"370\" r=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><path d=\"M340 370 h40\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><path d=\"M372 358 l14 12 l-14 12\" fill=\"none\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><circle cx=\"440\" cy=\"370\" r=\"62\" fill=\"#22B38F\"/><circle cx=\"440\" cy=\"370\" r=\"44\" fill=\"none\" stroke=\"#FFFFFF\" stroke-width=\"6\"/><path d=\"M434 236 C434 290 100 270 100 300\" stroke=\"#9AA9B8\" stroke-width=\"8\" fill=\"none\"/><path d=\"M422 370 l18 18 l30 -36\" stroke=\"#FFFFFF\" stroke-width=\"10\" fill=\"none\"/></svg>"
+  },
+  {
+   "id": "stored",
+   "layout": "cards",
+   "title": "Yığılmış enerjini buraxın və ya saxlayın",
+   "cards": [
+    [
+     "Elektrik",
+     "Kondensatorları boşaldın; prosedur tələb edən yerdə torpaqlayın"
+    ],
+    [
+     "Təzyiq",
+     "Xətləri havalandırın, boşaldın; tələb olunan yerdə açıq ventilləri kilidləyin"
+    ],
+    [
+     "Mexaniki",
+     "Qaldırılmış hissələri bloklayın; yayları boşaldın və ya saxlayın"
+    ],
+    [
+     "Yenidən yığılma",
+     "Enerji yenidən yığıla bilirsə, iş zamanı yoxlamağa davam edin"
+    ]
+   ],
+   "notes": "Güc söndürülməsi təhlükəsiz demək deyil: kondensator yük, xətt təzyiq saxlayır, qaldırılmış hissə düşə bilər. Buraxın və ya bloklayın və yenidən yığılmadığını yoxlayın.\n\nYığılmış enerji qayıda bilər, məsələn sızan klapandan təzyiq. Uzun işlərdə yenidən yoxlayın."
+  },
+  {
+   "id": "verify",
+   "layout": "statement",
+   "title": "Toxunmazdan əvvəl yoxlayın: cəhd et, test et, sübut et",
+   "sub": "Avadanlığı adi idarəetməsi ilə işə salmağa cəhd edib sonra söndürün. Cihazlarla hər mənbənin sıfır enerjidə olduğunu yoxlayın. Yalnız sonra işə başlayın.",
+   "notes": "İşə salmağa cəhd edin, test edin və yalnız sonra toxunun. Güc qayıdanda işə düşməsin deyə idarəetməni söndürün.\n\nCəhd edəndə kənarda durun, ayırma səhv ola bilər."
+  },
+  {
+   "id": "prove",
+   "layout": "steps",
+   "title": "Elektrik avadanlığında gərginliksizliyin sübutu",
+   "steps": [
+    [
+     "Cihazı sınayın",
+     "Sınaq blokunda və ya məlum gərginlikli mənbədə"
+    ],
+    [
+     "Sınaq",
+     "Bütün naqillər: faza-faza və faza-torpaq"
+    ],
+    [
+     "Yenidən sınayın",
+     "Cihazı sınaq blokunda yenidən yoxlayın"
+    ],
+    [
+     "Sonra işləyin",
+     "Yalnız bütün testlər gərginlik olmadığını göstərirsə"
+    ]
+   ],
+   "notes": "Cihazı yoxlayın, hər kombinasiyanı test edin, sonra cihazı yenidən yoxlayın. Ölü cihaz ölü kabel kimi görünür.\n\nNəticə və vaxtı icazəyə yazın; fasilədən sonra yenidən yoxlayın.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"230\" y=\"120\" width=\"140\" height=\"240\" rx=\"24\" fill=\"#F5A623\"/><rect x=\"255\" y=\"150\" width=\"90\" height=\"120\" rx=\"10\" fill=\"#081B33\"/><circle cx=\"300\" cy=\"170\" r=\"9\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"196\" r=\"9\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"222\" r=\"9\" fill=\"#9AA9B8\"/><circle cx=\"300\" cy=\"248\" r=\"9\" fill=\"#22B38F\"/><path d=\"M270 360 C240 430 180 430 150 480 M330 360 C360 430 420 430 450 480\" stroke=\"#081B33\" stroke-width=\"8\" fill=\"none\"/><rect x=\"130\" y=\"470\" width=\"30\" height=\"80\" rx=\"10\" fill=\"#D64545\"/><rect x=\"440\" y=\"470\" width=\"30\" height=\"80\" rx=\"10\" fill=\"#081B33\"/><rect x=\"142\" y=\"548\" width=\"6\" height=\"16\" fill=\"#9AA9B8\"/><rect x=\"452\" y=\"548\" width=\"6\" height=\"16\" fill=\"#9AA9B8\"/><rect x=\"60\" y=\"120\" width=\"120\" height=\"160\" rx=\"16\" fill=\"#0E2F56\"/><circle cx=\"120\" cy=\"180\" r=\"24\" fill=\"#22B38F\"/><rect x=\"90\" y=\"225\" width=\"60\" height=\"30\" rx=\"6\" fill=\"#9AA9B8\"/></svg>"
+  },
+  {
+   "id": "testers",
+   "layout": "bullets",
+   "title": "İşə uyğun test avadanlığı",
+   "items": [
+    "Sistem gərginliyinə uyğun 2 qütblü gərginlik detektoru və ya yoxlama lampası",
+    "Təmassız gərginlik çubuqları gərginliksizliyin sübutu üçün deyil",
+    "Barmaq maneəli zondlar; açıq uc 4 mm-dən artıq deyil",
+    "Yerə uyğun kateqoriya (CAT) reytinqi",
+    "Zədəli naqil və ya zond: istifadə etməyin"
+   ],
+   "notes": "Gərginliyə uyğun, qorunan zondlu, zədəsiz naqilli cihazdan istifadə edin. Gərginlik çubuğu xəbərdarlıq üçündür, sübut üçün yox.\n\nİstifadədən əvvəl cihazdakı gərginlik və kateqoriyaya baxın."
+  },
+  {
+   "id": "quiz4",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Gərginlik detektorunuz kabeldə gərginlik göstərmir. Toxunmazdan əvvəl daha nə etməlisiniz?",
+   "a": "Cihazı sınaq blokunda və ya məlum gərginlikli mənbədə yenidən sınayın. Nasaz cihaz da \"gərginlik yoxdur\" göstərir.",
+   "notes": "Cihazı məlum gərginlikli mənbədə və ya sınaq blokunda yenidən sınayın. Yalnız onda göstəriciyə güvənə bilərsiniz."
+  },
+  {
+   "id": "p5",
+   "layout": "divider",
+   "title": "Hissə 5 — Qrup kilidləməsi, növbə dəyişməsi, podratçılar, kilid çıxarma",
+   "num": "05",
+   "notes": "Bir neçə adam və uzun işlər əlavə qaydalar tələb edir."
+  },
+  {
+   "id": "group",
+   "layout": "bullets",
+   "title": "Qrup kilidləməsi",
+   "items": [
+    "Hər işçiyə şəxsi kiliddən geri qalmayan mühafizə verir",
+    "Qrup ayırmasına bir səlahiyyətli adam cavabdehdir",
+    "Ayırma açarları kilid qutusuna qoyulur; hər işçi şəxsi kilid vurur",
+    "Qutu yalnız sonuncu şəxsi kilid çıxanda açılır"
+   ],
+   "notes": "Qrup sistemi yenə hər adama öz kilidini verir. Sonuncu kilid çıxana qədər enerji kəsilmiş qalır.\n\nBərpadan əvvəl qutudakı kilidləri sayın: bir kilid qalıbsa, bir adam hələ içəridə ola bilər.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"170\" y=\"120\" width=\"260\" height=\"220\" rx=\"18\" fill=\"#F5A623\"/><rect x=\"190\" y=\"140\" width=\"220\" height=\"70\" rx=\"10\" fill=\"#081B33\"/><rect x=\"204\" y=\"150\" width=\"14\" height=\"50\" rx=\"4\" fill=\"#9AA9B8\"/><rect x=\"244\" y=\"150\" width=\"14\" height=\"50\" rx=\"4\" fill=\"#9AA9B8\"/><rect x=\"284\" y=\"150\" width=\"14\" height=\"50\" rx=\"4\" fill=\"#9AA9B8\"/><rect x=\"324\" y=\"150\" width=\"14\" height=\"50\" rx=\"4\" fill=\"#9AA9B8\"/><rect x=\"364\" y=\"150\" width=\"14\" height=\"50\" rx=\"4\" fill=\"#9AA9B8\"/><rect x=\"190\" y=\"230\" width=\"220\" height=\"80\" rx=\"10\" fill=\"#9AA9B8\"/><circle cx=\"215\" cy=\"290\" r=\"10\" fill=\"#081B33\"/><g transform=\"translate(215,380) scale(0.65)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><circle cx=\"272\" cy=\"290\" r=\"10\" fill=\"#081B33\"/><g transform=\"translate(272,380) scale(0.65)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#22B38F\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><circle cx=\"329\" cy=\"290\" r=\"10\" fill=\"#081B33\"/><g transform=\"translate(329,380) scale(0.65)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#0E2F56\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><circle cx=\"386\" cy=\"290\" r=\"10\" fill=\"#081B33\"/><g transform=\"translate(386,380) scale(0.65)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><g transform=\"translate(80,560) scale(0.7)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><g transform=\"translate(520,560) scale(0.7)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
+  },
+  {
+   "id": "hasp",
+   "layout": "cards",
+   "title": "Hər adama bir kilid",
+   "cards": [
+    [
+     "Şəxsi kilid",
+     "Hər işçi öz kilidini vurur və tək açarı saxlayır"
+    ],
+    [
+     "Çoxkilidli qarmaq (hasp)",
+     "Bir neçə adama bir ayırıcı cihazı kilidləməyə imkan verir"
+    ],
+    [
+     "Üzərində adınız",
+     "Kilid və etiket onu kimin vurduğunu göstərir"
+    ],
+    [
+     "Kilidiniz — həyatınızdır",
+     "Açarınızı və ya kilidinizi başqasına heç vaxt verməyin"
+    ]
+   ],
+   "notes": "Hasp bir neçə kilidə bir ayırıcını saxlamağa imkan verir. Başqasının kilidi altında işləməyin və öz kilidinizi verməyin.\n\nKilidinizə yer yoxdursa, ikinci hasp taxın; onsuz işləməyin.",
+   "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><path d=\"M210 120 V60 A90 90 0 0 1 390 60 V120\" stroke=\"#9AA9B8\" stroke-width=\"16\" fill=\"none\" transform=\"translate(0,60)\"/><rect x=\"150\" y=\"180\" width=\"300\" height=\"120\" rx=\"20\" fill=\"#9AA9B8\"/><circle cx=\"195\" cy=\"250\" r=\"18\" fill=\"#081B33\"/><g transform=\"translate(195,330) scale(0.75)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#D64545\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><circle cx=\"265\" cy=\"250\" r=\"18\" fill=\"#081B33\"/><g transform=\"translate(265,330) scale(0.75)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#22B38F\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><circle cx=\"335\" cy=\"250\" r=\"18\" fill=\"#081B33\"/><g transform=\"translate(335,330) scale(0.75)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#F5A623\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g><circle cx=\"405\" cy=\"250\" r=\"18\" fill=\"#081B33\"/><g transform=\"translate(405,330) scale(0.75)\"><path d=\"M-22 0 V-26 A22 22 0 0 1 22 -26 V0\" stroke=\"#9AA9B8\" stroke-width=\"9\" fill=\"none\"/><rect x=\"-34\" y=\"0\" width=\"68\" height=\"56\" rx=\"10\" fill=\"#0E2F56\"/><circle cx=\"0\" cy=\"22\" r=\"7\" fill=\"#081B33\"/><rect x=\"-3\" y=\"24\" width=\"6\" height=\"16\" fill=\"#081B33\"/></g></svg>"
+  },
+  {
+   "id": "shift",
+   "layout": "bullets",
+   "title": "Növbə və heyət dəyişiklikləri",
+   "items": [
+    "Ayırma dəyişiklik zamanı fasiləsiz qalmalıdır",
+    "Gələn işçi gedən kilidini çıxarmazdan əvvəl öz kilidini vurur",
+    "Ayırma vəziyyətini, icazəni və açıq məsələləri üzbəüz təhvil verin",
+    "İcazəni və ya ayırma sertifikatını yeniləyin"
+   ],
+   "notes": "Köhnə növbə kilidi çıxarmazdan əvvəl yeni növbə kilidləyir, boşluq olmur. Nəyin ayrıldığını və nəyin ayrılmadığını deyin.\n\nHeç kimə demədən kilidi \"xatırlatma\" kimi qoymayın; yazılı təhvil verin."
+  },
+  {
+   "id": "contractors",
+   "layout": "cards",
+   "title": "Podratçılar və digər işəgötürənlər",
+   "cards": [
+    [
+     "Prosedurları paylaşın",
+     "Ev sahibi və podratçı öz LOTO prosedurlarını bir-birinə bildirir"
+    ],
+    [
+     "Bir sistem",
+     "Hansı prosedurun tətbiq olunacağını razılaşdırın; adətən sahə sahibinin qaydaları üstündür"
+    ],
+    [
+     "İşçiləri təlimatlandırın",
+     "Sahibin işçiləri podratçının məhdudiyyətlərini anlayıb əməl edir"
+    ],
+    [
+     "İcazə ilə əlaqə",
+     "Podratçı ayırmaları sahənin icazə sistemində qeyd olunur"
+    ]
+   ],
+   "notes": "İki şirkət fərqli prosedurlardan istifadə edə bilər. İşdən əvvəl birini razılaşdırın ki, heç kim çıxarmamalı olduğunu çıxarmasın.\n\nPodratçıları etiket rənglərinizlə və açarların saxlandığı yerlə tanış edin."
+  },
+  {
+   "id": "testing",
+   "layout": "steps",
+   "title": "Sınaq üçün müvəqqəti enerji verilməsi",
+   "steps": [
+    [
+     "Təmizləyin",
+     "Alət və materialları götürün; adamları sahədən çıxarın"
+    ],
+    [
+     "Kilidləri çıxarın",
+     "Buraxma proseduruna əməl edərək"
+    ],
+    [
+     "Sınaq",
+     "Enerji verin, sınağı və ya mövqeləndirməni aparın"
+    ],
+    [
+     "Yenidən ayırın",
+     "İşə davam etməzdən əvvəl enerjisizləşdirib bütün kilidləri yenidən vurun"
+    ]
+   ],
+   "notes": "Sınaq üçün avadanlıq işləməlidirsə: adamları çıxarın, prosedurla kilidləri götürün, sınayın, sonra toxunmazdan əvvəl yenidən ayırıb kilidləyin.\n\nƏn təhlükəli an sınaqdır, çünki insanlar işin demək olar bitdiyini düşünür."
+  },
+  {
+   "id": "removal",
+   "layout": "cards",
+   "title": "Başqasının kilidini çıxarmaq — yalnız ciddi prosedurla",
+   "cards": [
+    [
+     "Qayda",
+     "Hər kilidi onu vuran adam çıxarır"
+    ],
+    [
+     "İstisna",
+     "Həmin adam yoxdursa, yalnız işəgötürənin yazılı, öyrədilmiş proseduru ilə"
+    ],
+    [
+     "Yoxlamalar",
+     "Adamın obyektdən getdiyini yoxlayın; onunla əlaqə üçün hər cür səy göstərin"
+    ],
+    [
+     "O qayıtmazdan əvvəl",
+     "İşə davam etməzdən əvvəl kilidin çıxarıldığını ona deyin"
+    ]
+   ],
+   "notes": "Kilid sahibinə məxsusdur. Onu çıxarmaq istisnadır: yazılı prosedur, adamın orada olmadığının sübutu və ona bildirmək tələb olunur.\n\nKilidi kəsmək qısa yol deyil; qeydə kimin və niyə icazə verdiyi yazılır."
+  },
+  {
+   "id": "quiz5",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "Gündüz növbəsinin ustası kilidi taxılı qoyub evə gedib. Gecə növbəsi yenidən işə salmaq istəyir. Nə baş verməlidir?",
+   "a": "Yalnız rəsmi kilid çıxarma proseduru: getdiyini yoxlayın, əlaqə saxlamağa çalışın, icazə ilə çıxarın və növbəti növbəsindən əvvəl ona bildirin.",
+   "notes": "Yalnız rəsmi çıxarma proseduru keçərlidir. Telefon mesajı və ya rəhbərin təxmini kifayət deyil."
+  },
+  {
+   "id": "p6",
+   "layout": "divider",
+   "title": "Hissə 6 — Enerjinin bərpası, yoxlama və fövqəladə hallar",
+   "num": "06",
+   "notes": "Yenidən işə salmaq işə başlamaq qədər təhlükəlidir."
+  },
+  {
+   "id": "release",
+   "layout": "steps",
+   "title": "Kilidləmədən azad etmə — OSHA 1910.147(e)",
+   "steps": [
+    [
+     "Avadanlığı yoxlayın",
+     "Alətlər götürülüb; qoruyucular və hissələr yerində"
+    ],
+    [
+     "Adamları yoxlayın",
+     "Hər kəs kənarda və təhlükəsiz mövqedədir"
+    ],
+    [
+     "Kilidləri çıxarın",
+     "Hər adam öz kilidini və etiketini çıxarır"
+    ],
+    [
+     "Bildirin",
+     "Enerji verməzdən əvvəl təsirlənən işçilərə deyin"
+    ]
+   ],
+   "notes": "Alətləri, qoruyucuları və adamları yoxlayın, kilidləri çıxarın, təsirlənən işçilərə deyin. Sonra enerji verin.\n\nEnerji verməzdən əvvəl maşının ətrafını dolanıb adamları sayın."
+  },
+  {
+   "id": "inspect-train",
+   "layout": "table",
+   "title": "LOTO sistemini canlı saxlamaq",
+   "head": [
+    "Element",
+    "OSHA 1910.147 tələbi"
+   ],
+   "rows": [
+    [
+     "Dövri yoxlama",
+     "Hər prosedur ən azı ildə bir dəfə — (c)(6)"
+    ],
+    [
+     "Yoxlayan",
+     "Həmin proseduru tətbiq etməyən səlahiyyətli adam"
+    ],
+    [
+     "Təlim",
+     "Səlahiyyətli, təsirlənən və digər işçilər — (c)(7)"
+    ],
+    [
+     "Təkrar təlim",
+     "İş, avadanlıq və ya prosedur dəyişəndə"
+    ],
+    [
+     "Qeydlər",
+     "Yoxlamalar və təlim təsdiq olunur — (c)(6), (c)(7)"
+    ]
+   ],
+   "notes": "Prosedurlar müəyyən fasilələrlə və iş dəyişəndə yoxlanılır və adamlar öyrədilir.\n\nYoxlama qovluğu oxumaq yox, real ayırmanı müşahidə etməkdir."
+  },
+  {
+   "id": "accident",
+   "layout": "steps",
+   "title": "Kimsəni cərəyan vurarsa",
+   "steps": [
+    [
+     "Toxunmayın",
+     "Zərərçəkən gərginlik altında ola bilərsə ona toxunmayın"
+    ],
+    [
+     "Təcrid etmək",
+     "Təhlükəsizdirsə, ayırıcıda qidanı kəsin"
+    ],
+    [
+     "Köməyə çağırın",
+     "Həyəcan verib təcili nömrəyə zəng edin"
+    ],
+    [
+     "İlk yardım",
+     "Təlimli ilk yardımçı lazım olsa ÜAR başlayır və AED istifadə edir"
+    ]
+   ],
+   "notes": "Əvvəlcə özünüzü qoruyun: gərginlik altındakı zərərçəkən xilasedicini vura bilər. Gücü kəsin, çağırın, sonra ilk yardım göstərin.\n\nDərhal köməyə çağırın. Quru, keçirməyən əşya ilə kabeli yalnız təlimlisinizsə və təhlükəsizdirsə hərəkət etdirin."
+  },
+  {
+   "id": "report",
+   "layout": "bullets",
+   "title": "Bildirin və öyrənin",
+   "items": [
+    "Hər vurmanı, qövsü, az qala qəzanı və kilidsiz tapılan ayırmanı bildirin",
+    "Hər vurmadan sonra, özünüzü yaxşı hiss etsəniz də, həkimə müraciət edin",
+    "Zədəli avadanlığı araşdırma üçün karantinə qoyun",
+    "Dərsləri toolbox talk-larda paylaşın"
+   ],
+   "notes": "Yüngül görünən vurma sonradan ürəyə təsir edə bilər, ona görə yoxlanılın. Səbəbi tapılsın deyə bildirin.\n\nZədəli ştepsel və ya kabeli saxlayın; nəyin sıradan çıxdığını göstərir."
+  },
+  {
+   "id": "quiz6",
+   "layout": "quiz",
+   "title": "Özünüzü yoxlayın",
+   "q": "İş bitib. Rəhbər bütün kilidləri çıxarıb mühərriki dərhal işə sala bilərmi?",
+   "a": "Xeyr. Alətləri və qoruyucuları yoxlayın, hər kəsin kənarda olduğuna əmin olun, hər adam öz kilidini çıxarsın, enerji verməzdən əvvəl təsirlənənlərə deyilsin.",
+   "notes": "Xeyr. Hər adam kənarda olduğunu təsdiqləyib öz kilidini çıxarır və işçilərə əvvəlcə deyilir."
+  },
+  {
+   "id": "deep-1",
+   "title": "Ayırma niyə uğursuz olur",
+   "notes": "Ayırma səhv etiket, gizli enerji, ümumi kilid və tələsik işə salma səbəbindən uğursuz olur.",
+   "layout": "cards",
+   "cards": [
+    [
+     "Səhv nöqtə",
+     "Etiket və çertyoj səhv ola bilər; yalnız test dövrənin ölü olduğunu sübut edir."
+    ],
+    [
+     "Gizli enerji",
+     "Güc söndükdən sonra kondensator, yay, qaldırılmış hissə və təzyiq qalır."
+    ],
+    [
+     "Ümumi mühafizə",
+     "Bütün briqada üçün bir kilid adamları öz təhlükəsizliyinə nəzarətdən məhrum edir."
+    ],
+    [
+     "Tələsik işə salma",
+     "Kimsə hələ maşının içindəykən enerji qayıdır."
+    ]
+   ]
+  },
+  {
+   "id": "deep-2",
+   "title": "Praktik hal 1: ikinci qidalanma (şərti)",
+   "notes": "Bu şərti lampa ikinci qidalanmanı göstərdi. Hər naqili test edin və tək çertyoja yox, göstəriciyə inanın.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Panel ayrılıb; indikator lampası yanmaqda davam edir"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "Ayrı idarəetmə qidası paneli təchiz edir"
+    ],
+    [
+     "Düzgün hərəkət",
+     "Dayanın, ikinci mənbəni tapıb ayırın, yenidən test edin"
+    ],
+    [
+     "Dərs",
+     "Yalnız əsas qidanı yox, bütün naqilləri test edin"
+    ]
+   ]
+  },
+  {
+   "id": "deep-3",
+   "title": "Praktik hal 2: zədəli kabel (şərti)",
+   "notes": "Lentlə sarınmış daşlama maşını kabelini sadə istifadəçi yoxlaması tapardı.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Təfərrüat"
+   ],
+   "rows": [
+    [
+     "Vəziyyət",
+     "Daşlama maşınının kabelindəki kəsik lentlə sarınıb"
+    ],
+    [
+     "Nə nəzərdən qaçıb",
+     "İstifadədən əvvəl istifadəçi yoxlaması yoxdur"
+    ],
+    [
+     "Düzgün hərəkət",
+     "İstifadəyə yararsız etiketi vurub təmirə göndərin"
+    ],
+    [
+     "Dərs",
+     "Lent zədəni gizlədir, təmir etmir"
+    ]
+   ]
+  },
+  {
+   "id": "deep-4",
+   "title": "Doldurulmuş nümunə: ayırma sertifikatından çıxarış",
+   "notes": "Çıxarış hər nöqtəni, necə ayrıldığını, kilidi və kimin yoxladığını göstərir. İşi hər kəs onunla yoxlaya bilər.",
+   "layout": "table",
+   "head": [
+    "Bənd",
+    "Üsul",
+    "Kilid №",
+    "Yoxlayan"
+   ],
+   "rows": [
+    [
+     "Avtomat Q12",
+     "Açıb kilidlə",
+     "A-07",
+     "Elektrik"
+    ],
+    [
+     "İdarəetmə qidası F3",
+     "Qoruyucu çıxarılıb, yuvası kilidlənib",
+     "A-08",
+     "Elektrik"
+    ],
+    [
+     "Sorma klapanı",
+     "Bağlanıb zəncirlənib",
+     "M-21",
+     "Operator"
+    ],
+    [
+     "Vurma klapanı",
+     "Bağlanıb zəncirlənib",
+     "M-22",
+     "Operator"
+    ]
+   ]
+  },
+  {
+   "id": "deep-5",
+   "title": "İstinadlar və əlavə oxu",
+   "notes": "Cari nəşrlərdən və milli qaydalarınızdan istifadə edin.",
+   "layout": "bullets",
+   "items": [
+    "OSHA 29 CFR 1910.147, təhlükəli enerjiyə nəzarət",
+    "OSHA 29 CFR 1910.333, elektrik iş üsulları",
+    "UK Electricity at Work Regulations 1989 və HSE HSR25",
+    "UK HSE HSG85 (2013), elektriklə işdə təhlükəsiz üsullar"
+   ]
+  },
+  {
+   "id": "golden",
+   "layout": "rules",
+   "title": "Elektrik təhlükəsizliyi və LOTO üçün qızıl qaydalar",
+   "items": [
+    "Gərginliksiz işləyin — gərginlik altında iş istisnadır",
+    "Bütün enerji mənbələrini müəyyən edin",
+    "Dayan düyməsi ilə yox, ayırıcı cihazda ayırın",
+    "Öz kilidiniz, açarınız, etiketiniz",
+    "Yığılmış enerjini buraxın",
+    "Cihazı sınayın, test edin, yenidən sınayın",
+    "Toxunmazdan əvvəl işə salmağa cəhd edin",
+    "Başqasının kilidini heç vaxt çıxarmayın",
+    "Avadanlığı yoxlayın; 30 mA qoruyucu",
+    "Gərginlik altında ola biləcək zərərçəkənə toxunmayın"
+   ],
+   "notes": "İstənilən avadanlığa toxunmazdan əvvəl özünüzə deməli on qayda."
+  },
+  {
+   "id": "summary",
+   "layout": "statement",
+   "title": "Sıfır enerji sübut edilir, fərz olunmur",
+   "sub": "Ayır, kilidlə, burax, yoxla — hər dəfə, hər enerji mənbəyində. Sizin kilidiniz sizi qoruyur; fərziyyə heç kimi qorumur.",
+   "notes": "Ayır, kilidlə, burax, yoxla. Sıfır enerji sübut edilir, fərz olunmur."
+  },
+  {
+   "id": "exam-info",
+   "layout": "bullets",
+   "title": "Yekun imtahan",
+   "items": [
+    "Kursun sual bankından təsadüfi seçilmiş 20 sual",
+    "Test: hər sualda bir düzgün cavab",
+    "30 dəqiqə; keçid balı 80% (20-dən 16)",
+    "İki cəhd; ikinci cəhddən əvvəl kursu təkrar edin",
+    "Uğur qazanan namizədlər nömrələnmiş bitirmə sertifikatı alır"
+   ],
+   "notes": "İmtahanda təsadüfi seçilmiş 20 sual, 30 dəqiqə və 80 faiz keçid balı var. İki cəhdiniz var."
+  },
+  {
+   "id": "end",
+   "layout": "end",
+   "title": "Təşəkkür edirik — gərginliksizliyi sübut edin",
+   "sub": "20 suallıq yekun imtahana başlamaq üçün İmtahan bölməsini açın.",
+   "notes": "Hazır olduqda \"İmtahan\" bölməsini açın."
+  }
+ ]
+}
