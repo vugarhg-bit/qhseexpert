@@ -99,7 +99,7 @@
    "layout": "statement",
    "title": "One cubic metre of soil can weigh more than 1.5 tonnes",
    "sub": "When a trench wall fails, the soil arrives faster than anyone can climb out. A worker buried even to the chest can be crushed or unable to breathe.",
-   "notes": "Soil is very heavy: one cubic metre can weigh more than a small car. A person buried to the chest may be unable to breathe even with their head free."
+   "notes": "Soil is very heavy: one cubic metre can weigh more than a small car. A person buried to the chest may be unable to breathe even with their head free.\n\nEven a small fall of soil onto the legs can trap a person and stop circulation."
   },
   {
    "id": "hazards",
@@ -123,7 +123,7 @@
      "Low oxygen, toxic or flammable gas, fumes, flooding"
     ]
    ],
-   "notes": "Collapse is the worst, but not the only one. Falls, buried cables and pipes, vehicles and bad air also injure people.",
+   "notes": "Collapse is the worst, but not the only one. Falls, buried cables and pipes, vehicles and bad air also injure people.\n\nAsk of each: who is at the bottom, who is at the edge and who is passing by?",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"220\" width=\"600\" height=\"380\" rx=\"0\" fill=\"#B8946A\"/><path d=\"M200 220 L200 560 L400 560 L400 220 Z\" fill=\"#8C6A45\"/><path d=\"M400 220 L330 330 L300 560 L400 560 Z\" fill=\"#B8946A\"/><path d=\"M400 220 Q360 260 330 330\" stroke=\"#081B33\" stroke-width=\"5\" fill=\"none\" stroke-dasharray=\"10 8\"/><circle cx=\"320\" cy=\"380\" r=\"18\" fill=\"#B8946A\"/><circle cx=\"290\" cy=\"430\" r=\"14\" fill=\"#B8946A\"/><circle cx=\"340\" cy=\"470\" r=\"20\" fill=\"#B8946A\"/><circle cx=\"300\" cy=\"500\" r=\"12\" fill=\"#B8946A\"/><g transform=\"translate(240,560) scale(0.9)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M520 140 l30 -52 l30 52 z\" fill=\"#F5A623\"/><rect x=\"546\" y=\"104\" width=\"8\" height=\"22\" fill=\"#081B33\"/><circle cx=\"550\" cy=\"134\" r=\"4\" fill=\"#081B33\"/><path d=\"M440 220 l20 -40 M470 220 l10 -30\" stroke=\"#081B33\" stroke-width=\"4\"/></g></svg>"
   },
   {
@@ -131,7 +131,7 @@
    "layout": "statement",
    "title": "No ground can be relied on to stand unsupported in all circumstances",
    "sub": "Dry, hard or 'good' ground can still fail — after rain, from vibration, from loads at the edge or when it dries out. Plan the support before you dig.",
-   "notes": "Ground that stood yesterday may fall today. Drying, rain or vibration change it. Never judge safety from how it looks alone."
+   "notes": "Ground that stood yesterday may fall today. Drying, rain or vibration change it. Never judge safety from how it looks alone.\n\nA common trap is a short job in a shallow trench where nobody thinks support is needed."
   },
   {
    "id": "why-collapse",
@@ -155,7 +155,7 @@
      "Deeper and longer-open excavations carry more risk"
     ]
    ],
-   "notes": "Look for the causes around you: water, weight near the edge, shaking from traffic, depth and how long the hole has been open."
+   "notes": "Look for the causes around you: water, weight near the edge, shaking from traffic, depth and how long the hole has been open.\n\nTrenches next to old excavations or backfill are especially weak."
   },
   {
    "id": "osha",
@@ -187,7 +187,7 @@
      "Daily by a competent person and after rainstorms"
     ]
    ],
-   "notes": "These American figures are widely used on international projects. Notice the trigger depths, access distance, spoil distance and daily inspection."
+   "notes": "These American figures are widely used on international projects. Notice the trigger depths, access distance, spoil distance and daily inspection.\n\nMetric values are conversions; quote the requirement your project adopts."
   },
   {
    "id": "hse-law",
@@ -211,7 +211,7 @@
      "No work until the excavation is safe"
     ]
    ],
-   "notes": "The British approach is a duty to prevent danger, informed by the client about ground and services, with inspections and stopping when unsafe."
+   "notes": "The British approach is a duty to prevent danger, informed by the client about ground and services, with inspections and stopping when unsafe.\n\nStopping work is part of the duty, not a failure of the programme."
   },
   {
    "id": "law-local",
@@ -246,7 +246,7 @@
     "Protective system, access and egress, spoil and plant positions",
     "Nearby buildings, scaffolds, roads and overhead lines"
    ],
-   "notes": "Gather ground, water, services, depth, duration and surroundings. Each affects the protective system.\n\nAsk what was on the site before: old trenches and fill behave differently."
+   "notes": "Gather ground, water, services, depth, duration and surroundings. Each affects the protective system.\n\nAsk what was on the site before: old trenches and fill behave differently.\n\nAsk the client for the service drawings early; some owners need days to respond."
   },
   {
    "id": "hsg47",
@@ -266,7 +266,7 @@
      "Use safe digging practices near the services"
     ]
    ],
-   "notes": "Plan, locate, dig safely. Drawings start the search; detectors and careful digging finish it.",
+   "notes": "Plan, locate, dig safely. Drawings start the search; detectors and careful digging finish it.\n\nUse a cable locator before and during digging, by someone trained to read it.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"200\" width=\"600\" height=\"400\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"0\" y=\"200\" width=\"600\" height=\"14\" fill=\"#6E8B3D\"/><path d=\"M0 330 H600\" stroke=\"#F5A623\" stroke-width=\"18\"/><path d=\"M0 420 H600\" stroke=\"#0E2F56\" stroke-width=\"26\"/><path d=\"M0 500 H600\" stroke=\"#D64545\" stroke-width=\"12\"/><rect x=\"250\" y=\"214\" width=\"120\" height=\"132\" fill=\"#8C6A45\"/><path d=\"M250 330 H370\" stroke=\"#F5A623\" stroke-width=\"18\"/><path d=\"M372 130 L332 280\" stroke=\"#9AA9B8\" stroke-width=\"8\"/><path d=\"M322 272 h24 l-8 24 h-10 z\" fill=\"#9AA9B8\"/><path d=\"M300 214 V300\" stroke=\"#22B38F\" stroke-width=\"5\" stroke-dasharray=\"8 6\"/><g transform=\"translate(200,214) scale(0.75)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M100 214 l-10 -40 h20 z\" fill=\"#F5A623\"/><path d=\"M480 214 l-10 -40 h20 z\" fill=\"#F5A623\"/></g></svg>"
   },
   {
@@ -291,7 +291,7 @@
      "While open, protect, support or remove exposed installations"
     ]
    ],
-   "notes": "Estimate where services are, get owners to mark them, find them exactly as you approach and protect them while the hole is open."
+   "notes": "Estimate where services are, get owners to mark them, find them exactly as you approach and protect them while the hole is open.\n\nSpray marks fade; refresh them and keep photographs."
   },
   {
    "id": "dig-near",
@@ -303,7 +303,7 @@
     "Use safe methods near the marked position, as the permit specifies",
     "Stop and report if you find an unmarked service or damage one"
    ],
-   "notes": "Treat every service as live. A marked line may be a metre off. If you expose something unknown or damage it, stop, keep clear and report."
+   "notes": "Treat every service as live. A marked line may be a metre off. If you expose something unknown or damage it, stop, keep clear and report.\n\nHand dig or use vacuum excavation near marks; a bucket tooth cuts cable sheath easily."
   },
   {
    "id": "overhead",
@@ -327,7 +327,7 @@
      "Spotter, barriers, height limits; ask the owner to isolate or divert"
     ]
    ],
-   "notes": "An excavator boom or a tipping truck can reach a line. Keep the required distance, use a spotter and ask about isolation.",
+   "notes": "An excavator boom or a tipping truck can reach a line. Keep the required distance, use a spotter and ask about isolation.\n\nPut goalposts and signs where plant must pass under lines.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"20\" y=\"540\" width=\"560\" height=\"14\" rx=\"7\" fill=\"#C9D3DE\"/><rect x=\"42\" y=\"70\" width=\"16\" height=\"470\" fill=\"#9AA9B8\"/><rect x=\"542\" y=\"70\" width=\"16\" height=\"470\" fill=\"#9AA9B8\"/><path d=\"M30 90 Q300 140 570 90\" stroke=\"#081B33\" stroke-width=\"5\" fill=\"none\"/><path d=\"M30 90 Q300 140 570 90\" stroke=\"#D64545\" stroke-width=\"90\" fill=\"none\" opacity=\".12\"/><rect x=\"130\" y=\"470\" width=\"180\" height=\"40\" rx=\"18\" fill=\"#081B33\"/><rect x=\"150\" y=\"400\" width=\"140\" height=\"70\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"160\" y=\"350\" width=\"60\" height=\"55\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"170\" y=\"362\" width=\"40\" height=\"28\" rx=\"4\" fill=\"#0E2F56\"/><path d=\"M270 410 L380 270 L450 380\" stroke=\"#F5A623\" stroke-width=\"22\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M450 380 l-30 40 l50 0 z\" fill=\"#081B33\"/><path d=\"M300 300 l-14 -14 M300 300 l14 -14\" stroke=\"#F5A623\" stroke-width=\"0\"/><path d=\"M380 140 V250\" stroke=\"#22B38F\" stroke-width=\"6\"/><path d=\"M368 158 l12 -20 l12 20 M368 232 l12 20 l12 -20\" stroke=\"#22B38F\" stroke-width=\"6\" fill=\"none\"/><g transform=\"translate(520,540) scale(0.75)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"20\" y=\"-176\" width=\"14\" height=\"60\" rx=\"7\" fill=\"#F28C28\" transform=\"rotate(20 27 -120)\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></svg>"
   },
   {
@@ -340,7 +340,7 @@
     "Support adjacent structures with shoring, bracing or underpinning",
     "Get an engineering assessment before digging below a foundation"
    ],
-   "notes": "Objects at the surface can fall in or lose support. Do not dig under footings or walls without an engineer's view."
+   "notes": "Objects at the surface can fall in or lose support. Do not dig under footings or walls without an engineer's view.\n\nA wall that cracks after digging is a sign to stop and get advice."
   },
   {
    "id": "permit",
@@ -364,7 +364,7 @@
      "Toolbox talk on hazards, access, emergency"
     ]
    ],
-   "notes": "The plan becomes a permit, marks on the ground and a briefing. The crew should know hazards, way out and emergency action."
+   "notes": "The plan becomes a permit, marks on the ground and a briefing. The crew should know hazards, way out and emergency action.\n\nThe permit should say depth, location and protection; digging beyond it needs a new check."
   },
   {
    "id": "quiz2",
@@ -386,7 +386,7 @@
    "layout": "statement",
    "title": "From 5 ft (1.5 m) deep, every worker needs protection from cave-in",
    "sub": "The only exceptions: the excavation is entirely in stable rock, or it is less than 5 ft deep and a competent person's examination shows no sign of a potential cave-in.",
-   "notes": "From this depth protection is normally required. Shallower trenches can also need it if the ground is poor or workers bend down inside."
+   "notes": "From this depth protection is normally required. Shallower trenches can also need it if the ground is poor or workers bend down inside.\n\nA person kneeling in a shallow trench can still be buried to the head."
   },
   {
    "id": "options",
@@ -410,7 +410,7 @@
      "Trench boxes protect workers inside if the sides collapse"
     ]
    ],
-   "notes": "Four answers: cut the sides back, step them, hold them or put a strong box around the workers. The choice depends on soil, depth and space."
+   "notes": "Four answers: cut the sides back, step them, hold them or put a strong box around the workers. The choice depends on soil, depth and space.\n\nThink about access for pipes and people when choosing; a box can block both."
   },
   {
    "id": "soil",
@@ -422,7 +422,7 @@
     "Type C is the least stable; stable rock is the most stable",
     "If in doubt, treat the soil as the less stable type"
    ],
-   "notes": "Classification is the base for everything. A competent person tests and looks at the soil. When in doubt, assume the weaker type."
+   "notes": "Classification is the base for everything. A competent person tests and looks at the soil. When in doubt, assume the weaker type.\n\nSoil can change along a trench; reassess when its colour or wetness changes."
   },
   {
    "id": "slope-table",
@@ -455,7 +455,7 @@
      "34°"
     ]
    ],
-   "notes": "The ratio is horizontal to vertical: 1 to 1 means as far out as down. Weaker soil needs a flatter slope and more space."
+   "notes": "The ratio is horizontal to vertical: 1 to 1 means as far out as down. Weaker soil needs a flatter slope and more space.\n\nExample: a 2 m deep cut at 1 to 1 needs 2 m out on each side, so allow the space."
   },
   {
    "id": "slope-pic",
@@ -467,7 +467,7 @@
     "Signs of distress: cut back at least 1/2 : 1 flatter than the maximum",
     "Surcharge loads: the competent person decides how much flatter"
    ],
-   "notes": "Without classification, assume the flattest of these slopes. Weight near the edge or signs of movement need even flatter.",
+   "notes": "Without classification, assume the flattest of these slopes. Weight near the edge or signs of movement need even flatter.\n\nRain or a long open period can turn good soil into a weaker type.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"30\" y=\"110\" width=\"540\" height=\"120\" fill=\"#B8946A\"/><path d=\"M177.5 110 L260 220 L340 220 L422.5 110 Z\" fill=\"#F3F6F9\"/><path d=\"M177.5 110 L260 220\" stroke=\"#22B38F\" stroke-width=\"8\"/><path d=\"M340 220 L422.5 110\" stroke=\"#22B38F\" stroke-width=\"8\"/><rect x=\"60\" y=\"140\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#22B38F\"/><rect x=\"30\" y=\"290\" width=\"540\" height=\"120\" fill=\"#B8946A\"/><path d=\"M150.0 290 L260 400 L340 400 L450.0 290 Z\" fill=\"#F3F6F9\"/><path d=\"M150.0 290 L260 400\" stroke=\"#F5A623\" stroke-width=\"8\"/><path d=\"M340 400 L450.0 290\" stroke=\"#F5A623\" stroke-width=\"8\"/><rect x=\"60\" y=\"320\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#F5A623\"/><rect x=\"30\" y=\"470\" width=\"540\" height=\"120\" fill=\"#B8946A\"/><path d=\"M95.0 470 L260 580 L340 580 L505.0 470 Z\" fill=\"#F3F6F9\"/><path d=\"M95.0 470 L260 580\" stroke=\"#F28C28\" stroke-width=\"8\"/><path d=\"M340 580 L505.0 470\" stroke=\"#F28C28\" stroke-width=\"8\"/><rect x=\"60\" y=\"500\" width=\"40\" height=\"40\" rx=\"8\" fill=\"#F28C28\"/></g></svg>"
   },
   {
@@ -480,7 +480,7 @@
     "Benching cannot be done in Type C soil",
     "Bench dimensions follow Appendix B or the engineer's design"
    ],
-   "notes": "Steps reduce the height of each face. They are not permitted in the weakest soil.",
+   "notes": "Steps reduce the height of each face. They are not permitted in the weakest soil.\n\nKeep benches free of spoil and tools.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"150\" width=\"600\" height=\"450\" rx=\"0\" fill=\"#B8946A\"/><path d=\"M120 150 L120 230 L180 230 L180 310 L240 310 L240 390 L360 390 L360 310 L420 310 L420 230 L480 230 L480 150 Z\" fill=\"#F3F6F9\"/><path d=\"M120 150 L120 230 L180 230 L180 310 L240 310 L240 390 L360 390 L360 310 L420 310 L420 230 L480 230 L480 150\" stroke=\"#F5A623\" stroke-width=\"6\" fill=\"none\"/><g transform=\"translate(300,390) scale(0.8)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></g></svg>"
   },
   {
@@ -505,7 +505,7 @@
      "No work on faces above other workers unless they are protected"
     ]
    ],
-   "notes": "Supports are installed from the top down without anyone being in unprotected ground, and removed from the bottom up.",
+   "notes": "Supports are installed from the top down without anyone being in unprotected ground, and removed from the bottom up.\n\nWorkers install supports from outside or from a protected place.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"200\" width=\"600\" height=\"400\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"200\" y=\"200\" width=\"200\" height=\"360\" fill=\"#8C6A45\"/><rect x=\"200\" y=\"190\" width=\"24\" height=\"370\" fill=\"#F5A623\"/><rect x=\"376\" y=\"190\" width=\"24\" height=\"370\" fill=\"#F5A623\"/><rect x=\"224\" y=\"250\" width=\"152\" height=\"14\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"286\" y=\"244\" width=\"28\" height=\"26\" rx=\"5\" fill=\"#0E2F56\"/><rect x=\"224\" y=\"360\" width=\"152\" height=\"14\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"286\" y=\"354\" width=\"28\" height=\"26\" rx=\"5\" fill=\"#0E2F56\"/><rect x=\"224\" y=\"470\" width=\"152\" height=\"14\" rx=\"7\" fill=\"#9AA9B8\"/><rect x=\"286\" y=\"464\" width=\"28\" height=\"26\" rx=\"5\" fill=\"#0E2F56\"/></g></svg>"
   },
   {
@@ -518,7 +518,7 @@
     "Dig no more than 2 ft (0.61 m) below the shield, and only if rated for full depth",
     "Shield sides extend above the vertical part of the trench wall"
    ],
-   "notes": "A box protects only those inside it. Nobody stays in it while it is moved, and the box must be rated for the depth.",
+   "notes": "A box protects only those inside it. Nobody stays in it while it is moved, and the box must be rated for the depth.\n\nMove people out before the excavator moves the box; chains can fail.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"200\" width=\"600\" height=\"400\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"170\" y=\"200\" width=\"260\" height=\"360\" fill=\"#8C6A45\"/><rect x=\"170\" y=\"170\" width=\"26\" height=\"370\" fill=\"#9AA9B8\"/><rect x=\"404\" y=\"170\" width=\"26\" height=\"370\" fill=\"#9AA9B8\"/><rect x=\"196\" y=\"240\" width=\"208\" height=\"18\" rx=\"6\" fill=\"#0E2F56\"/><rect x=\"196\" y=\"380\" width=\"208\" height=\"18\" rx=\"6\" fill=\"#0E2F56\"/><g transform=\"translate(300,560) scale(0.9)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M450 170 V200\" stroke=\"#22B38F\" stroke-width=\"6\"/><path d=\"M440 170 h20 M440 200 h20\" stroke=\"#22B38F\" stroke-width=\"6\"/></g></svg>"
   },
   {
@@ -543,7 +543,7 @@
      "Different soil, water or loads: stop and re-assess the design"
     ]
    ],
-   "notes": "Deeper or unusual excavations need an engineer. Keep the design at the site and re-assess if conditions differ."
+   "notes": "Deeper or unusual excavations need an engineer. Keep the design at the site and re-assess if conditions differ.\n\nDo not alter a designed system on site without the designer's agreement."
   },
   {
    "id": "quiz3",
@@ -570,7 +570,7 @@
     "Ladders on a firm, level base, extending at least 1 m above the landing",
     "Never climb the shoring or the trench box frame"
    ],
-   "notes": "A ladder must be close and reach above the top. Nobody should walk more than the allowed distance to get out, and never climb on supports.",
+   "notes": "A ladder must be close and reach above the top. Nobody should walk more than the allowed distance to get out, and never climb on supports.\n\nIn an emergency a ladder at the far end may be useless; plan two where the trench is long.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"220\" width=\"600\" height=\"380\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"40\" y=\"220\" width=\"520\" height=\"300\" fill=\"#8C6A45\"/><path d=\"M160 520 L180 160 M190 520 L210 160\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><path d=\"M162 478 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M164 436 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M166 394 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M168 352 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M170 310 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M172 268 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M174 226 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M176 184 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M440 520 L460 160 M470 520 L490 160\" stroke=\"#9AA9B8\" stroke-width=\"7\"/><path d=\"M442 478 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M444 436 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M446 394 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M448 352 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M450 310 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M452 268 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M454 226 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><path d=\"M456 184 h30\" stroke=\"#9AA9B8\" stroke-width=\"6\"/><g transform=\"translate(300,520) scale(0.8)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M200 560 H440\" stroke=\"#22B38F\" stroke-width=\"6\"/><path d=\"M200 545 V575 M440 545 V575\" stroke=\"#22B38F\" stroke-width=\"6\"/></g></svg>"
   },
   {
@@ -583,7 +583,7 @@
     "Scale loose rock or soil from the faces, or barricade it",
     "Spoil at the edge adds load and can trigger a collapse"
    ],
-   "notes": "Heavy heaps near the edge push the wall and roll back in. Keep them away and remove loose stones from the faces.",
+   "notes": "Heavy heaps near the edge push the wall and roll back in. Keep them away and remove loose stones from the faces.\n\nPut spoil on one side if possible and leave the other for access.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"300\" width=\"600\" height=\"300\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"80\" y=\"300\" width=\"160\" height=\"280\" fill=\"#8C6A45\"/><path d=\"M320 300 Q420 170 540 300 Z\" fill=\"#8C6A45\"/><path d=\"M240 270 H320\" stroke=\"#22B38F\" stroke-width=\"6\"/><path d=\"M240 255 V285 M320 255 V285\" stroke=\"#22B38F\" stroke-width=\"6\"/><rect x=\"250\" y=\"292\" width=\"62\" height=\"8\" fill=\"#0E2F56\"/><g transform=\"translate(160,580) scale(0.85)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g></g></svg>"
   },
   {
@@ -608,14 +608,14 @@
      "No petrol or diesel engines in excavations without fume control"
     ]
    ],
-   "notes": "Vehicles add weight and may slide in. Use barriers or stop blocks and keep engine fumes out of the trench."
+   "notes": "Vehicles add weight and may slide in. Use barriers or stop blocks and keep engine fumes out of the trench.\n\nUse a banksman where the operator cannot see the edge."
   },
   {
    "id": "loads",
    "layout": "statement",
    "title": "Nobody stands under a load being lifted or dug",
    "sub": "Keep workers clear of buckets, pipes and materials handled by excavators or cranes. Workers in the trench stand clear while loads are lowered in.",
-   "notes": "People in the trench move clear when pipes or materials are lowered. A bucket is never passed over heads."
+   "notes": "People in the trench move clear when pipes or materials are lowered. A bucket is never passed over heads.\n\nNever ride in a bucket to get out."
   },
   {
    "id": "edges",
@@ -627,7 +627,7 @@
     "Guardrails on walkways 6 ft (1.8 m) or more above lower levels",
     "Cover or backfill pits and wells when work stops"
    ],
-   "notes": "Barriers keep people and vehicles from falling in. Crossings need proper walkways, not a loose board.",
+   "notes": "Barriers keep people and vehicles from falling in. Crossings need proper walkways, not a loose board.\n\nBarriers must be strong enough for the traffic around, not just tape.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"300\" width=\"600\" height=\"300\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"200\" y=\"300\" width=\"200\" height=\"280\" fill=\"#8C6A45\"/><rect x=\"150\" y=\"286\" width=\"300\" height=\"16\" fill=\"#F5A623\"/><rect x=\"155\" y=\"200\" width=\"10\" height=\"90\" fill=\"#9AA9B8\"/><rect x=\"295\" y=\"200\" width=\"10\" height=\"90\" fill=\"#9AA9B8\"/><rect x=\"435\" y=\"200\" width=\"10\" height=\"90\" fill=\"#9AA9B8\"/><rect x=\"150\" y=\"200\" width=\"300\" height=\"9\" fill=\"#22B38F\"/><rect x=\"150\" y=\"244\" width=\"300\" height=\"9\" fill=\"#22B38F\"/><g transform=\"translate(300,286) scale(0.75)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"40\" y=\"240\" width=\"10\" height=\"60\" fill=\"#9AA9B8\"/><rect x=\"540\" y=\"240\" width=\"10\" height=\"60\" fill=\"#9AA9B8\"/><rect x=\"30\" y=\"246\" width=\"110\" height=\"12\" fill=\"#D64545\"/><rect x=\"460\" y=\"246\" width=\"110\" height=\"12\" fill=\"#D64545\"/></g></svg>"
   },
   {
@@ -655,7 +655,7 @@
     "Test before entry in excavations over 4 ft (1.22 m) where a hazard could exist",
     "Re-test as often as necessary while controls are in use"
    ],
-   "notes": "A deep trench can hold gas like a tank. Test where a hazard could exist and repeat while work goes on.",
+   "notes": "A deep trench can hold gas like a tank. Test where a hazard could exist and repeat while work goes on.\n\nA generator or vehicle running near the edge can fill a trench with exhaust.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"220\" width=\"600\" height=\"380\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"200\" y=\"220\" width=\"200\" height=\"350\" fill=\"#8C6A45\"/><path d=\"M300 300 C330 360 260 420 300 520\" stroke=\"#F5A623\" stroke-width=\"5\" fill=\"none\" stroke-dasharray=\"10 8\"/><rect x=\"270\" y=\"500\" width=\"60\" height=\"50\" rx=\"10\" fill=\"#F5A623\"/><rect x=\"282\" y=\"510\" width=\"36\" height=\"18\" rx=\"4\" fill=\"#081B33\"/><g transform=\"translate(470,220) scale(0.85)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><path d=\"M496 110 C540 120 400 200 330 260 L300 300\" stroke=\"#081B33\" stroke-width=\"4\" fill=\"none\"/><path d=\"M210 520 c20 -20 40 -20 60 0\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\" opacity=\".6\"/><path d=\"M330 470 c20 -20 40 -20 60 0\" stroke=\"#9AA9B8\" stroke-width=\"6\" fill=\"none\" opacity=\".6\"/></g></svg>"
   },
   {
@@ -684,7 +684,7 @@
      "Readily available where hazards may develop"
     ]
    ],
-   "notes": "These limits tell when the air is not acceptable. Stop, ventilate and keep rescue equipment at hand."
+   "notes": "These limits tell when the air is not acceptable. Stop, ventilate and keep rescue equipment at hand.\n\nIf readings approach a limit, get out first and then investigate."
   },
   {
    "id": "water",
@@ -696,7 +696,7 @@
     "Divert surface run-off away from the excavation",
     "Supports must also control the entry of groundwater"
    ],
-   "notes": "Water softens sides and floor. Remove it under supervision and keep surface water away.",
+   "notes": "Water softens sides and floor. Remove it under supervision and keep surface water away.\n\nPumping can draw soil from the sides; watch for it.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"220\" width=\"600\" height=\"380\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"180\" y=\"220\" width=\"240\" height=\"350\" fill=\"#8C6A45\"/><rect x=\"180\" y=\"470\" width=\"240\" height=\"100\" fill=\"#4A90C2\" opacity=\".85\"/><path d=\"M200 490 q15 -10 30 0\" stroke=\"#FFFFFF\" stroke-width=\"4\" fill=\"none\"/><path d=\"M260 490 q15 -10 30 0\" stroke=\"#FFFFFF\" stroke-width=\"4\" fill=\"none\"/><path d=\"M320 490 q15 -10 30 0\" stroke=\"#FFFFFF\" stroke-width=\"4\" fill=\"none\"/><path d=\"M380 490 q15 -10 30 0\" stroke=\"#FFFFFF\" stroke-width=\"4\" fill=\"none\"/><rect x=\"460\" y=\"160\" width=\"90\" height=\"60\" rx=\"10\" fill=\"#0E2F56\"/><path d=\"M470 220 V200 M540 220 V200\" stroke=\"#081B33\" stroke-width=\"6\"/><path d=\"M460 190 C380 200 300 300 300 480\" stroke=\"#081B33\" stroke-width=\"10\" fill=\"none\"/><path d=\"M90 80 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M130 120 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M60 140 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M160 70 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M520 70 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/></g></svg>"
   },
   {
@@ -704,7 +704,7 @@
    "layout": "statement",
    "title": "After rain, the excavation is a new excavation",
    "sub": "Rain softens the ground, adds weight and undermines the sides. A competent person inspects again before anyone goes back in.",
-   "notes": "Yesterday's inspection does not cover today after rain. Wait for the competent person."
+   "notes": "Yesterday's inspection does not cover today after rain. Wait for the competent person.\n\nAlso inspect after frost and thaw, which loosen faces."
   },
   {
    "id": "structures",
@@ -728,7 +728,7 @@
      "Traffic and plant near the edge add load and vibration"
     ]
    ],
-   "notes": "Removing soil near a building or road can remove its support. Get advice before digging close."
+   "notes": "Removing soil near a building or road can remove its support. Get advice before digging close.\n\nPhotograph nearby buildings before digging, so changes can be seen."
   },
   {
    "id": "quiz5",
@@ -750,7 +750,7 @@
    "layout": "statement",
    "title": "The competent person can see the hazards — and can stop the work",
    "sub": "OSHA describes the competent person as able to identify existing and predictable hazards, and authorised to take prompt corrective measures to eliminate them.",
-   "notes": "A competent person knows what to look for and has authority to act. A name on a form is not enough."
+   "notes": "A competent person knows what to look for and has authority to act. A name on a form is not enough.\n\nIf you are not sure who the competent person is today, ask before entering."
   },
   {
    "id": "inspect",
@@ -774,7 +774,7 @@
      "HSE: a written report is needed for most inspections"
     ]
    ],
-   "notes": "Check every day, during the shift when conditions change, after rain and after any fall or damage. Write it down.",
+   "notes": "Check every day, during the shift when conditions change, after rain and after any fall or damage. Write it down.\n\nNote the date, time, weather and findings; sign it.",
    "svg": "<svg viewBox=\"0 0 600 600\" xmlns=\"http://www.w3.org/2000/svg\"><defs><clipPath id=\"c\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\"/></clipPath></defs><g clip-path=\"url(#c)\"><rect x=\"0\" y=\"0\" width=\"600\" height=\"600\" rx=\"36\" fill=\"#F3F6F9\"/><rect x=\"0\" y=\"260\" width=\"600\" height=\"340\" rx=\"0\" fill=\"#B8946A\"/><rect x=\"250\" y=\"260\" width=\"200\" height=\"320\" fill=\"#8C6A45\"/><rect x=\"250\" y=\"250\" width=\"20\" height=\"330\" fill=\"#F5A623\"/><rect x=\"430\" y=\"250\" width=\"20\" height=\"330\" fill=\"#F5A623\"/><rect x=\"270\" y=\"330\" width=\"160\" height=\"14\" fill=\"#0E2F56\"/><g transform=\"translate(150,260) scale(1.0)\"><rect x=\"-22\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"6\" y=\"-60\" width=\"16\" height=\"60\" rx=\"7\" fill=\"#0E2F56\"/><rect x=\"-26\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"4\" y=\"-6\" width=\"22\" height=\"10\" rx=\"4\" fill=\"#081B33\"/><rect x=\"-28\" y=\"-132\" width=\"56\" height=\"78\" rx=\"16\" fill=\"#F28C28\"/><rect x=\"-28\" y=\"-104\" width=\"56\" height=\"8\" fill=\"#FFFFFF\" opacity=\".85\"/><rect x=\"24\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><rect x=\"-38\" y=\"-128\" width=\"14\" height=\"58\" rx=\"7\" fill=\"#F28C28\"/><circle cx=\"0\" cy=\"-156\" r=\"22\" fill=\"#E0A878\"/><path d=\"M-26 -160 A26 24 0 0 1 26 -160 Z\" fill=\"#FFFFFF\"/><rect x=\"-30\" y=\"-162\" width=\"60\" height=\"7\" rx=\"3\" fill=\"#FFFFFF\"/></g><rect x=\"170\" y=\"140\" width=\"60\" height=\"78\" rx=\"6\" fill=\"#FFFFFF\" stroke=\"#C9D3DE\" stroke-width=\"4\"/><rect x=\"178\" y=\"152\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#22B38F\"/><rect x=\"196\" y=\"155\" width=\"26\" height=\"6\" fill=\"#C9D3DE\"/><rect x=\"178\" y=\"172\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#22B38F\"/><rect x=\"196\" y=\"175\" width=\"26\" height=\"6\" fill=\"#C9D3DE\"/><rect x=\"178\" y=\"192\" width=\"12\" height=\"12\" rx=\"2\" fill=\"#22B38F\"/><rect x=\"196\" y=\"195\" width=\"26\" height=\"6\" fill=\"#C9D3DE\"/><path d=\"M470 80 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M510 110 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M440 120 l-6 18\" stroke=\"#4A90C2\" stroke-width=\"4\"/><path d=\"M430 70 a30 22 0 0 1 60 -10 a26 20 0 0 1 50 10 a20 16 0 0 1 -10 30 h-90 a20 16 0 0 1 -10 -30 z\" fill=\"#9AA9B8\"/></g></svg>"
   },
   {
@@ -787,7 +787,7 @@
     "Water seeping in or pooling at the bottom",
     "Damaged, displaced or missing shoring members"
    ],
-   "notes": "Cracks behind the edge, bulging or crumbling faces, water and moved supports are warnings of collapse."
+   "notes": "Cracks behind the edge, bulging or crumbling faces, water and moved supports are warnings of collapse.\n\nSmall soil falls are a warning, not housekeeping."
   },
   {
    "id": "stop",
@@ -811,7 +811,7 @@
      "Re-enter only after inspection and repair"
     ]
    ],
-   "notes": "Get out first, warn others, report and return only after repair. Do not stay to \"finish this joint\"."
+   "notes": "Get out first, warn others, report and return only after repair. Do not stay to \"finish this joint\".\n\nDo not go back for tools."
   },
   {
    "id": "emergency",
@@ -823,7 +823,7 @@
     "Do not jump into an unprotected trench — a second collapse is likely",
     "Follow the site emergency plan; rescuers need protection too"
    ],
-   "notes": "Call for help and stop plant. Jumping in often creates a second victim. Trained rescuers use protection."
+   "notes": "Call for help and stop plant. Jumping in often creates a second victim. Trained rescuers use protection.\n\nKeep others away from the edge; their weight may cause a second fall."
   },
   {
    "id": "quiz6",

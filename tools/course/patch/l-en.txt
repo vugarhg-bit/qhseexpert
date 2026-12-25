@@ -1422,52 +1422,52 @@ cover|You study this course on your own. It explains electrical danger and locko
 objectives|After the course you should be able to recognise electrical hazards, check portable equipment, follow the isolation sequence and prove that energy is gone.//Think of one machine at your work and imagine isolating it.
 agenda|The course goes from hazards and law to daily safety, lockout principles, the sequence, group work and restoring power.
 p1|Electricity cannot be seen or heard before it hurts. This part shows how it harms and what the law expects.
-hazards|Shock is not the only danger: burns, arc flash, fire and falls after a shock also injure and kill.
-shock|You are shocked when your body joins a live part to earth or to another voltage. Water and metal make it easier and locked muscles can stop you letting go.
-current|The figures are approximate and depend on time and path. The point: currents far smaller than a household appliance uses can kill.
-arc|An arc flash releases heat and pressure in an instant, from a slip of a tool or a fault. No reaction is fast enough, so work dead.
-eawr|The British regulations are a clear model: systems safe, means to isolate, made-dead equipment kept dead, live work only exceptionally, competent people.
-reg14|Live work needs all three conditions at once. Convenience or saving time does not meet them.
+hazards|Shock is not the only danger: burns, arc flash, fire and falls after a shock also injure and kill.//A small shock on a ladder can still kill through the fall that follows. Think about what happens next, not only the current.
+shock|You are shocked when your body joins a live part to earth or to another voltage. Water and metal make it easier and locked muscles can stop you letting go.//Two points of contact are enough, for example one hand on a live part and the other on an earthed frame.
+current|The figures are approximate and depend on time and path. The point: currents far smaller than a household appliance uses can kill.//Ordinary household circuits can supply far more current than any figure in this table.
+arc|An arc flash releases heat and pressure in an instant, from a slip of a tool or a fault. No reaction is fast enough, so work dead.//Burns can happen without touching anything, from an arm's length or more away.
+eawr|The British regulations are a clear model: systems safe, means to isolate, made-dead equipment kept dead, live work only exceptionally, competent people.//Notice that the duty covers the system, the work and the protective equipment together.
+reg14|Live work needs all three conditions at once. Convenience or saving time does not meet them.//Write down the reasons before live work. If you cannot write a convincing reason, it must be dead.
 osha-lsr|International sites often use these references. They agree on the main idea: isolate and verify before work.
 law-local|National law and the client's isolation standard come first. Follow the stricter rule where they differ.
 quiz1|No. Speed is not enough. It must be unreasonable to work dead, reasonable to work live and safe precautions must be in place.
 p2|Most electrical injuries involve ordinary tools and leads.
-portable|Choose equipment for the conditions, use battery or low voltage where possible, protect with a residual current device and leave repairs to competent people.
-rcd|A residual current device cuts power quickly if current leaks to earth. It lowers the harm but cannot prevent every shock, so do not rely on it alone.
-user-check|Before you plug in, look at plug, cable and casing. A minute of looking finds most faults.
-intervals|Higher voltage equipment is checked more often. Ask what inspection your site requires and look for the label.
-overhead|Assume every line is live and every area may hide cables. Plan routes, keep distance and locate before digging.
-wet|Wet, cramped and flammable places need special tools and rules. Low voltage or battery tools reduce the risk.
+portable|Choose equipment for the conditions, use battery or low voltage where possible, protect with a residual current device and leave repairs to competent people.//Coiled extension reels can overheat under load; unwind them fully.
+rcd|A residual current device cuts power quickly if current leaks to earth. It lowers the harm but cannot prevent every shock, so do not rely on it alone.//If the test button does not trip the device, do not use the circuit and report it.
+user-check|Before you plug in, look at plug, cable and casing. A minute of looking finds most faults.//Smell and touch of a plug after use also tell something: heat or a burning smell means stop.
+intervals|Higher voltage equipment is checked more often. Ask what inspection your site requires and look for the label.//A label with a date helps, but your own look before use is still required.
+overhead|Assume every line is live and every area may hide cables. Plan routes, keep distance and locate before digging.//Contact does not need to happen: at high voltage, coming too close can be enough.
+wet|Wet, cramped and flammable places need special tools and rules. Low voltage or battery tools reduce the risk.//Inside a metal tank your whole body can be in contact with earth, so the rules are stricter there.
 quiz2|No. Tape hides damage and can fail. Remove it from use and report it.
 p3|Lockout stops energy from reaching the person working on equipment.
-loto-what|Every year people are hurt when a machine starts while they are inside it. Lockout puts a physical barrier that only the worker can remove.
-energies|List every source before you start: electricity, motion, gravity, pressure, heat and chemicals. One forgotten source is enough.
-people|The person who locks is the authorised one. People who use the machine must know, and others must not interfere.
-devices|A stop button tells the machine to stop. An isolator, valve or breaker separates it from its energy. Only the second is isolation.
-lock-vs-tag|A lock physically prevents operation. A tag only asks. Use locks whenever possible; many sites allow nothing else.
-lock-req|Locks and tags must be strong, recognisable and personal, and not used for other things such as toolboxes.
+loto-what|Every year people are hurt when a machine starts while they are inside it. Lockout puts a physical barrier that only the worker can remove.//Typical moments of danger are clearing a jam, cleaning and "just a quick adjustment".
+energies|List every source before you start: electricity, motion, gravity, pressure, heat and chemicals. One forgotten source is enough.//Example: a press can be electrically isolated while its raised ram still waits to fall.
+people|The person who locks is the authorised one. People who use the machine must know, and others must not interfere.//Before locking, the authorised person tells affected people what will be stopped and why.
+devices|A stop button tells the machine to stop. An isolator, valve or breaker separates it from its energy. Only the second is isolation.//Emergency stops are for stopping quickly, never for isolation.
+lock-vs-tag|A lock physically prevents operation. A tag only asks. Use locks whenever possible; many sites allow nothing else.//Hang the tag with the lock: the lock holds, the tag tells who and why.
+lock-req|Locks and tags must be strong, recognisable and personal, and not used for other things such as toolboxes.//Each lock has one key, kept by its owner. Master keys defeat the purpose.
 quiz3|No. Tape on a button stops nothing. Isolate at the breaker or disconnect and lock it.
 p4|The order of steps protects you. Skipping one can leave energy behind.
-sequence|Prepare, shut down, isolate, lock, release stored energy and verify. Say each step aloud if it helps you not to skip.
-steps-pic|Use the written procedure for that equipment. Check drawings against the real labels, isolate near the job and record every point.
-stored|Power off does not mean safe: a capacitor holds charge, a line holds pressure, a raised part can fall. Release or block, and check it does not build up again.
-verify|Try to start it, test it and only then touch. Return the controls to off afterwards so it does not start when power returns.
-prove|Check the tester, test every combination, then check the tester again. A dead tester looks exactly like a dead cable.
-testers|Use the right instrument for the voltage, with guarded probes and undamaged leads. Voltage sticks are for warning, not proof.
+sequence|Prepare, shut down, isolate, lock, release stored energy and verify. Say each step aloud if it helps you not to skip.//Announce shutdown first so nobody restarts the machine believing it has tripped.
+steps-pic|Use the written procedure for that equipment. Check drawings against the real labels, isolate near the job and record every point.//If the label on site differs from the drawing, stop and have it resolved before working.
+stored|Power off does not mean safe: a capacitor holds charge, a line holds pressure, a raised part can fall. Release or block, and check it does not build up again.//Stored energy can return, for example pressure creeping back through a leaking valve. Check again during long jobs.
+verify|Try to start it, test it and only then touch. Return the controls to off afterwards so it does not start when power returns.//Stand clear while trying to start, in case the isolation is wrong.
+prove|Check the tester, test every combination, then check the tester again. A dead tester looks exactly like a dead cable.//Write the result and time on the permit; after a break, prove dead again.
+testers|Use the right instrument for the voltage, with guarded probes and undamaged leads. Voltage sticks are for warning, not proof.//Look for the voltage and category rating printed on the instrument before use.
 quiz4|Test the detector on a known live source or proving unit again. Only then can you trust the reading.
 p5|Several people and long jobs need extra rules.
-group|A group system still gives every person their own lock. The energy stays off until the last lock is removed.
-hasp|A hasp lets several locks hold one isolator. Never work under another person's lock or lend yours.
-shift|The new shift locks on before the old one locks off, so there is never a gap. Say what is isolated and what is not.
-contractors|Two companies may use different procedures. Agree one before work so that nobody removes something they should not.
-testing|If equipment must run for a test, clear people, remove locks by the procedure, test, then isolate and lock again before touching.
-removal|A lock belongs to its owner. Removing it is exceptional, needs the written procedure, proof the person is not there, and telling them.
+group|A group system still gives every person their own lock. The energy stays off until the last lock is removed.//Count the locks on the box before restoring: one lock left means one person may still be inside.
+hasp|A hasp lets several locks hold one isolator. Never work under another person's lock or lend yours.//If there is no room for your lock, fit a second hasp; never work without it.
+shift|The new shift locks on before the old one locks off, so there is never a gap. Say what is isolated and what is not.//Do not leave a lock as a "reminder" without telling anyone; hand it over in writing.
+contractors|Two companies may use different procedures. Agree one before work so that nobody removes something they should not.//Brief contractors on your tag colours and where keys are kept.
+testing|If equipment must run for a test, clear people, remove locks by the procedure, test, then isolate and lock again before touching.//The test is the most dangerous moment because people think the job is nearly over.
+removal|A lock belongs to its owner. Removing it is exceptional, needs the written procedure, proof the person is not there, and telling them.//Cutting a lock is not a shortcut; the record shows who authorised it and why.
 quiz5|Only the formal removal procedure applies. A telephone message or a supervisor's guess is not enough.
 p6|Restarting is as dangerous as starting work.
-release|Check tools, guards and people, remove locks and tell affected staff. Then energise.
-inspect-train|Procedures are inspected and people trained at intervals and whenever the job changes.
-accident|Protect yourself first: a live casualty can shock the rescuer. Cut the power, call, then give first aid.
-report|A shock that seemed minor may affect the heart later, so get checked. Report it so the cause is found.
+release|Check tools, guards and people, remove locks and tell affected staff. Then energise.//Walk around the machine and count people before energising.
+inspect-train|Procedures are inspected and people trained at intervals and whenever the job changes.//Inspection means watching a real isolation, not reading the file.
+accident|Protect yourself first: a live casualty can shock the rescuer. Cut the power, call, then give first aid.//Shout for help at once. A dry, non-conducting object may move a cable only if you are trained and it is safe.
+report|A shock that seemed minor may affect the heart later, so get checked. Report it so the cause is found.//Keep the damaged plug or lead; it shows what failed.
 quiz6|No. Each person removes their own lock after confirming they are clear, and staff are told first.
 deep-1|Isolation fails through wrong labels, hidden energy, shared locks and hurried restarts.
 deep-2|The illustrative lamp showed a second supply. Test every conductor and believe the indication, not the drawing alone.
@@ -1484,54 +1484,54 @@ cover|You study this course on your own. It explains why excavations collapse, h
 objectives|After the course you should be able to recognise the hazards, understand the protective systems, check access and edges and know when to get out.//Think of a trench you have seen and judge it as you learn.
 agenda|The course covers hazards and law, planning and services, protection systems, access and edges, atmosphere and water, then inspection and emergencies.
 p1|A trench looks harmless until it moves. This part explains the dangers.
-weight|Soil is very heavy: one cubic metre can weigh more than a small car. A person buried to the chest may be unable to breathe even with their head free.
-hazards|Collapse is the worst, but not the only one. Falls, buried cables and pipes, vehicles and bad air also injure people.
-no-ground|Ground that stood yesterday may fall today. Drying, rain or vibration change it. Never judge safety from how it looks alone.
-why-collapse|Look for the causes around you: water, weight near the edge, shaking from traffic, depth and how long the hole has been open.
-osha|These American figures are widely used on international projects. Notice the trigger depths, access distance, spoil distance and daily inspection.
-hse-law|The British approach is a duty to prevent danger, informed by the client about ground and services, with inspections and stopping when unsafe.
+weight|Soil is very heavy: one cubic metre can weigh more than a small car. A person buried to the chest may be unable to breathe even with their head free.//Even a small fall of soil onto the legs can trap a person and stop circulation.
+hazards|Collapse is the worst, but not the only one. Falls, buried cables and pipes, vehicles and bad air also injure people.//Ask of each: who is at the bottom, who is at the edge and who is passing by?
+no-ground|Ground that stood yesterday may fall today. Drying, rain or vibration change it. Never judge safety from how it looks alone.//A common trap is a short job in a shallow trench where nobody thinks support is needed.
+why-collapse|Look for the causes around you: water, weight near the edge, shaking from traffic, depth and how long the hole has been open.//Trenches next to old excavations or backfill are especially weak.
+osha|These American figures are widely used on international projects. Notice the trigger depths, access distance, spoil distance and daily inspection.//Metric values are conversions; quote the requirement your project adopts.
+hse-law|The British approach is a duty to prevent danger, informed by the client about ground and services, with inspections and stopping when unsafe.//Stopping work is part of the duty, not a failure of the programme.
 law-local|National law and the client's standard come first. Where they differ, apply the stricter rule.
 quiz1|Yes. Two days standing proves nothing about the next hour. Follow the depth rules and the competent person's decision.
 p2|Most collapses and strikes are prevented before digging starts.
-plan|Gather ground, water, services, depth, duration and surroundings. Each affects the protective system.//Ask what was on the site before: old trenches and fill behave differently.
-hsg47|Plan, locate, dig safely. Drawings start the search; detectors and careful digging finish it.
-osha-utilities|Estimate where services are, get owners to mark them, find them exactly as you approach and protect them while the hole is open.
-dig-near|Treat every service as live. A marked line may be a metre off. If you expose something unknown or damage it, stop, keep clear and report.
-overhead|An excavator boom or a tipping truck can reach a line. Keep the required distance, use a spotter and ask about isolation.
-surface|Objects at the surface can fall in or lose support. Do not dig under footings or walls without an engineer's view.
-permit|The plan becomes a permit, marks on the ground and a briefing. The crew should know hazards, way out and emergency action.
+plan|Gather ground, water, services, depth, duration and surroundings. Each affects the protective system.//Ask what was on the site before: old trenches and fill behave differently.//Ask the client for the service drawings early; some owners need days to respond.
+hsg47|Plan, locate, dig safely. Drawings start the search; detectors and careful digging finish it.//Use a cable locator before and during digging, by someone trained to read it.
+osha-utilities|Estimate where services are, get owners to mark them, find them exactly as you approach and protect them while the hole is open.//Spray marks fade; refresh them and keep photographs.
+dig-near|Treat every service as live. A marked line may be a metre off. If you expose something unknown or damage it, stop, keep clear and report.//Hand dig or use vacuum excavation near marks; a bucket tooth cuts cable sheath easily.
+overhead|An excavator boom or a tipping truck can reach a line. Keep the required distance, use a spotter and ask about isolation.//Put goalposts and signs where plant must pass under lines.
+surface|Objects at the surface can fall in or lose support. Do not dig under footings or walls without an engineer's view.//A wall that cracks after digging is a sign to stop and get advice.
+permit|The plan becomes a permit, marks on the ground and a briefing. The crew should know hazards, way out and emergency action.//The permit should say depth, location and protection; digging beyond it needs a new check.
 quiz2|No. Missing on a drawing does not mean missing in the ground. Locate on site and dig by safe methods.
 p3|This part is the heart of trench safety: how to stop the sides falling on people.
-when|From this depth protection is normally required. Shallower trenches can also need it if the ground is poor or workers bend down inside.
-options|Four answers: cut the sides back, step them, hold them or put a strong box around the workers. The choice depends on soil, depth and space.
-soil|Classification is the base for everything. A competent person tests and looks at the soil. When in doubt, assume the weaker type.
-slope-table|The ratio is horizontal to vertical: 1 to 1 means as far out as down. Weaker soil needs a flatter slope and more space.
-slope-pic|Without classification, assume the flattest of these slopes. Weight near the edge or signs of movement need even flatter.
-bench|Steps reduce the height of each face. They are not permitted in the weakest soil.
-shoring|Supports are installed from the top down without anyone being in unprotected ground, and removed from the bottom up.
-shields|A box protects only those inside it. Nobody stays in it while it is moved, and the box must be rated for the depth.
-engineer|Deeper or unusual excavations need an engineer. Keep the design at the site and re-assess if conditions differ.
+when|From this depth protection is normally required. Shallower trenches can also need it if the ground is poor or workers bend down inside.//A person kneeling in a shallow trench can still be buried to the head.
+options|Four answers: cut the sides back, step them, hold them or put a strong box around the workers. The choice depends on soil, depth and space.//Think about access for pipes and people when choosing; a box can block both.
+soil|Classification is the base for everything. A competent person tests and looks at the soil. When in doubt, assume the weaker type.//Soil can change along a trench; reassess when its colour or wetness changes.
+slope-table|The ratio is horizontal to vertical: 1 to 1 means as far out as down. Weaker soil needs a flatter slope and more space.//Example: a 2 m deep cut at 1 to 1 needs 2 m out on each side, so allow the space.
+slope-pic|Without classification, assume the flattest of these slopes. Weight near the edge or signs of movement need even flatter.//Rain or a long open period can turn good soil into a weaker type.
+bench|Steps reduce the height of each face. They are not permitted in the weakest soil.//Keep benches free of spoil and tools.
+shoring|Supports are installed from the top down without anyone being in unprotected ground, and removed from the bottom up.//Workers install supports from outside or from a protected place.
+shields|A box protects only those inside it. Nobody stays in it while it is moved, and the box must be rated for the depth.//Move people out before the excavator moves the box; chains can fail.
+engineer|Deeper or unusual excavations need an engineer. Keep the design at the site and re-assess if conditions differ.//Do not alter a designed system on site without the designer's agreement.
 quiz3|No. It is deeper than the trigger depth with vertical walls in soil that needs a slope. Slope, shore or shield before anyone enters.
 p4|Safe access, clear edges and controlled plant keep people out of trouble.
-egress|A ladder must be close and reach above the top. Nobody should walk more than the allowed distance to get out, and never climb on supports.
-spoil|Heavy heaps near the edge push the wall and roll back in. Keep them away and remove loose stones from the faces.
-plant|Vehicles add weight and may slide in. Use barriers or stop blocks and keep engine fumes out of the trench.
-loads|People in the trench move clear when pipes or materials are lowered. A bucket is never passed over heads.
-edges|Barriers keep people and vehicles from falling in. Crossings need proper walkways, not a loose board.
+egress|A ladder must be close and reach above the top. Nobody should walk more than the allowed distance to get out, and never climb on supports.//In an emergency a ladder at the far end may be useless; plan two where the trench is long.
+spoil|Heavy heaps near the edge push the wall and roll back in. Keep them away and remove loose stones from the faces.//Put spoil on one side if possible and leave the other for access.
+plant|Vehicles add weight and may slide in. Use barriers or stop blocks and keep engine fumes out of the trench.//Use a banksman where the operator cannot see the edge.
+loads|People in the trench move clear when pipes or materials are lowered. A bucket is never passed over heads.//Never ride in a bucket to get out.
+edges|Barriers keep people and vehicles from falling in. Crossings need proper walkways, not a loose board.//Barriers must be strong enough for the traffic around, not just tape.
 quiz4|The distance is greater than the OSHA limit of 25 ft, about 7.6 m, of lateral travel. Move the ladder or add one.
 p5|Some dangers are not visible: gas, lack of oxygen, water and weakened structures.
-atmos|A deep trench can hold gas like a tank. Test where a hazard could exist and repeat while work goes on.
-atmos-limits|These limits tell when the air is not acceptable. Stop, ventilate and keep rescue equipment at hand.
-water|Water softens sides and floor. Remove it under supervision and keep surface water away.
-rain|Yesterday's inspection does not cover today after rain. Wait for the competent person.
-structures|Removing soil near a building or road can remove its support. Get advice before digging close.
+atmos|A deep trench can hold gas like a tank. Test where a hazard could exist and repeat while work goes on.//A generator or vehicle running near the edge can fill a trench with exhaust.
+atmos-limits|These limits tell when the air is not acceptable. Stop, ventilate and keep rescue equipment at hand.//If readings approach a limit, get out first and then investigate.
+water|Water softens sides and floor. Remove it under supervision and keep surface water away.//Pumping can draw soil from the sides; watch for it.
+rain|Yesterday's inspection does not cover today after rain. Wait for the competent person.//Also inspect after frost and thaw, which loosen faces.
+structures|Removing soil near a building or road can remove its support. Get advice before digging close.//Photograph nearby buildings before digging, so changes can be seen.
 quiz5|Test first: oxygen and flammable gas must be within limits, with rescue equipment ready. Entering first and testing later is too late.
 p6|Inspection, stop authority and calm emergency action complete the system.
-competent|A competent person knows what to look for and has authority to act. A name on a form is not enough.
-inspect|Check every day, during the shift when conditions change, after rain and after any fall or damage. Write it down.
-look-for|Cracks behind the edge, bulging or crumbling faces, water and moved supports are warnings of collapse.
-stop|Get out first, warn others, report and return only after repair. Do not stay to "finish this joint".
-emergency|Call for help and stop plant. Jumping in often creates a second victim. Trained rescuers use protection.
+competent|A competent person knows what to look for and has authority to act. A name on a form is not enough.//If you are not sure who the competent person is today, ask before entering.
+inspect|Check every day, during the shift when conditions change, after rain and after any fall or damage. Write it down.//Note the date, time, weather and findings; sign it.
+look-for|Cracks behind the edge, bulging or crumbling faces, water and moved supports are warnings of collapse.//Small soil falls are a warning, not housekeeping.
+stop|Get out first, warn others, report and return only after repair. Do not stay to "finish this joint".//Do not go back for tools.
+emergency|Call for help and stop plant. Jumping in often creates a second victim. Trained rescuers use protection.//Keep others away from the edge; their weight may cause a second fall.
 quiz6|The competent person inspects the excavation and the protection before anyone enters.
 deep-1|Soil surprises because it looks firm, changes with water, remembers old digging and responds to loads and vibration.
 deep-2|This illustrative case shows that short tasks are not safe tasks. Set up the box and ladder first.
@@ -1548,54 +1548,54 @@ cover|You study this course on your own. It explains hydrogen sulphide, how it h
 objectives|After the course you should know the gas and where it hides, why smell fails, how to use a monitor, what to do on alarm and why you never rush to a casualty.
 agenda|The course covers the gas, health effects and limits, detection, controls, emergency response and a real release.
 p1|Before you can protect yourself you need to know what the gas is and where to expect it.
-what|H2S is poisonous and flammable. At low levels it smells of rotten eggs; at high levels it can knock a person down in a breath or two.
-properties|Two properties matter most: it is heavier than air, so it settles, and it burns across a wide range of concentrations. It can also reach the body through eyes and skin.
-where|Expect it where oil and gas are sour, in sewage and wastewater, and in closed or low spaces where material rots. If your site has it, ask where exactly.
-heavy|In calm weather gas collects in pits and drains. Standing beside a pit may be safe while bending into it is not.
-smell|Smell is not a detector. The nose tires and then stops working. The absence of smell tells you nothing.
-smell-pic|Follow the sequence: you notice the odour early, then lose it just as the level becomes dangerous. That is the trap.
-rules-ref|These are references often used on projects. Know which your site applies.
+what|H2S is poisonous and flammable. At low levels it smells of rotten eggs; at high levels it can knock a person down in a breath or two.//Because it burns as well as poisons, ignition sources matter in any H2S release.
+properties|Two properties matter most: it is heavier than air, so it settles, and it burns across a wide range of concentrations. It can also reach the body through eyes and skin.//It can collect in low places far from the leak, so the source may not be where the alarm sounds.
+where|Expect it where oil and gas are sour, in sewage and wastewater, and in closed or low spaces where material rots. If your site has it, ask where exactly.//Stirring sludge or adding acid to some waste can release gas suddenly from what looked harmless.
+heavy|In calm weather gas collects in pits and drains. Standing beside a pit may be safe while bending into it is not.//Hot gas may rise at first and settle as it cools, so test at several heights.
+smell|Smell is not a detector. The nose tires and then stops working. The absence of smell tells you nothing.//Never "sniff to check". Use an instrument.
+smell-pic|Follow the sequence: you notice the odour early, then lose it just as the level becomes dangerous. That is the trap.//If a colleague says "the smell has gone", treat that as a warning.
+rules-ref|These are references often used on projects. Know which your site applies.//Your detector alarm values should be written in the site procedure.
 law-local|National limits and the client standard come first. Note your alarm values, which may be lower than legal limits.
 quiz1|No. The nose may have stopped working while the level rose. Leave and check with a detector.
 p2|This part explains what the gas does to the body and what the limit numbers mean.
-how|Low levels irritate eyes and breathing. Higher levels stop the body from using oxygen and affect the brain.
-effects|Read the table downward: symptoms move from smell and irritation to collapse and death. The figures are approximate; do not use them as a margin.
-speed|The stronger the gas, the less time there is to react. A fall after collapse adds another injury.
-terms|A time-weighted average covers the whole shift, a short-term limit covers minutes, a ceiling is never to be exceeded and IDLH means escape is in danger.
-limits|Organizations set different numbers for different purposes. Note how far apart they are.
+how|Low levels irritate eyes and breathing. Higher levels stop the body from using oxygen and affect the brain.//Symptoms may seem mild at first; a headache after work in a sour area should be reported.
+effects|Read the table downward: symptoms move from smell and irritation to collapse and death. The figures are approximate; do not use them as a margin.//Effects vary between people and with effort; heavy work means faster breathing and a bigger dose.
+speed|The stronger the gas, the less time there is to react. A fall after collapse adds another injury.//A knockdown can happen before the person understands what is wrong.
+terms|A time-weighted average covers the whole shift, a short-term limit covers minutes, a ceiling is never to be exceeded and IDLH means escape is in danger.//Example: a short peak may stay within the eight-hour average but still exceed the short-term limit.
+limits|Organizations set different numbers for different purposes. Note how far apart they are.//If two limits apply, the lower one is the safer guide.
 which|Use the strictest that applies to you and know what your alarm means: warning, leave or evacuate.
-symptoms|Do not wait to be certain. Any of these signs, or any alarm, means stop and leave.
+symptoms|Do not wait to be certain. Any of these signs, or any alarm, means stop and leave.//Watch each other: the person affected may not notice their own confusion.
 quiz2|100 ppm. At that level smell is also lost quickly, so only instruments warn you.
 p3|Instruments do what your nose cannot. This part explains which to use and how.
-detect|Test before entering and keep monitoring, because conditions change while you work.
-types|Personal and hand-held monitors show concentration, tubes give spot checks and fixed systems guard an area. Each has a use.
-personal|Wear it near your face and switched on. Bump test it so you know the sensor responds. An alarm is never ignored or muted.
-fixed|Learn the colours and tones at your site before you need them. Look at wind socks on arrival.
-right-sensor|A detector for flammable gas may not warn of H2S at harmful levels. Use an H2S sensor and test low places.
-test-entry|Test from outside, at all heights, record the values and keep watching. A clean result is valid only for that moment.
+detect|Test before entering and keep monitoring, because conditions change while you work.//A test result describes only the moment and place where it was taken.
+types|Personal and hand-held monitors show concentration, tubes give spot checks and fixed systems guard an area. Each has a use.//Tubes and monitors need the right range; a reading off the scale means leave.
+personal|Wear it near your face and switched on. Bump test it so you know the sensor responds. An alarm is never ignored or muted.//A monitor inside a pocket or under a jacket reads late.
+fixed|Learn the colours and tones at your site before you need them. Look at wind socks on arrival.//Fixed detectors cover chosen points only; your personal monitor covers where you are.
+right-sensor|A detector for flammable gas may not warn of H2S at harmful levels. Use an H2S sensor and test low places.//Check the label on the instrument to see which gases it actually measures.
+test-entry|Test from outside, at all heights, record the values and keep watching. A clean result is valid only for that moment.//Write the values, not just "safe".
 quiz3|Trust the monitor. Leave, warn others and report.
 p4|Controls keep the gas inside the system. Protection for your breathing is the last layer.
-hierarchy|Do not open what need not be opened. When you must, isolate, drain and purge, ventilate, monitor and then protect.
-permit|The permit must say exactly which flange or valve, with isolation verified and hold points. A vague permit is a dangerous one.
-ventilation|Fans move gas away, but must not ignite it. In confined spaces they run all the time.
-confined|A tank with possible H2S needs the full confined space system, including an attendant and ready rescue.
-rpe|The higher the concentration, the higher the protection. Cartridge masks are not for levels at or above 100 ppm or unknown levels.
-scba|A breathing set protects only a trained and fitted user who checks it. An escape set is for getting out, not for working.
+hierarchy|Do not open what need not be opened. When you must, isolate, drain and purge, ventilate, monitor and then protect.//The best time to remove exposure is at design and planning, before the line must be opened.
+permit|The permit must say exactly which flange or valve, with isolation verified and hold points. A vague permit is a dangerous one.//Read the tag on the flange and compare it with the permit before touching a bolt.
+ventilation|Fans move gas away, but must not ignite it. In confined spaces they run all the time.//Think about where the gas goes: do not blow it onto other people.
+confined|A tank with possible H2S needs the full confined space system, including an attendant and ready rescue.//Sludge disturbed inside can raise the level quickly, so monitoring continues.
+rpe|The higher the concentration, the higher the protection. Cartridge masks are not for levels at or above 100 ppm or unknown levels.//A face seal fails over a beard; fit testing is needed.
+scba|A breathing set protects only a trained and fitted user who checks it. An escape set is for getting out, not for working.//Know the duration of your set and leave before the low-pressure warning becomes urgent.
 quiz4|No. A cartridge is not enough at 300 ppm. The line should be isolated and purged, and supplied-air protection used by trained people.
 p5|The alarm has sounded. Now seconds count, and the right action is simple.
-alarm|Do not look for the leak. Stop, warn and go.
-escape|Check the wind, move across or into it, avoid low ground and report to muster so nobody is searched for wrongly.
-muster|Learn routes and places on your first day at a site and whenever the area changes.
-second-victim|Many victims die trying to help. Raise the alarm and leave rescue to people with breathing apparatus.
-rescue|A safe rescue has a team, breathing sets, a line and medical follow-up. Your most useful job is to call and guide.
-first-aid|Treat only in fresh air. Give first aid as trained and send every exposed person for medical assessment.
-drills|Practice makes the right action automatic when thinking is hard.
+alarm|Do not look for the leak. Stop, warn and go.//Warn by the agreed signal and by voice on your way out.
+escape|Check the wind, move across or into it, avoid low ground and report to muster so nobody is searched for wrongly.//If the cloud is between you and the muster point, take the secondary route.
+muster|Learn routes and places on your first day at a site and whenever the area changes.//Never leave the muster point without telling the person counting.
+second-victim|Many victims die trying to help. Raise the alarm and leave rescue to people with breathing apparatus.//This rule is hard in real life, which is why drills practise it.
+rescue|A safe rescue has a team, breathing sets, a line and medical follow-up. Your most useful job is to call and guide.//Tell responders the number of casualties, location, wind and gas.
+first-aid|Treat only in fresh air. Give first aid as trained and send every exposed person for medical assessment.//Do not give mouth-to-mouth if it could expose you to the gas; use equipment you are trained on.
+drills|Practice makes the right action automatic when thinking is hard.//After each drill ask what was slow or unclear and fix it.
 quiz5|Do not approach. Raise the alarm, warn others, stay upwind or crosswind and guide the rescue team.
 p6|A real release shows how ordinary weaknesses combine.
-pemex|The wrong flange was opened, a short distance from the right one. Two people died. Read the facts and think how your site identifies equipment.
-issues|Unclear identification, a broad permit, uninformed contractors and procedures that did not match practice. Each is checkable today.
-lessons|These actions are simple: tag, hold, brief, match procedure to practice and treat lines as live.
-roles|Everyone has a part, from wearing a monitor to stopping work.
+pemex|The wrong flange was opened, a short distance from the right one. Two people died. Read the facts and think how your site identifies equipment.//One wrong flange was enough. Positive identification is a few minutes of work.
+issues|Unclear identification, a broad permit, uninformed contractors and procedures that did not match practice. Each is checkable today.//Ask the same four questions of your own site this week.
+lessons|These actions are simple: tag, hold, brief, match procedure to practice and treat lines as live.//A hold point means a person checks and signs before the next step.
+roles|Everyone has a part, from wearing a monitor to stopping work.//A visitor is included: give them the alarm and muster briefing before entry.
 quiz6|Stop until the correct flange is identified and tagged and isolation and test are confirmed. Guessing is not an option.
 deep-1|The gas removes your warning, settles low, acts fast and hides in sludge.
 deep-2|This illustrative worker had not tested the low point where they breathed. Test where your head will be.
@@ -1612,51 +1612,51 @@ cover|You study this course on your own. It shows how to find what can hurt peop
 objectives|After the course you should be able to separate hazard from risk, find hazards, judge likelihood and severity and pick controls from strongest to weakest.
 agenda|The course goes from ideas and law to finding hazards, rating them, controlling them, task assessments and records.
 p1|Two words are used all the time and often mixed up. This part makes them clear.
-definitions|A hazard can cause harm; risk combines how likely the harm is and how bad it would be. A blade is a hazard, using it unguarded is a high risk.
-types|Think of four families: safety, health, ergonomic and stress, and environment. Health hazards are the easiest to forget.
-why|It turns "be careful" into specific actions and protects workers and others. Many laws and clients require it.
-law-uk|The British five steps are a simple model: identify, assess, control, record and review.
-iso|The international standard asks for hazards to be identified, people to be competent, controls by the hierarchy and workers to take part.
-osha|The American recommendations add inspections, incident investigations and emergency situations as sources of hazards.
+definitions|A hazard can cause harm; risk combines how likely the harm is and how bad it would be. A blade is a hazard, using it unguarded is a high risk.//Another example: electricity in a cable is a hazard; with good insulation and isolation the risk is low, with damaged insulation it is high.
+types|Think of four families: safety, health, ergonomic and stress, and environment. Health hazards are the easiest to forget.//List at least one of each family for your own workplace.
+why|It turns "be careful" into specific actions and protects workers and others. Many laws and clients require it.//A good assessment also saves time, because problems are solved before the crew is waiting.
+law-uk|The British five steps are a simple model: identify, assess, control, record and review.//Recording is required above a certain size, but writing it down helps any team.
+iso|The international standard asks for hazards to be identified, people to be competent, controls by the hierarchy and workers to take part.//Auditors often ask workers how they were involved; a form nobody has seen fails that test.
+osha|The American recommendations add inspections, incident investigations and emergency situations as sources of hazards.//Near misses are free information; collect them.
 law-local|National law and the client standard come first; apply the stricter rule.
 quiz1|Yes. The solvent is still dangerous. The store only makes harm less likely or less severe.
 p2|You cannot control what you did not find. This part shows where to look.
-sources|Walk, ask, read and check history. Each source shows something the others miss.
-walk|Follow the job from start to finish, including how people get there. Look up, down and behind.
-energies|Ask what energy is present: height, motion, electricity, pressure, heat, chemicals. Where energy can reach a person, there is a hazard.
-health|Harm from noise, dust or vibration may appear after years, so it is easy to leave out.
-nonroutine|Maintenance, cleaning and emergencies often carry more risk than daily operation and need their own assessment.
-who|Think beyond the worker: passers-by, contractors, young or new people and pregnant workers may be at higher risk.
-human|Fatigue, pressure, unclear instructions and bad design make errors more likely. Include them.
+sources|Walk, ask, read and check history. Each source shows something the others miss.//Example: the manual may say a guard is fitted; a walk shows it was removed for cleaning.
+walk|Follow the job from start to finish, including how people get there. Look up, down and behind.//Visit at a busy time and at night or shift change too.
+energies|Ask what energy is present: height, motion, electricity, pressure, heat, chemicals. Where energy can reach a person, there is a hazard.//Name the energy, then ask what keeps it under control and what happens if that fails.
+health|Harm from noise, dust or vibration may appear after years, so it is easy to leave out.//Ask who has symptoms such as ringing ears, cough or numb fingers.
+nonroutine|Maintenance, cleaning and emergencies often carry more risk than daily operation and need their own assessment.//Think of the day when something breaks at night with half the usual people.
+who|Think beyond the worker: passers-by, contractors, young or new people and pregnant workers may be at higher risk.//A visitor does not know the noise of a reversing truck or the sound of your alarms.
+human|Fatigue, pressure, unclear instructions and bad design make errors more likely. Include them.//If many people make the same mistake, look at the design or the instruction.
 quiz2|Non-routine and emergency work: maintenance, cleaning, start-up, shutdown, leaks and rescue.
 p3|Now judge how big each risk is so that the worst is treated first.
-two-questions|Ask how likely and how bad, with the controls that are really there today.
-matrix|A matrix combines both into a level that decides who approves and how fast to act. Use your client's version.
-matrix-example|The scales are only an example. Always define the words before using numbers.
-pitfalls|Do not lower a score to let a job go ahead, and do not count controls that do not yet exist.
-practicable|This means doing all that is reasonable: stop only when the cost of more control would be grossly out of proportion to the benefit.
-residual|What remains after controls is residual risk. If it is not acceptable, add controls, change the method or do not do the job.
+two-questions|Ask how likely and how bad, with the controls that are really there today.//Use real experience: has this happened here or elsewhere?
+matrix|A matrix combines both into a level that decides who approves and how fast to act. Use your client's version.//Two teams may score differently; discuss the reasons rather than averaging numbers.
+matrix-example|The scales are only an example. Always define the words before using numbers.//Example: score likelihood 3 and severity 4 to get 12, then check what level your matrix gives it.
+pitfalls|Do not lower a score to let a job go ahead, and do not count controls that do not yet exist.//A number cannot control anything. The action list is what protects people.
+practicable|This means doing all that is reasonable: stop only when the cost of more control would be grossly out of proportion to the benefit.//A cheap control that reduces a serious risk should almost always be done.
+residual|What remains after controls is residual risk. If it is not acceptable, add controls, change the method or do not do the job.//Tell the crew what risk remains and what they must watch for.
 quiz3|No. A barrier on order protects nobody. Rate the risk with today's controls.
 p4|The strongest controls change the work itself, not the behaviour of people.
-hierarchy|Work from top to bottom and write why you move down a level.
-ppe-last|Equipment only protects the wearer and only if fitted and worn. It is the last layer.
-examples|Notice how the upper examples remove or separate the danger, while the lower ones rely on people.
-engineering|Controls that work by themselves do not depend on memory or constant watching.
-combine|High risks need several layers. Name the action, the owner and the date and check that new hazards are not created.
+hierarchy|Work from top to bottom and write why you move down a level.//Designers and planners have the most power at the top of this list.
+ppe-last|Equipment only protects the wearer and only if fitted and worn. It is the last layer.//It also adds its own problems: heat, poor visibility or harder communication.
+examples|Notice how the upper examples remove or separate the danger, while the lower ones rely on people.//For your task, write one possible control at each level and see which is realistic.
+engineering|Controls that work by themselves do not depend on memory or constant watching.//They still need inspection and maintenance; a blocked extraction hood protects nobody.
+combine|High risks need several layers. Name the action, the owner and the date and check that new hazards are not created.//Example: barrier, permit and attendant together for one opening.
 quiz4|Not on its own. First ask to avoid cutting or cut wet and extract the dust; masks are the last step.
 p5|A task assessment applies the same thinking to one job.
-jha-what|Look at worker, task, tool and place together, step by step.
-jha-priority|Start with the jobs that hurt most or could hurt badly, including new and complex ones.
-jha-steps|Involve the crew, list steps, find hazards and set controls.
-jha-questions|Ask what can go wrong, how badly and what would have to happen.
-point-of-work|Just before starting, stop for a moment and check that nothing has changed and controls are in place.
-toolbox|Brief the team, attach the assessment to the permit, have them confirm and let anyone stop work.
+jha-what|Look at worker, task, tool and place together, step by step.//It is most useful when the steps are fresh in the mind, just before the work.
+jha-priority|Start with the jobs that hurt most or could hurt badly, including new and complex ones.//If you can only do a few, start where a single error could kill.
+jha-steps|Involve the crew, list steps, find hazards and set controls.//About ten steps is often enough; far more suggests the job should be split.
+jha-questions|Ask what can go wrong, how badly and what would have to happen.//Ask the newest person what worries them; they often see what others accept.
+point-of-work|Just before starting, stop for a moment and check that nothing has changed and controls are in place.//Thirty seconds of looking can catch a missing barrier or a changed condition.
+toolbox|Brief the team, attach the assessment to the permit, have them confirm and let anyone stop work.//Ask one worker to explain a control in their own words; that shows it was understood.
 quiz5|Stop and review. Rain adds slipping, electrical and visibility risks. Update before continuing.
 p6|Writing it down and keeping it current makes the work last.
-record|Record what, who, how bad, what is done and what is still to do, in plain words.
-review|Review after changes, events and feedback and at set intervals.
-moc|Change brings new hazards, so assess it before it happens.
-roles|Managers give resources, supervisors lead and check, workers take part and advisers support. The line, not the adviser, owns the risk.
+record|Record what, who, how bad, what is done and what is still to do, in plain words.//A record that workers cannot read or find does not help them.
+review|Review after changes, events and feedback and at set intervals.//Put the review date in a calendar with a named person.
+moc|Change brings new hazards, so assess it before it happens.//Temporary changes count too; they often stay longer than planned.
+roles|Managers give resources, supervisors lead and check, workers take part and advisers support. The line, not the adviser, owns the risk.//Everyone who sees a new hazard should know whom to tell the same day.
 quiz6|No. The new grinder is a significant change, so update the assessment and the briefing.
 deep-1|Desk work, focus on the obvious, routine blindness and change are the usual reasons hazards are missed.
 deep-2|The illustrative cables were created by the job itself. Assess what your work adds to the area.
@@ -1673,51 +1673,51 @@ cover|You study this course on your own. It shows how chemicals harm people, how
 objectives|After the course you should be able to read a label, find what you need in a data sheet, understand exposure limits and choose controls.
 agenda|The course goes from how substances harm, to labels and data sheets, limits and assessment, control, then storage, spills, first aid and waste.
 p1|Harm from chemicals is often slow and unseen. This part shows how it happens.
-what|The dust from cutting stone or the fume from welding is as much a hazardous substance as the liquid in a drum.
-forms|The form decides how it travels. Fine dust and fume stay in the air a long time and reach deep into the lungs.
-routes|Breathing is the main route, but skin, mouth and injection matter too. Washing before eating stops a simple route.
-effects|Some harm is immediate; other harm appears after years, so lack of symptoms today does not mean safety.
-examples|Find your own tasks in this table. Silica, welding fume and exhaust are common and often underrated.
-who|Think of people beside the task and those who come later, not only the person doing it.
+what|The dust from cutting stone or the fume from welding is as much a hazardous substance as the liquid in a drum.//Ask of every task: what do we add, and what do we create?
+forms|The form decides how it travels. Fine dust and fume stay in the air a long time and reach deep into the lungs.//You may not see the dust that does most harm; the finest particles are invisible.
+routes|Breathing is the main route, but skin, mouth and injection matter too. Washing before eating stops a simple route.//Gloves worn inside out or reused when dirty can hold the chemical against the skin.
+effects|Some harm is immediate; other harm appears after years, so lack of symptoms today does not mean safety.//Report early signs such as a rash, cough or tight chest.
+examples|Find your own tasks in this table. Silica, welding fume and exhaust are common and often underrated.//If your task is not listed, check the safety data sheet and the process itself.
+who|Think of people beside the task and those who come later, not only the person doing it.//Sweeping dry dust later can expose people who did not do the work.
 quiz1|Breathing in dust, fume, vapour or gas.
 p2|Labels are your first warning. This part teaches their language.
-ghs|A shared system means a symbol means the same thing in different countries, though each country writes it into its own law.
-hazard-groups|Physical hazards can burn or explode, health hazards harm the body and environmental hazards harm nature.
-pictograms|Learn the symbols by sight. One product may carry several of them.
-signal|Danger is more severe than Warning. Some products have neither, which does not mean harmless.
-statements|The hazard statements explain what it does; the precautionary statements tell you what to do. Read both before the task.
-label|Check the name, supplier, symbols, word and statements. A missing or damaged label makes a container unknown.
-secondary|A bottle without a label is a trap. Label what you pour into and never use food or drink containers.
+ghs|A shared system means a symbol means the same thing in different countries, though each country writes it into its own law.//Imported containers may carry old or foreign labels; get a current sheet before use.
+hazard-groups|Physical hazards can burn or explode, health hazards harm the body and environmental hazards harm nature.//A product can belong to all three groups at once.
+pictograms|Learn the symbols by sight. One product may carry several of them.//The diamond with a red border is the frame; the symbol inside tells the type of danger.
+signal|Danger is more severe than Warning. Some products have neither, which does not mean harmless.//Do not choose precautions by the signal word alone; read the statements.
+statements|The hazard statements explain what it does; the precautionary statements tell you what to do. Read both before the task.//Note the codes for your main chemicals and discuss them at a toolbox talk.
+label|Check the name, supplier, symbols, word and statements. A missing or damaged label makes a container unknown.//Keep the label facing out on shelves so it can be read without handling.
+secondary|A bottle without a label is a trap. Label what you pour into and never use food or drink containers.//If you find an unmarked container, do not open or smell it; isolate it and report.
 quiz2|The product is in a more severe category than one marked Warning.
 p3|The data sheet gives the detail that does not fit on a label.
-sds-what|Sixteen sections in a fixed order, so you can find fire, spill or first aid quickly in an emergency.
-sds-1-8|The first half covers what it is, what to do if something goes wrong and how to handle it.
-sds-9-16|The second half is mostly for specialists: properties, health and environment data, transport and law.
-sds-use|Read sections 2, 7 and 8 before work; know where 4, 5 and 6 are for emergencies.
-sds-check|A sheet for a different product or an old version may mislead you. Check the name, supplier and date.
-sds-limits|The sheet does not know your job: heating, spraying or a closed room change the exposure.
+sds-what|Sixteen sections in a fixed order, so you can find fire, spill or first aid quickly in an emergency.//Ask the supplier if a sheet is missing; do not use one downloaded from an unknown source.
+sds-1-8|The first half covers what it is, what to do if something goes wrong and how to handle it.//Section 8 names controls and protective equipment; check it against what you actually have.
+sds-9-16|The second half is mostly for specialists: properties, health and environment data, transport and law.//Flash point in section 9 and incompatibles in section 10 matter for storage and hot work.
+sds-use|Read sections 2, 7 and 8 before work; know where 4, 5 and 6 are for emergencies.//Keep a short summary card at the point of use for the most used products.
+sds-check|A sheet for a different product or an old version may mislead you. Check the name, supplier and date.//A very old revision date is a reason to ask the supplier for an update.
+sds-limits|The sheet does not know your job: heating, spraying or a closed room change the exposure.//Example: a solvent used by brush outdoors differs completely from the same solvent sprayed in a tank.
 quiz3|Section 4, first-aid measures.
 p4|Limits and assessment tell whether your controls are enough.
-wel|A limit is a concentration in the air averaged over a time. Long-term protects over a shift; short-term protects over minutes.
-wel-use|Staying under a limit is not the goal; keep exposure as low as reasonably practicable. No limit does not mean safe.
-coshh|The British rules give a clear order of duties: assess, prevent or control, use and maintain controls, monitor, check health and train.
-assess|List substances, think who and how, judge exposure, act and record. Review when something changes.
-monitoring|Measuring at the breathing zone shows whether controls work. A competent person plans and interprets it.
-surveillance|Checking health finds early signs such as skin rash or wheeze, so action can come before lasting damage.
+wel|A limit is a concentration in the air averaged over a time. Long-term protects over a shift; short-term protects over minutes.//Gas monitors show the value now; the average over the shift needs sampling.
+wel-use|Staying under a limit is not the goal; keep exposure as low as reasonably practicable. No limit does not mean safe.//Mixtures add up: several solvents each below their limit may together be too much.
+coshh|The British rules give a clear order of duties: assess, prevent or control, use and maintain controls, monitor, check health and train.//Other countries have similar duties under different names.
+assess|List substances, think who and how, judge exposure, act and record. Review when something changes.//Keep it short and usable: one page per task is often enough.
+monitoring|Measuring at the breathing zone shows whether controls work. A competent person plans and interprets it.//Results should be explained to the workers who wore the sampler.
+surveillance|Checking health finds early signs such as skin rash or wheeze, so action can come before lasting damage.//It does not replace control; finding disease means control has already failed.
 quiz4|Fifteen minutes; the long-term limit is over eight hours.
 p5|Now the controls, strongest first.
-hierarchy|Do not create the hazard if you can avoid it, then change it, capture it, organise work and only then protect the person.
-substitution|Small changes in method can remove most of the exposure, such as cutting wet or painting by roller.
-lev|Extraction works when it is close to the source and checked. A hood far away catches little.
-ppe-gloves|No glove protects against every chemical. Choose by the data sheet and change them when time or damage require.
-rpe|Wrong filters give no protection; a tight mask over a beard leaks. Fit testing and training are required.
-admin|Permits, fewer people, short times and separate food areas reduce exposure.
+hierarchy|Do not create the hazard if you can avoid it, then change it, capture it, organise work and only then protect the person.//Ask the buyer to look for safer products at the next order.
+substitution|Small changes in method can remove most of the exposure, such as cutting wet or painting by roller.//Test the substitute: it must do the job and not bring a new hazard such as flammability.
+lev|Extraction works when it is close to the source and checked. A hood far away catches little.//A simple smoke or tissue test shows whether air is drawn into the hood.
+ppe-gloves|No glove protects against every chemical. Choose by the data sheet and change them when time or damage require.//Change gloves before the breakthrough time, not when you feel wetness.
+rpe|Wrong filters give no protection; a tight mask over a beard leaks. Fit testing and training are required.//Gas filters have a limited life once opened; write the date on them.
+admin|Permits, fewer people, short times and separate food areas reduce exposure.//Washing facilities close to the work make people use them.
 quiz5|A tight-fitting mask does not seal over a beard. Use a suitable alternative such as a powered hood.
 p6|The last part covers what happens around the work: storage, spills, first aid and waste.
-storage|Keep incompatible chemicals apart and contain leaks. Store only what you need.
-spill|Stop, warn, identify, contain and clean with the right protection, then report. Do not clean a spill you do not understand.
-first-aid|Protect yourself first, then follow section 4. Flushing with water at once matters most for eyes and skin.
-waste|Waste is still hazardous. Keep it labelled and separate and use authorised disposal.
+storage|Keep incompatible chemicals apart and contain leaks. Store only what you need.//Store by the sheet's advice, not by alphabet or container size.
+spill|Stop, warn, identify, contain and clean with the right protection, then report. Do not clean a spill you do not understand.//A spill kit is useful only if it matches the chemicals stored and is restocked.
+first-aid|Protect yourself first, then follow section 4. Flushing with water at once matters most for eyes and skin.//Take the sheet or the label to the doctor.
+waste|Waste is still hazardous. Keep it labelled and separate and use authorised disposal.//Ask for the transfer paperwork; it shows where the waste went.
 quiz6|Oxidisers can make a fire start or grow much stronger.
 deep-1|The label tells the hazard, the task creates the risk, the route decides the control and harm may be delayed.
 deep-2|The illustrative tray in a small room shows that changing the process and ventilating come before gloves and masks.
@@ -1863,46 +1863,46 @@ cover|You study this course on your own. It shows how to break a job into steps,
 objectives|After the course you should be able to say when an analysis is needed, carry out its four steps, choose strong controls and give a short toolbox talk.
 agenda|The course goes from the idea to the method, then hazards and controls, team work on site and toolbox talks.
 p1|Start with what the analysis is and when it is worth doing.
-definition|Instead of asking "is this job safe?", you look at each step: who does what, with which tool, in which place, and what could go wrong.
-why-jsa|It prevents injury, gives the crew one shared plan, improves procedures and leaves a record.
-when|Use it for dangerous, new, changed, rare or complex work and after incidents. A simple daily task may only need a quick check.
-relationships|The three tools work at different levels: the risk assessment covers the activity, the analysis the specific job, the permit authorizes high-risk work.
-who|The crew knows the job best, so they must be in it. A supervisor leads and others affected are included.
-jsa-vs-hira|A good analysis happens at the job, uses real information and ends in actions that are done, not only written.
-benefits|Fewer surprises, clear roles, sharing of experience and trust.
+definition|Instead of asking "is this job safe?", you look at each step: who does what, with which tool, in which place, and what could go wrong.//Example step: "lift pump cover". Hazard: fingers under the edge. Control: two people, agreed hand positions and supports ready.
+why-jsa|It prevents injury, gives the crew one shared plan, improves procedures and leaves a record.//A new worker can learn the job from a good analysis in a few minutes.
+when|Use it for dangerous, new, changed, rare or complex work and after incidents. A simple daily task may only need a quick check.//If the crew says "we have done this a hundred times" but conditions differ, do it again.
+relationships|The three tools work at different levels: the risk assessment covers the activity, the analysis the specific job, the permit authorizes high-risk work.//A permit does not replace the analysis: it authorises the work, it does not describe each step.
+who|The crew knows the job best, so they must be in it. A supervisor leads and others affected are included.//Invite the person who will be nearest to the hazard to speak first.
+jsa-vs-hira|A good analysis happens at the job, uses real information and ends in actions that are done, not only written.//If the sheet would look the same for another site, it is probably too general.
+benefits|Fewer surprises, clear roles, sharing of experience and trust.//The discussion is often worth more than the paper.
 check1|When conditions, people, equipment or method change, or after an incident or near miss.
 p2|Here is the method in four steps. Practise it on a job you know.
-four-steps|Choose, divide, find hazards, set controls. Each step builds on the one before.
-select|Begin with jobs that can cause serious harm, are new or have caused trouble. Split huge jobs into tasks.
-breakdown|Use short action phrases in order. About as detailed as you would explain to a new colleague.
-hazard-types|Go through the families of hazards for every step, not only the obvious one.
-questions|The questions are a prompt. Ask them aloud at each step with the crew.
-controls|First try to remove the hazard, then reduce it, then protect, and give every action a name.
-example|Read the example row by row: each step has its hazard and a control that can be checked.
+four-steps|Choose, divide, find hazards, set controls. Each step builds on the one before.//The first three describe the problem; only the fourth changes anything.
+select|Begin with jobs that can cause serious harm, are new or have caused trouble. Split huge jobs into tasks.//Keep a list of jobs waiting for analysis and do the riskiest first.
+breakdown|Use short action phrases in order. About as detailed as you would explain to a new colleague.//Include preparation and clean-up; many injuries happen there.
+hazard-types|Go through the families of hazards for every step, not only the obvious one.//Imagine the job going wrong and ask which family the harm belongs to.
+questions|The questions are a prompt. Ask them aloud at each step with the crew.//Add one more: what would happen if the equipment failed at this step?
+controls|First try to remove the hazard, then reduce it, then protect, and give every action a name.//Check that a new control does not create another hazard, for example a barrier that blocks escape.
+example|Read the example row by row: each step has its hazard and a control that can be checked.//Note that the isolation comes first: without it the later steps are not safe.
 check2|"Maintenance work" hides the steps. Name the specific task so the hazards appear.
 p3|Controls differ greatly in strength. This part shows how to choose.
-hierarchy|The top of the list removes danger for everyone; the bottom depends on each person behaving correctly.
-ppe-not|Gloves and helmets matter but they protect only the wearer and can fail. Use them in addition to better controls.
-energy|Look for stored energy: height, electricity, motion, pressure and heat. Where energy can be released, someone can be hurt.
-people|Tired, rushed, new or unclear people make more errors. Plan for them.
-risk-rating|After controls, ask how bad and how likely it still is. If still high, do not start.
-other-work|Look beyond your own task: work above, traffic, weather and recent changes.
+hierarchy|The top of the list removes danger for everyone; the bottom depends on each person behaving correctly.//For a pinch point, moving the task away from the machine beats telling people to be careful.
+ppe-not|Gloves and helmets matter but they protect only the wearer and can fail. Use them in addition to better controls.//State the exact type needed, such as cut-resistant gloves, not only "gloves".
+energy|Look for stored energy: height, electricity, motion, pressure and heat. Where energy can be released, someone can be hurt.//Ask where the energy goes if a part breaks or a valve opens.
+people|Tired, rushed, new or unclear people make more errors. Plan for them.//Plan breaks, translation or a second person where these factors apply.
+risk-rating|After controls, ask how bad and how likely it still is. If still high, do not start.//Use the same scale as your company's risk matrix.
+other-work|Look beyond your own task: work above, traffic, weather and recent changes.//Tell neighbouring teams what you will do and when.
 check3|Usually not. First ask if the pinch point can be removed or guarded. Gloves alone are the weakest answer.
 p4|The analysis lives at the work place, with the people doing the job.
-how-to|Gather where the work is, go through steps together, agree who does what and everyone signs.
-worksheet|The sheet records job, steps, hazards, controls, names and changes. Keep it simple enough to use.
-good-controls|Write what, who and when: "barricade below the lift and post a lookout" can be checked; "be careful" cannot.
-stop-work|Everyone may stop the job and must when the analysis no longer fits. Stopping is supported, not punished.
-changes|A new person, tool, weather or nearby job means stop, update and brief again.
-close-out|Afterwards ask whether controls were used and what should change. That is how the next analysis gets better.
+how-to|Gather where the work is, go through steps together, agree who does what and everyone signs.//Let the crew write or correct the sheet; they will remember what they wrote.
+worksheet|The sheet records job, steps, hazards, controls, names and changes. Keep it simple enough to use.//One or two pages is usually enough. A long sheet is rarely read.
+good-controls|Write what, who and when: "barricade below the lift and post a lookout" can be checked; "be careful" cannot.//Before each step ask: how will I see that this control is there?
+stop-work|Everyone may stop the job and must when the analysis no longer fits. Stopping is supported, not punished.//Say at the start of the talk: "anyone may stop us". It makes it easier to do so.
+changes|A new person, tool, weather or nearby job means stop, update and brief again.//Mark the change on the sheet with time and initials.
+close-out|Afterwards ask whether controls were used and what should change. That is how the next analysis gets better.//Keep good ideas in a template for the next job of the same kind.
 check4|At the job site, with the people who will do the work.
 p5|Now turn the analysis into a short talk and keep it healthy.
-toolbox|A toolbox talk is a short, two-way discussion about today's job, recorded with names and actions.
-tbt-steps|Choose one topic, speak plainly, ask questions and agree actions.
-tbt-topics|Use today's hazards, a recent near miss, the weather or a repeated unsafe habit.
-mistakes|Copying, desk writing, vague steps, weak controls and unread signatures make the sheet useless.
-quality-check|Use these questions on your next analysis. Any "no" is work to do.
-records|Keep records, learn from them and update templates.
+toolbox|A toolbox talk is a short, two-way discussion about today's job, recorded with names and actions.//Five to ten minutes is usually enough.
+tbt-steps|Choose one topic, speak plainly, ask questions and agree actions.//Finish by asking one person to repeat the key control.
+tbt-topics|Use today's hazards, a recent near miss, the weather or a repeated unsafe habit.//Avoid reading a general text that has nothing to do with today's work.
+mistakes|Copying, desk writing, vague steps, weak controls and unread signatures make the sheet useless.//Check your own last analysis for these five.
+quality-check|Use these questions on your next analysis. Any "no" is work to do.//Ask a colleague from another team to review it with these questions.
+records|Keep records, learn from them and update templates.//The record shows what was agreed, which matters if something goes wrong.
 deep-1|It works because steps show the dangerous moment, the crew knows the reality and controls can be checked.
 deep-2|This illustrative case shows that when the method changes, the analysis must change too.
 deep-3|Two teams did not look at each other. Always check above, below and beside.
@@ -1917,62 +1917,62 @@ cover|You study this course on your own. It explains how a lift is planned, rigg
 objectives|After the course you should be able to understand a lift plan, check slings and fittings, see how sling angle changes the force and know when to stop.//Picture a lift you have watched and check it against each part.
 agenda|The course goes from risk and law to planning, equipment, rigging and control of the lift. Parts 2 to 4 carry the technical detail.
 p1|A suspended load stores energy above people. This part shows why lifts fail and what the rules require.
-what|Lifting is more than cranes: forklifts used to lift, chain blocks and beams count. The accessories between hook and load are part of the operation too.
-examples|Note which of these you meet. Small workshop lifts deserve the same thought as large crane lifts.
-why|Most failures begin before the load leaves the ground: unknown weight, wrong or damaged gear, poor rigging or people in the wrong place.//Each of these can be checked.
-loler|The British rules ask for planning by a competent person, supervision suited to the risk, marked equipment and regular thorough examination.
-osha|International projects often use these American references. Note that slings are inspected daily and only limited tasks are allowed under the load.
-lsr|This life-saving rule turns the main controls into personal promises. If you cannot say "yes" to each, do not proceed.
-law-local|National law and the client's lifting standard come first. Where they differ, follow the stricter one.
+what|Lifting is more than cranes: forklifts used to lift, chain blocks and beams count. The accessories between hook and load are part of the operation too.//Manual chain hoists and pull lifts follow the same logic: rated gear, sound support and nobody under the load.
+examples|Note which of these you meet. Small workshop lifts deserve the same thought as large crane lifts.//Small lifts often have no plan at all, which is exactly why they cause injuries.
+why|Most failures begin before the load leaves the ground: unknown weight, wrong or damaged gear, poor rigging or people in the wrong place.//Each of these can be checked.//Ask before each lift: weight, centre of gravity, gear, path and people.
+loler|The British rules ask for planning by a competent person, supervision suited to the risk, marked equipment and regular thorough examination.//A certificate shows the last thorough examination; it does not replace today's look.
+osha|International projects often use these American references. Note that slings are inspected daily and only limited tasks are allowed under the load.//Damaged gear is removed from service at once, whatever the examination date.
+lsr|This life-saving rule turns the main controls into personal promises. If you cannot say "yes" to each, do not proceed.//These promises apply to visitors and supervisors as much as to the lifting crew.
+law-local|National law and the client's lifting standard come first. Where they differ, follow the stricter one.//Ask which certificates of competence are required for operators and riggers in your country.
 quiz1|No. Without the weight nobody can check the crane capacity or the slings. Find it from documents or weigh it.
 p2|A good lift is decided on paper before it happens in the yard.
-plan-why|The plan can be short for a repeated simple lift and detailed for a complex one, but it must exist and the team must know it.
-plan-content|The plan answers five questions: what, with what, how, where and who. If one is unanswered, the lift is not ready.
-categories|The category decides how much planning and approval is needed. If a routine lift changes, such as a new landing place, it is no longer routine.
-weight|Use documents or measurement, not a guess. Add water, sludge, fittings and rigging.//The hook must sit above the centre of gravity or the load will swing and tilt.
-capacity|A crane does not have one capacity. It falls as radius grows. Read the chart for the actual set-up and include the weight of hook block and slings.
-ground|A heavy point load under an outrigger can break through soft or hollow ground. Check for trenches and drains and use mats.
-environment|Wind, darkness, power lines, roads and waves can all change a lift. Large flat loads act like sails.
-permit|From plan to lift: approval, permit where required, briefing, checks and then a trial lift. Each step catches what the previous one missed.
+plan-why|The plan can be short for a repeated simple lift and detailed for a complex one, but it must exist and the team must know it.//A five-minute briefing on a simple plan prevents most misunderstandings.
+plan-content|The plan answers five questions: what, with what, how, where and who. If one is unanswered, the lift is not ready.//Draw a simple sketch showing crane position, load path and exclusion area.
+categories|The category decides how much planning and approval is needed. If a routine lift changes, such as a new landing place, it is no longer routine.//Lifting with two cranes or over live equipment normally calls for the highest level of planning.
+weight|Use documents or measurement, not a guess. Add water, sludge, fittings and rigging.//The hook must sit above the centre of gravity or the load will swing and tilt.//A rule of thumb for steel: one cubic metre weighs about 7.85 tonnes.
+capacity|A crane does not have one capacity. It falls as radius grows. Read the chart for the actual set-up and include the weight of hook block and slings.//Extending the boom or swinging to the side can change the allowed load considerably.
+ground|A heavy point load under an outrigger can break through soft or hollow ground. Check for trenches and drains and use mats.//Ask where drains, tanks and backfilled trenches are before setting up.
+environment|Wind, darkness, power lines, roads and waves can all change a lift. Large flat loads act like sails.//Gusts matter more than average wind. Follow the maker's wind limit.
+permit|From plan to lift: approval, permit where required, briefing, checks and then a trial lift. Each step catches what the previous one missed.//A permit does not make a bad plan safe; check the content.
 quiz2|Yes. Routine does not mean unplanned: a generic plan, known and reviewed, covers it. Weather, gear or people may still differ today.
 p3|The gear between hook and load is the weakest link if it is damaged or wrong.
-accessories|Wire rope, chain and synthetic slings have different strengths and enemies. Choose for the load: sharp edges, heat and delicate surfaces matter.
-marking|The tag tells the rated capacity and identity. Without a readable tag you cannot know what it can carry, so it is not used.
-exam|A thorough examination is a detailed check by a competent person at set intervals, in addition to daily looks. Keep the reports.
-preuse|Identify, inspect, decide, report. Look along the whole sling in good light. A doubtful sling is set aside, not used "just this once".
-wire|These are removal limits for wire rope slings. Run a gloved hand carefully and look at every section, including near the fittings.
-web-chain|Chain stretches and cracks; synthetic slings cut and burn. Any damage on the list means out of service.
-hooks|A bolt is not a shackle pin. An open or twisted hook has been overloaded. The load sits in the bowl of the hook.
+accessories|Wire rope, chain and synthetic slings have different strengths and enemies. Choose for the load: sharp edges, heat and delicate surfaces matter.//Never mix up colour codes between sites; read the tag.
+marking|The tag tells the rated capacity and identity. Without a readable tag you cannot know what it can carry, so it is not used.//The working load limit is for a stated arrangement; angles and hitches change it.
+exam|A thorough examination is a detailed check by a competent person at set intervals, in addition to daily looks. Keep the reports.//Keep a register with identity numbers and next examination date.
+preuse|Identify, inspect, decide, report. Look along the whole sling in good light. A doubtful sling is set aside, not used "just this once".//Ten seconds of looking at each sling catches most obvious damage.
+wire|These are removal limits for wire rope slings. Run a gloved hand carefully and look at every section, including near the fittings.//Kinks, crushing, corrosion and heat damage are also reasons to remove a rope.
+web-chain|Chain stretches and cracks; synthetic slings cut and burn. Any damage on the list means out of service.//Do not knot or twist slings to shorten them.
+hooks|A bolt is not a shackle pin. An open or twisted hook has been overloaded. The load sits in the bowl of the hook.//Never load the tip of a hook or force a sling into a hook that is too small.
 quiz3|No. A small cut greatly weakens a web sling and can tear suddenly. Remove it, tag it and report it, however light the load.
 p4|The same sling can be safe or overloaded depending on how it is used.
-hitches|Vertical gives full capacity, a choker reduces it and a basket needs a balanced load. Read the tag for the hitch you actually use.
-angle|As the legs spread and flatten, each must pull harder to hold the same weight. At 30 degrees to the horizontal each of two legs carries the whole load.
-angle-table|Compare the rows: the load stays 1,000 kg, but the force in each leg doubles from vertical to 30 degrees. Angles flatter than that rise even faster.
-angle-pic|A longer sling or a spreader beam keeps the angle steep. Also remember the legs squeeze the load inwards.
+hitches|Vertical gives full capacity, a choker reduces it and a basket needs a balanced load. Read the tag for the hitch you actually use.//A choker should not be hammered down to tighten it.
+angle|As the legs spread and flatten, each must pull harder to hold the same weight. At 30 degrees to the horizontal each of two legs carries the whole load.//If the angle is below 45 degrees, stop and ask whether longer slings can be used.
+angle-table|Compare the rows: the load stays 1,000 kg, but the force in each leg doubles from vertical to 30 degrees. Angles flatter than that rise even faster.//Example: 2 tonnes on two legs at 45 degrees puts about 1.4 tonnes in each leg.
+angle-pic|A longer sling or a spreader beam keeps the angle steep. Also remember the legs squeeze the load inwards.//Measure the angle from the horizontal or check sling length against spread.
 deep-1|Four things upset lifts: unknown weight, hook off centre, changing radius and too many people giving signals.
 deep-2|This illustrative tank was heavier than expected because liquid remained. Lower it and find out, do not "see if the crane can manage".
 deep-3|A flat panel catches wind. Wind limits must consider the load's surface, not only the crane.
 deep-4|A short plan summary shows load, crane, rigging, area and people on one page. Everyone in the team should recognise it.
 deep-5|These sources give detail. Use current editions and the site standard.
-rigging-rules|Each of these rules exists because of past accidents. Read them before touching a sling.
-protect|A sharp edge can cut a loaded sling. Use proper protectors, avoid dragging and respect temperature and chemical limits.
-tagline|A tag line steers and steadies from a distance. It does not pull the load into place, and it must not be wrapped round a hand.
-trial|Lift a few centimetres and stop. Check balance, slings and stability. Lowering to re-rig costs minutes and may prevent a disaster.
+rigging-rules|Each of these rules exists because of past accidents. Read them before touching a sling.//If you are unsure about a rigging arrangement, ask the appointed person before lifting.
+protect|A sharp edge can cut a loaded sling. Use proper protectors, avoid dragging and respect temperature and chemical limits.//A packer that falls out during the lift protects nothing; fix it in place.
+tagline|A tag line steers and steadies from a distance. It does not pull the load into place, and it must not be wrapped round a hand.//Stand so that the load cannot swing into you or trap you against a wall.
+trial|Lift a few centimetres and stop. Check balance, slings and stability. Lowering to re-rig costs minutes and may prevent a disaster.//Watch for slings slipping, the load tilting and the ground sinking.
 quiz4|No. At 30 degrees each leg carries the full 1.6 t, more than its 1 t rating. Longer slings or a beam reduce the force.
 p5|The area around a lift must be controlled so that a failure harms no one.
-zone|Barrier the whole load path, not only under the hook, and keep people out who have no task there.
-fallzone-rules|Sometimes someone must hook or guide. Then the rigging must be secure, hooks latched and the person qualified, and they stay no longer than needed.
-signals|One signaller avoids confusion. Agree signals or radio before starting, and stop if the operator loses sight or contact.
-stop-signal|Anyone who sees danger signals stop, and the operator obeys without discussion. Restart only after the supervisor is satisfied.
-powerline-table|Higher voltage needs greater distance, because electricity can jump a gap. These are minimums; the line owner or local rules may require more.
-powerline-controls|Plan with the line owner where possible, mark limits, use a spotter or limiter and assume the line is live.
+zone|Barrier the whole load path, not only under the hook, and keep people out who have no task there.//Plan the route so that the load never passes over people or occupied cabins.
+fallzone-rules|Sometimes someone must hook or guide. Then the rigging must be secure, hooks latched and the person qualified, and they stay no longer than needed.//Agree a safe escape direction before moving the load.
+signals|One signaller avoids confusion. Agree signals or radio before starting, and stop if the operator loses sight or contact.//The operator should not move if unsure what was signalled.
+stop-signal|Anyone who sees danger signals stop, and the operator obeys without discussion. Restart only after the supervisor is satisfied.//Practise it: everyone should know the signal before the lift starts.
+powerline-table|Higher voltage needs greater distance, because electricity can jump a gap. These are minimums; the line owner or local rules may require more.//If the voltage is unknown, ask the owner; do not estimate by looking.
+powerline-controls|Plan with the line owner where possible, mark limits, use a spotter or limiter and assume the line is live.//Do not rely on the operator alone to judge distance from the cab.
 quiz5|Signal stop, move them out and report. A shortcut under a load can be fatal, and tolerating it teaches others to do it.
 p6|Finally, who does what, when to stop and what proves it.
-roles|Each role has a name on the plan. One person may hold two roles only where the procedure allows and it does not split attention.
-crane-insp|Daily checks find obvious problems; periodic and thorough examinations find hidden ones. A defect stops use.
-stop|Stop for changed conditions, unexpected movement, a plan that no longer fits or lost communication. Resuming needs a new decision.
-after|The lift ends when the load is stable, the gear checked and lessons shared. Never drag slings from under a resting load.
-records|Records show the lift was planned, the equipment examined and the people competent. Keep the register of accessories current.
+roles|Each role has a name on the plan. One person may hold two roles only where the procedure allows and it does not split attention.//The appointed person plans, the supervisor controls, the operator operates, riggers sling and the signaller guides.
+crane-insp|Daily checks find obvious problems; periodic and thorough examinations find hidden ones. A defect stops use.//Check limiters and alarms work; never override them.
+stop|Stop for changed conditions, unexpected movement, a plan that no longer fits or lost communication. Resuming needs a new decision.//Stopping costs minutes; a dropped load costs far more.
+after|The lift ends when the load is stable, the gear checked and lessons shared. Never drag slings from under a resting load.//Store slings dry, hung up and away from chemicals and sunlight.
+records|Records show the lift was planned, the equipment examined and the people competent. Keep the register of accessories current.//A missing certificate means the item is quarantined until proven.
 quiz6|Stop, control with tag lines from a safe place, land the load if possible and reassess. Carrying on to "finish quickly" is how loads fall.
 golden|Ten rules that summarise the course. Read them before the next lift.
 summary|Plan it, rig it correctly, control the area and stop when something changes.
