@@ -4,9 +4,9 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), SITE = "https://qhseexpert.com";
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const HOME_META = {
-  en: { t: "AI Documents for HSE & Quality | QHSE Expert", d: "AI generator for risk assessments, method statements, toolbox talks, document control, ISO audits and incident reports. HSE and quality documents online." },
-  az: { t: "SƏTƏM və keyfiyyət üçün AI Sənədlər | QHSE Expert", d: "Risk qiymətləndirməsi, iş metodu, toolbox talk, sənəd nəzarəti, ISO audit və hadisə hesabatı üçün AI generator. SƏTƏM və keyfiyyət sənədləri onlayn." },
-  ru: { t: "ИИ-Документы по HSE и качеству | QHSE Expert", d: "ИИ-генератор оценки рисков, методов работ, инструктажей, управления документами, аудитов ISO и отчётов о происшествиях. Документы HSE и качества онлайн." },
+  en: { t: "AI QHSE Document Generator & Online HSE Training | QHSE Expert", d: "Create HSE risk assessments, method statements and other QHSE documents with AI. Build practical skills through online HSE, ISO and QA/QC training." },
+  az: { t: "AI SƏTƏM Sənəd Generatoru və Onlayn Təlim | QHSE Expert", d: "Süni intellektlə risk qiymətləndirməsi, iş metodları və digər SƏTƏM sənədləri yaradın. Onlayn HSE, ISO və QA/QC təlimləri ilə biliklərinizi artırın." },
+  ru: { t: "AI-генератор документов QHSE и онлайн-обучение | QHSE Expert", d: "Создавайте оценки рисков, методы работ и другие документы HSE с помощью ИИ. Развивайте навыки на онлайн-курсах HSE, ISO и QA/QC." },
 };
 const LP = { en: "/", az: "/az/", ru: "/ru/" };
 const hre = rel => ["en", "az", "ru"].map(l => `<link rel="alternate" hreflang="${l}" href="${SITE}${l === "en" ? "" : "/" + l}${rel}">`).join("") + `<link rel="alternate" hreflang="x-default" href="${SITE}${rel}">`;
