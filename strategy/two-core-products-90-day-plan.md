@@ -113,6 +113,17 @@ Track weekly:
 - Checkout conversion and revenue by product.
 - Leads / demo requests from corporate training and team document use.
 
+## Product-page visibility gap — additional Search Console check
+Domain property, last 28 days:
+- `/ai/`: 1 impression, 0 clicks, average position 9.0. This is far too little data to conclude the page ranks well; the key issue is that Google has almost no observed exposure for the generator landing page.
+- `/free-hse-courses/`: 83 impressions, 10 clicks, average position 19.55.
+- `/training/permit-to-work/`: 37 impressions, 1 click, average position 13.11.
+- `/training/hot-work-fire-prevention/`: 36 impressions, 0 clicks, average position 75.64.
+- `/training/incident-investigation-root-cause-analysis/`: 20 impressions, 0 clicks, average position 69.95.
+- `/hse-training-baku/`: 14 impressions, 0 clicks, average position 15.64.
+
+**Immediate implication:** the training area already has more search visibility than the AI generator page. Generator SEO should start with indexability/internal links and a clearer topic cluster around specific document types. Training SEO should improve the course pages already receiving impressions, especially Permit to Work, Hot Work and Incident Investigation, with stronger intent-matched titles, learning outcomes and internal links from relevant guides.
+
 ## Guardrails
 - Do not claim that QHSE Expert certificates are OSHA/IOSH/NEBOSH or government-accredited unless formal approval exists. The current site disclaimer correctly distinguishes a QHSE Expert completion certificate from an accredited qualification; preserve and make this clear.
 - Generated risk assessments, method statements and emergency plans are drafts requiring competent site-specific review, approval and validation. The product must expose assumptions and missing inputs rather than invent site facts.
