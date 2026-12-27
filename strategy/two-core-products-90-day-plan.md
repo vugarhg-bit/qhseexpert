@@ -136,3 +136,19 @@ Domain property, last 28 days:
 3. Audit `/ai/` conversion path and structured-input requirements.
 4. Audit all 32 course records for title, audience, learning outcomes, syllabus depth, duration, assessment and certificate wording.
 5. Build and validate changes on a branch; merge/deploy only after tests and route checks.
+
+## Implementation progress — 27 December 2026
+The first implementation tranche is now committed on branch `strategy/two-core-products-2026-12` and is available for review in draft PR #15.
+
+Completed in the branch:
+- Repositioned the EN/AZ/RU homepages around the AI QHSE Document Generator and QHSE Training as the two primary products.
+- Removed the QHSE Platform beta item from primary homepage navigation and the core-product presentation.
+- Updated homepage title/description metadata and Open Graph copy in the SEO generator source so future builds preserve the new positioning.
+- Updated EN/AZ/RU homepage content dictionaries.
+- Added cross-links between the AI generator and free training catalogue, including localized generated course catalogue pages.
+- Added a visible competent-person review warning to the AI generator FAQ.
+- Updated the course-page generator source so future rebuilds preserve the cross-link.
+
+Validation: GitHub Actions **Site check** passed on the latest branch head, including SEO syntax, AI product landing checks, AI template engine tests, Cloudflare Pages function syntax, generated-page metadata/canonical/internal-link checks, and generated-page consistency.
+
+Production status: **not deployed**. The pull request remains a draft pending visual review of the three language homepages and approval to merge.
