@@ -1,0 +1,44 @@
+/* Site menu, written by tools/menu.py. Every rule is scoped to #qmenu so page styles do not leak in. */
+#qmenu{position:sticky;top:0;z-index:999;background:#0e0f12;border-bottom:1px solid rgba(255,255,255,.08);font:400 15px/1.35 Manrope,system-ui,-apple-system,Segoe UI,sans-serif;text-align:left}
+#qmenu *{box-sizing:border-box;margin:0;padding:0;letter-spacing:normal;text-transform:none}
+#qmenu a{text-decoration:none}
+#qmenu button{font:inherit;cursor:pointer;border:0;box-shadow:none;width:auto;min-height:0}
+#qmenu .qm-r{max-width:1320px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:12px 24px}
+#qmenu .qm-logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:17px;white-space:nowrap}
+#qmenu .qm-logo img{width:36px;height:36px;border-radius:9px;background:#fff}
+#qmenu ul{display:flex;gap:4px;margin:0 auto;list-style:none}
+#qmenu li{position:relative;list-style:none}
+#qmenu li::before,#qmenu li::marker{content:none}
+#qmenu .qm-t{background:none;color:#e8e8ec;font-weight:600;font-size:15px;padding:10px 14px;border-radius:10px;white-space:nowrap}
+#qmenu .qm-t::after{content:"";display:inline-block;width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 0 3px 8px;opacity:.6}
+#qmenu li:hover .qm-t,#qmenu li.o .qm-t{background:rgba(255,255,255,.1);color:#fff}
+#qmenu .qm-d{display:none;position:absolute;top:100%;left:0;padding-top:10px;width:320px;z-index:2}
+#qmenu li:nth-child(n+4) .qm-d{left:auto;right:0}
+#qmenu li:hover .qm-d,#qmenu li.o .qm-d,#qmenu li:focus-within .qm-d{display:block}
+#qmenu li.x .qm-d{display:none}
+#qmenu .qm-d>div{background:#fff;border-radius:16px;padding:8px;box-shadow:0 24px 60px rgba(0,0,0,.45);max-height:calc(100vh - 90px);overflow:auto}
+#qmenu .qm-d a{display:flex;gap:12px;align-items:center;padding:10px 12px;border-radius:11px;color:#15161a}
+#qmenu .qm-d a:hover,#qmenu .qm-d a:focus-visible{background:#fff1ea}
+#qmenu .qm-d i{font-style:normal;width:38px;height:38px;border-radius:10px;background:#f4f4f6;display:grid;place-items:center;font-size:18px;flex:none}
+#qmenu .qm-d b{display:block;font-size:14px;font-weight:700;color:#15161a}
+#qmenu .qm-d small{display:block;font-size:12.5px;font-weight:400;color:#6b6e76}
+#qmenu .lang{display:flex;gap:2px;background:rgba(255,255,255,.08);border-radius:99px;padding:3px;border:0}
+#qmenu .lang a,#qmenu .lang button{background:none;color:#bbbdc4;font-weight:700;font-size:12px;line-height:1;padding:8px 10px;border-radius:99px}
+#qmenu .lang .on{background:#fff;color:#111}
+#qmenu .qm-cta{background:#ff5a1f;color:#fff;font-weight:700;font-size:14px;padding:10px 18px;border-radius:99px;white-space:nowrap}
+#qmenu .qm-bg{display:none;background:rgba(255,255,255,.1);color:#fff;font-size:20px;width:44px;height:44px;border-radius:11px}
+html{scroll-padding-top:76px}
+@media(max-width:1100px){
+#qmenu .qm-r{flex-wrap:wrap;gap:10px;padding:9px 14px}
+#qmenu ul,#qmenu .qm-cta{display:none}
+#qmenu .lang{margin-left:auto}
+#qmenu .qm-bg{display:block}
+#qmenu.m ul{display:block;order:9;width:100%;max-height:calc(100vh - 150px);overflow:auto}
+#qmenu.m .qm-cta{display:block;order:10;width:100%;text-align:center;padding:13px}
+#qmenu .qm-t{width:100%;text-align:left;min-height:46px}
+#qmenu .qm-d,#qmenu li:hover .qm-d,#qmenu li:focus-within .qm-d{display:none;position:static;width:auto;padding:4px 0}
+#qmenu li.o .qm-d{display:block}
+#qmenu .qm-d>div{max-height:none}
+}
+@media(max-width:400px){#qmenu .qm-logo{font-size:15px}#qmenu .qm-logo img{width:30px;height:30px}#qmenu .lang a,#qmenu .lang button{padding:8px 7px}}
+@media print{#qmenu{display:none}}
