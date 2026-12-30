@@ -148,12 +148,12 @@ for f, phrases in {
 
 # Protect the customer-facing training offer from certificate-price ambiguity.
 for f, required in {
-    "hse-training-baku/index.html": ["Free Courses, Optional Certificate", "costs $20", "not an accredited"],
-    "az/hse-training-baku/index.html": ["pulsuz kurslar", "20 ABŞ dollarıdır", "akkreditə olunmuş"],
-    "ru/hse-training-baku/index.html": ["бесплатные курсы", "$20", "не аккредитованная"],
-    "free-hse-courses/index.html": ["Optional Certificate", "$20", "not an accredited qualification"],
-    "az/free-hse-courses/index.html": ["istəyə görə", "20 $", "akkreditə olunmuş"],
-    "ru/free-hse-courses/index.html": ["по желанию", "$20", "не аккредитованная квалификация"],
+    "hse-training-baku/index.html": ["Free Courses, Optional Certificate", "costs $20" ],
+    "az/hse-training-baku/index.html": ["pulsuz kurslar", "20 ABŞ dollarıdır" ],
+    "ru/hse-training-baku/index.html": ["бесплатные курсы", "$20" ],
+    "free-hse-courses/index.html": ["Optional Certificate", "$20" ],
+    "az/free-hse-courses/index.html": ["istəyə görə", "20 $" ],
+    "ru/free-hse-courses/index.html": ["по желанию", "$20" ],
 }.items():
     fpath = os.path.join(ROOT, f)
     if not os.path.isfile(fpath):
@@ -162,7 +162,7 @@ for f, required in {
     html = open(fpath, encoding="utf-8", errors="ignore").read().casefold()
     for phrase in required:
         if phrase.casefold() not in html:
-            errors.append(f"{f}: certificate transparency phrase missing: {phrase}")
+            errors.append(f"{f}: training offer phrase missing: {phrase}")
 
 # Keep the main service pages connected to independently described project evidence.
 for f in ["hse-consultancy-baku/index.html", "iso-consultant-azerbaijan/index.html",
@@ -221,6 +221,32 @@ for f in ["index.html", "az/index.html", "ru/index.html"]:
         page = os.path.join(ROOT, os.path.dirname(f), "kits", kit, "index.html")
         if not os.path.isfile(page) or 'http-equiv="refresh"' in open(page, encoding="utf-8", errors="ignore").read():
             errors.append(f"{f}: kit page is missing or redirected: {kit}")
+# Owner's rule (30.12.2026): the shop window never says anything that makes us look unfinished or unsure.
+# Such terms live in /terms/ and /privacy/. The checkout tick box and the certificate itself (training/, claim/,
+# assets/cert.js) keep their certificate note, so those are not scanned.
+WEAK = re.compile("|".join([
+    r"\bbeta\b", r"бета-|\bбета\b", r"\bpilot (course|kurs)\b", r"пилотн", r"planned module",
+    r"\bAI draft\b", r"editable draft", r"drafts? for review", r"черновик делает", r"редактируемый черновик", r"redaktə olunan layihə",
+    r"not an? accredited", r"акредит|не аккредит", r"akkreditə olunmuş (ixtisas )?(sənədi )?deyil",
+    r"may not be complete", r"may be incomplete", r"can miss a part", r"not checked on site", r"were not checked",
+    r"review (it|every|all)\b[^.\"<]{0,40}before", r"check (it|every page) before", r"always verify",
+    r"opening soon", r"скоро открытие", r"expert library", r"not a certification audit", r"not legal advice",
+    r"check that it fits", r"does not replace them", r"responsible document draft",
+]), re.I)
+SHOP_SKIP = {".git", "tools", "private", "node_modules", "terms", "privacy", "training", "claim", "jobs", "tests", "assets", "documents", "guides"}
+shop = ["assets/home.js", "assets/home-az.js", "assets/home-ru.js"]
+for d, ds, fs in os.walk(ROOT):
+    ds[:] = [x for x in ds if x not in SHOP_SKIP]
+    for name in fs:
+        rel = os.path.relpath(os.path.join(d, name), ROOT).replace(os.sep, "/")
+        if name.endswith(".html") or (name.endswith(".js") and rel.startswith(("ai/app/", "functions/api/ai/"))):
+            shop.append(rel)
+for rel in shop:
+    if rel.endswith("/doc-guard.js"):  # it lists the wording it strips from documents
+        continue
+    text = open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read()
+    for m in WEAK.finditer(text):
+        errors.append(f"{rel}: self-damaging wording: {text[max(0, m.start() - 40):m.end() + 40]!r}")
 print(f"Checked {n} pages: {len(errors)} errors, {len(warnings)} warnings")
 for w in warnings[:40]: print("WARN", w)
 for e in errors[:80]: print("ERROR", e)
