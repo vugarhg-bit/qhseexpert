@@ -23,7 +23,7 @@ function setup(plan, claude) {
   };
   return calls;
 }
-const post = (env, i = intake) => onRequestPost({ env: { SUPABASE_URL: "https://x.supabase.co", SUPABASE_ANON_KEY: "k", ...env }, request: new Request("https://qhseexpert.com/api/ai/generate", { method: "POST", headers: { authorization: "Bearer t", origin: "https://qhseexpert.com" }, body: JSON.stringify({ document_type: "method_statement", organization_id: "o1", intake: i }) }) });
+const post = (env, i = intake) => onRequestPost({ env: { SUPABASE_URL: "https://x.supabase.co", AI_TEST_WITHOUT_LIBRARY: "yes", SUPABASE_ANON_KEY: "k", ...env }, request: new Request("https://qhseexpert.com/api/ai/generate", { method: "POST", headers: { authorization: "Bearer t", origin: "https://qhseexpert.com" }, body: JSON.stringify({ document_type: "method_statement", organization_id: "o1", intake: i }) }) });
 const general = schema => Object.fromEntries(Object.entries(schema.properties).map(([k, v]) => [k, v.type === "array" ? v.items.type === "object" ? [Object.fromEntries(Object.keys(v.items.properties).map(x => [x, "Value of " + x]))] : ["Checked item for " + k.replace(/_/g, " ")] : "Written text for " + k.replace(/_/g, " ") + " at Unit 3 pipe rack"]));
 const reply = o => new Response(JSON.stringify({ model: "claude-test", stop_reason: "tool_use", content: [{ type: "tool_use", name: "document", input: o }] }), { status: 200 });
 const stepOf = b => { const t = JSON.stringify(b); return t.includes("STEP TASK") ? intake.work_steps.split("\n").find(s => t.includes('work_step\\\\\\"') ? t.includes('work_step\\\\\\":\\\\\\"' + s) : t.includes('work_step\\":\\"' + s)) : null; };
