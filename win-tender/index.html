@@ -25,9 +25,6 @@ h1,h2,h3{font-family:Unbounded,Manrope,sans-serif;letter-spacing:-.02em;line-hei
 h1{font-size:clamp(28px,5vw,46px);margin:0 0 14px}
 h2{font-size:clamp(21px,3vw,28px);margin:0 0 14px}
 h3{font-size:16px;margin:0 0 8px}
-header{background:var(--ink);padding:14px max(4vw,16px);display:flex;gap:18px;flex-wrap:wrap;align-items:center}
-header a{color:#C9CCD2;text-decoration:none;font-weight:600;font-size:14px}
-header a.home{color:#fff;font:600 18px Unbounded,sans-serif;margin-right:auto}
 .wrap{max-width:1060px;margin:auto;padding:0 18px}
 .hero{background:var(--ink);color:#fff;padding:44px 0 52px}
 .hero p{color:#d5d8de;max-width:640px;font-size:18px}
@@ -65,16 +62,8 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding:44px 18px 30px
 </style>
 <script data-goatcounter="https://qhseexpert.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 <script defer src="/assets/track.js"></script>
-</head>
-<body>
-<header>
-  <a class="home" href="/">QHSE Expert</a>
-  <a href="/ai/">AI Documents</a>
-  <a href="/#kits">Template kits</a>
-  <a href="/services/">Services</a>
-  <a href="/#contact">Contact</a>
-</header>
-
+<link rel="stylesheet" href="/assets/menu.css?v=1" id="qmenu-css"><script src="/assets/menu.js?v=1" defer></script></head>
+<body><!--qmenu--><div id="qmenu" role="navigation"><div class="qm-r"><a class="qm-logo" href="/"><img src="/assets/brand/qhse-expert-badge.svg" alt="" width="36" height="36">QHSE Expert</a><ul id="qm-list"><li><button type="button" class="qm-t" aria-expanded="false">Documents</button><div class="qm-d"><div><a href="/ai/"><i aria-hidden="true">✨</i><span><b>AI Documents</b><small>HSE and quality in minutes</small></span></a><a href="/#kits"><i aria-hidden="true">🗂️</i><span><b>ISO kits</b><small>ISO 9001 and 45001 templates</small></span></a><a href="/method-statements/"><i aria-hidden="true">📋</i><span><b>Method statements</b><small>How the work is done safely</small></span></a></div></div></li><li><button type="button" class="qm-t" aria-expanded="false">Training</button><div class="qm-d"><div><a href="/#training"><i aria-hidden="true">🎓</i><span><b>Online courses</b><small>Exam and certificate</small></span></a><a href="/free-hse-courses/"><i aria-hidden="true">🆓</i><span><b>Free HSE courses</b><small>Start without paying</small></span></a><a href="/#team-training"><i aria-hidden="true">👥</i><span><b>Team training</b><small>For employers</small></span></a><a href="/#safetoon"><i aria-hidden="true">🎬</i><span><b>SafeToon</b><small>HSE animations</small></span></a><a href="/verify/"><i aria-hidden="true">✅</i><span><b>Verify a certificate</b><small>By its number</small></span></a><a href="/terms/training/"><i aria-hidden="true">📄</i><span><b>Training terms</b><small>Fees and certificates</small></span></a></div></div></li><li><button type="button" class="qm-t" aria-expanded="false">Platform</button><div class="qm-d"><div><a href="https://app.qhseexpert.com"><i aria-hidden="true">🖥️</i><span><b>QHSE Platform</b><small>The whole system on one screen</small></span></a><a href="/hse-kpi/"><i aria-hidden="true">📊</i><span><b>HSE KPI calculator</b><small>TRIR, LTIFR and more</small></span></a></div></div></li><li><button type="button" class="qm-t" aria-expanded="false">Resources</button><div class="qm-d"><div><a href="/guides/"><i aria-hidden="true">📚</i><span><b>Guides</b><small>Practical articles</small></span></a><a href="/#jobs"><i aria-hidden="true">💼</i><span><b>HSE jobs</b><small>Latest openings</small></span></a></div></div></li><li><button type="button" class="qm-t" aria-expanded="false">Company</button><div class="qm-d"><div><a href="/services/"><i aria-hidden="true">🛠️</i><span><b>Services</b><small>Consulting and inspection</small></span></a><a href="/#about"><i aria-hidden="true">ℹ️</i><span><b>About us</b><small>Who we are</small></span></a><a href="/#how"><i aria-hidden="true">🧭</i><span><b>How we work</b><small>Steps of a project</small></span></a><a href="/#contact"><i aria-hidden="true">✉️</i><span><b>Contact</b><small>Discuss your project</small></span></a></div></div></li></ul><div class="lang" role="group" aria-label="Language"><a href="/win-tender/" hreflang="en" class=on>EN</a><a href="/az/" hreflang="az">AZ</a><a href="/ru/" hreflang="ru">RU</a></div><a class="qm-cta" href="/portal/">Client portal</a><button type="button" class="qm-bg" aria-label="Menu" aria-expanded="false" aria-controls="qm-list">☰</button></div></div><!--/qmenu-->
 <main>
 <div class="hero"><div class="wrap">
   <h1>Win the Tender: HSE &amp; QA/QC Tender Pack</h1>
@@ -163,7 +152,6 @@ footer{text-align:center;color:var(--mute);font-size:14px;padding:44px 18px 30px
 
 <section id="faq">
   <h2>Questions</h2>
-  <details><summary>Do you guarantee that we win?</summary><p>No. The client decides, and price and experience count too. We help you submit complete documents that answer the requirements.</p></details>
   <details><summary>Who does the analysis?</summary><p>QHSE Expert: documentation prepared by a Lead Auditor with international project experience.</p></details>
   <details><summary>We have almost no documents. Is it worth it?</summary><p>Yes. Send the tender requirements only. You will get the list of what you need to prepare.</p></details>
   <details><summary>Can we do the documents ourselves?</summary><p>Yes. Use our <a href="/#kits">template kits</a> or <a href="/ai/">AI Documents</a>.</p></details>
