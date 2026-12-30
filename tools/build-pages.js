@@ -292,6 +292,7 @@ if (fs.existsSync(path.join(ROOT, "training"))) for (const d of fs.readdirSync(p
 }
 require("./ms-pages.js")({ page, esc });
 for (const r of ["/ai/", "/terms/", "/terms/training/", "/privacy/"]) urls.push({ loc: SITE + r });
+for (const r of ["/career/", "/ru/career/", "/az/career/"]) urls.push({ loc: SITE + r });
 // pages created after the sitemap list was assembled (tenders, experience)
 for (const u of urls) if (!all.some(a => a.loc === u.loc)) all.push(u);
 // pages that were merged or removed must not stay in the sitemap

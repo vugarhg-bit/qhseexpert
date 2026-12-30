@@ -33,6 +33,7 @@ GROUPS = [
     (("Resources", "Faydalı", "Полезное"), [
         ("📚", ("Guides", "Bələdçilər", "Руководства"), ("Practical articles", "Praktik məqalələr", "Практические статьи"), "/guides/"),
         ("💼", ("HSE jobs", "HSE vakansiyaları", "Вакансии HSE"), ("Latest openings", "Yeni elanlar", "Свежие объявления"), "#jobs"),
+        ("🎯", ("Career Hub", "Karyera", "Карьера HSE"), ("Interview packs and books", "Müsahibə və kitablar", "Собеседования и книги"), "/career/"),
     ]),
     (("Company", "Şirkət", "Компания"), [
         ("🛠️", ("Services", "Xidmətlər", "Услуги"), ("Consulting and inspection", "Konsaltinq və inspeksiya", "Консалтинг и инспекции"), "/services/"),
