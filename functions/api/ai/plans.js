@@ -14,6 +14,7 @@ async function getPlans(env) {
     return cache;
   } catch (e) { console.error("plans library decrypt failed", String(e).slice(0, 200)); return null; }
 }
+export async function plansReady(env) { return !!(await getPlans(env))?.rules; }
 const str = (v, n = 300) => typeof v === "string" ? v.replace(/[\u0000-\u0008\u000b-\u001f]/g, " ").trim().slice(0, n) : "";
 const list = (v, map) => [...new Set(str(v, 2000).split(/\s*;\s*/))].filter(k => Object.hasOwn(map, k));
 const plain = s => { const t = str(s, 500).replace(/\s*\([^)]*to be confirmed[^)]*\)/gi, "").replace(/[;,]?\s*to be confirmed( on site)?$/i, "").trim(); return t.charAt(0).toUpperCase() + t.slice(1); };

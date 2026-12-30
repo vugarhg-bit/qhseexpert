@@ -17,6 +17,7 @@ async function getTopics(env) {
     return cache = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name: "AES-GCM", iv: raw.slice(0, 12) }, key, raw.slice(12))));
   } catch (e) { console.error("toolbox data decrypt failed", String(e).slice(0, 200)); return null; }
 }
+export async function topicsReady(env) { return !!(await getTopics(env)); }
 const str = (v, n = 400) => typeof v === "string" ? v.trim().slice(0, n) : "";
 const picks = (v, map) => str(v, 600).split(/\s*;\s*/).filter(k => Object.hasOwn(map, k));
 const cap = s => { s = str(s); return s.charAt(0).toUpperCase() + s.slice(1); };

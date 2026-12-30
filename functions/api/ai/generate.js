@@ -1,4 +1,4 @@
-import { buildToolbox } from "./toolbox.js";
+import { buildToolbox, topicsReady } from "./toolbox.js";
 import { buildIncident } from "./incident.js";
 import { buildLegalRegister, legalSearchRequest } from "./legal.js";
 import { searchLegal } from "./legal-search.js";
@@ -6,9 +6,9 @@ import { reviewLibraryDoc } from "./quality.js";
 import { repair } from "./standard.js";
 import { buildGap } from "./gap.js";
 import { buildTrainingMatrix } from "./training.js";
-import { buildPlan } from "./plans.js";
+import { buildPlan, plansReady } from "./plans.js";
 import { MIGRATION_0030 } from "./documents.js";
-import { getMaster, masterForSteps, masterForGeneral, assembleStep, knowsSteps, borrowSteps, conditionRows, tidyRows, buildGeneral } from "./library.js";
+import { getMaster, masterForSteps, masterForGeneral, assembleStep, knowsSteps, borrowSteps, conditionRows, tidyRows, buildGeneral, libraryReady } from "./library.js";
 import { checkWork, SPECIALIST } from "./work-match.js";
 import { getMsLibrary, pickMsTemplate, templateFromMaster, buildMsDocument, borrowStages, finaliseMs, stageOf } from "./ms-library.js";
 import { standardsInEquipment } from "./method-equipment.js";
@@ -162,6 +162,21 @@ async function supabase(path, token, anon, method = "GET", body) {
   if (!r.ok) throw new Error("Database operation failed (" + r.status + "): " + (data?.message || "request rejected"));
   return data;
 }
+// Owner, 30.12.2026: a document is never written without its library. If one does not open (key lost or wrong,
+// damaged data file), the request is refused before any model is called and nothing is counted from the plan.
+const NEEDED_LIBRARIES = {
+  risk_assessment: [libraryReady, getMsLibrary], method_statement: [libraryReady, getMsLibrary],
+  toolbox_talk: [libraryReady, topicsReady], hse_plan: [libraryReady, plansReady], emergency_plan: [plansReady],
+  document_control: [getDcLibrary], iso_audit: [getAuditLibrary],
+  // These are written from rules that are part of the program itself.
+  document_review: [], incident_report: [], legal_register: [], gap_analysis: [], training_matrix: []
+};
+async function librariesOpen(env, type) {
+  // Only the automated tests, which have no library keys, may switch this off.
+  if (env.AI_TEST_WITHOUT_LIBRARY === "yes") return true;
+  for (const open of NEEDED_LIBRARIES[type] || [null]) if (!(open && await open(env))) { console.error("library did not open", type, open?.name || "type not listed"); return false; }
+  return true;
+}
 export async function onRequestPost({ request, env }) {
   if (!env.SUPABASE_URL || !env.SUPABASE_ANON_KEY || (!env.AI && !env.OPENAI_API_KEY))
     return json({ status: "not_configured", message: "Server configuration is incomplete. Supabase credentials and either Workers AI binding or an OpenAI API key are required." }, 503);
@@ -218,6 +233,7 @@ export async function onRequestPost({ request, env }) {
     const userUsed = await supabase(base + evt + "&actor_id=eq." + encodeURIComponent(profile.id) + "&created_at=gte." + since(1) + "&limit=" + (hourLimit + 1), token, env.SUPABASE_ANON_KEY);
     if (Array.isArray(userUsed) && userUsed.length >= hourLimit)
       return json({ status: "error", error: "Too many documents generated in the last hour (limit " + hourLimit + "). Please wait before generating more." }, 429);
+    if (!(await librariesOpen(env, type))) return json({ status: "error", plan: planInfo, error: "This document cannot be created right now. Nothing was counted from your plan. Please try again later." }, 503);
     if (type === "document_review") {
       const rv = await reviewDocument({ env, intake, planInfo });
       if (rv.fail) return json(rv.fail, rv.code);

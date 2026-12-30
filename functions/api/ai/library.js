@@ -118,6 +118,8 @@ export const LIBRARY_IDS = {
   "Welding inspection / NDT (non-radiographic)": "welding_inspection_ndt",
   "Site safety inspection / audit": "workplace_inspection_audit",
 };
+// Both parts of the library open with their keys (generate.js refuses to write a document without them).
+export async function libraryReady(env) { return !!(await load(env)) && !!(await loadExtra(env)); }
 export async function getMaster(env, id) {
   if (!id || !/^[a-z_]{3,40}$/.test(id)) return null;
   const lib = await load(env);
