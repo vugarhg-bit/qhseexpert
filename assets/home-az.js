@@ -567,11 +567,17 @@ const PAGES = ["home","services","jobs","kits","training","safetoon","news","gui
 function route() {
   let pg = location.hash.slice(1) || "home";
   if (pg === "top" || pg === "library") pg = pg === "library" ? "guides" : "home";
-  if (!PAGES.includes(pg)) pg = "home";
+  let target = null;
+  if (!PAGES.includes(pg)) {
+    target = document.getElementById(pg);
+    const view = target && target.closest("[data-pg]");
+    pg = view ? view.dataset.pg.split(" ")[0] : "home";
+  }
   document.body.dataset.page = pg;
   document.querySelectorAll("[data-pg]").forEach(el => { el.hidden = !el.dataset.pg.split(" ").includes(pg); });
   document.querySelectorAll("#navlinks a, #navmore a").forEach(a => { if (a.getAttribute("href") === "#" + pg) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
   window.scrollTo(0, 0);
+  if (target) setTimeout(() => target.scrollIntoView(), 60);
 }
 window.addEventListener("hashchange", route);
 let msg = "";

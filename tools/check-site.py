@@ -212,7 +212,7 @@ else:
 # (The menu link was lost in a redesign and the kit pages looked deleted.)
 for f in ["index.html", "az/index.html", "ru/index.html"]:
     html = open(os.path.join(ROOT, f), encoding="utf-8", errors="ignore").read()
-    menu = re.search(r'<div id="navlinks">(.*?)</div>\s*</div>', html, re.S)
+    menu = re.search(r'<!--qmenu-->(.*?)<!--/qmenu-->', html, re.S)
     if not menu or 'href="#kits"' not in menu.group(1):
         errors.append(f"{f}: main menu has no link to the document kits (#kits)")
     if 'id="kits"' not in html:
@@ -247,6 +247,10 @@ for rel in shop:
     text = open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read()
     for m in WEAK.finditer(text):
         errors.append(f"{rel}: self-damaging wording: {text[max(0, m.start() - 40):m.end() + 40]!r}")
+# Every page carries the same, complete site menu (tools/menu.py).
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import menu as site_menu
+errors += site_menu.check()
 print(f"Checked {n} pages: {len(errors)} errors, {len(warnings)} warnings")
 for w in warnings[:40]: print("WARN", w)
 for e in errors[:80]: print("ERROR", e)
