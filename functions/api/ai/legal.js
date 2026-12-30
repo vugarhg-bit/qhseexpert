@@ -143,7 +143,7 @@ export function buildLegalRegister({ intake = {}, found = null }) {
     register = [...own, ...rows.filter(r => !have.has(same(r.requirement)) && !notAnAct.test(r.requirement)), ...tail].map((r, i) => ({ ...r, no: i + 1 }));
   }
   const missing = [];
-  if (found?.length) missing.push("Part of the register was added by an automatic search on " + new Date().toISOString().slice(0, 10) + ": check those rows against the official text before use; the list may be incomplete");
+  if (found?.length) missing.push("Part of the register was added by an automatic search on " + new Date().toISOString().slice(0, 10) + ": confirm those rows with the official text");
   if (found?.failed?.length) missing.push("The search did not finish for: " + found.failed.join("; ") + ". Create the register again or check these areas separately");
   if (az) missing.push("Azerbaijan requirements checked on " + AZ_CHECKED + ": confirm each row against the official text on e-qanun.az, especially rows marked dəqiqləşdirilməli");
   if (!company) missing.push("Company or project the register covers");

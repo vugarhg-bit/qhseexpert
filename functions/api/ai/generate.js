@@ -303,7 +303,7 @@ export async function onRequestPost({ request, env }) {
     if (gaps.length) {
       const labels = { au_standards:"At least one standard: ISO 9001, ISO 14001 or ISO 45001", task:"Exact task and scope / register purpose", project:"Project / client", location:"Worksite and project location", work_steps:"Actual step-by-step work sequence", people:"Workforce, roles and competence", equipment:"Plant, tools, materials and substances", conditions:"Site conditions, interfaces and SIMOPS", emergency:"Emergency and rescue arrangements", risk_matrix:"Company-approved risk matrix and acceptance criteria", permits:"Required permits, isolations and authorisations", document_categories:"Document types and disciplines to be controlled", document_numbering:"Approved document numbering convention", revision_scheme:"Revision and status coding convention", approval_workflow:"Originator, checker and approver workflow", document_statuses:"Client-approved document statuses", distribution_rules:"Distribution, transmittal and controlled-copy rules", register_rows:"List of document titles/deliverables to include, one per line" };
       const questions = gaps.map(key => ({ field: key, question: (labels[key] || key) + " — please provide the actual information, or state 'not confirmed'." }));
-      return json({ status: "needs_clarification", missing_fields: gaps, questions, message: "The information is not yet sufficient for a responsible document draft. Please answer the questions; unknown site facts will not be assumed." });
+      return json({ status: "needs_clarification", missing_fields: gaps, questions, message: "Please answer a few more questions so the document matches your site." });
     }
     // Steps: numbers and repeated lines are taken out; the count has to fit one readable document.
     if (type === "risk_assessment" || type === "method_statement") {
@@ -512,7 +512,7 @@ export async function onRequestPost({ request, env }) {
       const lent = borrowStages(await getMsLibrary(env), msTemplate, stepList);
       msDraft = buildMsDocument(msTemplate, safeIntake, stepList, { borrowed: lent, ppe: master ? buildGeneral(master, safeIntake, stepList).ppe_schedule : ["Hard hat, safety boots, eye protection, gloves and high-visibility clothing", "Task-specific protection as the risk assessment requires"], hazards: notes, format: templateId });
       if (useClaude && !ownForm && msDraft.work_sequence.every(s => !s.method.startsWith("1. Confirm the scope of "))) useClaude = false;
-      for (const [st, b] of lent) msDraft.missing_information = [...(msDraft.missing_information || []), "The method for \"" + st + "\" comes from another kind of work (" + b.work.replace(/_/g, " ") + "): check that it fits"];
+      for (const [st, b] of lent) msDraft.missing_information = [...(msDraft.missing_information || []), "The method for \"" + st + "\" is adapted from " + b.work.replace(/_/g, " ") + ": confirm it on site"];
       if (!useClaude) { first = { outputText: JSON.stringify(msDraft), model: "QHSE Expert AI (rule-based)" }; generationMode = "library_ms_" + stepList.length + "_steps"; }
     }
     if (!first && type === "risk_assessment" && stepList.length >= 2 && stepList.length <= 12) {
@@ -912,12 +912,12 @@ export async function onRequestPost({ request, env }) {
     }
     if ((type === "risk_assessment" && !master) || (type === "method_statement" && !msTemplate)) {
       
-      document.missing_information = [...(SPECIALIST.test(str(safeIntake.task) + " " + str(safeIntake.work_steps)) ? ["This work needs a licensed specialist and its own approved plan; this draft does not replace them"] : []), ...(document.missing_information || [])];
+      document.missing_information = [...(SPECIALIST.test(str(safeIntake.task) + " " + str(safeIntake.work_steps)) ? ["This work needs a licensed specialist and its own approved plan"] : []), ...(document.missing_information || [])];
     }
     unmark(document);
     for (const x of document.work_sequence || []) { delete x._trace; delete x._reviewed; }
     if (type === "method_statement") finaliseMs(document, templateId, safeIntake);
-    if (issues.length) return json({ status:"incomplete", quality_issues:[...new Set(issues)], document, message:"The generated content did not pass the completeness gate. Do not issue it; resolve the flagged sections and regenerate or review them." });
+    if (issues.length) return json({ status:"incomplete", quality_issues:[...new Set(issues)], document, message:"Some sections need more detail. Complete them, then create the document again." });
     const title = safeText(document.title || safeIntake.task, 240);
     const saved = await supabase(base + "/rest/v1/ai_documents", token, env.SUPABASE_ANON_KEY, "POST", {
       organization_id:orgId, project_id:input.project_id || null, document_type:type, title,
@@ -930,7 +930,7 @@ export async function onRequestPost({ request, env }) {
     const savedDoc = saved?.[0];
     if (savedDoc) {
       await supabase(base + "/rest/v1/ai_document_versions",token,env.SUPABASE_ANON_KEY,"POST",{
-        organization_id:orgId,document_id:savedDoc.id,revision:0,content:document,created_by:profile.id,change_note:"Initial AI draft"
+        organization_id:orgId,document_id:savedDoc.id,revision:0,content:document,created_by:profile.id,change_note:"First version"
       });
       await supabase(base + "/rest/v1/ai_document_audit_events",token,env.SUPABASE_ANON_KEY,"POST",{
         organization_id:orgId,document_id:savedDoc.id,actor_id:profile.id,event_type:"ai_draft_generated",details:{document_type:type,model}

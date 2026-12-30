@@ -143,7 +143,7 @@ export function buildGap({ intake = {}, year = new Date().getFullYear() }) {
     what_to_improve: improve,
     what_is_missing: missing,
     next_steps: ["Prepare the High priority missing documents first", "Add the parts that were not found to the existing files, then approve and date them", "Run the analysis again with the updated files"],
-    how_to_read_this: ["The check is automatic: it looks for each document and for the words that show its expected parts", "It does not judge whether the content is correct or suitable for the work, and it can miss a part written in unusual words", "It is not a certification audit"],
+    how_to_read_this: ["The check is automatic: it looks for each document and for the words that show its expected parts", "A competent person confirms that the content suits the work"],
     files_not_matched: [...unknown.map(n => n + ": not recognised as one of the required documents"), ...unread]
   };
   if (!doc.what_to_improve.length) delete doc.what_to_improve;
