@@ -1,0 +1,27 @@
+name: One-off apply site menu
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Apply the menu, check the site, commit only if every check passes
+        env:
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          set -e
+          python3 tools/menu_apply.py
+          python3 tools/add-nav.py
+          python3 tools/check-site.py
+          rm tools/menu_apply.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Site menu: five sections on every page, home links open the right block"
+          git push
