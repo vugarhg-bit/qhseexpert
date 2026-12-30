@@ -274,6 +274,16 @@ for d, ds, fs in os.walk(ROOT):
         text = open(os.path.join(d, name), encoding="utf-8").read()
         if 'http-equiv="refresh"' not in text and "</head>" in text and fav + "</head>" not in text:
             errors.append(f"{rel}: the favicon block must be last in <head> (run tools/add-nav.py)")
+# 30.12: every preview PDF sent readers to qhseexpert.com/#documents, a section that had been removed.
+# An address printed in a PDF stays in people's files: the home pages must keep answering it.
+builder = open(os.path.join(ROOT, "tools/library/build_previews.py"), encoding="utf-8").read()
+printed = set(re.findall(r"qhseexpert\.com/#([a-z]+)", builder)) | {"documents", "kits"}  # "documents" is in PDFs already downloaded
+for home in ("assets/home.js", "assets/home-ru.js", "assets/home-az.js"):
+    js = open(os.path.join(ROOT, home), encoding="utf-8").read()
+    pages = re.findall(r'"(\w+)"', (re.search(r"const PAGES = \[(.*?)\];", js) or [0, ""])[1])
+    for a in sorted(printed):
+        if a not in pages and f'pg === "{a}"' not in js: errors.append(f"{home}: the address /#{a} printed in the previews leads nowhere")
+if "#documents" in builder: errors.append("tools/library/build_previews.py: new previews must not print the removed #documents address")
 print(f"Checked {n} pages: {len(errors)} errors, {len(warnings)} warnings")
 for w in warnings[:40]: print("WARN", w)
 for e in errors[:80]: print("ERROR", e)
