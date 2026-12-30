@@ -251,6 +251,19 @@ for rel in shop:
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import menu as site_menu
 errors += site_menu.check()
+# 30.12: the paid AI plans were only described on /ai/ and could not be pressed. Every plan stays a button that leads to payment.
+land = open(os.path.join(ROOT, "ai/index.html"), encoding="utf-8").read()
+app = open(os.path.join(ROOT, "ai/app/index.html"), encoding="utf-8").read()
+sold = dict(re.findall(r'\["(\w+)","[^"]*","\$(\d+)', (re.search(r"const PLAN_CARDS=\[(.*)\];", app) or [0, ""])[1]))
+pay = (re.search(r"const PLAN_LINKS=\{([^}]*)\}", app) or [0, ""])[1]
+if len(sold) < 4: errors.append("ai/app: PLAN_CARDS not found")
+for plan, price in sold.items():
+    card = re.search(r'<a [^>]*href="/ai/app/\?plan=' + plan + r'"[^>]*>(.*?)</a>', land, re.S)
+    if not card: errors.append(f"ai/index.html: plan {plan} is not clickable")
+    elif "$" + price not in card[1]: errors.append(f"ai/index.html: plan {plan} does not show its price ${price}")
+    if price != "0" and not re.search(plan + r':"https://buy\.polar\.sh/', pay): errors.append(f"ai/app: plan {plan} has no payment link")
+for need in ('id="plan-pick"', 'id="plan-grid"', '.get("plan")', 'get("paid")', "await planAfterSignIn()"):
+    if need not in app: errors.append("ai/app: plan selection is not wired: " + need)
 print(f"Checked {n} pages: {len(errors)} errors, {len(warnings)} warnings")
 for w in warnings[:40]: print("WARN", w)
 for e in errors[:80]: print("ERROR", e)
