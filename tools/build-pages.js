@@ -266,7 +266,7 @@ for (const lang of LANGS) {
     alt: LANGS.map(l => ({ lang: l, href: SITE + PFX[l] + "/services/" })),
     body: `<h1>${esc(v.h1)}</h1><p>${esc(v.lead)}</p><p><a class="btn" href="${p}/#contact">${esc(v.cta)}</a></p>` +
       `<h2 id="turnkey">${esc(v.tk)}</h2><p>${esc(v.tkp)}</p>${ul(v.tks)}` +
-      `<h2 id="tenders">${esc(v.tnd)}</h2><p>${esc(tn.lead)}</p><h3>${tn.sec[0]}</h3>${ul(tn.items)}<h3>${tn.sec[1]}</h3><ol class="l">${tn.steps.map(i => `<li>${esc(i)}</li>`).join("")}</ol>` +
+      `<h2 id="tenders">${esc(v.tnd)}</h2><p>${esc(tn.lead)}</p><h3>${tn.sec[0]}</h3>${ul(tn.items)}<h3>${tn.sec[1]}</h3><ol class="l">${tn.steps.map(i => `<li>${esc(i)}</li>`).join("")}</ol>${lang === "en" ? '<p><a class="btn" href="/win-tender/">Win the Tender: gap analysis $50</a></p>' : ""}` +
       `<h2>${esc(v.more)}</h2><p>${esc(v.morep)}</p><ul class="l"><li><a href="${p}/#kits">${esc(v.k)}</a></li><li><a href="${p}/#training">${esc(v.tr)}</a></li></ul>` +
       `<h2 id="projects">${esc(v.pj)}</h2><p>${esc(x.lead)}</p><h3>${x.sec[0]}</h3><p>${esc(x.intro[0])}</p>${ul(x.clients)}<p>${esc(x.before)}</p><h3>${x.sec[1]}</h3><p>${esc(x.intro[2])}</p><h3>${x.sec[2]}</h3>${ul(x.intl)}<p><a class="btn" href="${p}/#contact">${esc(v.cta)}</a></p>` });
 }
@@ -291,7 +291,7 @@ if (fs.existsSync(path.join(ROOT, "training"))) for (const d of fs.readdirSync(p
   if (fs.existsSync(f) && !/name="robots"[^>]*noindex/.test(fs.readFileSync(f, "utf8"))) urls.push({ loc: SITE + "/training/" + d + "/" + l + "/" });
 }
 require("./ms-pages.js")({ page, esc });
-for (const r of ["/ai/", "/terms/", "/terms/training/", "/privacy/"]) urls.push({ loc: SITE + r });
+for (const r of ["/ai/", "/terms/", "/terms/training/", "/privacy/", "/win-tender/"]) urls.push({ loc: SITE + r });
 for (const r of ["/career/", "/ru/career/", "/az/career/"]) urls.push({ loc: SITE + r });
 // pages created after the sitemap list was assembled (tenders, experience)
 for (const u of urls) if (!all.some(a => a.loc === u.loc)) all.push(u);
