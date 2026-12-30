@@ -55,6 +55,6 @@ export function restoreGap(root, i) {
   list(root);
 }
 // The report uses the same landscape table layout as the legal register, with its own note.
-const NOTE = "Automatic check of the documents supplied. It is not a certification audit and does not confirm that the content is correct.";
+const NOTE = "Based on the documents supplied.";
 export const buildGapDocx = (lib, o, accent) => buildLegalDocx(lib, o, accent, NOTE);
 export const buildGapPdf = (jsPDF, autoTable, o, accent) => buildLegalPdf(jsPDF, autoTable, o, accent, NOTE);

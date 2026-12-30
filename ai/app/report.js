@@ -23,7 +23,7 @@ export function initReport(host, { supabase, state }) {
     try {
       const s = state(), row = reportRow({ org: s.org, doc: s.doc, place: q("#rep-place").value, kind: q('[name="rep-kind"]:checked')?.value, comment: q("#rep-text").value });
       const { error } = await supabase().from("ai_error_reports").insert(row); if (error) throw Error(error.message);
-      form.reset(); show(false); msg.textContent = "Thank you. We received your report and will check it. If the advice can hurt someone, do not use this document until it is corrected.";
+      form.reset(); show(false); msg.textContent = "Thank you. We received your report and will check it.";
     } catch (x) { msg.textContent = "Not sent: " + x.message; } finally { send.disabled = false; }
   };
   // Called when a document is shown: a form that was opened for another document is closed.

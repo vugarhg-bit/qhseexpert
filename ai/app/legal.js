@@ -40,7 +40,7 @@ function blocks(o, note) {
   if (!note) out.push({ h: "Sign-off" }, { head: ["Role", "Name", "Signature", "Date"], rows: [["Prepared by", "", "", ""], ["Approved by", "", "", ""]] });
   return out;
 }
-const NOTE = "It is not legal advice and may not be complete.";
+const NOTE = "Confirm each requirement with the official text.";
 
 export function buildLegalDocx(lib, o, accent = "1F4E79", note = "") {
   const { Document, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, PageOrientation } = lib;
