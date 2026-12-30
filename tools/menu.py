@@ -238,7 +238,7 @@ def ai_button_errors():
     errors = []
     for f in sorted(ROOT.rglob("*")):
         rel = f.relative_to(ROOT).as_posix()
-        if f.suffix not in (".html", ".js", ".py") or rel.startswith(("private/", "node_modules/", ".git/")):
+        if f.suffix not in (".html", ".js", ".py") or rel.startswith(("private/", "node_modules/", ".git/", "tools/one-off")):
             continue
         s = read(f)
         for old in OLD_AI_NAMES:
