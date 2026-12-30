@@ -264,6 +264,16 @@ for plan, price in sold.items():
     if price != "0" and not re.search(plan + r':"https://buy\.polar\.sh/', pay): errors.append(f"ai/app: plan {plan} has no payment link")
 for need in ('id="plan-pick"', 'id="plan-grid"', '.get("plan")', 'get("paid")', "await planAfterSignIn()"):
     if need not in app: errors.append("ai/app: plan selection is not wired: " + need)
+# 30.12: a style added after the favicon links failed CI only after publishing (tools/add-nav.py moved the links).
+# Every page ends its head exactly as add-nav.py writes it, so this is found before uploading.
+fav = re.search(r"^FAV = '(.*)'", open(os.path.join(ROOT, "tools/add-nav.py"), encoding="utf-8").read(), re.M)[1]
+for d, ds, fs in os.walk(ROOT):
+    for name in fs:
+        rel = os.path.relpath(os.path.join(d, name), ROOT).replace(os.sep, "/")
+        if not name.endswith(".html") or rel.startswith(("node_modules", "private", "preview", ".git", "tools/", "samples/", "google")): continue
+        text = open(os.path.join(d, name), encoding="utf-8").read()
+        if 'http-equiv="refresh"' not in text and "</head>" in text and fav + "</head>" not in text:
+            errors.append(f"{rel}: the favicon block must be last in <head> (run tools/add-nav.py)")
 print(f"Checked {n} pages: {len(errors)} errors, {len(warnings)} warnings")
 for w in warnings[:40]: print("WARN", w)
 for e in errors[:80]: print("ERROR", e)
