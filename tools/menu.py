@@ -114,7 +114,9 @@ def clean_header(m):
     if 'class="qn"' not in h and 'class="w"' not in h and 'class="back"' not in h:
         return h
     if "<h1" not in h:
-        return ""
+        # A header that names a product keeps the name as a line under the menu.
+        name = re.search(r'class="brand"[^>]*>.*?<span>([^<]+)<small>([^<]+)</small>', h, re.S)
+        return f'<p class="wrap" style="margin-top:18px;font-weight:700;opacity:.75">{name.group(1)} · {name.group(2)}</p>' if name else ""
     h = re.sub(r'<span class="qn">.*?</details></span>', "", h, flags=re.S)
     return re.sub(r'<span class="qn">.*?</span><details class="qm">.*?</details>', "", h, flags=re.S)
 
@@ -214,6 +216,10 @@ def check():
                     errors.append(f"{h}: menu target {t} belongs to no view")
     for name in ("assets/menu.css", "assets/menu.js"):
         if not (ROOT / name).is_file(): errors.append(f"missing {name}")
+    # The product name was once lost together with the old page header. Same requirement as site-check.yml.
+    landing = read(ROOT / "ai/index.html")
+    for text in ("QHSEExpert AI", "/ai/app/", "Risk Assessment / JSA"):
+        if text not in landing: errors.append(f"ai/index.html: required product content is missing: {text}")
     return errors
 
 
