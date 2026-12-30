@@ -21,7 +21,7 @@ module.exports = { WA, BUY, PAGES: [
       ["Ready for your certification audit", "Every document uses [Company Name] placeholders and a consistent numbering system. Add your logo, adjust the processes to how your company really works, approve the documents and keep the records — the structure follows ISO 9001:2026 clause by clause, so auditors find what they look for."],
     ],
     faq: [["Which file formats are included?", "Microsoft Word (.docx) and Excel (.xlsx), fully editable."], ["Is it suitable for small companies?", "Yes. Remove the processes you do not have (for example design) and keep the rest."], ["Can you help with implementation?", "Yes — gap analysis, training, internal audit and support until certification are available as a service."]],
-    rel: [["/iso-45001-documents/", "ISO 45001 and ISO 14001 HSE documentation templates"], ["/services/", "ISO consultancy in Baku"], ["/#kits", "Document library with free previews"]],
+    rel: [["/iso-45001-documents/", "ISO 45001 and ISO 14001 HSE documentation templates"], ["/services/", "ISO consultancy in Baku"], ["/#kits", "Template kits with free previews"]],
     home: "Home", wa: "Ask by email",
   },
   az: {
@@ -36,7 +36,7 @@ module.exports = { WA, BUY, PAGES: [
       ["Sertifikasiya auditinə hazır", "Bütün sənədlərdə [Company Name] yer tutucusu və vahid nömrələmə sistemi var. Loqonuzu əlavə edin, prosesləri şirkətinizə uyğunlaşdırın, sənədləri təsdiqləyin — struktur ISO 9001:2026 standartının bəndlərinə uyğun qurulub."],
     ],
     faq: [["Hansı fayl formatları var?", "Microsoft Word (.docx) və Excel (.xlsx), tam redaktə edilə bilən."], ["Kiçik şirkət üçün uyğundurmu?", "Bəli. Olmayan prosesləri (məsələn, layihələndirmə) çıxarın, qalanını saxlayın."], ["Tətbiqdə kömək edirsinizmi?", "Bəli — boşluq təhlili, təlim, daxili audit və sertifikasiyaya qədər dəstək xidmət kimi mövcuddur."]],
-    rel: [["/az/iso-45001-documents/", "ISO 45001 və ISO 14001 SƏTƏM sənədləri"], ["/az/services/", "Bakıda SƏTƏM və ISO məsləhət xidməti"], ["/az/#kits", "Pulsuz nümunələrlə sənəd kitabxanası"]],
+    rel: [["/az/iso-45001-documents/", "ISO 45001 və ISO 14001 SƏTƏM sənədləri"], ["/az/services/", "Bakıda SƏTƏM və ISO məsləhət xidməti"], ["/az/#kits", "Pulsuz nümunələrlə sənəd dəstləri"]],
     home: "Ana səhifə", wa: "E-poçtla soruşun",
   },
   ru: {
@@ -51,7 +51,7 @@ module.exports = { WA, BUY, PAGES: [
       ["Готово к сертификационному аудиту", "Во всех документах — поле [Company Name] и единая система нумерации. Добавьте логотип, адаптируйте процессы под вашу компанию и утвердите документы — структура построена по пунктам ISO 9001:2026."],
     ],
     faq: [["В каком формате файлы?", "Microsoft Word (.docx) и Excel (.xlsx), полностью редактируемые."], ["Подойдёт ли небольшой компании?", "Да. Уберите процессы, которых у вас нет (например, проектирование), остальное оставьте."], ["Поможете с внедрением?", "Да — аудит соответствия, обучение, внутренний аудит и сопровождение до сертификации."]],
-    rel: [["/ru/iso-45001-documents/", "Документы ISO 45001 и ISO 14001 по охране труда"], ["/ru/services/", "Консалтинг по ISO и охране труда в Баку"], ["/ru/#kits", "Библиотека документов с бесплатными образцами"]],
+    rel: [["/ru/iso-45001-documents/", "Документы ISO 45001 и ISO 14001 по охране труда"], ["/ru/services/", "Консалтинг по ISO и охране труда в Баку"], ["/ru/#kits", "Комплекты шаблонов с бесплатными образцами"]],
     home: "Главная", wa: "Написать на email",
   },
 },
@@ -84,7 +84,7 @@ module.exports = { WA, BUY, PAGES: [
       ["Yoxlama siyahıları və SƏTƏM reyestrləri", "Kranlar, forkliftlər, yük maşınları və hava platformaları üçün gündəlik yoxlamalar; yükqaldırma vasitələri, yıxılmadan mühafizə, kompressor və qaz balonları, elektrik alətləri və iskələlərin yoxlanması; təhlükələr, ekoloji aspektlər, hüquqi tələblər, hadisələr, tullantılar, kimyəvi maddələr və tibbi müayinələr reyestrləri; aylıq SƏTƏM hesabatı və illik plan."],
     ],
     faq: [["ISO 14001-i də əhatə edirmi?", "Bəli — ekoloji aspektlər, tullantılar və hüquqi uyğunluq ISO 45001 ilə inteqrasiya olunub."], ["Azərbaycan dilində versiyalar varmı?", "Əsas siyasətlər, iş icazələri və formalar həm Azərbaycan, həm ingilis dilindədir."], ["Tenderlər üçün istifadə etmək olarmı?", "Bəli — SƏTƏM planı, risklərin qiymətləndirilməsi, iş icazələri və fövqəladə hallar planı podratçılardan tələb olunan sənədlərdir."]],
-    rel: [["/az/iso-9001-documents/", "ISO 9001 sənədləri və şablonları"], ["/az/services/", "Bakıda SƏTƏM məsləhət xidməti"], ["/az/#kits", "Sənəd kitabxanası"]],
+    rel: [["/az/iso-9001-documents/", "ISO 9001 sənədləri və şablonları"], ["/az/services/", "Bakıda SƏTƏM məsləhət xidməti"], ["/az/#kits", "Sənəd dəstləri"]],
     home: "Ana səhifə", wa: "E-poçtla soruşun",
   },
   ru: {
@@ -99,7 +99,7 @@ module.exports = { WA, BUY, PAGES: [
       ["Чек-листы проверок и реестры HSE", "Ежедневные проверки кранов, погрузчиков, грузовиков, манипуляторов и подъёмников; осмотр грузозахватных приспособлений, страховочных систем, компрессоров и баллонов, электроинструмента и лесов; реестры опасностей, экологических аспектов, законодательных требований, происшествий, отходов, химикатов и медосмотров; ежемесячный отчёт и годовой план HSE."],
     ],
     faq: [["Охватывает ли комплект ISO 14001?", "Да — экологические аспекты, отходы и соответствие законодательству интегрированы с ISO 45001."], ["Есть ли версии на азербайджанском?", "Да, ключевые политики, наряды-допуски и формы — на азербайджанском и английском."], ["Подойдёт для тендеров?", "Да — план HSE, оценка рисков, наряды-допуски и аварийный план — то, что заказчики требуют от подрядчиков."]],
-    rel: [["/ru/iso-9001-documents/", "Документы и шаблоны ISO 9001"], ["/ru/services/", "Консалтинг по охране труда в Баку"], ["/ru/#kits", "Библиотека документов"]],
+    rel: [["/ru/iso-9001-documents/", "Документы и шаблоны ISO 9001"], ["/ru/services/", "Консалтинг по охране труда в Баку"], ["/ru/#kits", "Комплекты документов"]],
     home: "Главная", wa: "Написать на email",
   },
 }

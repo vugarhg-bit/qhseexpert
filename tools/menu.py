@@ -15,7 +15,6 @@ SKIP = ("tools/", "private/", "samples/", "node_modules/", "preview/", ".git/", 
 GROUPS = [
     (("Documents", "Sənədlər", "Документы"), [
         ("🗂️", ("ISO kits", "ISO dəstləri", "ISO-комплекты"), ("ISO 9001 and 45001 templates", "ISO 9001 və 45001 şablonları", "Шаблоны ISO 9001 и 45001"), "#kits"),
-        ("📋", ("Method statements", "İş icrası metodları", "Method statements"), ("How the work is done safely", "İşin təhlükəsiz icra qaydası", "Методы производства работ"), "/method-statements/"),
     ]),
     (("Training", "Təlim", "Обучение"), [
         ("🎓", ("Online courses", "Onlayn kurslar", "Онлайн-курсы"), ("Exam and certificate", "İmtahan və sertifikat", "Экзамен и сертификат"), "#training"),

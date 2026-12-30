@@ -18,4 +18,7 @@ for pre in ("", "az", "ru"):
     for code in (root / "tools" / "removed-documents.txt").read_text().split():
         kit = "iso-9001-2015" if code.startswith("qms") else "iso-45001-2018" if code.startswith("hse") else "qaqc-kit-en-1090-iec-61439"
         stub(base / "documents" / code, f"{P}/kits/{kit}/", "QHSE Expert template kits")
+# method statement pages were removed (owner, 30.12.2026)
+for slug in ["", 'blasting-and-painting', 'concrete-works', 'confined-space-entry', 'electrical-isolation-loto', 'excavation', 'hot-work', 'hydrostatic-pressure-test', 'lifting-operations', 'pipe-installation-and-welding', 'scaffold-erection', 'structural-steel-erection', 'work-at-height']:
+    stub(root / "method-statements" / slug, "/ai/", "QHSE Expert AI Document Generator")
 print("redirect stubs written")

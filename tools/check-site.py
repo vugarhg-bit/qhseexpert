@@ -247,6 +247,29 @@ for rel in shop:
     text = open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read()
     for m in WEAK.finditer(text):
         errors.append(f"{rel}: self-damaging wording: {text[max(0, m.start() - 40):m.end() + 40]!r}")
+# Owner's rule (30.12.2026): the client sees artificial intelligence, not a library, and no count of how many
+# works or documents it holds. Method statement pages were removed from the site.
+MACHINE = re.compile("|".join([
+    r"\b\d+\+? (types of work|project and system types|general topics)", r"\b260\+",
+    r"document library", r"library at a glance", r"in the library", r"библиотек[аеуи] (документов|в цифрах)", r"в библиотеке",
+    r"(sənəd )kitabxanası", r"kitabxanada sənəd", r"browse the library",
+]), re.I)
+for d, dirs, files in os.walk(ROOT):
+    dirs[:] = [x for x in dirs if x not in {".git", "tools", "private", "node_modules", "training", "guides", "tests", "functions", "worker", "pdfjs"}]
+    for name in files:
+        rel = os.path.relpath(os.path.join(d, name), ROOT).replace(os.sep, "/")
+        if not (name.endswith(".html") or re.match(r"assets/home(-\w\w)?\.js$", rel)):
+            continue
+        text = open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read()
+        for m in MACHINE.finditer(re.sub(r"/\*.*?\*/|<style\b.*?</style>", " ", text, flags=re.S)):
+            errors.append(f"{rel}: library / count wording: {text[max(0, m.start() - 40):m.end() + 40]!r}")
+        if 'href="/method-statements' in text:
+            errors.append(f"{rel}: links to the removed method statement pages")
+        if rel.startswith("method-statements/") and 'http-equiv="refresh"' not in text:
+            errors.append(f"{rel}: method statement page is back (only a redirect may be here)")
+for name in ("sitemap.xml", "urls.txt"):
+    if "/method-statements" in open(os.path.join(ROOT, name), encoding="utf-8").read():
+        errors.append(f"{name}: lists the removed method statement pages")
 # Every page carries the same, complete site menu (tools/menu.py).
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import menu as site_menu
