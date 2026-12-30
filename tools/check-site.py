@@ -208,6 +208,19 @@ if os.path.exists(sitemap):
 else:
     errors.append("sitemap.xml: missing")
 
+# The ready-made document kits must stay reachable from the main menu of every home page.
+# (The menu link was lost in a redesign and the kit pages looked deleted.)
+for f in ["index.html", "az/index.html", "ru/index.html"]:
+    html = open(os.path.join(ROOT, f), encoding="utf-8", errors="ignore").read()
+    menu = re.search(r'<div id="navlinks">(.*?)</div>\s*</div>', html, re.S)
+    if not menu or 'href="#kits"' not in menu.group(1):
+        errors.append(f"{f}: main menu has no link to the document kits (#kits)")
+    if 'id="kits"' not in html:
+        errors.append(f"{f}: document kits section (#kits) is missing")
+    for kit in ["iso-9001-2015", "iso-45001-2018", "qaqc-kit-en-1090-iec-61439", "integrated-ims-kit-iso-9001-14001-45001"]:
+        page = os.path.join(ROOT, os.path.dirname(f), "kits", kit, "index.html")
+        if not os.path.isfile(page) or 'http-equiv="refresh"' in open(page, encoding="utf-8", errors="ignore").read():
+            errors.append(f"{f}: kit page is missing or redirected: {kit}")
 print(f"Checked {n} pages: {len(errors)} errors, {len(warnings)} warnings")
 for w in warnings[:40]: print("WARN", w)
 for e in errors[:80]: print("ERROR", e)
