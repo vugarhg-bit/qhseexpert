@@ -41,4 +41,17 @@ html{scroll-padding-top:76px}
 #qmenu .qm-d>div{max-height:none}
 }
 @media(max-width:400px){#qmenu .qm-logo{font-size:15px}#qmenu .qm-logo img{width:30px;height:30px}#qmenu .lang a,#qmenu .lang button{padding:8px 7px}}
+/* AI Document Generator: its own button, description on hover. */
+#qmenu .qm-ai{position:relative;display:flex;align-items:center;gap:8px;color:#fff;padding:9px 15px;border-radius:99px;white-space:nowrap;background:linear-gradient(135deg,#6d4aff,#a23bd6);box-shadow:0 0 0 1px rgba(255,255,255,.18) inset}
+#qmenu .qm-ai i{font-style:normal}
+#qmenu .qm-ai b{display:block;font-size:14px;font-weight:700}
+#qmenu .qm-ai small{position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);width:250px;white-space:normal;text-align:center;background:#fff;color:#15161a;font-size:13px;font-weight:500;padding:11px 14px;border-radius:13px;box-shadow:0 24px 60px rgba(0,0,0,.45);opacity:0;visibility:hidden;pointer-events:none;transition:opacity .15s;z-index:3}
+#qmenu .qm-ai:hover small,#qmenu .qm-ai:focus-visible small{opacity:1;visibility:visible}
+#qmenu .qm-ai:hover{filter:brightness(1.12)}
+@media(max-width:1340px){#qmenu .qm-r{gap:10px;padding-left:16px;padding-right:16px}#qmenu ul{gap:0}#qmenu .qm-t{padding:10px 9px;font-size:14px}}
+@media(min-width:1101px) and (max-width:1240px){#qmenu .qm-logo{font-size:0;gap:0}#qmenu .qm-cta{padding:10px 12px}}
+@media(max-width:1100px){
+#qmenu .qm-ai{order:8;width:100%;justify-content:center;border-radius:13px;white-space:normal;text-align:center}
+#qmenu .qm-ai small{position:static;transform:none;width:auto;opacity:.9;visibility:visible;background:none;color:#fff;box-shadow:none;padding:0;font-size:12px;font-weight:400}
+}
 @media print{#qmenu{display:none}}

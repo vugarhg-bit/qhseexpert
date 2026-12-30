@@ -14,7 +14,6 @@ SKIP = ("tools/", "private/", "samples/", "node_modules/", "preview/", ".git/", 
 # (icon, (name en, az, ru), (note en, az, ru), target). "#x" is a block on the home page.
 GROUPS = [
     (("Documents", "Sənədlər", "Документы"), [
-        ("✨", ("AI Documents", "AI Sənədlər", "ИИ-документы"), ("HSE and quality in minutes", "SƏTƏM və keyfiyyət dəqiqələr içində", "HSE и качество за минуты"), "/ai/"),
         ("🗂️", ("ISO kits", "ISO dəstləri", "ISO-комплекты"), ("ISO 9001 and 45001 templates", "ISO 9001 və 45001 şablonları", "Шаблоны ISO 9001 и 45001"), "#kits"),
         ("📋", ("Method statements", "İş icrası metodları", "Method statements"), ("How the work is done safely", "İşin təhlükəsiz icra qaydası", "Методы производства работ"), "/method-statements/"),
     ]),
@@ -42,12 +41,18 @@ GROUPS = [
         ("✉️", ("Contact", "Əlaqə", "Контакты"), ("Discuss your project", "Layihənizi müzakirə edək", "Обсудить проект"), "#contact"),
     ]),
 ]
+# The AI generator has its own button: name, description (en, az, ru), page.
+AI = (("AI Document Generator", "AI Sənəd Generatoru", "ИИ-генератор документов"),
+      ("Creates HSE and quality documents in minutes", "SƏTƏM və keyfiyyət sənədlərini dəqiqələr içində yaradır",
+       "Создаёт документы HSE и качества за минуты"), "/ai/")
+# Old names of the generator: they did not say that it writes the document.
+OLD_AI_NAMES = ("AI " + "Documents", "AI " + "Sənədlər", "ИИ-" + "документы", "ИИ-" + "Документы")
 PORTAL = ("Client portal", "Müştəri kabineti", "Кабинет клиента")
 # Home page blocks follow the order of the menu.
 ORDER = ["digital", "aidocs", "kits", "training", "team-training", "safetoon", "platform", "services", "kpi", "library", "jobs", "about", "how", "stats", "contact"]
 HOMES = ("index.html", "az/index.html", "ru/index.html")
 BLOCK = re.compile(r"<!--qmenu-->.*?<!--/qmenu-->", re.S)
-HEAD = '<link rel="stylesheet" href="/assets/menu.css?v=1" id="qmenu-css"><script src="/assets/menu.js?v=1" defer></script>'
+HEAD = '<link rel="stylesheet" href="/assets/menu.css?v=2" id="qmenu-css"><script src="/assets/menu.js?v=1" defer></script>'
 
 
 def lang_of(rel):
@@ -102,9 +107,12 @@ def render(rel):
     else:
         langs = "".join(f'<a href="{counterpart(rel, l)}" hreflang="{l}"{" class=on" if l == lang else ""}>{l.upper()}</a>' for l in LANGS)
     root = "/" if lang == "en" else f"/{lang}/"
+    name, note, page = AI
+    ai = (f'<a class="qm-ai" href="{href(page, lang, home)}"><i aria-hidden="true">✨</i>'
+          f'<span><b{tr(name)}>{name[i]}</b><small{tr(note)}>{note[i]}</small></span></a>')
     return (f'<!--qmenu--><div id="qmenu" role="navigation"><div class="qm-r">'
             f'<a class="qm-logo" href="{root}"><img src="/assets/brand/qhse-expert-badge.svg" alt="" width="36" height="36">QHSE Expert</a>'
-            f'<ul id="qm-list">{groups}</ul><div class="lang" role="group" aria-label="Language">{langs}</div>'
+            f'{ai}<ul id="qm-list">{groups}</ul><div class="lang" role="group" aria-label="Language">{langs}</div>'
             f'<a class="qm-cta" href="/portal/"{tr(PORTAL)}>{PORTAL[i]}</a>'
             f'<button type="button" class="qm-bg" aria-label="Menu" aria-expanded="false" aria-controls="qm-list">☰</button></div></div><!--/qmenu-->')
 
@@ -164,6 +172,7 @@ def apply(rel, s):
         s = re.sub(r"<header\b[^>]*>.*?</header>", clean_header, s, count=1, flags=re.S)
         s = re.sub(r"<body\b[^>]*>", lambda m: m.group(0) + menu, s, count=1)
     s = re.sub(r'<style id="qnav-css">.*?</style>', "", s, flags=re.S)
+    s = re.sub(r"/assets/menu\.css\?v=\d+", "/assets/menu.css?v=2", s)
     if 'id="qmenu-css"' not in s:
         s = s.replace("</head>", HEAD + "</head>", 1)
     return reorder(s) if rel in HOMES else s
@@ -221,6 +230,30 @@ def check():
     landing = read(ROOT / "ai/index.html")
     for text in ("QHSEExpert AI", "/ai/app/", "Risk Assessment / JSA"):
         if text not in landing: errors.append(f"ai/index.html: required product content is missing: {text}")
+    errors += ai_button_errors()
+    return errors
+
+
+def ai_button_errors():
+    errors = []
+    for f in sorted(ROOT.rglob("*")):
+        rel = f.relative_to(ROOT).as_posix()
+        if f.suffix not in (".html", ".js", ".py") or rel.startswith(("private/", "node_modules/", ".git/")):
+            continue
+        s = read(f)
+        for old in OLD_AI_NAMES:
+            if old in s:
+                errors.append(f"{rel}: old name of the AI generator: {old}")
+    for f, rel in pages():
+        found = BLOCK.findall(read(f))
+        if not found:
+            continue
+        menu, i = found[0], LANGS.index(lang_of(rel))
+        button = re.search(r'<a class="qm-ai".*?</a>', menu)
+        if not button or AI[0][i] not in button.group(0) or AI[1][i] not in button.group(0):
+            errors.append(f"{rel}: no AI Document Generator button with a description in the header")
+        elif re.search(r'href="(/az|/ru)?/ai/"', (re.findall(r'<ul id="qm-list">.*?</ul>', menu, re.S) or [""])[0]):
+            errors.append(f"{rel}: the AI generator is still hidden inside a menu group")
     return errors
 
 
