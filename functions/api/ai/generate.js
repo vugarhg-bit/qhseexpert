@@ -1,3 +1,4 @@
+import { freeKeys, FREE_BLOCKED } from "./free-guard.js";
 import { buildToolbox, topicsReady } from "./toolbox.js";
 import { buildIncident } from "./incident.js";
 import { buildLegalRegister, legalSearchRequest } from "./legal.js";
@@ -178,6 +179,14 @@ async function librariesOpen(env, type) {
   return true;
 }
 export async function onRequestPost({ request, env }) {
+  const free = {};
+  const response = await generate({ request, env }, free);
+  // Only a document that was really made uses up this person's free one.
+  if (free.record && response.status === 200 && (await response.clone().json()).status === "draft_ready")
+    await free.record().catch(e => console.error("free claim not saved", e.message));
+  return response;
+}
+async function generate({ request, env }, free) {
   if (!env.SUPABASE_URL || !env.SUPABASE_ANON_KEY || (!env.AI && !env.OPENAI_API_KEY))
     return json({ status: "not_configured", message: "Server configuration is incomplete. Supabase credentials and either Workers AI binding or an OpenAI API key are required." }, 503);
   const origin = request.headers.get("origin");
@@ -209,6 +218,14 @@ export async function onRequestPost({ request, env }) {
     if (type === "document_review" && !planInfo.premium) return json({ status: "error", pro_only: true, plan: planInfo, error: PRO_ONLY }, 403);
     if (planInfo.used >= planInfo.limit)
       return json({ status: "error", plan: planInfo, error: planInfo.plan === "free" ? "The free plan includes one document of each kind, and you have already made this one. Choose Pro ($10, 20 documents a month), Premium ($20, 50 a month) or Gold ($80, 60 a month, advanced AI)." : "The " + planInfo.label + " plan allows " + planInfo.limit + " documents " + (planInfo.period === "month" ? "per month" : "in total") + " and the limit has been reached. Upgrade your plan or contact QHSE Expert for an extra document pack." }, 402);
+    if (planInfo.plan === "free" && !planInfo.unlimited) {
+      const keys = await freeKeys(request, env, input.device_id);
+      const claim = record => supabase(base + "/rest/v1/rpc/ai_free_claim", token, env.SUPABASE_ANON_KEY, "POST", { p_type: type, p_device: keys.device, p_ip: keys.ip, p_record: record });
+      const verdict = await claim(false);
+      if (typeof verdict === "string" && Object.hasOwn(FREE_BLOCKED, verdict))
+        return json({ status: "error", plan: planInfo, error: FREE_BLOCKED[verdict] + " Choose Pro ($10, 20 documents a month) or a higher plan." }, 402);
+      free.record = () => claim(true);
+    }
     const writable = await supabase(base + "/rest/v1/rpc/ai_org_is_writable", token, env.SUPABASE_ANON_KEY, "POST", { org: orgId });
     if (writable !== true) return json({ error: "This organisation's workspace is read-only or its subscription is inactive. Update the subscription before generating documents." }, 402);
     let useClaude = planInfo.premium && !!env.ANTHROPIC_API_KEY; // switched off below when the standard generator already covers the request
