@@ -21,4 +21,8 @@ for pre in ("", "az", "ru"):
 # method statement pages were removed (owner, 30.12.2026)
 for slug in ["", 'blasting-and-painting', 'concrete-works', 'confined-space-entry', 'electrical-isolation-loto', 'excavation', 'hot-work', 'hydrostatic-pressure-test', 'lifting-operations', 'pipe-installation-and-welding', 'scaffold-erection', 'structural-steel-erection', 'work-at-height']:
     stub(root / "method-statements" / slug, "/ai/", "QHSE Expert AI Document Generator")
+# the News section was removed (17.12.2026): old news addresses go to the guides
+for path in (root / "tools" / "removed-news.txt").read_text().split():
+    pre = path.split("/")[0]
+    stub(root / path, f"/{pre}/guides/" if pre in ("az", "ru") else "/guides/", "QHSE Expert guides")
 print("redirect stubs written")

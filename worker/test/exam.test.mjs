@@ -23,7 +23,7 @@ let [s, a] = await call("/exam/start", who);
 assert.equal(s, 200); assert.equal(a.questions.length, 20);
 assert.ok(a.questions.every(q => Object.keys(q).join() === "q,o"), "no answers sent");
 let [, r] = await call("/exam/submit", { sid: a.sid, answers: answers(a.sid, 5) });
-assert.equal(r.pass, false); assert.equal(r.id, ""); assert.ok(r.review.every(x => x.a === undefined && x.why === undefined));
+assert.equal(r.pass, false); assert.equal(r.id, ""); assert.deepEqual(r.review, []); assert.equal(r.score, 15);
 assert.equal((await call("/exam/submit", { sid: a.sid, answers: [] }))[0], 410, "a session is used once");
 [, a] = await call("/exam/start", who);
 [, r] = await call("/exam/submit", { sid: a.sid, answers: answers(a.sid, 4) });
@@ -32,9 +32,13 @@ assert.equal((await call("/exam/start", who))[0], 429, "two attempts");
 
 const claim = id => ({ cert: { id, name: "Test Person", email: "t@x.com", course: "Permit to Work", date: "2026-12-25", score: "100%" } });
 assert.equal((await call("/checkout", claim("QE-PTW-20270301-AAAA")))[0], 403, "forged certificate refused");
-if (Date.now() < Date.parse("2027-01-09T00:00:00Z")) assert.equal((await call("/checkout", claim("QE-PTW-20261220-AAAA")))[0], 200, "earlier pass honoured");
-[s] = await call("/checkout", { cert: { id: r.id, name: "Test Person", email: "t@x.com", course: "Something else", score: "100%" } });
-assert.equal(s, 200); assert.equal(polar.metadata.course, "Permit to Work"); assert.equal(polar.metadata.score, "80%");
+assert.equal((await call("/checkout", claim("QE-PTW-20261220-AAAA")))[0], 403, "no pass record, no certificate, whatever the date");
+[s] = await call("/checkout", { cert: { id: r.id, name: "Another Name", email: "t@x.com", course: "Something else", score: "100%" } });
+assert.equal(s, 200); assert.equal(polar.metadata.course, "Permit to Work"); assert.equal(polar.metadata.score, "80%"); assert.equal(polar.metadata.name, "Test Person");
+
+const fromIp = n => worker.fetch(new Request("https://w/exam/start", { method: "POST", headers: { "CF-Connecting-IP": "203.0.113.7" }, body: JSON.stringify({ ...who, email: `ip${n}@x.com` }) }), env).then(r => r.status);
+for (let n = 0; n < 20; n++) assert.equal(await fromIp(n), 200);
+assert.equal(await fromIp(20), 429, "daily cap per address");
 
 if (process.env.BANK_KEY) {
   env.BANKS = await open(SEALED, process.env.BANK_KEY);

@@ -46,7 +46,33 @@ function clip(s, n) {
   const sp = cut.lastIndexOf(" ");
   return (sp > n * 0.6 ? cut.slice(0, sp) : cut.slice(0, n - 1)).replace(/[\s,;:–—-]+$/, "") + "…";
 }
-function fitTitle(t) {
+// Hand-written short forms for titles that search results would cut off.
+const SHORT_TITLES = {
+  "How to write an HSE policy: a practical outline and sample structure": "How to write an HSE policy: outline and sample structure",
+  "ISO 14001 environmental aspects and impacts register: how to build one": "ISO 14001 environmental aspects register: how to build one",
+  "Process safety: what it is and how it differs from workplace safety": "Process safety: how it differs from workplace safety",
+  "HSE documents for an oil and gas tender: what clients ask contractors": "HSE documents for oil and gas tenders: what clients ask",
+  "ISO 9001 management review: agenda and minutes that auditors accept": "ISO 9001 management review: agenda and minutes",
+  "How to write an Inspection and Test Plan (ITP): structure and hold": "Inspection and Test Plan (ITP): structure and hold points",
+  "Aktivlərin bütövlüyünün idarə olunması (Asset Integrity Management)": "Aktivlərin bütövlüyünün idarə olunması: nədən başlamalı",
+  "SƏTƏM təlim matrisi: auditdən keçəcək matrisi necə hazırlamaq olar": "SƏTƏM təlim matrisi: auditdən keçən matrisi necə qurmalı",
+  "Podratçının SƏTƏM üzrə ilkin kvalifikasiyası: tender paketinə nələri": "Podratçının SƏTƏM ilkin kvalifikasiyası: tender paketi",
+  "ISO 9001 sertifikasiya auditi: 1-ci və 2-ci mərhələdə nə baş verir": "ISO 9001 sertifikasiya auditi: 1-ci və 2-ci mərhələ",
+  "İnteqrasiya olunmuş idarəetmə sistemi ISO 9001, 14001, 45001: vahid": "İnteqrasiya olunmuş sistem: ISO 9001, 14001, 45001",
+  "ISO 14001 ekoloji aspektlər və təsirlər reyestri: necə qurmaq olar": "ISO 14001 ekoloji aspektlər reyestri: necə qurmalı",
+  "Neft-qaz tenderi üçün SƏTƏM sənədləri: sifarişçilər podratçılardan": "Neft-qaz tenderi üçün SƏTƏM sənədləri",
+  "LTIFR və TRIR: düsturlar, hesablama nümunələri və necə istifadə etməli": "LTIFR və TRIR: düsturlar və hesablama nümunələri",
+  "SƏTƏM üzrə hüquqi tələblər reyestri: necə qurmaq və aktual saxlamaq": "SƏTƏM hüquqi tələblər reyestri: necə qurmalı",
+  "ISO 9001 keyfiyyət təlimatı: nələri daxil etməli və nələri buraxmaq": "ISO 9001 keyfiyyət təlimatı: nələr daxil edilməli",
+  "Düzəldici fəaliyyət: «5 niyə» üsulu ilə kök səbəbi necə tapmaq olar": "Düzəldici fəaliyyət: «5 niyə» ilə kök səbəbin tapılması",
+  "Предквалификация подрядчика по HSE: что включить в тендерный пакет": "Предквалификация подрядчика по HSE: тендерный пакет",
+  "План реагирования на ЧС для производственной площадки: восемь разделов": "План реагирования на ЧС для площадки: восемь разделов",
+  "Промышленная безопасность процессов (Process Safety): что это и чем": "Безопасность процессов (Process Safety): что это такое",
+  "Руководство по качеству ISO 9001: что включить и что можно не делать": "Руководство по качеству ISO 9001: что в него включить",
+  "Наряд-допуск (permit to work): что должна включать безопасная система": "Наряд-допуск (permit to work): что в него должно входить",
+  "Корректирующие действия: как найти первопричину методом «5 почему»": "Корректирующие действия: первопричина и «5 почему»"
+};
+function longTitle(t) {
   const full = t + " | QHSE Expert";
   if (full.length <= 62) return full;
   if (t.length <= 70) return t;
@@ -61,13 +87,17 @@ function fitTitle(t) {
   while (w.length > 3 && STOP.test(w[w.length - 1].replace(/[\u00ab\u00bb"'.,:;]/g, ""))) w.pop();
   return w.join(" ").replace(/[\s,;:\u2013\u2014-]+$/, "");
 }
+function fitTitle(t) {
+  const r = longTitle(t);
+  return SHORT_TITLES[r.replace(/ \| QHSE Expert$/, "")] || r;
+}
 function page({ lang, rel, title, desc, body, alt, ld, crumbs, noindex, hl, lastmod, image }) {
   const p = PFX[lang], t = T[lang];
   const url = SITE + p + rel;
   if (!noindex) urls.push({ loc: url, alt, lastmod });
   const hre = (noindex || hl === false) ? "" : (hl || LANGS).map(l => `<link rel="alternate" hreflang="${l}" href="${SITE + PFX[l] + rel}">`).join("") + `<link rel="alternate" hreflang="x-default" href="${SITE + rel}">`;
   const bc = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c[0], item: SITE + (c[1] === "/" || c[1].startsWith("/#") ? c[1] : p + c[1]) })) };
-  const out = `<!DOCTYPE html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><meta name="theme-color" content="#0B0C0E"><title>${esc(fitTitle(title))}</title><meta name="description" content="${esc(clip(desc, 155))}"><link rel="canonical" href="${url}">${noindex ? '<meta name="robots" content="noindex,follow">' : ""}${hre}<meta property="og:type" content="article"><meta property="og:locale" content="${({ en: "en_US", az: "az_AZ", ru: "ru_RU" })[lang] || "en_US"}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(clip(desc, 200))}"><meta property="og:url" content="${url}"><meta property="og:image" content="${image || SITE + "/thumb.png"}"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>${CSS}${THEME}${PGCSS}</style><script data-goatcounter="https://qhseexpert.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script defer src="/assets/track.js"></script><script src="/assets/visits.js"></script><script type="application/ld+json">${JSON.stringify([bc].concat(ld || []))}</script></head><body><a class="skip" href="#main">Skip to content</a><header><div class="w"><b>QHSE Expert</b><a href="/">${t.home}</a><a href="${p}/#kits">${t.kits}</a><a href="${p}/guides/">${t.guides}</a><a href="/#contact">${t.contact}</a><span class="langs">${LANGS.filter(l => l !== lang && (!hl || hl.includes(l))).map(l => `<a href="${PFX[l] + rel}">${l.toUpperCase()}</a>`).join("")}</span></div></header><main id="main"><nav class="meta">${crumbs.map(c => `<a href="${c[1] === "/" || c[1].startsWith("/#") ? c[1] : p + c[1]}">${esc(c[0])}</a>`).join(" › ")}</nav>${wrapBody(body)}<div class="cta"><p>${t.cta}</p><a class="btn" href="/#contact">${t.ctaBtn}</a><a class="btn n" href="/#kits">${t.kits}</a></div></main><footer><div class="fl"><a href="/#training">${t.trn}</a><a href="${p}/#kits">${t.kits}</a><a href="/#jobs">${t.jobs}</a><a href="/#contact">${t.contact}</a></div>© QHSE Expert · <a href="/">qhseexpert.com</a> · info@qhseexpert.com · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></footer><script>(function(){var b=document.querySelector('main a[href*="buy.polar.sh"]');if(!b)return;var x=document.createElement("a");x.className="buybar";x.href=b.href;x.rel="noopener";x.textContent=b.textContent;document.body.appendChild(x);document.body.classList.add("hasbuy");function f(){var r=b.getBoundingClientRect();x.classList.toggle("on",r.bottom<0||r.top>innerHeight)}addEventListener("scroll",f,{passive:true});f()})()</script></body></html>`;
+  const out = `<!DOCTYPE html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" type="image/svg+xml" href="/assets/favicon.svg"><meta name="theme-color" content="#0B0C0E"><title>${esc(fitTitle(title))}</title><meta name="description" content="${esc(clip(desc, 155))}"><link rel="canonical" href="${url}">${noindex ? '<meta name="robots" content="noindex,follow">' : ""}${hre}<meta property="og:type" content="article"><meta property="og:locale" content="${({ en: "en_US", az: "az_AZ", ru: "ru_RU" })[lang] || "en_US"}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(clip(desc, 200))}"><meta property="og:url" content="${url}"><meta property="og:image" content="${image || SITE + "/thumb.png"}"><meta name="twitter:card" content="summary_large_image"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><style>${CSS}${THEME}${PGCSS}</style><script data-goatcounter="https://qhseexpert.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script defer src="/assets/track.js"></script><script src="/assets/visits.js"></script><script type="application/ld+json">${JSON.stringify([bc].concat(ld || []))}</script></head><body><a class="skip" href="#main">${({ az: "Məzmuna keç", ru: "Перейти к содержимому" })[lang] || "Skip to content"}</a><header><div class="w"><b>QHSE Expert</b><a href="/">${t.home}</a><a href="${p}/#kits">${t.kits}</a><a href="${p}/guides/">${t.guides}</a><a href="/#contact">${t.contact}</a><span class="langs">${LANGS.filter(l => l !== lang && (!hl || hl.includes(l))).map(l => `<a href="${PFX[l] + rel}">${l.toUpperCase()}</a>`).join("")}</span></div></header><main id="main"><nav class="meta">${crumbs.map(c => `<a href="${c[1] === "/" || c[1].startsWith("/#") ? c[1] : p + c[1]}">${esc(c[0])}</a>`).join(" › ")}</nav>${wrapBody(body)}<div class="cta"><p>${t.cta}</p><a class="btn" href="/#contact">${t.ctaBtn}</a><a class="btn n" href="/#kits">${t.kits}</a></div></main><footer><div class="fl"><a href="/#training">${t.trn}</a><a href="${p}/#kits">${t.kits}</a><a href="/#jobs">${t.jobs}</a><a href="/#contact">${t.contact}</a></div>© QHSE Expert · <a href="/">qhseexpert.com</a> · info@qhseexpert.com · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></footer><script>(function(){var b=document.querySelector('main a[href*="buy.polar.sh"]');if(!b)return;var x=document.createElement("a");x.className="buybar";x.href=b.href;x.rel="noopener";x.textContent=b.textContent;document.body.appendChild(x);document.body.classList.add("hasbuy");function f(){var r=b.getBoundingClientRect();x.classList.toggle("on",r.bottom<0||r.top>innerHeight)}addEventListener("scroll",f,{passive:true});f()})()</script></body></html>`;
   const dir = path.join(ROOT, (p + rel).replace(/^\//, ""));
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, "index.html"), out);

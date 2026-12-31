@@ -1,7 +1,7 @@
 // Server-side exam: the browser gets the questions without the answers, and marking happens here.
 //  POST /exam/start  {slug, lang, name, email, company}  -> {sid, questions:[{q, o}]}
 //  POST /exam/submit {sid, answers:[n|null]}             -> {score, total, pct, pass, id, date, review:[{ok, a?, why?}]}
-export const TOTAL = 20, PASS = 80, MAX_ATTEMPTS = 2;
+export const TOTAL = 20, PASS = 80, MAX_ATTEMPTS = 2, MAX_STARTS_PER_IP = 20;
 const SESSION_TTL = 3 * 3600, PASS_TTL = 180 * 86400;
 
 const rand = n => { const x = new Uint32Array(1); crypto.getRandomValues(x); return x[0] % n; };
@@ -19,7 +19,7 @@ function certId(code) {
   return `${code.replace(/-0?\d+$/, "")}-${new Date().toISOString().slice(0, 10).replace(/-/g, "")}-${tail}`;
 }
 
-export async function start(env, banks, body) {
+export async function start(env, banks, body, ip) {
   const slug = String(body.slug || ""), lang = String(body.lang || "en");
   const name = String(body.name || "").trim().slice(0, 120), company = String(body.company || "").trim().slice(0, 120);
   const email = String(body.email || "").trim().toLowerCase().slice(0, 160);
@@ -28,6 +28,11 @@ export async function start(env, banks, body) {
   if (name.length < 3 || !/^\S+@\S+\.\S+$/.test(email)) return [{ error: "invalid name or email" }, 400];
   const key = `attempts:${slug}:${email}`, used = Number(await env.CERTS.get(key)) || 0;
   if (used >= MAX_ATTEMPTS) return [{ error: "attempts" }, 429];
+  // The e-mail is not verified, so also cap how many papers one address can draw in a day.
+  const ipKey = ip && `ip:${ip}:${new Date().toISOString().slice(0, 10)}`;
+  const fromIp = ipKey ? Number(await env.CERTS.get(ipKey)) || 0 : 0;
+  if (fromIp >= MAX_STARTS_PER_IP) return [{ error: "attempts" }, 429];
+  if (ipKey) await env.CERTS.put(ipKey, String(fromIp + 1), { expirationTtl: 86400 });
   const qs = paper(bank);
   const sid = crypto.randomUUID();
   await env.CERTS.put("exam:" + sid, JSON.stringify({ slug, lang, name, company, email, course: (banks[slug] || bank).title, code: bank.code, key: qs.map(q => ({ a: q.a, why: q.why })) }), { expirationTtl: SESSION_TTL });
@@ -50,7 +55,7 @@ export async function submit(env, body) {
     id = certId(s.code);
     await env.CERTS.put("pass:" + id, JSON.stringify({ id, name: s.name, company: s.company, email: s.email, course: s.course, code: s.code, date, score: pct + "%" }), { expirationTtl: PASS_TTL });
   }
-  // Correct answers are shown only after a pass, so a failed attempt cannot be used to collect them.
-  const review = s.key.map((k, i) => pass ? { ok: ok[i], a: k.a, why: k.why } : { ok: ok[i] });
+  // Nothing per question after a fail (only the score), so failed attempts cannot be used to collect answers.
+  const review = pass ? s.key.map((k, i) => ({ ok: ok[i], a: k.a, why: k.why })) : [];
   return [{ score, total: s.key.length, pct, pass, id, date, review }, 200];
 }

@@ -267,8 +267,8 @@ async function finish(){
   const res = await QEExam.submit(paper.map((_, n) => { const c = document.querySelector(`input[name=q${n}]:checked`); return c ? +c.value : null; }), button);
   if (!res) return;
   res.review.forEach((r, n) => Object.assign(paper[n], r));
-  let score = 0;
-  paper.forEach((q, n) => { const c = document.querySelector(`input[name=q${n}]:checked`); const ok = q.ok; if (ok) score++; const card = document.getElementById("qc" + n); card.classList.add(ok ? "ok" : "bad"); const w = card.querySelector(".why"); w.hidden = q.a === undefined; w.textContent = (ok ? "Correct. " : "Correct answer: " + q.o[q.a] + ". ") + q.why; card.querySelectorAll("input").forEach(i => i.disabled = true); });
+  let score = res.score;
+  paper.forEach((q, n) => { const c = document.querySelector(`input[name=q${n}]:checked`); const ok = q.ok; const card = document.getElementById("qc" + n); if (ok !== undefined) card.classList.add(ok ? "ok" : "bad"); const w = card.querySelector(".why"); w.hidden = q.a === undefined; w.textContent = (ok ? "Correct. " : "Correct answer: " + q.o[q.a] + ". ") + q.why; card.querySelectorAll("input").forEach(i => i.disabled = true); });
   const pct = Math.round(score / NQ * 100), pass = pct >= PASS;
   document.getElementById("submit").hidden = true;
   const name = document.getElementById("fname").value.trim(), comp = document.getElementById("fcomp").value.trim(), mail = document.getElementById("fmail").value.trim();

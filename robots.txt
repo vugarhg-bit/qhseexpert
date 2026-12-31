@@ -1,4 +1,10 @@
 User-agent: *
 Allow: /
+Disallow: /tools/
+Disallow: /worker/
+Disallow: /ai-worker/
+Disallow: /leadgen-worker/
+Disallow: /functions/
+Disallow: /private/
 
 Sitemap: https://qhseexpert.com/sitemap.xml
