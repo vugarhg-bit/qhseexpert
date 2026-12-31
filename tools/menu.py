@@ -15,6 +15,7 @@ SKIP = ("tools/", "private/", "samples/", "node_modules/", "preview/", ".git/", 
 GROUPS = [
     (("Documents", "Sənədlər", "Документы"), [
         ("🗂️", ("ISO kits", "ISO dəstləri", "ISO-комплекты"), ("ISO 9001 and 45001 templates", "ISO 9001 və 45001 şablonları", "Шаблоны ISO 9001 и 45001"), "#kits"),
+        ("🏆", ("Win the Tender", "Tenderi qazanın", "Выиграть тендер"), ("Gap analysis $50", "Boşluq analizi $50 (ingiliscə)", "Анализ пробелов $50 (на англ.)"), "/win-tender/"),
     ]),
     (("Training", "Təlim", "Обучение"), [
         ("🎓", ("Online courses", "Onlayn kurslar", "Онлайн-курсы"), ("Exam and certificate", "İmtahan və sertifikat", "Экзамен и сертификат"), "#training"),
