@@ -296,6 +296,7 @@ for (const r of ["/career/", "/ru/career/", "/az/career/"]) urls.push({ loc: SIT
 for (const r of ["/products/", "/ru/products/", "/az/products/"]) urls.push({ loc: SITE + r });
 // pages created after the sitemap list was assembled (tenders, experience)
 for (const u of urls) if (!all.some(a => a.loc === u.loc)) all.push(u);
+for (const r of ["/iso-audit-readiness-checklist/", "/ru/iso-audit-readiness-checklist/"]) if (!all.some(a => a.loc === SITE + r)) all.push({ loc: SITE + r });
 // pages that were merged or removed must not stay in the sitemap
 const GONE = /^https:\/\/qhseexpert\.com(\/az|\/ru)?\/(documents(\/.*)?|tenders\/|experience\/|hse-consultancy-baku\/|iso-consultant-azerbaijan\/|hse-inspection-baku\/|qaqc-inspection-baku\/|inspection\/|hse-staffing-azerbaijan\/|method-statements\/.*)$/;
 for (let i = all.length - 1; i >= 0; i--) if (GONE.test(all[i].loc)) all.splice(i, 1);
