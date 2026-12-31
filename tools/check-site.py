@@ -76,7 +76,7 @@ for f, url in pages():
     p = P(); p.feed(raw)
     if p.noindex or p.redirect: continue
     if not p.lang: errors.append(f"{url}: missing html lang attribute")
-    elif p.lang not in {"en", "az", "ru"}: warnings.append(f"{url}: unusual html lang={p.lang}")
+    elif p.lang not in {"en", "az", "ru", "tr"}: warnings.append(f"{url}: unusual html lang={p.lang}")
     if len(raw.encode("utf-8")) > 300_000:
         warnings.append(f"{url}: HTML is larger than 300 KB ({len(raw.encode('utf-8')) // 1024} KB); review inline assets")
     t = p.title.strip()
@@ -99,7 +99,7 @@ for f, url in pages():
             warnings.append(f"{url}: hreflang set does not include its canonical URL")
         if "x-default" not in langs: warnings.append(f"{url}: hreflang set has no x-default")
         for lang, href in p.alternates:
-            if lang not in {"en", "az", "ru", "x-default"}: warnings.append(f"{url}: unsupported hreflang value {lang}")
+            if lang not in {"en", "az", "ru", "tr", "x-default"}: warnings.append(f"{url}: unsupported hreflang value {lang}")
             if not href.startswith("https://qhseexpert.com/"):
                 errors.append(f"{url}: hreflang URL uses a non-canonical host: {href}")
     for blob in p.ld:
@@ -165,7 +165,7 @@ for f, required in {
             errors.append(f"{f}: training offer phrase missing: {phrase}")
 
 # Keep the main service pages connected to independently described project evidence.
-for f in ["hse-consultancy-baku/index.html", "iso-consultant-azerbaijan/index.html",
+for f in ["hse-consultancy-baku/index.html", 
           "hse-training-baku/index.html", "hse-inspection-baku/index.html",
           "hse-staffing-azerbaijan/index.html", "qaqc-inspection-baku/index.html"]:
     fpath = os.path.join(ROOT, f)

@@ -8,8 +8,8 @@ const HOME_META = {
   az: { t: "ISO şablonları, SƏTƏM təlimi və konsaltinq | QHSE Expert", d: "Risk qiymətləndirməsi, iş metodu, toolbox talk, sənəd nəzarəti, ISO audit və hadisə hesabatı üçün AI generator. SƏTƏM və keyfiyyət sənədləri onlayn." },
   ru: { t: "Шаблоны ISO, обучение HSE и консалтинг | QHSE Expert", d: "ИИ-генератор оценки рисков, методов работ, инструктажей, управления документами, аудитов ISO и отчётов о происшествиях. Документы HSE и качества онлайн." },
 };
-const LP = { en: "/", az: "/az/", ru: "/ru/" };
-const hre = rel => ["en", "az", "ru"].map(l => `<link rel="alternate" hreflang="${l}" href="${SITE}${l === "en" ? "" : "/" + l}${rel}">`).join("") + `<link rel="alternate" hreflang="x-default" href="${SITE}${rel}">`;
+const LP = { en: "/", az: "/az/", ru: "/ru/", tr: "/" };
+const hre = (rel, ls = ["en", "az", "ru"]) => ls.map(l => `<link rel="alternate" hreflang="${l}" href="${SITE}${l === "en" ? "" : "/" + l}${rel}">`).join("") + `<link rel="alternate" hreflang="x-default" href="${SITE}${rel}">`;
 
 function homes() {
   const p = path.join(ROOT, "index.html");
@@ -65,26 +65,26 @@ function landing() {
   const { PAGES, WA } = require("./seo-pages.js");
   const urls = [];
   for (const pg of PAGES) {
-    const langs = pg.onlyLangs || ["en", "az", "ru"];
+    const all = pg.langs || ["en", "az", "ru"], langs = pg.onlyLangs || all;
     for (const lang of langs) {
       const c = pg[lang], rel = `/${pg.slug}/`, url = SITE + (lang === "en" ? "" : "/" + lang) + rel;
       const ld = [{ "@context": "https://schema.org", "@type": "Service", name: c.h1, description: c.desc, url, provider: { "@type": "ProfessionalService", name: "QHSE Expert", url: SITE + "/" }, ...(pg.buy ? { offers: { "@type": "Offer", price: pg.price.replace("$", ""), priceCurrency: "USD", availability: "https://schema.org/InStock", url: pg.buy } } : { provider: { "@type": "ProfessionalService", name: "QHSE Expert", url: SITE + "/" }, areaServed: "Azerbaijan" }) },
         { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: c.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }];
       const html = `<!DOCTYPE html>
 <html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${esc(c.title)}</title><meta name="description" content="${esc(c.desc)}"><link rel="canonical" href="${url}">${hre(rel)}
+<title>${esc(c.title)}</title><meta name="description" content="${esc(c.desc)}"><link rel="canonical" href="${url}">${hre(rel, all)}
 <meta property="og:title" content="${esc(c.title)}"><meta property="og:description" content="${esc(c.desc)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}/thumb.png"><meta property="og:type" content="website"><meta property="og:site_name" content="QHSE Expert"><meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/portal.css?v=5"><script data-goatcounter="https://qhseexpert.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><script defer src="/assets/track.js"></script><script src="/assets/visits.js"></script><script type="application/ld+json">${JSON.stringify(ld)}</script></head>
 <body>
-<div class="top"><div class="w"><b>QHSE Expert</b><a href="${LP[lang]}">${esc(c.home)}</a><a href="${LP[lang]}#kits" class="hide-s">ISO kits</a><a href="/portal/">Client portal</a><a href="${LP[lang]}#contact" class="hide-s">Contact</a><span style="margin-left:auto">${["en", "az", "ru"].filter(l => !pg.onlyLangs || pg.onlyLangs.includes(l) || l === "en").map(l => `<a href="${l === "en" ? "" : "/" + l}${rel}"${l === lang ? ' style="font-weight:800"' : ""}>${l.toUpperCase()}</a>`).join(" ")}</span></div></div>
+<div class="top"><div class="w"><b>QHSE Expert</b><a href="${LP[lang]}">${esc(c.home)}</a><a href="${LP[lang]}#kits" class="hide-s">ISO kits</a><a href="/portal/">Client portal</a><a href="${LP[lang]}#contact" class="hide-s">Contact</a><span style="margin-left:auto">${all.filter(l => !pg.onlyLangs || pg.onlyLangs.includes(l) || l === "en").map(l => `<a href="${l === "en" ? "" : "/" + l}${rel}"${l === lang ? ' style="font-weight:800"' : ""}>${l.toUpperCase()}</a>`).join(" ")}</span></div></div>
 <main><p class="meta" style="font-size:14px"><a href="${LP[lang]}">${esc(c.home)}</a> › ${esc(c.h1)}</p><span class="kick">${esc(c.kick)}</span><h1>${esc(c.h1)}</h1><p class="lead">${esc(c.lead)}</p>
 <p>${pg.buy ? `<a class="btn dark" href="${pg.buy}" target="_blank" rel="noopener">${esc(c.buy)}</a>` : ""}<a class="btn" href="${WA}${encodeURIComponent("QHSE Expert: " + c.h1)}">${esc(c.wa)}</a></p>${c.note ? `<p class="meta">${esc(c.note)}</p>` : ""}
-${c.secs.map(([h, t]) => `<h2>${esc(h)}</h2><p>${esc(t)}</p>`).join("\n")}
+${c.body || c.secs.map(([h, t]) => `<h2>${esc(h)}</h2><p>${esc(t)}</p>`).join("\n")}
 ${pg.buy ? `<p><a class="btn dark" href="${pg.buy}" target="_blank" rel="noopener">${esc(c.buy)}</a></p>` : ""}
 <h2>FAQ</h2>${c.faq.map(([q, a]) => `<div class="card" style="margin:10px 0"><h3>${esc(q)}</h3><p>${esc(a)}</p></div>`).join("")}
 <ul>${c.rel.map(([h, t]) => `<li><a href="${h}">${esc(t)}</a></li>`).join("")}</ul>
-<div class="cta"><p>QHSE Expert · Baku, Azerbaijan · info@qhseexpert.com</p><a class="btn" href="${LP[lang]}#contact">${({ en: "Contact us", az: "Əlaqə", ru: "Связаться" })[lang]}</a></div></main>
+<div class="cta"><p>QHSE Expert · Baku, Azerbaijan · info@qhseexpert.com</p><a class="btn" href="${LP[lang]}#contact">${({ en: "Contact us", az: "Əlaqə", ru: "Связаться", tr: "İletişim" })[lang]}</a></div></main>
 <footer>© QHSE Expert · <a href="${LP[lang]}">qhseexpert.com</a> · info@qhseexpert.com</footer>
 </body></html>
 `;

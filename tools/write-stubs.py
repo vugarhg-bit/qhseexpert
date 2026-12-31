@@ -9,8 +9,9 @@ def stub(d, target, title):
 for pre in ("", "az", "ru"):
     P = ("/" + pre) if pre else ""
     base = root / pre if pre else root
-    for g in ["tenders", "experience", "hse-consultancy-baku", "iso-consultant-azerbaijan", "hse-inspection-baku", "qaqc-inspection-baku", "inspection", "hse-staffing-azerbaijan"]:
+    for g in ["tenders", "experience", "hse-consultancy-baku", "hse-inspection-baku", "qaqc-inspection-baku", "inspection", "hse-staffing-azerbaijan"]:
         stub(base / g, P + "/services/", "QHSE Expert services")
+    stub(base / "iso-consultant-azerbaijan", P + "/iso-consultant/", "ISO consultant")
     stub(base / "documents", P + "/#kits", "QHSE Expert template kits")
     if not pre:
         stub(base / "training", "/free-hse-courses/", "QHSE Expert online courses")

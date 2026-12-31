@@ -295,7 +295,7 @@ for (const lang of LANGS) {
   page({ lang, rel: "/services/", title: v.title, desc: v.desc, crumbs: [[t.home, "/"], [v.h1, "/services/"]],
     alt: LANGS.map(l => ({ lang: l, href: SITE + PFX[l] + "/services/" })),
     body: `<h1>${esc(v.h1)}</h1><p>${esc(v.lead)}</p><p><a class="btn" href="${p}/#contact">${esc(v.cta)}</a></p>` +
-      `<h2 id="turnkey">${esc(v.tk)}</h2><p>${esc(v.tkp)}</p>${ul(v.tks)}` +
+      `<h2 id="turnkey">${esc(v.tk)}</h2><p>${esc(v.tkp)}</p>${ul(v.tks)}<p><a href="${p}/iso-consultant/">${{ en: "ISO consultant: worldwide, Azerbaijan, Turkey", az: "ISO məsləhətçisi: Azərbaycan, Türkiyə, dünya üzrə", ru: "ISO-консультант: Азербайджан, Турция, весь мир" }[lang]}</a></p>` +
       `<h2 id="tenders">${esc(v.tnd)}</h2><p>${esc(tn.lead)}</p><h3>${tn.sec[0]}</h3>${ul(tn.items)}<h3>${tn.sec[1]}</h3><ol class="l">${tn.steps.map(i => `<li>${esc(i)}</li>`).join("")}</ol>${lang === "en" ? '<p><a class="btn" href="/win-tender/">Win the Tender: gap analysis $50</a></p>' : ""}` +
       `<h2>${esc(v.more)}</h2><p>${esc(v.morep)}</p><ul class="l"><li><a href="${p}/#kits">${esc(v.k)}</a></li><li><a href="${p}/#training">${esc(v.tr)}</a></li></ul>` +
       `<h2 id="projects">${esc(v.pj)}</h2><p>${esc(x.lead)}</p><h3>${x.sec[0]}</h3><p>${esc(x.intro[0])}</p>${ul(x.clients)}<p>${esc(x.before)}</p><h3>${x.sec[1]}</h3><p>${esc(x.intro[2])}</p><h3>${x.sec[2]}</h3>${ul(x.intl)}<p><a class="btn" href="${p}/#contact">${esc(v.cta)}</a></p>` });

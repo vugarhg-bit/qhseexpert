@@ -102,5 +102,6 @@ module.exports = { WA, BUY, PAGES: [
     rel: [["/ru/iso-9001-documents/", "Документы и шаблоны ISO 9001"], ["/ru/services/", "Консалтинг по охране труда в Баку"], ["/ru/#kits", "Комплекты документов"]],
     home: "Главная", wa: "Написать на email",
   },
-}
+},
+require("./consultant-content.js"),
 ] };
