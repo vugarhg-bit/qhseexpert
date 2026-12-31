@@ -175,7 +175,7 @@ for (const lang of LANGS) {
   const t = T[lang], p = PFX[lang], home = [t.home, "/"];
   // guides
   page({ lang, rel: "/guides/", title: t.guidesT, desc: ARTICLES.filter(a => a.body[lang]).map(a => tr(a.t, lang)).join(" · "), crumbs: [home, [t.guides, "/guides/"]],
-    body: `<h1>${t.guidesT}</h1><ul class="l">${ARTICLES.filter(a => a.body[lang]).map(a => `<li><a href="${p}/guides/${slug(a.t.en)}/">${esc(tr(a.t, lang))}</a></li>`).join("")}</ul>` });
+    body: `<h1>${t.guidesT}</h1><ul class="l">${ARTICLES.filter(a => a.body[lang]).map(a => `<li><a href="${p}/guides/${slug(a.t.en)}/">${esc(tr(a.t, lang))}</a></li>`).join("")}</ul>${lang === "az" ? "" : `<p><a href="${p}/iso-audit-readiness-checklist/">${lang === "ru" ? "Готовы ли вы к ISO-аудиту? Бесплатный чек-лист" : "Are you ready for your ISO audit? Free checklist"}</a></p>`}` });
   const EXTRAS = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, "guide-extras.json"), "utf8")); } catch (e) { return {}; } })();
   const getEx = (a, lg) => { const e = EXTRAS[slug(a.t.en)]; if (!e) return null; return lg === "en" ? e : (e[lg] ? Object.assign({ updated: e.updated }, e[lg]) : null); };
   const TOCL = { en: ["In this guide", "Frequently asked questions"], ru: ["В этом руководстве", "Частые вопросы"], az: ["Bu bələdçidə", "Tez-tez verilən suallar"] };
