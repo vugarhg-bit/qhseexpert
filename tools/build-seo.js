@@ -4,7 +4,7 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), SITE = "https://qhseexpert.com";
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const HOME_META = {
-  en: { t: "AI Document Generator for HSE & Quality | QHSE Expert", d: "AI generator for risk assessments, method statements, toolbox talks, document control, ISO audits and incident reports. HSE and quality documents online." },
+  en: { t: "ISO Templates, HSE Training & Consulting | QHSE Expert", d: "AI generator for risk assessments, method statements, toolbox talks, document control, ISO audits and incident reports. HSE and quality documents online." },
   az: { t: "SƏTƏM və keyfiyyət üçün AI Sənəd Generatoru | QHSE Expert", d: "Risk qiymətləndirməsi, iş metodu, toolbox talk, sənəd nəzarəti, ISO audit və hadisə hesabatı üçün AI generator. SƏTƏM və keyfiyyət sənədləri onlayn." },
   ru: { t: "ИИ-генератор документов по HSE и качеству | QHSE Expert", d: "ИИ-генератор оценки рисков, методов работ, инструктажей, управления документами, аудитов ISO и отчётов о происшествиях. Документы HSE и качества онлайн." },
 };
