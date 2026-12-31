@@ -221,6 +221,20 @@ for f in ["index.html", "az/index.html", "ru/index.html"]:
         page = os.path.join(ROOT, os.path.dirname(f), "kits", kit, "index.html")
         if not os.path.isfile(page) or 'http-equiv="refresh"' in open(page, encoding="utf-8", errors="ignore").read():
             errors.append(f"{f}: kit page is missing or redirected: {kit}")
+# Every page that sells something must be reachable from the menu of all three home pages.
+# (The tender page was published with no link from the home pages.)
+for f in ["index.html", "az/index.html", "ru/index.html"]:
+    html = open(os.path.join(ROOT, f), encoding="utf-8", errors="ignore").read()
+    menu = re.search(r'<!--qmenu-->(.*?)<!--/qmenu-->', html, re.S)
+    for product in ["/win-tender/", "/career/"]:
+        if not menu or not re.search(r'href="(/az|/ru)?' + product + '"', menu.group(1)):
+            errors.append(f"{f}: main menu has no link to {product}")
+# The tender form takes client files, so the privacy policy must cover them in every language.
+privacy = open(os.path.join(ROOT, "privacy", "index.html"), encoding="utf-8").read()
+for lang in ["en", "ru", "az"]:
+    article = re.search(r'<article lang="' + lang + r'".*?</article>', privacy, re.S)
+    if not article or 'href="/win-tender/"' not in article.group(0) or "Resend" not in article.group(0):
+        errors.append(f"privacy/index.html ({lang}): no paragraph about tender files and the mail provider")
 # Owner's rule (30.12.2026): the shop window never says anything that makes us look unfinished or unsure.
 # Such terms live in /terms/ and /privacy/. The checkout tick box and the certificate itself (training/, claim/,
 # assets/cert.js) keep their certificate note, so those are not scanned.
