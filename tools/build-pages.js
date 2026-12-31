@@ -281,6 +281,7 @@ for (const lang of LANGS) {
     const at = h.indexOf('<section class="band" id="how"');
     if (at > 0) { h = h.slice(0, at) + fs.readFileSync(sn, "utf8") + h.slice(at); fs.writeFileSync(f, h); }
   }
+  if (fs.existsSync(path.join(ROOT, "ai", "kpi", "index.html"))) urls.push({ loc: SITE + "/ai/kpi/" });
   if (fs.existsSync(path.join(ROOT, "hse-kpi", "index.html"))) urls.push({ loc: SITE + "/hse-kpi/" });
   if (fs.existsSync(path.join(ROOT, "ru", "hse-kpi", "index.html"))) urls.push({ loc: SITE + "/ru/hse-kpi/" });
   if (fs.existsSync(path.join(ROOT, "az", "hse-kpi", "index.html"))) urls.push({ loc: SITE + "/az/hse-kpi/" });
