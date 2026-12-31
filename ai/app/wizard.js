@@ -7,7 +7,7 @@ const forms = [...intake.querySelectorAll(':scope > [id$="-intake"]')]; // one p
 const roots = [format, ...forms, panel];
 
 const style = document.createElement("style");
-style.textContent = ".wz-off{display:none!important}.wz-head{margin:14px 0 4px}.wz-count{font-weight:700;color:#c7d5e3}.wz-bar{height:6px;border-radius:6px;background:#1a3048;overflow:hidden;margin-top:6px}.wz-bar i{display:block;height:100%;background:var(--green)}.wz-nav{display:flex;gap:10px;margin:16px 0}.wz-nav button{min-height:48px;min-width:120px}.wz-nav .primary{margin-left:auto}.wz-msg{color:#ffb4b4;min-height:18px}.wz-end{font-size:16px;margin:16px 0}#intake .wz-step label,#format-field label{font-size:15px}#intake .wz-step input:not([type=checkbox]):not([type=radio]),#intake .wz-step select,#format-field select{min-height:48px;font-size:16px}";
+style.textContent = ".wz-off{display:none!important}.wz-head{margin:14px 0 4px}.wz-count{font-weight:700;color:#14212e}.wz-bar{height:6px;border-radius:6px;background:#e2e8ee;overflow:hidden;margin-top:6px}.wz-bar i{display:block;height:100%;background:var(--green)}.wz-nav{display:flex;gap:10px;margin:16px 0}.wz-nav button{min-height:48px;min-width:120px}.wz-nav .primary{margin-left:auto}.wz-msg{color:#b3261e;min-height:18px}.wz-end{font-size:16px;margin:16px 0}#intake .wz-step label,#format-field label{font-size:15px}#intake .wz-step input:not([type=checkbox]):not([type=radio]),#intake .wz-step select,#format-field select{min-height:48px;font-size:16px}";
 document.head.append(style);
 
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
