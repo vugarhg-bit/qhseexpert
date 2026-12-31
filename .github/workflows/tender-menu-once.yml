@@ -1,0 +1,28 @@
+name: Tender menu once
+
+# One-off: puts the new menu item on every page of branch win-tender-menu. Deleted before the merge.
+on:
+  push:
+    branches: [win-tender-menu]
+
+permissions:
+  contents: write
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node tools/build-pages.js
+      - run: git checkout -- az/index.html ru/index.html
+      - run: python3 tools/menu.py
+      - run: python3 -I tools/check-site.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -u
+          git commit -m "Site menu: Win the Tender on every page" -m "Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>"
+          git push
