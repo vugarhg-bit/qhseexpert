@@ -13,9 +13,11 @@ SKIP = ("tools/", "private/", "samples/", "node_modules/", "preview/", ".git/", 
 
 # (icon, (name en, az, ru), (note en, az, ru), target). "#x" is a block on the home page.
 GROUPS = [
-    (("Documents", "Sənədlər", "Документы"), [
+    (("Products", "Məhsullar", "Продукты"), [
+        ("🛒", ("All products", "Bütün məhsullar", "Все продукты"), ("Everything we sell, with prices", "Satdığımız hər şey qiymətləri ilə", "Всё, что мы продаём, с ценами"), "/products/"),
         ("🗂️", ("ISO kits", "ISO dəstləri", "ISO-комплекты"), ("ISO 9001 and 45001 templates", "ISO 9001 və 45001 şablonları", "Шаблоны ISO 9001 и 45001"), "#kits"),
-        ("🏆", ("Win the Tender", "Tenderi qazanın", "Выиграть тендер"), ("Gap analysis $50", "Boşluq analizi $50 (ingiliscə)", "Анализ пробелов $50 (на англ.)"), "/win-tender/"),
+        ("🏆", ("Win the Tender", "Tender paketi", "Тендерный пакет"), ("Gap check of your bid", "Tender sənədlərinin yoxlanması", "Проверка тендерных документов"), "/win-tender/"),
+        ("🎯", ("Career Hub", "Karyera", "Карьера HSE"), ("Interview packs and books", "Müsahibə və kitablar", "Собеседования и книги"), "/career/"),
     ]),
     (("Training", "Təlim", "Обучение"), [
         ("🎓", ("Online courses", "Onlayn kurslar", "Онлайн-курсы"), ("Exam and certificate", "İmtahan və sertifikat", "Экзамен и сертификат"), "#training"),
@@ -32,7 +34,6 @@ GROUPS = [
     (("Resources", "Faydalı", "Полезное"), [
         ("📚", ("Guides", "Bələdçilər", "Руководства"), ("Practical articles", "Praktik məqalələr", "Практические статьи"), "/guides/"),
         ("💼", ("HSE jobs", "HSE vakansiyaları", "Вакансии HSE"), ("Latest openings", "Yeni elanlar", "Свежие объявления"), "#jobs"),
-        ("🎯", ("Career Hub", "Karyera", "Карьера HSE"), ("Interview packs and books", "Müsahibə və kitablar", "Собеседования и книги"), "/career/"),
     ]),
     (("Company", "Şirkət", "Компания"), [
         ("🛠️", ("Services", "Xidmətlər", "Услуги"), ("Consulting and inspection", "Konsaltinq və inspeksiya", "Консалтинг и инспекции"), "/services/"),

@@ -288,6 +288,8 @@ for name in ("sitemap.xml", "urls.txt"):
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import menu as site_menu
 errors += site_menu.check()
+# 30.12: what we sell was spread over several menus. It is all on /products/, with the same prices.
+errors += __import__("importlib").import_module("products-page").check()
 # 30.12: the paid AI plans were only described on /ai/ and could not be pressed. Every plan stays a button that leads to payment.
 land = open(os.path.join(ROOT, "ai/index.html"), encoding="utf-8").read()
 app = open(os.path.join(ROOT, "ai/app/index.html"), encoding="utf-8").read()
