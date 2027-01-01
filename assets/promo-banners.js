@@ -6,19 +6,19 @@
 
   var T = {
     en: {
-      kick: "Online HSE & quality training", h1: "Take a course.", h2: "Get certified.",
+      kick: "Online HSE & quality training", h1: "Learn free.", h2: "Get certified.",
       p: "{n} self-study courses with a final exam. Register a numbered certificate that employers can check online for $20.",
       price: "Certificate — $20",
       cta: "Choose a course", ver: "Verify a certificate", cert: "Certificate", of: "of completion", sample: "Sample", line: "Courses"
     },
     az: {
-      kick: "SƏTƏM və keyfiyyət üzrə onlayn təlim", h1: "Kursu keçin.", h2: "Sertifikat alın.",
+      kick: "SƏTƏM və keyfiyyət üzrə onlayn təlim", h1: "Pulsuz öyrənin.", h2: "Sertifikat alın.",
       p: "Yekun imtahanlı {n} kurs. İşəgötürənin onlayn yoxlaya bildiyi nömrəli sertifikatın qeydiyyatı $20.",
       price: "Sertifikat — $20",
       cta: "Kurs seçin", ver: "Sertifikatı yoxlayın", cert: "Sertifikat", of: "kursu bitirmə haqqında", sample: "Nümunə", line: "Kurslar"
     },
     ru: {
-      kick: "Онлайн-обучение HSE и качеству", h1: "Пройдите курс.", h2: "Получите сертификат.",
+      kick: "Онлайн-обучение HSE и качеству", h1: "Учитесь бесплатно.", h2: "Получите сертификат.",
       p: "Курсы с итоговым экзаменом: {n}. Регистрация номерного сертификата, который работодатель проверит онлайн, — $20.",
       price: "Сертификат — $20",
       cta: "Выбрать курс", ver: "Проверить сертификат", cert: "Сертификат", of: "о прохождении курса", sample: "Образец", line: "Курсы"
@@ -27,9 +27,9 @@
   var PRO = /^QE-IA[PES]-/; // professional-level courses are priced differently
   var TILES = [["work-at-height", "c-height"], ["confined-space-entry", "c-confined"], ["lifting-operations-rigging", "c-lift"],
     ["permit-to-work", "c-permit"], ["hazard-identification-risk-assessment", "c-risk"], ["internal-audit-iso-19011", "c-audit"]];
-  var X = { en: { ring: "CERTIFICATE • CERTIFICATE • ", now: "Learn today:", big: "vacancies now" },
-    az: { ring: "SERTİFİKAT • SERTİFİKAT • ", now: "Bu gün öyrənin:", big: "aktual vakansiya" },
-    ru: { ring: "СЕРТИФИКАТ • СЕРТИФИКАТ • ", now: "Изучите сегодня:", big: "вакансий сейчас" } };
+  var X = { en: { ring: "FREE COURSE • FREE EXAM • ", now: "Learn today:", big: "vacancies now" },
+    az: { ring: "PULSUZ KURS • PULSUZ İMTAHAN • ", now: "Bu gün öyrənin:", big: "aktual vakansiya" },
+    ru: { ring: "КУРС БЕСПЛАТНО • ЭКЗАМЕН БЕСПЛАТНО • ", now: "Изучите сегодня:", big: "вакансий сейчас" } };
 
   var courses = [], jobs = [], jobsFor = "", word = 0, counted = false;
   var still = window.matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -64,7 +64,7 @@
       head(t, '<p class="pb-now">' + x.now + ' <a class="pb-word" href="' + p + '/free-hse-courses/"></a></p><p class="pb-p">' + t.p.replace("{n}", courses.length || 29) + '</p><p class="pb-price">' + t.price + "</p>") +
       '<div class="pb-act"><a class="pb-cta" href="' + p + '/free-hse-courses/">' + t.cta + ' <span>→</span></a><a class="pb-alt" href="/verify/">' + t.ver + "</a></div></div>" +
       '<div class="pb-wall"><div class="pb-col"><div class="pb-roll"></div></div><div class="pb-col"><div class="pb-roll pb-down"></div></div></div>' +
-      '<div class="pb-badge" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="pbRing" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/></defs><text><textPath href="#pbRing" textLength="286">' + esc(x.ring) + '</textPath></text></svg><b>$20</b></div>' +
+      '<div class="pb-badge" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="pbRing" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/></defs><text><textPath href="#pbRing" textLength="286">' + esc(x.ring + (x.ring.length < 30 ? x.ring : "")) + '</textPath></text></svg><b>$0</b></div>' +
       '<div class="pb-tape"><div class="pb-track"></div></div></div>';
     if (!courses.length) { root.querySelector(".pb-tape").hidden = true; root.querySelector(".pb-now").hidden = true; return; }
     var tiles = TILES.map(function (x) { var c = courses.filter(function (c) { return c.slug === x[0]; })[0]; return c && { c: c, img: x[1] }; }).filter(Boolean);
