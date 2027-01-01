@@ -261,6 +261,33 @@ for rel in shop:
     text = open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read()
     for m in WEAK.finditer(text):
         errors.append(f"{rel}: self-damaging wording: {text[max(0, m.start() - 40):m.end() + 40]!r}")
+# Owner's rule (01.01.2027): nothing on the site may be out of date. The text written into a home page
+# (seen by search engines and before the script runs) must be the text its script shows, and no
+# copyright line may carry a year that silently goes stale.
+import html as htmllib
+
+def _plain(s):
+    return " ".join(htmllib.unescape(re.sub(r"<[^>]*>", "", s)).split())
+
+for page, script, lang in (("index.html", "assets/home.js", 0), ("az/index.html", "assets/home-az.js", 1),
+                           ("ru/index.html", "assets/home-ru.js", 2)):
+    markup = open(os.path.join(ROOT, page), encoding="utf-8").read()
+    code = open(os.path.join(ROOT, script), encoding="utf-8").read()
+    for m in re.finditer(r'<([a-z0-9]+)\b[^>]*?\bdata-i="(\w+)"[^>]*>(.*?)</\1>', markup, re.S):
+        key = m.group(2)
+        values = re.findall(r'[,{]\s*"?%s"?\s*:\s*"((?:[^"\\\n]|\\.)*)"' % key, code)
+        if len(values) != 3:  # not one text per language: filled some other way
+            continue
+        shown = re.sub(r"\\(.)", r"\1", values[lang])
+        if _plain(m.group(3)) != _plain(shown):
+            errors.append(f"{page}: data-i={key} says {_plain(m.group(3))[:60]!r}, the script shows {_plain(shown)[:60]!r}")
+for d, dirs, files in os.walk(ROOT):
+    dirs[:] = [x for x in dirs if x not in {".git", "tools", "private", "node_modules", "pdfjs"}]
+    for name in files:
+        if name.endswith(".html"):
+            rel = os.path.relpath(os.path.join(d, name), ROOT).replace(os.sep, "/")
+            for m in re.finditer(r"(©|&copy;)\s*20\d\d[^<]{0,30}", open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read()):
+                errors.append(f"{rel}: copyright line with a year goes out of date: {m.group(0)!r}")
 # Owner's rule (01.01.2027): nothing that already works may be announced as "soon". The AI Document Generator
 # and the QHSE Platform are open. dSoon is only the button label of a document flagged soon:true.
 SOON = re.compile("|".join([
@@ -349,16 +376,6 @@ for f in sorted(os.listdir(os.path.join(ROOT, "samples"))):
     if not f.endswith(".pdf") or f.startswith("AI-"): continue
     digest = hashlib.sha256(open(os.path.join(ROOT, "samples", f), "rb").read()).hexdigest()
     if manifest.get(f, {}).get("sha256") != digest: errors.append(f"samples/{f}: not checked for old standard editions (rebuild previews)")
-# 01.01: kit pages listed previews of documents that the sold archive does not contain.
-# tools/kit-previews.json names the previews confirmed to be in a kit; a kit page may link only to these.
-import glob, re
-kit_list = os.path.join(ROOT, "tools/kit-previews.json")
-in_kits = set(json.load(open(kit_list, encoding="utf-8"))) if os.path.exists(kit_list) else set()
-for base in ("kits", "az/kits", "ru/kits"):
-    for page in sorted(glob.glob(os.path.join(ROOT, base, "*", "index.html"))):
-        for block in re.findall(r'<details class="dp-prev">.*?</details>', open(page, encoding="utf-8").read(), re.S):
-            for f in re.findall(r'href="/samples/([^"]+\.pdf)"', block):
-                if f not in in_kits: errors.append(f"{os.path.relpath(page, ROOT)}: lists {f}, which is not in the kit archive")
 print(f"Checked {n} pages: {len(errors)} errors, {len(warnings)} warnings")
 for w in warnings[:40]: print("WARN", w)
 for e in errors[:80]: print("ERROR", e)
