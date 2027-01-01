@@ -1,6 +1,8 @@
 // Extra content for the kit pages: free previews of the kit's documents and buyer questions.
 // Every answer follows /terms/ (sections 3 and 4); change both together.
 const PREVIEWS = require("./previews.json");
+// only documents that are in the sold archive; tools/check-site.py checks the pages against this list
+const IN_KITS = new Set(require("./kit-previews.json"));
 const H = {
   en: { prev: "Free previews of documents in this kit", show: n => `Show all ${n} previews (PDF)`, faq: "Questions before you buy" },
   az: { prev: "Bu dəstin sənədlərinin pulsuz nümunələri", show: n => `Bütün ${n} nümunəni göstər (PDF)`, faq: "Almazdan əvvəl suallar" },
@@ -25,7 +27,7 @@ const FAQ = {
 };
 module.exports = (kitName, lang, esc) => {
   const prefixes = /^ISO 9001/.test(kitName) ? ["QMS"] : /^ISO 45001/.test(kitName) ? ["HSE"] : /^QAQC/.test(kitName) ? ["QAQC"] : ["QMS", "HSE", "QAQC"];
-  const list = PREVIEWS.filter(d => prefixes.includes(d.code.split("-")[0]) && (lang === "az" || !d.az));
+  const list = PREVIEWS.filter(d => IN_KITS.has(d.file) && prefixes.includes(d.code.split("-")[0]) && (lang === "az" || !d.az));
   const h = H[lang];
   const previews = list.length ? `<h2 class="dp-h">${h.prev}</h2><details class="dp-prev"><summary>${h.show(list.length)}</summary><ul>${list.map(d => `<li><a href="/samples/${esc(d.file)}">${esc(d.code)} · ${esc(d.title)}</a></li>`).join("")}</ul></details>` : "";
   const faq = `<h2 class="dp-h">${h.faq}</h2>${FAQ[lang].map(([q, a]) => `<div class="dp-faq"><h3>${esc(q)}</h3><p>${esc(a)}</p></div>`).join("")}`;
