@@ -50,7 +50,7 @@ AI = (("AI Document Generator", "AI Sənəd Generatoru", "ИИ-генерато�
 OLD_AI_NAMES = ("AI " + "Documents", "AI " + "Sənədlər", "ИИ-" + "документы", "ИИ-" + "Документы")
 PORTAL = ("Client portal", "Müştəri kabineti", "Кабинет клиента")
 # Home page blocks follow the order of the menu.
-ORDER = ["digital", "aidocs", "kits", "training", "team-training", "safetoon", "platform", "services", "kpi", "library", "jobs", "about", "how", "stats", "contact"]
+ORDER = ["trainbanner", "jobsbanner", "digital", "aidocs", "kits", "training", "team-training", "safetoon", "platform", "services", "kpi", "library", "jobs", "about", "how", "stats", "contact"]
 HOMES = ("index.html", "az/index.html", "ru/index.html")
 BLOCK = re.compile(r"<!--qmenu-->.*?<!--/qmenu-->", re.S)
 HEAD = '<link rel="stylesheet" href="/assets/menu.css?v=2" id="qmenu-css"><script src="/assets/menu.js?v=1" defer></script>'
