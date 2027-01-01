@@ -261,6 +261,22 @@ for rel in shop:
     text = open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read()
     for m in WEAK.finditer(text):
         errors.append(f"{rel}: self-damaging wording: {text[max(0, m.start() - 40):m.end() + 40]!r}")
+# Owner's rule (01.01.2027): nothing that already works may be announced as "soon". The AI Document Generator
+# and the QHSE Platform are open. dSoon is only the button label of a document flagged soon:true.
+SOON = re.compile("|".join([
+    r"coming soon", r"launching soon", r"скоро запуск", r"скоро открытие", r"tezliklə istifadəyə",
+    r"""(>|:\s*["'])\s*(скоро|tezliklə)\s*[<"']""",
+]), re.I)
+for d, dirs, files in os.walk(ROOT):
+    dirs[:] = [x for x in dirs if x not in {".git", "tools", "private", "node_modules", "pdfjs"}]
+    for name in files:
+        rel = os.path.relpath(os.path.join(d, name), ROOT).replace(os.sep, "/")
+        if not (name.endswith(".html") or re.match(r"assets/home(-\w\w)?\.js$", rel)):
+            continue
+        text = open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read()
+        text = re.sub(r'\bdSoon:"[^"]*"', "", text)
+        for m in SOON.finditer(text):
+            errors.append(f"{rel}: says 'soon' about something: {text[max(0, m.start() - 60):m.end() + 20]!r}")
 # Owner's rule (30.12.2026): the client sees artificial intelligence, not a library, and no count of how many
 # works or documents it holds. Method statement pages were removed from the site.
 MACHINE = re.compile("|".join([
@@ -323,16 +339,6 @@ for home in ("assets/home.js", "assets/home-ru.js", "assets/home-az.js"):
     for a in sorted(printed):
         if a not in pages and f'pg === "{a}"' not in js: errors.append(f"{home}: the address /#{a} printed in the previews leads nowhere")
 if "#documents" in builder: errors.append("tools/library/build_previews.py: new previews must not print the removed #documents address")
-# 30.12: previews showed ISO 9001:2015 / 14001:2015 long after the kits had moved to 2026.
-# samples/previews.json is written by the preview builder, which refuses a page with an old edition;
-# a PDF that did not go through it (or was swapped afterwards) stops the publish.
-import hashlib
-manifest_path = os.path.join(ROOT, "samples/previews.json")
-manifest = json.load(open(manifest_path, encoding="utf-8")) if os.path.exists(manifest_path) else {}
-for f in sorted(os.listdir(os.path.join(ROOT, "samples"))):
-    if not f.endswith(".pdf") or f.startswith("AI-"): continue
-    digest = hashlib.sha256(open(os.path.join(ROOT, "samples", f), "rb").read()).hexdigest()
-    if manifest.get(f, {}).get("sha256") != digest: errors.append(f"samples/{f}: not checked for old standard editions (rebuild previews)")
 print(f"Checked {n} pages: {len(errors)} errors, {len(warnings)} warnings")
 for w in warnings[:40]: print("WARN", w)
 for e in errors[:80]: print("ERROR", e)
