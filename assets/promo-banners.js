@@ -6,30 +6,30 @@
 
   var T = {
     en: {
-      kick: "Online HSE & quality training", h1: "Learn free.", h2: "Get certified.",
+      kick: "Online HSE & quality training", h1: "Take a course.", h2: "Get certified.",
       p: "{n} self-study courses with a final exam. Register a numbered certificate that employers can check online for $20.",
-      c1: "Course — free", c2: "Exam — free", c3: "Certificate — $20",
+      price: "Certificate — $20",
       cta: "Choose a course", ver: "Verify a certificate", cert: "Certificate", of: "of completion", sample: "Sample", line: "Courses"
     },
     az: {
-      kick: "SƏTƏM və keyfiyyət üzrə onlayn təlim", h1: "Pulsuz öyrənin.", h2: "Sertifikat alın.",
+      kick: "SƏTƏM və keyfiyyət üzrə onlayn təlim", h1: "Kursu keçin.", h2: "Sertifikat alın.",
       p: "Yekun imtahanlı {n} kurs. İşəgötürənin onlayn yoxlaya bildiyi nömrəli sertifikatın qeydiyyatı $20.",
-      c1: "Kurs — pulsuz", c2: "İmtahan — pulsuz", c3: "Sertifikat — $20",
+      price: "Sertifikat — $20",
       cta: "Kurs seçin", ver: "Sertifikatı yoxlayın", cert: "Sertifikat", of: "kursu bitirmə haqqında", sample: "Nümunə", line: "Kurslar"
     },
     ru: {
-      kick: "Онлайн-обучение HSE и качеству", h1: "Учитесь бесплатно.", h2: "Получите сертификат.",
+      kick: "Онлайн-обучение HSE и качеству", h1: "Пройдите курс.", h2: "Получите сертификат.",
       p: "Курсы с итоговым экзаменом: {n}. Регистрация номерного сертификата, который работодатель проверит онлайн, — $20.",
-      c1: "Курс — бесплатно", c2: "Экзамен — бесплатно", c3: "Сертификат — $20",
+      price: "Сертификат — $20",
       cta: "Выбрать курс", ver: "Проверить сертификат", cert: "Сертификат", of: "о прохождении курса", sample: "Образец", line: "Курсы"
     }
   };
   var PRO = /^QE-IA[PES]-/; // professional-level courses are priced differently
   var TILES = [["work-at-height", "c-height"], ["confined-space-entry", "c-confined"], ["lifting-operations-rigging", "c-lift"],
     ["permit-to-work", "c-permit"], ["hazard-identification-risk-assessment", "c-risk"], ["internal-audit-iso-19011", "c-audit"]];
-  var X = { en: { free: "FREE COURSE • FREE EXAM • ", now: "Learn today:", big: "vacancies now" },
-    az: { free: "PULSUZ KURS • PULSUZ İMTAHAN • ", now: "Bu gün öyrənin:", big: "aktual vakansiya" },
-    ru: { free: "КУРС БЕСПЛАТНО • ЭКЗАМЕН БЕСПЛАТНО • ", now: "Изучите сегодня:", big: "вакансий сейчас" } };
+  var X = { en: { ring: "CERTIFICATE • CERTIFICATE • ", now: "Learn today:", big: "vacancies now" },
+    az: { ring: "SERTİFİKAT • SERTİFİKAT • ", now: "Bu gün öyrənin:", big: "aktual vakansiya" },
+    ru: { ring: "СЕРТИФИКАТ • СЕРТИФИКАТ • ", now: "Изучите сегодня:", big: "вакансий сейчас" } };
 
   var courses = [], jobs = [], jobsFor = "", word = 0, counted = false;
   var still = window.matchMedia("(prefers-reduced-motion:reduce)").matches;
@@ -58,14 +58,13 @@
   /* ---- training ---- */
   function render() {
     var l = lang(), t = T[l], x = X[l], p = pre();
-    var ring = x.free + (x.free.length < 30 ? x.free : "");
     root.setAttribute("aria-label", t.kick);
     root.innerHTML =
       '<div class="pb-card pb-train"><div class="pb-main">' +
-      head(t, '<p class="pb-now">' + x.now + ' <a class="pb-word" href="' + p + '/free-hse-courses/"></a></p><p class="pb-p">' + t.p.replace("{n}", courses.length || 29) + "</p>") +
+      head(t, '<p class="pb-now">' + x.now + ' <a class="pb-word" href="' + p + '/free-hse-courses/"></a></p><p class="pb-p">' + t.p.replace("{n}", courses.length || 29) + '</p><p class="pb-price">' + t.price + "</p>") +
       '<div class="pb-act"><a class="pb-cta" href="' + p + '/free-hse-courses/">' + t.cta + ' <span>→</span></a><a class="pb-alt" href="/verify/">' + t.ver + "</a></div></div>" +
       '<div class="pb-wall"><div class="pb-col"><div class="pb-roll"></div></div><div class="pb-col"><div class="pb-roll pb-down"></div></div></div>' +
-      '<div class="pb-badge" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="pbRing" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/></defs><text><textPath href="#pbRing" textLength="286">' + esc(ring) + '</textPath></text></svg><b>$0</b></div>' +
+      '<div class="pb-badge" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="pbRing" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/></defs><text><textPath href="#pbRing" textLength="286">' + esc(x.ring) + '</textPath></text></svg><b>$20</b></div>' +
       '<div class="pb-tape"><div class="pb-track"></div></div></div>';
     if (!courses.length) { root.querySelector(".pb-tape").hidden = true; root.querySelector(".pb-now").hidden = true; return; }
     var tiles = TILES.map(function (x) { var c = courses.filter(function (c) { return c.slug === x[0]; })[0]; return c && { c: c, img: x[1] }; }).filter(Boolean);
@@ -95,11 +94,11 @@
   /* ---- jobs ---- */
   var J = {
     en: { kick: "HSE & quality jobs", h1: "Find your", h2: "next HSE job.", p: "Vacancies in HSE, QA/QC, environment and audit. Updated every day, each with a link to the original posting.",
-      c1: "Vacancies: {n}", c2: "Updated daily", c3: "Free to browse", cta: "See all jobs", car: "HSE career centre", line: "New jobs" },
+      c1: "Vacancies: {n}", c2: "Updated daily", cta: "See all jobs", car: "HSE career centre", line: "New jobs" },
     az: { kick: "SƏTƏM və keyfiyyət üzrə vakansiyalar", h1: "Növbəti işinizi", h2: "tapın.", p: "SƏTƏM, QA/QC, ətraf mühit və audit üzrə vakansiyalar. Hər gün yenilənir, hər birində orijinal elana keçid var.",
-      c1: "Vakansiya: {n}", c2: "Hər gün yenilənir", c3: "Baxmaq pulsuzdur", cta: "Bütün vakansiyalar", car: "Karyera mərkəzi", line: "Yeni vakansiyalar" },
+      c1: "Vakansiya: {n}", c2: "Hər gün yenilənir", cta: "Bütün vakansiyalar", car: "Karyera mərkəzi", line: "Yeni vakansiyalar" },
     ru: { kick: "Вакансии HSE и качества", h1: "Найдите свою", h2: "следующую работу.", p: "Вакансии по HSE, QA/QC, экологии и аудиту. Обновляются каждый день, у каждой есть ссылка на оригинал объявления.",
-      c1: "Вакансий: {n}", c2: "Обновление каждый день", c3: "Просмотр бесплатный", cta: "Все вакансии", car: "Карьерный центр", line: "Новые вакансии" }
+      c1: "Вакансий: {n}", c2: "Обновление каждый день", cta: "Все вакансии", car: "Карьерный центр", line: "Новые вакансии" }
   };
   function jobsRender() {
     var l = lang(), t = J[l], x = X[l], p = pre();
@@ -233,7 +232,16 @@
     ".pb-box{box-sizing:border-box;max-width:430px;width:100%;max-height:100%;overflow:auto;background:#fff;color:#0E2F56;border-radius:20px;padding:26px;line-height:1.5}.pb-box h3{margin:0 0 10px;font-size:21px}" +
     ".pb-box div{display:flex;flex-wrap:wrap;gap:10px}.pb-box .pb-go,.pb-box .pb-no{padding:12px 20px;border-radius:99px;font-family:inherit;font-weight:700;font-size:15px;line-height:1.2;cursor:pointer}" +
     ".pb-box .pb-go{background:#FF5B1F;color:#0B0C0E;text-decoration:none}.pb-box .pb-no{background:#fff;color:#0E2F56;border:1px solid #c9ced8}" +
-    "@media (max-width:860px){.pb-card{grid-template-columns:minmax(0,1fr);border-radius:24px}.pb-main{padding:26px 20px 22px}.pb-wall{min-height:300px;padding:0 14px;transform:rotate(3deg) scale(1.05);margin-bottom:70px}.pb-tile{aspect-ratio:1}.pb-badge{left:auto;right:10px;top:auto;bottom:334px;width:92px;height:92px}.pb-badge b{font-size:22px}.pb-card .pb-cta{width:100%;justify-content:space-between}#jobstrip .pb-label{padding:0 10px;font-size:10px}}" +
+    ".pb-price{display:none}" +
+    "@media (max-width:860px){#trainbanner,#jobsbanner{padding-top:10px}#jobsbanner{padding-bottom:10px}.pb-card{grid-template-columns:minmax(0,1fr);border-radius:20px}.pb-main{padding:16px 16px 12px}" +
+    ".pb-kick{font-size:10px;padding:5px 11px;letter-spacing:.08em}.pb-card h2{font-size:25px;line-height:1.08;margin:10px 0 8px}.pb-card .pb-p,.pb-badge{display:none}" +
+    ".pb-now{min-height:0;margin:0;font-size:0}.pb-word{margin:0;padding:6px 11px;font-size:13px;box-shadow:3px 3px 0 rgba(11,12,14,.9)}.pb-price{display:inline-block;margin:10px 0 0;padding:5px 12px;border-radius:99px;background:#C8FF3D;color:#0B0C0E;font-weight:800;font-size:13px}" +
+    ".pb-count{gap:10px;margin:0}.pb-count strong{font-size:40px}.pb-count span{font-size:12px}" +
+    ".pb-act{margin-top:12px;gap:12px}.pb-card .pb-cta{font-size:15px;padding:6px 6px 6px 18px;gap:10px}.pb-cta span{width:30px;height:30px}.pb-card .pb-alt{font-size:13px;padding:6px 0}" +
+    ".pb-wall{min-height:0;height:104px;padding:0 12px;gap:10px;transform:none;margin-bottom:52px}.pb-col{border-radius:14px}.pb-tile{aspect-ratio:auto;height:104px;margin-bottom:10px;border-radius:14px}" +
+    ".pb-tile span{width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0}" +
+    ".pb-jobs .pb-wall{grid-template-columns:minmax(0,1fr)}.pb-jobs .pb-col+.pb-col{display:none}.pb-card .pb-job{height:94px;overflow:hidden;margin-bottom:10px;padding:10px 14px;border-radius:14px}.pb-job b,.pb-job span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pb-job span{margin:3px 0}" +
+    ".pb-tape{bottom:9px}.pb-tape .pb-item{font-size:13px;padding:8px 0}#jobstrip .pb-label{padding:0 10px;font-size:10px}}" +
     "@media (prefers-reduced-motion:reduce){#trainbanner *,#jobsbanner *,#jobstrip *,.pb-card:before{animation:none!important}.pb-copy{display:none!important}.pb-tape .pb-track,#jobstrip .pb-track{width:auto;overflow-x:auto}.pb-col{overflow-y:auto}}";
   var style = document.createElement("style");
   style.textContent = css;
