@@ -1,7 +1,8 @@
-/* Home page promo banners: training (#trainbanner) and jobs (#jobsbanner), animated, with a running line (EN / AZ / RU). */
+/* Home page promos (EN / AZ / RU): training banner (#trainbanner), jobs banner (#jobsbanner) and a full-width
+   vacancy strip (#jobstrip). Courses come from courses.json, vacancies from the published jobs page. */
 (function () {
-  var root = document.getElementById("trainbanner"), jobsRoot = document.getElementById("jobsbanner");
-  if (!root || !jobsRoot) return;
+  var root = document.getElementById("trainbanner"), jobsRoot = document.getElementById("jobsbanner"), strip = document.getElementById("jobstrip");
+  if (!root || !jobsRoot || !strip) return;
 
   var T = {
     en: {
@@ -24,106 +25,74 @@
     }
   };
   var PRO = /^QE-IA[PES]-/; // professional-level courses are priced differently
+  var TILES = [["work-at-height", "c-height"], ["confined-space-entry", "c-confined"], ["lifting-operations-rigging", "c-lift"],
+    ["permit-to-work", "c-permit"], ["hazard-identification-risk-assessment", "c-risk"], ["internal-audit-iso-19011", "c-audit"]];
+  var X = { en: { free: "FREE COURSE • FREE EXAM • ", now: "Learn today:", big: "vacancies now" },
+    az: { free: "PULSUZ KURS • PULSUZ İMTAHAN • ", now: "Bu gün öyrənin:", big: "aktual vakansiya" },
+    ru: { free: "КУРС БЕСПЛАТНО • ЭКЗАМЕН БЕСПЛАТНО • ", now: "Изучите сегодня:", big: "вакансий сейчас" } };
 
-  var css = ".tb-sec{position:relative;overflow:hidden;background:#0B0C0E;color:#fff;isolation:isolate}" +
-    ".tb-sec *{box-sizing:border-box}" +
-    ".tb-glow{position:absolute;z-index:-1;border-radius:50%;filter:blur(70px);opacity:.5;animation:tb-drift 12s ease-in-out infinite alternate}" +
-    ".tb-g1{width:440px;height:440px;background:#FF5B1F;right:-80px;top:-180px}" +
-    ".tb-g2{width:360px;height:360px;background:#1f5fa8;left:-120px;bottom:-160px;animation-delay:-6s}" +
-    "@keyframes tb-drift{to{transform:translate(-70px,50px) scale(1.2)}}" +
-    ".tb-in{max-width:1230px;margin:0 auto;padding:54px 24px 46px;display:grid;grid-template-columns:1.25fr 1fr;gap:36px;align-items:center}" +
-    ".tb-kick{display:inline-flex;align-items:center;gap:9px;margin:0;color:#FF8A57;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase}" +
-    ".tb-kick i{width:9px;height:9px;border-radius:50%;background:#FF5B1F;animation:tb-pulse 1.8s infinite}" +
-    "@keyframes tb-pulse{0%{box-shadow:0 0 0 0 rgba(255,91,31,.8)}100%{box-shadow:0 0 0 14px rgba(255,91,31,0)}}" +
-    ".tb-sec h2{margin:16px 0 14px;font-size:clamp(34px,5vw,60px);line-height:1.04;color:#fff;letter-spacing:-.02em}" +
-    ".tb-h2{display:block;background:linear-gradient(90deg,#FF5B1F,#F5A623,#FF8A57,#FF5B1F);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:tb-shine 6s linear infinite}" +
-    "@keyframes tb-shine{to{background-position:-300% 0}}" +
-    ".tb-p{margin:0;max-width:34em;color:#c9d1de;font-size:18px;line-height:1.55}" +
-    ".tb-chips{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0;padding:0;list-style:none}" +
-    ".tb-chips li{margin:0;padding:8px 14px;border-radius:99px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);font-weight:600;font-size:14px;animation:tb-chip 6s ease-in-out infinite}" +
-    ".tb-chips li:nth-child(2){animation-delay:2s}.tb-chips li:nth-child(3){animation-delay:4s}" +
-    "@keyframes tb-chip{0%,30%,100%{border-color:rgba(255,255,255,.18);transform:none}12%{border-color:var(--tbc,#FF5B1F);transform:translateY(-4px)}}" +
-    ".tb-act{display:flex;flex-wrap:wrap;gap:14px;align-items:center}" +
-    ".tb-sec .tb-cta{position:relative;overflow:hidden;display:inline-block;padding:16px 30px;border-radius:99px;background:#FF5B1F;color:#0B0C0E;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 6px 0 #B53C0E,0 14px 34px rgba(255,91,31,.4)}" +
-    ".tb-cta:after{content:'';position:absolute;top:0;bottom:0;width:46px;left:-70px;transform:skewX(-20deg);background:rgba(255,255,255,.55);animation:tb-sweep 3.4s ease-in-out infinite}" +
-    "@keyframes tb-sweep{55%,100%{left:120%}}" +
-    ".tb-sec .tb-ver{color:#fff;font-weight:600;padding:10px 4px}" +
-    ".tb-stage{position:relative;justify-self:center;width:100%;max-width:400px;perspective:900px}" +
-    ".tb-cert{position:relative;aspect-ratio:1.414;border-radius:16px;background:#fff;color:#0E2F56;padding:8%;text-align:center;box-shadow:0 34px 60px rgba(0,0,0,.55);animation:tb-float 7s ease-in-out infinite}" +
-    ".tb-cert:before{content:'';position:absolute;inset:10px;border:2px solid #FF5B1F;border-radius:10px}" +
-    "@keyframes tb-float{0%,100%{transform:rotateY(-11deg) rotateX(5deg) translateY(0)}50%{transform:rotateY(8deg) rotateX(-2deg) translateY(-14px)}}" +
-    ".tb-cert b{display:block;font-size:clamp(20px,2.4vw,28px);text-transform:uppercase;letter-spacing:.08em;margin-top:4%}" +
-    ".tb-cert small{display:block;color:#5B5D63;font-size:13px}" +
-    ".tb-lines{display:block;margin:9% auto 0;width:72%}.tb-lines i{display:block;height:7px;border-radius:7px;background:#e4e8ef;margin:9px auto;transform-origin:left;animation:tb-write 7s ease-out infinite}" +
-    ".tb-lines i:nth-child(2){width:78%;animation-delay:.35s}.tb-lines i:nth-child(3){width:52%;animation-delay:.7s}" +
-    "@keyframes tb-write{0%{transform:scaleX(0)}18%,100%{transform:scaleX(1)}}" +
-    ".tb-seal{position:absolute;right:8%;bottom:10%;width:64px;height:64px;border-radius:50%;background:#FF5B1F;display:grid;place-items:center;box-shadow:0 0 0 6px rgba(255,91,31,.2);animation:tb-stamp 7s cubic-bezier(.2,1.5,.4,1) infinite}" +
-    "@keyframes tb-stamp{0%,18%{transform:scale(2.4) rotate(-40deg);opacity:0}28%,100%{transform:scale(1) rotate(0);opacity:1}}" +
-    ".tb-tag{position:absolute;left:9%;bottom:10%;font-size:11px;color:#5B5D63;border:1px dashed #b9bec8;border-radius:6px;padding:3px 8px}" +
-    ".tb-run{display:flex;align-items:stretch;background:#FF5B1F;color:#0B0C0E;overflow:hidden}" +
-    ".tb-label{flex:none;display:flex;align-items:center;padding:0 20px;background:#fff;font-weight:800;font-size:13px;text-transform:uppercase;letter-spacing:.08em;position:relative;z-index:1}" +
-    ".tb-view{flex:1;min-width:0;overflow:hidden}" +
-    ".tb-track{display:flex;width:max-content;animation:tb-run linear infinite}" +
-    ".tb-run:hover .tb-track,.tb-run:focus-within .tb-track{animation-play-state:paused}" +
-    "@keyframes tb-run{to{transform:translateX(-50%)}}" +
-    ".tb-sec .tb-track a{white-space:nowrap;color:#0B0C0E;text-decoration:none;font-weight:700;font-size:16px;padding:15px 0}" +
-    ".tb-track a:after{content:'◆';font-size:9px;margin:0 22px;vertical-align:middle;opacity:.55}" +
-    ".tb-sec .tb-track a:hover{text-decoration:underline}" +
-    "@media (max-width:820px){.tb-in{grid-template-columns:1fr;padding:38px 18px 34px;gap:30px}.tb-stage{max-width:300px}.tb-label{display:none}.tb-sec .tb-cta{width:100%;text-align:center}.tb-p{font-size:16px}}" +
-    "@media (prefers-reduced-motion:reduce){.tb-sec *,.tb-sec *:after{animation:none!important}.tb-cta:after{display:none}.tb-view{overflow-x:auto}.tb-copy2{display:none}}";
-
-  css += ".tb-g3{width:420px;height:420px;background:#22B38F;left:-100px;top:-200px}.tb-g4{width:380px;height:380px;background:#1f5fa8;right:-100px;bottom:-180px;animation-delay:-6s}" +
-    "#jobsbanner{background:#081B33;--tbc:#22B38F}#jobsbanner .tb-run{background:#22B38F}#jobsbanner .tb-kick{color:#4fe0bb}#jobsbanner .tb-kick i{background:#22B38F}" +
-    "#jobsbanner .tb-h2{background-image:linear-gradient(90deg,#22B38F,#8ff0d3,#4fe0bb,#22B38F)}" +
-    "#jobsbanner .tb-cta{background:#22B38F;box-shadow:0 6px 0 #147a60,0 14px 34px rgba(34,179,143,.35)}" +
-    ".tb-rev{animation-direction:reverse}" +
-    ".tb-jobs{justify-self:center;width:100%;max-width:400px;display:grid;gap:12px;align-content:center;min-height:318px}" +
-    ".tb-job{background:#fff;color:#0E2F56;border-radius:14px;padding:14px 18px;border-left:5px solid #22B38F;box-shadow:0 18px 34px rgba(0,0,0,.4);animation:tb-in .6s ease both}" +
-    ".tb-job:nth-child(2){transform:translateX(22px)}.tb-job b,.tb-job span,.tb-job small{display:block;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}" +
-    ".tb-job b{font-size:16px}.tb-job span{font-size:14px}.tb-job small{color:#5B5D63;font-size:13px}" +
-    "@keyframes tb-in{from{opacity:0;translate:46px 0}to{opacity:1;translate:0 0}}" +
-    "@media (max-width:820px){.tb-jobs{max-width:none;min-height:0}.tb-job:nth-child(2){transform:none}.tb-job:nth-child(3){display:none}}";
-
-  var style = document.createElement("style");
-  style.textContent = css;
-  document.head.appendChild(style);
-
-  var courses = [];
+  var courses = [], jobs = [], jobsFor = "", word = 0, counted = false;
+  var still = window.matchMedia("(prefers-reduced-motion:reduce)").matches;
   function lang() { var l = (document.documentElement.lang || "en").slice(0, 2); return T[l] ? l : "en"; }
+  function pre() { var l = lang(); return l === "en" ? "" : "/" + l; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function courseUrl(c) { var l = lang(); return "/training/" + c.slug + "/" + (l !== "en" && c.langs.indexOf(l) > -1 ? l + "/" : ""); }
+  function title(c) { return c["title_" + lang()] || c.title; }
+  var COPY = ' class="pb-copy" aria-hidden="true" tabindex="-1"';
 
-  function ticker() {
-    var l = lang(), track = root.querySelector(".tb-track");
-    if (!track || !courses.length) return;
-    function items(copy) {
-      return courses.map(function (c) {
-        var url = "/training/" + c.slug + "/" + (l !== "en" && c.langs.indexOf(l) > -1 ? l + "/" : "");
-        return '<a href="' + esc(url) + '"' + (copy ? ' class="tb-copy2" aria-hidden="true" tabindex="-1"' : "") + ">" + esc(c["title_" + l] || c.title) + "</a>";
-      }).join("");
-    }
-    track.innerHTML = items(false) + items(true);
-    track.style.animationDuration = Math.max(40, Math.round(track.scrollWidth / 2 / 70)) + "s"; // about 70 px per second
+  /* a running line: the items twice, so the loop has no seam */
+  function fill(track, make, speed) {
+    if (!track) return;
+    track.innerHTML = make(false) + make(true);
+    track.style.animationDuration = Math.max(30, Math.round(track.scrollWidth / 2 / (speed || 70))) + "s";
+  }
+  function jobLink(j, i, copy, inner, cls) {
+    return '<a href="' + esc(j.url || pre() + "/jobs/") + '" data-job="' + i + '" target="_blank" rel="noopener nofollow" class="' + cls + (copy ? ' pb-copy" aria-hidden="true" tabindex="-1' : "") + '">' + inner + "</a>";
+  }
+  function jobLine(copy) { return jobs.slice(0, 30).map(function (j, i) { return jobLink(j, i, copy, esc(j.t + " — " + j.where), "pb-item"); }).join(""); }
+
+  function head(t, extra) {
+    return '<p class="pb-kick"><i></i>' + t.kick + "</p><h2>" + t.h1 + " <em>" + t.h2 + "</em></h2>" + extra;
   }
 
+  /* ---- training ---- */
   function render() {
-    var l = lang(), t = T[l], p = l === "en" ? "" : "/" + l;
-    var n = courses.length || 29;
+    var l = lang(), t = T[l], x = X[l], p = pre();
+    var ring = x.free + (x.free.length < 30 ? x.free : "");
     root.setAttribute("aria-label", t.kick);
     root.innerHTML =
-      '<i class="tb-glow tb-g1" aria-hidden="true"></i><i class="tb-glow tb-g2" aria-hidden="true"></i>' +
-      '<div class="tb-in"><div><p class="tb-kick"><i aria-hidden="true"></i>' + t.kick + "</p>" +
-      "<h2>" + t.h1 + ' <span class="tb-h2">' + t.h2 + "</span></h2>" +
-      '<p class="tb-p">' + t.p.replace("{n}", n) + "</p>" +
-      '<ul class="tb-chips"><li>' + t.c1 + "</li><li>" + t.c2 + "</li><li>" + t.c3 + "</li></ul>" +
-      '<div class="tb-act"><a class="tb-cta" href="' + p + '/free-hse-courses/">' + t.cta + ' →</a><a class="tb-ver" href="/verify/">' + t.ver + "</a></div></div>" +
-      '<div class="tb-stage" aria-hidden="true"><div class="tb-cert"><b>' + t.cert + "</b><small>" + t.of + "</small>" +
-      '<span class="tb-lines"><i></i><i></i><i></i></span><span class="tb-tag">' + t.sample + "</span>" +
-      '<span class="tb-seal"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></div></div></div>' +
-      '<div class="tb-run"><span class="tb-label">' + t.line + '</span><div class="tb-view"><div class="tb-track"></div></div></div>';
-    ticker();
+      '<div class="pb-card pb-train"><div class="pb-main">' +
+      head(t, '<p class="pb-now">' + x.now + ' <a class="pb-word" href="' + p + '/free-hse-courses/"></a></p><p class="pb-p">' + t.p.replace("{n}", courses.length || 29) + "</p>") +
+      '<div class="pb-act"><a class="pb-cta" href="' + p + '/free-hse-courses/">' + t.cta + ' <span>→</span></a><a class="pb-alt" href="/verify/">' + t.ver + "</a></div></div>" +
+      '<div class="pb-wall"><div class="pb-col"><div class="pb-roll"></div></div><div class="pb-col"><div class="pb-roll pb-down"></div></div></div>' +
+      '<div class="pb-badge" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="pbRing" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1 -92 0"/></defs><text><textPath href="#pbRing" textLength="286">' + esc(ring) + '</textPath></text></svg><b>$0</b></div>' +
+      '<div class="pb-tape"><div class="pb-track"></div></div></div>';
+    if (!courses.length) { root.querySelector(".pb-tape").hidden = true; root.querySelector(".pb-now").hidden = true; return; }
+    var tiles = TILES.map(function (x) { var c = courses.filter(function (c) { return c.slug === x[0]; })[0]; return c && { c: c, img: x[1] }; }).filter(Boolean);
+    [].forEach.call(root.querySelectorAll(".pb-roll"), function (roll, k) {
+      var part = tiles.filter(function (_, i) { return i % 2 === k; });
+      function make(copy) {
+        return part.map(function (x) {
+          return '<a href="' + courseUrl(x.c) + '" class="pb-tile' + (copy ? ' pb-copy" aria-hidden="true" tabindex="-1' : "") + '"><img src="/assets/img/' + x.img + '.webp" alt="" width="600" height="400" loading="lazy"><span>' + esc(title(x.c)) + "</span></a>";
+        }).join("");
+      }
+      roll.innerHTML = make(false) + make(true);
+    });
+    fill(root.querySelector(".pb-track"), function (copy) {
+      return courses.map(function (c) { return '<a class="pb-item' + (copy ? ' pb-copy" aria-hidden="true" tabindex="-1' : "") + '" href="' + courseUrl(c) + '">' + esc(title(c)) + "</a>"; }).join("");
+    });
+    rotate(0);
+  }
+  function rotate(step) {
+    var a = root.querySelector(".pb-word");
+    if (!a || !courses.length) return;
+    word = (word + step) % courses.length;
+    a.textContent = title(courses[word]);
+    a.href = courseUrl(courses[word]);
+    a.classList.remove("pb-in"); void a.offsetWidth; a.classList.add("pb-in");
   }
 
-  /* ---- jobs banner: reads the published jobs page, so it follows the daily update ---- */
+  /* ---- jobs ---- */
   var J = {
     en: { kick: "HSE & quality jobs", h1: "Find your", h2: "next HSE job.", p: "Vacancies in HSE, QA/QC, environment and audit. Updated every day, each with a link to the original posting.",
       c1: "Vacancies: {n}", c2: "Updated daily", c3: "Free to browse", cta: "See all jobs", car: "HSE career centre", line: "New jobs" },
@@ -132,44 +101,73 @@
     ru: { kick: "Вакансии HSE и качества", h1: "Найдите свою", h2: "следующую работу.", p: "Вакансии по HSE, QA/QC, экологии и аудиту. Обновляются каждый день, у каждой есть ссылка на оригинал объявления.",
       c1: "Вакансий: {n}", c2: "Обновление каждый день", c3: "Просмотр бесплатный", cta: "Все вакансии", car: "Карьерный центр", line: "Новые вакансии" }
   };
-  var jobs = [], jobsFor = "", first = 0;
-
-  function cards() {
-    var stage = jobsRoot.querySelector(".tb-jobs");
-    if (!stage || !jobs.length) return;
-    var out = "";
-    for (var i = 0; i < Math.min(3, jobs.length); i++) {
-      var j = jobs[(first + i) % jobs.length];
-      out += '<div class="tb-job" style="animation-delay:' + i * 0.12 + 's"><b>' + esc(j.t) + "</b><span>" + esc(j.co) + "</span><small>" + esc(j.where) + "</small></div>";
-    }
-    stage.innerHTML = out;
-  }
-
   function jobsRender() {
-    var l = lang(), t = J[l], p = l === "en" ? "" : "/" + l;
-    var car = '<a class="tb-ver" href="' + p + '/career/">' + t.car + "</a>";
+    var l = lang(), t = J[l], x = X[l], p = pre();
     jobsRoot.setAttribute("aria-label", t.kick);
     jobsRoot.innerHTML =
-      '<i class="tb-glow tb-g3" aria-hidden="true"></i><i class="tb-glow tb-g4" aria-hidden="true"></i>' +
-      '<div class="tb-in"><div><p class="tb-kick"><i aria-hidden="true"></i>' + t.kick + "</p>" +
-      "<h2>" + t.h1 + ' <span class="tb-h2">' + t.h2 + "</span></h2>" +
-      '<p class="tb-p">' + t.p + "</p>" +
-      '<ul class="tb-chips">' + (jobs.length ? "<li>" + t.c1.replace("{n}", jobs.length) + "</li>" : "") + "<li>" + t.c2 + "</li><li>" + t.c3 + "</li></ul>" +
-      '<div class="tb-act"><a class="tb-cta" href="' + p + '/jobs/">' + t.cta + " →</a>" + car + "</div></div>" +
-      '<div class="tb-jobs" aria-hidden="true"></div></div>' +
-      '<div class="tb-run"' + (jobs.length ? "" : " hidden") + '><span class="tb-label">' + t.line + '</span><div class="tb-view"><div class="tb-track tb-rev"></div></div></div>';
-    cards();
-    var track = jobsRoot.querySelector(".tb-track");
-    function items(copy) {
-      return jobs.slice(0, 30).map(function (j) {
-        return '<a href="' + p + '/jobs/"' + (copy ? ' class="tb-copy2" aria-hidden="true" tabindex="-1"' : "") + ">" + esc(j.t + " — " + j.where) + "</a>";
-      }).join("");
-    }
+      '<div class="pb-card pb-jobs"><div class="pb-main">' +
+      head(t, '<p class="pb-count"' + (jobs.length ? "" : " hidden") + '><strong>' + (counted || still ? jobs.length : 0) + "</strong><span>" + x.big + "<br>" + t.c2 + "</span></p>" + '<p class="pb-p">' + t.p + "</p>") +
+      '<div class="pb-act"><a class="pb-cta" href="' + p + '/jobs/">' + t.cta + ' <span>→</span></a><a class="pb-alt" href="' + p + '/career/">' + t.car + "</a></div></div>" +
+      '<div class="pb-wall"><div class="pb-col"><div class="pb-roll"></div></div><div class="pb-col"><div class="pb-roll pb-down"></div></div></div>' +
+      '<div class="pb-tape"' + (jobs.length ? "" : " hidden") + '><div class="pb-track pb-rev"></div></div></div>';
     if (jobs.length) {
-      track.innerHTML = items(false) + items(true);
-      track.style.animationDuration = Math.max(40, Math.round(track.scrollWidth / 2 / 70)) + "s";
+      [].forEach.call(jobsRoot.querySelectorAll(".pb-roll"), function (roll, k) {
+        function make(copy) {
+          var out = "";
+          for (var i = k; i < Math.min(jobs.length, 12); i += 2) {
+            var j = jobs[i];
+            out += jobLink(j, i, copy, "<b>" + esc(j.t) + "</b><span>" + esc(j.co) + "</span><small>● " + esc(j.where) + "</small>", "pb-job");
+          }
+          return out;
+        }
+        roll.innerHTML = make(false) + make(true);
+      });
+      fill(jobsRoot.querySelector(".pb-track"), jobLine);
+      count();
     }
+    strip.setAttribute("aria-label", t.line);
+    strip.innerHTML = '<a class="pb-label" href="' + p + '/jobs/"><i></i>' + t.line + '</a><div class="pb-view"><div class="pb-track"></div></div>';
+    if (jobs.length) fill(strip.querySelector(".pb-track"), jobLine);
   }
+  function count() { /* the number of vacancies counts up the first time it is seen */
+    var el = jobsRoot.querySelector(".pb-count strong");
+    if (!el || counted || still || !window.IntersectionObserver) { if (el) el.textContent = jobs.length; return; }
+    var io = new IntersectionObserver(function (en) {
+      if (!en[0].isIntersecting) return;
+      io.disconnect(); counted = true;
+      var t0 = performance.now();
+      (function tick(now) { var k = Math.max(0, Math.min(1, (now - t0) / 1400)); el.textContent = Math.round(jobs.length * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(tick); })(t0);
+    });
+    io.observe(el);
+  }
+
+  var M = {
+    en: { h: "You are going to the client's website", p: "You are leaving for the client's website to apply. QHSE Expert is not the employer. Never pay to apply for a job.", go: "Go to the website", no: "Cancel" },
+    az: { h: "Müştərinin saytına keçirsiniz", p: "Müraciət etmək üçün müştərinin saytına keçirsiniz. QHSE Expert işəgötürən deyil. Müraciət üçün heç vaxt pul ödəməyin.", go: "Sayta keç", no: "Ləğv et" },
+    ru: { h: "Вы переходите на сайт клиента", p: "Вы переходите на сайт клиента, чтобы откликнуться на вакансию. QHSE Expert не является работодателем. Никогда не платите за отклик.", go: "Перейти на сайт", no: "Отмена" }
+  };
+  var modal = document.createElement("div"), opener = null;
+  modal.className = "pb-modal";
+  modal.hidden = true;
+  modal.setAttribute("role", "dialog");
+  modal.setAttribute("aria-modal", "true");
+  document.body.appendChild(modal);
+  function shut() { if (modal.hidden) return; modal.hidden = true; if (opener && document.contains(opener)) opener.focus(); }
+  function pick(e) {
+    var a = e.target.closest && e.target.closest("a[data-job]");
+    if (!a) return;
+    var j = jobs[a.getAttribute("data-job")], m = M[lang()];
+    if (!j || !j.url) return;
+    e.preventDefault();
+    opener = a;
+    modal.innerHTML = '<div class="pb-box"><h3>' + m.h + '</h3><p><b>' + esc(j.t) + "</b><br>" + esc(j.co + " · " + j.where) + "</p><p>" + m.p + '</p><div><a class="pb-go" href="' + esc(j.url) + '" target="_blank" rel="noopener nofollow">' + m.go + ' →</a><button type="button" class="pb-no">' + m.no + "</button></div></div>";
+    modal.hidden = false;
+    modal.querySelector(".pb-go").focus();
+  }
+  strip.addEventListener("click", pick);
+  jobsRoot.addEventListener("click", pick);
+  modal.addEventListener("click", function (e) { if (e.target === modal || e.target.closest(".pb-no")) shut(); else if (e.target.closest(".pb-go")) setTimeout(shut, 100); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") shut(); });
 
   function jobsLoad() {
     var l = lang();
@@ -183,21 +181,71 @@
         var doc = new DOMParser().parseFromString(html, "text/html");
         jobs = [].map.call(doc.querySelectorAll("article.job2"), function (a) {
           function txt(q) { var e = a.querySelector(q); return e ? e.textContent.trim() : ""; }
-          return { t: txt("h3"), co: txt(".jco b"), where: txt(".jco span") };
+          var b = a.querySelector(".jbapply"), url = b ? b.getAttribute("data-url") || "" : "";
+          return { t: txt("h3"), co: txt(".jco b"), where: txt(".jco span"), url: /^https:\/\//.test(url) ? url : "" };
         });
         jobsRender();
       })
       .catch(function () {});
   }
 
-  if (!window.matchMedia("(prefers-reduced-motion:reduce)").matches)
-    setInterval(function () { if (jobs.length && !document.hidden) { first = (first + 1) % Math.min(jobs.length, 30); cards(); } }, 3200);
+
+  var css =
+    "#trainbanner,#jobsbanner{display:block;padding:16px max(12px,calc((100vw - 1260px)/2)) 0;background:#0B0C0E}#jobsbanner{padding-bottom:16px}" +
+    "#trainbanner *,#jobsbanner *,#jobstrip *{box-sizing:border-box}" +
+    ".pb-card{position:relative;overflow:hidden;border-radius:30px;display:grid;grid-template-columns:1.1fr 1fr;isolation:isolate}" +
+    ".pb-train{background:radial-gradient(120% 130% at 0% 0%,#FFB13D 0%,#FF5B1F 45%,#E4234F 100%);color:#0B0C0E}" +
+    ".pb-jobs{background:radial-gradient(90% 120% at 100% 0%,#16463a 0%,#0c1f25 45%,#090d14 100%);color:#fff;border:1px solid rgba(200,255,61,.22)}" +
+    ".pb-card:before{content:'';position:absolute;z-index:-1;inset:-60px;background-image:linear-gradient(rgba(255,255,255,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.13) 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(circle at 30% 30%,#000,transparent 70%);mask-image:radial-gradient(circle at 30% 30%,#000,transparent 70%);animation:pb-grid 9s linear infinite}" +
+    ".pb-jobs:before{background-image:linear-gradient(rgba(200,255,61,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(200,255,61,.16) 1px,transparent 1px)}" +
+    "@keyframes pb-grid{to{transform:translate(56px,56px)}}" +
+    ".pb-main{padding:40px 16px 96px 46px;min-width:0}" +
+    ".pb-kick{display:inline-flex;align-items:center;gap:9px;margin:0;padding:7px 15px;border-radius:99px;background:rgba(11,12,14,.88);color:#fff;font-weight:700;font-size:12px;letter-spacing:.12em;text-transform:uppercase}" +
+    ".pb-kick i,.pb-label i{width:8px;height:8px;flex:none;border-radius:50%;background:#C8FF3D;animation:pb-pulse 1.6s infinite}" +
+    "@keyframes pb-pulse{0%{box-shadow:0 0 0 0 rgba(200,255,61,.9)}100%{box-shadow:0 0 0 12px rgba(200,255,61,0)}}" +
+    ".pb-card h2{margin:18px 0 12px;font-size:clamp(32px,4.1vw,54px);line-height:1;letter-spacing:-.035em;font-weight:800;color:inherit}" +
+    ".pb-card h2 em{display:block;font-style:normal;color:#fff}.pb-jobs h2 em{color:#C8FF3D}" +
+    ".pb-now{margin:0 0 12px;font-weight:700;font-size:15px;min-height:74px}.pb-word{display:table;margin-top:6px;padding:8px 16px;border-radius:12px;background:#fff;color:#0B0C0E!important;font-size:18px;text-decoration:none;box-shadow:6px 6px 0 rgba(11,12,14,.9)}" +
+    ".pb-word.pb-in{animation:pb-flip .55s cubic-bezier(.2,1.4,.4,1)}@keyframes pb-flip{from{transform:rotateX(90deg);opacity:0}}" +
+    ".pb-p{margin:0;max-width:33em;font-size:16px;line-height:1.55;font-weight:500}.pb-jobs .pb-p{color:#c3d0d8}" +
+    ".pb-count{display:flex;align-items:center;gap:16px;margin:0 0 14px}.pb-count[hidden]{display:none}.pb-count strong{font-size:clamp(64px,8vw,104px);line-height:.95;letter-spacing:-.05em;color:#C8FF3D;font-variant-numeric:tabular-nums}.pb-count span{font-weight:700;font-size:16px;line-height:1.4}" +
+    ".pb-act{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:24px}" +
+    ".pb-card .pb-cta{position:relative;overflow:hidden;display:inline-flex;gap:14px;align-items:center;padding:10px 10px 10px 26px;border-radius:99px;background:#0B0C0E;color:#fff;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 16px 32px rgba(0,0,0,.35);transition:transform .25s}" +
+    ".pb-cta span{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#fff;color:#0B0C0E;animation:pb-nudge 1.4s ease-in-out infinite}@keyframes pb-nudge{50%{transform:translateX(-5px)}}" +
+    ".pb-card .pb-cta:hover{transform:translateY(-3px) scale(1.03)}.pb-jobs .pb-cta{background:#C8FF3D;color:#0B0C0E}.pb-jobs .pb-cta span{background:#0B0C0E;color:#C8FF3D}" +
+    ".pb-card .pb-alt{color:inherit;font-weight:700;padding:10px 4px}" +
+    ".pb-wall{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:0 30px;transform:rotate(5deg) scale(1.08);min-height:470px}" +
+    ".pb-col{position:relative;overflow:hidden}.pb-roll{position:absolute;left:0;right:0;top:0;display:flex;flex-direction:column;animation:pb-up 22s linear infinite}.pb-down{animation-direction:reverse}" +
+    "@keyframes pb-up{to{transform:translateY(-50%)}}.pb-wall:hover .pb-roll,.pb-wall:focus-within .pb-roll{animation-play-state:paused}" +
+    ".pb-tile{position:relative;display:block;flex:none;margin-bottom:14px;border-radius:18px;overflow:hidden;background:#0B0C0E;aspect-ratio:4/5;box-shadow:0 14px 30px rgba(0,0,0,.3)}.pb-tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.pb-tile:hover img{transform:scale(1.08)}" +
+    ".pb-tile span{position:absolute;left:10px;right:10px;bottom:10px;padding:9px 12px;border-radius:12px;background:rgba(11,12,14,.78);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font-weight:700;font-size:13px;line-height:1.3}" +
+    ".pb-card .pb-job{display:block;flex:none;margin-bottom:14px;padding:16px;border-radius:18px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);color:#fff;text-decoration:none;line-height:1.4;transition:background .2s,border-color .2s}.pb-card .pb-job:hover{background:#fff;color:#0B0C0E;border-color:#C8FF3D}" +
+    ".pb-job b,.pb-job span,.pb-job small{display:block}.pb-job b{font-size:15px}.pb-job span{font-size:13px;opacity:.8;margin:5px 0 9px}.pb-job small{font-size:12px;font-weight:700;color:#C8FF3D}.pb-job:hover small{color:#147a60}" +
+    ".pb-badge{position:absolute;z-index:3;right:22px;top:22px;width:112px;height:112px;border-radius:50%;background:#C8FF3D;color:#0B0C0E;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.3)}.pb-badge svg{position:absolute;inset:0;animation:pb-spin 14s linear infinite}.pb-badge text{font-size:10.5px;font-weight:800;fill:#0B0C0E}.pb-badge b{font-size:28px;font-weight:900}@keyframes pb-spin{to{transform:rotate(360deg)}}" +
+    ".pb-tape{position:absolute;z-index:4;left:-20px;right:-20px;bottom:18px;overflow:hidden;background:#0B0C0E;color:#fff;transform:rotate(-1.2deg)}.pb-jobs .pb-tape{background:#C8FF3D;color:#0B0C0E;transform:rotate(1.2deg)}.pb-tape[hidden]{display:none}" +
+    ".pb-track{display:flex;width:max-content;animation:pb-run linear infinite}.pb-rev{animation-direction:reverse}@keyframes pb-run{to{transform:translateX(-50%)}}" +
+    ".pb-tape:hover .pb-track,.pb-tape:focus-within .pb-track,#jobstrip:hover .pb-track,#jobstrip:focus-within .pb-track{animation-play-state:paused}" +
+    ".pb-tape .pb-item,#jobstrip .pb-item{white-space:nowrap;color:inherit;text-decoration:none;font-weight:700;font-size:15px;line-height:20px;padding:13px 0}.pb-item:after{content:'✦';margin:0 20px;opacity:.6}.pb-item:hover{text-decoration:underline!important}" +
+    "#jobstrip{display:flex;align-items:stretch;width:100%;min-height:48px;overflow:hidden;background:linear-gradient(90deg,#090d14,#10302b,#090d14);color:#fff;border-bottom:2px solid #C8FF3D}#jobstrip[hidden]{display:none}" +
+    "#jobstrip .pb-label{display:flex;flex:none;align-items:center;gap:10px;position:relative;z-index:1;padding:0 18px;background:#C8FF3D;color:#0B0C0E;font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;white-space:nowrap}" +
+    "#jobstrip .pb-label i{background:#0B0C0E;animation:none}#jobstrip .pb-view{flex:1;min-width:0;overflow:hidden}" +
+    ".pb-modal{position:fixed;inset:0;z-index:1200;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(5,8,14,.72);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}.pb-modal[hidden]{display:none}" +
+    ".pb-box{box-sizing:border-box;max-width:430px;width:100%;max-height:100%;overflow:auto;background:#fff;color:#0E2F56;border-radius:20px;padding:26px;line-height:1.5}.pb-box h3{margin:0 0 10px;font-size:21px}" +
+    ".pb-box div{display:flex;flex-wrap:wrap;gap:10px}.pb-box .pb-go,.pb-box .pb-no{padding:12px 20px;border-radius:99px;font-family:inherit;font-weight:700;font-size:15px;line-height:1.2;cursor:pointer}" +
+    ".pb-box .pb-go{background:#FF5B1F;color:#0B0C0E;text-decoration:none}.pb-box .pb-no{background:#fff;color:#0E2F56;border:1px solid #c9ced8}" +
+    "@media (max-width:860px){.pb-card{grid-template-columns:minmax(0,1fr);border-radius:24px}.pb-main{padding:26px 20px 22px}.pb-wall{min-height:300px;padding:0 14px;transform:rotate(3deg) scale(1.05);margin-bottom:70px}.pb-tile{aspect-ratio:1}.pb-badge{left:auto;right:10px;top:auto;bottom:334px;width:92px;height:92px}.pb-badge b{font-size:22px}.pb-card .pb-cta{width:100%;justify-content:space-between}#jobstrip .pb-label{padding:0 10px;font-size:10px}}" +
+    "@media (prefers-reduced-motion:reduce){#trainbanner *,#jobsbanner *,#jobstrip *,.pb-card:before{animation:none!important}.pb-copy{display:none!important}.pb-tape .pb-track,#jobstrip .pb-track{width:auto;overflow-x:auto}.pb-col{overflow-y:auto}}";
+  var style = document.createElement("style");
+  style.textContent = css;
+  document.head.appendChild(style);
+
+  if (!still) setInterval(function () { if (!document.hidden) rotate(1); }, 2600);
 
   render();
   jobsLoad();
   fetch("/training/courses.json")
     .then(function (r) { return r.json(); })
     .then(function (list) { courses = list.filter(function (c) { return !PRO.test(c.code); }); render(); })
-    .catch(function () { var run = root.querySelector(".tb-run"); if (run) run.hidden = true; });
+    .catch(function () {});
   new MutationObserver(function () { render(); jobsLoad(); }).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
 })();
