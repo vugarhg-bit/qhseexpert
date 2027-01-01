@@ -376,6 +376,16 @@ for f in sorted(os.listdir(os.path.join(ROOT, "samples"))):
     if not f.endswith(".pdf") or f.startswith("AI-"): continue
     digest = hashlib.sha256(open(os.path.join(ROOT, "samples", f), "rb").read()).hexdigest()
     if manifest.get(f, {}).get("sha256") != digest: errors.append(f"samples/{f}: not checked for old standard editions (rebuild previews)")
+# 01.01: kit pages listed previews of documents that the sold archive does not contain.
+# tools/kit-previews.json names the previews confirmed to be in a kit; a kit page may link only to these.
+import glob, re
+kit_list = os.path.join(ROOT, "tools/kit-previews.json")
+in_kits = set(json.load(open(kit_list, encoding="utf-8"))) if os.path.exists(kit_list) else set()
+for base in ("kits", "az/kits", "ru/kits"):
+    for page in sorted(glob.glob(os.path.join(ROOT, base, "*", "index.html"))):
+        for block in re.findall(r'<details class="dp-prev">.*?</details>', open(page, encoding="utf-8").read(), re.S):
+            for f in re.findall(r'href="/samples/([^"]+\.pdf)"', block):
+                if f not in in_kits: errors.append(f"{os.path.relpath(page, ROOT)}: lists {f}, which is not in the kit archive")
 print(f"Checked {n} pages: {len(errors)} errors, {len(warnings)} warnings")
 for w in warnings[:40]: print("WARN", w)
 for e in errors[:80]: print("ERROR", e)
