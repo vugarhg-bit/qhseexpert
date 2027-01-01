@@ -288,6 +288,15 @@ for d, dirs, files in os.walk(ROOT):
             rel = os.path.relpath(os.path.join(d, name), ROOT).replace(os.sep, "/")
             for m in re.finditer(r"(©|&copy;)\s*20\d\d[^<]{0,30}", open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read()):
                 errors.append(f"{rel}: copyright line with a year goes out of date: {m.group(0)!r}")
+# Owner's decision (01.01.2027): the site promises no publishing schedule; the guides did not come weekly.
+SCHEDULE = re.compile(r"new (guide|article)s? (every|each) week|weekly new (guide|article)|hər həftə yeni bələdçi|(нов(ая|ый) (статья|руководство)) каждую неделю", re.I)
+for d, dirs, files in os.walk(ROOT):
+    dirs[:] = [x for x in dirs if x not in {".git", "tools", "private", "node_modules", "pdfjs"}]
+    for name in files:
+        rel = os.path.relpath(os.path.join(d, name), ROOT).replace(os.sep, "/")
+        if name.endswith(".html") or re.match(r"assets/home(-\w\w)?\.js$", rel):
+            for m in SCHEDULE.finditer(open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read()):
+                errors.append(f"{rel}: promises a publishing schedule: {m.group(0)!r}")
 # Owner's rule (01.01.2027): nothing that already works may be announced as "soon". The AI Document Generator
 # and the QHSE Platform are open. dSoon is only the button label of a document flagged soon:true.
 SOON = re.compile("|".join([
