@@ -1,0 +1,32 @@
+name: Vacancy feed
+# Brings our vacancy agent's public list into the repository, where the daily jobs task can read it.
+on:
+  schedule:
+    - cron: "20 4,10,16,22 * * *"
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/jobs-feed.yml"]
+permissions:
+  contents: write
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch, check, commit
+        run: |
+          check() { awk -F' [|] ' 'NF!=6 || /@/ || $6 !~ /^https:\/\/[^ ]+$/ {bad=1} END {exit (bad || NR==0)}' "$1"; }
+          echo '2027-01-02 | HSE | AZ | Officer |  | https://x.az/1' > good.tmp
+          echo '2027-01-02 | HSE | AZ | mail a@b.az | Firm | https://x.az/1' > bad.tmp
+          check good.tmp
+          if check bad.tmp; then echo "the check does not catch an e-mail address"; exit 1; fi
+          curl -fsS --max-time 60 https://qhse-jobs-agent.vugarhg.workers.dev/feed -o new.tmp
+          sed -i -e '$a\' new.tmp
+          check new.tmp
+          cp new.tmp tools/agents/feed.txt
+          rm good.tmp bad.tmp new.tmp
+          git add tools/agents/feed.txt
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="QHSE Expert feed" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Vacancy feed update"
+          git pull --rebase origin main
+          git push origin HEAD:main
