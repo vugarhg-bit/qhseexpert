@@ -285,6 +285,20 @@ if '"/jobs/' in banners or "'/jobs/" in banners or "/talent/candidates/" not in 
     errors.append("assets/promo-banners.js: the home banners do not read vacancies from For Candidates")
 if 'require("./vacancies.js").move(' not in open(os.path.join(ROOT, "tools/build-pages.js"), encoding="utf-8").read():
     errors.append("tools/build-pages.js: a new build would put vacancies back at /jobs/")
+# 02.01.2027: 200 vacancies in one long list buried the CV form; filters, short list and "send your CV" must stay.
+for pre in ("", "az/", "ru/"):
+    page = open(os.path.join(ROOT, pre + "talent/candidates/index.html"), encoding="utf-8").read()
+    if 'class="job2"' in page and '<script src="/assets/vacancies-ui.js" defer>' not in page:
+        errors.append(f"{pre}talent/candidates/: vacancy filters and CV buttons are not loaded")
+    form = (re.findall(r"<form\b.*?</form>", page, re.S) or [""])[0]
+    if "<details" in form and not 0 <= form.find('name="cv"') < form.find("<details"):
+        errors.append(f"{pre}talent/candidates/: the CV field is hidden below the optional details")
+    elif "<details" not in form:
+        errors.append(f"{pre}talent/candidates/: the candidate form is long again (optional fields not folded)")
+ui = os.path.join(ROOT, "assets/vacancies-ui.js")
+ui = open(ui, encoding="utf-8").read() if os.path.isfile(ui) else ""
+if "var STEP = 20" not in ui or "jxcv" not in ui or "W.country" not in ui or "var ALIAS" not in ui:
+    errors.append("assets/vacancies-ui.js: filters, 20 at a time, one name per country or the CV button are gone")
 # Owner's rule (30.12.2026): the shop window never says anything that makes us look unfinished or unsure.
 # Such terms live in /terms/ and /privacy/. The checkout tick box and the certificate itself (training/, claim/,
 # assets/cert.js) keep their certificate note, so those are not scanned.

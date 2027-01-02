@@ -20,7 +20,7 @@ function listFrom(jobsHtml, lang) {
     .replace(/<a href="\/#contact">[\s\S]*?<\/a>/, '<a href="' + pre(lang) + '/talent/employers/">' + WORDS[lang].emp + "</a>");
 }
 
-const FILTER = '<script>(function(){var q=document.getElementById("jobq");if(!q)return;q.addEventListener("input",function(){var v=q.value.trim().toLowerCase();document.querySelectorAll("#vacancies .jl").forEach(function(l){var n=0;l.querySelectorAll("article.job2").forEach(function(a){var on=a.textContent.toLowerCase().indexOf(v)>=0;a.style.display=on?"":"none";if(on)n++});l.style.display=n?"":"none";if(l.previousElementSibling)l.previousElementSibling.style.display=n?"":"none"})})})();</script>';
+const FILTER = '<script src="/assets/vacancies-ui.js" defer></script>';
 
 // Puts the list between the markers of the candidates page. Safe to run again.
 function fill(candidatesHtml, jobsHtml, lang) {
