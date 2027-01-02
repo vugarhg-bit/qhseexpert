@@ -41,7 +41,7 @@ def build(p, lang):
     ld = [
         {"@context": "https://schema.org", "@type": "Service", "name": c["h1"], "serviceType": p["service"], "url": me, "inLanguage": lang,
          "areaServed": [{"@type": "City", "name": "Baku"}, {"@type": "Country", "name": "Azerbaijan"}],
-         "provider": {"@type": "ProfessionalService", "name": "QHSE Expert", "url": SITE + "/", "email": "info@qhseexpert.com", "telephone": "+994506287731",
+         "provider": {"@type": "ProfessionalService", "name": "QHSE Expert", "url": SITE + "/", "email": "info@qhseexpert.com",
                       "address": {"@type": "PostalAddress", "addressLocality": "Baku", "addressCountry": "AZ"}}},
         {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in c["faq"]]},

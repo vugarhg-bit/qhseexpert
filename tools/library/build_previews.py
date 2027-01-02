@@ -41,7 +41,7 @@ def wm(w,h,code,cover=0.0,soon=False):
         c.setFillColor(HexColor('#ffffff')); c.setFont('DV',9.5); c.drawCentredString(w/2,top/2-12,f'{code} · editable file · qhseexpert.com')
     c.setFillColor(INK); c.rect(0,0,w,18,fill=1,stroke=0)
     c.setFillColor(HexColor('#ffffff')); c.setFont('DV',7.5)
-    c.drawCentredString(w/2,6,(f'{code}  |  Preview by QHSE Expert — HSE, Quality & Compliance Solutions  |  Full editable version: coming soon at qhseexpert.com' if soon else f'{code}  |  Preview by QHSE Expert — HSE, Quality & Compliance Solutions  |  Full editable version: qhseexpert.com  |  WhatsApp +994 50 628 77 31'))
+    c.drawCentredString(w/2,6,(f'{code}  |  Preview by QHSE Expert — HSE, Quality & Compliance Solutions  |  Full editable version: coming soon at qhseexpert.com' if soon else f'{code}  |  Preview by QHSE Expert — HSE, Quality & Compliance Solutions  |  Full editable version: qhseexpert.com'))
     brand_page(c,w,h)
     c.save(); b.seek(0); return PdfReader(b).pages[0]
 def endpage(w,h,title,code,shown,total,fmt,soon=False):
@@ -53,7 +53,7 @@ def endpage(w,h,title,code,shown,total,fmt,soon=False):
     lines=[title[:80],f'{code}  ·  you have seen {shown} of {total} page(s)','',
      'The full version includes:',f'  •  the complete editable {fmt} file,','  •  all sections, tables, flowcharts, registers and annexes,',
      '  •  placeholders for your company name, logo, people and sites,','  •  ready to adapt for ISO 9001 / 14001 / 45001 certification audits.','',
-     'Order a complete template kit (from $200 per standard):','  qhseexpert.com/#kits','  WhatsApp +994 50 628 77 31   ·   info@qhseexpert.com','',
+     'Order a complete template kit (from $200 per standard):','  qhseexpert.com/#kits','  info@qhseexpert.com','',
      'QHSE Expert — HSE, Quality & Compliance Solutions','Prepared by an ISO 9001 and ISO 45001 Lead Auditor with 25+ years in Quality and HSE.']
     if soon:
         lines=lines[:9]+['The full version will be available soon:','  qhseexpert.com/#kits','','QHSE Expert — HSE, Quality & Compliance Solutions']

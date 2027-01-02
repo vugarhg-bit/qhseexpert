@@ -479,7 +479,6 @@ function renderDocs() {
   const list = DOCS.filter(d => (docFilter === "all" || d.cat === docFilter) && (!docType || d.type === docType) && (!ql || [d.code, d.title, d.std, d.type, dtl(d.type), d.d[lang]].join(" ").toLowerCase().includes(ql)));
   document.getElementById("dcount").textContent = list.length + " " + u.dFound;
   document.getElementById("doclist").innerHTML = list.slice(0, docN).map(d => {
-    const wa = "https://wa.me/994506287731?text=" + encodeURIComponent(u.dMsg + " " + d.code + " " + d.title);
     const shown = d.shown ? `${esc(d.pages)} ${esc(u.dOf)} · ${esc(d.shown)} ${esc(u.dShown)}` : `${esc(d.pages)} ${esc(u.dOf)} · ${esc(u.dPart)}`;
     return `<article class="doc"><a class="dth" data-pv="${esc(d.file)}" data-t="${esc(d.title)}" data-c="${esc(d.code)}" href="${esc(d.file)}" target="_blank" rel="noopener" aria-label="${esc(u.dPrev)}: ${esc(d.title)}"><img src="${esc(d.thumb || "")}" alt="" loading="lazy" width="120" height="170"></a><div class="dbody"><div class="top"><span class="cat ${esc(d.cat)}">${esc(d.cat)}</span><span class="dty">${esc(dtl(d.type || "Form"))} · ${esc(d.fmt === "Excel" ? u.dExcel : u.dWord)}${d.lang === "AZ" ? " · AZ" : ""}</span></div><h3>${esc(d.title)}</h3><p class="dcode">${esc(d.code)} · ${esc(d.std)}</p><div class="top"><span>${shown}</span></div><div class="acts"><a class="btn dark" data-pv="${esc(d.file)}" data-t="${esc(d.title)}" data-c="${esc(d.code)}" href="${esc(d.file)}" target="_blank" rel="noopener">${esc(u.dPrev)}</a>${d.soon ? `<span class="btn ghost" aria-disabled="true" style="opacity:.65;cursor:default">${esc(u.dSoon)}</span>` : `<a class="btn ghost" href="/documents/${docPg(d)}/">${esc(u.dOrder)}</a>`}</div></div></article>`;
   }).join("");
@@ -591,7 +590,6 @@ document.getElementById("f").addEventListener("submit", e => {
   if (!n) return;
   const u = UI[lang];
   msg = `${u.hello} ${document.getElementById("fs").value}\n${u.fName}: ${n}\n${u.fComp}: ${document.getElementById("fc").value.trim()}\n${u.fE}: ${document.getElementById("fe").value.trim()}\n${document.getElementById("fm").value.trim()}`;
-  document.getElementById("wa").href = "https://wa.me/994506287731?text=" + encodeURIComponent(msg);
   document.getElementById("ml").href = "mailto:info@qhseexpert.com?subject=" + encodeURIComponent(document.getElementById("fs").value) + "&body=" + encodeURIComponent(msg);
   document.getElementById("fout").classList.add("on");
 });
