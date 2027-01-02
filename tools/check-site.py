@@ -299,6 +299,13 @@ ui = os.path.join(ROOT, "assets/vacancies-ui.js")
 ui = open(ui, encoding="utf-8").read() if os.path.isfile(ui) else ""
 if "var STEP = 20" not in ui or "jxcv" not in ui or "W.country" not in ui or "var ALIAS" not in ui:
     errors.append("assets/vacancies-ui.js: filters, 20 at a time, one name per country or the CV button are gone")
+# The private applications page stays private: noindex, not in the sitemap or the menu, no data inside the file.
+admin = os.path.join(ROOT, "talent/admin/index.html")
+admin = open(admin, encoding="utf-8").read() if os.path.isfile(admin) else ""
+if "noindex" not in admin or "/functions/v1/talent-admin" not in admin or re.search(r"innerHTML|insertAdjacentHTML|document\.write", admin):
+    errors.append("talent/admin/: must exist, stay noindex and insert data as text only")
+if "/talent/admin/" in open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read():
+    errors.append("sitemap.xml: the private page is listed")
 # Owner's rule (30.12.2026): the shop window never says anything that makes us look unfinished or unsure.
 # Such terms live in /terms/ and /privacy/. The checkout tick box and the certificate itself (training/, claim/,
 # assets/cert.js) keep their certificate note, so those are not scanned.
