@@ -64,13 +64,35 @@ function person(c) {
     button("Удалить кандидата и CV", "del", async () => { if (!confirm("Удалить " + c.name + " и файл CV? Вернуть будет нельзя.")) return; await call({ action: "delete_candidate", id: c.id }); await load(); }));
   return d;
 }
+const REPLY = { sent: "отправлен (без имён и CV)", failed: "ОШИБКА, письмо не ушло", skipped: "не отправлен: дневной лимит писем" };
+const ASK = { asked: "ждём ответа", yes: "согласен, но письмо работодателю не ушло", no: "отказался", sent: "согласен, данные переданы", failed: "письмо с вопросом не ушло", cancelled: "отменено" };
+function agent(r) {
+  const box = el("div");
+  box.append(line("Автоответ работодателю", REPLY[r.reply_state] || "нет"),
+    line("Работодатель", r.status === "verified" ? "подтверждён: " + r.verified_company : r.status === "rejected" ? "отклонён" : "не проверен"));
+  r.asked.forEach(a => {
+    const late = a.status === "asked" && Date.parse(a.expires_at) < Date.now();
+    box.append(el("div", "Согласие — " + a.name + ": " + (late ? "срок ответа истёк" : ASK[a.status] || a.status), "meta"));
+    if (a.status === "yes" && r.status === "verified") box.append(button("Отправить работодателю: " + a.name, "", async () => { await call({ action: "send", id: a.id }); await load(); }));
+  });
+  const company = el("input"); company.value = r.verified_company || r.company; company.maxLength = 160;
+  company.setAttribute("aria-label", "Название компании для письма кандидатам");
+  box.append(el("div", "Проверьте сайт компании и что письмо пришло с её домена. Название ниже увидят кандидаты.", "meta"), company,
+    button(r.status === "verified" ? "Спросить подходящих кандидатов ещё раз" : "Подтвердить и спросить кандидатов", "", async () => {
+      if (!confirm("Подтвердить «" + company.value + "» (" + r.email + ")? Кандидатам уйдут письма с вопросом о согласии, а после «да» — их CV на этот адрес.")) return;
+      const out = await call({ action: "verify", id: r.id, company: company.value });
+      await load(); say("Писем кандидатам отправлено: " + out.asked);
+    }));
+  if (r.status !== "rejected") box.append(button("Отклонить работодателя", "del", async () => { await call({ action: "reject", id: r.id }); await load(); }));
+  return box;
+}
 function request(r) {
   const d = el("div", undefined, "card");
   d.append(el("b", r.company + " — " + r.name), line("E-mail", r.email), line("Телефон", r.phone), line("Нужен", [r.job_role, r.job_title].filter(Boolean)), line("Место", [r.city, r.country].filter(Boolean)),
     line("Опыт от, лет", String(r.years)), line("Обязательные сертификаты", r.certificates), line("Будет плюсом", r.nice), line("Описание", r.notes), line("Получено", when(r.created_at)),
     el("div", "Подходящие кандидаты: " + r.matches.length));
   r.matches.forEach((m, i) => d.append(el("div", (i + 1) + ". " + m.name + " <" + m.email + "> — " + m.reasons.join("; "), "meta")));
-  if (r.matches.length) d.append(el("div", "Перед отправкой CV работодателю спросите разрешение кандидата.", "meta"));
+  d.append(agent(r));
   d.append(button("Удалить запрос", "del", async () => { if (!confirm("Удалить запрос " + r.company + "? Вернуть будет нельзя.")) return; await call({ action: "delete_request", id: r.id }); await load(); }));
   return d;
 }

@@ -306,6 +306,27 @@ if "noindex" not in admin or "/functions/v1/talent-admin" not in admin or re.sea
     errors.append("talent/admin/: must exist, stay noindex and insert data as text only")
 if "/talent/admin/" in open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read():
     errors.append("sitemap.xml: the private page is listed")
+# 02.01.2027: the matching agent. The consent page must not be tracked or indexed and answers only on a click;
+# the privacy policy and the candidate pages must say that a profile without name or CV goes out automatically.
+consent = os.path.join(ROOT, "talent/consent/index.html")
+consent = open(consent, encoding="utf-8").read() if os.path.isfile(consent) else ""
+if "noindex" not in consent or "no-referrer" not in consent or "/functions/v1/talent-consent" not in consent or "location.hash" not in consent:
+    errors.append("talent/consent/: must exist, stay noindex, keep the secret after # and call talent-consent")
+if re.search(r"goatcounter|track\.js|innerHTML|insertAdjacentHTML|document\.write|location\.search", consent):
+    errors.append("talent/consent/: no visit counter, no secret in the query, text only as text")
+if "/talent/consent/" in open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read():
+    errors.append("sitemap.xml: the consent page is listed")
+if '"verify"' not in admin and "action: \"verify\"" not in admin:
+    errors.append("talent/admin/: the employer can no longer be confirmed")
+for lang, pre, said, short in (("en", "", "short profiles without name, contacts or CV", "without your name, contacts or CV"),
+                              ("ru", "ru/", "краткими профилями без имени, контактов и CV", "без имени, контактов и CV"),
+                              ("az", "az/", "CV olmayan qısa profillərlə", "CV olmayan qısa profil")):
+    article = re.search(r'<article lang="' + lang + r'".*?</article>', privacy, re.S)
+    if not article or said not in article.group(0):
+        errors.append(f"privacy/index.html ({lang}): does not say what an employer gets automatically")
+    p = os.path.join(ROOT, pre + "talent/candidates/index.html")
+    if short not in (open(p, encoding="utf-8").read() if os.path.isfile(p) else ""):
+        errors.append(f"{pre}talent/candidates/: 'Who sees my CV' does not mention the short profile")
 # Owner's rule (30.12.2026): the shop window never says anything that makes us look unfinished or unsure.
 # Such terms live in /terms/ and /privacy/. The checkout tick box and the certificate itself (training/, claim/,
 # assets/cert.js) keep their certificate note, so those are not scanned.
