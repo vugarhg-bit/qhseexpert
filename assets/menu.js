@@ -59,3 +59,25 @@
     if (e.key === "Escape") { shut(); if (document.activeElement && m.contains(document.activeElement)) document.activeElement.blur(); }
   });
 })();
+
+// Owner's cabinet button: only in a browser where the platform administrator has opened /talent/admin/.
+// The page itself is protected by the sign-in; this only saves typing its address.
+(function () {
+  var KEY = "qhseOwner", URL_ = "/talent/admin/";
+  if (location.pathname === URL_) {
+    var data = document.getElementById("data"), out = document.getElementById("logout");
+    if (!data || !out) return;
+    var remember = function () { if (!data.hidden) localStorage.setItem(KEY, "1"); };
+    new MutationObserver(remember).observe(data, { attributes: true, attributeFilter: ["hidden"] });
+    remember();
+    out.addEventListener("click", function () { localStorage.removeItem(KEY); });
+    return;
+  }
+  if (localStorage.getItem(KEY) !== "1") return;
+  var a = document.createElement("a");
+  a.id = "qowner";
+  a.href = URL_;
+  a.textContent = "\u041a\u0430\u0431\u0438\u043d\u0435\u0442 \u0432\u043b\u0430\u0434\u0435\u043b\u044c\u0446\u0430";
+  a.style.cssText = "position:fixed;left:12px;bottom:12px;z-index:2147483000;padding:9px 14px;border-radius:12px;background:#0B0C0E;color:#fff;font:700 13px/1.2 Manrope,Arial,sans-serif;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3)";
+  document.body.appendChild(a);
+})();
