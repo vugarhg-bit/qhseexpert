@@ -276,7 +276,7 @@ for d, ds, fs in os.walk(ROOT):
         if not name.endswith(".html"): continue
         rel = os.path.relpath(os.path.join(d, name), ROOT).replace(os.sep, "/")
         text = open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read()
-        if 'class="job2"' in text and not re.match(r"(az/|ru/)?talent/candidates/index\.html$", rel):
+        if 'class="job2"' in text and not re.match(r"(az/|ru/)?talent/candidates/([a-z-]+/)?index\.html$", rel):
             errors.append(f"{rel}: vacancies are listed outside For Candidates")
         menu = re.search(r"<!--qmenu-->(.*?)<!--/qmenu-->", text, re.S)
         if menu and re.search(r'href="[^"]*(#jobs|/jobs/)"', menu[1]): errors.append(f"{rel}: the menu still leads to the old vacancies address")
@@ -295,6 +295,39 @@ for pre in ("", "az/", "ru/"):
         errors.append(f"{pre}talent/candidates/: the CV field is hidden below the optional details")
     elif "<details" not in form:
         errors.append(f"{pre}talent/candidates/: the candidate form is long again (optional fields not folded)")
+# 02.01.2027: country pages "HSE jobs in ..." are part of For Candidates and must match its list (never stale).
+COUNTRY_PAGES = {"azerbaijan": "Azerbaijan", "united-arab-emirates": "United Arab Emirates", "saudi-arabia": "Saudi Arabia", "qatar": "Qatar",
+                 "kazakhstan": "Kazakhstan", "kuwait": "Kuwait", "oman": "Oman", "united-kingdom": "United Kingdom"}
+COUNTRY_ALIAS = {"uae": "United Arab Emirates", "u.a.e.": "United Arab Emirates", "ksa": "Saudi Arabia", "uk": "United Kingdom", "u.k.": "United Kingdom"}
+def job_cards(html):
+    return re.findall(r'<article class="job2">.*?</article>', html, re.S)
+def job_country(card):
+    where = re.search(r'<p class="jco">.*?<span>([^<]*)</span>', card, re.S)
+    name = where[1].split(",")[-1].strip() if where else ""
+    return COUNTRY_ALIAS.get(name.lower(), name)
+site_map = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()
+for pre in ("", "az/", "ru/"):
+    main_page = open(os.path.join(ROOT, pre + "talent/candidates/index.html"), encoding="utf-8").read()
+    inside = re.search(r"<!--vacancies-->(.*?)<!--/vacancies-->", main_page, re.S)
+    cards = job_cards(inside[1]) if inside else []
+    for slug, country in COUNTRY_PAGES.items():
+        url = f"{pre}talent/candidates/{slug}/"
+        if f'href="/{url}"' not in main_page: errors.append(f"{pre}talent/candidates/: no link to {url}")
+        if f"https://qhseexpert.com/{url}<" not in site_map: errors.append(f"sitemap.xml: {url} is missing")
+        p = os.path.join(ROOT, url, "index.html")
+        if not os.path.isfile(p):
+            errors.append(f"{url}: the country page is missing"); continue
+        page = open(p, encoding="utf-8").read()
+        if job_cards(page) != [c for c in cards if job_country(c) == country]:
+            errors.append(f"{url}: does not match the vacancy list (run node tools/build-pages.js and commit talent/)")
+        if f'<link rel="canonical" href="https://qhseexpert.com/{url}">' not in page: errors.append(f"{url}: wrong canonical address")
+        if f'href="/{pre}talent/candidates/#register"' not in page or "talent-apply" in page: errors.append(f"{url}: must send CVs to the form on For Candidates")
+        if job_cards(page) and 'id="jbModal"' not in page: errors.append(f"{url}: the Apply button does nothing")
+if 'require("./countries.js").countries(' not in open(os.path.join(ROOT, "tools/build-pages.js"), encoding="utf-8").read():
+    errors.append("tools/build-pages.js: the country pages would not be rebuilt")
+owner_page = open(os.path.join(ROOT, "talent/admin/index.html"), encoding="utf-8").read()
+if 'id="li-post"' not in owner_page or "/assets/linkedin-post.js" not in owner_page or not os.path.isfile(os.path.join(ROOT, "assets/linkedin-post.js")):
+    errors.append("talent/admin/: the weekly LinkedIn text is gone")
 ui = os.path.join(ROOT, "assets/vacancies-ui.js")
 ui = open(ui, encoding="utf-8").read() if os.path.isfile(ui) else ""
 if "var STEP = 20" not in ui or "jxcv" not in ui or "W.country" not in ui or "var ALIAS" not in ui:

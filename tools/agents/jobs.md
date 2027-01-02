@@ -12,7 +12,7 @@ GitHub repo vugarhg-bit/qhseexpert (branch main, GitHub Pages). Call add_repo (o
 - tools/build-pages.js creates /jobs/ (plus /az/jobs/ and /ru/jobs/) listing pages with title/description and links to the originals, in the sitemap.
 
 ## Where vacancies are shown (owner, 2027-01-02)
-Only inside "For Candidates": /talent/candidates/ (and /az/, /ru/). /jobs/ and /#jobs redirect there. Keep editing the JOBS data as before; `node tools/build-pages.js` moves the list there, so commit the changed talent/candidates pages too.
+Only inside "For Candidates": /talent/candidates/ (and /az/, /ru/). /jobs/ and /#jobs redirect there. Keep editing the JOBS data as before; `node tools/build-pages.js` moves the list there, so commit the changed talent/candidates pages too, including the country pages in its folders (`git add talent sitemap.xml urls.txt`).
 
 ## Every run (once a day)
 1. Read memory: artifact database slug 691fa011-e1a4-4180-ba7b-c08913c32177, document jobs/site (db_get/db_write with ifVersion; create if missing): {seen:[ids/urls], removed:[...], lastRun, lessons:[]}.

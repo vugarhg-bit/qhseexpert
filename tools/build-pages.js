@@ -267,6 +267,7 @@ const KM = {
 }
 // vacancies live inside "For Candidates"; the old /jobs/ addresses redirect there
 require("./vacancies.js").move({ read: p => fs.existsSync(path.join(ROOT, p)) ? fs.readFileSync(path.join(ROOT, p), "utf8") : "", write: (p, s) => fs.writeFileSync(path.join(ROOT, p), s) });
+require("./countries.js").countries({ read: p => fs.readFileSync(path.join(ROOT, p), "utf8"), write: (p, s) => { fs.mkdirSync(path.dirname(path.join(ROOT, p)), { recursive: true }); fs.writeFileSync(path.join(ROOT, p), s); } });
 // sitemap
 const today = new Date().toISOString().slice(0, 10);
 const seo = require("./build-seo.js")();
@@ -328,6 +329,7 @@ for (const r of ["/ai/", "/terms/", "/terms/training/", "/privacy/", "/win-tende
 for (const r of ["/career/", "/ru/career/", "/az/career/"]) urls.push({ loc: SITE + r });
 for (const r of ["/products/", "/ru/products/", "/az/products/"]) urls.push({ loc: SITE + r });
 for (const r of ["/talent/", "/ru/talent/", "/az/talent/", "/talent/candidates/", "/ru/talent/candidates/", "/az/talent/candidates/", "/talent/employers/", "/ru/talent/employers/", "/az/talent/employers/"]) urls.push({ loc: SITE + r });
+for (const r of require("./countries.js").countryUrls) urls.push({ loc: SITE + r });
 // pages created after the sitemap list was assembled (tenders, experience)
 for (const u of urls) if (!all.some(a => a.loc === u.loc)) all.push(u);
 for (const r of ["/iso-audit-readiness-checklist/", "/ru/iso-audit-readiness-checklist/"]) if (!all.some(a => a.loc === SITE + r)) all.push({ loc: SITE + r });
