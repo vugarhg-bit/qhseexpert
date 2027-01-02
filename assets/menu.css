@@ -55,4 +55,32 @@ html{scroll-padding-top:76px}
 #qmenu .qm-ai{order:8;width:100%;justify-content:center;border-radius:13px;white-space:normal;text-align:center}
 #qmenu .qm-ai small{position:static;transform:none;width:auto;opacity:.9;visibility:visible;background:none;color:#fff;box-shadow:none;padding:0;font-size:12px;font-weight:400}
 }
+/* Fit: menu.js adds f1, f2, f3 one by one until the row fits, whatever the length of the names or the language. */
+@media(min-width:1101px){
+#qmenu .qm-r{max-width:1440px}
+#qmenu.f1 .qm-logo{font-size:0;gap:0}
+#qmenu.f1 .qm-r{gap:6px;padding-left:10px;padding-right:10px}
+#qmenu.f1 ul{gap:0}
+#qmenu.f1 .qm-t{padding:10px 6px;font-size:13.5px}
+#qmenu.f1 .qm-cta{padding:10px 12px}
+#qmenu.f2 .qm-t{padding:10px 4px;font-size:12.5px}
+#qmenu.f2 .qm-t::after{margin-left:4px}
+#qmenu.f2 .qm-ai{padding:8px 10px}
+#qmenu.f2 .qm-ai b{font-size:12px}
+#qmenu.f2 .qm-cta{padding:9px 10px;font-size:12.5px}
+#qmenu.f2 .lang a,#qmenu.f2 .lang button{padding:8px 6px}
+}
+#qmenu.f3 .qm-r{flex-wrap:wrap;gap:10px;padding:9px 14px}
+#qmenu.f3 ul,#qmenu.f3 .qm-cta{display:none}
+#qmenu.f3 .qm-logo{font-size:17px;gap:10px}
+#qmenu.f3 .lang{margin-left:auto}
+#qmenu.f3 .qm-bg{display:block}
+#qmenu.f3.m ul{display:block;order:9;width:100%;max-height:calc(100vh - 150px);overflow:auto}
+#qmenu.f3.m .qm-cta{display:block;order:10;width:100%;text-align:center;padding:13px}
+#qmenu.f3 .qm-t{width:100%;text-align:left;min-height:46px;font-size:15px}
+#qmenu.f3 .qm-d,#qmenu.f3 li:hover .qm-d,#qmenu.f3 li:focus-within .qm-d{display:none;position:static;width:auto;padding:4px 0}
+#qmenu.f3 li.o .qm-d{display:block}
+#qmenu.f3 .qm-d>div{max-height:none}
+#qmenu.f3 .qm-ai{order:8;width:100%;justify-content:center;border-radius:13px;white-space:normal;text-align:center}
+#qmenu.f3 .qm-ai small{position:static;transform:none;width:auto;opacity:.9;visibility:visible;background:none;color:#fff;box-shadow:none;padding:0;font-size:12px;font-weight:400}
 @media print{#qmenu{display:none}}

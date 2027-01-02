@@ -235,6 +235,56 @@ for lang in ["en", "ru", "az"]:
     article = re.search(r'<article lang="' + lang + r'".*?</article>', privacy, re.S)
     if not article or 'href="/win-tender/"' not in article.group(0) or "Resend" not in article.group(0):
         errors.append(f"privacy/index.html ({lang}): no paragraph about tender files and the mail provider")
+# 02.01.2027: QHSE Jobs & Talent takes CVs. The consent, the privacy text and the "no age, gender, photo or
+# nationality" rule must stay on the form pages, and the menu of every home page must lead there.
+has_jobs = re.search(r"\bJOBS\s*=\s*\[\s*\{", open(os.path.join(ROOT, "assets/home.js"), encoding="utf-8").read())
+for lang, pre in (("en", ""), ("az", "az/"), ("ru", "ru/")):
+    for kind in ("candidates", "employers"):
+        p = os.path.join(ROOT, pre + f"talent/{kind}/index.html")
+        page = open(p, encoding="utf-8").read() if os.path.isfile(p) else ""
+        forms = re.findall(r"<form\b.*?</form>", page, re.S)
+        want = "candidate" if kind == "candidates" else "employer"
+        if len(forms) != 1 or f'name="kind" value="{want}"' not in forms[0]: errors.append(f"{pre}talent/{kind}/: needs its own {want} form")
+        for form in forms:
+            if not re.search(r'name="consent" value="yes" required', form) or 'href="/privacy/"' not in form:
+                errors.append(f"{pre}talent/{kind}/: a form without required consent and privacy link")
+            if re.search(r'name="(age|birth\w*|dob|gender|sex|photo|nationality)"', form, re.I):
+                errors.append(f"{pre}talent/{kind}/: a form asks for age, gender, photo or nationality")
+        if "/functions/v1/talent-apply" not in page: errors.append(f"{pre}talent/{kind}/: the form is not connected")
+        home = open(os.path.join(ROOT, pre + "index.html"), encoding="utf-8").read()
+        menu = re.search(r"<!--qmenu-->(.*?)<!--/qmenu-->", home, re.S)
+        if not menu or f'href="/{pre}talent/{kind}/"' not in menu[1]: errors.append(f"{pre}index.html: main menu has no link to talent/{kind}/")
+    article = re.search(r'<article lang="' + lang + r'".*?</article>', privacy, re.S)
+    if not article or 'href="/talent/"' not in article.group(0) or "24" not in article.group(0):
+        errors.append(f"privacy/index.html ({lang}): no paragraph about CVs and how long they are kept")
+    # Owner's rule (02.01.2027): vacancies are inside "For Candidates" and nowhere else; old addresses redirect.
+    p = os.path.join(ROOT, pre + "talent/candidates/index.html")
+    page = open(p, encoding="utf-8").read() if os.path.isfile(p) else ""
+    inside = re.search(r"<!--vacancies-->(.*?)<!--/vacancies-->", page, re.S)
+    if not inside or 'id="vacancies"' not in inside[1]: errors.append(f"{pre}talent/candidates/: no vacancies section")
+    elif has_jobs and 'class="job2"' not in inside[1]: errors.append(f"{pre}talent/candidates/: the vacancies are missing")
+    old = os.path.join(ROOT, pre + "jobs/index.html")
+    if os.path.isfile(old):
+        text = open(old, encoding="utf-8").read()
+        if 'http-equiv="refresh"' not in text or f"url=/{pre}talent/candidates/#vacancies" not in text:
+            errors.append(f"{pre}jobs/: must only redirect to For Candidates")
+    else:
+        errors.append(f"{pre}jobs/: the old address is broken (it must redirect to For Candidates)")
+for d, ds, fs in os.walk(ROOT):
+    ds[:] = [x for x in ds if x not in {".git", "tools", "private", "node_modules"}]
+    for name in fs:
+        if not name.endswith(".html"): continue
+        rel = os.path.relpath(os.path.join(d, name), ROOT).replace(os.sep, "/")
+        text = open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read()
+        if 'class="job2"' in text and not re.match(r"(az/|ru/)?talent/candidates/index\.html$", rel):
+            errors.append(f"{rel}: vacancies are listed outside For Candidates")
+        menu = re.search(r"<!--qmenu-->(.*?)<!--/qmenu-->", text, re.S)
+        if menu and re.search(r'href="[^"]*(#jobs|/jobs/)"', menu[1]): errors.append(f"{rel}: the menu still leads to the old vacancies address")
+banners = open(os.path.join(ROOT, "assets/promo-banners.js"), encoding="utf-8").read()
+if '"/jobs/' in banners or "'/jobs/" in banners or "/talent/candidates/" not in banners:
+    errors.append("assets/promo-banners.js: the home banners do not read vacancies from For Candidates")
+if 'require("./vacancies.js").move(' not in open(os.path.join(ROOT, "tools/build-pages.js"), encoding="utf-8").read():
+    errors.append("tools/build-pages.js: a new build would put vacancies back at /jobs/")
 # Owner's rule (30.12.2026): the shop window never says anything that makes us look unfinished or unsure.
 # Such terms live in /terms/ and /privacy/. The checkout tick box and the certificate itself (training/, claim/,
 # assets/cert.js) keep their certificate note, so those are not scanned.
@@ -248,6 +298,9 @@ WEAK = re.compile("|".join([
     r"check that it fits", r"does not replace them", r"responsible document draft",
 ]), re.I)
 SHOP_SKIP = {".git", "tools", "private", "node_modules", "terms", "privacy", "training", "claim", "jobs", "tests", "assets", "documents", "guides"}
+def own_text(t):
+    return re.sub(r"<!--vacancies-->.*?<!--/vacancies-->", " ", t, flags=re.S)
+
 shop = ["assets/home.js", "assets/home-az.js", "assets/home-ru.js"]
 for d, ds, fs in os.walk(ROOT):
     ds[:] = [x for x in ds if x not in SHOP_SKIP]
@@ -258,7 +311,7 @@ for d, ds, fs in os.walk(ROOT):
 for rel in shop:
     if rel.endswith("/doc-guard.js"):  # it lists the wording it strips from documents
         continue
-    text = open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read()
+    text = own_text(open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read())
     for m in WEAK.finditer(text):
         errors.append(f"{rel}: self-damaging wording: {text[max(0, m.start() - 40):m.end() + 40]!r}")
 # Owner's rule (01.01.2027): nothing on the site may be out of date. The text written into a home page
@@ -309,7 +362,7 @@ for d, dirs, files in os.walk(ROOT):
         rel = os.path.relpath(os.path.join(d, name), ROOT).replace(os.sep, "/")
         if not (name.endswith(".html") or re.match(r"assets/home(-\w\w)?\.js$", rel)):
             continue
-        text = open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read()
+        text = own_text(open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read())
         text = re.sub(r'\bdSoon:"[^"]*"', "", text)
         for m in SOON.finditer(text):
             errors.append(f"{rel}: says 'soon' about something: {text[max(0, m.start() - 60):m.end() + 20]!r}")
@@ -326,7 +379,7 @@ for d, dirs, files in os.walk(ROOT):
         rel = os.path.relpath(os.path.join(d, name), ROOT).replace(os.sep, "/")
         if not (name.endswith(".html") or re.match(r"assets/home(-\w\w)?\.js$", rel)):
             continue
-        text = open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read()
+        text = own_text(open(os.path.join(ROOT, rel), encoding="utf-8", errors="ignore").read())
         for m in MACHINE.finditer(re.sub(r"/\*.*?\*/|<style\b.*?</style>", " ", text, flags=re.S)):
             errors.append(f"{rel}: library / count wording: {text[max(0, m.start() - 40):m.end() + 40]!r}")
         if 'href="/method-statements' in text:

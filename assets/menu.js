@@ -11,6 +11,18 @@
     new MutationObserver(say).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
     say();
   }
+  // qm-fit: nothing may be cut off on the right (02.01.2027: a new menu group pushed "Client portal" off screen).
+  var row = m.querySelector(".qm-r");
+  function fit() {
+    m.classList.remove("f1", "f2", "f3");
+    if (window.innerWidth <= 1100) return;
+    ["f1", "f2", "f3"].forEach(function (c) { if (row.scrollWidth > row.clientWidth + 1) m.classList.add(c); });
+  }
+  window.addEventListener("resize", fit);
+  new MutationObserver(fit).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
+  if (document.fonts) document.fonts.ready.then(fit);
+  window.addEventListener("load", fit);
+  fit();
   var burger = m.querySelector(".qm-bg"), items = m.querySelectorAll("li");
   function close(except) {
     items.forEach(function (li) {

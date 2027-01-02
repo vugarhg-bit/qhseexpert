@@ -11,6 +11,9 @@ GitHub repo vugarhg-bit/qhseexpert (branch main, GitHub Pages). Call add_repo (o
 - Rendering: filters (region, type, category), a search box, newest first, "Updated: <date time Baku>" line, each card with title, company, location, type, short summary and a button "Apply on the original site" (new tab, rel="noopener nofollow"). A short line inviting employers to contact QHSE Expert for HSE recruitment support (link #contact). Do NOT add JobPosting structured data.
 - tools/build-pages.js creates /jobs/ (plus /az/jobs/ and /ru/jobs/) listing pages with title/description and links to the originals, in the sitemap.
 
+## Where vacancies are shown (owner, 2027-01-02)
+Only inside "For Candidates": /talent/candidates/ (and /az/, /ru/). /jobs/ and /#jobs redirect there. Keep editing the JOBS data as before; `node tools/build-pages.js` moves the list there, so commit the changed talent/candidates pages too.
+
 ## Every run (once a day)
 1. Read memory: artifact database slug 691fa011-e1a4-4180-ba7b-c08913c32177, document jobs/site (db_get/db_write with ifVersion; create if missing): {seen:[ids/urls], removed:[...], lastRun, lessons:[]}.
 2. SEARCH (WebSearch mode "extended" for freshness, WebFetch to verify each posting is open): HSE / QHSE / Safety / QA-QC / Environmental / ISO auditor roles. Sources: LinkedIn Jobs, Indeed, Bayt, GulfTalent, NaukriGulf, Rigzone, Energy Jobline, OilandGasJobSearch, jobsearch.az, boss.az, hh.az, company career pages (SOCAR, BP, TotalEnergies, Equinor, ADNOC, Aramco, QatarEnergy, Petrofac, Saipem, McDermott, Wood, KBR, Worley, Bureau Veritas, DNV, SGS, TÜV, LRQA). Priority regions: Azerbaijan and Caspian, GCC, Europe/UK, Central Asia, remote.

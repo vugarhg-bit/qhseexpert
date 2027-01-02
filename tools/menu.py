@@ -19,6 +19,11 @@ GROUPS = [
         ("🏆", ("Win the Tender", "Tender paketi", "Тендерный пакет"), ("Gap check of your bid", "Tender sənədlərinin yoxlanması", "Проверка тендерных документов"), "/win-tender/"),
         ("🎯", ("Career Hub", "Karyera", "Карьера HSE"), ("Interview packs and books", "Müsahibə və kitablar", "Собеседования и книги"), "/career/"),
     ]),
+    (("Jobs & Talent", "İş və kadrlar", "Работа и кадры"), [
+        ("🧑‍💼", ("For candidates", "Namizədlər üçün", "Кандидатам"), ("Vacancies and CV", "Vakansiyalar və CV", "Вакансии и CV"), "/talent/candidates/"),
+        ("🏢", ("For employers", "İşəgötürənlər üçün", "Компаниям и HR"), ("Find QHSE staff", "QHSE kadrı tapın", "Найти сотрудника QHSE"), "/talent/employers/"),
+        ("💼", ("HSE jobs", "HSE vakansiyaları", "Вакансии HSE"), ("Latest openings", "Yeni elanlar", "Свежие объявления"), "/talent/candidates/#vacancies"),
+    ]),
     (("Training", "Təlim", "Обучение"), [
         ("🎓", ("Online courses", "Onlayn kurslar", "Онлайн-курсы"), ("Exam and certificate", "İmtahan və sertifikat", "Экзамен и сертификат"), "#training"),
         ("🆓", ("Free HSE courses", "Pulsuz kurslar", "Бесплатные курсы"), ("Start without paying", "Ödənişsiz başlayın", "Начать без оплаты"), "/free-hse-courses/"),
@@ -33,7 +38,6 @@ GROUPS = [
     ]),
     (("Resources", "Faydalı", "Полезное"), [
         ("📚", ("Guides", "Bələdçilər", "Руководства"), ("Practical articles", "Praktik məqalələr", "Практические статьи"), "/guides/"),
-        ("💼", ("HSE jobs", "HSE vakansiyaları", "Вакансии HSE"), ("Latest openings", "Yeni elanlar", "Свежие объявления"), "#jobs"),
     ]),
     (("Company", "Şirkət", "Компания"), [
         ("🛠️", ("Services", "Xidmətlər", "Услуги"), ("Consulting and inspection", "Konsaltinq və inspeksiya", "Консалтинг и инспекции"), "/services/"),
@@ -53,7 +57,7 @@ PORTAL = ("Client portal", "Müştəri kabineti", "Кабинет клиента
 ORDER = ["trainbanner", "jobsbanner", "digital", "aidocs", "kits", "training", "team-training", "safetoon", "platform", "services", "kpi", "library", "jobs", "about", "how", "stats", "contact"]
 HOMES = ("index.html", "az/index.html", "ru/index.html")
 BLOCK = re.compile(r"<!--qmenu-->.*?<!--/qmenu-->", re.S)
-HEAD = '<link rel="stylesheet" href="/assets/menu.css?v=2" id="qmenu-css"><script src="/assets/menu.js?v=1" defer></script>'
+HEAD = '<link rel="stylesheet" href="/assets/menu.css?v=3" id="qmenu-css"><script src="/assets/menu.js?v=2" defer></script>'
 
 
 def lang_of(rel):
@@ -85,7 +89,8 @@ def href(target, lang, home):
         return target if home else f"{pre}/{target}"
     if target.startswith("http"):
         return target
-    if pre and (ROOT / (pre + target + "index.html").lstrip("/")).is_file():
+    page, _, block = target.partition("#")
+    if pre and (ROOT / (pre + page + "index.html").lstrip("/")).is_file():
         return pre + target
     return target
 
@@ -173,7 +178,8 @@ def apply(rel, s):
         s = re.sub(r"<header\b[^>]*>.*?</header>", clean_header, s, count=1, flags=re.S)
         s = re.sub(r"<body\b[^>]*>", lambda m: m.group(0) + menu, s, count=1)
     s = re.sub(r'<style id="qnav-css">.*?</style>', "", s, flags=re.S)
-    s = re.sub(r"/assets/menu\.css\?v=\d+", "/assets/menu.css?v=2", s)
+    s = re.sub(r"/assets/menu\.css\?v=\d+", "/assets/menu.css?v=3", s)
+    s = re.sub(r"/assets/menu\.js\?v=\d+", "/assets/menu.js?v=2", s)
     if 'id="qmenu-css"' not in s:
         s = s.replace("</head>", HEAD + "</head>", 1)
     return reorder(s) if rel in HOMES else s
@@ -211,8 +217,9 @@ def check():
                 if t.startswith("#"):
                     if t[1:] not in ids[lang]: errors.append(f"menu {lang}: the home page has no block {t}")
                 elif t.startswith("/"):
-                    u = href(t, lang, False).lstrip("/")
+                    u, _, block = href(t, lang, False).lstrip("/").partition("#")
                     if not (ROOT / u / "index.html").is_file(): errors.append(f"menu {lang}: broken link {u}")
+                    elif block and f'id="{block}"' not in read(ROOT / u / "index.html"): errors.append(f"menu {lang}: {u} has no block #{block}")
     for name in ("home.js", "home-az.js", "home-ru.js"):
         js = read(ROOT / "assets" / name)
         if 'target.closest("[data-pg]")' not in js or "target.scrollIntoView()" not in js:
@@ -227,6 +234,8 @@ def check():
                     errors.append(f"{h}: menu target {t} belongs to no view")
     for name in ("assets/menu.css", "assets/menu.js"):
         if not (ROOT / name).is_file(): errors.append(f"missing {name}")
+    if "qm-fit" not in read(ROOT / "assets/menu.js") or "#qmenu.f3 " not in read(ROOT / "assets/menu.css"):
+        errors.append("assets/menu: the menu no longer adapts to its width")
     # The product name was once lost together with the old page header. Same requirement as site-check.yml.
     landing = read(ROOT / "ai/index.html")
     for text in ("QHSEExpert AI", "/ai/app/", "Risk Assessment / JSA"):

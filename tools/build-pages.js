@@ -265,6 +265,8 @@ const KM = {
       body: `<div class="dp"><style>${DCSS}</style><section class="dp-hero"><span class="dp-pill">${esc(kp)}</span><h1>${esc(title)}</h1><p>${t.by}</p><div class="dp-act">${kitBuy(k) ? `<a class="dp-b" href="${kitBuy(k)}" rel="noopener">${/Integrated/.test(k.name) ? KITFULL[lang] : KITBUYT[lang]}</a>${/Integrated/.test(k.name) ? `<a class="dp-b lt" href="${KIT_BUY.bundle}" rel="noopener">${KITBUNDLE[lang]}</a>` : ""}` : ""}<a class="dp-b dk" href="${WA}?subject=${encodeURIComponent("QHSE Expert: " + k.name + " kit")}">${t.order}</a></div></section><ul class="dp-checks">${li.map(x => `<li>${esc(x)}</li>`).join("")}</ul>${(() => { const cats = /^ISO 9001/.test(k.name) ? ["QMS"] : /^ISO 45001/.test(k.name) ? ["HSE"] : /QAQC/.test(k.name) ? ["QAQC"] : ["QMS", "HSE", "QAQC"]; const per = cats.length > 1 ? 3 : 9; const ds = cats.flatMap(c => DOCS.filter(d => d.cat === c).sort((a, b) => b.pages - a.pages).slice(0, per)); return ds.length ? `<h2 class="dp-h">${{ en: "Sample documents from this kit", ru: "Примеры документов из комплекта", az: "Dəstdən nümunə sənədlər" }[lang]}</h2><div class="dp-docs">${ds.map(d => `<div class="dp-doc"><span class="dp-code">${esc(d.code)}</span><b>${esc(d.title)}</b><span class="dp-m">${esc(d.std)} \u00b7 ${d.pages} ${dpx0.pages}</span></div>`).join("")}</div>` : ""; })()}${extra.html}</div>` });
   }
 }
+// vacancies live inside "For Candidates"; the old /jobs/ addresses redirect there
+require("./vacancies.js").move({ read: p => fs.existsSync(path.join(ROOT, p)) ? fs.readFileSync(path.join(ROOT, p), "utf8") : "", write: (p, s) => fs.writeFileSync(path.join(ROOT, p), s) });
 // sitemap
 const today = new Date().toISOString().slice(0, 10);
 const seo = require("./build-seo.js")();
@@ -325,11 +327,12 @@ if (fs.existsSync(path.join(ROOT, "training"))) for (const d of fs.readdirSync(p
 for (const r of ["/ai/", "/terms/", "/terms/training/", "/privacy/", "/win-tender/"]) urls.push({ loc: SITE + r });
 for (const r of ["/career/", "/ru/career/", "/az/career/"]) urls.push({ loc: SITE + r });
 for (const r of ["/products/", "/ru/products/", "/az/products/"]) urls.push({ loc: SITE + r });
+for (const r of ["/talent/", "/ru/talent/", "/az/talent/", "/talent/candidates/", "/ru/talent/candidates/", "/az/talent/candidates/", "/talent/employers/", "/ru/talent/employers/", "/az/talent/employers/"]) urls.push({ loc: SITE + r });
 // pages created after the sitemap list was assembled (tenders, experience)
 for (const u of urls) if (!all.some(a => a.loc === u.loc)) all.push(u);
 for (const r of ["/iso-audit-readiness-checklist/", "/ru/iso-audit-readiness-checklist/"]) if (!all.some(a => a.loc === SITE + r)) all.push({ loc: SITE + r });
 // pages that were merged or removed must not stay in the sitemap
-const GONE = /^https:\/\/qhseexpert\.com(\/az|\/ru)?\/(documents(\/.*)?|tenders\/|experience\/|hse-consultancy-baku\/|iso-consultant-azerbaijan\/|hse-inspection-baku\/|qaqc-inspection-baku\/|inspection\/|hse-staffing-azerbaijan\/|method-statements\/.*)$/;
+const GONE = /^https:\/\/qhseexpert\.com(\/az|\/ru)?\/(jobs\/|documents(\/.*)?|tenders\/|experience\/|hse-consultancy-baku\/|iso-consultant-azerbaijan\/|hse-inspection-baku\/|qaqc-inspection-baku\/|inspection\/|hse-staffing-azerbaijan\/|method-statements\/.*)$/;
 for (let i = all.length - 1; i >= 0; i--) if (GONE.test(all[i].loc)) all.splice(i, 1);
 // hand-edited pages: the date of the last real change
 const EDITED = { "": "2026-12-24", "az/": "2026-12-24", "ru/": "2026-12-24" };

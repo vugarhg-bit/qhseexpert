@@ -1,3 +1,5 @@
+/* vacancies-moved: old links to /#jobs go to "For Candidates". */
+(function(){function go(){if(location.hash==="#jobs"){var l=document.documentElement.lang;location.replace((l==="az"||l==="ru"?"/"+l:"")+"/talent/candidates/#vacancies")}}addEventListener("hashchange",go);go()})();
 {
 /* ===== CONTENT: the site agent edits the arrays below. Every text has en / az / ru. ===== */
 const UI = {

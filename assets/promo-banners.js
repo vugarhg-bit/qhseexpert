@@ -47,7 +47,7 @@
     track.style.animationDuration = Math.max(30, Math.round(track.scrollWidth / 2 / (speed || 70))) + "s";
   }
   function jobLink(j, i, copy, inner, cls) {
-    return '<a href="' + esc(j.url || pre() + "/jobs/") + '" data-job="' + i + '" target="_blank" rel="noopener nofollow" class="' + cls + (copy ? ' pb-copy" aria-hidden="true" tabindex="-1' : "") + '">' + inner + "</a>";
+    return '<a href="' + esc(j.url || pre() + "/talent/candidates/#vacancies") + '" data-job="' + i + '" target="_blank" rel="noopener nofollow" class="' + cls + (copy ? ' pb-copy" aria-hidden="true" tabindex="-1' : "") + '">' + inner + "</a>";
   }
   function jobLine(copy) { return jobs.slice(0, 30).map(function (j, i) { return jobLink(j, i, copy, esc(j.t + " — " + j.where), "pb-item"); }).join(""); }
 
@@ -106,7 +106,7 @@
     jobsRoot.innerHTML =
       '<div class="pb-card pb-jobs"><div class="pb-main">' +
       head(t, '<p class="pb-count"' + (jobs.length ? "" : " hidden") + '><strong>' + (counted || still ? jobs.length : 0) + "</strong><span>" + x.big + "<br>" + t.c2 + "</span></p>" + '<p class="pb-p">' + t.p + "</p>") +
-      '<div class="pb-act"><a class="pb-cta" href="' + p + '/jobs/">' + t.cta + ' <span>→</span></a><a class="pb-alt" href="' + p + '/career/">' + t.car + "</a></div></div>" +
+      '<div class="pb-act"><a class="pb-cta" href="' + p + '/talent/candidates/#vacancies">' + t.cta + ' <span>→</span></a><a class="pb-alt" href="' + p + '/career/">' + t.car + "</a></div></div>" +
       '<div class="pb-wall"><div class="pb-col"><div class="pb-roll"></div></div><div class="pb-col"><div class="pb-roll pb-down"></div></div></div>' +
       '<div class="pb-tape"' + (jobs.length ? "" : " hidden") + '><div class="pb-track pb-rev"></div></div></div>';
     if (jobs.length) {
@@ -125,7 +125,7 @@
       count();
     }
     strip.setAttribute("aria-label", t.line);
-    strip.innerHTML = '<a class="pb-label" href="' + p + '/jobs/"><i></i>' + t.line + '</a><div class="pb-view"><div class="pb-track"></div></div>';
+    strip.innerHTML = '<a class="pb-label" href="' + p + '/talent/candidates/#vacancies"><i></i>' + t.line + '</a><div class="pb-view"><div class="pb-track"></div></div>';
     if (jobs.length) fill(strip.querySelector(".pb-track"), jobLine);
   }
   function count() { /* the number of vacancies counts up the first time it is seen */
@@ -173,7 +173,7 @@
     jobsRender();
     if (jobsFor === l) return;
     jobsFor = l;
-    fetch((l === "en" ? "" : "/" + l) + "/jobs/")
+    fetch((l === "en" ? "" : "/" + l) + "/talent/candidates/")
       .then(function (r) { return r.text(); })
       .then(function (html) {
         if (lang() !== l) return;
