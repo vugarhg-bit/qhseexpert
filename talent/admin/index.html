@@ -30,6 +30,7 @@ button.del{background:#b3261e}
 </form>
 <div id="data" hidden>
 <p><button type="button" id="reload">Обновить</button><button type="button" id="logout">Выйти</button></p>
+<p id="limit" class="card" hidden></p>
 <div id="li-post" class="card"><h2>Текст для LinkedIn</h2><p>Свежие вакансии за последние 14 дней. Раз в неделю скопируйте и вставьте в новый пост.</p><p><select aria-label="Язык поста"><option value="en">English</option><option value="az">Azərbaycanca</option><option value="ru">Русский</option></select> <button type="button">Скопировать</button></p><textarea readonly rows="14" style="width:100%;font:14px/1.5 monospace"></textarea></div><script src="/assets/linkedin-post.js" defer></script>
 <h2 id="h-req">Запросы работодателей</h2><div id="requests"></div>
 <h2 id="h-cand">Кандидаты</h2><div id="candidates"></div>
@@ -60,20 +61,28 @@ const line = (label, value) => el("div", label + ": " + (Array.isArray(value) ? 
 function person(c) {
   const d = el("div", undefined, "card");
   d.append(el("b", c.name), line("E-mail", c.email), line("Телефон", c.phone), line("Должность", [c.job_role, c.job_title].filter(Boolean)), line("Место", [c.city, c.country].filter(Boolean)),
-    line("Опыт, лет", String(c.years)), line("Сертификаты", c.certificates), line("Другие сертификаты", c.other_certificates), line("Навыки", c.skills), line("Отрасли", c.industries), line("Языки", c.languages), line("Переезд", c.relocate ? "да" : "нет"), line("Заметки", c.notes), line("Получено", when(c.created_at)),
+    line("Опыт, лет", String(c.years)), line("Английский", (c.english || "").toUpperCase()), line("Ищет работу", c.active === false ? "нет (пауза)" : "да"), line("Сертификаты", c.certificates), line("Другие сертификаты", c.other_certificates), line("Навыки", c.skills), line("Отрасли", c.industries), line("Языки", c.languages), line("Переезд", c.relocate ? "да" : "нет"), line("Заметки", c.notes), line("Получено", when(c.created_at)),
     button("Скачать CV", "", async () => { location.href = (await call({ action: "cv", id: c.id })).url; }),
     button("Удалить кандидата и CV", "del", async () => { if (!confirm("Удалить " + c.name + " и файл CV? Вернуть будет нельзя.")) return; await call({ action: "delete_candidate", id: c.id }); await load(); }));
   return d;
 }
-const REPLY = { sent: "отправлен (без имён и CV)", failed: "ОШИБКА, письмо не ушло", skipped: "не отправлен: дневной лимит писем" };
-const ASK = { asked: "ждём ответа", yes: "согласен, но письмо работодателю не ушло", no: "отказался", sent: "согласен, данные переданы", failed: "письмо с вопросом не ушло", cancelled: "отменено" };
+const REPLY = { sent: "отправлен (без имён и CV)", failed: "ОШИБКА, письмо не ушло", skipped: "ждёт в очереди: дневной лимит писем, уйдёт сам" };
+const ASK = { asked: "ждём ответа", yes: "согласен, но письмо работодателю не ушло", no: "отказался", sent: "согласен, данные переданы", failed: "письмо с вопросом не ушло", cancelled: "отменено", expired: "срок ответа истёк" };
+const OUTCOME = { "": "итог не отмечен", interview: "интервью", hired: "нанят", rejected: "работодатель отказал" };
 function agent(r) {
   const box = el("div");
   box.append(line("Автоответ работодателю", REPLY[r.reply_state] || "нет"),
-    line("Работодатель", r.status === "verified" ? "подтверждён: " + r.verified_company : r.status === "rejected" ? "отклонён" : "не проверен"));
+    line("Работодатель", r.status === "verified" ? (r.verified_by === "email" ? "подтвердил сам по рабочей почте: " : "подтверждён: ") + r.verified_company : r.status === "rejected" ? "отклонён" : "не проверен"));
   r.asked.forEach(a => {
     const late = a.status === "asked" && Date.parse(a.expires_at) < Date.now();
     box.append(el("div", "Согласие — " + a.name + ": " + (late ? "срок ответа истёк" : ASK[a.status] || a.status), "meta"));
+    if (a.status === "sent") {
+      const pick = el("select"); pick.setAttribute("aria-label", "Итог: " + a.name);
+      for (const [value, label] of Object.entries(OUTCOME)) { const o = el("option", label); o.value = value; pick.append(o); }
+      pick.value = a.outcome || "";
+      pick.addEventListener("change", () => call({ action: "outcome", id: a.id, outcome: pick.value }).then(() => say("Сохранено")).catch(e => say("Не получилось: " + e.message)));
+      box.append(pick);
+    }
     if (a.status === "yes" && r.status === "verified") box.append(button("Отправить работодателю: " + a.name, "", async () => { await call({ action: "send", id: a.id }); await load(); }));
   });
   const company = el("input"); company.value = r.verified_company || r.company; company.maxLength = 160;
@@ -90,7 +99,7 @@ function agent(r) {
 function request(r) {
   const d = el("div", undefined, "card");
   d.append(el("b", r.company + " — " + r.name), line("E-mail", r.email), line("Телефон", r.phone), line("Нужен", [r.job_role, r.job_title].filter(Boolean)), line("Место", [r.city, r.country].filter(Boolean)),
-    line("Опыт от, лет", String(r.years)), line("Обязательные сертификаты", r.certificates), line("Будет плюсом", r.nice), line("Описание", r.notes), line("Получено", when(r.created_at)),
+    line("Опыт от, лет", String(r.years)), line("Английский от", (r.english || "").toUpperCase()), line("Обязательные сертификаты", r.certificates), line("Будет плюсом", r.nice), line("Описание", r.notes), line("Получено", when(r.created_at)),
     el("div", "Подходящие кандидаты: " + r.matches.length));
   r.matches.forEach((m, i) => d.append(el("div", (i + 1) + ". " + m.name + " <" + m.email + "> — " + m.reasons.join("; "), "meta")));
   d.append(agent(r));
@@ -107,6 +116,9 @@ async function load() {
     $("login").hidden = true; $("data").hidden = false;
     $("h-req").textContent = "Запросы работодателей (" + out.requests.length + ")";
     $("h-cand").textContent = "Кандидаты (" + out.candidates.length + ")";
+    const near = out.mail && out.mail.used >= out.mail.cap * 0.8;
+    $("limit").hidden = !near;
+    if (near) $("limit").textContent = "Писем за сутки: " + out.mail.used + " из " + out.mail.cap + ". Остальные уйдут позже сами.";
     $("requests").replaceChildren(...out.requests.map(request));
     $("candidates").replaceChildren(...out.candidates.map(person));
     say("");

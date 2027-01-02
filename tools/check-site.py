@@ -360,6 +360,22 @@ for lang, pre, said, short in (("en", "", "short profiles without name, contacts
     p = os.path.join(ROOT, pre + "talent/candidates/index.html")
     if short not in (open(p, encoding="utf-8").read() if os.path.isfile(p) else ""):
         errors.append(f"{pre}talent/candidates/: 'Who sees my CV' does not mention the short profile")
+# 02.01.2027: the agent runs by itself. The English level, the counting of form steps, the Career Hub link, self-delete,
+# the cabinet's outcomes and letter limit must stay, and the privacy text must not promise a person decides each time.
+for lang, pre in (("en", ""), ("az", "az/"), ("ru", "ru/")):
+    for kind in ("candidates", "employers"):
+        p = os.path.join(ROOT, pre + f"talent/{kind}/index.html")
+        page = open(p, encoding="utf-8").read() if os.path.isfile(p) else ""
+        if 'name="english"' not in page: errors.append(f"{pre}talent/{kind}/: the English level field is gone")
+        if 'count("sent")' not in page or 'count("start")' not in page: errors.append(f"{pre}talent/{kind}/: form steps are not counted")
+    p = os.path.join(ROOT, pre + "career/index.html")
+    if f'href="/{pre}talent/candidates/#register"' not in (open(p, encoding="utf-8").read() if os.path.isfile(p) else ""):
+        errors.append(f"{pre}career/: no link to the CV form")
+if re.search(r"a person decides on every introduction|о каждом знакомстве решает человек|hər tanışlıq barədə insan qərar verir", privacy):
+    errors.append("privacy/index.html: says a person decides on every introduction, which is no longer true")
+if 'answer("delete")' not in consent: errors.append("talent/consent/: a person can no longer delete their data")
+for mark in ('action: "outcome"', 'id="limit"', 'id="li-post"'):
+    if mark not in admin: errors.append(f"talent/admin/: {mark} is gone")
 # Owner's rule (30.12.2026): the shop window never says anything that makes us look unfinished or unsure.
 # Such terms live in /terms/ and /privacy/. The checkout tick box and the certificate itself (training/, claim/,
 # assets/cert.js) keep their certificate note, so those are not scanned.

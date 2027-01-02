@@ -24,6 +24,7 @@ button.no{background:#fff;color:#0B0C0E}
 <div class="card">
 <p id="msg" role="status"></p>
 <div id="ask" hidden><p id="about"></p><p id="what"></p><button type="button" id="yes"></button><button type="button" id="no" class="no"></button></div>
+<button type="button" id="del" class="no" hidden></button>
 </div>
 <p>QHSE Expert · info@qhseexpert.com · <a href="/privacy/" id="privacy"></a></p>
 </main>
@@ -35,45 +36,58 @@ button.no{background:#fff;color:#0B0C0E}
       what: "If you agree, this company receives your name, e-mail, phone and CV. Nothing is sent without your yes.",
       yes: "Yes, send my CV", no: "No, thank you", done_yes: "Thank you. Your answer is saved: your details go to the company by e-mail.",
       done_no: "Thank you. Your answer is saved: nothing is sent.", closed: "This request is no longer active. Nothing is sent.",
-      gone: "This link does not work. Open it from the latest letter or write to info@qhseexpert.com.", error: "Something went wrong. Please try again later.", privacy: "Privacy policy" },
+      gone: "This link does not work. Open it from the latest letter or write to info@qhseexpert.com.", error: "Something went wrong. Please try again later.", privacy: "Privacy policy", del: "Delete my data and CV", sure: "Delete your profile and CV? This cannot be undone.", deleted: "Your profile and CV are deleted.",
+      c_title: "Confirm your request", c_what: "Press the button and we ask the matching professionals. You receive the details only of those who agree. Use them only for this vacancy.", c_yes: "Confirm the request", confirmed: "Your request is confirmed. We write to you as soon as a professional agrees.",
+      m_title: "Your profile", m_what: "Are you still looking for a job?", m_yes: "Yes, I am looking", m_no: "No, pause my profile", looking: "Thank you. Your profile stays active.", paused: "Your profile is paused: it is not offered to employers." },
     az: { title: "İşəgötürən profilinizlə maraqlanır", wait: "Yüklənir…", role: "Vəzifə", company: "Şirkət", country: "Ölkə",
       what: "Razılıq versəniz, bu şirkət adınızı, e-poçtunuzu, telefonunuzu və CV-nizi alacaq. Sizin “bəli” cavabınız olmadan heç nə göndərilmir.",
       yes: "Bəli, CV-mi göndərin", no: "Xeyr, təşəkkürlər", done_yes: "Təşəkkürlər. Cavabınız yadda saxlanıldı: məlumatınız şirkətə e-poçtla göndərilir.",
       done_no: "Təşəkkürlər. Cavabınız yadda saxlanıldı: heç nə göndərilmir.", closed: "Bu sorğu artıq aktiv deyil. Heç nə göndərilmir.",
-      gone: "Bu keçid işləmir. Onu sonuncu məktubdan açın və ya info@qhseexpert.com ünvanına yazın.", error: "Xəta baş verdi. Bir az sonra cəhd edin.", privacy: "Məxfilik" },
+      gone: "Bu keçid işləmir. Onu sonuncu məktubdan açın və ya info@qhseexpert.com ünvanına yazın.", error: "Xəta baş verdi. Bir az sonra cəhd edin.", privacy: "Məxfilik", del: "Məlumatımı və CV-mi sil", sure: "Profiliniz və CV-niz silinsin? Bunu geri qaytarmaq olmaz.", deleted: "Profiliniz və CV-niz silindi.",
+      c_title: "Sorğunuzu təsdiq edin", c_what: "Düyməni basın, biz uyğun mütəxəssislərdən soruşaq. Yalnız razılıq verənlərin məlumatını alacaqsınız. Ondan yalnız bu vakansiya üçün istifadə edin.", c_yes: "Sorğunu təsdiq edirəm", confirmed: "Sorğunuz təsdiq edildi. Mütəxəssis razılıq verən kimi sizə yazacağıq.",
+      m_title: "Profiliniz", m_what: "Hələ iş axtarırsınız?", m_yes: "Bəli, axtarıram", m_no: "Xeyr, profili dayandır", looking: "Təşəkkürlər. Profiliniz aktiv qalır.", paused: "Profiliniz dayandırıldı: işəgötürənlərə təklif edilmir." },
     ru: { title: "Работодатель заинтересовался вашим профилем", wait: "Загружаем…", role: "Должность", company: "Компания", country: "Страна",
       what: "Если вы согласны, эта компания получит ваши имя, e-mail, телефон и CV. Без вашего «да» ничего не отправляется.",
       yes: "Да, отправьте моё CV", no: "Нет, спасибо", done_yes: "Спасибо. Ответ сохранён: ваши данные отправляются компании по e-mail.",
       done_no: "Спасибо. Ответ сохранён: ничего не отправляется.", closed: "Этот запрос уже не активен. Ничего не отправляется.",
-      gone: "Эта ссылка не работает. Откройте её из последнего письма или напишите на info@qhseexpert.com.", error: "Что-то пошло не так. Попробуйте позже.", privacy: "Конфиденциальность" }
+      gone: "Эта ссылка не работает. Откройте её из последнего письма или напишите на info@qhseexpert.com.", error: "Что-то пошло не так. Попробуйте позже.", privacy: "Конфиденциальность", del: "Удалить мои данные и CV", sure: "Удалить профиль и CV? Вернуть будет нельзя.", deleted: "Ваш профиль и CV удалены.",
+      c_title: "Подтвердите запрос", c_what: "Нажмите кнопку, и мы спросим подходящих специалистов. Вы получите данные только тех, кто согласится. Используйте их только для этой вакансии.", c_yes: "Подтверждаю запрос", confirmed: "Запрос подтверждён. Мы напишем вам, как только специалист согласится.",
+      m_title: "Ваш профиль", m_what: "Вы всё ещё ищете работу?", m_yes: "Да, ищу", m_no: "Нет, приостановить профиль", looking: "Спасибо. Профиль остаётся активным.", paused: "Профиль приостановлен: работодателям он не предлагается." }
   };
   // The secret stays after "#": it is not sent to the web server or written into its logs.
   var params = new URLSearchParams(location.hash.slice(1));
-  var lang = TEXT[params.get("l")] ? params.get("l") : "en", t = TEXT[lang], token = params.get("t") || "";
+  var lang = TEXT[params.get("l")] ? params.get("l") : "en", t = TEXT[lang], kind = params.has("c") ? "c" : params.has("m") ? "m" : "t", token = params.get(kind) || "";
   var el = function (id) { return document.getElementById(id); };
   document.documentElement.lang = lang;
-  el("title").textContent = t.title; el("yes").textContent = t.yes; el("no").textContent = t.no;
-  el("what").textContent = t.what; el("privacy").textContent = t.privacy;
+  el("title").textContent = kind === "c" ? t.c_title : kind === "m" ? t.m_title : t.title;
+  el("yes").textContent = kind === "c" ? t.c_yes : kind === "m" ? t.m_yes : t.yes;
+  el("no").textContent = kind === "m" ? t.m_no : t.no; el("no").hidden = kind === "c";
+  el("what").textContent = kind === "c" ? t.c_what : kind === "m" ? t.m_what : t.what; el("privacy").textContent = t.privacy; el("del").textContent = t.del;
   var ROLES = null;
 
   function show(data) {
-    var pending = data && data.status === "asked";
+    var pending = ["asked", "confirm", "manage"].indexOf(data.status) >= 0;
+    var ends = { yes: t.done_yes, no: t.done_no, confirmed: t.confirmed, looking: t.looking, paused: t.paused, deleted: t.deleted };
     el("ask").hidden = !pending;
-    el("msg").textContent = pending ? "" : data.status === "yes" ? t.done_yes : data.status === "no" ? t.done_no : t.closed;
-    if (pending) el("about").textContent = t.company + ": " + data.company + " · " + t.role + ": " + data.role_name + " · " + t.country + ": " + data.country_name;
+    el("msg").textContent = pending ? "" : ends[data.status] || t.closed;
+    el("del").hidden = kind === "c" || data.status === "deleted" || data.status === "closed";
+    el("yes").disabled = el("no").disabled = el("del").disabled = false;
+    if (pending && data.company) el("about").textContent = t.company + ": " + data.company + " · " + t.role + ": " + data.role_name + " · " + t.country + ": " + data.country_name;
   }
   function send(body) {
     body.token = token;
+    body.kind = kind;
     return fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) })
       .then(function (r) { return r.json().then(function (data) { if (!r.ok) throw new Error(data.error); return data; }); });
   }
-  function fail(e) { el("ask").hidden = true; el("msg").textContent = e.message === "gone" ? t.gone : t.error; }
+  function fail(e) { el("ask").hidden = el("del").hidden = true; el("msg").textContent = e.message === "gone" ? t.gone : t.error; }
   function answer(value) {
-    el("yes").disabled = el("no").disabled = true;
-    send({ action: "answer", answer: value, lang: lang }).then(show).catch(function (e) { el("yes").disabled = el("no").disabled = false; fail(e); });
+    el("yes").disabled = el("no").disabled = el("del").disabled = true;
+    send({ action: "answer", answer: value, lang: lang }).then(show).catch(function (e) { el("yes").disabled = el("no").disabled = el("del").disabled = false; fail(e); });
   }
   el("yes").addEventListener("click", function () { answer("yes"); });
   el("no").addEventListener("click", function () { answer("no"); });
+  el("del").addEventListener("click", function () { if (window.confirm(t.sure)) answer("delete"); });
   el("msg").textContent = t.wait;
   send({ action: "view", lang: lang }).then(show).catch(fail);
 })();
