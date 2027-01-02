@@ -379,6 +379,13 @@ for mark in ('action: "outcome"', 'id="limit"', 'id="li-post"'):
 # Owner's rule (30.12.2026): the shop window never says anything that makes us look unfinished or unsure.
 # Such terms live in /terms/ and /privacy/. The checkout tick box and the certificate itself (training/, claim/,
 # assets/cert.js) keep their certificate note, so those are not scanned.
+# 02.01.2027: the owner asked for the AI CV Builder banner (running line, AI icon, link) on the three home pages.
+for home, words in (("index.html", "Your CV, designed by AI."), ("az/index.html", "süni intellektin dizaynı"), ("ru/index.html", "с дизайном от ИИ")):
+    text = open(home, encoding="utf-8").read()
+    box = re.search(r'<aside class="cvp".*?</aside>', text, re.S)
+    if not box or 'href="https://aicareerplatform.com/cv/"' not in box.group(0) or "AI CV Builder</h2>" not in box.group(0) or "cvp-ticker" not in box.group(0) or words not in box.group(0) or "ATS-friendly" not in box.group(0) and "ATS-ə uyğun" not in box.group(0):
+        errors.append(f"{home}: the AI CV Builder banner is missing or not in the language of the page")
+
 WEAK = re.compile("|".join([
     r"\bbeta\b", r"бета-|\bбета\b", r"\bpilot (course|kurs)\b", r"пилотн", r"planned module",
     r"\bAI draft\b", r"editable draft", r"drafts? for review", r"черновик делает", r"редактируемый черновик", r"redaktə olunan layihə",
